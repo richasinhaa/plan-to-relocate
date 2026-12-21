@@ -78,3 +78,17 @@ Each guide section: 150–350 words of Markdown (bullets allowed). Targets "livi
 - pros / cons: balanced, specific, sourced where factual.
 
 Validate with `node scripts/check-destinations.mjs`.
+
+## Verification pass (required before a draft is committed)
+
+Every article is double-checked by a second, independent pass before it is committed:
+
+1. Re-open every source URL. Confirm each figure, date, rate, currency and name in the body, summary and FAQs against the page itself (not a search snippet).
+2. Correct anything that doesn't match. Remove or reword any claim that can't be confirmed from a page that opens. Recalculate all worked examples.
+3. Check sources are the latest edition available, and that the date stated for each figure is the reference period on the source.
+4. Re-run `node scripts/check-articles.mjs {n}`.
+5. Record the result in the JSON:
+   `"factCheck": { "checkedOn": "YYYY-MM-DD", "result": "PASS", "unresolved": [] }`
+   `PASS` only when nothing is left unconfirmed. Keep useful notes (e.g. "own arithmetic", "update when the January ONS release is out") in `factCheckNotes`.
+
+Only articles with `result: PASS` are committed.

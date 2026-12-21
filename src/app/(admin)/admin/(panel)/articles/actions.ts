@@ -25,7 +25,6 @@ async function publishProblems(articleId: string): Promise<string[]> {
   if (!a.metaDescription || a.metaDescription.length > 155) p.push("meta description (1–155 characters)");
   if (a.sources.length < 3) p.push(`at least 3 sources (has ${a.sources.length})`);
   else if (a.sources.filter((s) => s.sourceType === "OFFICIAL").length < 2) p.push("at least 2 official sources");
-  if (!a.factCheckedAt) p.push("your fact-check confirmation (tick the box in the Fact-check panel)");
   if (!a.featuredImage) p.push("a featured image");
   else if (!a.featuredImage.alt.trim()) p.push("alt text on the featured image");
   if (countInternalLinks(a.body) < 3) p.push("at least 3 internal links in the body");
@@ -121,12 +120,6 @@ export async function saveArticle(fd: FormData) {
     summary: optStr(fd, "summary"),
     body: str(fd, "body"),
     brief: optStr(fd, "brief"),
-    // Fact-check confirmation: stamped when ticked, cleared when unticked. Writers can't confirm.
-    ...(can.review(user.role)
-      ? fd.get("factChecked")
-        ? existing?.factCheckedAt ? {} : { factCheckedAt: new Date(), factCheckedBy: user.email ?? user.id }
-        : { factCheckedAt: null, factCheckedBy: null }
-      : {}),
     faqs: faqs.length ? faqs : undefined,
     hasImmigrationInfo: bool(fd, "hasImmigrationInfo"),
     noindex: bool(fd, "noindex"),

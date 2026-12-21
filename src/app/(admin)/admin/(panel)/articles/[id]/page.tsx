@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { UploadForm } from "@/components/admin/media-upload";
 import Link from "next/link";
-import clsx from "clsx";
 import { notFound } from "next/navigation";
 import { AdminPage, Button, Checkbox, Field, Flash, Panel, Select, StatusPill, TextArea } from "@/components/admin/ui";
 import { RowsEditor } from "@/components/admin/rows-editor";
@@ -86,7 +85,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
             )}
           </form>
           <p className="mt-3 text-xs text-slate-500">
-            Draft → Published in one click once you have ticked the fact-check box. Publishing also needs a featured image, a primary keyword, meta title (≤60) and description (≤155), 3+ sources (2+ official),
+            Draft → Published in one click. Publishing needs a featured image, a primary keyword, meta title (≤60) and description (≤155), 3+ sources (2+ official),
             at least 3 internal links (currently {links}) and at least {MIN_ARTICLE_WORDS} words (currently {words}). If no author or reviewer is chosen, the
             byline is &ldquo;PlanToRelocate Editorial Team&rdquo;. A section goes live by itself once it has enough published articles.
           </p>
@@ -96,32 +95,16 @@ export default async function EditArticle({ params, searchParams }: Props) {
       <form action={saveArticle} className="grid grid-cols-1 gap-6 xl:grid-cols-[minmax(0,1fr)_340px]">
         {a && <input type="hidden" name="id" value={a.id} />}
         <div className="space-y-6">
-          {a && (
-            <Panel title="Fact-check before publishing" className={a.factCheckedAt ? "border-emerald-200 bg-emerald-50/40" : "border-amber-300 bg-amber-50/50"}>
+          {a && checkNotes.length > 0 && (
+            <Panel title="Fact-check notes (internal)">
               {checkNotes.length > 0 && (
                 <>
-                  <p className="text-sm font-medium text-slate-700">{a.factCheckedAt ? "Notes from the fact-check:" : "Not yet verified. Points the writer flagged:"}</p>
+                  <p className="text-sm font-medium text-slate-700">Notes from research and the fact-check:</p>
                   <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-slate-700">
                     {checkNotes.map((n, i) => <li key={i}>{n}</li>)}
                   </ul>
                 </>
               )}
-              <p className={clsx("text-sm text-slate-700", checkNotes.length > 0 && "mt-4")}>
-                Also: open each source and confirm every figure, date and currency matches it; check nothing has changed since the source was accessed;
-                make sure the featured image is your own or properly licensed.
-              </p>
-              <div className="mt-4">
-                {can.review(user.role) ? (
-                  <Checkbox
-                    label="Fact-check confirmed: every figure matches its source"
-                    name="factChecked"
-                    defaultChecked={Boolean(a.factCheckedAt)}
-                    hint={a.factCheckedAt ? `Confirmed by ${a.factCheckedBy ?? "an editor"} on ${formatDate(a.factCheckedAt)}. Untick if you change any figures and need to re-check.` : "Required before the article can be published."}
-                  />
-                ) : (
-                  <p className="text-xs text-slate-500">An editor or admin confirms the fact-check.</p>
-                )}
-              </div>
             </Panel>
           )}
           <Panel>
