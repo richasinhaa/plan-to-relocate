@@ -1,0 +1,340 @@
+[
+  {
+    "slug": "allied-van-lines-us",
+    "name": "Allied Van Lines",
+    "category": "MOVERS",
+    "countries": [
+      "US"
+    ],
+    "summary": "Moving company offering long-distance household moves within the US, packing, storage and international moves.",
+    "website": "https://www.allied.com/",
+    "verification": "Listed with active household goods authority for moves between US states on the FMCSA mover register as Allied Van Lines Inc., USDOT 76235, MC-15735.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "FMCSA Mover Registration Search (Federal Motor Carrier Safety Administration)",
+      "registerUrl": "https://ai.fmcsa.dot.gov/hhg/SearchDetails.asp?ads=&id=31417089&id2=31356861",
+      "registerId": "USDOT 76235; MC-15735",
+      "legalName": "ALLIED VAN LINES INC.",
+      "status": "Active Household Goods Authority (carrier and broker)",
+      "websiteChecked": "https://www.allied.com/",
+      "notes": "Fort Wayne, IN. Website footer shows 'Allied Van Lines, Inc. MC 15735 U.S. DOT No.076235'. FMCSA data dated 11/27/2026. FMCSA covers interstate moves only; FMC licensing for ocean shipments was not checked because the FMC OTI list returned 403."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "atlas-van-lines-us",
+    "name": "Atlas Van Lines",
+    "category": "MOVERS",
+    "countries": [
+      "US"
+    ],
+    "summary": "Moving company offering long-distance, corporate, military and international moves through a network of agents.",
+    "website": "https://www.atlasvanlines.com/",
+    "verification": "Listed with active household goods authority for moves between US states on the FMCSA mover register as Atlas Van Lines, Inc., USDOT 125550, MC-79658.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "FMCSA Mover Registration Search (Federal Motor Carrier Safety Administration)",
+      "registerUrl": "https://ai.fmcsa.dot.gov/hhg/SearchDetails.asp?ads=&id=31353180&id2=31372312",
+      "registerId": "USDOT 125550; MC-79658",
+      "legalName": "ATLAS VAN LINES, INC.",
+      "status": "Active Household Goods Authority (carrier and broker)",
+      "websiteChecked": "https://www.atlasvanlines.com/",
+      "notes": "Evansville, IN. Website footer shows 'Atlas Van Lines, Inc. | U.S DOT No. 125550'. A separate entry, ATLAS VAN LINES INTERNATIONAL CORP. (USDOT 2596708, FF-326), is also active. FMCSA covers interstate moves only; FMC licensing for ocean shipments was not checked because the FMC OTI list returned 403."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "mayflower-us",
+    "name": "Mayflower",
+    "category": "MOVERS",
+    "countries": [
+      "US"
+    ],
+    "summary": "Moving company offering long-distance and international moves, packing, storage, auto shipping and corporate relocation through a network of agents.",
+    "website": "https://www.mayflower.com/",
+    "verification": "Listed with active household goods authority for moves between US states on the FMCSA mover register as Aero Mayflower Transit Company, USDOT 125563, MC-2934.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "FMCSA Mover Registration Search (Federal Motor Carrier Safety Administration)",
+      "registerUrl": "https://ai.fmcsa.dot.gov/hhg/SearchDetails.asp?ads=&id=31413504&id2=31372301",
+      "registerId": "USDOT 125563; MC-2934",
+      "legalName": "AERO MAYFLOWER TRANSIT COMPANY",
+      "status": "Active Household Goods Authority (carrier and broker)",
+      "websiteChecked": "https://www.mayflower.com/",
+      "notes": "Website footer shows 'U.S. DOT No. 125563'; site schema names 'Mayflower Transit'. Legal name on FMCSA differs from brand but DOT number matches. FMCSA covers interstate moves only; FMC licensing for ocean shipments was not checked because the FMC OTI list returned 403. Fact-check 2026-12-21: mayflower.com/about-us says Mayflower Transit is part of UniGroup; FMCSA address matches UniGroup's Fenton, MO base."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "north-american-van-lines-us",
+    "name": "North American Van Lines",
+    "category": "MOVERS",
+    "countries": [
+      "US"
+    ],
+    "summary": "Moving company offering long-distance and international moves, packing, storage and auto shipping through its agents.",
+    "website": "https://www.northamerican.com/",
+    "verification": "Listed with active household goods authority for moves between US states on the FMCSA mover register as North American Van Lines, Inc., USDOT 70851, MC-107012.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "FMCSA Mover Registration Search (Federal Motor Carrier Safety Administration)",
+      "registerUrl": "https://ai.fmcsa.dot.gov/hhg/SearchDetails.asp?ads=&id=31390834&id2=31345333",
+      "registerId": "USDOT 70851; MC-107012",
+      "legalName": "NORTH AMERICAN VAN LINES, INC.",
+      "status": "Active Household Goods Authority (carrier)",
+      "websiteChecked": "https://www.northamerican.com/",
+      "notes": "Fort Wayne, IN. Website footer shows 'North American Van Lines, Inc. MC 107012 U.S. DOT No.070851'. FMCSA covers interstate moves only; FMC licensing for ocean shipments was not checked because the FMC OTI list returned 403."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "united-van-lines-us",
+    "name": "United Van Lines",
+    "category": "MOVERS",
+    "countries": [
+      "US"
+    ],
+    "summary": "Moving company offering long-distance and international moves, including customs clearance and overseas shipping, plus auto transport, storage and corporate relocation.",
+    "website": "https://www.unitedvanlines.com/",
+    "verification": "Listed with active household goods authority for moves between US states on the FMCSA mover register as United Van Lines, USDOT 77949, MC-67234.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "FMCSA Mover Registration Search (Federal Motor Carrier Safety Administration)",
+      "registerUrl": "https://ai.fmcsa.dot.gov/hhg/SearchDetails.asp?ads=&id=31348948&id2=31354379",
+      "registerId": "USDOT 77949; MC-67234; FF-9300",
+      "legalName": "UNITED VAN LINES",
+      "status": "Active Household Goods Authority (carrier and freight forwarder)",
+      "websiteChecked": "https://www.unitedvanlines.com/",
+      "notes": "Fenton, MO. Website footer shows 'U.S. DOT No. 077949'. FMCSA covers interstate moves only; FMC licensing for ocean shipments was not checked because the FMC OTI list returned 403."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "aetna-us",
+    "name": "Aetna",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "US"
+    ],
+    "summary": "Health insurer offering plans through employers and Medicare plans; Aetna Life Insurance Company is one of the Aetna group companies providing its products.",
+    "website": "https://www.aetna.com/",
+    "verification": "Aetna Life Insurance Company, NAIC #60054, is licensed in California (California Department of Insurance), license status Unlimited-Normal.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "California Department of Insurance Company Profile",
+      "registerUrl": "https://interactive.web.insurance.ca.gov/companyprofile/companyprofile?event=companyProfile&doFunction=getCompanyProfile&eid=2621",
+      "registerId": "NAIC #60054; California Company ID 0003-4",
+      "legalName": "AETNA LIFE INSURANCE COMPANY",
+      "status": "UNLIMITED-NORMAL (Life-Disability; lines: Disability, Life)",
+      "websiteChecked": "https://www.aetna.com/",
+      "notes": "Domiciled in Connecticut; authorized in California 1868-12-24. Aetna site states Aetna is the brand for products of Aetna Life Insurance Company and affiliates. Aetna's individual (ACA) offering was not checked. Only California licensing was checked; insurance is licensed state by state, so licensing in other states is not confirmed. NAIC Consumer Insurance Search runs on Tableau (JavaScript) and could not be used."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "anthem-blue-cross-california-us",
+    "name": "Anthem Blue Cross (California)",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "US"
+    ],
+    "summary": "In California, offers individual and family ACA health plans, including through Covered California, plus employer and Medicare plans.",
+    "website": "https://www.anthem.com/ca",
+    "verification": "Anthem Blue Cross Life and Health Insurance Company, NAIC #62825, is licensed in California (California Department of Insurance), license status Unlimited-Normal.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "California Department of Insurance Company Profile",
+      "registerUrl": "https://interactive.web.insurance.ca.gov/companyprofile/companyprofile?event=companyProfile&doFunction=getCompanyProfile&eid=7008",
+      "registerId": "NAIC #62825; California Company ID 3273-0",
+      "legalName": "ANTHEM BLUE CROSS LIFE AND HEALTH INSURANCE COMPANY",
+      "status": "UNLIMITED-NORMAL (Life-Disability; lines: Disability, Life)",
+      "websiteChecked": "https://www.anthem.com/ca",
+      "notes": "Some Anthem Blue Cross plans in California (HMOs) are issued by Anthem Blue Cross, which is regulated by the Department of Managed Health Care, not checked here. California only. Fact-check 2026-12-21: site footer names Blue Cross of California (trade name Anthem Blue Cross); no fetched page names the CDI entity, accepted on name and former name BC Life & Health."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "blue-shield-of-california-us",
+    "name": "Blue Shield of California",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "US"
+    ],
+    "summary": "Offers individual and family, employer and Medicare health plans in California.",
+    "website": "https://www.blueshieldca.com/",
+    "verification": "Blue Shield of California Life & Health Insurance Company, NAIC #61557, is licensed in California (California Department of Insurance), license status Unlimited-Normal.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "California Department of Insurance Company Profile",
+      "registerUrl": "https://interactive.web.insurance.ca.gov/companyprofile/companyprofile?event=companyProfile&doFunction=getCompanyProfile&eid=3369",
+      "registerId": "NAIC #61557; California Company ID 1450-6",
+      "legalName": "BLUE SHIELD OF CALIFORNIA LIFE & HEALTH INSURANCE COMPANY",
+      "status": "UNLIMITED-NORMAL (Life-Disability; lines: Disability, Life)",
+      "websiteChecked": "https://www.blueshieldca.com/",
+      "notes": "Website states health insurance products are offered by Blue Shield of California Life & Health Insurance Company. Plans issued by California Physicians' Service (DMHC-regulated) not checked. California only."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "cigna-healthcare-us",
+    "name": "Cigna Healthcare",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "US"
+    ],
+    "summary": "Health insurer offering plans through employers and international health insurance. It will no longer offer individual and family medical plans as of January 1, 2027; its individual dental plans continue.",
+    "website": "https://www.cigna.com/",
+    "verification": "Cigna Health and Life Insurance Company, NAIC #67369, is licensed in California (California Department of Insurance), license status Unlimited-Normal.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "California Department of Insurance Company Profile",
+      "registerUrl": "https://interactive.web.insurance.ca.gov/companyprofile/companyprofile?event=companyProfile&doFunction=getCompanyProfile&eid=6109",
+      "registerId": "NAIC #67369; California Company ID 2371-3",
+      "legalName": "CIGNA HEALTH AND LIFE INSURANCE COMPANY",
+      "status": "UNLIMITED-NORMAL (Life-Disability; lines: Disability, Life)",
+      "websiteChecked": "https://www.cigna.com/",
+      "notes": "Domiciled in Connecticut. Website says products are offered by Cigna Health and Life Insurance Company or affiliates. Individual plans are not sold in every state; check availability. Only California licensing was checked; insurance is licensed state by state, so licensing in other states is not confirmed. NAIC Consumer Insurance Search runs on Tableau (JavaScript) and could not be used. Fact-check 2026-12-21: cigna.com/individuals-families/shop-plans/health-insurance-plans/ says Individual and Family medical plans end January 1, 2027; summary corrected."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "hias-us",
+    "name": "HIAS",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "US"
+    ],
+    "summary": "Nonprofit whose US legal team represents income-eligible immigrants at no cost in immigration court and before USCIS, with offices in Silver Spring, Maryland, and New York.",
+    "website": "https://hias.org/",
+    "verification": "On the DOJ EOIR roster of recognized organizations as Hebrew Immigrant Aid Society (HIAS), status Active, recognized 09/09/2025.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "EOIR Recognized Organizations and Accredited Representatives Roster (U.S. Department of Justice)",
+      "registerUrl": "https://www.justice.gov/media/1193706/dl?inline",
+      "registerId": "Recognized 09/09/25; expiration 09/09/31",
+      "legalName": "Hebrew Immigrant Aid Society (HIAS)",
+      "status": "Active",
+      "websiteChecked": "https://hias.org/",
+      "notes": "Principal office 1300 Spring Street, Silver Spring, MD; New York extension office. Website page checked: https://hias.org/legal-services/. The roster gives no registration number; dates are the identifier. Report last updated 12/13/26."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "international-rescue-committee-us",
+    "name": "International Rescue Committee",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "US"
+    ],
+    "summary": "Humanitarian organization that runs resettlement, asylum and integration programs, including in the United States.",
+    "website": "https://www.rescue.org/",
+    "verification": "On the DOJ EOIR roster of recognized organizations as International Rescue Committee, Inc., status Active, recognized 02/23/1996.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "EOIR Recognized Organizations and Accredited Representatives Roster (U.S. Department of Justice)",
+      "registerUrl": "https://www.justice.gov/media/1193706/dl?inline",
+      "registerId": "Recognized 02/23/96; expiration 01/13/32",
+      "legalName": "International Rescue Committee, Inc.",
+      "status": "Active",
+      "websiteChecked": "https://www.rescue.org/",
+      "notes": "Principal office 122 East 42nd Street, New York; many extension offices on the roster. rescue.org/united-states redirected to the homepage; summary based on homepage text. The roster gives no registration number; dates are the identifier. Report last updated 12/13/26."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "uscri-us",
+    "name": "U.S. Committee for Refugees and Immigrants",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "US"
+    ],
+    "summary": "Nonprofit that has worked on behalf of refugees and immigrants for over 110 years. Its immigration legal services run from a principal office in Albany, New York, and extension offices on the Justice Department roster.",
+    "website": "https://refugees.org/",
+    "verification": "On the DOJ EOIR roster of recognized organizations as U.S. Committee for Refugees and Immigrants, status Active, recognized 04/06/2007.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "EOIR Recognized Organizations and Accredited Representatives Roster (U.S. Department of Justice)",
+      "registerUrl": "https://www.justice.gov/media/1193706/dl?inline",
+      "registerId": "Recognized 04/06/07; expiration 08/18/29",
+      "legalName": "U.S. Committee for Refugees and Immigrants",
+      "status": "Active",
+      "websiteChecked": "https://refugees.org/",
+      "notes": "Principal office listed at 99 Pine Street, Albany, NY, with extension offices. '13 locations' figure (staff bio) removed at fact-check. The roster gives no registration number; dates are the identifier. Report last updated 12/13/26."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "world-relief-us",
+    "name": "World Relief",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "US"
+    ],
+    "summary": "Nonprofit whose US offices help refugees and immigrants find housing, learn English, find work and access immigration legal services.",
+    "website": "https://worldrelief.org/",
+    "verification": "On the DOJ EOIR roster of recognized organizations as World Relief, status Active, recognized 09/25/2024.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "EOIR Recognized Organizations and Accredited Representatives Roster (U.S. Department of Justice)",
+      "registerUrl": "https://www.justice.gov/media/1193706/dl?inline",
+      "registerId": "Recognized 09/25/24; expiration 09/25/30",
+      "legalName": "World Relief",
+      "status": "Active",
+      "websiteChecked": "https://worldrelief.org/",
+      "notes": "Many World Relief extension offices listed on the roster (Durham, Chicagoland, Modesto, Sacramento, etc.). Page checked: https://worldrelief.org/refugees-immigrants-and-displaced-people/. The roster gives no registration number; dates are the identifier. Report last updated 12/13/26."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]
