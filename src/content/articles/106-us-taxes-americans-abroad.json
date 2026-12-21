@@ -1,0 +1,158 @@
+{
+  "n": 106,
+  "pillar": "MONEY",
+  "slug": "us-taxes-americans-abroad",
+  "title": "Do you still file a US tax return after moving abroad? What Americans owe for 2026",
+  "primaryKeyword": "us taxes for americans living abroad",
+  "secondaryKeywords": [
+    "do I have to file US taxes if I live abroad",
+    "foreign earned income exclusion 2026",
+    "FBAR filing requirement",
+    "Form 8938 threshold living abroad",
+    "expat tax filing deadline June 15",
+    "state tax residency after moving abroad"
+  ],
+  "metaTitle": "Filing US taxes from abroad: FEIE, FBAR and 2027 deadlines",
+  "metaDescription": "Americans abroad still file US returns. The $132,900 exclusion for 2026, the $10,000 FBAR test, Form 8938 thresholds and June 15, 2027 deadline.",
+  "summary": "- US citizens are taxed on worldwide income wherever they live, and the main reliefs (the foreign earned income exclusion and the foreign tax credit) only apply if you file a return.\n- The foreign earned income exclusion is $132,900 per qualifying person for tax year 2026 (IRS), up from $130,000 for 2025; income you plan to exclude still counts when deciding whether you must file.\n- Taxpayers living abroad get an automatic extension to file until June 15, 2027 for 2026 returns, but interest on unpaid tax runs from April 15.\n- An FBAR is due if your foreign accounts together exceeded $10,000 at any time in the year; Form 8938 applies abroad above $200,000 at year-end or $300,000 during the year for single filers.\n- Your former state may still treat you as a resident; California, for example, uses a 546-day safe harbor for people working abroad under contract.",
+  "body": "Leaving the United States does not take you out of the US tax system. The IRS says citizens and resident aliens follow [generally the same filing rules abroad as at home](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad) and are taxed on worldwide income. That is the starting point for US taxes for Americans living abroad: a return is still due if your income passes the filing threshold, foreign bank accounts may have to be reported, and the reliefs that stop most expats paying twice only work if you claim them on that return.\n\nWhat follows is the federal picture for the 2026 tax year, the return most people abroad will file in 2027, plus the state question that people often forget. It is general information drawn from IRS, FinCEN and state pages we read on December 21, 2026, not tax advice. Cross-border returns go wrong expensively, so check your position with the linked IRS pages or a tax professional.\n\n## Why US taxes follow Americans living abroad\n\nMost countries tax you because you live there. The United States also taxes you because you are a citizen. Move to Lisbon, Toronto or Dubai and the IRS still expects the same Form 1040, reporting income from every source in US dollars. The [filing requirements page for citizens abroad](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-filing-requirements) says foreign-currency income has to be translated into dollars.\n\nThe good news sits in the same IRS text: many Americans abroad qualify for the foreign earned income exclusion and the foreign tax credit, which often wipe out most or all of the US bill. The catch is that you can only get these benefits by filing. Skipping the return because you owe nothing is the classic expat mistake.\n\n## Do you have to file? The thresholds and the gross-income catch\n\nWhether a return is due depends on your gross income, filing status and age. The chart below comes from the [2025 Form 1040 instructions](https://www.irs.gov/instructions/i1040gi) (the return due in 2026):\n\n| Filing status, under 65 at the end of 2025 | File if gross income was at least |\n|---|---|\n| Single | $15,750 |\n| Married filing jointly (both under 65) | $31,500 |\n| Head of household | $23,625 |\n| Married filing separately (any age) | $5 |\n\nThe detail that trips people up is what counts as gross income. The IRS page for citizens abroad says that, when you decide whether you must file, you include income you plan to exclude as foreign earned income or as a foreign housing amount. Someone earning $60,000 in London who expects to owe no US tax at all still crosses the threshold and still files.\n\nSelf-employed? [Publication 54](https://www.irs.gov/publications/p54) adds that net earnings from self-employment of $400 or more trigger a return even when your gross income is below the chart.\n\nThe 2026 chart will appear in the 2026 Form 1040 instructions. For reference, the IRS [inflation announcement for tax year 2026](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill) (IR-2025-103, October 9, 2025) set the standard deduction at $16,100 for single filers, $32,200 for married couples filing jointly and $24,150 for heads of household.\n\n## June 15, 2027 and the rest of the expat tax calendar\n\nLiving abroad buys you time, but interest keeps running. The IRS gives an [automatic two-month extension](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-automatic-2-month-extension-of-time-to-file) to file and pay to citizens and resident aliens whose home and main place of business or post of duty are outside the United States and Puerto Rico on the regular due date. You attach a statement to the return saying which situation applies. Interest still runs on any tax not paid by the regular due date.\n\nFor a 2026 calendar-year return, the dates fall like this:\n\n| Date | What it is |\n|---|---|\n| April 15, 2027 | Regular due date; interest on unpaid tax runs from here |\n| June 15, 2027 | Automatic extended date for qualifying taxpayers abroad |\n| October 15, 2027 | Further four months if you file Form 4868 by June 15 |\n| December 15, 2027 | Discretionary extra two months, requested by letter by October 15 |\n\nPublication 54 sets out the October and December steps and notes the extra four months is not extra time to pay. The FBAR, covered below, has its own April 15 date with an automatic extension to October 15.\n\n## The $132,900 exclusion and who can claim it\n\nThe foreign earned income exclusion (Form 2555) lets qualifying people leave foreign wages or self-employment income out of US taxable income, up to an annual cap. The IRS [figuring page](https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion) gives the cap as $130,000 per qualifying person for tax year 2025 and $132,900 for tax year 2026. A married couple who both work abroad and both qualify can each claim it.\n\nTo qualify, the [IRS exclusion page](https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion) says you need foreign earned income, a tax home in a foreign country, and one of these:\n\n- **Bona fide residence:** a US citizen living in a foreign country for an uninterrupted period that includes an entire tax year.\n- **Physical presence:** at least 330 full days in a foreign country or countries during any 12 consecutive months. Publication 54 says the days need not be consecutive.\n\nA few limits matter in practice. Pensions, annuities and Social Security benefits are not foreign earned income. Pay as a US government employee does not count either. Self-employed people can exclude income but still owe self-employment tax on it. And whatever income you do not exclude is taxed at the rates that would have applied without the exclusion, so excluding the first $132,900 does not drop the rest into the lowest brackets.\n\nOn top of the exclusion there is a foreign housing exclusion or deduction. The standard ceiling on qualifying housing costs is $39,870 for 2026 ($39,000 for 2025), though the IRS says the limit varies with the location of your foreign tax home.\n\n**Illustrative example (our arithmetic):** the year you move, the cap is pro-rated by qualifying days. The IRS figuring page shows someone whose qualifying period started on August 14, 2025 getting 140 days and a maximum of $49,863 (140/365 × $130,000). Apply the same dates and method to 2026 and the maximum would be 140/365 × $132,900, or about $50,975. Your own qualifying period depends on when you meet one of the tests, which is often later than your moving date.\n\n## Credit or exclusion: what happens to the tax you pay overseas\n\nThe second main relief is the foreign tax credit, claimed on Form 1116. The [IRS foreign tax credit page](https://www.irs.gov/individuals/international-taxpayers/foreign-tax-credit) says foreign income taxes can be taken as a credit, which cuts your US tax bill dollar for dollar, or as an itemized deduction, which only cuts taxable income; in most cases the credit works out better.\n\nThe two reliefs cannot be stacked on the same income. You cannot claim a credit for foreign tax on income you excluded, and the IRS warns that claiming one may be treated as revoking the exclusion. Two other points from the same page: generally only income, war profits and excess profits taxes qualify, and if a tax treaty entitles you to a lower foreign rate, only that lower tax counts toward the credit.\n\nIf you are weighing offers in countries with very different tax rates, our [guide to comparing job offers across countries](/cost-of-living/compare-job-offers-across-countries/) helps.\n\n## Foreign accounts: the FBAR at $10,000 and Form 8938 higher up\n\nTwo separate reports cover money held abroad; many expats need both.\n\nThe FBAR (FinCEN Form 114) is filed with FinCEN, not the IRS. [FinCEN says](https://www.fincen.gov/report-foreign-bank-and-financial-accounts) a US person must file if the combined value of their foreign financial accounts exceeded $10,000 at any time in the calendar year. That is a total across accounts, so a $6,000 checking account and a $5,000 savings account abroad, held at the same time, both get reported. It is filed electronically through the BSA E-Filing System and is due April 15, with an automatic extension to October 15.\n\nForm 8938 is attached to your tax return. The [IRS comparison of Form 8938 and the FBAR](https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements) sets higher thresholds for people living outside the United States:\n\n| Taxpayer living abroad | Value on last day of tax year above | Or at any time during the year above |\n|---|---|---|\n| Unmarried, or married filing separately | $200,000 | $300,000 |\n| Married filing jointly | $400,000 | $600,000 |\n\nPenalties are the reason to take both seriously. The same IRS comparison lists up to $10,000 for failing to file Form 8938, rising by $10,000 for each 30 days after an IRS notice to a maximum of $60,000. FBAR civil penalties are adjusted for inflation each year, and the [IRS FBAR page](https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar) advises people who missed filings, and are not under investigation, to file late FBARs as soon as possible.\n\n## Social security, foreign pensions and gifts from abroad\n\nWorking for a local employer abroad can mean social security contributions to two countries. Publication 54 explains that the United States has totalization agreements with some countries so that, generally, you pay into only one system. Self-employed people who should pay only US self-employment tax under an agreement can ask the Social Security Administration for a certificate of coverage to show the foreign system.\n\nForeign pension and savings plans need checking too. The IRS pages for citizens abroad note that a foreign pension or retirement plan may be treated as a foreign trust for Form 3520 purposes, with exceptions for certain plans, such as Canadian RRSPs and RRIFs. The same form covers gifts or bequests of more than $100,000 from a nonresident alien individual or foreign estate. The [filing requirements page](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-filing-requirements) says the initial penalty for not filing a required Form 3520 on time is generally the greater of $10,000 or a percentage of the amount involved. If you are moving to Canada, our [US-to-Canada move guide](/relocation/moving-us-to-canada/) covers the wider set of tasks.\n\n## Your last state may not let go\n\nFederal rules are only half of it. Each state decides for itself when you stop being a resident, and some keep a claim on people who leave only temporarily.\n\nCalifornia is a common example. The [Franchise Tax Board](https://www.ftb.ca.gov/file/personal/residency-status/index.html) treats you as a resident if you are in the state for other than a temporary or transitory purpose, or if you are domiciled there and away only for a temporary or transitory purpose. Residents are taxed on all income, whatever the source. [FTB Publication 1031](https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf) (2025) adds a safe harbor: someone domiciled in California who works outside the state under an employment-related contract for an uninterrupted period of at least 546 consecutive days is treated as a nonresident, unless they have intangible income above $200,000 in a year the contract is in effect or the main purpose of leaving is to avoid tax. Return visits of up to 45 days in a tax year count as temporary.\n\nOther states apply their own tests. Outside the safe harbor, California looks at facts and circumstances, and Publication 1031 lists ties such as where your social connections, property and investments are. Before you go, read your own state revenue department's residency guidance and keep records that show where your ties now sit.\n\n## Before your first April abroad\n\nA short checklist for your first filing season overseas:\n\n1. Count your days abroad from the day you land; the 330-day test depends on full days.\n2. List every foreign account, including joint accounts and any you can sign on for an employer, and keep year-end statements.\n3. Keep foreign payslips and tax assessments; you will need them for Form 2555 or Form 1116.\n4. Decide, with help if needed, whether the exclusion or the credit suits your income and destination.\n5. Settle your state position in writing before you leave.\n\nCountry-specific steps are in our guides to [moving from the US to the UK](/relocation/moving-us-to-uk/), [moving from the US to Portugal](/relocation/moving-us-to-portugal/) and [moving from the US to the Netherlands](/relocation/moving-us-to-netherlands/). To see what a foreign salary covers after local tax and rent, try our [salary and living expense calculator](/tools/salary-living-expense-calculator/).",
+  "faqs": [
+    {
+      "q": "I earn less than the exclusion amount abroad. Can I skip filing a US return?",
+      "a": "Usually not. The IRS says that when you test whether you must file, income you intend to exclude as foreign earned income or foreign housing still counts as gross income. If that total is at or above the threshold for your filing status, a return is due, and the exclusion itself is claimed on Form 2555 attached to that return. Filing is how you get the relief."
+    },
+    {
+      "q": "Does the June 15 extension also give me more time to pay?",
+      "a": "It moves the filing date for qualifying taxpayers abroad, but the IRS charges interest on any tax not paid by the regular April 15 due date. If you extend further to October 15 with Form 4868, Publication 54 says that extra time is not an extension to pay either, so estimate and pay what you expect to owe early."
+    },
+    {
+      "q": "Do I report a foreign account that earns no interest?",
+      "a": "The FBAR is about account values, not income. FinCEN requires a report when the combined value of your foreign financial accounts exceeded $10,000 at any point in the calendar year, even if they produced no taxable income. The IRS page for citizens abroad makes the same point. Form 8938 is separate and has much higher thresholds for people living outside the United States."
+    },
+    {
+      "q": "Can I use both the foreign earned income exclusion and the foreign tax credit?",
+      "a": "Not on the same income. The IRS says you cannot claim a foreign tax credit for taxes on income you excluded, and claiming one may be treated as revoking the exclusion. The credit can still apply to foreign tax on income you did not exclude. Which approach suits you depends on your income, the foreign tax rate and your plans, so it is worth checking with a tax professional."
+    },
+    {
+      "q": "Will my old state still tax me after I move overseas?",
+      "a": "It depends on the state and your ties to it. California, for instance, can still treat you as a resident if you are domiciled there and away only for a temporary or transitory purpose. Its Publication 1031 offers a safe harbor for people working abroad under an employment contract for at least 546 consecutive days, with conditions. Check your own state's residency rules before you leave."
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. citizens and resident aliens abroad",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "U.S. citizens and resident aliens abroad: filing requirements",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-filing-requirements",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "1040 (2025) instructions: Chart A, filing requirements",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/instructions/i1040gi",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Publication 54 (12/2025), Tax Guide for U.S. Citizens and Resident Aliens Abroad",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/publications/p54",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "IRS releases tax inflation adjustments for tax year 2026 (IR-2025-103)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "U.S. citizens and resident aliens abroad: automatic 2-month extension of time to file",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-automatic-2-month-extension-of-time-to-file",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Foreign earned income exclusion",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Figuring the foreign earned income exclusion",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Foreign tax credit",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-tax-credit",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Report Foreign Bank and Financial Accounts",
+      "publisher": "Financial Crimes Enforcement Network (FinCEN)",
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Report of Foreign Bank and Financial Accounts (FBAR)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Comparison of Form 8938 and FBAR requirements",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Residents (residency status)",
+      "publisher": "California Franchise Tax Board",
+      "url": "https://www.ftb.ca.gov/file/personal/residency-status/index.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "FTB Publication 1031 (2025): Guidelines for Determining Resident Status",
+      "publisher": "California Franchise Tax Board",
+      "url": "https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Independent fact-check December 21, 2026: all listed pages re-opened. General information, not tax advice.",
+    "FEIE $130,000 (2025) / $132,900 (2026) and housing limitation $39,000 (2025) / $39,870 (2026, = 30% of $132,900): IRS 'Figuring the FEIE' page (reviewed 14-Mar-2026); $132,900 also in IR-2025-103 (Oct 9, 2025). The general FEIE page still lists only 2020-2023 amounts; used for eligibility tests and what isn't foreign earned income. Update when IRS publishes the 2027 amount.",
+    "Filing thresholds labelled 2025 (Form 1040 instructions 2025, Chart A): single under 65 $15,750; MFJ both under 65 $31,500; HoH under 65 $23,625; MFS any age $5. 2026 standard deductions ($16,100 / $32,200 / $24,150) from IR-2025-103 given only as reference. Replace with the 2026 Chart A once the 2026 instructions are final.",
+    "Extensions: IRS 2-month extension page (reviewed 15-Dec-2026) says the automatic extension is to file and pay, with interest from April 15; Pub 54 (12/2025): extra 4 months via Form 4868 by June 15 is not an extension to pay; discretionary 2 months to Dec 15 by letter sent by Oct 15. Weekdays checked: Apr 15, 2027 Thu; Jun 15 Tue; Oct 15 Fri; Dec 15 Wed.",
+    "Pro-rating: IRS example 140/365 x $130,000 = $49,863 (Aug 14-Dec 31, 2025); our arithmetic 140/365 x $132,900 = $50,975.34 (Aug 14-Dec 31, 2026 is also 140 days).",
+    "FBAR >$10,000 aggregate (FinCEN, IRS FBAR page reviewed 30-Jul-2026; due April 15, automatic extension to Oct 15). Form 8938 abroad: $200,000/$300,000 single or MFS, $400,000/$600,000 MFJ; penalty up to $10,000 plus $10,000 per 30 days to $60,000 (IRS comparison page reviewed 19-Sep-2026). No FBAR penalty amounts given (inflation-adjusted annually).",
+    "Form 3520: >$100,000 gifts/bequests; foreign pension may be a foreign trust; Canadian RRSP/RRIF under Rev. Proc. 2014-55; initial penalty greater of $10,000 or a percentage (IRS filing requirements page).",
+    "California: FTB residency page (resident tests, taxed on all income); FTB Pub 1031 (2025): 546-day safe harbor, $200,000 intangible income and tax-avoidance exceptions, 45-day return visits. Check for the 2026 edition of Pub 1031 when updating.",
+    "Totalization and certificate of coverage: Publication 54; ssa.gov returned 403 so no country list is given."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-21",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

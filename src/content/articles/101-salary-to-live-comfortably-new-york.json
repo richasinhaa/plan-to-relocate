@@ -1,0 +1,143 @@
+{
+  "n": 101,
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-new-york",
+  "title": "Signing your first NYC lease: the salary to live comfortably in New York City on a $2,538 rent",
+  "primaryKeyword": "salary to live comfortably in new york",
+  "secondaryKeywords": [
+    "how much do you need to make to live in NYC",
+    "NYC take-home pay 2027",
+    "40 times rent rule New York",
+    "salary to live alone in New York City",
+    "New York City rent to income ratio",
+    "NYC salary after tax"
+  ],
+  "metaTitle": "NYC comfortable salary: $101,520 alone, $50,760 sharing",
+  "metaDescription": "Recent NYC movers paid a median $2,538 rent (ACS 2024). Keep it to 30% of pay and you need $101,520 alone. Full 2027 tax and budget math inside.",
+  "summary": "- Tenants who moved in from 2023 paid a median gross rent of $2,538 a month in 2024 (ACS, via the NYC Rent Guidelines Board), well above the $1,811 citywide median.\n- Keeping rent to 30% of gross pay means a salary of about $101,520 to rent alone, or about $50,760 each when two people share.\n- At $101,520, federal, state, city and payroll taxes take about 29%, leaving roughly $5,969 a month on our estimate (2027 federal rates, 2026 New York rates).\n- Borough medians run from $1,456 in the Bronx to $2,212 in Manhattan, but newcomers usually pay more than these all-tenant figures.",
+  "body": "New Yorkers who moved into their apartment in 2023 or later paid a median gross rent of $2,538 a month in 2024, according to Census Bureau survey data analyzed by the city's Rent Guidelines Board. Hold that rent to 30% of gross pay, the usual affordability line, and the salary to live comfortably in New York City alone comes to about **$101,520 a year**. Share the apartment with one other person and it drops to about $50,760 each.\n\nThose two numbers rest on public data you can check: the American Community Survey (ACS) rent figures, the IRS tax brackets for 2027, New York State and New York City income tax schedules, and MTA fares. Every step is below, so you can swap in the rent on the listing you are actually looking at, or run it through our [salary and living expense calculator](/tools/salary-living-expense-calculator/).\n\n## Why a newcomer's rent is $2,538, not $1,811\n\nThe headline figure most people quote is the citywide median. The Rent Guidelines Board's [2026 Income and Affordability Study](https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf), released on April 16, 2026, reports that the median gross rent in New York City was **$1,811** a month in 2024 (ACS). Gross rent, as the study uses it, is contract rent plus the cost of utilities, so it already includes the utility bills a tenant pays.\n\nThat median is dragged down by people who have stayed put for decades. The same report breaks rents down by when the tenant moved in: $1,158 for those who arrived before 1990, $2,233 for 2020 to 2022, and **$2,538 for 2023 or later**. Citywide, recent movers paid 119% more than the longest-standing tenants. Someone arriving in 2027 signs at today's market rent, so the recent-mover figure is the fairer starting point.\n\nRents have kept climbing since. The board notes that the Consumer Price Index for rent in the New York metro area rose 4.7% in 2025, against 3.4% for all items. The ACS data stop at 2024, so treat $2,538 as a floor for a new lease rather than a ceiling.\n\n## The 30% line, and how many New Yorkers already cross it\n\nThere is no official definition of \"comfortable.\" The Rent Guidelines Board study describes housing as generally affordable when a household pays no more than 30% of its income in gross rent, and we use that line: **gross rent at or below 30% of gross salary**. Put another way, your annual pay should be at least 40 times the monthly rent. It is our assumption, explained on our [methodology page](/methodology/), and it leaves room for saving once rent is paid.\n\nPlenty of the city lives above that line. According to the 2024 ACS figures in the same study, 51.6% of renter households paid 30% or more of their income in rent, and 28.8% paid half or more. The median household income across New York City was $81,228 in 2024, and $64,866 for renter households. A newcomer earning the renter median and paying a recent mover's rent alone would put close to half of gross income into housing.\n\n## Five deductions on a New York City paycheck\n\nNew York City residents pay income tax at three levels plus payroll taxes. This is general information, not tax advice; the IRS and the New York State Department of Taxation and Finance publish the official rules.\n\n- **Federal income tax.** For tax year 2027, the [IRS](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts) set the standard deduction at $16,600 for single filers and $33,200 for married couples filing jointly. For a single filer, the 10% rate applies up to $12,800 of taxable income, 12% above that, 22% above $52,025 and 24% above $109,125 (IR-2026-133, November 5, 2026).\n- **Social Security and Medicare.** Employees pay 6.2% Social Security tax and 1.45% Medicare tax. [IRS Topic 751](https://www.irs.gov/taxtopics/tc751) puts the 2027 Social Security wage base at $192,300, and an extra 0.9% Medicare tax is withheld on wages over $200,000.\n- **New York State income tax.** The [2026 Form IT-201 instructions](https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm) give a single filer's standard deduction of $8,000 and rates from 3.9% to 5.4% on taxable income up to $80,650, then 5.9% up to $215,400. Above $107,650 of income, the benefit of the lower brackets is gradually taken back.\n- **New York City resident income tax.** The same instructions set city rates from 3.078% to 3.876%; for a single filer, everything above $50,000 of taxable income is taxed at 3.876%.\n- **Paid Family Leave.** New York's [Paid Family Leave program](https://paidfamilyleave.ny.gov/2027) sets the 2027 employee contribution at 0.452% of gross wages, capped at $451.81 a year.\n\nOne mismatch to be clear about: the table below combines **2027 federal rates with 2026 New York State and City rates**. When we checked on December 21, 2026, the state's [tax rates and tables page](https://www.tax.ny.gov/pit/file/tax-tables/) listed schedules up to 2026 only. Here is what that combination leaves a single NYC resident with no pre-tax deductions (no 401(k) and no pre-tax health premium):\n\n| Gross salary | Federal tax | NY State | NYC | Social Security + Medicare | Paid Family Leave | Take-home a month |\n|---|---|---|---|---|---|---|\n| $50,760 | $3,843 | $2,144 | $1,537 | $3,883 | $229 | $3,260 |\n| $72,440 | $6,826 | $3,315 | $2,373 | $5,542 | $327 | $4,505 |\n| $88,480 | $10,355 | $4,181 | $2,995 | $6,769 | $400 | $5,315 |\n| $101,520 | $13,224 | $4,949 | $3,500 | $7,766 | $452 | $5,969 |\n\nRoughly 29 cents of every dollar at $101,520 goes before payday. Treat these as estimates, not exact paycheck figures: they are our own arithmetic, rounded, using the published rate schedules. They leave out any other payroll deductions your employer takes and any New York State or City tax credits, and your real pay will also differ with retirement contributions and pre-tax benefits.\n\n## Salary to live comfortably in New York, by household\n\nApplying the 30% line to the recent-mover rent of $2,538 a month gives three answers.\n\n**Renting alone.** $2,538 × 40 = **$101,520** a year. Take-home is about $5,969 a month, so rent eats 43% of what reaches your bank account. That sounds high, but it is what the gross-income convention implies in a city with three layers of income tax.\n\n**Sharing with one other person.** Your half is $1,269, so the line is **$50,760** each. That is below the renter median of $64,866, so sharing brings the 30% line within reach of a typical renter's income.\n\n**A couple renting together.** The household needs $101,520 between you. Filing jointly with two equal salaries, and on the same assumptions as the table, we estimate combined take-home of about $78,235 a year, or $6,520 a month, because the joint brackets and deductions are wider. A single earner supporting a partner on $101,520 would pay similar income tax under joint filing, though dependents, childcare and health premiums for a family change the picture.\n\nAt the bottom of the pay scale, the New York City minimum wage stays at **$17.00 an hour from January 1, 2027**, the [New York State Department of Labor](https://dol.ny.gov/minimum-wage-0) says, because an inflation off-ramp was triggered. Full time (2,080 hours) that is $35,360 a year, which on the 30% line supports rent of about $884 a month: a room, not an apartment.\n\n## The Bronx versus Manhattan: what borough medians imply\n\nThe ACS publishes medians for all tenants by borough, not recent movers, so these figures understate what a new lease costs. They still show the spread. Rents are median gross rents for 2024 from the Rent Guidelines Board study; salaries use the same 40-times rule.\n\n| Borough | Median gross rent, 2024 | Salary at 30% of gross | Take-home a month (single) |\n|---|---|---|---|\n| Bronx | $1,456 | $58,240 | $3,701 |\n| Staten Island | $1,718 | $68,720 | $4,317 |\n| Brooklyn | $1,837 | $73,480 | $4,557 |\n| Queens | $1,914 | $76,560 | $4,713 |\n| Manhattan | $2,212 | $88,480 | $5,315 |\n| New York City, recent movers | $2,538 | $101,520 | $5,969 |\n\nCitywide, recent movers paid about 40% more than the all-tenant median ($2,538 against $1,811). The study finds recent movers paying more than long-standing tenants in every borough, with the widest gaps in Staten Island (283%) and Manhattan (183%). Expect your own rent to sit above the borough figure in the table.\n\n## A month on $101,520, line by line\n\n**Illustrative example.** One adult renting alone at the recent-mover median of $2,538 a month (ACS 2024, via the Rent Guidelines Board), earning $101,520 under 2027 federal and 2026 New York State and City rates, with no 401(k) and no tax credits. Transit is the MTA's [$35 weekly fare cap](https://www.mta.info/fares-tolls/2025-changes) from January 4, 2026, paid every week of the year. Food is the USDA [moderate-cost food plan](https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf) for a man aged 19 to 50 in November 2026, $400.20 a month, plus the 20% USDA suggests for a one-person household. Health insurance is the average worker contribution for single employer coverage in 2026, $1,672 a year, from the [KFF Employer Health Benefits Survey](https://www.kff.org/health-costs/2026-employer-health-benefits-survey/) (a third-party estimate).\n\n| Monthly item | Amount |\n|---|---|\n| Take-home pay | $5,969.00 |\n| Rent, including utilities (gross rent) | −$2,538.00 |\n| Subway and bus, $35 weekly cap | −$151.67 |\n| Groceries, USDA moderate-cost plan | −$480.24 |\n| Employer health plan, worker share | −$139.33 |\n| **Left for phone, eating out, clothes and saving** | **$2,659.76** |\n\nRun the same lines for a sharer on $50,760, paying $1,269 in rent, and about $1,220 a month is left. Tighter, but workable. The USDA figures are national averages for food cooked at home, so a New York grocery bill and any eating out will run higher.\n\nHealth cover deserves its own check. The worker share above is a national average, and some employers charge far more; KFF found an average deductible of $1,955 for single coverage in 2026 among workers whose plan has one. Our guide to [health insurance for new immigrants in the US](/lifestyle/us-health-insurance-newcomers/) explains employer plans, the Marketplace and the gap before cover starts.\n\n## Deposits, broker listings and first-month cash\n\nThe salary test says nothing about the money you need before the first paycheck. New York State law caps the security deposit at one month's rent, and a landlord cannot take last month's rent on top of it, according to the [Attorney General's tenants' rights guide](https://ag.ny.gov/publications/residential-tenants-rights-guide). Late fees are capped at $50 or 5% of the monthly rent, whichever is less. At $2,538, that means at least $5,076 for the first month's rent and deposit, before furniture, flights and a few weeks of living costs.\n\nLandlords may also ask about income and credit history, which a newcomer without a US credit file cannot easily show. Our guide to [renting an apartment with no credit history](/housing/renting-apartment-us-no-credit-history/) covers guarantors and other workarounds, and the [hidden costs of living abroad](/cost-of-living/hidden-costs-living-abroad/) list the other one-off costs first-year budgets miss. You will also need a [Social Security number](/relocation/social-security-number-newcomer/) for payroll.\n\n## Where this estimate could be wrong\n\nFour weak points are worth knowing. The rent data describe 2024, and New York metro rents rose 4.7% in 2025 on the CPI measure. The state and city tax figures use 2026 schedules. Pre-tax deductions such as a 401(k) or a pre-tax health premium lower your tax and your take-home together. And the 30% line is a convention: many New Yorkers pay more by choice, to live near work.\n\nComparing a New York offer with one from another country? Our guide to [comparing job offers across countries](/cost-of-living/compare-job-offers-across-countries/) and the [city comparison tool](/tools/city-comparison/) use the same approach. Indian professionals weighing a move can also read our notes on [moving from India to the USA](/relocation/moving-india-to-usa/).",
+  "faqs": [
+    {
+      "q": "Is $100,000 a good salary in New York City?",
+      "a": "It is above the city's 2024 median household income of $81,228, but on our 30% rule it supports rent of about $2,500 a month, just under the $2,538 median that recent movers paid in 2024. Borough medians for all tenants sit below that level, so it can work alone, but check real listings: newcomers often pay more than those medians, and anything above about $2,500 breaks the rule."
+    },
+    {
+      "q": "What is the 40 times rent rule in New York?",
+      "a": "The \"40 times rent\" test is the 30% affordability line written another way: 12 months of rent divided by 0.30 is 40 times the monthly rent. It is not set by law, and each landlord or building sets its own income criteria, so ask what a particular listing requires. If your income falls short, ask whether the landlord accepts a guarantor or a co-applicant whose income counts toward the application."
+    },
+    {
+      "q": "Does the $101,520 figure include utilities?",
+      "a": "Mostly, yes. The $2,538 is a median gross rent, which the Rent Guidelines Board study describes as contract rent plus the cost of utilities. Internet and phone are not part of that utility bill. If a listing quotes rent without utilities, add your expected utility costs before applying the 30% rule."
+    },
+    {
+      "q": "Why use 2026 New York tax rates for a 2027 budget?",
+      "a": "When we checked on December 21, 2026, the New York State Department of Taxation and Finance listed tax rates and tables up to 2026, with no 2027 schedules yet. The IRS had already released 2027 federal brackets, so our figures combine 2027 federal rates with 2026 state and city rates. Check tax.ny.gov for updated schedules; any change in state or city rates moves take-home pay slightly in either direction."
+    },
+    {
+      "q": "How much cash do I need to move into a New York City apartment?",
+      "a": "New York State law limits the security deposit to one month's rent, so at the $2,538 recent-mover median you would hand over about $5,076 for the first month and the deposit. Budget separately for furniture, travel, and several weeks of living costs until your first paycheck arrives; when that happens depends on your employer's pay schedule, so ask before you sign a lease."
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026 Income and Affordability Study",
+      "publisher": "New York City Rent Guidelines Board",
+      "url": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "IRS releases tax inflation adjustments for tax year 2027 (IR-2026-133)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Topic no. 751, Social Security and Medicare withholding rates",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/taxtopics/tc751",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Instructions for Form IT-201 (2026): NYS and NYC tax rate schedules",
+      "publisher": "New York State Department of Taxation and Finance",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Tax rates and tables",
+      "publisher": "New York State Department of Taxation and Finance",
+      "url": "https://www.tax.ny.gov/pit/file/tax-tables/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Paid Family Leave: 2027 updates",
+      "publisher": "New York State Paid Family Leave",
+      "url": "https://paidfamilyleave.ny.gov/2027",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Changes to MTA fares and tolls in 2025",
+      "publisher": "Metropolitan Transportation Authority",
+      "url": "https://www.mta.info/fares-tolls/2025-changes",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Minimum wage",
+      "publisher": "New York State Department of Labor",
+      "url": "https://dol.ny.gov/minimum-wage-0",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Official USDA Food Plans: Cost of Food at Home at Three Levels, November 2026",
+      "publisher": "US Department of Agriculture",
+      "url": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Residential Tenants' Rights Guide",
+      "publisher": "New York State Attorney General",
+      "url": "https://ag.ny.gov/publications/residential-tenants-rights-guide",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "2026 Employer Health Benefits Survey",
+      "publisher": "KFF",
+      "url": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Census Bureau pages (census.gov QuickFacts) returned 403 and api.census.gov requires a key, so ACS 2024 rent and income figures are taken from the NYC Rent Guidelines Board 2026 Income and Affordability Study (released April 16, 2026), which reports them from the ACS: median gross rent $1,811; recent movers (2023 or later) $2,538; pre-1990 $1,158; 2020-22 $2,233; boroughs Manhattan $2,212, Bronx $1,456, Staten Island $1,718, Brooklyn $1,837, Queens $1,914; 119% recent-mover differential; 283% Staten Island, 183% Manhattan; median household income $81,228; renter $64,866; 51.6% pay 30%+, 28.8% pay 50%+. ACS 2025 1-year data (released autumn 2026) could not be opened: update if a newer RGB report or census.gov becomes accessible.",
+    "BLS pages returned 403 (bot block). The CPI figures (NY metro rent +4.7% and all items +3.4% in 2025) are as reported in the RGB study, which cites BLS.",
+    "'About 40% more' ($2,538 vs $1,811 = 40.1%) is our arithmetic. The 30% affordability line is as described by the RGB study; applying it to gross salary (salary = 40 x monthly rent) is our stated assumption.",
+    "Federal tax year 2027 (IRS IR-2026-133, Nov 5, 2026): standard deduction $16,600 single / $33,200 MFJ; single brackets 10% to $12,800, 12%, 22% over $52,025, 24% over $109,125. FICA 6.2% / 1.45%, 2027 SS wage base $192,300, 0.9% Additional Medicare over $200,000 (IRS Topic 751).",
+    "NY State and NYC: 2026 IT-201 instructions (2027 schedules not published at time of writing). NYS single standard deduction $8,000; brackets 3.9%/4.4%/5.15%/5.4% to $80,650, 5.9% to $215,400; recapture above $107,650 NYAGI. NYC single 3.078%/3.762%/3.819%/3.876% above $50,000. MFJ NYS standard deduction $16,050. We used the rate schedule for all incomes; the official tax table (used below $65,000 taxable income) can differ by a few dollars. NYC household credit, NYC school tax credit and NYS household credit ignored (small/income-limited).",
+    "Paid Family Leave 2027: 0.452% of gross wages, max $451.81 (paidfamilyleave.ny.gov/2027). The program 'may be funded by employees'; we assume the employee pays. NY State Disability Insurance employee deduction not included (not verified).",
+    "MTA: base fare $3 and 7-day fare cap $35 effective January 4, 2026 (MTA 2025 changes page). $151.67/month = $35 x 52 / 12, our arithmetic, assuming the cap is reached every week.",
+    "USDA moderate-cost plan November 2026 (issued December 2026): male 19-50 $400.20/month; female 19-50 $338.80; +20% for one-person households per footnote = $480.24 (our arithmetic). US average, not NYC-specific.",
+    "KFF 2026 EHBS (published Oct 22, 2026), third party: average worker contribution $1,672/yr single; average single deductible $1,955. $139.33/month is our arithmetic.",
+    "NYS DOL: NYC minimum wage stays $17.00 from Jan 1, 2027 (off-ramp). $35,360 = $17 x 2,080 hours; $884 rent = 30% / 12, our arithmetic.",
+    "NY AG guide: security deposit max one month's rent, no last month's rent on top; late fee max $50 or 5%, whichever is less. The FARE Act (broker fees) page on nyc.gov returned 403, so broker fees are not covered.",
+    "Independent check Dec 21, 2026: every source reopened. All take-home figures recomputed from scratch (2027 federal brackets/standard deduction, SS 6.2% + Medicare 1.45%, 2026 NYS and NYC rate schedules with $8,000 single / $16,050 MFJ standard deduction, PFL 0.452% capped $451.81): table rows $50,760/$72,440/$88,480/$101,520 and borough rows $58,240/$68,720/$73,480/$76,560 all match to the dollar; couple MFJ $78,235 ($6,520/month, PFL $229.44 each) matches; effective rate at $101,520 = 29.4%. Rent 2,538/5,969 = 42.5%; budget leftover $2,659.76 and sharer ~$1,220 match.",
+    "Figures are estimates: no NY disability insurance deduction (rate not verified), no NYS/NYC household or school tax credits, rate schedule used even below $65,000 taxable income (official tax table can differ by a few dollars). Body says so explicitly and states that 2027 federal rates are combined with 2026 NY rates.",
+    "tax.ny.gov 'Tax rates and tables' page (updated Sept 14, 2026) lists years up to 2026 only; 2027 IT-201 instructions URL returned 404 on Dec 21, 2026. Recompute when NY publishes 2027 schedules (usually late in the tax year).",
+    "'40 times rent' is presented only as the 30% line restated (our arithmetic); no claim about how many landlords use it. Gross rent described as in the RGB study ('contract rent, plus the cost of utilities'); census.gov definition not quoted because census.gov returned 403."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-21",
+    "result": "PASS",
+    "unresolved": []
+  }
+}
