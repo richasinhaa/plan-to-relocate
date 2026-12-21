@@ -327,7 +327,7 @@ Changing a slug, or a pillar for an article, automatically creates a 301 from th
 | SEO plumbing | `sitemap.ts` (split), `robots.ts`, RSS, `llms.txt`, `ads.txt`, IndexNow, JSON-LD helpers |
 | Analytics | GA4 + Search Console (Phase 7); Consent Mode v2 with cookie banner (needed for EEA/UK visitors) |
 | Testing | Vitest (unit: calculators must have tests for every formula), Playwright (E2E: key templates) |
-| Email | Resend for transactional mail (admin invites) |
+| Email | Contact address everywhere: **myplantorelocate@gmail.com** (site setting `contactEmail`). Transactional mail (admin invites, password resets) via Resend from `no-reply@plantorelocate.com` with reply-to the Gmail address |
 
 Repo layout to follow when we build (Phase 5/6):
 ```

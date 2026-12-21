@@ -431,6 +431,13 @@ model AdSettings {
   updatedAt      DateTime @updatedAt
 }
 
+// Site-wide settings (one row).
+model SiteSettings {
+  id           String   @id @default("singleton")
+  contactEmail String   @default("myplantorelocate@gmail.com") // shown on Contact, policies, footer; reply-to for site email
+  updatedAt    DateTime @updatedAt
+}
+
 model SearchLog {
   id        String   @id @default(cuid())
   query     String

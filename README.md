@@ -21,4 +21,5 @@ A global relocation decision platform that helps people decide where to live, wo
 - Beachhead: Option 1, English-speaking movers → global hubs (about 12 cities)
 - Logo and favicon: owner-supplied (`brand/`), vector variants traced into `brand/logo/svg/`
 - Hosting: Railway, with Cloudflare in front
+- Email: myplantorelocate@gmail.com for all contact, policies and account sign-ups
 - Backend admin at `/admin`, and a modern product look like Miro Fertility. The proposed stack reuses Miro Fertility's foundation (Next.js, Tailwind, Prisma/Postgres, NextAuth).

@@ -161,9 +161,12 @@ Visitor → Cloudflare (DNS, CDN cache, WAF, SSL) → Railway service (web app) 
   | Audit log | Who changed what, when (supports fact-checking and corrections) |
 - **Environments:** `production` (main branch) and `staging` (preview) on Railway; staging is noindexed and password-protected.
 
-### 6.3 Email
-- Use a proper mailbox on the domain: `hello@`, `editorial@`, `corrections@`, `privacy@` (Google Workspace or Zoho Mail).
-- Set up **SPF, DKIM and DMARC** DNS records in Cloudflare. They're needed for deliverability, and a professional contact address helps trust and AdSense review.
+### 6.3 Email (owner decision)
+- **One address for everything: `myplantorelocate@gmail.com`.** It's used for the Contact page, corrections, privacy requests, editorial enquiries, account sign-ups (Google Search Console, GA4, AdSense, Cloudflare, Railway, social handles) and the admin's first ADMIN user.
+- Pages that show it: Contact, Corrections, Privacy Policy, Cookie Policy, Terms, Editorial Policy, Fact-Checking Policy, and the footer contact link. The admin stores it as one site setting (`contactEmail`), so a change later is one edit.
+- **Sending email from the site** (admin invites, password resets): Gmail can't be the sender address for a sending service like Resend. Those emails are sent from `no-reply@plantorelocate.com`, which only needs Resend's DNS records in Cloudflare (SPF/DKIM), with **reply-to `myplantorelocate@gmail.com`**. No domain mailbox is needed.
+- Optional later: a domain address such as `hello@plantorelocate.com` that forwards to the Gmail (Cloudflare Email Routing). It looks more established, and replies still land in the same inbox. Not required for launch.
+- Show the address on pages as plain text (or lightly obfuscated) rather than inside a form that sends from the site, so messages go straight to the inbox.
 
 ### 6.4 Social handles to secure now (even if unused)
 `plantorelocate` on: X, Instagram, LinkedIn (company page), Facebook, YouTube, Pinterest (useful for "best cities" visual content), Threads, TikTok, Reddit (account for listening only, no self-promotion).
