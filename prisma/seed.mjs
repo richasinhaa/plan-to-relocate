@@ -98,12 +98,12 @@ async function ensureAdmin() {
   const initial = clean(process.env.ADMIN_INITIAL_PASSWORD);
   const existing = await prisma.user.findUnique({ where: { email } });
   const password = reset || initial;
-  if (password && password.length < 12) {
-    console.warn("Admin password variable is shorter than 12 characters; ignored.");
+  if (password && password.length < 8) {
+    console.warn("Admin password variable is shorter than 8 characters; ignored.");
     return;
   }
   if (!existing) {
-    if (!password) return console.warn(`No admin account for ${email}. Set ADMIN_INITIAL_PASSWORD (12+ characters) and redeploy.`);
+    if (!password) return console.warn(`No admin account for ${email}. Set ADMIN_INITIAL_PASSWORD (8+ characters) and redeploy.`);
     await prisma.user.create({ data: { email, name: "Admin", role: "ADMIN", passwordHash: await bcrypt.hash(password, 12) } });
     return console.log(`Created admin account ${email}. Sign in, change the password under Account, then remove the password variable.`);
   }

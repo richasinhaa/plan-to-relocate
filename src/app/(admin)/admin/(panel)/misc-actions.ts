@@ -135,7 +135,7 @@ export async function createUser(fd: FormData) {
   const admin = await requireUser(can.manageUsers);
   const email = str(fd, "email").toLowerCase();
   const password = str(fd, "password");
-  if (!email.includes("@") || password.length < 12) redirect("/admin/users/?error=Enter an email and a temporary password of at least 12 characters");
+  if (!email.includes("@") || password.length < 8) redirect("/admin/users/?error=Enter an email and a temporary password of at least 8 characters");
   try {
     const u = await prisma.user.create({ data: { email, name: optStr(fd, "name"), role: str(fd, "role") as Role, passwordHash: await bcrypt.hash(password, 12) } });
     await audit(admin.id, "user.create", "User", u.id);
@@ -158,7 +158,7 @@ export async function changePassword(fd: FormData) {
   const next = str(fd, "next");
   const u = await prisma.user.findUnique({ where: { id: user.id } });
   if (!u?.passwordHash || !(await bcrypt.compare(current, u.passwordHash))) redirect("/admin/account/?error=Current password is incorrect");
-  if (next.length < 12) redirect("/admin/account/?error=New password must be at least 12 characters");
+  if (next.length < 8) redirect("/admin/account/?error=New password must be at least 8 characters");
   await prisma.user.update({ where: { id: user.id }, data: { passwordHash: await bcrypt.hash(next, 12) } });
   await audit(user.id, "user.password", "User", user.id);
   redirect("/admin/account/?ok=Password changed");

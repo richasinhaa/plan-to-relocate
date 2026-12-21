@@ -12,7 +12,7 @@ export default async function Account({ searchParams }: { searchParams: Promise<
       <Panel title="Change password" className="max-w-md">
         <form action={changePassword} className="space-y-4">
           <Field label="Current password" name="current" type="password" required />
-          <Field label="New password" name="next" type="password" required hint="At least 12 characters." />
+          <Field label="New password" name="next" type="password" required hint="At least 8 characters." />
           <Button>Change password</Button>
         </form>
       </Panel>

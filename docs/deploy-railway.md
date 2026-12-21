@@ -13,7 +13,7 @@ The site is a single Next.js app (public site + admin at `/admin/`) backed by Po
 | `DATABASE_URL` | `${{Postgres.DATABASE_URL}}` (Railway reference, pick it from the dropdown) |
 | `AUTH_SECRET` | a long random string: run `openssl rand -base64 32` or use Railway's "Generate" |
 | `ADMIN_EMAIL` | `myplantorelocate@gmail.com` |
-| `ADMIN_INITIAL_PASSWORD` | a temporary password, 12+ characters (used once, when no users exist) |
+| `ADMIN_INITIAL_PASSWORD` | a temporary password, 8+ characters (creates the admin account if it does not exist yet) |
 | `SITE_URL` | `https://www.plantorelocate.com` (or the `*.up.railway.app` URL until the domain is connected) |
 | `SITE_INDEXABLE` | `false` (keep it this way until the AdSense checklist passes) |
 | `GA_MEASUREMENT_ID` | optional, `G-…` |
@@ -31,7 +31,7 @@ Open `/api/health/` on your site. It shows yes/no checks only, never values:
 - **`authSecret: false`**: add `AUTH_SECRET`.
 - **`adminAccount: false`**: no admin account exists yet.
 
-To set a new password without a shell, add `ADMIN_RESET_PASSWORD` with a new 12+ character password. Railway redeploys, and the deploy log shows "Reset the password for …". Sign in, then delete that variable.
+To set a new password without a shell, add `ADMIN_RESET_PASSWORD` with a new 8+ character password. Railway redeploys, and the deploy log shows "Reset the password for …". Sign in, then delete that variable.
 
 ## 4. Connect the domain (Cloudflare DNS)
 1. Railway → web service → **Settings → Networking → Custom Domain**: add `www.plantorelocate.com` and `plantorelocate.com`.

@@ -45,7 +45,7 @@ export default async function Users({ searchParams }: { searchParams: Promise<{ 
           <Field label="Email" name="email" type="email" required />
           <Field label="Name" name="name" />
           <Select label="Role" name="role" defaultValue="WRITER" options={ROLES} />
-          <Field label="Temporary password" name="password" type="password" required hint="At least 12 characters. They can change it under Account." />
+          <Field label="Temporary password" name="password" type="password" required hint="At least 8 characters. They can change it under Account." />
           <div><Button>Create user</Button></div>
         </form>
       </Panel>
