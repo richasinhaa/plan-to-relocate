@@ -1,0 +1,22 @@
+{
+  "cities/abu-dhabi": "69d13213dc0835016663edc318356085dfe7a3d1c4cb573e08dbb2652ae37bd1",
+  "cities/amsterdam": "1db6bae794a26c6d55aea43b03dcd483c3b7848036907fbf00ab964125e4f6d7",
+  "cities/dubai": "858cdbc641d14509abda099bc76ed1e2b276cb9cf8b81485a7d255ab32c8cb92",
+  "cities/dublin": "a8d256e77af230824b4f7ebd33bdcc2487bc05d04ccb359a40b4948b3ef465fc",
+  "cities/lisbon": "bd21eebb3c1e72356265ca5b6fec326acf8d8c8f4db73d73e9bee7f18105dae4",
+  "cities/london": "ec17f947249f692f6feec42a08162a653b80b1cadb751ab43f525a66a33d93e3",
+  "cities/manchester": "a743005ad53095acfa6e7e0720597bd293ffee23e4d99a463fe91bd2c478a7c6",
+  "cities/melbourne": "7b7537988cd5d2372b9d4973a38932ade98ec6a93b51d10ad7a161a5e5132f7a",
+  "cities/singapore": "0807a981a77fa512843027725cdbce2c69b3bc65afef6a674ad9ebb46701816d",
+  "cities/sydney": "c12bd0855bead2dea00e8861c5b66c132583c53ee0af70a5ab263e18ca119bad",
+  "cities/toronto": "0493cf8aa6035efd3398484f293097b2b1bdd9e111cf08465fc9c79e08a71cf6",
+  "cities/vancouver": "d9e22e2ab85f9d0286c739ad3521306759090ed414549f9588b9f262e7f2a102",
+  "countries/australia": "f2a343a8250acd919f3a43bb08c2f01f8f551e490b095531bf9c20e20da6f4d5",
+  "countries/canada": "c629d7af0ac6d7c8d44b9fa4aed30b0dd131aba1e34e327303ab9fc7d25c66cc",
+  "countries/ireland": "537e1c24086df05bc43759ffc5b58cd03c90b56584169d1d3ad3348bddfe38cb",
+  "countries/netherlands": "4a302dc6192906061b1dc4cdd3a7e4eae677c9556e6a545c31505aedd4f37bdd",
+  "countries/portugal": "af04ee577a8e4c4081155108b472ff79ebce44f13724bd230244e0f1d9ac9439",
+  "countries/singapore": "3958c07c8b7c6fbd02a46d978728e43c13dc2ec2fd626639aa0b3f9564f0cc1b",
+  "countries/united-arab-emirates": "83f42eef40e47d7526f3692028725837404f98c56b3a4db8273657cf9c5416e7",
+  "countries/united-kingdom": "9523f153bee5ddf86f2025065c051d45192b19d5dc370b3128fe503b2ed84339"
+}

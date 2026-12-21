@@ -1,13 +1,53 @@
 // Loads written drafts from src/content into the database on each start.
-// Never overwrites anything edited in the admin and never publishes. A draft that was
+// Never overwrites anything edited in the admin and never publishes (cities/countries keep their status). A draft that was
 // never saved in the admin is refreshed whenever its JSON changes.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 
 const root = new URL("../src/content/", import.meta.url);
 const readJson = (rel) => JSON.parse(readFileSync(new URL(rel, root)));
 const listJson = (dir) => (existsSync(new URL(dir, root)) ? readdirSync(new URL(dir, root)).filter((f) => f.endsWith(".json")) : []);
 const sourceRows = (sources, link) =>
   (sources ?? []).map((s) => ({ ...link, title: s.title, publisher: s.publisher || new URL(s.url).hostname, url: s.url, sourceType: s.sourceType, accessedOn: new Date(s.accessedOn) }));
+
+// Fingerprint of a city/country page's text. Keys are sorted because Postgres JSONB reorders them.
+// Browsers send textarea line breaks as CRLF, so saving in the admin without editing must not count as an edit.
+const stable = (v) =>
+  typeof v === "string"
+    ? v.replace(/\r\n?/g, "\n").trim()
+    : v && typeof v === "object" && !Array.isArray(v)
+      ? Object.fromEntries(Object.keys(v).sort().map((k) => [k, stable(v[k])]))
+      : v;
+const destSig = (body, metaTitle, metaDescription) =>
+  createHash("sha256").update(JSON.stringify([stable(body ?? null), stable(metaTitle ?? ""), stable(metaDescription ?? "")])).digest("hex");
+// Fingerprints of the texts first imported (before the fact-check pass), to tell untouched pages from ones edited in the admin.
+const baseline = existsSync(new URL("destinations-baseline.json", root)) ? readJson("destinations-baseline.json") : {};
+
+/**
+ * Load or refresh one city/country. A page whose text is still exactly what was last imported takes the new JSON
+ * (whether draft or published); a page edited in the admin is never touched.
+ */
+async function importDestination(prisma, model, kind, c, bodyKey, isEmpty, extraLink) {
+  const row = await prisma[model].findUnique({ where: { slug: c.slug }, include: { sources: true } });
+  if (!row) return false;
+  const next = destSig(c[bodyKey], c.metaTitle, c.metaDescription);
+  const current = destSig(row[bodyKey], row.metaTitle, row.metaDescription);
+  if (row.importedSig === next) return false; // already current
+  const empty = isEmpty(row);
+  const lastImported = row.importedSig ?? baseline[`${kind}/${c.slug}`];
+  const untouched = empty || (lastImported && current === lastImported);
+  if (!untouched) {
+    if (row.importedSig === null && lastImported) console.log(`Kept admin edits on ${kind}/${c.slug}; the corrected file was not applied.`);
+    return false;
+  }
+  await prisma[model].update({
+    where: { id: row.id },
+    data: { [bodyKey]: c[bodyKey], metaTitle: c.metaTitle, metaDescription: c.metaDescription, snapshot: { ...(row.snapshot ?? {}), ...(c.snapshot ?? {}) }, importedSig: next },
+  });
+  await prisma.source.deleteMany({ where: { [extraLink]: row.id } });
+  await prisma.source.createMany({ data: sourceRows(c.sources, { [extraLink]: row.id }) });
+  return true;
+}
 
 const isVerified = (a) => a.factCheck?.result === "PASS" && !(a.factCheck.unresolved ?? []).length;
 
@@ -65,27 +105,13 @@ export async function importContent(prisma) {
 
   for (const f of listJson("countries/")) {
     const c = readJson(`countries/${f}`);
-    const row = await prisma.country.findUnique({ where: { slug: c.slug }, include: { sources: true } });
-    if (!row || row.status !== "DRAFT" || row.overview?.trim()) continue;
-    await prisma.country.update({
-      where: { id: row.id },
-      data: { overview: c.overview, metaTitle: c.metaTitle, metaDescription: c.metaDescription, snapshot: { ...(row.snapshot ?? {}), ...(c.snapshot ?? {}) } },
-    });
-    if (!row.sources.length) await prisma.source.createMany({ data: sourceRows(c.sources, { countryId: row.id }) });
-    counts.countries++;
+    if (await importDestination(prisma, "country", "countries", c, "overview", (r) => !r.overview?.trim(), "countryId")) counts.countries++;
   }
 
   for (const f of listJson("cities/")) {
     const c = readJson(`cities/${f}`);
-    const row = await prisma.city.findUnique({ where: { slug: c.slug }, include: { sources: true } });
-    const hasGuide = row?.guide && Object.values(row.guide).some((v) => typeof v === "string" && v.trim());
-    if (!row || row.status !== "DRAFT" || hasGuide) continue;
-    await prisma.city.update({
-      where: { id: row.id },
-      data: { guide: c.guide, metaTitle: c.metaTitle, metaDescription: c.metaDescription, snapshot: { ...(row.snapshot ?? {}), ...(c.snapshot ?? {}) } },
-    });
-    if (!row.sources.length) await prisma.source.createMany({ data: sourceRows(c.sources, { cityId: row.id }) });
-    counts.cities++;
+    const empty = (r) => !(r.guide && Object.values(r.guide).some((v) => typeof v === "string" && v.trim()));
+    if (await importDestination(prisma, "city", "cities", c, "guide", empty, "cityId")) counts.cities++;
   }
   return counts;
 }

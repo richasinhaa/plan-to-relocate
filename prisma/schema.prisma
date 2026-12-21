@@ -204,6 +204,8 @@ model Country {
   costItems       CostItem[]
   createdAt       DateTime      @default(now())
   updatedAt       DateTime      @updatedAt
+  /// Fingerprint of the guide text last loaded from src/content, so corrected versions replace untouched pages on deploy.
+  importedSig String?
 }
 
 enum UnitSystem {
@@ -234,6 +236,8 @@ model City {
   comparisonsB      Comparison[]  @relation("CompareB")
   createdAt         DateTime      @default(now())
   updatedAt         DateTime      @updatedAt
+  /// Fingerprint of the guide text last loaded from src/content, so corrected versions replace untouched pages on deploy.
+  importedSig String?
 }
 
 // Editorial comparison pages (approved pairs only; everything else is the noindex tool).
