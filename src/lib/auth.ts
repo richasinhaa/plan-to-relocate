@@ -16,7 +16,8 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         if (!email || !password) return null;
         const user = await prisma.user.findUnique({ where: { email } });
         if (!user || !user.active || !user.passwordHash) return null;
-        const ok = await bcrypt.compare(password, user.passwordHash);
+        // Phones and password managers sometimes add a space at the end; accept the trimmed password too.
+        const ok = (await bcrypt.compare(password, user.passwordHash)) || (password.trim() !== password && (await bcrypt.compare(password.trim(), user.passwordHash)));
         if (!ok) return null;
         return { id: user.id, email: user.email, name: user.name, role: user.role };
       },

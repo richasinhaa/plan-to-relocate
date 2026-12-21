@@ -24,6 +24,8 @@ model User {
   name         String?
   image        String?
   passwordHash String?
+  /// Fingerprint of the Railway password variable last applied to this account, so a changed variable is applied once on the next deploy.
+  envPasswordSig String?
   role         Role      @default(WRITER)
   active       Boolean   @default(true)
   createdAt    DateTime  @default(now())

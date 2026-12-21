@@ -30,7 +30,7 @@ export default async function Settings({ searchParams }: { searchParams: Promise
             <Field label="Contact email" name="contactEmail" type="email" defaultValue={s?.contactEmail ?? "myplantorelocate@gmail.com"} hint="Internal only: not shown on the site. Visitors use the contact form." />
             <Field label="Tagline" name="siteTagline" defaultValue={s?.siteTagline} />
             <p className="text-sm text-slate-600">
-              Search engines: <strong>{isIndexable() ? "open (SITE_INDEXABLE=true)" : "blocked (noindex)"}</strong>. Change SITE_INDEXABLE in Railway Variables.
+              Search engines: <strong>{isIndexable() ? "open" : "blocked (noindex)"}</strong>. Open by default in production; set SITE_INDEXABLE=false in Railway to hide the site.
             </p>
           </div>
         </Panel>

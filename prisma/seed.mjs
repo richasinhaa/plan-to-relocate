@@ -2,6 +2,7 @@
 // (existing rows are left alone) and never publishes anything.
 import "dotenv/config";
 import bcrypt from "bcryptjs";
+import { createHash } from "node:crypto";
 import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { importContent } from "./content-import.mjs";
@@ -103,16 +104,23 @@ async function ensureAdmin() {
     console.warn("Admin password variable is shorter than 8 characters; ignored.");
     return;
   }
+  // The variable is applied whenever its value differs from the one applied last time, so editing it in Railway
+  // always takes effect on the next deploy. A password changed under Account is kept until the variable changes again.
+  const sig = password ? createHash("sha256").update(`${email}\n${password}`).digest("hex") : null;
   if (!existing) {
     if (!password) return console.warn(`No admin account for ${email}. Set ADMIN_INITIAL_PASSWORD (8+ characters) and redeploy.`);
-    await prisma.user.create({ data: { email, name: "Admin", role: "ADMIN", passwordHash: await bcrypt.hash(password, 12) } });
-    return console.log(`Created admin account ${email}. Sign in, change the password under Account, then remove the password variable.`);
+    await prisma.user.create({ data: { email, name: "Admin", role: "ADMIN", passwordHash: await bcrypt.hash(password, 12), envPasswordSig: sig } });
+    return console.log(`Created admin account ${email} with the password from the Railway variable (${password.length} characters).`);
   }
-  if (reset) {
-    await prisma.user.update({ where: { email }, data: { passwordHash: await bcrypt.hash(reset, 12), active: true, role: "ADMIN" } });
-    return console.log(`Reset the password for ${email} from ADMIN_RESET_PASSWORD. Remove that variable once you can sign in.`);
+  if (password && (reset || existing.envPasswordSig !== sig || !existing.passwordHash)) {
+    await prisma.user.update({ where: { email }, data: { passwordHash: await bcrypt.hash(password, 12), envPasswordSig: sig, active: true, role: "ADMIN" } });
+    return console.log(`Set the password for ${email} from the Railway variable (${password.length} characters). You can sign in with it now.`);
   }
-  console.log(`Admin account ${email} exists.`);
+  if (!existing.active || existing.role !== "ADMIN") {
+    await prisma.user.update({ where: { email }, data: { active: true, role: "ADMIN" } });
+    console.log(`Re-activated ${email} as admin.`);
+  }
+  console.log(`Admin account ${email} exists; password unchanged (the Railway variable has not changed since it was last applied).`);
 }
 
 async function main() {

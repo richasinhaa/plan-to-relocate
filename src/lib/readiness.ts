@@ -116,7 +116,7 @@ export async function adsenseReadiness(): Promise<Check[]> {
     {
       label: "Site open to search engines",
       status: isIndexable() ? "pass" : "fail",
-      detail: isIndexable() ? "SITE_INDEXABLE=true." : "SITE_INDEXABLE is off, so the site is noindex. Switch it on in Railway only when the checks above pass.",
+      detail: isIndexable() ? "Search engines can index the site." : "SITE_INDEXABLE=false, so the site is noindex. Remove that variable in Railway to open it.",
     },
     {
       label: "ads.txt",

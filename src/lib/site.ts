@@ -9,9 +9,14 @@ export function siteUrl(): string {
   return (process.env.SITE_URL ?? "http://localhost:3000").replace(/\/+$/, "");
 }
 
-/** The whole site stays out of search engines until SITE_INDEXABLE=true. */
+/**
+ * Production is open to search engines by default. Set SITE_INDEXABLE=false to hide a site (e.g. a staging copy);
+ * local development is never indexable unless SITE_INDEXABLE=true.
+ */
 export function isIndexable(): boolean {
-  return process.env.SITE_INDEXABLE === "true";
+  const v = process.env.SITE_INDEXABLE?.trim().toLowerCase();
+  if (v) return v === "true";
+  return process.env.NODE_ENV === "production";
 }
 
 export function absoluteUrl(path: string): string {

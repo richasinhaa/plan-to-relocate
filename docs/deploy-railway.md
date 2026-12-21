@@ -13,9 +13,9 @@ The site is a single Next.js app (public site + admin at `/admin/`) backed by Po
 | `DATABASE_URL` | `${{Postgres.DATABASE_URL}}` (Railway reference, pick it from the dropdown) |
 | `AUTH_SECRET` | a long random string: run `openssl rand -base64 32` or use Railway's "Generate" |
 | `ADMIN_EMAIL` | `myplantorelocate@gmail.com` |
-| `ADMIN_INITIAL_PASSWORD` | a temporary password, 8+ characters (creates the admin account if it does not exist yet) |
+| `ADMIN_INITIAL_PASSWORD` | the admin password, 8+ characters. Applied on the next deploy whenever you change it |
 | `SITE_URL` | `https://www.plantorelocate.com` (or the `*.up.railway.app` URL until the domain is connected) |
-| `SITE_INDEXABLE` | `false` (keep it this way until the AdSense checklist passes) |
+| `SITE_INDEXABLE` | leave unset: production is indexable by default. Set `false` only to hide a staging copy. |
 | `GA_MEASUREMENT_ID` | optional, `G-…` |
 | `GOOGLE_SITE_VERIFICATION` | optional: the `content` value from Search Console's HTML-tag method |
 
@@ -54,7 +54,7 @@ The admin dashboard shows a live **AdSense readiness** checklist. In short:
 - Have the Privacy Policy and Terms reviewed by a qualified professional.
 
 Then:
-1. Set `SITE_INDEXABLE=true` and redeploy (turns on indexing, robots.txt and the sitemap).
+1. Make sure `SITE_INDEXABLE` is not set to `false` (production is indexable by default: robots.txt and the sitemap open up).
 2. Add the site in Google Search Console and submit `/sitemap.xml`.
 3. Apply for AdSense. When approved: **Admin → Settings & ads** → enter the publisher ID (this also serves `/ads.txt`), add ad-unit slot IDs, tick **Show ads**.
 4. In AdSense → **Privacy & messaging**, publish the GDPR consent message (Google-certified CMP) for UK/EEA/Swiss visitors.
