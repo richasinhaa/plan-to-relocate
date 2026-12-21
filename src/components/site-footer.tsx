@@ -1,6 +1,6 @@
+import { LogoReversed } from "./logo";
 import { prisma } from "@/lib/db";
 import Link from "next/link";
-import Image from "next/image";
 import { getSettings } from "@/lib/data";
 import { TOOLS } from "@/lib/tools/registry";
 
@@ -39,9 +39,9 @@ export async function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div>
-            <Image src="/brand/plantorelocate-wordmark-compact-reversed.svg" alt="PlanToRelocate" width={180} height={25} className="h-6 w-auto" />
+            <LogoReversed />
             <p className="mt-3 text-sm leading-relaxed text-slate-400">
-              {settings.siteTagline} Sourced, dated information to help you decide where to live, work and build your future.
+              Sourced, dated information to help you decide where to live, work and build your future.
             </p>
             <a href={`mailto:${settings.contactEmail}`} className="mt-3 inline-block text-sm text-white underline underline-offset-4">
               {settings.contactEmail}

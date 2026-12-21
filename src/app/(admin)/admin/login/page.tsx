@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Logo } from "@/components/logo";
 import { redirect } from "next/navigation";
 import { AuthError } from "next-auth";
 import type { Metadata } from "next";
@@ -27,7 +27,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
   return (
     <div className="flex min-h-screen items-center justify-center bg-slate-50 p-4">
       <form action={login} className="w-full max-w-sm rounded-2xl border border-slate-200 bg-white p-6">
-        <Image src="/brand/plantorelocate-wordmark-compact.svg" alt="PlanToRelocate" width={180} height={25} className="h-6 w-auto" />
+        <Logo size="sm" />
         <h1 className="mt-6 text-xl font-bold">Sign in to admin</h1>
         {error === "setup" ? (
           <p className="mt-3 rounded-lg bg-red-50 p-3 text-sm text-red-800">

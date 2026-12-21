@@ -1,5 +1,5 @@
+import { Logo } from "@/components/logo";
 import Link from "next/link";
-import Image from "next/image";
 import { redirect } from "next/navigation";
 import type { Metadata } from "next";
 import { currentUser, signOut } from "@/lib/auth";
@@ -32,7 +32,7 @@ export default async function PanelLayout({ children }: { children: React.ReactN
       <aside className="border-b border-slate-200 bg-white lg:min-h-screen lg:border-b-0 lg:border-r">
         <div className="flex items-center justify-between p-4 lg:block">
           <Link href="/admin/">
-            <Image src="/brand/plantorelocate-wordmark-compact.svg" alt="PlanToRelocate" width={150} height={21} className="h-5 w-auto" />
+            <Logo size="sm" />
             <span className="mt-1 block text-xs font-semibold uppercase tracking-wider text-slate-500">Admin</span>
           </Link>
         </div>

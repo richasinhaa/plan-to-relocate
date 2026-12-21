@@ -1,7 +1,7 @@
 "use client";
 
+import { Logo } from "./logo";
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Menu, Search, X } from "lucide-react";
@@ -48,7 +48,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
       <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-4 sm:h-16 sm:px-6">
         <Link href="/" className="shrink-0" aria-label="PlanToRelocate home">
-          <Image src="/brand/plantorelocate-wordmark-compact.svg" alt="PlanToRelocate" width={172} height={24} priority className="h-6 w-auto sm:h-7" />
+          <Logo priority />
         </Link>
 
         <nav ref={navRef} aria-label="Main" className="ml-4 hidden flex-1 lg:block">
@@ -114,7 +114,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
           <div className="absolute inset-0 bg-navy-900/40" onClick={() => setDrawer(false)} />
           <div className="absolute inset-y-0 right-0 flex w-full max-w-sm flex-col bg-white">
             <div className="flex h-14 items-center justify-between border-b border-slate-200 px-4">
-              <Image src="/brand/plantorelocate-wordmark-compact.svg" alt="PlanToRelocate" width={150} height={21} className="h-5 w-auto" />
+              <Logo size="sm" />
               <button type="button" aria-label="Close menu" onClick={() => setDrawer(false)} className="rounded-lg p-2 hover:bg-slate-100">
                 <X className="h-6 w-6" />
               </button>

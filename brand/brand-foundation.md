@@ -14,7 +14,8 @@ Visual sheet: [`brand-guidelines.html`](brand-guidelines.html), a single page th
 |---|---|---|
 | Original (as supplied) | `logo/plantorelocate-logo-primary.webp` / `.png` | Archive / reference only |
 | **Horizontal logo (vector)** | `logo/svg/plantorelocate-logo-horizontal.svg` | Homepage hero, About page, social banners, press, email header |
-| **Compact wordmark** | `logo/svg/plantorelocate-wordmark-compact.svg` | **Website header (desktop and mobile)** |
+| **Emblem + compact wordmark** | `logo/svg/plantorelocate-emblem.svg` + `logo/svg/plantorelocate-wordmark-compact.svg` | **Website header (desktop and mobile), admin.** Owner asked to keep the globe-and-skyline image in the header. |
+| White logo with tagline | `logo/svg/plantorelocate-logo-mono-white.svg` | Footer (navy background) |
 | Compact wordmark, reversed | `logo/svg/plantorelocate-wordmark-compact-reversed.svg` | Header/footer on navy or photo backgrounds |
 | Wordmark + tagline | `logo/svg/plantorelocate-wordmark.svg` / `-reversed.svg` | Footer, documents |
 | Emblem (globe + skyline) | `logo/svg/plantorelocate-emblem.svg` | Social posts, loading states, decoration |
@@ -27,7 +28,7 @@ Visual sheet: [`brand-guidelines.html`](brand-guidelines.html), a single page th
 ### 1.2 Usage rules
 - **Clear space:** keep space around the logo at least the height of the capital **"P"** in PlanTo, on all sides.
 - **Minimum sizes:** horizontal logo **≥ 220 px wide** (below that the tagline can't be read); compact wordmark **≥ 120 px wide**; emblem **≥ 48 px**.
-- **Header:** use the compact wordmark at about 28–36 px tall on desktop and 24–28 px on mobile. Don't put the full horizontal logo in the sticky header; it's too tall and the tagline becomes unreadable.
+- **Header:** emblem (about 48 px tall on desktop, 40 px on mobile) beside the compact wordmark. Don't put the full horizontal logo with tagline in the sticky header; at that height the tagline is unreadable.
 - **Don't:** recolour "PlanTo"/"Relocate", stretch, add shadows or outlines, rotate, put the full-colour logo on busy photos (use mono white with a dark overlay), or rewrite the tagline in another font.
 
 ### 1.3 Favicon (your supplied badge)
