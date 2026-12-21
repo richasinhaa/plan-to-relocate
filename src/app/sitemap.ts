@@ -4,6 +4,7 @@ import { dataPageReady } from "@/lib/data";
 import { absoluteUrl, isIndexable, pillarInfo, PILLARS } from "@/lib/site";
 import { STATIC_PAGES } from "@/content/pages";
 import { TOOLS } from "@/lib/tools/registry";
+import { liveServiceCountries } from "@/lib/services";
 
 export const dynamic = "force-dynamic";
 
@@ -20,6 +21,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     prisma.comparison.findMany({ where: { status: "PUBLISHED" }, select: { slug: true, lastSubstantiveAt: true, updatedAt: true } }),
     prisma.author.findMany({ select: { slug: true } }),
   ]);
+  const services = await liveServiceCountries();
   const u = (path: string, lastModified?: Date | null) => ({ url: absoluteUrl(path), ...(lastModified ? { lastModified } : {}) });
   return [
     u("/"),
@@ -32,6 +34,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...cities.filter((c) => c.dataPagePublished && dataPageReady(c.costItems)).map((c) => u(`/cities/${c.slug}/cost-of-living/`)),
     ...(comparisons.length ? [u("/compare/")] : []),
     ...comparisons.map((c) => u(`/compare/${c.slug}/`, c.lastSubstantiveAt)),
+    ...(services.length ? [u("/services/"), ...services.map((c) => u(`/services/${c.slug}/`))] : []),
     u("/tools/"),
     ...TOOLS.map((t) => u(`/tools/${t.slug}/`)),
     ...(authors.length ? [u("/authors/")] : []),

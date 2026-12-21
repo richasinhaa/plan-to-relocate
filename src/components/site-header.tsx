@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/db";
+import { liveServiceCountries } from "@/lib/services";
 import { PILLARS, REGION_LABELS } from "@/lib/site";
 import { TOOLS } from "@/lib/tools/registry";
 import { HeaderNav } from "./header-nav";
@@ -74,6 +75,17 @@ export async function SiteHeader() {
             ...(nComparisons ? [{ label: "Comparisons", href: "/compare/" }] : []),
           ],
         },
+      ],
+    });
+  }
+
+  const services = await liveServiceCountries();
+  if (services.length) {
+    menus.push({
+      label: "Services",
+      href: "/services/",
+      columns: [
+        { heading: "Find relocation services", links: [...services.map((c) => ({ label: c.name, href: `/services/${c.slug}/` })), { label: "All countries", href: "/services/" }] },
       ],
     });
   }

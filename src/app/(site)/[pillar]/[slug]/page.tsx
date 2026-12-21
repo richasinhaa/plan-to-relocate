@@ -7,6 +7,8 @@ import { JsonLd } from "@/components/json-ld";
 import { AdSlot } from "@/components/ads";
 import { AuthorBox, Byline, Faqs, SourcesList } from "@/components/article/parts";
 import { CommentForm, LikeButton, ShareButtons } from "@/components/article/engage";
+import { CommercialDisclosure } from "@/components/services";
+import { partnerSlugs } from "@/components/prose";
 import { MessageCircle } from "lucide-react";
 import { formatDate } from "@/lib/format";
 import { prisma } from "@/lib/db";
@@ -66,9 +68,13 @@ export default async function ArticlePage({ params }: Props) {
   const faqs = (Array.isArray(a.faqs) ? a.faqs : []) as { q: string; a: string }[];
   const updated = a.lastSubstantiveAt ?? a.publishedAt;
 
-  const [likeCount, comments] = await Promise.all([
+  const linkedPartners = [...partnerSlugs(a.body), ...[...a.body.matchAll(/\]\(\/go\/([a-z0-9-]+)\/?\)/g)].map((m) => m[1])];
+  const [likeCount, comments, commercial] = await Promise.all([
     prisma.articleLike.count({ where: { articleId: a.id } }),
     prisma.comment.findMany({ where: { articleId: a.id, status: "APPROVED" }, orderBy: { createdAt: "asc" }, select: { id: true, name: true, body: true, createdAt: true, reply: true } }),
+    linkedPartners.length
+      ? prisma.serviceProvider.count({ where: { slug: { in: linkedPartners }, published: true, OR: [{ affiliateUrl: { not: null } }, { sponsored: true }] } })
+      : 0,
   ]);
   const url = absoluteUrl(path);
 
@@ -123,6 +129,7 @@ export default async function ArticlePage({ params }: Props) {
             </div>
           )}
 
+          {commercial > 0 && <CommercialDisclosure className="mt-6" />}
           <AdSlot position="article-top" path={path} disabled={a.adsDisabled} />
           <Prose markdown={first} className="mt-8" />
           {second && (

@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 import { headers } from "next/headers";
 import { prisma } from "@/lib/db";
 
-const TOPICS = ["General", "Correction", "Privacy request", "Editorial", "Advertising"] as const;
+const TOPICS = ["General", "Correction", "Privacy request", "Editorial", "Advertising", "Listing request"] as const;
 
 export type ContactState = { ok?: boolean; error?: string };
 

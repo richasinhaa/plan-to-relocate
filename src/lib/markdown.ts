@@ -11,6 +11,10 @@ md.renderer.rules.link_open = (tokens, idx, options, env, self) => {
   if (/^https?:\/\//i.test(href)) {
     tokens[idx].attrSet("rel", "noopener");
     tokens[idx].attrSet("target", "_blank");
+  } else if (href.startsWith("/go/")) {
+    // Outbound partner link (affiliate or listing): must be marked as sponsored for search engines.
+    tokens[idx].attrSet("rel", "sponsored nofollow noopener");
+    tokens[idx].attrSet("target", "_blank");
   }
   return defaultLinkOpen(tokens, idx, options, env, self);
 };

@@ -523,3 +523,40 @@ model ArticleLike {
   @@unique([articleId, visitorHash])
   @@index([articleId])
 }
+
+enum ServiceCategory {
+  MOVERS
+  RELOCATION_COMPANIES
+  HEALTH_INSURANCE
+  MONEY_TRANSFER
+  BANKING
+  IMMIGRATION_ADVICE
+  TAX_ADVICE
+  RENTAL_AGENTS
+  TEMPORARY_HOUSING
+  PET_RELOCATION
+  OTHER
+}
+
+/// A relocation service provider for the /services/ directory and for partner cards in articles.
+/// Added by the owner after checking it; affiliate and paid listings are always labelled on the site.
+model ServiceProvider {
+  id           String          @id @default(cuid())
+  slug         String          @unique
+  name         String
+  category     ServiceCategory
+  countries    String[] // ISO codes, or "GLOBAL"
+  summary      String
+  website      String
+  affiliateUrl String?
+  sponsored    Boolean         @default(false) // paid placement
+  verification String? // how it was checked, e.g. which official register
+  verifiedOn   DateTime?
+  published    Boolean         @default(false)
+  sortOrder    Int             @default(0)
+  clicks       Int             @default(0)
+  createdAt    DateTime        @default(now())
+  updatedAt    DateTime        @updatedAt
+
+  @@index([published, category])
+}

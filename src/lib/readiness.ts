@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/db";
+import { liveServiceCountries } from "@/lib/services";
 import { asGuide, CITY_GUIDE_SECTIONS } from "@/lib/guide";
 import { STATIC_PAGES } from "@/content/pages";
 import { TOOLS } from "@/lib/tools/registry";
@@ -41,6 +42,9 @@ export async function publicPaths(): Promise<Set<string>> {
   authors.forEach((a) => paths.add(`/authors/${a.slug}/`));
   TOOLS.forEach((t) => paths.add(`/tools/${t.slug}/`));
   STATIC_PAGES.forEach((p) => paths.add(`/${p.slug}/`));
+  const services = await liveServiceCountries();
+  if (services.length) paths.add("/services/");
+  services.forEach((c) => paths.add(`/services/${c.slug}/`));
   return paths;
 }
 

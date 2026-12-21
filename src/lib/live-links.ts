@@ -12,6 +12,6 @@ export function unlinkDead(markdown: string, live: Set<string>): string {
   return markdown.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (whole, text: string, href: string) => {
     const path = href.split(/[?#]/)[0];
     const norm = path.endsWith("/") ? path : `${path}/`;
-    return live.has(norm) || path.startsWith("/media/") ? whole : text;
+    return live.has(norm) || path.startsWith("/media/") || path.startsWith("/go/") ? whole : text;
   });
 }

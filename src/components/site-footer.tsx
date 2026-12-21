@@ -1,4 +1,5 @@
 import { LogoReversed } from "./logo";
+import { liveServiceCountries } from "@/lib/services";
 import { prisma } from "@/lib/db";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -17,9 +18,11 @@ export async function SiteFooter() {
     nCities > 0 && { label: "All cities", href: "/cities/" },
     nComparisons > 0 ? { label: "Comparisons", href: "/compare/" } : { label: "Compare two cities", href: "/tools/city-comparison/" },
   ].filter(Boolean) as { label: string; href: string }[];
+  const services = await liveServiceCountries();
+  if (services.length) destinations.push({ label: "Find relocation services", href: "/services/" });
   const year = new Date().getUTCFullYear();
   const cols: { heading: string; links: { label: string; href: string }[] }[] = [
-    ...(nCountries + nCities + nComparisons > 0 ? [{ heading: "Destinations", links: destinations }] : []),
+    ...(destinations.length > 0 ? [{ heading: "Destinations", links: destinations }] : []),
     { heading: "Tools", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/` })), { label: "Methodology", href: "/methodology/" }] },
     {
       heading: "Company",
@@ -28,6 +31,7 @@ export async function SiteFooter() {
         { label: "Editorial policy", href: "/editorial-policy/" },
         { label: "Fact-checking policy", href: "/fact-checking-policy/" },
         { label: "Corrections", href: "/corrections/" },
+        { label: "How we make money", href: "/how-we-make-money/" },
         ...(nAuthors > 0 ? [{ label: "Authors", href: "/authors/" }] : []),
         { label: "Contact", href: "/contact/" },
       ],

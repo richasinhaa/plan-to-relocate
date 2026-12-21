@@ -20,11 +20,11 @@ PlanToRelocate helps people make better-informed decisions about where to live, 
 ## What we don't do
 
 - We don't give individual financial, tax, legal or immigration advice. For decisions that depend on your circumstances, speak to a qualified professional and check official government sources.
-- We don't sell leads, take payment for rankings or publish paid content disguised as editorial.
+- We don't sell your personal data, let anyone pay to change what our guides say, or publish paid content disguised as editorial.
 
 ## How we make money
 
-PlanToRelocate is supported by advertising served by Google AdSense. Advertisers have no influence over what we write, and ads are always labelled and kept separate from editorial content. Read our [editorial policy](/editorial-policy/) for more.
+PlanToRelocate is supported by advertising (Google AdSense). We may also earn affiliate commissions and fees for labelled listings in our [relocation services directory](/services/). None of these has any say over what we write. Read [how we make money](/how-we-make-money/) and our [editorial policy](/editorial-policy/).
 
 ## Contact
 
@@ -44,6 +44,7 @@ Use the form to send us a message. Choose the topic that fits best:
 - **Privacy request:** to access or delete personal data. See our [privacy policy](/privacy-policy/).
 - **Editorial:** questions about our guides, data or methodology.
 - **Advertising:** questions about ads on the site.
+- **Listing request:** to have a licensed relocation business considered for our [services directory](/services/). Include your company name, the countries you serve and your licence or registration number.
 - **General:** anything else.
 
 We aim to reply within five working days.
@@ -119,7 +120,8 @@ We publish information to help people make decisions about where to live and how
 ## Independence
 
 - Editorial decisions are made by PlanToRelocate alone.
-- We do not accept payment for coverage, rankings or links.
+- We do not accept payment for coverage in our guides, or to change what they say.
+- Affiliate links and paid listings are always labelled, carry \`rel="sponsored"\`, and are kept out of the facts and figures we report. See [how we make money](/how-we-make-money/).
 - Advertising is served by Google AdSense. Advertisers do not see or influence our content before publication. Ads are labelled "Advertisement" and kept visually separate from editorial content.
 
 ## Accuracy and sourcing
@@ -324,6 +326,36 @@ We may update these terms. The date at the top shows the latest version.
 ## Contact
 
 Use our [contact form](/contact/).
+`,
+  },
+  {
+    slug: "how-we-make-money",
+    title: "How we make money",
+    description: "How PlanToRelocate is funded: advertising, affiliate links and labelled listings, and the rules that keep them separate from our guides.",
+    updated: "2026-12-21",
+    ads: false,
+    body: `
+PlanToRelocate is free to read. We pay for research, fact-checking and hosting in three ways, and none of them decides what our guides say.
+
+## Advertising
+
+Google AdSense shows ads on some pages. Advertisers don't see our content before it is published and can't ask us to change it. Ads are labelled and kept apart from the article text.
+
+## Affiliate links
+
+Some links to companies, such as money transfer services or insurers, are affiliate links. If you sign up or buy through one, the company may pay us a commission. It costs you nothing extra. Pages with affiliate links say so near the top, each affiliate link is labelled, and these links are marked \`rel="sponsored"\` for search engines.
+
+## Listings in our services directory
+
+Companies can ask to appear in [Find relocation services](/services/). We list only providers we have checked on the official register for their country and type of service, and we say what we checked and when. Some listings are paid; they are labelled **Sponsored**.
+
+## What stays independent
+
+- Facts, figures and advice in our guides come from official sources and our own fact-checking, never from partners.
+- No company pays to be mentioned in a guide or to change what it says. If a guide mentions a partner, it is because it is relevant, and the link is labelled.
+- We don't rank providers as "best" and we don't sell readers' personal data.
+
+Questions or a concern about a listing? Use our [contact form](/contact/).
 `,
   },
   {

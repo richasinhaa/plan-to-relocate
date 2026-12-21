@@ -5,7 +5,7 @@ import { useActionState, useState } from "react";
 import { CheckCircle2, Send } from "lucide-react";
 import { sendContactMessage, type ContactState } from "./actions";
 
-const TOPICS = ["General", "Correction", "Privacy request", "Editorial", "Advertising"];
+const TOPICS = ["General", "Correction", "Privacy request", "Editorial", "Advertising", "Listing request"];
 const input =
   "mt-1.5 block w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-slate-900 shadow-sm outline-none transition focus:border-navy-700 focus:ring-2 focus:ring-navy-700/15";
 
