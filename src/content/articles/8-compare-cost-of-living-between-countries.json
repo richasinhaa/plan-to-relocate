@@ -1,0 +1,121 @@
+{
+  "n": 8,
+  "pillar": "COST_OF_LIVING",
+  "slug": "compare-cost-of-living-between-countries",
+  "title": "How to compare the cost of living between countries",
+  "primaryKeyword": "how to compare cost of living between countries",
+  "secondaryKeywords": [
+    "cost of living comparison between countries",
+    "compare cost of living abroad",
+    "price level index by country",
+    "exchange rate vs purchasing power",
+    "is it cheaper to live abroad"
+  ],
+  "metaTitle": "How to compare cost of living between countries",
+  "metaDescription": "A five-step method using official price levels (Eurostat 2025), CPI data and take-home pay, plus the mistakes that make a country look cheaper.",
+  "summary": "- Compare the same basket of spending, not single prices converted at today's exchange rate.\n- Use price level indices for cross-country comparisons: in Eurostat's 2025 data the UK stood at 125.4 and Portugal at 85.9 (EU = 100).\n- A CPI measures how fast prices rise within one country; it cannot tell you which country is cheaper.\n- Work out rent separately and compare take-home pay, because housing and tax differ more than everyday prices.\n- Category detail matters: in 2025 groceries were slightly cheaper in the Netherlands than in Portugal, but eating out cost about 62% more.",
+  "body": "To compare the cost of living between countries properly, compare like with like: the same basket of spending, valued with price data that reflects what money buys rather than only what currency markets say, measured after tax, and with housing worked out separately. Skip any of those steps and a country can look far cheaper, or far dearer, than it will feel once you live there.\n\nThis guide sets out the five-step method we use at PlanToRelocate, the official data behind each step and the mistakes that most often distort the answer. If you want to go straight to the numbers for two cities, our [city comparison tool](/tools/city-comparison/) follows the same logic.\n\n## Why quick comparisons mislead\n\nMost quick comparisons take a price in one country, convert it at today's exchange rate and set it beside a price somewhere else. That tells you what one item costs. It does not tell you what a life costs, and three things usually go wrong.\n\nThe basket differs: a coffee, a cinema ticket and a one-bedroom flat are not a household's spending pattern. Exchange rates move for reasons that have little to do with shop prices. And people compare gross salaries, when what they actually spend is take-home pay after tax and other deductions.\n\nOfficial statisticians have dealt with each of these problems for decades, and their methods make a useful template for anyone planning a move.\n\n## Two kinds of official price data\n\n### Consumer price indices measure change over time\n\nA consumer price index (CPI) tracks how the cost of a fixed basket changes within one country from month to month. The UK's Office for National Statistics (ONS) explains in its [quality and methodology information for consumer price inflation](https://www.ons.gov.uk/economy/inflationandpriceindices/methodologies/consumerpriceinflationincludesall3indicescpihcpiandrpiqmi) (last revised 25 March 2026) that the basket contains approximately 760 representative items, and that local price collectors visit 20,000 shops in around 150 locations to collect over 100,000 prices.\n\nThat makes a CPI the right tool for the question \"how fast are prices rising here?\". For example, the ONS reported that the [CPI rose by 3.6% in the 12 months to November 2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026), in a bulletin published on 16 December 2026. What a CPI cannot tell you is whether the UK is more or less expensive than Portugal, because each country's index starts from its own base year and its own basket.\n\n### Purchasing power parities measure price levels between countries\n\nFor comparisons across borders, statisticians use purchasing power parities (PPPs). The World Bank's [International Comparison Program (ICP) FAQ](https://www.worldbank.org/en/programs/icp/faq) describes PPPs as both currency conversion factors and spatial price indexes. The FAQ draws the contrast clearly: a CPI is a temporal index that prices the same items in each period, while PPPs are spatial indexes that match each item priced in one economy with a corresponding item in another.\n\nThe latest global benchmark, the ICP 2021 cycle, covered 176 economies, and its [results were released in May 2024](https://www.worldbank.org/en/programs/icp). In Europe, Eurostat and the OECD run an annual programme. Its [2025 results](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services), with data dated 17 December 2026, are based on price surveys of more than 2,000 consumer goods and services in 41 countries, including the United Kingdom.\n\nOur plain-English guide to [purchasing power parity](/cost-of-living/purchasing-power-parity-explained/) explains how these figures are built and where they fall short.\n\n## How to compare the cost of living between countries in five steps\n\n### 1. Write down your own basket\n\nList what you actually spend in a typical month: housing, utilities, groceries, eating out, transport, phone and internet, insurance, childcare and saving. Then note roughly what share each takes.\n\nWeighting matters more than most people expect. Eurostat notes that, on average across the countries in its 2025 comparison, food and non-alcoholic beverages accounted for 18% of household spending and restaurants and hotels for 10%. Your shares may be very different. A country that is cheap for your largest categories is cheap for you, whatever the headline says.\n\n### 2. Compare price levels, not single prices\n\nWhere they exist, use price level indices (PLIs). Eurostat calculates a PLI by dividing a PPP by the nominal exchange rate and multiplying by 100. With the EU average set at 100, a figure above 100 means prices are higher than average and below 100 means lower.\n\nIn Eurostat's 2025 figures for total household consumption, the price level was 137.9 in Ireland, 125.4 in the United Kingdom, 116.2 in the Netherlands and 85.9 in Portugal. Those headline numbers are a starting point. The category detail, shown in the illustrative example below, is often more useful.\n\n### 3. Work out housing separately\n\nRent is usually the largest single cost, and it varies more within a country than national price indices suggest. The ONS reported that the [average UK private rent was £1,415 a month in November 2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026), but the average was £1,476 in England, £1,017 in Scotland and £849 in Wales. A large city can sit well above its national average.\n\nSo take the national price level as a guide to everyday spending, then add the rent for the area you would really live in. Our guides to [renting in Dubai](/housing/renting-in-dubai-guide/) and [renting in the UK as a newcomer](/housing/renting-in-the-uk-newcomers/) point to official rent data where it exists.\n\n### 4. Compare take-home pay, not gross salary\n\nTax systems differ so much that gross salaries are almost meaningless side by side. [GOV.UK lists](https://www.gov.uk/income-tax-rates) the 2026/27 Income Tax bands for England, Wales and Northern Ireland: a Personal Allowance of £12,570, 20% basic rate up to £50,270, 40% higher rate up to £125,140 and 45% above that.\n\nThe United Arab Emirates, by contrast, [does not levy income tax on individuals](https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes), according to the UAE government portal (updated 28 October 2026). It does charge [VAT at 5%](https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat) on most taxable goods and services, so some of the tax shows up in prices instead. Compare the net amount that reaches your bank account, then subtract your basket. Our [salary and living expense calculator](/tools/salary-living-expense-calculator/) handles this step.\n\n### 5. Date every figure and check it again before deciding\n\nDifferent numbers move at different speeds. CPIs are published monthly, private rents in the UK monthly, PPPs annually, and tax bands usually once a year. Eurostat's next update of its price level data is planned for June 2027.\n\nWrite down the period each figure covers, and do not mix a 2021 price level with a 2026 rent without saying so. Before you sign a contract, refresh the inputs.\n\n## Exchange rates versus purchasing power\n\nA market exchange rate tells you how much foreign currency you receive when you convert money today. A price level tells you how far that money goes once it is spent locally. The two are linked: Ireland's Central Statistics Office (CSO) [explains](https://www.cso.ie/en/releasesandpublications/ep/p-cpl/pricelevelsoffoodbeveragesandtobacco2024howirelandcompares/backgroundnotes/) that a PLI is a PPP divided by the exchange rate, so a currency's depreciation makes that country look cheaper. Its example is Türkiye, whose currency fell 38% against the euro between 2023 and 2024.\n\nFor a mover, both matter. Use price levels to judge whether a salary will support the life you want. Use market exchange rates for anything you convert: moving savings, paying a mortgage or loan at home, or sending money to family. Our guides to [currency risk for expats](/money/currency-risk-expats/) and [fees for sending money abroad](/money/sending-money-abroad-fees/) cover that side.\n\n## Illustrative example: the Netherlands and Portugal\n\nThis example uses only Eurostat's 2025 price level indices quoted above. Assumptions: both countries use the euro, so no exchange-rate conversion is needed; figures are national averages for household consumption, not city prices; rent is left out and would be added separately (step 3).\n\n| Category (2025, EU = 100) | Netherlands | Portugal | Netherlands relative to Portugal |\n|---|---|---|---|\n| All household consumption | 116.2 | 85.9 | about 35% higher |\n| Food and non-alcoholic beverages | 99.0 | 101.9 | about 3% lower |\n| Energy (electricity, gas, other fuels) | 118.9 | 96.3 | about 23% higher |\n| Transport services | 141.4 | 85.7 | about 65% higher |\n| Restaurants and hotels | 120.2 | 74.0 | about 62% higher |\n\nThe headline says the Netherlands is about 35% more expensive. But groceries were slightly cheaper there than in Portugal in 2025, while eating out and public transport cost far more. Someone who cooks at home and cycles will feel a much smaller gap than the headline suggests. Someone who eats out several times a week and commutes by train will feel a larger one.\n\nThat is why step 1, your own basket, comes first.\n\n## Common mistakes to avoid\n\n- **Using holiday prices.** Tourist areas, hotel restaurants and short stays are not what residents pay. Official surveys use national average prices.\n- **Mixing years and sources.** A crowd-sourced figure from one year and an official one from another are not comparable. If you use non-official data, label it as an estimate.\n- **Over-reading small differences.** Both Eurostat and the World Bank caution that price level indices are not meant for strict rankings. A few points' difference may not be meaningful.\n- **Forgetting one-off costs.** Deposits, agency fees, visas and shipping can outweigh months of savings. See our guides to the [cost of moving abroad](/relocation/cost-to-move-abroad/) and [hidden costs of living abroad](/cost-of-living/hidden-costs-living-abroad/).\n- **Ignoring your household.** A single person and a family of four can face opposite answers for the same two countries, because childcare, school and housing size dominate family budgets.\n- **Comparing gross pay.** Always compare what is left after tax and compulsory deductions.\n\n## Next steps\n\n1. Write down your monthly basket and the share of spending each category takes.\n2. Run your two destinations through our [city comparison tool](/tools/city-comparison/).\n3. Enter real salary offers and local rents in the [salary and living expense calculator](/tools/salary-living-expense-calculator/).\n4. Read our [methodology](/methodology/) to see which official sources sit behind our numbers.\n5. For a worked line-by-line budget, see our [monthly budget for a single person in Dubai](/cost-of-living/monthly-budget-single-person-dubai/).\n\nThis guide is general information, not financial or tax advice. For decisions involving tax in more than one country, check the tax authority's own guidance or speak to a regulated adviser.",
+  "faqs": [
+    {
+      "q": "Can I use the inflation rate to compare two countries?",
+      "a": "No. An inflation rate shows how quickly prices are changing inside one country, measured against that country's own starting point. Two countries with the same inflation rate can have very different price levels. To compare levels, use purchasing power parities or price level indices from Eurostat, the OECD or the World Bank's International Comparison Program, then add local rents and tax."
+    },
+    {
+      "q": "Why does a country look cheaper when its currency falls?",
+      "a": "Price level indices are calculated by dividing a purchasing power parity by the market exchange rate. If a currency weakens and local prices have not yet caught up, the same basket costs fewer euros, pounds or dollars, so the country appears cheaper. Ireland's statistics office gives Türkiye in 2024 as an example. Local wages may also be worth less, so check both sides."
+    },
+    {
+      "q": "Are crowd-sourced cost of living websites reliable?",
+      "a": "They can be useful for spotting local prices that official statistics do not publish, such as a specific gym or a coffee. But they rely on volunteer entries, mix dates and often reflect expatriate spending in central areas. If you use them, treat the figures as estimates, note the date, and check them against official data where it exists."
+    },
+    {
+      "q": "Should I compare cities or countries?",
+      "a": "Ideally cities, because rent and some services vary widely within a country. Official cross-country price data is mostly national, so a sensible approach is to use national price levels for everyday spending, then add rent and transport for the specific city and neighbourhood you are considering. Our city comparison tool is built around that split."
+    },
+    {
+      "q": "How often should I redo the comparison?",
+      "a": "Before every big decision, such as accepting an offer or signing a lease. Exchange rates change daily, rents and consumer prices monthly, tax bands usually each year, and Eurostat's price levels annually, with the next update planned for June 2027. A comparison more than a few months old may already be out of date."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Comparative price levels of consumer goods and services (2025 data)",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "International Comparison Program: Frequently Asked Questions",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/programs/icp/faq",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "International Comparison Program (ICP)",
+      "publisher": "World Bank",
+      "url": "https://www.worldbank.org/en/programs/icp",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Consumer price inflation (includes all 3 indices – CPIH, CPI and RPI) QMI",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/methodologies/consumerpriceinflationincludesall3indicescpihcpiandrpiqmi",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Consumer price inflation, UK: November 2026",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Private rent and house prices, UK: December 2026",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Income Tax rates and Personal Allowances",
+      "publisher": "GOV.UK (HMRC)",
+      "url": "https://www.gov.uk/income-tax-rates",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Other taxes (income tax)",
+      "publisher": "The Official Portal of the UAE Government (u.ae)",
+      "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Value added tax (VAT)",
+      "publisher": "The Official Portal of the UAE Government (u.ae)",
+      "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Price Levels of Food, Beverages, and Tobacco 2024: How Ireland Compares – Background Notes",
+      "publisher": "Central Statistics Office (Ireland)",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-cpl/pricelevelsoffoodbeveragesandtobacco2024howirelandcompares/backgroundnotes/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "All pages were opened directly on 21 Dec 2026. data.worldbank.org, oecd.org (Cloudflare check) and Statistics Canada tables (security check) refused automated requests, so World Bank figures come from worldbank.org/en/programs/icp pages and PPP levels from Eurostat instead of OECD.",
+    "Eurostat 2025 HFCE price level indices (EU=100), from the article's downloadable xlsx (data from 17 Dec 2026, next update June 2027): Ireland 137.9, UK 125.4, Netherlands 116.2, Portugal 85.9. Category PLIs NL/PT: food 99.0/101.9, energy 118.9/96.3, transport services 141.4/85.7, restaurants & hotels 120.2/74.0. Percentage gaps in the example table are our arithmetic.",
+    "Eurostat average expenditure shares 2025: food and non-alcoholic beverages 18%, restaurants and hotels 10%; >2,000 goods and services, 41 countries.",
+    "ONS QMI (last revised 25 Mar 2026): ~760 representative items, 20,000 shops, ~150 locations, >100,000 prices. ONS CPI 3.6% in 12 months to Nov 2026 (published 16 Dec 2026). ONS rents Nov 2026: UK £1,415, England £1,476, Scotland £1,017, Wales £849 (provisional).",
+    "World Bank ICP: 2021 cycle covered 176 economies; results released May 2024. CSO background notes: PLI = PPP / exchange rate; Türkiye currency depreciation 38% 2023–2024.",
+    "UK 2026/27 bands from GOV.UK (rUK, not Scotland). UAE: no income tax on individuals and VAT 5% from u.ae pages updated 28 Oct 2026."
+  ]
+}

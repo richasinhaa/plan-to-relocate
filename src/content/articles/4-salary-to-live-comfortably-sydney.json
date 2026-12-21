@@ -1,0 +1,100 @@
+{
+  "n": 4,
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-sydney",
+  "title": "What salary do you need to live comfortably in Sydney?",
+  "primaryKeyword": "salary needed to live comfortably in sydney",
+  "secondaryKeywords": [
+    "good salary in Sydney",
+    "Sydney salary after tax",
+    "how much do you need to earn to live in Sydney",
+    "Sydney median rent 2026",
+    "take-home pay Australia 2026-27"
+  ],
+  "metaTitle": "Salary needed to live comfortably in Sydney (2026–27)",
+  "metaDescription": "About AUD 76,700 to share a median AUD 790/week Sydney home (Jul–Sep 2026), or AUD 148,000 to rent alone. See tax, take-home and household budgets.",
+  "summary": "- On our rule (rent at most a third of take-home pay), one person sharing a two-bedroom home at Greater Sydney's median new-bond rent of AUD 790 a week (July–September 2026) needs a gross salary of about AUD 76,700 in 2026–27.\n- Renting a median one-bedroom flat alone, at AUD 700 a week, needs about AUD 148,000.\n- A couple in a median two-bedroom home needs about AUD 76,700 each; a family in a three-bedroom home about AUD 82,400 each, before childcare.\n- The 2026–27 resident tax rates (15%, 30%, 37%, 45%) plus the 2% Medicare levy mean each extra AUD 1,000 between AUD 45,000 and AUD 135,000 adds AUD 680 to take-home pay.",
+  "body": "On our figures, the salary needed to live comfortably in Sydney is about AUD 76,700 a year before tax for one person sharing a two-bedroom home at the typical Greater Sydney rent. A couple sharing that same home needs roughly the same amount each. Renting a one-bedroom flat on your own is a different picture: you would need around AUD 148,000.\n\nThose results rest on figures anyone can check: the NSW Government's rental bond data for July to September 2026, the 2026–27 resident income tax rates written into federal law, and the 2% Medicare levy. The last ingredient is our definition of \"comfortable\", which we spell out below. To try your own rent and pay, use our [salary and living expense calculator](/tools/salary-living-expense-calculator/), which follows the same steps.\n\n## How we define \"comfortable\"\n\nNobody publishes an official comfortable-income line for Sydney, so every answer depends on the rule behind it. Ours is deliberately plain: **rent should take no more than one-third of your take-home pay**. The remaining two-thirds pays for power, transport, food, insurance, savings and the things that make a city worth living in.\n\nThis is our working assumption, not a government benchmark. It is easy to test and easy to change: if you would rather spend 40% of your pay to live near the harbour, you can rerun the sums. Our [methodology page](/methodology/) explains how we use assumptions like this across PlanToRelocate.\n\nSydney rents are advertised and usually paid by the week, so we work in weekly amounts and convert to annual figures where that is clearer.\n\n## What new Sydney leases cost\n\nThe NSW Department of Communities and Justice publishes rents taken from bonds lodged with NSW Fair Trading, which means the figures describe leases people actually signed rather than asking prices. Its [Rent and Sales Report rent tables for the September 2026 quarter](https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html), updated on 16 December 2026, give these medians for new bonds across Greater Sydney from July to September 2026:\n\n| Home | Median weekly rent | Change on a year earlier |\n|---|---|---|\n| All dwellings | AUD 790 | +5.3% |\n| One bedroom | AUD 700 | +4.6% |\n| Two bedrooms | AUD 790 | +5.3% |\n| Three bedrooms | AUD 840 | +6.3% |\n| Four or more bedrooms | AUD 950 | +5.6% |\n\nLocation matters as much as size. The same tables put the median two-bedroom rent at AUD 1,000 a week in the inner ring, AUD 750 in the middle ring and AUD 600 in the outer ring. In the City of Sydney council area it was AUD 1,100; in Penrith, AUD 530.\n\nA median is the midpoint, so half of new leases were cheaper and half dearer. The Australian Bureau of Statistics (ABS) tracks the trend too: its [monthly Consumer Price Index](https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release), released on 25 November 2026, showed rents nationally up 3.5% in the 12 months to October 2026. For bonds, applications and leases, see our guide to [renting in Sydney](/housing/renting-in-sydney-guide/).\n\n## Income tax and the Medicare levy in 2026–27\n\nAustralia's tax year runs from 1 July to 30 June. For residents, the [Income Tax Rates Act 1986](https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html), as compiled on 1 July 2026, sets a tax-free threshold of AUD 18,200 and these rates for 2026–27:\n\n| Taxable income | Rate on that slice |\n|---|---|\n| Up to AUD 18,200 | 0% |\n| AUD 18,201 to AUD 45,000 | 15% |\n| AUD 45,001 to AUD 135,000 | 30% |\n| AUD 135,001 to AUD 190,000 | 37% |\n| Over AUD 190,000 | 45% |\n\nThe 15% rate is new this year: the Act applied 16% in 2024–25 and 2025–26, and it schedules 14% from 2027–28. On top of income tax, the [Medicare Levy Act 1986](https://www.legislation.gov.au/C2004A03351/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html) sets the levy at 2% of taxable income. Higher earners without private hospital cover can also owe the Medicare levy surcharge, which we leave out.\n\n## Take-home pay at different salaries\n\nApplying those rates gives these estimates for a resident employee in 2026–27. We treat salary as taxable income, apply the full 2% levy, and ignore tax offsets, salary packaging, HELP student-loan repayments and the surcharge. At lower salaries, offsets we have not modelled can lift take-home pay a little, so check the result with the Australian Taxation Office (ATO).\n\n| Gross salary | Income tax | Medicare levy | Take-home a year | Take-home a week |\n|---|---|---|---|---|\n| AUD 60,000 | AUD 8,520 | AUD 1,200 | AUD 50,280 | AUD 967 |\n| AUD 80,000 | AUD 14,520 | AUD 1,600 | AUD 63,880 | AUD 1,228 |\n| AUD 100,000 | AUD 20,520 | AUD 2,000 | AUD 77,480 | AUD 1,490 |\n| AUD 120,000 | AUD 26,520 | AUD 2,400 | AUD 91,080 | AUD 1,752 |\n| AUD 150,000 | AUD 36,570 | AUD 3,000 | AUD 110,430 | AUD 2,124 |\n| AUD 200,000 | AUD 55,870 | AUD 4,000 | AUD 140,130 | AUD 2,695 |\n\nBetween AUD 45,000 and AUD 135,000, every extra AUD 1,000 of salary adds AUD 680 to take-home pay (30% tax plus the 2% levy). Above AUD 135,000 it adds AUD 610.\n\n## Salary needed to live comfortably in Sydney, by household\n\nUnder our rule, yearly take-home pay should be at least three times yearly rent. In practice: weekly rent × 52 × 3 gives the after-tax target, and the tax table converts it into a salary.\n\n### Sharing a two-bedroom home\n\nAt the Greater Sydney median of AUD 790 a week, each of two sharers pays AUD 395. Three times that over a year is AUD 61,620 after tax, which needs a gross salary of about **AUD 76,700**.\n\n### Living alone in a one-bedroom flat\n\nThe median one-bedroom rent of AUD 700 a week implies take-home pay of AUD 109,200 a year. That takes a salary of roughly **AUD 148,000**, which goes a long way to explaining why so many newcomers share at first.\n\n### Couple in a two-bedroom home\n\nA couple paying AUD 790 a week needs AUD 123,240 a year after tax between them. Split evenly, that is about AUD 76,700 each before tax. A single earner would need around AUD 171,000.\n\n### Family in a three-bedroom home\n\nA three-bedroom home at the median of AUD 840 a week needs combined take-home pay of AUD 131,040: about AUD 82,400 each for two earners, or close to AUD 184,000 for one. Childcare, school costs and a bigger grocery bill come on top; our guide to [moving abroad with kids](/education/moving-abroad-with-kids/) covers those.\n\n### How the suburb changes the answer\n\n| Two-bedroom median, Jul–Sep 2026 | Weekly rent | Couple: gross salary each (approx.) |\n|---|---|---|\n| Outer ring | AUD 600 | AUD 54,900 |\n| Greater Sydney | AUD 790 | AUD 76,700 |\n| Inner ring | AUD 1,000 | AUD 100,800 |\n\n## How Sydney pay compares\n\nThe ABS [Average Weekly Earnings release for May 2026](https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/average-weekly-earnings-australia/may-2026), published on 13 August 2026, put average ordinary-time earnings for full-time adults in NSW at AUD 2,108.80 a week, or about AUD 109,700 a year. The national figure was AUD 2,083.70, up 3.7% on a year earlier.\n\nAverages are pulled up by the highest earners, so the median says more about a typical pay packet. The ABS [Employee Earnings release](https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/employee-earnings/latest-release) found median weekly earnings in the main job of AUD 1,500 for employees in Sydney in August 2025, the latest period published, and that includes part-time workers. Over a year that is AUD 78,000, almost exactly what our rule needs for a sharer at the median rent. Put simply, a typical Sydney employee can share comfortably on our definition, but a median one-bedroom flat alone is out of reach on one median income.\n\n## Illustrative example\n\nAssumptions, all drawn from figures above: one adult who is an Australian resident for tax; gross salary AUD 76,700; 2026–27 tax rates and the full 2% Medicare levy; no offsets, HELP debt or salary packaging; sharing a two-bedroom home at the Greater Sydney median of AUD 790 a week (July–September 2026); commuting enough to reach the adult Opal weekly cap of AUD 50, as listed on [Transport for NSW's adult fares page](https://transportnsw.info/tickets-fares/fares/adult-opal-fares) on 21 December 2026.\n\n| Weekly item | Amount |\n|---|---|\n| Take-home pay (AUD 61,620 ÷ 52) | AUD 1,185 |\n| Rent (half of AUD 790) | −AUD 395 |\n| Opal travel (weekly cap) | −AUD 50 |\n| **Left for power, phone, food, insurance and saving** | **AUD 740** |\n\nAbout AUD 740 a week is left. Energy is the line to watch: the ABS reported that electricity prices rose 25.2% in the 12 months to October 2026, mostly because Commonwealth electricity rebates ended. Ask to see recent bills before you commit to a property.\n\n## What pushes the number up or down\n\n- **Suburb:** a two-bedroom in the outer ring at AUD 600 a week needs about AUD 45,900 less in salary per earner than one in the inner ring, though a longer commute costs time and fares.\n- **Household:** sharing roughly halves the rent each person carries, which matters more than any pay rise.\n- **Deductions:** HELP repayments, salary packaging and the Medicare levy surcharge all change take-home pay. Check a payslip, not just the offer letter.\n- **Tax changes:** the rate on the AUD 18,201–45,000 slice is legislated to fall to 14% from 1 July 2027, nudging take-home pay up.\n- **Rent growth:** Greater Sydney's median rent for new bonds rose 5.3% in the year to the September 2026 quarter, faster than the 3.7% national rise in average earnings to May 2026.\n\nWeighing up more than one city? Our [city comparison tool](/tools/city-comparison/) and the guide to the [salary needed in Melbourne](/cost-of-living/salary-to-live-comfortably-melbourne/) use the same rule.\n\n## Next steps\n\n1. Look up the median rent for your target council area or postcode in the NSW rent tables, for the number of bedrooms you need.\n2. Put that rent and your salary into our [salary and living expense calculator](/tools/salary-living-expense-calculator/).\n3. Read our [Sydney city guide](/cities/sydney/), the [Sydney cost of living data](/cities/sydney/cost-of-living/) and our [first week in Australia checklist](/relocation/first-week-in-australia-checklist/).\n4. For tax residency, Medicare eligibility or superannuation, check the ATO and Services Australia, or speak to a registered tax agent. This guide is general information only.",
+  "faqs": [
+    {
+      "q": "Is AUD 100,000 a good salary in Sydney?",
+      "a": "On 2026–27 resident rates and the 2% Medicare levy, AUD 100,000 leaves about AUD 77,480 a year, or AUD 1,490 a week. Our one-third rule then allows rent of around AUD 497 a week. That is well below the Greater Sydney median of AUD 700 for a one-bedroom new lease in July–September 2026, but comfortably covers half of a median two-bedroom home at AUD 395."
+    },
+    {
+      "q": "Do these figures include HELP student-loan repayments?",
+      "a": "No. Our take-home estimates assume no HELP debt, no salary packaging and no tax offsets. If you have a HELP debt, repayments reduce the pay that reaches your bank account, and the amount depends on your income. Check the ATO's current repayment thresholds and rates, then enter your real net pay from a payslip into our calculator to see how the picture changes for you."
+    },
+    {
+      "q": "Why use rental bond data instead of advertised rents?",
+      "a": "Bond data records rents agreed on leases that were actually signed and lodged with NSW Fair Trading, so it reflects what tenants paid rather than what landlords hoped for. Advertised rents can run higher or lower depending on the month. The trade-off is timing: the September 2026 quarter tables were published in December 2026, so they lag the market by a few months."
+    },
+    {
+      "q": "Does the tax table apply if I am on a temporary visa?",
+      "a": "Our table assumes you are an Australian resident for tax purposes. Residency for tax purposes is not the same thing as visa status, and the Income Tax Rates Act sets a separate scale for foreign residents. Some people also have a different Medicare levy position. Check your own situation on the ATO website or with a registered tax agent before relying on these estimates."
+    },
+    {
+      "q": "How often do these numbers change?",
+      "a": "The NSW rent tables are updated each quarter, the ABS publishes the Consumer Price Index monthly, and federal tax rates usually change on 1 July. The lowest taxed slice is already legislated to drop from 15% to 14% in 2027–28. Before signing a lease or accepting an offer, check the latest rent tables, the current tax rates and your own payslip."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rent and Sales Report: rent tables, September 2026 quarter",
+      "publisher": "NSW Department of Communities and Justice",
+      "url": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Income Tax Rates Act 1986 (Compilation No. 66, 1 July 2026)",
+      "publisher": "Federal Register of Legislation (Australian Government)",
+      "url": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Medicare Levy Act 1986 (Compilation No. 53, 1 July 2026)",
+      "publisher": "Federal Register of Legislation (Australian Government)",
+      "url": "https://www.legislation.gov.au/C2004A03351/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Average Weekly Earnings, Australia, May 2026",
+      "publisher": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/average-weekly-earnings-australia/may-2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Employee Earnings, August 2025",
+      "publisher": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/employee-earnings/latest-release",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Consumer Price Index, Australia, October 2026",
+      "publisher": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Adult Opal fares",
+      "publisher": "Transport for NSW",
+      "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "All pages were opened on 21 Dec 2026 with plain requests. ato.gov.au refused automated requests (HTTP 403), so tax rates come from the Income Tax Rates Act 1986 (Compilation 66, 1 Jul 2026) and the Medicare Levy Act 1986 (Compilation 53) on legislation.gov.au instead. Confirm against the ATO's resident tax rates page before publishing.",
+    "Rents: DCJ rent tables XLSX (Sep 2026 quarter, Jul–Sep 2026 new bonds), sheet 'LGA', Greater Sydney totals: all dwellings median $790 (+5.33% annual), 1-bed $700 (+4.63%), 2-bed $790 (+5.33%), 3-bed $840 (+6.33%), 4+ bed $950 (+5.56%). Ring 2-bed medians: inner $1,000, middle $750, outer $600. LGA 2-bed: Sydney $1,100, Penrith $530. Page last updated 16 Dec 2026. The roadmap names NSW rental bond data; nsw.gov.au itself was not reachable, so the DCJ tables (built from Fair Trading bond lodgements) were used.",
+    "Tax table and salary-needed figures are our arithmetic: resident rates 0/15/30/37/45% with thresholds $18,200/$45,000/$135,000/$190,000, plus a flat 2% Medicare levy; no LITO or other offsets, no Medicare levy low-income reduction, no surcharge, no HELP. Offsets could not be verified (ATO blocked), so lower-salary results (e.g. outer-ring $54,900) may understate take-home slightly.",
+    "ABS AWE May 2026 (released 13 Aug 2026): NSW full-time adult AWOTE (original) $2,108.80; Australia $2,083.70 (+3.7%). A web-search snippet gave NSW $2,109.20; the ABS page table shows $2,108.80, which we used. ABS Employee Earnings (released 12 Dec 2025): Sydney median weekly earnings in main job $1,500, August 2025 (all employees). No newer edition was published on the ABS site at time of research.",
+    "ABS CPI Oct 2026 (released 25 Nov 2026): rents +3.5% and electricity +25.2% over 12 months; electricity rise attributed by ABS to the ending of Commonwealth electricity rebates. Opal adult weekly cap $50 as shown on transportnsw.info on 21 Dec 2026 (no effective date stated on the page).",
+    "No electricity bill amount is given because the AER Default Market Offer site was not reachable. 'Comfortable' (rent ≤ one-third of take-home) is our stated assumption, not an official standard."
+  ]
+}

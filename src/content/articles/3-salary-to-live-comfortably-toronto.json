@@ -1,0 +1,100 @@
+{
+  "n": 3,
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-toronto",
+  "title": "What salary do you need to live comfortably in Toronto?",
+  "primaryKeyword": "salary needed to live comfortably in toronto",
+  "secondaryKeywords": [
+    "good salary in Toronto",
+    "Toronto salary after tax",
+    "how much do you need to earn to live in Toronto",
+    "Toronto average rent 2026",
+    "Ontario income tax 2026"
+  ],
+  "metaTitle": "Salary needed to live comfortably in Toronto (2026)",
+  "metaDescription": "Take-home pay of about CAD 50,900 to share a GTA condo at CMHC's October 2026 average rent, or CAD 82,300 to rent alone. Budgets and Ontario tax.",
+  "summary": "- On our rule (rent at most a third of take-home pay), one person sharing a two-bedroom condo at the GTA's October 2026 average rent of CAD 2,829 needs about CAD 50,900 a year after tax.\n- Renting a one-bedroom condo alone (CAD 2,285 a month) needs about CAD 82,300 after tax; a family in a three-bedroom-plus condo (CAD 3,191) about CAD 114,900.\n- New tenants pay more than sitting tenants: CMHC put the GTA two-bedroom turnover rent at CAD 2,446, about 23% above existing tenants.\n- Ontario's 2026 income tax runs from 5.05% to 13.16% plus a surtax and a health premium of up to CAD 900; federal tax, CPP and EI come on top.",
+  "body": "On our numbers, the salary needed to live comfortably in Toronto works out to about CAD 50,900 a year **after tax** for one person sharing a two-bedroom condominium apartment at the October 2026 average rent in the Greater Toronto Area (GTA). Renting a one-bedroom condo on your own needs about CAD 82,300 after tax, and a family in a three-bedroom condo needs roughly CAD 114,900 between the adults.\n\nWe state these as take-home targets because that is what rent is paid from, and because converting them into a gross salary depends on several layers of deductions. We set out Ontario's 2026 income tax below, using the province's own figures, and explain what else to add. The [salary and living expense calculator](/tools/salary-living-expense-calculator/) runs the same steps with your own numbers.\n\n## What \"comfortable\" means here\n\n\"Comfortable\" has no official definition in Canada, which is why salary advice for Toronto varies so much. We use one transparent rule: **rent should be no more than a third of your take-home pay**. The other two-thirds covers utilities, the TTC, groceries, insurance, saving and leisure.\n\nThat is our assumption, not a government standard. It is stricter than the affordability line used by Canada Mortgage and Housing Corporation (CMHC), whose affordability analysis treats rent as affordable at up to 30% of monthly income. Our [methodology page](/methodology/) explains why we prefer to measure against what actually lands in your account.\n\n## What renters in Toronto are paying\n\nCMHC's [2026 Rental Market Report](https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres) is the main official source on Toronto rents. Its October 2026 survey covers purpose-built rental apartments and, separately, condominium apartments rented out by their owners. For the GTA it reports:\n\n| Unit | Purpose-built average rent | Condo apartment average rent |\n|---|---|---|\n| Studio | CAD 1,464 | CAD 2,054 |\n| One bedroom | CAD 1,745 | CAD 2,285 |\n| Two bedrooms | CAD 2,034 | CAD 2,829 |\n| Three bedrooms or more | CAD 2,309 | CAD 3,191 |\n\nThe purpose-built averages include tenants who have stayed in the same unit for years. Someone moving in pays the \"turnover\" rent, which CMHC put at CAD 2,446 for a GTA two-bedroom in 2026, down 4% on a year earlier. New tenants still paid about 23% more than existing ones for a two-bedroom, although that gap had narrowed from 32.7%.\n\nConditions have eased. The GTA purpose-built vacancy rate rose to 3.5% in 2026, and CMHC noted that incentives remained common in newer buildings. Condo rentals were tighter, with vacancy at 1.1%. Because newcomers usually rent from whatever is available, we base our main budgets on the condo averages and show the purpose-built turnover rent as a cheaper comparison. Our guide to [renting in Toronto as a newcomer](/housing/renting-in-toronto-newcomer/) explains applications and deposits.\n\n## Salary needed to live comfortably in Toronto: take-home targets\n\nOur rule means annual take-home pay should be at least 36 times the monthly rent (three times the rent, for twelve months).\n\n| Household and home | Monthly rent | Take-home needed a month | Take-home needed a year |\n|---|---|---|---|\n| Single, sharing a two-bedroom condo | CAD 1,414.50 (half of 2,829) | CAD 4,243.50 | CAD 50,922 |\n| Single, alone in a one-bedroom condo | CAD 2,285 | CAD 6,855 | CAD 82,260 |\n| Couple, two-bedroom condo | CAD 2,829 | CAD 8,487 | CAD 101,844 |\n| Couple, two-bedroom purpose-built (turnover rent) | CAD 2,446 | CAD 7,338 | CAD 88,056 |\n| Family, three-bedroom-plus condo | CAD 3,191 | CAD 9,573 | CAD 114,876 |\n\n### Single person\n\nSharing a two-bedroom condo needs about CAD 50,900 a year after tax. Living alone in a one-bedroom condo needs about CAD 82,300. If you find a purpose-built one-bedroom closer to the CAD 1,745 average, the target falls to CAD 62,820. Bear in mind that this average includes long-standing tenants, so a new lease in the same building will often cost more, as the two-bedroom turnover figure shows.\n\n### Couple\n\nA couple in a two-bedroom condo needs about CAD 101,800 after tax between them, or CAD 50,900 each. Finding a purpose-built two-bedroom at the turnover rent of CAD 2,446 cuts that to CAD 88,056, or CAD 44,028 each.\n\n### Family\n\nA three-bedroom-plus condo at CAD 3,191 a month needs CAD 114,876 after tax, about CAD 57,400 per adult in a two-earner family. Childcare is not included, and it can be the largest cost after housing. Our guide to [childcare costs abroad](/education/childcare-costs-abroad/) covers what to check.\n\n## Turning take-home into a salary: Ontario's side\n\nTo work out the gross salary behind those targets you need four deductions: federal income tax, Ontario income tax, Canada Pension Plan (CPP) contributions and Employment Insurance (EI) premiums. Ontario publishes its own 2026 figures in the [personal income tax rates and credits dataset](https://data.ontario.ca/dataset/personal-income-tax-rates-and-credits) on the Ontario Data Catalogue:\n\n| Ontario taxable income, 2026 | Ontario rate |\n|---|---|\n| Up to CAD 53,891 | 5.05% |\n| CAD 53,891 to CAD 107,785 | 9.15% |\n| CAD 107,785 to CAD 150,000 | 11.16% |\n| CAD 150,000 to CAD 220,000 | 12.16% |\n| Over CAD 220,000 | 13.16% |\n\nThe Ontario basic personal amount for 2026 is CAD 12,989. A surtax adds 20% to basic Ontario tax above CAD 5,818, rising to 56% on basic tax above CAD 7,446, so the province's effective top rates are higher than the table suggests. Ontario also charges the [health premium](https://www.ontario.ca/page/health-premium), collected through payroll with income tax: nothing on taxable income of CAD 20,000 or less, rising to CAD 900 a year above CAD 200,600.\n\nFederal tax is charged on top, and CPP and EI come out of each pay cheque. The Canada Revenue Agency publishes the current federal brackets and payroll rates on its [personal income tax rates page](https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html). We have not reproduced federal figures here because we could not verify them against the CRA's own pages when this guide was prepared. Until we can, the safest route is to compare our take-home targets with the net pay on a real payslip or an employer's offer.\n\n## How Toronto pay and prices are moving\n\nStatistics Canada's [Labour Force Survey for November 2026](https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm), published on 4 December 2026, found average hourly wages for employees across Canada of CAD 37.88, up 2.4% on a year earlier. For a 37.5-hour week over 52 weeks that is about CAD 73,900 a year before tax, a national figure rather than a Toronto one. The same release put Ontario's unemployment rate at 7.2%.\n\nPrices are rising more slowly than wages. The [Consumer Price Index for November 2026](https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm) rose 2.4% year over year, down from 3.1% in October, mostly because gasoline prices grew more slowly.\n\nCMHC's report also shows how stretched lower-income renters remain. In the Toronto census metropolitan area, only 5.7% of the purpose-built rental stock was affordable, at 30% of income, to the lowest-earning fifth of renter households in 2026. For households at the 60th percentile of renter incomes, the share was 85.9%.\n\n## Illustrative example\n\nAssumptions, all from figures above: one adult sharing a two-bedroom condo apartment in the GTA at the October 2026 average condo rent of CAD 2,829, split equally; take-home pay exactly at our target of CAD 4,243.50 a month; TTC travel paid by PRESTO card at the adult fare of CAD 3.30, reaching the monthly cap of 47 fares listed on the [TTC's fares page](https://www.ttc.ca/Fares-and-passes) on 21 December 2026 (47 × CAD 3.30 = CAD 155.10).\n\n| Monthly item | Amount |\n|---|---|\n| Take-home pay | CAD 4,243.50 |\n| Rent (half of CAD 2,829) | −CAD 1,414.50 |\n| TTC (47-fare monthly cap) | −CAD 155.10 |\n| **Left for utilities, phone, food, insurance and saving** | **CAD 2,673.90** |\n\nRoughly CAD 2,670 a month remains once rent and transit are paid. That margin is what we mean by comfortable: rent at a third of take-home, transit covered, and room left for saving.\n\n## What changes the answer\n\n- **Building type:** purpose-built rentals averaged CAD 2,034 for a two-bedroom against CAD 2,829 for condos, though the purpose-built figure includes long-standing tenants and new arrivals pay more.\n- **Area:** the October 2026 average purpose-built two-bedroom rent was CAD 2,710 in central Toronto (zone 1) and CAD 1,752 in central Scarborough (zone 10).\n- **Incentives:** CMHC says incentives are common in newer buildings and are not always captured in reported rents, so ask what is on offer.\n- **Household size:** sharing roughly halves the rent each person needs to cover.\n- **Deductions:** pension plans, union dues and benefits all change net pay. Work from a payslip where you can.\n\nFor the same calculation in other Canadian and international cities, try our [city comparison tool](/tools/city-comparison/) or read the guide to the [salary needed in Vancouver](/cost-of-living/salary-to-live-comfortably-vancouver/).\n\n## Next steps\n\n1. Pick two or three neighbourhoods, note real listing prices for the size of home you need, and compare them with the CMHC averages.\n2. Enter that rent and your expected net pay into our [salary and living expense calculator](/tools/salary-living-expense-calculator/).\n3. Read our [Toronto city guide](/cities/toronto/), the [Toronto cost of living data](/cities/toronto/cost-of-living/), our [monthly budget for a single person in Toronto](/cost-of-living/monthly-budget-single-person-toronto/) and the [first week in Canada checklist](/relocation/first-week-in-canada-checklist/).\n4. For tax residency, CPP, EI or benefits, check the Canada Revenue Agency or speak to a qualified tax professional. This guide is general information only.",
+  "faqs": [
+    {
+      "q": "Is CAD 60,000 a good salary in Toronto?",
+      "a": "It depends on your net pay after federal and Ontario tax, CPP and EI, which your employer's payroll will show. Our sharer target is about CAD 50,900 a year after tax, based on half of the GTA's October 2026 average two-bedroom condo rent. If your take-home pay from CAD 60,000 reaches that level, sharing works under our rule; living alone in a one-bedroom condo, which needs about CAD 82,300 after tax, would not."
+    },
+    {
+      "q": "Why don't you give a gross salary figure for Toronto?",
+      "a": "Converting take-home pay to gross pay needs the 2026 federal tax brackets and the CPP and EI rates, as well as Ontario's figures. We publish only numbers we have checked against the official source, and we could not verify the federal figures against the Canada Revenue Agency's pages when we prepared this guide. Ontario's 2026 rates are included, and our calculator will convert your own figures."
+    },
+    {
+      "q": "Should I budget with the purpose-built or the condo rent?",
+      "a": "Use whichever matches the homes you are actually seeing. Purpose-built averages include tenants who have stayed for years, so they understate what a newcomer pays. CMHC's turnover rent for a GTA two-bedroom, CAD 2,446 in 2026, is closer to a move-in price. Condo rentals averaged CAD 2,829 for two bedrooms, and their vacancy rate was lower, at 1.1%."
+    },
+    {
+      "q": "Does the Ontario health premium come out of my pay?",
+      "a": "Yes, for most employees. The Ontario government says the premium is usually deducted automatically and shows as part of the income tax line on your pay stub. It is nil if your taxable income is CAD 20,000 or less and rises to a maximum of CAD 900 a year once taxable income passes CAD 200,600. It is separate from the provincial income tax rates."
+    },
+    {
+      "q": "How often are Toronto rent figures updated?",
+      "a": "CMHC's 2026 figures describe the rental market at the time of its fall 2026 survey, and the next full update will come with its following annual report. Rents for new leases can move faster than that. Check current listings for the neighbourhoods you are considering and compare them with the CMHC averages before setting a budget."
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026 Rental Market Report",
+      "publisher": "Canada Mortgage and Housing Corporation",
+      "url": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Rental Market Report data tables, Toronto 2026 (XLSX)",
+      "publisher": "Canada Mortgage and Housing Corporation",
+      "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Personal income tax rates and credits (2026)",
+      "publisher": "Ontario Ministry of Finance, Ontario Data Catalogue",
+      "url": "https://data.ontario.ca/dataset/personal-income-tax-rates-and-credits",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Health premium",
+      "publisher": "Government of Ontario",
+      "url": "https://www.ontario.ca/page/health-premium",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Labour Force Survey, November 2026",
+      "publisher": "Statistics Canada",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Consumer Price Index, November 2026",
+      "publisher": "Statistics Canada",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Fares and passes",
+      "publisher": "Toronto Transit Commission",
+      "url": "https://www.ttc.ca/Fares-and-passes",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "canada.ca (CRA) did not respond to automated requests on 21 Dec 2026, so 2026 federal tax brackets, the federal basic personal amount, CPP and EI rates are NOT in the article and no gross salary is given. The CRA link in the body (tax-rates-brackets/current-year.html) is taken from web search and was not opened; it is not listed in sources. An editor who can open canada.ca may want to add a take-home table and gross-salary estimates.",
+    "CMHC 2026 Rental Market Report (Oct 2026 survey; page shows no publication date): GTA purpose-built vacancy 3.5%, 2-bed turnover rent $2,446, average 2-bed $2,034 (+1.2% same-sample), condo vacancy 1.1%, condo 2-bed $2,829; turnover rents −4%; turnover premium 32.7% → 23%; affordability at 30% of income for Toronto CMA: 5.7% (lowest quintile), 85.9% (60th percentile). Note the national summary table lists Toronto CMA vacancy as 3.6% while the GTA section says 3.5%; we quote the GTA figure.",
+    "CMHC Toronto data tables (XLSX), Table 1.1.2 GTA Oct-26 purpose-built averages: studio $1,464, 1-bed $1,745, 2-bed $2,034, 3-bed+ $2,309; zone 1 2-bed $2,710, zone 10 2-bed $1,752. Table 4.1.2 GTA condo averages (Oct 2026): studio $2,054, 1-bed $2,285, 2-bed $2,829, 3-bed+ $3,191. The XLSX URL in sources omits the ?rev= query string used on the CMHC page.",
+    "Ontario 2026 (data.ontario.ca 2026 XLSX resource): brackets $53,891/$107,785/$150,000/$220,000 at 5.05/9.15/11.16/12.16/13.16%; BPA $12,989; surtax 20% over $5,818 and 56% (cumulative) over $7,446. Health premium page (ontario.ca): $0 at ≤$20,000 up to $900 above $200,600.",
+    "StatCan LFS Nov 2026 (4 Dec 2026): average hourly wages $37.88 (+2.4%, not seasonally adjusted); Ontario unemployment 7.2%. $73,900 is our arithmetic (37.5 h × 52). StatCan CPI Nov 2026: +2.4% y/y, from 3.1% in October. No Toronto-specific earnings figure was opened.",
+    "TTC: PRESTO adult fare $3.30 and 47-fare monthly cap as shown on ttc.ca on 21 Dec 2026; $155.10 is our arithmetic. 'Comfortable' (rent ≤ one-third of take-home) is our assumption."
+  ]
+}

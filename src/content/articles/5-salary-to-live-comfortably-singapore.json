@@ -1,0 +1,130 @@
+{
+  "n": 5,
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-singapore",
+  "title": "What salary do you need to live comfortably in Singapore?",
+  "primaryKeyword": "salary needed to live comfortably in singapore",
+  "secondaryKeywords": [
+    "good salary in Singapore for expats",
+    "Singapore salary after tax",
+    "how much do you need to earn to live in Singapore",
+    "HDB rent to income",
+    "Singapore take-home pay foreigner"
+  ],
+  "metaTitle": "Salary needed to live comfortably in Singapore (2026)",
+  "metaDescription": "About S$53,600 for a sharer at HDB median rents (Q3 2026), S$136,200 for a one-income family. See the tax maths, CPF effect and three budgets.",
+  "summary": "- On our rule (rent no more than a third of take-home pay), a foreign employee sharing a three-room HDB flat in Tampines needs a gross salary of about S$53,600 a year.\n- A couple renting that whole flat at the Q3 2026 median of S$2,900 needs about S$53,600 each, or roughly S$111,200 on one income.\n- A family in a Tampines four-room flat (S$3,500) needs about S$136,200 on one salary, before school fees and childcare.\n- Citizens and PRs who pay CPF need a higher gross salary for the same cash take-home: about S$67,000 for the sharer case on IRAS's 20% example rate.",
+  "body": "On our numbers, the salary needed to live comfortably in Singapore is about SGD 53,600 a year before tax (roughly S$4,470 a month) for a foreign employee sharing a three-room HDB flat at a typical heartland rent, or the same each for a couple renting that flat together. A family in a four-room flat needs about S$136,200 on one income. These figures rest on HDB's median rents for the third quarter of 2026, IRAS resident tax rates, and a definition of \"comfortable\" that we spell out below.\n\nWe show each step so you can replace our rent with the one you are quoted. Our [salary and living expense calculator](/tools/salary-living-expense-calculator/) runs the same sums for any rent and salary.\n\n## How we define \"comfortable\"\n\nThere is no official comfort line in Singapore, so we set our own and keep it simple: **rent should cost no more than one-third of your take-home pay**. The other two-thirds cover utilities, transport, food, insurance, savings and the rest of life.\n\nThis is a cautious rule of thumb we chose, not a government benchmark. It deliberately leaves room for saving, which matters if you are on a fixed-term pass or planning to move again. Our [methodology page](/methodology/) explains how we use stated assumptions like this.\n\nOne point shapes everything that follows. Singapore Citizens and Permanent Residents pay into the Central Provident Fund (CPF) from their salary; most foreign employees do not. The Ministry of Manpower [states](https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2021/0726-written-answer-to-oral-pq-on-cpf-con-for-ep-holders) that since 2003 foreigners working in Singapore have not been allowed to contribute to CPF or receive employer contributions. Our main figures therefore assume a foreign employee with no CPF deductions, and we show the CPF case separately.\n\n## The official figures behind our numbers\n\n### Rent: HDB medians by town\n\nThe Housing & Development Board publishes [median rents for approved applications to rent out HDB flats](https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf), by town and flat type. For the third quarter of 2026 it lists, for example:\n\n| Town | 3-room median | 4-room median |\n|---|---|---|\n| Woodlands | S$2,600 | S$3,100 |\n| Tampines | S$2,900 | S$3,500 |\n| Toa Payoh | S$3,000 | S$3,850 |\n| Queenstown | S$3,100 | S$4,300 |\n| Central Area | S$3,300 | S$4,800 |\n\nHDB notes that these medians are based on rents declared by owners and are rounded to the nearest ten dollars. Bukit Panjang had the lowest four-room median in the table, at S$3,000. We use Tampines as our reference town because its medians sit near the middle of the range. Before you search, check HDB's own pages for any conditions that apply to tenants; our guide to [HDB or condo rentals for expats](/housing/hdb-vs-condo-expats/) covers the choice.\n\nPrivate condominiums usually cost more, but we could not open an official source giving private rent levels in dollars, so we do not quote any. What we can show is direction: the Urban Redevelopment Authority's [rental index of private residential properties](https://tablebuilder.singstat.gov.sg/table/TS/M212311), published through SingStat, stood at 164.6 in the third quarter of 2026, against 161.7 a year earlier. That is a rise of about 1.8%.\n\n### Income tax\n\nSingapore taxes residents on a progressive scale. IRAS treats a foreigner as a tax resident for a Year of Assessment if, among other routes, they stayed or worked in Singapore for at least 183 days in the previous calendar year. IRAS lists these [resident rates as applying from YA 2024 onwards](https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates); YA means Year of Assessment, and income earned in one calendar year is assessed the following year.\n\n| Chargeable income | Rate on this slice |\n|---|---|\n| First S$20,000 | 0% |\n| Next S$10,000 | 2% |\n| Next S$10,000 | 3.5% |\n| Next S$40,000 | 7% |\n| Next S$40,000 | 11.5% |\n| Next S$40,000 | 15% |\n| Next S$40,000 | 18% |\n| Next S$40,000 | 19% |\n| Next S$40,000 | 19.5% |\n| Next S$40,000 | 20% |\n| Next S$180,000 | 22% |\n| Next S$500,000 | 23% |\n| Above S$1,000,000 | 24% |\n\nNon-residents pay tax on employment income at a flat 15% or at the resident rates, whichever gives the higher amount, according to the same IRAS page. That page lists a Personal Income Tax Rebate for YA 2024 and YA 2025 only, so we assume no rebate. IRAS grants [Earned Income Relief](https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief) of up to S$1,000 automatically to taxpayers below 55, and we include it.\n\n### Earnings and prices\n\n- **Pay:** SingStat's table of [gross monthly income from employment](https://tablebuilder.singstat.gov.sg/table/TS/M182981), sourced from the Ministry of Manpower, puts the median for full-time employed residents at S$6,021 a month in 2026 (mid-year), up from S$5,775 in 2025. That figure includes employer CPF contributions. MOM's [advance release of 27 November 2026](https://www.mom.gov.sg/newsroom/press-releases/2026/1127-labour-force-in-singapore-advance-release-2026) adds that real median income rose 2.2% in 2026, slower than the 4.1% recorded in 2025.\n- **Electricity:** SP Group's [regulated household tariff](https://www.spgroup.com.sg/our-services/utilities/tariff-information) for 1 October to 31 December 2026 is 31.16 cents per kWh including GST. It changes every quarter.\n- **Inflation:** SingStat's [consumer price index tables](https://tablebuilder.singstat.gov.sg/table/TS/M213781) show all-items prices 1.9% higher in October 2026 than a year earlier.\n- **Household spending:** SingStat's [Household Expenditure Survey](https://www.singstat.gov.sg/find-data/explore-data-themes/households/household-expenditure/latest-news-data) found resident households spent an average of S$5,931 a month in 2023, the latest survey year.\n\n## Take-home pay at different salaries\n\nThis table applies the resident rates and the S$1,000 Earned Income Relief to a foreign employee who is a tax resident, has no CPF deductions and claims no other reliefs. \"Take-home\" here means salary after the year's income tax, spread over 12 months.\n\n| Gross salary a year | Income tax | Take-home a year | Take-home a month |\n|---|---|---|---|\n| S$53,640 | S$1,435 | S$52,205 | S$4,350 |\n| S$60,000 | S$1,880 | S$58,120 | S$4,843 |\n| S$80,000 | S$3,280 | S$76,720 | S$6,393 |\n| S$100,000 | S$5,535 | S$94,465 | S$7,872 |\n| S$136,240 | S$10,236 | S$126,004 | S$10,500 |\n| S$150,000 | S$12,300 | S$137,700 | S$11,475 |\n\nTax takes a modest share at these levels: about 5.5% of a S$100,000 salary. Find out early how and when your tax will be collected, and set money aside each month if it is not deducted from your pay.\n\n## Salary needed to live comfortably in Singapore, by household\n\nUnder our rule, take-home pay must be at least three times the rent. We apply that to the Tampines medians for the third quarter of 2026.\n\n### Single person sharing a flat\n\nIf two tenants split a three-room flat, the Tampines median of S$2,900 is S$1,450 each. Three times that is S$4,350 a month, or S$52,200 a year after tax, which needs a gross salary of roughly **S$53,600**.\n\n### Couple renting a whole flat\n\nA couple taking the whole three-room flat at S$2,900 needs combined take-home pay of S$8,700 a month, or S$104,400 a year. Two earners need about S$53,600 each. On a single income the figure is roughly **S$111,200**, because more of the salary falls into the higher bands.\n\n### Family in a four-room flat\n\nA family that needs more space might rent a four-room flat at the Tampines median of S$3,500. That requires take-home pay of S$10,500 a month, or S$126,000 a year. On one salary, that means about **S$136,200** gross; with two earners, roughly S$65,200 each. These figures exclude school fees and childcare, which can be large for expatriate families; see our guide to [schools in Singapore for expat families](/education/singapore-schools-expat/).\n\n### How the town changes the answer\n\n| Rent per month (Q3 2026 HDB median) | Take-home needed a year | Gross needed, one earner (approx.) |\n|---|---|---|\n| S$1,450 (half a Tampines 3-room) | S$52,200 | S$53,600 |\n| S$2,900 (Tampines 3-room) | S$104,400 | S$111,200 |\n| S$3,500 (Tampines 4-room) | S$126,000 | S$136,200 |\n| S$4,800 (Central Area 4-room) | S$172,800 | S$192,400 |\n\nMoving from a Tampines four-room flat to one in the Central Area adds about S$56,000 to the one-earner figure.\n\n## If you pay CPF\n\nCitizens and Permanent Residents lose a slice of each payslip to CPF, but that money is saved for them rather than spent. IRAS's [CPF relief page](https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund(cpf)-relief-for-employees) uses a 20% employee contribution rate in its worked examples for employees aged 35 and 40, and shows the monthly salary ceiling for contributions rising to S$8,000 from 1 January 2026. Employee contributions are deducted from income before tax.\n\nOn those assumptions, an employee sharing the Tampines flat would need about S$67,000 gross, not S$53,600, to keep the same cash take-home. Contribution rates vary with age, so check the CPF Board's tables for your own rate.\n\n## Illustrative example\n\nThis example uses only figures cited above. Assumptions: one foreign employee who is a Singapore tax resident, under 55, with no CPF and no reliefs other than Earned Income Relief; gross salary S$53,640; sharing a three-room flat in Tampines at the Q3 2026 HDB median of S$2,900; tax set aside monthly.\n\n| Monthly item | Amount |\n|---|---|\n| Gross pay (S$53,640 ÷ 12) | S$4,470 |\n| Income tax set aside (S$1,435 ÷ 12) | −S$120 |\n| **Take-home pay** | **S$4,350** |\n| Rent (half of S$2,900) | −S$1,450 |\n| **Left for utilities, transport, food, insurance and saving** | **S$2,900** |\n\nAbout S$2,900 a month remains after rent. Electricity is billed by use: at 31.16 cents per kWh, every 100 kWh costs about S$31. That leftover has to cover transport, food, phone and any insurance your employer does not provide, which is why we treat this as a comfortable starting point rather than a generous one.\n\n## What pushes the figure up or down\n\n- **Location and flat size:** the Q3 2026 four-room medians ran from S$3,000 in Bukit Panjang to S$4,800 in the Central Area.\n- **HDB or condo:** private rentals can cost more, and private rents rose about 1.8% in the year to Q3 2026 on URA's index.\n- **CPF status:** becoming a Permanent Resident brings CPF deductions and changes your take-home pay.\n- **Tax residency:** in your first year, check whether you meet the 183-day test, because non-resident rates on employment income can be higher.\n- **Children:** school fees and childcare sit outside our figures and can outweigh rent.\n\nTo compare Singapore with other cities on the same method, try our [city comparison tool](/tools/city-comparison/) or read our guide to the [salary needed to live comfortably in London](/cost-of-living/salary-to-live-comfortably-london/).\n\n## Next steps\n\n1. Look up HDB's latest median rents for the towns near your workplace and note the flat type you need.\n2. Enter that rent and your offer into the [salary and living expense calculator](/tools/salary-living-expense-calculator/).\n3. Read our [Singapore city guide](/cities/singapore/), the [Singapore cost of living data](/cities/singapore/cost-of-living/) and our [monthly budget for a single person in Singapore](/cost-of-living/monthly-budget-single-person-singapore/).\n4. For your own tax or CPF position, use IRAS's calculators or speak to a qualified adviser. This guide is general information only.",
+  "faqs": [
+    {
+      "q": "Is S$5,000 a month a good salary in Singapore?",
+      "a": "For a foreign employee who is a tax resident, S$60,000 a year leaves about S$4,843 a month after income tax on IRAS resident rates with Earned Income Relief. Under our one-third rule that supports rent of about S$1,600 a month, enough for a share of a three-room HDB flat in most towns listed by HDB for Q3 2026, but not a whole flat on your own."
+    },
+    {
+      "q": "Why do you use HDB rents rather than condo rents?",
+      "a": "HDB publishes official median rents by town and flat type every quarter, so we can cite exact, dated figures. We could not open an official source that gives private condominium rents in dollars, only URA's rental index, which shows direction rather than levels. If you plan to rent a condo, put your quoted rent into our calculator instead of using the HDB-based figures."
+    },
+    {
+      "q": "Do foreigners pay CPF in Singapore?",
+      "a": "The Ministry of Manpower says that since 2003 foreigners working in Singapore have not been allowed to contribute to CPF or receive employer CPF contributions. That is why our main figures show no CPF deduction. If you later become a Permanent Resident, CPF contributions apply and your take-home pay at the same salary will fall, although the money goes into your own CPF accounts."
+    },
+    {
+      "q": "Is the S$6,021 median salary comparable with your figures?",
+      "a": "Only loosely. The S$6,021 figure from SingStat and the Ministry of Manpower covers full-time employed residents in mid-2026 and includes employer CPF contributions, so it is higher than the salary a resident actually sees on a payslip. Our thresholds are for foreign employees without CPF. Use the median as context, not as a direct comparison."
+    },
+    {
+      "q": "How often do these numbers change?",
+      "a": "HDB publishes median rents each quarter, SP Group revises the electricity tariff every quarter, and income tax rates change only when the Budget changes them. Before signing a lease or accepting an offer, check the latest HDB quarterly data, the IRAS tax rate page and the current tariff. We update this guide when the underlying official figures change."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Median Rents by Town and Flat Type, 3rd Quarter 2026 (Annex D)",
+      "publisher": "Housing & Development Board",
+      "url": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Individual income tax rates",
+      "publisher": "Inland Revenue Authority of Singapore",
+      "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Earned Income Relief",
+      "publisher": "Inland Revenue Authority of Singapore",
+      "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Central Provident Fund (CPF) Relief for Employees",
+      "publisher": "Inland Revenue Authority of Singapore",
+      "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund(cpf)-relief-for-employees",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Written answer to PQ on CPF contributions for EP holders",
+      "publisher": "Ministry of Manpower",
+      "url": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2021/0726-written-answer-to-oral-pq-on-cpf-con-for-ep-holders",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Gross Monthly Income From Employment (Including Employer CPF) Of Full-Time Employed Residents (M182981)",
+      "publisher": "Singapore Department of Statistics / Ministry of Manpower",
+      "url": "https://tablebuilder.singstat.gov.sg/table/TS/M182981",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Labour Force in Singapore Advance Release 2026",
+      "publisher": "Ministry of Manpower",
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1127-labour-force-in-singapore-advance-release-2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Rental Index Of Residential Properties (M212311)",
+      "publisher": "Singapore Department of Statistics / Urban Redevelopment Authority",
+      "url": "https://tablebuilder.singstat.gov.sg/table/TS/M212311",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Percent Change In Consumer Price Index, Monthly (M213781)",
+      "publisher": "Singapore Department of Statistics",
+      "url": "https://tablebuilder.singstat.gov.sg/table/TS/M213781",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Household Expenditure: Latest News & Data",
+      "publisher": "Singapore Department of Statistics",
+      "url": "https://www.singstat.gov.sg/find-data/explore-data-themes/households/household-expenditure/latest-news-data",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Tariff information",
+      "publisher": "SP Group",
+      "url": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "HDB Q3 2026 Annex D medians (Tampines 3-room S$2,900, 4-room S$3,500; Woodlands S$2,600/S$3,100; Toa Payoh S$3,000/S$3,850; Queenstown S$3,100/S$4,300; Central Area S$3,300/S$4,800; Bukit Panjang 4-room S$3,000). The PDF opened directly; HDB's HTML pages (rental statistics, tenant eligibility) refused automated requests, so no tenant-eligibility rules or bedroom counts are stated.",
+    "No official private (condo) rent level could be opened: URA's site refused requests. Only the URA residential rental index via SingStat Table Builder is cited (164.6 in 3Q 2026 vs 161.7 in 3Q 2025; ~1.8% is our arithmetic).",
+    "IRAS resident rate table 'from YA 2024 onwards' and non-resident 15%/progressive rule; the page lists rebates only for YA 2024 and YA 2025, so we assume none. Confirm no new rebate or rate change for YA 2027 before publishing. Earned Income Relief S$1,000 (below 55).",
+    "Take-home figures are our arithmetic: tax resident, Earned Income Relief only, no CPF. CPF variant uses the 20% employee rate from IRAS's 2025 worked examples (ages 35 and 40) and the S$8,000 monthly ceiling from 1 Jan 2026; CPF Board pages refused requests, so 2026 rates by age are not quoted. Verify 20% still applies for under-55s in 2026–27.",
+    "MOM/SingStat median S$6,021 (2026, mid-year, includes employer CPF), S$5,775 in 2025; real median growth 2.2% (2026) vs 4.1% (2025) from MOM advance release dated 27 Nov 2026. stats.mom.gov.sg refused requests; the median comes from SingStat Table Builder M182981.",
+    "SP Group tariff 31.16 c/kWh incl. GST (28.59 c w/o GST) for 1 Oct–31 Dec 2026; CPI all items +1.9% y/y October 2026 (SingStat M213781); HES 2023 average monthly household expenditure S$5,931.",
+    "No public transport fare is quoted: PTC, LTA and ask.gov.sg pages refused requests.",
+    "'Comfortable' = rent ≤ one-third of take-home pay is our stated assumption, not an official standard."
+  ]
+}
