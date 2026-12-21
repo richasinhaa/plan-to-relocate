@@ -37,10 +37,10 @@ export default async function EditArticle({ params, searchParams }: Props) {
 
   const transitions: { key: string; label: string; show: boolean }[] = a
     ? [
-        { key: "submit", label: "Submit for review", show: ["DRAFT", "NEEDS_REVIEW"].includes(a.status) },
+        { key: "submit", label: "Submit for review", show: ["DRAFT", "NEEDS_REVIEW"].includes(a.status) && !can.publish(user.role) },
         { key: "factcheck", label: "Mark fact-checked", show: a.status === "IN_REVIEW" && can.review(user.role) },
         { key: "return", label: "Return to writer", show: ["IN_REVIEW", "FACT_CHECKED"].includes(a.status) && can.review(user.role) },
-        { key: "publish", label: "Publish", show: a.status === "FACT_CHECKED" && can.publish(user.role) },
+        { key: "publish", label: "Publish now", show: !["PUBLISHED", "ARCHIVED"].includes(a.status) && can.publish(user.role) },
         { key: "unpublish", label: "Unpublish", show: a.status === "PUBLISHED" && can.publish(user.role) },
         { key: "archive", label: "Archive", show: a.status !== "ARCHIVED" && can.publish(user.role) },
       ]
@@ -77,8 +77,9 @@ export default async function EditArticle({ params, searchParams }: Props) {
             )}
           </form>
           <p className="mt-3 text-xs text-slate-500">
-            Draft → In review → Fact-checked → Published. Publishing needs a primary keyword, meta title (≤60) and description (≤155), a source,
-            author, reviewer, at least 3 internal links (currently {links}) and at least {MIN_ARTICLE_WORDS} words (currently {words}).
+            Draft → Published in one click. Publishing needs a featured image, a primary keyword, meta title (≤60) and description (≤155), a source,
+            at least 3 internal links (currently {links}) and at least {MIN_ARTICLE_WORDS} words (currently {words}). If no author or reviewer is chosen, the
+            byline is &ldquo;PlanToRelocate Editorial Team&rdquo;. A section goes live by itself once it has enough published articles.
           </p>
         </Panel>
       )}
@@ -190,7 +191,14 @@ export default async function EditArticle({ params, searchParams }: Props) {
             </div>
           </Panel>
           <div className="sticky bottom-4">
-            <Button>Save article</Button>
+            {a && a.status !== "PUBLISHED" && can.publish(user.role) ? (
+              <div className="flex flex-wrap gap-2 rounded-2xl bg-white/90 p-2 shadow-lg ring-1 ring-slate-200 backdrop-blur">
+                <Button variant="secondary">Save draft</Button>
+                <Button name="intent" value="publish">Save and publish</Button>
+              </div>
+            ) : (
+              <Button>Save article</Button>
+            )}
           </div>
         </div>
       </form>

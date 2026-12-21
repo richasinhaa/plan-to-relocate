@@ -39,7 +39,7 @@ export function Byline({ author, reviewer, updated, minutes }: { author: Author 
           </Link>
         </span>
       )}
-      {reviewer && (
+      {reviewer && reviewer.slug !== author?.slug && (
         <span>
           Reviewed by{" "}
           <Link href={`/authors/${reviewer.slug}/`} className="font-medium text-navy-900 hover:underline">

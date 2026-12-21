@@ -6,7 +6,7 @@ import { prisma } from "@/lib/db";
 import { can, requireUser } from "@/lib/auth";
 import { audit, bool, countInternalLinks, json, optStr, reviewByFrom, SLUG_RE, str } from "@/lib/admin";
 import { slugify } from "@/lib/markdown";
-import { MIN_ARTICLE_WORDS, PILLARS, pillarInfo } from "@/lib/site";
+import { MIN_ARTICLES_FOR_HUB, MIN_ARTICLE_WORDS, PILLARS, pillarInfo } from "@/lib/site";
 
 type SourceRow = { title: string; publisher: string; url: string; sourceType: string; accessedOn: string };
 type FaqRow = { q: string; a: string };
@@ -26,12 +26,64 @@ async function publishProblems(articleId: string): Promise<string[]> {
   if (a.sources.length === 0) p.push("at least one source");
   if (!a.featuredImage) p.push("a featured image");
   else if (!a.featuredImage.alt.trim()) p.push("alt text on the featured image");
-  if (!a.authorId) p.push("author");
-  if (!a.reviewerId) p.push("reviewer");
   if (countInternalLinks(a.body) < 3) p.push("at least 3 internal links in the body");
   const words = a.body.split(/\s+/).filter(Boolean).length;
   if (words < MIN_ARTICLE_WORDS) p.push(`a fuller body (${words} of at least ${MIN_ARTICLE_WORDS} words)`);
   return p;
+}
+
+/** Byline used when no named author/reviewer is set: the site's editorial team (an organisation, not an invented person). */
+async function editorialTeamId() {
+  const t = await prisma.author.upsert({
+    where: { slug: "plantorelocate-editorial-team" },
+    update: {},
+    create: {
+      slug: "plantorelocate-editorial-team",
+      name: "PlanToRelocate Editorial Team",
+      role: "Research and editorial team",
+      bio: "Guides by the PlanToRelocate editorial team are researched from official sources such as government statistics agencies, tax authorities and regulators. Every figure is dated and sourced, and we correct errors openly. Read our editorial and fact-checking policies for how we work.",
+      expertise: ["cost of living", "relocation", "housing"],
+    },
+  });
+  return t.id;
+}
+
+/** Draft → live in one step: fills the byline if empty, runs the publish checks, publishes, and opens the section once it has enough articles. */
+async function publishNow(id: string, userId: string) {
+  const a = await prisma.article.findUnique({ where: { id } });
+  if (!a) fail(id, "Not found");
+  if (!a.authorId || !a.reviewerId) {
+    const team = await editorialTeamId();
+    await prisma.article.update({ where: { id }, data: { authorId: a.authorId ?? team, reviewerId: a.reviewerId ?? a.authorId ?? team } });
+  }
+  const problems = await publishProblems(id);
+  if (problems.length) fail(id, `Saved as a draft. Before publishing, add: ${problems.join(", ")}`);
+  const now = new Date();
+  await prisma.article.update({
+    where: { id },
+    data: {
+      status: "PUBLISHED",
+      publishedAt: a.publishedAt ?? now,
+      lastSubstantiveAt: a.lastSubstantiveAt ?? now,
+      reviewBy: reviewByFrom(now, a.hasImmigrationInfo ? 1 : 6),
+    },
+  });
+  await audit(userId, "article.publish", "Article", id);
+
+  // Open the section automatically once it has enough published articles and an intro.
+  let note = "";
+  const hub = await prisma.pillarHub.findUnique({ where: { pillar: a.pillar } });
+  if (hub && !hub.published && hub.intro?.trim()) {
+    const n = await prisma.article.count({ where: { pillar: a.pillar, status: "PUBLISHED" } });
+    if (n >= MIN_ARTICLES_FOR_HUB) {
+      await prisma.pillarHub.update({ where: { pillar: a.pillar }, data: { published: true } });
+      await audit(userId, "section.autopublish", "PillarHub", a.pillar);
+      note = ` The ${pillarInfo(a.pillar).title} section is now live too.`;
+    } else {
+      note = ` ${n} of ${MIN_ARTICLES_FOR_HUB} articles published in ${pillarInfo(a.pillar).title}; the section goes live at ${MIN_ARTICLES_FOR_HUB}.`;
+    }
+  }
+  redirect(`/admin/articles/${id}/?ok=${encodeURIComponent(`Published.${note}`)}`);
 }
 
 export async function saveArticle(fd: FormData) {
@@ -115,6 +167,10 @@ export async function saveArticle(fd: FormData) {
   }
 
   await prisma.revision.create({ data: { articleId: article.id, body: article.body, title: article.title, substantive, createdById: user.id, note: optStr(fd, "note") } });
+  if (fd.get("intent") === "publish" && can.publish(user.role) && article.status !== "PUBLISHED") {
+    await audit(user.id, existing ? "article.update" : "article.create", "Article", article.id);
+    await publishNow(article.id, user.id);
+  }
   await audit(user.id, existing ? "article.update" : "article.create", "Article", article.id);
   redirect(`/admin/articles/${article.id}/?ok=Saved`);
 }
@@ -123,7 +179,7 @@ const TRANSITIONS: Record<string, { from: ContentStatus[]; to: ContentStatus; al
   submit: { from: ["DRAFT", "NEEDS_REVIEW"], to: "IN_REVIEW", allowed: () => true },
   return: { from: ["IN_REVIEW", "FACT_CHECKED"], to: "DRAFT", allowed: can.review },
   factcheck: { from: ["IN_REVIEW"], to: "FACT_CHECKED", allowed: can.review },
-  publish: { from: ["FACT_CHECKED"], to: "PUBLISHED", allowed: can.publish },
+  publish: { from: ["DRAFT", "IN_REVIEW", "FACT_CHECKED", "NEEDS_REVIEW"], to: "PUBLISHED", allowed: can.publish },
   unpublish: { from: ["PUBLISHED"], to: "DRAFT", allowed: can.publish },
   archive: { from: ["DRAFT", "IN_REVIEW", "FACT_CHECKED", "PUBLISHED", "NEEDS_REVIEW"], to: "ARCHIVED", allowed: can.publish },
 };
@@ -137,10 +193,7 @@ export async function transitionArticle(fd: FormData) {
   if (!a || !t) fail(id, "Unknown action");
   if (!t.allowed(user.role)) fail(id, "Your role can't do that");
   if (!t.from.includes(a.status)) fail(id, `Can't ${action} an article that is ${a.status.toLowerCase().replace("_", " ")}`);
-  if (t.to === "PUBLISHED") {
-    const problems = await publishProblems(id);
-    if (problems.length) fail(id, `Before publishing, add: ${problems.join(", ")}`);
-  }
+  if (t.to === "PUBLISHED") await publishNow(id, user.id);
   const now = new Date();
   await prisma.article.update({
     where: { id },
