@@ -1,0 +1,193 @@
+{
+  "n": 11,
+  "pillar": "COST_OF_LIVING",
+  "slug": "family-budget-london",
+  "title": "Monthly budget for a family of four in London",
+  "primaryKeyword": "monthly cost family of four london",
+  "secondaryKeywords": [
+    "family budget London 2026",
+    "cost of raising a family in London",
+    "London childcare costs per month",
+    "family of four living costs London",
+    "how much does a family need to live in London"
+  ],
+  "metaTitle": "Monthly cost for a family of four in London (2026/27)",
+  "metaDescription": "About £5,550 a month after Child Benefit on our illustration: a 2-bed at the ONS average, nursery for a 2-year-old and dated official bills.",
+  "summary": "- On our illustration, a London family of two working parents, a two-year-old in nursery and a six-year-old at state school spends about £5,740 a month, or £5,550 after Child Benefit.\n- Rent is the largest line: the ONS put the average London two-bedroom rent at £2,253 a month in November 2026, and three bedrooms at £2,666.\n- Childcare is the second: at the 2025 London average of £8.92 an hour, nursery beyond the 30 funded hours costs about £770 a month after Tax-Free Childcare.\n- Food, clothing and leisure use ONS UK averages for two adults and two children (April 2024 to March 2025), so London families will often spend more.\n- Every figure is dated and linked; change any assumption in our calculator.",
+  "body": "On our illustration, the monthly cost for a family of four in London comes to about **£5,740 before Child Benefit, or roughly £5,550 after it**. That assumes two working parents, a two-year-old in nursery, a six-year-old at a state primary school and a two-bedroom flat at the London average rent. Every line is built from a dated official figure, and the total is an illustration, not a quote: your rent, borough and childcare choices can move it by more than £1,000 a month either way.\n\nBelow we separate fixed costs (the bills you commit to when you sign a tenancy or a nursery contract) from flexible costs (food, clothing and leisure, which you control week to week). If you want to change any assumption, our [salary and living expense calculator](/tools/salary-living-expense-calculator/) does the same steps with your own numbers.\n\n## The family in our illustration\n\nBudgets for \"a family of four\" vary so much because nobody says who the family is. Ours is:\n\n- two adults, both working as employees, commuting by Tube or rail within Zones 1–3;\n- one child aged 2 in a registered nursery for 50 hours a week, 48 weeks a year;\n- one child aged 6 in Year 1 or Year 2 at a state primary school;\n- a two-bedroom private rented flat, paying Council Tax, energy, water and a TV Licence.\n\nWe chose a two-year-old because childcare is the cost that most often surprises families moving to London, and a school-age child because state school changes the picture completely. All amounts are in pounds sterling (GBP).\n\n## Fixed costs: housing, bills, travel and childcare\n\n### Rent\n\nThe Office for National Statistics (ONS) reported an [average private rent in London of £2,351 a month in November 2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026), published on 16 December 2026. The ONS dataset behind that bulletin breaks the figure down by size: **£2,253 for a two-bedroom home and £2,666 for three bedrooms** in London in November 2026.\n\nBorough matters as much as size. In the same dataset, a two-bedroom home averaged £2,052 in Ealing, £1,808 in Lewisham and £1,592 in Croydon. Kensington and Chelsea, the most expensive local area in the UK, averaged £3,759 across all sizes. Our guide to [renting in the UK as a newcomer](/housing/renting-in-the-uk-newcomers/) explains deposits, referencing and what landlords can and cannot charge.\n\n### Council Tax\n\nThe government's annual statistics put the [average area Band D Council Tax across London at £2,068 for 2026-27](https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027), or £172.33 a month spread over 12 months. Your bill depends on your borough and on the band of the home, which you can look up on [GOV.UK's Council Tax band checker](https://www.gov.uk/council-tax-bands).\n\n### Energy, water and TV Licence\n\n- **Energy:** Ofgem's [price cap for 1 January to 31 March 2027](https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027) puts a typical dual-fuel household paying by Direct Debit at £2,166 a year, up 26% from £1,723. That is £180.50 a month. A family at home more often may use more than the \"typical\" household; the cap limits unit rates and standing charges, not the total bill.\n- **Water:** Water UK's forecast average combined water and sewerage bill for England and Wales is [£639 for April 2026 to March 2027](https://www.discoverwater.co.uk/annual-bill), or £53.25 a month. This is an industry figure, and London bills vary by supplier and meter.\n- **TV Licence:** [£180 a year](https://www.gov.uk/tv-licence), or £15 a month, if you watch live TV or use BBC iPlayer.\n\n### Travel\n\nTransport for London's [2026 adult fares](https://content.tfl.gov.uk/adult-fares.pdf) list a Zones 1–3 monthly Travelcard at £201.60, so two commuting adults pay £403.20 a month. A Zones 1–2 Travelcard is £171.70 and Zones 1–4 is £246.60. We could not open TfL's pages on children's fares, so check those directly; they are not in our total.\n\n### Childcare for the two-year-old\n\nIn England, working parents of children aged 9 months to 4 years can get up to [30 hours of free childcare a week](https://www.gov.uk/free-childcare-if-working) through the Free Childcare for Working Parents scheme, provided both parents are in work and earn over a minimum amount. The Department for Education describes the funded entitlements as usually taken over 38 weeks of the year, so we assume the 30 hours run for 38 weeks.\n\nHours beyond that are paid. The Department for Education's [Survey of Childcare and Early Years Providers](https://explore-education-statistics.service.gov.uk/find-statistics/childcare-and-early-years-provider-survey), published on 11 December 2025, found the **mean hourly fee for two-year-olds in London was £8.92 in 2025**, the highest of any region. Private nurseries often charge more than the average, so treat this as a floor rather than a quote.\n\n[Tax-Free Childcare](https://www.gov.uk/tax-free-childcare) then helps with the paid hours: for every £8 you pay into a childcare account, the government adds £2, up to £2,000 a year per child. It can also be used for after-school and holiday clubs.\n\nOur childcare arithmetic, with every assumption shown:\n\n| Step | Figure |\n|---|---|\n| Hours used (50 a week × 48 weeks) | 2,400 |\n| Funded hours (30 a week × 38 weeks) | 1,140 |\n| Paid hours | 1,260 |\n| Bill at £8.92 an hour | £11,239.20 a year |\n| Tax-Free Childcare top-up (20%, capped) | −£2,000 |\n| **Parents pay** | **£9,239.20 a year (£769.93 a month)** |\n\n### The school-age child\n\nAll children in England aged 5 to 16 are [entitled to a free place at a state school](https://www.gov.uk/types-of-school). Children in reception, Year 1 and Year 2 at a government-funded school also get [free school meals](https://www.gov.uk/apply-free-school-meals), so our six-year-old adds no fees or lunch costs. Uniform, trips and after-school care do cost money, but there is no official London average for them, so they sit inside the flexible spending below. Our guide to [UK school admissions when moving from abroad](/education/uk-school-admissions-from-abroad/) covers how to apply for a place.\n\n## Flexible costs: food, clothing and everyday spending\n\nFor day-to-day spending we use the ONS [Family spending in the UK](https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/expenditure/bulletins/familyspendingintheuk/latest) release, published on 11 June 2026. Its tables show what households of **two adults with two children** spent on average across the UK in April 2024 to March 2025. These are UK averages, not London, and they predate 2026 prices, so London families will usually spend more.\n\n| Category (ONS) | UK average a week | A month |\n|---|---|---|\n| Food and non-alcoholic drinks | £98.30 | £425.97 |\n| Clothing and footwear | £25.70 | £111.37 |\n| Household goods and services | £55.40 | £240.07 |\n| Communication (phone, broadband) | £27.20 | £117.87 |\n| Recreation and culture | £116.80 | £506.13 |\n| Restaurants and hotels | £56.40 | £244.40 |\n| Miscellaneous goods and services | £57.70 | £250.03 |\n| **Flexible total** | **£437.50** | **£1,895.84** |\n\nWe convert weekly to monthly by multiplying by 52 and dividing by 12. We leave out the ONS transport line, because it includes buying and running cars, and replace it with Travelcards above.\n\n## Monthly cost for a family of four in London: the full table\n\n**Illustrative example.** Assumptions are as set out above; all figures are from the sources cited in this article.\n\n| Monthly item | Type | Amount |\n|---|---|---|\n| Rent, two-bedroom (ONS, November 2026) | Fixed | £2,253.00 |\n| Council Tax, London average Band D (2026-27) | Fixed | £172.33 |\n| Energy, Ofgem typical bill (January–March 2027) | Fixed | £180.50 |\n| Water and sewerage (Water UK, 2026-27) | Fixed | £53.25 |\n| TV Licence | Fixed | £15.00 |\n| Two Zones 1–3 monthly Travelcards | Fixed | £403.20 |\n| Nursery, after funded hours and Tax-Free Childcare | Fixed | £769.93 |\n| **Fixed subtotal** | | **£3,847.21** |\n| Flexible spending (ONS, UK averages) | Flexible | £1,895.84 |\n| **Total** | | **£5,743.05** |\n| Child Benefit (two children) | Income | −£194.78 |\n| **Net monthly cost** | | **£5,548.27** |\n\n[Child Benefit](https://www.gov.uk/child-benefit/what-youll-get) is £27.05 a week for the eldest child and £17.90 for each other child. If either parent's adjusted net income is over £60,000, the [High Income Child Benefit Charge](https://www.gov.uk/child-benefit-tax-charge) claws back 1% for every £200 above that, and all of it above £80,000.\n\nSwap the flat for a three-bedroom home at the London average of £2,666 and the net monthly cost rises to about £5,961.\n\n## What this means for take-home pay\n\nThe net figure of £5,548.27 a month is £66,579 a year after tax. Using 2026/27 [Income Tax](https://www.gov.uk/income-tax-rates) and [National Insurance](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027) rates, an employee in England earning £54,800 with no pension or student loan takes home about £3,528 a month. Two such salaries give £7,056.90 a month, leaving roughly £1,500 for pension contributions, saving, holidays and the costs we could not price.\n\nThat matches the conclusion of our guide to the [salary needed to live comfortably in London](/cost-of-living/salary-to-live-comfortably-london/): a two-earner family needs at least the same salary per adult as a couple, before childcare pushes it higher.\n\n## Costs this budget does not include\n\n- **Children's travel, uniforms, after-school clubs and activities**, beyond what the ONS averages capture.\n- **Health and education spending:** the ONS suppresses these lines for this household type because too few households reported them for reliable figures.\n- **Pensions, student loans, insurance and debt repayments.**\n- **One-off moving costs** such as the tenancy deposit and first month's rent. Our [relocation budget planner](/tools/relocation-budget-planner/) helps with those.\n- **Visa-related costs.** Whether a newly arrived family can claim Child Benefit depends on residence and immigration status; GOV.UK explains [who can get Child Benefit](https://www.gov.uk/child-benefit/eligibility), checked on 21 December 2026. *Rules change often. Check the official page before you apply; this is general information, not immigration advice.*\n\n## How to bring the number down\n\n- **Rent is the biggest lever.** A two-bedroom home in Croydon averaged £661 a month less than the London figure in November 2026; a longer commute may cost some of that back in fares.\n- **Use every childcare scheme you qualify for.** Apply for the 30 hours from when your child is 23 weeks old, and check Tax-Free Childcare at the same time.\n- **Check your Council Tax band** before you sign, and claim any discount you are entitled to.\n- **Recheck prices.** Rents are updated monthly, the energy cap every three months, and childcare survey figures once a year.\n\n## Next steps\n\n1. Pick two or three boroughs and note real two- and three-bedroom rents.\n2. Get fee quotes from nurseries near those homes, then put rent, childcare and salaries into the [salary and living expense calculator](/tools/salary-living-expense-calculator/).\n3. Read our [London city guide](/cities/london/) and [London cost of living data](/cities/london/cost-of-living/), plus our guide to [childcare costs abroad](/education/childcare-costs-abroad/) if you are comparing cities.\n4. For tax, benefits or childcare eligibility, check GOV.UK or a regulated adviser. This guide is general information only.",
+  "faqs": [
+    {
+      "q": "Is £5,550 a month enough for a family of four in London?",
+      "a": "It is our illustration, not a minimum or a recommendation. It assumes a two-bedroom flat at the London average rent of £2,253 (November 2026), one child in nursery and one at a state primary school, and UK-average spending on food and leisure. A cheaper borough, a family member helping with childcare or lower everyday spending would reduce it; a three-bedroom home or a private nursery would raise it."
+    },
+    {
+      "q": "Why do you use a two-bedroom flat for four people?",
+      "a": "Many London families start in two bedrooms because three-bedroom homes cost much more: the ONS average for London was £2,666 a month in November 2026, against £2,253 for two bedrooms. We show both. If your children are older or need separate rooms, use the three-bedroom figure, which adds about £413 a month to our total."
+    },
+    {
+      "q": "Do newcomers get the 30 hours of free childcare straight away?",
+      "a": "Not automatically. GOV.UK says you need a National Insurance number to apply, both parents must be working and earning over a minimum amount, and you must live in England. You can apply from when your child is 23 weeks old. Check the eligibility questions on GOV.UK early, because the code you receive must be given to your nursery before the funded hours start."
+    },
+    {
+      "q": "What does a London state school cost?",
+      "a": "A place at a state school is free for children aged 5 to 16 in England, and children in reception, Year 1 and Year 2 at government-funded schools also get free lunches. Families still pay for uniforms, trips, after-school clubs and holiday care. There is no official London average for these, so add your own estimate. Tax-Free Childcare can be used for registered after-school and holiday clubs."
+    },
+    {
+      "q": "How often do these figures change?",
+      "a": "Often. The ONS publishes rents monthly, Ofgem changes the energy cap every three months, Council Tax and water bills change each April, and the Department for Education's childcare fee survey is published once a year. Before signing a tenancy or a nursery contract, check the latest figures through the links in this guide."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Private rent and house prices, UK: December 2026",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Price Index of Private Rents, UK: monthly price statistics (released 16 December 2026)",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Council Tax levels set by local authorities in England 2026 to 2027",
+      "publisher": "GOV.UK (MHCLG)",
+      "url": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Energy price cap to rise by 26% from January 2027",
+      "publisher": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Average annual water and sewerage bill 2026-27",
+      "publisher": "Discover Water (Water UK data)",
+      "url": "https://www.discoverwater.co.uk/annual-bill",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "TV Licence",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/tv-licence",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Adult rate prices 2026",
+      "publisher": "Transport for London",
+      "url": "https://content.tfl.gov.uk/adult-fares.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Free Childcare for Working Parents",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/free-childcare-if-working",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Tax-Free Childcare",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/tax-free-childcare",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Childcare and early years provider survey: 2025",
+      "publisher": "Department for Education (Explore education statistics)",
+      "url": "https://explore-education-statistics.service.gov.uk/find-statistics/childcare-and-early-years-provider-survey",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Types of school",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/types-of-school",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Apply for free school meals",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/apply-free-school-meals",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Family spending in the UK: April 2024 to March 2025 (and Workbook 2, Table A23)",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/expenditure/bulletins/familyspendingintheuk/latest",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Child Benefit: what you'll get",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/child-benefit/what-youll-get",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Child Benefit: who can get Child Benefit",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/child-benefit/eligibility",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "High Income Child Benefit Charge",
+      "publisher": "GOV.UK (HMRC)",
+      "url": "https://www.gov.uk/child-benefit-tax-charge",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Income Tax rates and Personal Allowances",
+      "publisher": "GOV.UK (HMRC)",
+      "url": "https://www.gov.uk/income-tax-rates",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Rates and thresholds for employers 2026 to 2027",
+      "publisher": "GOV.UK (HMRC)",
+      "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Check your Council Tax band",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/council-tax-bands",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "hasImmigrationInfo": true,
+  "factCheckNotes": [
+    "All linked pages were opened on 21 December 2026. The family, nursery hours, weeks, Travelcard zones and two-bedroom choice are our stated assumptions; every total is labelled as an illustration.",
+    "ONS rents (bulletin and PIPR dataset, released 16 Dec 2026, November 2026 data): London all sizes £2,351; London 2-bed £2,253, 3-bed £2,666; 2-bed Ealing £2,052, Lewisham £1,808, Croydon £1,592; Kensington and Chelsea £3,759 (all sizes). Borough/bedroom figures are from the dataset (Table 1), not the bulletin text. Next release 20 Jan 2027: update rent lines and totals.",
+    "Council Tax (MHCLG, 2026-27): London average area Band D £2,068; £172.33 a month is our ÷12. Real bills depend on band and borough.",
+    "Ofgem press release 25 Nov 2026: £2,166 typical annualised dual-fuel Direct Debit bill for 1 Jan–31 Mar 2027 (up 26% from £1,723). The £100 government bill payment is not included. Next cap due before 1 April 2027.",
+    "Water: £639 combined average for England and Wales, Apr 2026–Mar 2027 forecast, from Water UK via DiscoverWater (third party, industry body). We did not find an official Thames Water/London-specific figure in the page text.",
+    "TV Licence £180 (GOV.UK). TfL 2026 adult fares PDF: Zones 1–3 monthly £201.60, Zones 1–2 £171.70, Zones 1–4 £246.60; PDF has no effective date. TfL's children's fares pages returned a block page (403), so children's travel is excluded and flagged in the text.",
+    "Childcare: DfE Survey of Childcare and Early Years Providers 2025 (published 11 Dec 2025): London mean hourly fee for 2-year-olds £8.92; England means £7.18 (under 2), £7.09 (age 2), £6.78 (3–4). The 2025 fee is applied unchanged to a 2026/27 budget, which likely understates current fees. 38 weeks for the funded hours follows DfE's description of entitlements; providers can stretch hours differently.",
+    "Childcare arithmetic is ours: 50h × 48 weeks = 2,400h; 30h × 38 weeks = 1,140 funded; 1,260 paid × £8.92 = £11,239.20; Tax-Free Childcare 20% would be £2,247.84 but is capped at £2,000 a year per child (GOV.UK), so parents pay £9,239.20 (£769.93 a month). Assumes family is eligible for both schemes and the nursery charges no extras on funded hours.",
+    "Free Childcare for Working Parents (GOV.UK): ages 9 months to 4 years, England, both parents working and earning over a minimum, NI number required, apply from 23 weeks. We did not quote the income ceiling because the eligibility subpage did not load separately; check it.",
+    "Free state school place ages 5–16 (GOV.UK Types of school); infant free school meals in reception, Y1, Y2 (GOV.UK). A London-wide primary free school meals scheme was NOT verified (london.gov.uk returned 403) and is not mentioned.",
+    "ONS Family spending FYE 2025 (released 11 June 2026), Workbook 2 Table A23, two adults with two children, UK: food £98.30, clothing £25.70, household goods £55.40, communication £27.20, recreation £116.80, restaurants/hotels £56.40, misc £57.70 per week; sum £437.50. Monthly = ×52/12 (our arithmetic). Health and education are suppressed ('..'). Transport (£133.10) deliberately excluded and replaced by Travelcards.",
+    "Child Benefit £27.05 eldest / £17.90 others per week (GOV.UK); £194.78 a month is our ×52/12. HICBC: threshold £60,000, 1% per £200, fully withdrawn at £80,000.",
+    "Take-home: £54,800 gross, England 2026/27, no pension/student loan: tax £9,352, employee NI £3,106.60 (8% £12,570–£50,270, 2% above), take-home £42,341.40 (£3,528.45 a month) — our arithmetic, consistent with article #1. Two earners £7,056.90; minus £5,548.27 leaves about £1,508.",
+    "Totals: fixed £3,847.21; flexible £1,895.84; total £5,743.05; net of Child Benefit £5,548.27 (£66,579 a year); with 3-bed rent +£413 = £5,961.27 net.",
+    "Immigration-adjacent line: Child Benefit eligibility for new arrivals links to GOV.UK's eligibility page with the standard disclaimer; hasImmigrationInfo set to true for that reason."
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "n": 12,
+  "pillar": "COST_OF_LIVING",
+  "slug": "compare-job-offers-across-countries",
+  "title": "Is a job offer abroad worth it? How to compare salaries across countries",
+  "primaryKeyword": "how to compare salaries between countries",
+  "secondaryKeywords": [
+    "compare job offers abroad",
+    "gross vs net salary by country",
+    "salary comparison PPP",
+    "is a job offer abroad worth it",
+    "tax wedge by country",
+    "international salary comparison"
+  ],
+  "metaTitle": "How to compare salaries between countries (2026 guide)",
+  "metaDescription": "A 7-step method to compare job offers abroad: net pay, employer pension, benefits, health costs, PPP and currency risk, with an OECD-based worked example.",
+  "summary": "- Compare net pay, not gross: in OECD 2025 data, income tax and employee contributions at the average wage ranged from 23.1% (UK) to 38.7% (Germany) of gross pay.\n- Add what the employer pays on top (pension, allowances) and subtract costs the offer pushes onto you, such as health insurance premiums or cover for dependants.\n- Convert with purchasing power parity to see what the money buys, but price housing separately with local rents.\n- In our illustration, a Dutch average wage looks 6% higher than the UK's at market rates, is almost level after tax and about 6% ahead at PPP, before health premiums.\n- Exchange rates move: USD 100,000 was worth about £4,500 less at 2025 average rates than at 2023 rates.",
+  "body": "To compare salaries between countries, stop looking at the headline number. Work out what each offer leaves you after income tax and social contributions, add the parts of the package that are not paid as salary (pension, housing, health cover), subtract the costs the offer makes you pay yourself, and only then adjust for price levels and currency risk. Two offers that look 6% apart on paper can end up level, or reversed, once you do this.\n\nThis guide sets out the seven steps we use, the official data behind each one and a worked comparison built only on published figures. Our [salary and living expense calculator](/tools/salary-living-expense-calculator/) runs the same steps for your own numbers.\n\n## Why the headline salary misleads\n\nA gross salary is a number set by the employer's local market, the local tax system and the local way of packaging pay. Three things change between countries:\n\n- **How much tax and social contribution comes off.** Some countries collect most of it from employees, others from employers, and the mix changes what reaches your bank account.\n- **What the salary is expected to cover.** In one country health care is funded through tax; in another you pay a separate premium. In one, the employer pays into a pension; in another, an end-of-service payment replaces it.\n- **What the money buys.** A euro in Amsterdam and a pound in London buy different amounts of rent, food and transport, and exchange rates move.\n\nNone of this is visible in a job advert. It has to be worked out.\n\n## How to compare salaries between countries: seven steps\n\n### 1. Convert gross pay to net pay\n\nStart with each country's official tax rates, not a rule of thumb. The UK's rates for 2026/27, for example, are listed on [GOV.UK](https://www.gov.uk/income-tax-rates): a £12,570 Personal Allowance, 20% up to £50,270, 40% up to £125,140 and 45% above that, with employee National Insurance on top. The United Arab Emirates, by contrast, [does not levy income tax on individuals](https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes), according to the UAE government portal. Our guide to [tax-free salary countries](/where-to-live/tax-free-salary-countries-explained/) covers what that does and does not mean.\n\nFor a first comparison across many countries, the OECD's *Taxing Wages* series is the best official benchmark. It models a single worker with no children earning the national average wage and reports how much goes in income tax and employee social security contributions. The [2025 figures from the OECD's labour taxation database](https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_WAGES_COMP@DF_TW_COMP,/all?startPeriod=2025&format=csvfilewithlabels) show:\n\n| Country (2025, single, average wage) | Income tax + employee contributions, % of gross pay | Employer social contributions, % of gross pay |\n|---|---|---|\n| Australia | 23.5% | 6.1% |\n| Canada | 25.6% | 9.6% |\n| Ireland | 25.1% | 11.2% |\n| Netherlands | 27.9% | 12.6% |\n| Portugal | 24.9% | 23.8% |\n| United Kingdom | 23.1% | 13.7% |\n| United States | 24.3% | 8.1% |\n| Germany | 38.7% | 20.9% |\n| OECD average | 25.1% | 16.6% |\n\nThese are averages for one household type at one income level. Rates rise with income in most countries, and children, a working partner or local deductions change them. Use the table to see the scale of the difference, then check the national tax authority for your own figures.\n\nWatch for special regimes for people moving in. The Netherlands, for example, has an [Expat Scheme (the 30% facility)](https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility) for recruits with specific expertise who meet a salary threshold; the Dutch Tax Administration says a decision lasts up to 5 years. If an offer depends on such a scheme, ask the employer whether it has been approved and when it ends.\n\n### 2. Look at what the employer pays on top\n\nThe employer column in the table matters because it shows where the cost of social protection sits. Where employer contributions are high, as in Portugal and Germany, part of your pension and social insurance is paid without appearing on your payslip. Where they are low, you may need to fund more yourself.\n\nPensions are the clearest example. In the UK, an employer must pay at least [3% of qualifying earnings into an automatic-enrolment pension](https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay), with a total minimum of 8%; in most schemes contributions are based on earnings between £6,240 and £50,270 a year. Other countries use compulsory private funds, state schemes or, in the UAE, an end-of-service gratuity for many expatriate employees (see our [UAE gratuity guide](/career/uae-end-of-service-gratuity/)). Write down, for each offer, what goes into retirement savings each year and who pays it. Our guide to [pensions when moving abroad](/money/pensions-moving-abroad/) explains what happens to what you have already built up.\n\n### 3. Value the benefits in cash\n\nList every non-salary item and give it a yearly value: housing allowance, school fees, flights home, relocation lump sum, health insurance, transport allowance, bonus. Then ask two questions of each: is it guaranteed, and is it taxed? A housing allowance that is taxable in one country and paid in kind in another is not worth the same.\n\nFor packages in the Gulf, where allowances can be a large share of pay, our [UAE salary package guide](/career/uae-salary-package-explained/) breaks down the usual components. If something you need is missing, it can be negotiated; see our guide to [negotiating a relocation package](/career/negotiate-relocation-package/).\n\n### 4. Subtract the costs the offer pushes onto you\n\nSome costs that are invisible at home become yours abroad. Health care is the biggest. Everyone who lives or works in the Netherlands must take out [standard health insurance](https://www.government.nl/topics/health-insurance/standard-health-insurance) and pay a fixed premium to the insurer, on top of an income-related contribution that the employer remits. The Dutch government puts the [average premium at €1,884 for 2026](https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering) (about €157 a month) and €2,038 for 2027, with a compulsory annual excess of €385.\n\nIn Dubai, the UAE government portal says employers must insure employees, but [sponsors must insure their resident dependants](https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance). If you are bringing a family on an employer package that covers only you, that is a real annual cost. Visa fees, deposits and school fees belong here too; our guide to the [hidden costs of living abroad](/cost-of-living/hidden-costs-living-abroad/) lists them.\n\n### 5. Adjust for price levels, not just exchange rates\n\nNow convert both net figures into one unit. A market exchange rate tells you what your money is worth when you move it; a purchasing power parity (PPP) rate tells you what it buys where you spend it. Our explainer on [purchasing power parity](/cost-of-living/purchasing-power-parity-explained/) covers the difference in detail.\n\nThe World Bank publishes a PPP conversion factor for household consumption. Its figures for 2025, [last updated on 16 December 2026](https://api.worldbank.org/v2/country/GBR;ARE;CAN;AUS;NLD;PRT;IRL;SGP/indicator/PA.NUS.PRVT.PP?format=json&mrv=3&per_page=100), are 0.70 pounds per international dollar for the UK and 0.77 euros for the Netherlands, against [2025 average market rates](https://api.worldbank.org/v2/country/GBR;ARE;CAN;AUS;NLD;PRT;IRL;SGP/indicator/PA.NUS.FCRF?format=json&mrv=3&per_page=100) of 0.76 pounds and 0.88 euros per US dollar.\n\nPPP is a national average and includes rents across a whole country. Capital-city rents can be far above it, so treat housing separately using local rent data, as our guide to [comparing the cost of living between countries](/cost-of-living/compare-cost-of-living-between-countries/) recommends.\n\n### 6. Price in currency risk\n\nIf you are paid in one currency and spend, save or repay debts in another, the exchange rate is a cost that can move against you. The World Bank's annual averages show that one US dollar bought £0.80 in 2023 but £0.76 in 2025. On those averages, a salary of USD 100,000 was worth about £80,450 in 2023 and £75,950 in 2025: roughly £4,500 less for the same pay, with no change in the job.\n\nSome currencies barely move against the dollar. The UAE dirham's official rate was AED 3.6725 per US dollar in each of 2023, 2024 and 2025, according to the same World Bank series. That limits the risk against the dollar, but not against your home currency if it is the pound, euro or anything else. Our guide to [currency risk for expats](/money/currency-risk-expats/) covers ways people manage this.\n\n### 7. Compare what is left\n\nFinally, line up the offers: net pay, plus guaranteed benefits, minus costs you now carry, expressed in the same unit, with a note of the currency exposure. The best offer is the one with the larger amount left after your realistic housing and fixed costs, not the bigger gross number.\n\n## Illustrative example: average wage in the UK and the Netherlands\n\nThis illustration uses only figures cited above. It compares a single person with no children earning exactly the national average wage in each country in 2025, as modelled by the OECD. It is not a forecast of any real offer.\n\n**Assumptions:** OECD 2025 gross and net pay for a single worker at 100% of the average wage; World Bank 2025 average market exchange rates and household-consumption PPP factors; no pension contributions beyond those in the OECD model; no benefits in kind.\n\n| Step | United Kingdom | Netherlands |\n|---|---|---|\n| Gross pay (local currency) | £55,983 | €69,029 |\n| Gross pay at 2025 market rate | USD 73,712 | USD 78,001 |\n| Net pay after tax and employee contributions | £43,027 | €49,794 |\n| Net pay at 2025 market rate | USD 56,654 | USD 56,266 |\n| Net pay at 2025 PPP (international dollars) | 61,334 | 64,891 |\n\nAt market exchange rates, the Dutch gross salary looks about 6% higher. After tax, the two are almost level. After adjusting for price levels, the Dutch salary buys about 6% more.\n\nThen apply step 4. If you treat the average Dutch health premium of €1,884 (2026) as an extra cost that a UK employee does not pay, Dutch net pay falls to €47,910, or about 62,436 at PPP, and the advantage shrinks to under 2%. We have not added rent, pensions or benefits; in a real comparison those would often decide the result. In the UK case, for instance, the employer's minimum pension contribution on £55,983 would be about £1,321 a year (3% of earnings between £6,240 and £50,270).\n\n## Common mistakes\n\n- **Comparing gross with gross.** As the example shows, tax alone can wipe out a 6% gap.\n- **Using today's exchange rate as if it were fixed.** Run your sums at a rate 10% worse too.\n- **Using national PPP for a capital-city job.** Check local rents separately.\n- **Counting non-guaranteed bonuses as salary.** Value them at zero first, then see what changes.\n- **Forgetting the family.** Health cover, school fees and a partner's ability to work can matter more than the salary gap.\n\nThis guide is general information, not tax or financial advice. For a decision that depends on the detail, speak to a regulated tax adviser in each country.\n\n## Next steps\n\n1. Get each employer to confirm the full package in writing, including pension, allowances and what is taxable.\n2. Run both offers through our [salary and living expense calculator](/tools/salary-living-expense-calculator/), using real rents for the areas you would live in.\n3. Compare the two cities side by side with our [city comparison tool](/tools/city-comparison/).\n4. Read our [methodology](/methodology/) to see which sources and assumptions sit behind our figures.",
+  "faqs": [
+    {
+      "q": "Should I compare job offers using exchange rates or PPP?",
+      "a": "Use both, for different questions. The market exchange rate shows what your pay is worth when you move money home, repay a loan or save in another currency. PPP shows what the pay buys where you live and spend it. If you plan to spend almost everything locally, PPP is the better guide to living standards; if you plan to send money home, the market rate matters more."
+    },
+    {
+      "q": "Is a tax-free salary always worth more?",
+      "a": "Not automatically. No income tax raises take-home pay, but the package may not include things that are funded through tax or contributions elsewhere, such as health cover for dependants, a state pension or subsidised schooling. Add those costs back before comparing, and check whether your home country could still tax you, which depends on residence rules and your nationality."
+    },
+    {
+      "q": "How should I value a housing allowance?",
+      "a": "Value it at what it actually pays towards rent you would really choose, after any tax on it. Check whether it is guaranteed for the whole contract, whether it rises with rents and whether it counts towards pension or end-of-service calculations. A generous allowance that covers only a small flat in an expensive city is worth less than its headline figure."
+    },
+    {
+      "q": "Where can I find official tax rates for another country?",
+      "a": "Start with the national tax authority, which publishes current bands and allowances, usually in English. For a quick comparison across many countries, the OECD's Taxing Wages data shows average income tax and social contribution rates at different income levels. Use it to see the scale, then confirm your own case with the tax authority or a regulated adviser."
+    },
+    {
+      "q": "How much should the salary rise to make a move worthwhile?",
+      "a": "There is no fixed percentage, because the answer depends on tax, housing, family costs and the currency you are paid in. Work out what is left each month after tax, rent and fixed costs in both places, add the value of guaranteed benefits, then decide what margin you need to cover the move itself and the risk of exchange-rate swings."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Labour taxation – OECD comparative country indicators (Taxing Wages), 2025 data",
+      "publisher": "OECD",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_WAGES_COMP@DF_TW_COMP,/all?startPeriod=2025&format=csvfilewithlabels",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "PPP conversion factor, household final consumption expenditure (PA.NUS.PRVT.PP)",
+      "publisher": "World Bank (International Comparison Program, World Development Indicators)",
+      "url": "https://api.worldbank.org/v2/country/GBR;ARE;CAN;AUS;NLD;PRT;IRL;SGP/indicator/PA.NUS.PRVT.PP?format=json&mrv=3&per_page=100",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Official exchange rate, LCU per US$, period average (PA.NUS.FCRF)",
+      "publisher": "World Bank (World Development Indicators)",
+      "url": "https://api.worldbank.org/v2/country/GBR;ARE;CAN;AUS;NLD;PRT;IRL;SGP/indicator/PA.NUS.FCRF?format=json&mrv=3&per_page=100",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Income Tax rates and Personal Allowances",
+      "publisher": "GOV.UK (HMRC)",
+      "url": "https://www.gov.uk/income-tax-rates",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Workplace pensions: what you, your employer and the government pay",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Other taxes in the UAE",
+      "publisher": "The Official Portal of the UAE Government (u.ae)",
+      "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Getting a health insurance",
+      "publisher": "The Official Portal of the UAE Government (u.ae)",
+      "url": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Standard health insurance",
+      "publisher": "Government of the Netherlands",
+      "url": "https://www.government.nl/topics/health-insurance/standard-health-insurance",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Hoeveel premie betaal ik voor mijn zorgverzekering?",
+      "publisher": "Rijksoverheid (Government of the Netherlands)",
+      "url": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Can I apply for the Expat Scheme (30% facility)?",
+      "publisher": "Belastingdienst (Netherlands Tax Administration)",
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "All sources were opened on 21 December 2026. The OECD's main website (oecd.org) returned a 403 block page, so Taxing Wages figures were taken from the OECD's official SDMX data API (dataflow DSD_TAX_WAGES_COMP@DF_TW_COMP, 2025, single person no children, 100% of average wage, observation status 'normal'). An editor may prefer to swap the API link for the matching OECD Data Explorer page or the Taxing Wages 2026 publication page.",
+    "OECD table values (2025, % of gross wage): income tax + employee SSC (measure AV_RITEESSC) AUS 23.5, CAN 25.6, IRL 25.1, NLD 27.9, PRT 24.9, GBR 23.1, USA 24.3, DEU 38.7, OECD average 25.1; employer SSC (AV_R_EMPER_SSC) AUS 6.1, CAN 9.6, IRL 11.2, NLD 12.6, PRT 23.8, GBR 13.7, USA 8.1, DEU 20.9, OECD average 16.6. Australia's 6.1% employer figure is as reported by the OECD (it may reflect payroll taxes); superannuation guarantee rates were not checked because ato.gov.au returned 'Access Denied'.",
+    "Worked example inputs: OECD 2025 gross/net for single at average wage: UK £55,982.6 / £43,027.3; NL €69,028.5 / €49,793.7. World Bank (last updated 16 Dec 2026) 2025 PPP household consumption: GBR 0.701529, NLD 0.767344; 2025 official exchange rate per USD: GBP 0.759474, EUR 0.884969. Conversions, percentage gaps (+5.8% gross, -0.7% net at market rates, +5.8% at PPP, +1.8% after premium) and the £1,321 UK minimum employer pension are our own arithmetic. Mixing 2025 pay with the 2026 Dutch premium is flagged in the text as illustrative.",
+    "Check whether the OECD net-income figure for the Netherlands already deducts the nominal health insurance premium (we believe Taxing Wages treats it as a non-tax payment outside the tax wedge, but did not confirm this). If it is already included, remove the 'apply step 4' paragraph's deduction.",
+    "Exchange-rate illustration: World Bank GBP per USD annual averages 0.804539 (2023) and 0.759474 (2025); USD 100,000 = £80,454 vs £75,947, difference ≈ £4,506 (our arithmetic). AED 3.6725 per USD in 2023-2025 from the same series; we avoided calling it a 'peg' because no official peg page was opened.",
+    "UK: 2026/27 tax bands from GOV.UK income-tax-rates. Auto-enrolment minimums (employer 3%, total 8%, 'from April 2019') and qualifying earnings band £6,240-£50,270 from GOV.UK workplace pensions page.",
+    "Netherlands: average nominal premium €1,884 for 2026 (€157/month) and €2,038 for 2027, compulsory excess €385, from Rijksoverheid Q&A page (Dutch). Expat Scheme duration up to 5 years from Belastingdienst; salary thresholds not quoted because the table values did not render in our fetch.",
+    "UAE: 'does not levy income tax on individuals' (u.ae other taxes page); 'employers are required to provide health insurance coverage for their employees. Sponsors are required to get insurance cover for their resident dependents' in Dubai (u.ae health insurance page)."
+  ]
+}
