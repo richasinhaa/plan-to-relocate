@@ -11,7 +11,7 @@ A global relocation decision platform that helps people decide where to live, wo
 | 1. Business & market validation | [docs/phase-1-business-validation.md](docs/phase-1-business-validation.md) | Approved (Option 1 beachhead) |
 | 2. Brand identity & domain | [brand/brand-foundation.md](brand/brand-foundation.md) · [visual sheet](brand/brand-guidelines.html) | Approved |
 | 3. Website architecture | [docs/phase-3-website-architecture.md](docs/phase-3-website-architecture.md) · [draft data model](docs/architecture/schema.prisma) | Approved |
-| 4. Keyword research & first 100 articles | [docs/phase-4-content-roadmap.md](docs/phase-4-content-roadmap.md) · Admin → Content roadmap | Draft, awaiting approval |
+| 4. Keyword research & first 100 articles | [docs/phase-4-content-roadmap.md](docs/phase-4-content-roadmap.md) · Admin → Content roadmap | Approved |
 | 5. Homepage & website design | Built: public site, tools and admin (`src/`) | Ready to deploy |
 | 6. Interactive tools | 3 tools built (`/tools/`) | Ready to deploy |
 | 7. SEO, analytics & AdSense | — | Not started |

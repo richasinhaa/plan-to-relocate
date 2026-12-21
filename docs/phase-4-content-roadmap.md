@@ -1,6 +1,6 @@
 # Phase 4: Keyword map and the first 100 articles
 
-**Status:** draft for approval · generated from `src/content/roadmap.json` (run `node scripts/roadmap-doc.mjs` after editing it).
+**Status:** approved · generated from `src/content/roadmap.json` (run `node scripts/roadmap-doc.mjs` after editing it).
 
 ## How this was built
 - **No invented numbers.** Search volumes, keyword difficulty and CPC are not shown, because they can only come from your Keyword Planner / SEO-tool exports. Every keyword below is marked *to be validated*. Once exports arrive, reorder within each wave by demand; drop any keyword with no measurable demand.
