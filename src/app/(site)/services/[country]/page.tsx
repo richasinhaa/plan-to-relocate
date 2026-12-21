@@ -8,6 +8,8 @@ import { Prose } from "@/components/prose";
 import { SourcesList } from "@/components/article/parts";
 import { CommercialDisclosure, ProviderCard } from "@/components/services";
 import { pageMetadata } from "@/lib/seo";
+import { MoveHelpForm } from "@/components/leads";
+import { leadDestinations } from "@/lib/leads";
 import { SERVICE_CATEGORIES, providersFor, serviceCountry, serviceGuidance } from "@/lib/services";
 
 type Props = { params: Promise<{ country: string }> };
@@ -31,6 +33,7 @@ export default async function ServicesCountry({ params }: Props) {
   const g = serviceGuidance(c.slug);
   const providers = await providersFor(c.iso);
   if (!g && providers.length === 0) notFound();
+  const destinations = await leadDestinations();
   const commercial = providers.some((p) => p.affiliateUrl || p.sponsored);
   const cats = SERVICE_CATEGORIES.filter((cat) => providers.some((p) => p.category === cat.key) || g?.checks.some((k) => k.category === cat.key));
   const sources = (g?.sources ?? []).map((s, i) => ({ ...s, id: String(i), accessedOn: new Date(s.accessedOn) })) as unknown as Source[];
@@ -43,6 +46,7 @@ export default async function ServicesCountry({ params }: Props) {
         {g && <Prose markdown={g.intro} />}
         {commercial && <CommercialDisclosure className="mt-6" />}
         <nav aria-label="On this page" className="mt-8 flex flex-wrap gap-2">
+          <a href="#get-help" className="rounded-full bg-orange-500 px-4 py-2 text-sm font-semibold text-white hover:bg-orange-600">Get help with your move</a>
           {cats.map((cat) => (
             <a key={cat.key} href={`#${cat.key.toLowerCase()}`} className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:border-navy-700/40">
               {cat.label}
@@ -70,6 +74,12 @@ export default async function ServicesCountry({ params }: Props) {
           </section>
         );
       })}
+
+      <section id="get-help" className="mt-16 max-w-3xl scroll-mt-24">
+        <h2 className="text-2xl font-bold">Want help finding checked providers in {c.inName}?</h2>
+        <p className="mt-2 text-slate-600">Tell us what you need. We reply by email, and only pass your request to providers if you tick the box.</p>
+        <div className="mt-5"><MoveHelpForm destinations={destinations} to={c.slug} compact /></div>
+      </section>
 
       <div className="max-w-3xl">
         <SourcesList sources={sources} />

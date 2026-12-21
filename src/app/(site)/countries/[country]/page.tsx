@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ExternalLink } from "lucide-react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { LeadCta } from "@/components/lead-cta";
 import { Badge, Card, Container, Disclaimer, LinkCard, Notice, PageHeader } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { prisma } from "@/lib/db";
@@ -86,6 +87,7 @@ export default async function CountryPage({ params }: Props) {
               </div>
             </section>
           )}
+          <LeadCta className="mt-10" to={c.slug} toName={c.name} />
           <Disclaimer>
             Visa and residency rules change often. Always check the official government website before making plans. General information only, not
             legal or immigration advice.

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { LeadCta } from "@/components/lead-cta";
 import { ArticleCard, Container, Disclaimer, LinkCard } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { JsonLd } from "@/components/json-ld";
@@ -147,6 +148,8 @@ export default async function ArticlePage({ params }: Props) {
               ? "Immigration rules change often. This is a summary for general information: always check the official government source linked above before making plans."
               : "General information only. Not financial, tax, legal or immigration advice."}
           </Disclaimer>
+
+          <LeadCta className="mt-10" to={a.countries.length === 1 ? a.countries[0].slug : undefined} toName={a.countries.length === 1 ? a.countries[0].name : undefined} />
 
           <section id="share" aria-label="Share this guide" className="mt-10 scroll-mt-24 rounded-3xl border border-slate-200/80 bg-slate-50/70 p-5 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-3">

@@ -26,7 +26,7 @@ export async function publicPaths(): Promise<Set<string>> {
     prisma.comparison.findMany({ where: { status: "PUBLISHED" }, select: { slug: true } }),
     prisma.author.findMany({ select: { slug: true } }),
   ]);
-  const paths = new Set<string>(["/", "/tools/", "/search/", "/relocation-planner/"]);
+  const paths = new Set<string>(["/", "/tools/", "/search/", "/relocation-planner/", "/get-relocation-help/"]);
   if (countries.length) paths.add("/countries/");
   if (cities.length) paths.add("/cities/");
   if (comparisons.length) paths.add("/compare/");

@@ -2,6 +2,7 @@ import { LogoReversed } from "./logo";
 import { liveServiceCountries } from "@/lib/services";
 import { prisma } from "@/lib/db";
 import Link from "next/link";
+import { UpdatesForm } from "@/components/leads";
 import { ArrowRight } from "lucide-react";
 import { TOOLS } from "@/lib/tools/registry";
 
@@ -23,7 +24,7 @@ export async function SiteFooter() {
   const year = new Date().getUTCFullYear();
   const cols: { heading: string; links: { label: string; href: string }[] }[] = [
     ...(destinations.length > 0 ? [{ heading: "Destinations", links: destinations }] : []),
-    { heading: "Tools", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/` })), { label: "Printable relocation planner (PDF)", href: "/relocation-planner/" }, { label: "Methodology", href: "/methodology/" }] },
+    { heading: "Tools", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/` })), { label: "Printable relocation planner (PDF)", href: "/relocation-planner/" }, { label: "Get help with your move", href: "/get-relocation-help/" }, { label: "Methodology", href: "/methodology/" }] },
     {
       heading: "Company",
       links: [
@@ -63,6 +64,9 @@ export async function SiteFooter() {
             <Link href="/contact/" className="mt-4 inline-flex rounded-full border border-white/15 px-4 py-2 text-sm text-white transition hover:bg-white/5">
               Contact us
             </Link>
+            <div className="mt-8">
+              <UpdatesForm dark label="New guides and checklists by email" />
+            </div>
           </div>
           {cols.map((c) => (
             <div key={c.heading}>

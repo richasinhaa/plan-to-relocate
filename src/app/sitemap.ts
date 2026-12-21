@@ -37,6 +37,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...(services.length ? [u("/services/"), ...services.map((c) => u(`/services/${c.slug}/`))] : []),
     u("/tools/"),
     u("/relocation-planner/"),
+    u("/get-relocation-help/"),
     ...TOOLS.map((t) => u(`/tools/${t.slug}/`)),
     ...(authors.length ? [u("/authors/")] : []),
     ...authors.map((a) => u(`/authors/${a.slug}/`)),

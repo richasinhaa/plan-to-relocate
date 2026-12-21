@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { UpdatesForm } from "@/components/leads";
+import { LeadCta } from "@/components/lead-cta";
 import { CalendarCheck, Download, FileCheck2, Home, ListChecks, Phone, Wallet } from "lucide-react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Container, PageHeader } from "@/components/ui";
@@ -43,6 +45,10 @@ export default function RelocationPlannerPage() {
         </div>
       </PageHeader>
 
+      <div className="mb-12 max-w-xl rounded-3xl border border-slate-200 bg-white/70 p-5">
+        <UpdatesForm label="Want the next edition and new checklists by email? (optional)" />
+      </div>
+
       <h2 className="text-2xl font-bold">What&apos;s inside</h2>
       <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {INSIDE.map(({ icon: Icon, title, text }) => (
@@ -68,6 +74,8 @@ export default function RelocationPlannerPage() {
           </p>
         </div>
       </section>
+
+      <LeadCta className="mt-12" />
 
       <JsonLd
         data={{

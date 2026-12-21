@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { LeadCta } from "@/components/lead-cta";
 import { ArrowRight } from "lucide-react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { ArticleCard, Badge, Card, Container, Notice, PageHeader, PrimaryButton } from "@/components/ui";
@@ -168,6 +169,8 @@ export default async function CityPage({ params }: Props) {
           )}
         </aside>
       </div>
+
+      <LeadCta className="mt-12" to={c.country.slug} toName={c.name} />
 
       <JsonLd
         data={{

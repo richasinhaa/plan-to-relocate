@@ -221,6 +221,8 @@ PlanToRelocate is responsible for this website. You can contact us about privacy
 ## What we collect
 
 - **Messages you send us.** If you use our contact form, we keep your name, email address, message and any page link you add so we can reply. To limit spam, we also store a one-way scrambled (hashed) version of your IP address, which cannot be turned back into the address.
+- **Help requests.** If you use a "Get help with your move" form, we keep your name, email address, any phone number you add, where you are moving from and to, when, who is moving, the services you need, your notes, which boxes you ticked and the page you sent it from, plus a hashed version of your IP address (to limit spam). We use this to reply to you. If you tick the box that allows it, we pass your request to up to three providers we have checked for your move, so they can contact you, and we may receive a referral fee from them. We never share it without that permission.
+- **Email updates.** If you sign up for updates, we keep your email address, the destination you chose (if any) and the page you signed up on, and we email you new guides and checklists. You can unsubscribe at any time.
 - **Comments.** If you comment on a guide, we keep the name you choose to show, your comment and a hashed version of your IP address (to limit spam). We don't ask for your email address. Comments are published only after we review them, and approved comments are public. To have your comment removed, use our [contact form](/contact/?topic=Privacy%20request) and include the page link.
 - **Likes.** If you mark a guide as helpful, we set a cookie (\`ptr_vid\`) holding a random ID so the site remembers your like and counts each browser once. We store only a hashed version of that ID, and it isn't linked to anything else about you.
 - **Usage data.** If analytics is enabled, Google Analytics 4 collects information about how the site is used, such as pages viewed, approximate location (country/region) and device type. We do not use it to identify you personally.
@@ -231,21 +233,22 @@ PlanToRelocate is responsible for this website. You can contact us about privacy
 ## Why we use it (legal basis)
 
 - To reply to you (legitimate interests).
+- To pass your help request to providers, and to send you email updates (your consent, which you can withdraw at any time).
 - To understand and improve the site (consent, where required, otherwise legitimate interests).
 - To show advertising that funds the site (consent for personalised ads where required).
 - To keep the site secure (legitimate interests).
 
 ## Who we share it with
 
-We use service providers who process data on our behalf: Railway (hosting), Cloudflare (content delivery and security), Google (analytics and advertising) and our email provider. Some of these providers may process data outside your country. Where that happens, they rely on recognised safeguards such as standard contractual clauses. We do not sell personal data.
+We use service providers who process data on our behalf: Railway (hosting), Cloudflare (content delivery and security), Google (analytics and advertising) and our email provider. Some of these providers may process data outside your country. Where that happens, they rely on recognised safeguards such as standard contractual clauses. If you ask us to, we also pass your help request to up to three relocation providers, who then handle your details under their own privacy policies. We don't sell personal data or share it with anyone else for their marketing.
 
 ## How long we keep it
 
-Messages are kept for as long as needed to deal with your request and then for up to two years. Comments stay on the page they were posted on until you ask us to remove them or we take them down; comments we don't publish are deleted, and those marked as spam are removed automatically after 30 days. Analytics data is kept according to the retention setting in Google Analytics (we use the shortest period that meets our needs). Server logs are kept for a short period by our hosting providers.
+Messages and help requests are kept for as long as needed to deal with your request and then for up to two years. Email update sign-ups are kept until you unsubscribe. Comments stay on the page they were posted on until you ask us to remove them or we take them down; comments we don't publish are deleted, and those marked as spam are removed automatically after 30 days. Analytics data is kept according to the retention setting in Google Analytics (we use the shortest period that meets our needs). Server logs are kept for a short period by our hosting providers.
 
 ## Your rights
 
-Depending on where you live, you may have the right to access, correct, delete or restrict the use of your personal data, to object to its use, and to withdraw consent at any time. To make a request, use our [contact form](/contact/?topic=Privacy%20request) and choose **Privacy request**. You can also complain to your local data protection authority.
+Depending on where you live, you may have the right to access, correct, delete or restrict the use of your personal data, to object to its use, and to withdraw consent at any time. To make a request, or to unsubscribe from email updates, use our [contact form](/contact/?topic=Privacy%20request) and choose **Privacy request**. You can also complain to your local data protection authority.
 
 ## Changes
 
@@ -335,7 +338,7 @@ Use our [contact form](/contact/).
     updated: "2026-12-21",
     ads: false,
     body: `
-PlanToRelocate is free to read. We pay for research, fact-checking and hosting in three ways, and none of them decides what our guides say.
+PlanToRelocate is free to read. We pay for research, fact-checking and hosting in four ways, and none of them decides what our guides say.
 
 ## Advertising
 
@@ -349,11 +352,15 @@ Some links to companies, such as money transfer services or insurers, are affili
 
 Companies can ask to appear in [Find relocation services](/services/). We list only providers we have checked on the official register for their country and type of service, and we say what we checked and when. Some listings are paid; they are labelled **Sponsored**.
 
+## Referrals
+
+If you ask for [help with your move](/get-relocation-help/) and tick the box that allows it, we may pass your request to up to three providers we have checked, and they may pay us a referral fee. We never pass on your details without that permission, and a fee never decides which providers we suggest.
+
 ## What stays independent
 
 - Facts, figures and advice in our guides come from official sources and our own fact-checking, never from partners.
 - No company pays to be mentioned in a guide or to change what it says. If a guide mentions a partner, it is because it is relevant, and the link is labelled.
-- We don't rank providers as "best" and we don't sell readers' personal data.
+- We don't rank providers as "best", we don't sell readers' personal data, and we share a request with a provider only when the reader asks us to.
 
 Questions or a concern about a listing? Use our [contact form](/contact/).
 `,

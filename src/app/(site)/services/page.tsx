@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LeadCta } from "@/components/lead-cta";
 import { notFound } from "next/navigation";
 import { ArrowRight, BadgeCheck, Building2, ShieldCheck } from "lucide-react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
@@ -49,6 +50,8 @@ export default async function ServicesHub() {
           );
         })}
       </div>
+
+      <LeadCta className="mt-12" />
 
       <section className="mt-14 grid grid-cols-1 gap-4 md:grid-cols-3">
         {[

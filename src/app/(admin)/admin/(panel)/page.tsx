@@ -18,12 +18,24 @@ export default async function Dashboard() {
       prisma.city.count({ where: { status: "PUBLISHED" } }),
       prisma.costItem.count({ where: { status: "VERIFIED" } }),
       prisma.costItem.count({ where: { status: "DRAFT" } }),
+      prisma.lead.count({ where: { kind: "MOVE_HELP", status: "NEW" } }),
+      prisma.lead.count({ where: { updatesConsent: true, status: { not: "SPAM" } } }),
     ]),
   ]);
-  const [pub, drafts, cities, verified, unverified] = counts;
+  const [pub, drafts, cities, verified, unverified, newLeads, subscribers] = counts;
   const passed = checks.filter((c) => c.status === "pass").length;
   return (
     <AdminPage title="Dashboard">
+      <div className="mb-3 grid grid-cols-2 gap-3">
+        <Link href="/admin/leads/" className="rounded-xl border border-orange-200 bg-orange-50 p-4 hover:bg-orange-100">
+          <div className="text-xs text-orange-800">New help requests</div>
+          <div className="tabular mt-1 text-2xl font-bold text-orange-900">{newLeads}</div>
+        </Link>
+        <Link href="/admin/leads/?tab=updates" className="rounded-xl border border-slate-200 bg-white p-4 hover:bg-slate-50">
+          <div className="text-xs text-slate-500">Email list</div>
+          <div className="tabular mt-1 text-2xl font-bold">{subscribers}</div>
+        </Link>
+      </div>
       <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-5">
         {[
           ["Published articles", pub],

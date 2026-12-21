@@ -560,3 +560,47 @@ model ServiceProvider {
 
   @@index([published, category])
 }
+
+enum LeadKind {
+  MOVE_HELP // "Get help with your move" request
+  UPDATES // email updates signup only
+}
+
+enum LeadStatus {
+  NEW
+  CONTACTED
+  REFERRED
+  CLOSED
+  SPAM
+}
+
+/// A reader who asked for help with a move or for email updates.
+/// Details go to a provider only if shareConsent is true.
+model Lead {
+  id             String     @id @default(cuid())
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+  kind           LeadKind
+  status         LeadStatus @default(NEW)
+  name           String?
+  email          String
+  phone          String?
+  fromCountry    String?
+  toCountry      String? // country slug, or "other"
+  toCity         String?
+  moveWindow     String?
+  household      String?
+  services       String[] // ServiceCategory keys
+  notes          String?
+  shareConsent   Boolean    @default(false) // may pass the request to up to three checked providers
+  updatesConsent Boolean    @default(false) // may email guide and checklist updates
+  sourcePath     String?
+  ipHash         String?
+  adminNote      String?
+  referredTo     String?
+
+  @@index([status, createdAt])
+  @@index([kind, createdAt])
+  @@index([email])
+  @@index([ipHash, createdAt])
+}
