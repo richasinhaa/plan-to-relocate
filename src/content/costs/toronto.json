@@ -1,0 +1,98 @@
+[
+  {
+    "key": "transit_single_ticket",
+    "value": 3.3,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Toronto Transit Commission – Fares and passes (pay-as-you-go fares)",
+    "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Standard adult single fare on the TTC (flat fare across Toronto, includes a two-hour transfer), paid with a PRESTO card or Interac debit/credit contactless. Cash and PRESTO Tickets cost $3.35.",
+    "evidence": "Pay-as-you-go fares, Adult: Cash $3.35 | Interac Debit/credit card $3.30 | PRESTO card $3.30",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_official_monthly",
+    "value": 1748,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "CMHC – Rental Market Survey 2026, Toronto data tables, Table 1.1.2 Private Apartment Average Rents ($), by Zone and Bedroom Type",
+    "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-21",
+    "method": "Average (mean) monthly rent, 1-bedroom units in privately initiated purpose-built apartment structures of 3+ units, Toronto CMA, October 2026 survey. Excludes condominium rentals and secondary-market units. No conversion.",
+    "evidence": "Table 1.1.2, row 'Toronto CMA', 1 Bedroom, Oct-26: 1,748 (a)",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_2bed_official_monthly",
+    "value": 2046,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "CMHC – Rental Market Survey 2026, Toronto data tables, Table 1.1.2 Private Apartment Average Rents ($), by Zone and Bedroom Type",
+    "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-21",
+    "method": "Average (mean) monthly rent, 2-bedroom units in privately initiated purpose-built apartment structures of 3+ units, Toronto CMA, October 2026 survey. Excludes condominium rentals and secondary-market units. No conversion.",
+    "evidence": "Table 1.1.2, row 'Toronto CMA', 2 Bedroom, Oct-26: 2,046 (a)",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "median_gross_salary_annual",
+    "value": 74600,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Canada – Table 11-10-0240-01 Distribution of employment income of individuals by gender and work activity, Canada, provinces and selected census metropolitan areas",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110024001",
+    "referencePeriod": "2024",
+    "retrievedOn": "2026-12-21",
+    "method": "Median employment income of full-year full-time workers (StatCan definition in table 11-10-0240-01: 'those who were employed for the whole year (52 weeks) and whose average usual hours of work were 30 or more per week'), persons aged 15 and over, both genders, Toronto CMA (StatCan geography 'Toronto, Ontario'), calendar year 2024 (latest year in the table, released 2026-04-29). Employment income = 'wages and salaries before deductions and net self-employment income' (StatCan footnote), so it covers the self-employed as well as employees; it is not a median for employees only. Published in 2024 constant dollars, which for reference year 2024 equal current dollars. Annual figure; no conversion. Confirmed via the StatCan Web Data Service (getDataFromCubePidCoordAndLatestNPeriods, table 11-10-0240-01).",
+    "evidence": "Toronto, Ontario | Total - Gender | Full-year full-time workers | Median employment income | 2024: 74,600 (quality B)",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 17.95,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Government of Ontario – Your guide to the Employment Standards Act: Minimum wage",
+    "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Ontario general minimum wage (applies in Toronto; no separate city rate), in force 1 Oct 2026 to 30 Sep 2027, so in force on 2026-12-21. No change scheduled for 1 Jan 2027. Federally regulated employers follow the separate federal minimum wage.",
+    "evidence": "General minimum wage | Rates from October 1, 2026 to September 30, 2027: $17.95 per hour",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 1.56,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Canada – Table 18-10-0001-01 Monthly average retail prices for gasoline and fuel oil, by geography",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-21",
+    "method": "Monthly average retail price of regular unleaded gasoline at self-service filling stations, Toronto, Ontario, November 2026 (released 2026-12-14). Published in cents per litre; divided by 100 to give CAD per litre. Read via the StatCan Web Data Service for table 18-10-0001-01.",
+    "evidence": "Toronto, Ontario | Regular unleaded gasoline at self service filling stations | November 2026: 155.9 cents per litre",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

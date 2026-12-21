@@ -1,0 +1,114 @@
+[
+  {
+    "key": "transit_monthly_pass",
+    "value": 117.2,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "TransLink – Pricing and Fare Zones (Monthly Pass)",
+    "sourceUrl": "https://www.translink.ca/transit-fares/pricing-and-fare-zones",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Adult 1-Zone Monthly Pass on a Compass Card. Zone 1 is the City of Vancouver; the pass covers SkyTrain and SeaBus within Zone 1 plus all buses at any time and all zones evenings after 6:30 p.m., weekends and holidays. Price shown in the page's 'Current Fares' column. The page's 'July 1 Fares' column shows the same price (with the July 1 increase in brackets), so the July 1 fare change is already in effect and this is the fare in force on 2026-12-21.",
+    "evidence": "Monthly Passes, Adult, Current Fares: 1-Zone $117.20 | 2-Zone $156.70 | 3-Zone $211.65",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "transit_single_ticket",
+    "value": 2.85,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "TransLink – Pricing and Fare Zones (Stored Value)",
+    "sourceUrl": "https://www.translink.ca/transit-fares/pricing-and-fare-zones",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Adult 1-Zone single fare paid with Compass Card Stored Value (valid 90 minutes across bus, SkyTrain and SeaBus; all bus trips are 1-Zone). Contactless debit/credit and cash/Compass Ticket cost $3.50 for 1 Zone. Price shown in the page's 'Current Fares' column. The page's 'July 1 Fares' column shows the same price (with the July 1 increase in brackets), so the July 1 fare change is already in effect and this is the fare in force on 2026-12-21.",
+    "evidence": "Stored Value, Adult, Current Fares: 1-Zone $2.85; Contactless/Compass Ticket Adult 1-Zone $3.50",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_official_monthly",
+    "value": 1841,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "CMHC – Rental Market Survey 2026, Vancouver data tables, Table 1.1.2 Private Apartment Average Rents ($), by Zone and Bedroom Type",
+    "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-21",
+    "method": "Average (mean) monthly rent, 1-bedroom units in privately initiated purpose-built apartment structures of 3+ units, Vancouver CMA, October 2026 survey. Excludes condominium rentals and secondary-market units. No conversion.",
+    "evidence": "Table 1.1.2, row 'Vancouver CMA', 1 Bedroom, Oct-26: 1,841 (a)",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_2bed_official_monthly",
+    "value": 2419,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "CMHC – Rental Market Survey 2026, Vancouver data tables, Table 1.1.2 Private Apartment Average Rents ($), by Zone and Bedroom Type",
+    "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-21",
+    "method": "Average (mean) monthly rent, 2-bedroom units in privately initiated purpose-built apartment structures of 3+ units, Vancouver CMA, October 2026 survey. Excludes condominium rentals and secondary-market units. No conversion.",
+    "evidence": "Table 1.1.2, row 'Vancouver CMA', 2 Bedroom, Oct-26: 2,419 (a)",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "median_gross_salary_annual",
+    "value": 72500,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Canada – Table 11-10-0240-01 Distribution of employment income of individuals by gender and work activity, Canada, provinces and selected census metropolitan areas",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110024001",
+    "referencePeriod": "2024",
+    "retrievedOn": "2026-12-21",
+    "method": "Median employment income of full-year full-time workers (StatCan definition in table 11-10-0240-01: 'those who were employed for the whole year (52 weeks) and whose average usual hours of work were 30 or more per week'), persons aged 15 and over, both genders, Vancouver CMA (StatCan geography 'Vancouver, British Columbia'), calendar year 2024 (latest year in the table, released 2026-04-29). Employment income = 'wages and salaries before deductions and net self-employment income' (StatCan footnote), so it covers the self-employed as well as employees; it is not a median for employees only. Published in 2024 constant dollars, which for reference year 2024 equal current dollars. Annual figure; no conversion. Confirmed via the StatCan Web Data Service (getDataFromCubePidCoordAndLatestNPeriods, table 11-10-0240-01).",
+    "evidence": "Vancouver, British Columbia | Total - Gender | Full-year full-time workers | Median employment income | 2024: 72,500 (quality A)",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 18.25,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Government of British Columbia – Minimum wage",
+    "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/wages/minimum-wage",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "British Columbia general minimum wage (applies in Vancouver; no separate city rate), in force since 1 June 2026 and on 2026-12-21. No change announced for 1 Jan 2027.",
+    "evidence": "As of June 1, 2026, minimum wage is $18.25 per hour.",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 1.85,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Canada – Table 18-10-0001-01 Monthly average retail prices for gasoline and fuel oil, by geography",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-21",
+    "method": "Monthly average retail price of regular unleaded gasoline at self-service filling stations, Vancouver, British Columbia, November 2026 (released 2026-12-14). Published in cents per litre; divided by 100 to give CAD per litre. Read via the StatCan Web Data Service for table 18-10-0001-01.",
+    "evidence": "Vancouver, British Columbia | Regular unleaded gasoline at self service filling stations | November 2026: 185.1 cents per litre",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

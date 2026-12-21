@@ -1,0 +1,66 @@
+[
+  {
+    "key": "transit_monthly_pass",
+    "value": 205.2,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Victorian Government – Victorian Fares and Ticketing Conditions (effective 13 Oct 2026), Schedule 1 Fares, Table B myki Pass",
+    "sourceUrl": "https://www.vic.gov.au/sites/default/files/2026-10/Victorian-Fares-and-Ticketing-Conditions-for-13.10.2026.docx",
+    "referencePeriod": "2027-01",
+    "retrievedOn": "2026-12-21",
+    "method": "Standard fare; a temporary half-price period applies until 1 January 2027 (in force on 21 Dec 2026: $102.60, i.e. 30 × $3.42 per day under Schedule 1A). Full-fare 30-day myki Pass, metropolitan Zone 1+2 (all of metropolitan Melbourne), from the standard Schedule 1 fares that apply from 2 January 2027. Passes of 28 days or more are priced per day (clause 4.199): 30 days × $6.84 per day = $205.20.",
+    "evidence": "Schedule 1 Table B: 28-325-day myki Pass (price per day) Full Fare, Zone 1+2: $6.84. Schedule 1A (50% of Schedule 1, applies 1 June 2026 to 1 January 2027 inclusive): $3.42",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "transit_single_ticket",
+    "value": 5.7,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Victorian Government – Victorian Fares and Ticketing Conditions (effective 13 Oct 2026), Schedule 1 Fares, Table A",
+    "sourceUrl": "https://www.vic.gov.au/sites/default/files/2026-10/Victorian-Fares-and-Ticketing-Conditions-for-13.10.2026.docx",
+    "referencePeriod": "2027-01",
+    "retrievedOn": "2026-12-21",
+    "method": "Standard fare; a temporary half-price period applies until 1 January 2027 (in force on 21 Dec 2026: $2.85 under Schedule 1A). Full-fare myki 2-hour fare, metropolitan Zone 1+2, paid with myki money (myki card or Mobile myki) or a contactless payment card, from the standard Schedule 1 fares that apply from 2 January 2027.",
+    "evidence": "Schedule 1 Table A: Zone 1+2, myki 2 hour Full Fare $5.70. Schedule 1A (50% of Schedule 1, applies 1 June 2026 to 1 January 2027 inclusive): $2.85",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "median_gross_salary_annual",
+    "value": 88475.24,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Australian Bureau of Statistics – Employee Earnings, August 2025, Table 2 Median earnings for employees by demographic characteristics",
+    "sourceUrl": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/employee-earnings/aug-2025/63370_Table02.xlsx",
+    "referencePeriod": "2025-08",
+    "retrievedOn": "2026-12-21",
+    "method": "Median weekly earnings in main job, full-time employees, persons, Greater Melbourne, August 2025 (latest release, published 12 Dec 2025). Converted: weekly median $1,701.447 × 52.",
+    "evidence": "Table 2, Median weekly earnings ($), Persons, Greater Melbourne, Full-time: 1701.447",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 26.44,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Australian Government (Austrade, Study Australia) – The 2026 Australian minimum wage increase",
+    "sourceUrl": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/australian-minimum-wage-increase",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Australian National Minimum Wage set by the Fair Work Commission's 2026 Annual Wage Review, applies nationally including Victoria, from 1 July 2026 (first full pay period on or after), so in force on 2026-12-21. Adult, non-casual; award-covered employees may have higher award rates. Fair Work Ombudsman and Fair Work Commission sites blocked our requests, so the Australian Government's Study Australia page was used.",
+    "evidence": "Australia's National Minimum Wage has increased to $26.44 per hour, or $1,004.90 per week based on a 38-hour full-time working week from 1 July 2026.",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

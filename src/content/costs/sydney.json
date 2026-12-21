@@ -1,0 +1,82 @@
+[
+  {
+    "key": "transit_single_ticket",
+    "value": 4.33,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Transport for NSW – Adult Opal fares (Metro and train fares)",
+    "sourceUrl": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Adult peak fare for a metro/train trip of 0–10 km on the Opal network (covers trips within central Sydney), paid with an Adult Opal card or contactless card/device (the page says Adult fares are paid with either). Off-peak is $3.03 (30% discount). No zones: Opal fares are distance-based.",
+    "evidence": "Metro and train fares: Distance 0 - 10km | Adult peak fare $4.33 | Adult off-peak fare $3.03",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_official_monthly",
+    "value": 3033.33,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "NSW Department of Communities and Justice – Rent and Sales Report, Rent tables September 2026 quarter, Table 1 Weekly rents statistics by NSW LGA",
+    "sourceUrl": "https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/families-and-communities-statistics/housing-and-rent-sales/rent-tables-september-2026-quarter.xlsx",
+    "referencePeriod": "2026-Q3",
+    "retrievedOn": "2026-12-21",
+    "method": "Median weekly rent for new bonds lodged, all dwelling types (flats/units, houses, townhouses, other), 1 bedroom, Greater Sydney, July–September 2026 quarter, private market. Converted: weekly median $700 × 52 ÷ 12.",
+    "evidence": "Greater Sydney | Total | Total | Dwelling Types: Total | 1 Bedroom | Median Weekly Rent for New Bonds $: 700",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_2bed_official_monthly",
+    "value": 3423.33,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "NSW Department of Communities and Justice – Rent and Sales Report, Rent tables September 2026 quarter, Table 1 Weekly rents statistics by NSW LGA",
+    "sourceUrl": "https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/families-and-communities-statistics/housing-and-rent-sales/rent-tables-september-2026-quarter.xlsx",
+    "referencePeriod": "2026-Q3",
+    "retrievedOn": "2026-12-21",
+    "method": "Median weekly rent for new bonds lodged, all dwelling types (flats/units, houses, townhouses, other), 2 bedrooms, Greater Sydney, July–September 2026 quarter, private market. Converted: weekly median $790 × 52 ÷ 12.",
+    "evidence": "Greater Sydney | Total | Total | Dwelling Types: Total | 2 Bedrooms | Median Weekly Rent for New Bonds $: 790",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "median_gross_salary_annual",
+    "value": 95992,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Australian Bureau of Statistics – Employee Earnings, August 2025, Table 2 Median earnings for employees by demographic characteristics",
+    "sourceUrl": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/employee-earnings/aug-2025/63370_Table02.xlsx",
+    "referencePeriod": "2025-08",
+    "retrievedOn": "2026-12-21",
+    "method": "Median weekly earnings in main job, full-time employees, persons, Greater Sydney, August 2025 (latest release, published 12 Dec 2025). Converted: weekly median $1,846 × 52.",
+    "evidence": "Table 2, Median weekly earnings ($), Persons, Greater Sydney, Full-time: 1846",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 26.44,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Australian Government (Austrade, Study Australia) – The 2026 Australian minimum wage increase",
+    "sourceUrl": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/australian-minimum-wage-increase",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Australian National Minimum Wage set by the Fair Work Commission's 2026 Annual Wage Review, applies nationally including NSW, from 1 July 2026 (first full pay period on or after), so in force on 2026-12-21. Adult, non-casual; award-covered employees may have higher award rates. Fair Work Ombudsman and Fair Work Commission sites blocked our requests, so the Australian Government's Study Australia page was used.",
+    "evidence": "Australia's National Minimum Wage has increased to $26.44 per hour, or $1,004.90 per week based on a 38-hour full-time working week from 1 July 2026.",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]
