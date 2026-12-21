@@ -1,0 +1,34 @@
+[
+  {
+    "key": "transit_monthly_pass",
+    "value": 122,
+    "currency": "SGD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "SimplyGo (TransitLink, LTA's fare-collection subsidiary) – Adult Monthly Travel Card",
+    "sourceUrl": "https://simplygo.com.sg/concession-monthly-travel-cards/adult/adult-monthly-travel-card/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Price of the Adult Monthly Travel Pass (AMTP): one month of unlimited travel on train and basic bus services (incl. trunk and feeder) across Singapore. Not valid on Express, Premium Bus or City Direct services. Requires an Adult Monthly Travel Card (one-off fee S$10.10 incl. S$2 postage), which only Singapore Citizens and Permanent Residents can get. Price shown on the SimplyGo page on 21 Dec 2026.",
+    "evidence": "Adult Monthly Travel Card holders can purchase the $122 Adult Monthly Travel Pass (AMTP) for one month of unlimited travel on both train and basic bus services",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "transit_single_ticket",
+    "value": 1.28,
+    "currency": "SGD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Land Transport Authority – Fare table (fares effective from 27 December 2025)",
+    "sourceUrl": "https://www.lta.gov.sg/content/dam/ltagov/img/map/bus/fare-table.pdf",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Fares are distance-based, with no zones. Value is the adult card fare (stored-value card or contactless bank card) for the shortest band, 0–3.2 km, on basic bus and train services, island-wide, from LTA's fare table effective 27 December 2025. This is the fare in force on 21 Dec 2026. Longer trips cost more (e.g. S$1.90 for 10.3–11.2 km). The adult cash fare for the same band is S$2.10.",
+    "evidence": "Fares effective from 27 December 2025 – Adult Card Fares ($) – Distance 0.0-3.2 km – Basic Services 1.28",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

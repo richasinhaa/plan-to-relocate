@@ -1,0 +1,34 @@
+[
+  {
+    "key": "transit_monthly_pass",
+    "value": 350,
+    "currency": "AED",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Roads & Transport Authority (RTA) – nol Fares, nol Products Prices",
+    "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Price of the 30-day nol Silver travel pass valid in All Zones (RTA's fare area is divided into 7 zones, each served by Metro, Tram and public bus). Cheaper 30-day Silver passes exist for 1 zone (AED 140) and 2 zones (AED 230). Price shown on RTA's nol Fares page on 21 Dec 2026. The 30-day pass is available only on a registered Silver or Gold nol card.",
+    "evidence": "nol Products Prices – Silver – 30 Days: 1 Zone 140 | 2 Zones 230 | All Zones 350",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "transit_single_ticket",
+    "value": 3,
+    "currency": "AED",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Roads & Transport Authority (RTA) – nol Fares, Compare Fares",
+    "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Zone-based fare. Value is the nol Silver card fare for a journey within 1 zone, as shown on RTA's nol Fares page on 21 Dec 2026 (metro/bus transfers within 30 min are charged as one journey). On Silver, 2 adjacent zones cost AED 5 and more than 2 zones AED 7.50. The paper nol Red Ticket costs AED 4 within 1 zone.",
+    "evidence": "Compare Cards by Fares – Silver Card – Within 1 Zone 3 | 2 Adjacent Zones 5 | More than 2 Zones 7.5",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

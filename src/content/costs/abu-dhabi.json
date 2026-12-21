@@ -1,0 +1,18 @@
+[
+  {
+    "key": "transit_monthly_pass",
+    "value": 95,
+    "currency": "AED",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Abu Dhabi Mobility (Integrated Transport Centre) – Hafilat Smart Cards, Public Transport Passes",
+    "sourceUrl": "https://admobility.gov.ae/en/pb-bus-service/hafilat-passes-for-hc",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Price of the standard 30-day Public Transport Pass on a Hafilat smart card (anonymous or personalised): unlimited trips within the city and suburbs of Abu Dhabi city, Al Ain and Al Dhafra, valid 30 days from purchase. Intercity services are excluded. Listed in Abu Dhabi Mobility's public bus service pages. Price shown on 21 Dec 2026.",
+    "evidence": "Public Transport Passes – 30-Day (Intercity services are not inclusive) – Price 95 AED – Validity 30 days from the date of purchase",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

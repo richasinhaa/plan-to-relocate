@@ -1,0 +1,11 @@
+{
+  "rate": 3.6725,
+  "sourceName": "International Monetary Fund – United Arab Emirates: 2025 Article IV Consultation, IMF Country Report No. 25/327 (December 2025)",
+  "sourceUrl": "https://www.imf.org/-/media/files/publications/cr/2025/english/1areea2025001-source-pdf.pdf",
+  "evidence": "The de jure and de facto exchange rate regime in the UAE is a conventional peg to the U.S. dollar, with the mid-point between the official buying and selling rates fixed at AED 3.6725 = US$1. ... The dirham has been pegged to the US dollar at a rate of 3.6725 since November 1997.",
+  "retrievedOn": "2026-12-21",
+  "factCheck": {
+    "checkedOn": "2026-12-21",
+    "result": "PASS"
+  }
+}
