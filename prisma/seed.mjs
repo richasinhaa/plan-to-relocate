@@ -1,0 +1,133 @@
+// Idempotent seed: safe to run on every deploy. It never overwrites edits made in the admin
+// (existing rows are left alone) and never publishes anything.
+import "dotenv/config";
+import bcrypt from "bcryptjs";
+import { PrismaClient } from "@prisma/client";
+import { PrismaPg } from "@prisma/adapter-pg";
+
+const prisma = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL }) });
+
+const PILLARS = [
+  ["WHERE_TO_LIVE", "where-to-live", "Where to Live", "Compare countries and cities by cost, quality of life, safety and opportunity."],
+  ["COST_OF_LIVING", "cost-of-living", "Cost of Living", "What it really costs to live in cities around the world, with sourced and dated figures."],
+  ["RELOCATION", "relocation", "Relocation", "Plan an international or domestic move: budgets, checklists, timelines and practical advice."],
+  ["HOUSING", "housing", "Housing", "Rents, buying costs and how to find a home when you move."],
+  ["CAREER", "career", "Career", "Salaries, job markets and working abroad."],
+  ["MONEY", "money", "Money", "Relocation budgets, savings and everyday financial planning. General information, not advice."],
+  ["EDUCATION", "education", "Education & Family", "Schools, childcare, universities and moving with children."],
+  ["LIFESTYLE", "lifestyle", "Lifestyle", "Quality of life, healthcare, transport, climate and daily living."],
+];
+
+// Factual reference fields only. Editorial overviews are written in the admin.
+const COUNTRIES = [
+  { slug: "united-kingdom", name: "United Kingdom", isoCode: "GB", region: "EUROPE", currencyCode: "GBP", capital: "London",
+    links: [["UK visas and immigration (GOV.UK)", "https://www.gov.uk/browse/visas-immigration"], ["Office for National Statistics", "https://www.ons.gov.uk/"]] },
+  { slug: "united-arab-emirates", name: "United Arab Emirates", isoCode: "AE", region: "MIDDLE_EAST", currencyCode: "AED", capital: "Abu Dhabi",
+    links: [["UAE Government portal: visas and Emirates ID", "https://u.ae/en/information-and-services/visa-and-emirates-id"], ["Federal Authority for Identity, Citizenship, Customs & Port Security", "https://icp.gov.ae/en/"]] },
+  { slug: "canada", name: "Canada", isoCode: "CA", region: "NORTH_AMERICA", currencyCode: "CAD", capital: "Ottawa",
+    links: [["Immigration, Refugees and Citizenship Canada", "https://www.canada.ca/en/immigration-refugees-citizenship.html"], ["Statistics Canada", "https://www.statcan.gc.ca/en/start"]] },
+  { slug: "australia", name: "Australia", isoCode: "AU", region: "ASIA_PACIFIC", currencyCode: "AUD", capital: "Canberra",
+    links: [["Department of Home Affairs: immigration and citizenship", "https://immi.homeaffairs.gov.au/"], ["Australian Bureau of Statistics", "https://www.abs.gov.au/"]] },
+  { slug: "ireland", name: "Ireland", isoCode: "IE", region: "EUROPE", currencyCode: "EUR", capital: "Dublin",
+    links: [["Irish Immigration Service", "https://www.irishimmigration.ie/"], ["Central Statistics Office", "https://www.cso.ie/en/"]] },
+  { slug: "netherlands", name: "Netherlands", isoCode: "NL", region: "EUROPE", currencyCode: "EUR", capital: "Amsterdam",
+    links: [["Immigration and Naturalisation Service (IND)", "https://ind.nl/en"], ["Statistics Netherlands (CBS)", "https://www.cbs.nl/en-gb"]] },
+  { slug: "singapore", name: "Singapore", isoCode: "SG", region: "ASIA_PACIFIC", currencyCode: "SGD", capital: "Singapore",
+    links: [["Ministry of Manpower: work passes", "https://www.mom.gov.sg/passes-and-permits"], ["Immigration & Checkpoints Authority", "https://www.ica.gov.sg/"], ["Department of Statistics Singapore", "https://www.singstat.gov.sg/"]] },
+  { slug: "portugal", name: "Portugal", isoCode: "PT", region: "EUROPE", currencyCode: "EUR", capital: "Lisbon",
+    links: [["Agency for Integration, Migration and Asylum (AIMA)", "https://aima.gov.pt/"], ["Statistics Portugal (INE)", "https://www.ine.pt/"]] },
+];
+
+const CITIES = [
+  ["london", "London", "GB", "Europe/London"],
+  ["manchester", "Manchester", "GB", "Europe/London"],
+  ["dubai", "Dubai", "AE", "Asia/Dubai"],
+  ["abu-dhabi", "Abu Dhabi", "AE", "Asia/Dubai"],
+  ["toronto", "Toronto", "CA", "America/Toronto"],
+  ["vancouver", "Vancouver", "CA", "America/Vancouver"],
+  ["sydney", "Sydney", "AU", "Australia/Sydney"],
+  ["melbourne", "Melbourne", "AU", "Australia/Melbourne"],
+  ["dublin", "Dublin", "IE", "Europe/Dublin"],
+  ["amsterdam", "Amsterdam", "NL", "Europe/Amsterdam"],
+  ["singapore", "Singapore", "SG", "Asia/Singapore"],
+  ["lisbon", "Lisbon", "PT", "Europe/Lisbon"],
+];
+
+// Definitions only (what we measure). No values: figures are entered with a source and verified in the admin.
+const DEFINITIONS = [
+  ["rent_1bed_centre_monthly", "Rent: 1-bedroom apartment, city centre", "HOUSING", "per month", "Unfurnished, typical asking rent, excluding utilities."],
+  ["rent_1bed_outside_monthly", "Rent: 1-bedroom apartment, outside centre", "HOUSING", "per month", "Unfurnished, typical asking rent, excluding utilities."],
+  ["rent_3bed_centre_monthly", "Rent: 3-bedroom apartment, city centre", "HOUSING", "per month", "Unfurnished, typical asking rent, excluding utilities."],
+  ["rent_3bed_outside_monthly", "Rent: 3-bedroom apartment, outside centre", "HOUSING", "per month", "Unfurnished, typical asking rent, excluding utilities."],
+  ["utilities_basic_85m2_monthly", "Basic utilities for an 85 m² apartment", "UTILITIES", "per month", "Electricity, heating or cooling, water and refuse."],
+  ["internet_home_monthly", "Home broadband", "UTILITIES", "per month", "Entry-level unlimited plan, at least 60 Mbps."],
+  ["mobile_plan_monthly", "Mobile phone plan", "UTILITIES", "per month", "SIM-only, with at least 10 GB data."],
+  ["transit_monthly_pass", "Public transport: monthly pass", "TRANSPORT", "per month", "Standard adult pass for the central zones."],
+  ["transit_single_ticket", "Public transport: single journey", "TRANSPORT", "per journey", "Standard adult fare, central zone."],
+  ["petrol_litre", "Petrol", "TRANSPORT", "per litre", "Regular unleaded."],
+  ["milk_1l", "Milk", "GROCERIES", "per litre", "Regular full-fat milk."],
+  ["bread_500g", "Bread", "GROCERIES", "per 500 g loaf", "Standard white sliced loaf."],
+  ["eggs_12", "Eggs", "GROCERIES", "per 12", "Regular, medium or large."],
+  ["chicken_breast_1kg", "Chicken breast fillets", "GROCERIES", "per kg", "Boneless, skinless."],
+  ["meal_inexpensive", "Meal at an inexpensive restaurant", "DINING", "per person", "Main course, excluding drinks and tip."],
+  ["meal_midrange_for_two", "Three-course meal for two, mid-range restaurant", "DINING", "for two", "Excluding drinks and tip."],
+  ["cappuccino", "Cappuccino", "DINING", "per cup", "Regular size, in a café."],
+  ["gp_visit_private", "Private GP consultation", "HEALTHCARE", "per visit", "Standard consultation, self-pay."],
+  ["health_insurance_individual_monthly", "Private health insurance, individual", "HEALTHCARE", "per month", "Entry-level plan for a healthy adult aged 30–40."],
+  ["childcare_fulltime_monthly", "Full-time childcare (under 3)", "CHILDCARE", "per month", "Full-time nursery or daycare place, before subsidies."],
+  ["intl_primary_school_annual", "International primary school fees", "EDUCATION", "per year", "Tuition only, for a mid-range international school."],
+  ["gym_monthly", "Gym membership", "LEISURE", "per month", "Standard adult membership, mid-range chain."],
+  ["cinema_ticket", "Cinema ticket", "LEISURE", "per ticket", "Standard adult evening ticket."],
+  ["median_gross_salary_annual", "Median gross annual earnings (full-time)", "SALARIES", "per year", "From the official statistics office, full-time employees."],
+];
+
+const AD_FREE = ["/about/", "/contact/", "/privacy-policy/", "/cookie-policy/", "/terms/", "/disclaimer/", "/editorial-policy/", "/fact-checking-policy/", "/corrections/", "/methodology/", "/search/"];
+
+async function main() {
+  await prisma.siteSettings.upsert({ where: { id: "singleton" }, update: {}, create: { id: "singleton", contactEmail: "myplantorelocate@gmail.com" } });
+  await prisma.adSettings.upsert({ where: { id: "singleton" }, update: {}, create: { id: "singleton", enabled: false, templateSlots: {}, adFreePaths: AD_FREE } });
+
+  for (const [pillar, slug, title, description] of PILLARS) {
+    await prisma.pillarHub.upsert({
+      where: { pillar },
+      update: {},
+      create: { pillar, slug, title, intro: "", metaTitle: title, metaDescription: description, published: false },
+    });
+  }
+
+  const ids = {};
+  for (const c of COUNTRIES) {
+    const row = await prisma.country.upsert({
+      where: { isoCode: c.isoCode },
+      update: {},
+      create: {
+        slug: c.slug, name: c.name, isoCode: c.isoCode, region: c.region, currencyCode: c.currencyCode, status: "DRAFT",
+        snapshot: { Capital: c.capital, Currency: c.currencyCode },
+        officialLinks: c.links.map(([label, url]) => ({ label, url })),
+      },
+    });
+    ids[c.isoCode] = row.id;
+  }
+  for (const [slug, name, iso, timeZone] of CITIES) {
+    await prisma.city.upsert({ where: { slug }, update: {}, create: { slug, name, timeZone, countryId: ids[iso], status: "DRAFT", snapshot: { "Time zone": timeZone } } });
+  }
+  for (const [key, label, category, unit, description] of DEFINITIONS) {
+    await prisma.costItemDefinition.upsert({ where: { key }, update: {}, create: { key, label, category, unit, description } });
+  }
+
+  if ((await prisma.user.count()) === 0) {
+    const email = (process.env.ADMIN_EMAIL || "myplantorelocate@gmail.com").toLowerCase();
+    const password = process.env.ADMIN_INITIAL_PASSWORD;
+    if (!password || password.length < 12) {
+      console.warn("No users yet. Set ADMIN_INITIAL_PASSWORD (12+ characters) and redeploy to create the first admin.");
+    } else {
+      await prisma.user.create({ data: { email, name: "Admin", role: "ADMIN", passwordHash: await bcrypt.hash(password, 12) } });
+      console.log(`Created first admin: ${email}. Change the password under Admin → Account, then remove ADMIN_INITIAL_PASSWORD.`);
+    }
+  }
+  console.log("Seed complete.");
+}
+
+main()
+  .catch((e) => { console.error(e); process.exit(1); })
+  .finally(() => prisma.$disconnect());

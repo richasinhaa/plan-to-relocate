@@ -1,0 +1,40 @@
+import type { Metadata } from "next";
+import { SITE_NAME, absoluteUrl, isIndexable } from "@/lib/site";
+
+export function pageMetadata(opts: {
+  title: string;
+  description?: string | null;
+  path: string;
+  noindex?: boolean;
+  type?: "website" | "article";
+  publishedTime?: Date | null;
+  modifiedTime?: Date | null;
+}): Metadata {
+  const index = isIndexable() && !opts.noindex;
+  const url = absoluteUrl(opts.path);
+  return {
+    title: opts.title,
+    description: opts.description ?? undefined,
+    alternates: { canonical: url },
+    robots: index ? { index: true, follow: true } : { index: false, follow: !opts.noindex },
+    openGraph: {
+      title: opts.title,
+      description: opts.description ?? undefined,
+      url,
+      siteName: SITE_NAME,
+      type: opts.type ?? "website",
+      locale: "en_GB",
+      ...(opts.publishedTime ? { publishedTime: opts.publishedTime.toISOString() } : {}),
+      ...(opts.modifiedTime ? { modifiedTime: opts.modifiedTime.toISOString() } : {}),
+    },
+    twitter: { card: "summary_large_image", title: opts.title, description: opts.description ?? undefined },
+  };
+}
+
+export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.name, item: absoluteUrl(it.path) })),
+  };
+}

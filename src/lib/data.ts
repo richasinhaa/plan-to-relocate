@@ -1,0 +1,107 @@
+import { cache } from "react";
+import { notFound, permanentRedirect } from "next/navigation";
+import type { Pillar } from "@prisma/client";
+import { prisma } from "@/lib/db";
+import { MIN_CATEGORIES_FOR_DATA_PAGE, MIN_FIGURES_FOR_DATA_PAGE } from "@/lib/site";
+import type { Rate } from "@/lib/tools/currency";
+
+export const getSettings = cache(async () => {
+  const s = await prisma.siteSettings.findUnique({ where: { id: "singleton" } });
+  return s ?? { id: "singleton", contactEmail: "myplantorelocate@gmail.com", siteTagline: "Your World. Your Next Move.", updatedAt: new Date() };
+});
+
+export const getAdSettings = cache(async () => {
+  return prisma.adSettings.findUnique({ where: { id: "singleton" } });
+});
+
+export const getPublishedPillars = cache(async () => {
+  const hubs = await prisma.pillarHub.findMany({ where: { published: true } });
+  return new Set(hubs.map((h) => h.pillar));
+});
+
+/** Look up a redirect for a missing path; otherwise 404. Call instead of notFound() on public pages. */
+export async function notFoundOrRedirect(path: string): Promise<never> {
+  const normalised = path.endsWith("/") ? path : `${path}/`;
+  const r = await prisma.redirect.findFirst({ where: { fromPath: { in: [normalised, normalised.slice(0, -1)] } } });
+  if (r) {
+    prisma.redirect.update({ where: { id: r.id }, data: { hits: { increment: 1 } } }).catch(() => {});
+    permanentRedirect(r.toPath);
+  }
+  notFound();
+}
+
+export const articleInclude = {
+  author: true,
+  reviewer: true,
+  sources: true,
+  cities: { select: { slug: true, name: true } },
+  countries: { select: { slug: true, name: true } },
+  featuredImage: true,
+} as const;
+
+export async function latestArticles(take = 6, where: { pillar?: Pillar; citySlug?: string; countrySlug?: string } = {}) {
+  return prisma.article.findMany({
+    where: {
+      status: "PUBLISHED",
+      ...(where.pillar ? { pillar: where.pillar } : {}),
+      ...(where.citySlug ? { cities: { some: { slug: where.citySlug } } } : {}),
+      ...(where.countrySlug ? { countries: { some: { slug: where.countrySlug } } } : {}),
+    },
+    orderBy: [{ lastSubstantiveAt: "desc" }, { publishedAt: "desc" }],
+    take,
+    select: { id: true, slug: true, pillar: true, title: true, summary: true, metaDescription: true, publishedAt: true, lastSubstantiveAt: true },
+  });
+}
+
+export async function publishedCities() {
+  return prisma.city.findMany({
+    where: { status: "PUBLISHED" },
+    include: { country: { select: { slug: true, name: true, region: true, currencyCode: true } } },
+    orderBy: { name: "asc" },
+  });
+}
+
+export async function publishedCountries() {
+  return prisma.country.findMany({
+    where: { status: "PUBLISHED" },
+    include: { cities: { where: { status: "PUBLISHED" }, select: { slug: true, name: true } } },
+    orderBy: { name: "asc" },
+  });
+}
+
+/** Verified figures only: unverified data never reaches the public site. */
+export async function verifiedFigures(scope: { cityId?: string; countryId?: string }) {
+  return prisma.costItem.findMany({
+    where: { status: "VERIFIED", ...(scope.cityId ? { cityId: scope.cityId } : { countryId: scope.countryId, cityId: null }) },
+    include: { definition: true },
+    orderBy: [{ definition: { category: "asc" } }, { definition: { label: "asc" } }],
+  });
+}
+
+export function dataPageReady(figures: { definition: { category: string } }[]): boolean {
+  const cats = new Set(figures.map((f) => f.definition.category));
+  return figures.length >= MIN_FIGURES_FOR_DATA_PAGE && cats.size >= MIN_CATEGORIES_FOR_DATA_PAGE;
+}
+
+/** Latest rate per currency pair, for tools and the currency toggle. */
+export async function latestRates(): Promise<Rate[]> {
+  const rows = await prisma.exchangeRate.findMany({ orderBy: { asOf: "desc" } });
+  const seen = new Set<string>();
+  const out: Rate[] = [];
+  for (const r of rows) {
+    const k = `${r.base}-${r.quote}`;
+    if (seen.has(k)) continue;
+    seen.add(k);
+    out.push({ base: r.base, quote: r.quote, rate: Number(r.rate), asOf: r.asOf.toISOString() });
+  }
+  return out;
+}
+
+export async function publishedComparisons(take?: number) {
+  return prisma.comparison.findMany({
+    where: { status: "PUBLISHED" },
+    include: { cityA: { select: { name: true, slug: true } }, cityB: { select: { name: true, slug: true } } },
+    orderBy: { updatedAt: "desc" },
+    ...(take ? { take } : {}),
+  });
+}

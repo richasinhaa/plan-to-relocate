@@ -1,0 +1,344 @@
+// Trust and policy pages. "{{email}}" is replaced with the contact email from Site settings.
+export type StaticPage = { slug: string; title: string; description: string; updated: string; body: string; ads: boolean };
+
+export const STATIC_PAGES: StaticPage[] = [
+  {
+    slug: "about",
+    title: "About PlanToRelocate",
+    description: "Who we are, what we publish and how we keep our information accurate and independent.",
+    updated: "2026-12-21",
+    ads: true,
+    body: `
+PlanToRelocate helps people make better-informed decisions about where to live, work and build their future. We publish city and country guides, cost-of-living data and practical planning tools for anyone thinking about a move, whether that is to a new country or a new city.
+
+## What we do
+
+- **Cost-of-living data with sources.** Every figure we publish shows where it came from, the period it refers to and when we checked it. Official statistics are clearly separated from estimates.
+- **Planning tools.** Our calculators show their assumptions, so you can see exactly how a result was reached and change anything that does not fit your situation.
+- **Guides written for decisions.** We aim to answer the questions people actually face: can I afford it, what will daily life be like, and what do I need to plan for?
+
+## What we don't do
+
+- We don't give individual financial, tax, legal or immigration advice. For decisions that depend on your circumstances, speak to a qualified professional and check official government sources.
+- We don't sell leads, take payment for rankings or publish paid content disguised as editorial.
+
+## How we make money
+
+PlanToRelocate is supported by advertising served by Google AdSense. Advertisers have no influence over what we write, and ads are always labelled and kept separate from editorial content. Read our [editorial policy](/editorial-policy/) for more.
+
+## Contact
+
+Email us at [{{email}}](mailto:{{email}}). We read every message.
+`,
+  },
+  {
+    slug: "contact",
+    title: "Contact us",
+    description: "How to reach the PlanToRelocate team for questions, corrections and privacy requests.",
+    updated: "2026-12-21",
+    ads: false,
+    body: `
+The best way to reach us is by email: **[{{email}}](mailto:{{email}})**.
+
+Please include a subject line that says what your message is about, for example:
+
+- **Correction:** if you think something we published is wrong or out of date. Include the page link and, if you can, a source. See our [corrections policy](/corrections/).
+- **Privacy request:** to access or delete personal data. See our [privacy policy](/privacy-policy/).
+- **Editorial:** questions about our guides, data or methodology.
+- **General:** anything else.
+
+We aim to reply within five working days.
+
+We can't give personal advice on visas, immigration, tax or finances. For those, please contact the relevant government department or a qualified professional.
+`,
+  },
+  {
+    slug: "methodology",
+    title: "Methodology: how we research our data",
+    description: "Where our cost-of-living figures come from, how we check them, and how our calculators work.",
+    updated: "2026-12-21",
+    ads: true,
+    body: `
+This page explains where our numbers come from and how our tools use them.
+
+## Sources we use
+
+We rank sources in this order:
+
+1. **Official statistics**: national statistics offices, central banks, government departments, and intergovernmental bodies such as the World Bank, OECD and the United Nations.
+2. **Reputable third-party data**: established research organisations and datasets with a published method.
+3. **Our own research**: documented price checks, used only where no suitable official or third-party source exists.
+
+Every figure on the site is labelled **Official**, **Estimate** (third-party) or **Own research**, so you can judge how much weight to give it.
+
+## What each figure shows
+
+For every number we publish, we record:
+
+- the value, currency and unit (for example, "per month")
+- the source and a link to it
+- the **reference period** the figure describes (for example, Q3 2026)
+- the date we retrieved it
+- notes on the method, where relevant
+
+## Verification
+
+A figure is only shown on the site once a second person has checked it against the source. Until then it stays in our internal dataset. If we don't have a verified figure, we say "not available" rather than estimate one.
+
+## Comparability
+
+Prices for the same item can be measured differently in different countries. We define each item precisely (for example, "Rent: 1-bedroom apartment, city centre, monthly") and only compare items with the same definition. Where definitions differ, we say so.
+
+## Currency conversion
+
+When we convert between currencies, we use the exchange rates recorded in our system and show the rate date. Converted amounts are approximate and marked with "≈".
+
+## How our calculators work
+
+Our calculators run in your browser and use only the numbers you enter plus, where offered, our verified figures. Each tool explains its formula on the page. They don't calculate tax: we ask for take-home pay because tax rules vary widely and change often.
+
+## Updates
+
+Data pages are reviewed at least every three months and guides at least every six months. Pages that mention immigration rules are reviewed monthly. Each page shows when it was last updated.
+
+## Spotted an error?
+
+Email [{{email}}](mailto:{{email}}). We correct errors quickly and log significant changes on our [corrections page](/corrections/).
+`,
+  },
+  {
+    slug: "editorial-policy",
+    title: "Editorial policy",
+    description: "The standards behind everything PlanToRelocate publishes: independence, accuracy, sourcing and transparency.",
+    updated: "2026-12-21",
+    ads: false,
+    body: `
+## Our purpose
+
+We publish information to help people make decisions about where to live and how to plan a move. Every article should help a reader make a better-informed decision.
+
+## Independence
+
+- Editorial decisions are made by our editors alone.
+- We do not accept payment for coverage, rankings or links.
+- Advertising is served by Google AdSense. Advertisers do not see or influence our content before publication. Ads are labelled "Advertisement" and kept visually separate from editorial content.
+
+## Accuracy and sourcing
+
+- We prefer official sources and link to them.
+- Statistics and prices are always dated.
+- We distinguish official statistics from third-party estimates.
+- Immigration and visa information is summarised from official government websites, linked, dated and carries a reminder to check the official source.
+- Every article goes through our [fact-checking process](/fact-checking-policy/) before publication.
+
+## Authorship
+
+Articles carry the name of the person who wrote them and the person who reviewed them. Author profiles explain their background and areas of focus.
+
+## Use of AI tools
+
+We may use software tools, including AI tools, to help with research, drafting or editing. A named person is responsible for every published article, checks every fact and source, and adds the judgement and experience that make it useful. We don't publish automatically generated pages.
+
+## Advice
+
+Our content is general information. It is not financial, tax, legal or immigration advice. Where a decision depends on your circumstances, we recommend speaking to a qualified professional.
+
+## Updates and corrections
+
+We review content on a fixed schedule and update it when information changes. See our [corrections policy](/corrections/).
+
+## Contact
+
+Questions about this policy: [{{email}}](mailto:{{email}}).
+`,
+  },
+  {
+    slug: "fact-checking-policy",
+    title: "Fact-checking policy",
+    description: "How every article and figure is checked before it is published on PlanToRelocate.",
+    updated: "2026-12-21",
+    ads: false,
+    body: `
+Before anything is published, it goes through these steps:
+
+1. **Sourcing.** The writer lists a source for every factual claim, statistic and price. Official sources are used wherever they exist.
+2. **Independent review.** A second person checks each claim against its source, confirms dates and units, and checks that calculations are correct.
+3. **Data verification.** Figures in our cost dataset are only shown publicly after they have been individually verified.
+4. **Immigration content.** Anything about visas or residency is checked against the official government website on the day of review and linked so readers can confirm it.
+5. **Sign-off.** An editor approves publication. The page then shows who wrote it, who reviewed it and when.
+
+## After publication
+
+- Every page has a review date. When it arrives, the page is checked again and updated if needed.
+- "Last updated" changes only when we make a substantive change to the information, not for typo fixes.
+- Errors are corrected promptly. Significant corrections are noted on the page and on our [corrections page](/corrections/).
+
+To report a possible error, email [{{email}}](mailto:{{email}}) with the page link.
+`,
+  },
+  {
+    slug: "corrections",
+    title: "Corrections",
+    description: "How to report an error and how PlanToRelocate corrects published information.",
+    updated: "2026-12-21",
+    ads: false,
+    body: `
+We work hard to get things right, and we fix things quickly when we don't.
+
+## How to report an error
+
+Email [{{email}}](mailto:{{email}}) with:
+
+- the link to the page
+- what you think is wrong
+- a source, if you have one
+
+## What we do
+
+- We check every report against the original source, usually within five working days.
+- If we made a mistake, we correct the page. For significant corrections (for example, a wrong figure or an outdated rule), we add a note at the end of the page saying what changed and when.
+- If information has simply changed since publication, we update the page and its "Last updated" date.
+
+## Corrections log
+
+No corrections have been logged yet. Significant corrections will be listed here with the date and the page affected.
+`,
+  },
+  {
+    slug: "privacy-policy",
+    title: "Privacy policy",
+    description: "What personal data PlanToRelocate collects, why, and the choices you have.",
+    updated: "2026-12-21",
+    ads: false,
+    body: `
+This policy explains how PlanToRelocate ("we", "us") handles personal data when you use plantorelocate.com.
+
+## Who we are
+
+PlanToRelocate is responsible for this website. You can contact us about privacy at [{{email}}](mailto:{{email}}).
+
+## What we collect
+
+- **Messages you send us.** If you email us, we keep your email address and message so we can reply.
+- **Usage data.** If analytics is enabled, Google Analytics 4 collects information about how the site is used, such as pages viewed, approximate location (country/region) and device type. We do not use it to identify you personally.
+- **Advertising.** Google AdSense may use cookies or similar technologies to show ads and measure their performance. Where required (including in the UK and EEA), ads are only personalised with your consent, which you can manage through the consent message shown on the site.
+- **Server logs.** Our hosting providers keep technical logs (for example, IP address, time of request and browser type) for security and reliability.
+- **Calculators.** Our calculators run in your browser. The numbers you enter are not sent to or stored on our servers.
+
+## Why we use it (legal basis)
+
+- To reply to you (legitimate interests).
+- To understand and improve the site (consent, where required, otherwise legitimate interests).
+- To show advertising that funds the site (consent for personalised ads where required).
+- To keep the site secure (legitimate interests).
+
+## Who we share it with
+
+We use service providers who process data on our behalf: Railway (hosting), Cloudflare (content delivery and security), Google (analytics and advertising) and our email provider. Some of these providers may process data outside your country. Where that happens, they rely on recognised safeguards such as standard contractual clauses. We do not sell personal data.
+
+## How long we keep it
+
+Emails are kept for as long as needed to deal with your request and then for up to two years. Analytics data is kept according to the retention setting in Google Analytics (we use the shortest period that meets our needs). Server logs are kept for a short period by our hosting providers.
+
+## Your rights
+
+Depending on where you live, you may have the right to access, correct, delete or restrict the use of your personal data, to object to its use, and to withdraw consent at any time. To make a request, email [{{email}}](mailto:{{email}}). You can also complain to your local data protection authority.
+
+## Changes
+
+We will update this page if our practices change and show the date of the latest version at the top.
+`,
+  },
+  {
+    slug: "cookie-policy",
+    title: "Cookie policy",
+    description: "Which cookies PlanToRelocate and its partners use, and how to control them.",
+    updated: "2026-12-21",
+    ads: false,
+    body: `
+Cookies are small files stored on your device. This page explains which ones may be used on plantorelocate.com.
+
+## Strictly necessary
+
+Used to make the site work and keep it secure, for example by our content delivery network (Cloudflare). These don't require consent.
+
+## Analytics
+
+If enabled, Google Analytics sets cookies (such as \`_ga\`) to understand how visitors use the site. Where consent is required, these are only set after you agree.
+
+## Advertising
+
+Google AdSense and its partners may use cookies to show ads, limit how often you see the same ad and measure performance. In the UK and EEA, personalised advertising is only used with your consent. You can learn more about how Google uses data at [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites).
+
+## Managing your choices
+
+- Use the consent message shown on the site to accept or reject optional cookies, and to change your choice later.
+- You can also block or delete cookies in your browser settings.
+- You can opt out of personalised Google ads at [adssettings.google.com](https://adssettings.google.com).
+
+Questions: [{{email}}](mailto:{{email}}).
+`,
+  },
+  {
+    slug: "terms",
+    title: "Terms of use",
+    description: "The terms that apply when you use plantorelocate.com.",
+    updated: "2026-12-21",
+    ads: false,
+    body: `
+By using plantorelocate.com you agree to these terms.
+
+## Information only
+
+Everything on this site is general information. It is not financial, tax, legal, immigration or other professional advice, and it doesn't take your personal circumstances into account. Always check official sources and consider professional advice before making decisions.
+
+## Accuracy
+
+We work to keep information accurate and up to date and show when each page was last updated. However, costs, rules and exchange rates change, and we can't guarantee that all information is complete or current.
+
+## Calculators
+
+Calculator results depend on the numbers you enter and the assumptions shown on each tool. They are estimates to help you plan, not guarantees.
+
+## Intellectual property
+
+The content, design, data compilations and logo on this site belong to PlanToRelocate unless stated otherwise. You may share links and quote short extracts with attribution and a link to the source page. Please don't copy whole pages or datasets without permission.
+
+## Links to other websites
+
+We link to official and third-party websites for reference. We aren't responsible for their content.
+
+## Liability
+
+To the extent permitted by law, we aren't liable for any loss arising from reliance on information on this site. Nothing in these terms limits liability that cannot be limited by law.
+
+## Changes
+
+We may update these terms. The date at the top shows the latest version.
+
+## Contact
+
+[{{email}}](mailto:{{email}})
+`,
+  },
+  {
+    slug: "disclaimer",
+    title: "Disclaimer",
+    description: "Important information about how to use the content and tools on PlanToRelocate.",
+    updated: "2026-12-21",
+    ads: false,
+    body: `
+- **Not advice.** Our content is general information only and is not financial, tax, legal or immigration advice.
+- **Immigration rules change.** Always check the official government website before making plans. We link to official sources and show when we last reviewed each page.
+- **Costs are indicative.** Prices vary by neighbourhood, lifestyle and time. Every figure shows its source and reference period; check the date before relying on it.
+- **Converted amounts are approximate.** Currency conversions use the rate and date shown and are marked "≈".
+- **Calculators are planning aids.** Results depend on your inputs and the stated assumptions.
+
+If you find an error, please tell us at [{{email}}](mailto:{{email}}).
+`,
+  },
+];
+
+export function staticPage(slug: string): StaticPage | undefined {
+  return STATIC_PAGES.find((p) => p.slug === slug);
+}

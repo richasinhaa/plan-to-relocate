@@ -1,0 +1,22 @@
+export type ToolInfo = { slug: string; name: string; short: string; description: string };
+
+export const TOOLS: ToolInfo[] = [
+  {
+    slug: "salary-living-expense-calculator",
+    name: "Salary & Living-Expense Calculator",
+    short: "See how far a salary goes after rent and bills",
+    description: "Enter your take-home pay and expected monthly costs to see what is left, how much goes on housing and whether the budget works.",
+  },
+  {
+    slug: "relocation-budget-planner",
+    name: "Relocation Budget Planner",
+    short: "Add up the full upfront cost of a move",
+    description: "Plan the one-off costs of moving, the deposit and first rent, and an emergency fund, then see how long it will take to save.",
+  },
+  {
+    slug: "city-comparison",
+    name: "City vs City Comparison",
+    short: "Compare verified costs between two cities",
+    description: "Put two cities side by side using our verified, sourced cost figures, converted to one currency.",
+  },
+];

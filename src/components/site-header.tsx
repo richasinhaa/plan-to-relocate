@@ -1,0 +1,77 @@
+import { prisma } from "@/lib/db";
+import { PILLARS, REGION_LABELS } from "@/lib/site";
+import { TOOLS } from "@/lib/tools/registry";
+import { HeaderNav } from "./header-nav";
+import type { NavMenu } from "./nav-types";
+
+export async function SiteHeader() {
+  const [hubs, articles, countries, cities, nComparisons] = await Promise.all([
+    prisma.pillarHub.findMany({ where: { published: true } }),
+    prisma.article.findMany({
+      where: { status: "PUBLISHED" },
+      orderBy: { publishedAt: "desc" },
+      take: 60,
+      select: { slug: true, pillar: true, title: true },
+    }),
+    prisma.country.findMany({ where: { status: "PUBLISHED" }, orderBy: { name: "asc" }, select: { slug: true, name: true, region: true } }),
+    prisma.city.findMany({
+      where: { status: "PUBLISHED" },
+      orderBy: { name: "asc" },
+      select: { slug: true, name: true, country: { select: { region: true } } },
+    }),
+    prisma.comparison.count({ where: { status: "PUBLISHED" } }),
+  ]);
+  const published = new Set(hubs.map((h) => h.pillar));
+
+  const menus: NavMenu[] = [];
+  for (const p of PILLARS) {
+    if (!published.has(p.pillar)) continue;
+    const latest = articles.filter((a) => a.pillar === p.pillar).slice(0, 6);
+    menus.push({
+      label: p.short,
+      href: `/${p.slug}/`,
+      columns: [
+        { heading: p.title, links: [{ label: `All ${p.short.toLowerCase()} guides`, href: `/${p.slug}/` }, ...latest.map((a) => ({ label: a.title, href: `/${p.slug}/${a.slug}/` }))] },
+      ],
+    });
+  }
+
+  if (countries.length || cities.length) {
+    const byRegion = (items: { region: string }[]) => [...new Set(items.map((i) => i.region))];
+    const cityLinks = cities.map((c) => ({ label: c.name, href: `/cities/${c.slug}/`, region: c.country.region }));
+    menus.push({
+      label: "Destinations",
+      href: countries.length ? "/countries/" : "/cities/",
+      columns: [
+        ...(countries.length
+          ? [{ heading: "Countries", links: [...countries.map((c) => ({ label: c.name, href: `/countries/${c.slug}/` })), { label: "All countries", href: "/countries/" }] }]
+          : []),
+        ...byRegion(cityLinks).slice(0, 2).map((region) => ({
+          heading: `Cities · ${REGION_LABELS[region] ?? region}`,
+          links: cityLinks.filter((c) => c.region === region).map(({ label, href }) => ({ label, href })),
+        })),
+        {
+          heading: "More cities",
+          links: [
+            ...byRegion(cityLinks).slice(2).flatMap((region) => cityLinks.filter((c) => c.region === region).map(({ label, href }) => ({ label, href }))),
+            ...(cities.length ? [{ label: "All cities", href: "/cities/" }] : []),
+            ...(nComparisons ? [{ label: "Comparisons", href: "/compare/" }] : []),
+          ],
+        },
+      ],
+    });
+  }
+
+  menus.push({
+    label: "Tools",
+    href: "/tools/",
+    columns: [
+      { heading: "Plan your move", links: TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/`, note: t.short })) },
+      { heading: "How it works", links: [{ label: "Our methodology", href: "/methodology/" }, { label: "All tools", href: "/tools/" }] },
+    ],
+  });
+
+  // Drop any column left empty.
+  for (const m of menus) if (m.columns) m.columns = m.columns.filter((c) => c.links.length > 0);
+  return <HeaderNav menus={menus} />;
+}

@@ -10,10 +10,10 @@ A global relocation decision platform that helps people decide where to live, wo
 |---|---|---|
 | 1. Business & market validation | [docs/phase-1-business-validation.md](docs/phase-1-business-validation.md) | Approved (Option 1 beachhead) |
 | 2. Brand identity & domain | [brand/brand-foundation.md](brand/brand-foundation.md) · [visual sheet](brand/brand-guidelines.html) | Approved |
-| 3. Website architecture | [docs/phase-3-website-architecture.md](docs/phase-3-website-architecture.md) · [draft data model](docs/architecture/schema.prisma) | Draft, awaiting approval |
+| 3. Website architecture | [docs/phase-3-website-architecture.md](docs/phase-3-website-architecture.md) · [draft data model](docs/architecture/schema.prisma) | Approved |
 | 4. Keyword research & first 100 articles | — | Not started |
-| 5. Homepage & website design | — | Not started |
-| 6. Interactive tools | — | Not started |
+| 5. Homepage & website design | Built: public site, tools and admin (`src/`) | Ready to deploy |
+| 6. Interactive tools | 3 tools built (`/tools/`) | Ready to deploy |
 | 7. SEO, analytics & AdSense | — | Not started |
 | 8. Launch & growth | — | Not started |
 
@@ -23,3 +23,6 @@ A global relocation decision platform that helps people decide where to live, wo
 - Hosting: Railway, with Cloudflare in front
 - Email: myplantorelocate@gmail.com for all contact, policies and account sign-ups
 - Backend admin at `/admin`, and a modern product look like Miro Fertility. The proposed stack reuses Miro Fertility's foundation (Next.js, Tailwind, Prisma/Postgres, NextAuth).
+
+## Deploy
+See [docs/deploy-railway.md](docs/deploy-railway.md) for Railway, domain and AdSense steps.

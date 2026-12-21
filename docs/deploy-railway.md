@@ -1,0 +1,55 @@
+# Deploying PlanToRelocate on Railway
+
+The site is a single Next.js app (public site + admin at `/admin/`) backed by Postgres. Railway runs migrations and an idempotent seed before every deploy (`railway.json` → `npm run deploy:db`), then checks `/api/health/`.
+
+## 1. Create the project
+1. Railway → **New Project** → **Deploy from GitHub repo** → `richasinhaa/plan-to-relocate`.
+   - Branch: `claude/upbeat-keller-2wwykn` (or merge it into `main` first and deploy `main`).
+2. In the same project, **+ New** → **Database** → **PostgreSQL**.
+
+## 2. Set variables on the web service
+| Variable | Value |
+|---|---|
+| `DATABASE_URL` | `${{Postgres.DATABASE_URL}}` (Railway reference, pick it from the dropdown) |
+| `AUTH_SECRET` | a long random string: run `openssl rand -base64 32` or use Railway's "Generate" |
+| `ADMIN_EMAIL` | `myplantorelocate@gmail.com` |
+| `ADMIN_INITIAL_PASSWORD` | a temporary password, 12+ characters (used once, when no users exist) |
+| `SITE_URL` | `https://www.plantorelocate.com` (or the `*.up.railway.app` URL until the domain is connected) |
+| `SITE_INDEXABLE` | `false` (keep it this way until the AdSense checklist passes) |
+| `GA_MEASUREMENT_ID` | optional, `G-…` |
+
+Deploy. The first deploy creates the tables, seeds settings, the 8 countries and 12 cities as **drafts**, the cost-data definitions (no values), and the first admin.
+
+## 3. First sign-in
+1. Open `https://<your-domain>/admin/` and sign in with `ADMIN_EMAIL` and `ADMIN_INITIAL_PASSWORD`.
+2. **Account** → change the password.
+3. Delete `ADMIN_INITIAL_PASSWORD` from Railway variables.
+
+## 4. Connect the domain (Cloudflare DNS)
+1. Railway → web service → **Settings → Networking → Custom Domain**: add `www.plantorelocate.com` and `plantorelocate.com`.
+2. In Cloudflare DNS, add the CNAME records Railway shows. Leave them **DNS only (grey cloud)** until Railway shows the certificate as issued; you can then switch to **Proxied** with SSL/TLS mode **Full**.
+3. The app 301-redirects `plantorelocate.com` → `www.plantorelocate.com`.
+4. Set `SITE_URL=https://www.plantorelocate.com` and redeploy.
+
+## 5. Before applying for AdSense
+The admin dashboard shows a live **AdSense readiness** checklist. In short:
+- Publish 40+ original, well-researched articles (each needs sources, author, reviewer, 3+ internal links).
+- Publish sections (each needs 8+ published articles; empty sections stay hidden and return 404).
+- Publish countries/cities only with real content (city: 3+ guide sections; country: an overview). Empty listings are hidden from menus and return 404.
+- Add real author profiles (Authors listing appears once one exists).
+- Have the Privacy Policy and Terms reviewed by a qualified professional.
+
+Then:
+1. Set `SITE_INDEXABLE=true` and redeploy (turns on indexing, robots.txt and the sitemap).
+2. Add the site in Google Search Console and submit `/sitemap.xml`.
+3. Apply for AdSense. When approved: **Admin → Settings & ads** → enter the publisher ID (this also serves `/ads.txt`), add ad-unit slot IDs, tick **Show ads**.
+4. In AdSense → **Privacy & messaging**, publish the GDPR consent message (Google-certified CMP) for UK/EEA/Swiss visitors.
+
+## Local development
+```bash
+cp .env.example .env   # fill in a local Postgres URL and AUTH_SECRET
+npm install
+npx prisma migrate dev
+npm run seed
+npm run dev
+```

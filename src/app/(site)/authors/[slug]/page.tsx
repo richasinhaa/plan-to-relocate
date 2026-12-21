@@ -1,0 +1,64 @@
+import type { Metadata } from "next";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+import { Container, LinkCard, PageHeader } from "@/components/ui";
+import { JsonLd } from "@/components/json-ld";
+import { prisma } from "@/lib/db";
+import { notFoundOrRedirect } from "@/lib/data";
+import { pageMetadata } from "@/lib/seo";
+import { absoluteUrl, pillarInfo } from "@/lib/site";
+
+type Props = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const a = await prisma.author.findUnique({ where: { slug } });
+  if (!a) return {};
+  return pageMetadata({ title: `${a.name}, ${a.role}`, description: a.bio.slice(0, 155), path: `/authors/${slug}/` });
+}
+
+export default async function AuthorPage({ params }: Props) {
+  const { slug } = await params;
+  const a = await prisma.author.findUnique({
+    where: { slug },
+    include: { written: { where: { status: "PUBLISHED" }, orderBy: { publishedAt: "desc" }, select: { id: true, slug: true, pillar: true, title: true } } },
+  });
+  if (!a) return notFoundOrRedirect(`/authors/${slug}/`);
+  const links = (a.links ?? {}) as Record<string, string>;
+  return (
+    <Container>
+      <Breadcrumbs items={[{ name: "Authors", path: "/authors/" }, { name: a.name, path: `/authors/${a.slug}/` }]} />
+      <PageHeader title={a.name} intro={a.role} />
+      <div className="prose-ptr">
+        <p>{a.bio}</p>
+        {a.credentials && <p><strong>Background:</strong> {a.credentials}</p>}
+        {a.expertise.length > 0 && <p><strong>Focus areas:</strong> {a.expertise.join(", ")}</p>}
+      </div>
+      {Object.keys(links).length > 0 && (
+        <ul className="mt-4 flex gap-4 text-sm">
+          {Object.entries(links).map(([k, v]) => (
+            <li key={k}>
+              <a href={v} target="_blank" rel="noopener me" className="font-semibold text-orange-700 underline">{k}</a>
+            </li>
+          ))}
+        </ul>
+      )}
+      {a.written.length > 0 && (
+        <section className="mt-12">
+          <h2 className="mb-4 text-2xl font-bold">Articles by {a.name}</h2>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {a.written.map((w) => (
+              <LinkCard key={w.id} href={`/${pillarInfo(w.pillar).slug}/${w.slug}/`} title={w.title} eyebrow={pillarInfo(w.pillar).short} />
+            ))}
+          </div>
+        </section>
+      )}
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "ProfilePage",
+          mainEntity: { "@type": "Person", name: a.name, jobTitle: a.role, description: a.bio, url: absoluteUrl(`/authors/${a.slug}/`), sameAs: Object.values(links) },
+        }}
+      />
+    </Container>
+  );
+}

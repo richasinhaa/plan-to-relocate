@@ -1,0 +1,459 @@
+// PlanToRelocate data model. Prisma 7 + Railway Postgres.
+// Connection URL is configured in prisma.config.ts (Prisma 7 style), not here.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ───────────────────────── Users & roles ─────────────────────────
+
+enum Role {
+  ADMIN
+  EDITOR
+  WRITER
+  FACT_CHECKER
+}
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  name         String?
+  image        String?
+  passwordHash String?
+  role         Role      @default(WRITER)
+  active       Boolean   @default(true)
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  author       Author?
+  auditLogs    AuditLog[]
+}
+
+// Public byline (E-E-A-T). A user can have one author profile.
+model Author {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  name        String
+  role        String // e.g. "Senior Editor, Cost of Living"
+  bio         String
+  credentials String? // qualifications / relevant experience
+  expertise   String[] // e.g. ["cost of living", "UAE"]
+  photoId     String?
+  links       Json? // { linkedin, x, website }
+  userId      String?   @unique
+  user        User?     @relation(fields: [userId], references: [id])
+  written     Article[] @relation("ArticleAuthor")
+  reviewed    Article[] @relation("ArticleReviewer")
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+// ───────────────────────── Editorial content ─────────────────────────
+
+enum Pillar {
+  WHERE_TO_LIVE
+  COST_OF_LIVING
+  RELOCATION
+  CAREER
+  HOUSING
+  MONEY
+  EDUCATION
+  LIFESTYLE
+}
+
+enum ContentStatus {
+  DRAFT
+  IN_REVIEW
+  FACT_CHECKED
+  PUBLISHED
+  NEEDS_REVIEW
+  ARCHIVED
+}
+
+// Pillar hubs are only public (and in the menu) when published.
+model PillarHub {
+  pillar          Pillar   @id
+  slug            String   @unique // "cost-of-living"
+  title           String
+  intro           String // Markdown, original
+  metaTitle       String
+  metaDescription String
+  published       Boolean  @default(false)
+  updatedAt       DateTime @updatedAt
+}
+
+model Article {
+  id                 String         @id @default(cuid())
+  pillar             Pillar
+  slug               String // unique within pillar → URL /{pillar}/{slug}/
+  title              String
+  metaTitle          String?
+  metaDescription    String?
+  summary            String? // "Key takeaways" bullets (Markdown)
+  body               String // Markdown
+  faqs               Json? // [{ q, a }]
+  status             ContentStatus  @default(DRAFT)
+  hasImmigrationInfo Boolean        @default(false) // shorter review cycle + disclaimer
+  authorId           String?
+  author             Author?        @relation("ArticleAuthor", fields: [authorId], references: [id])
+  reviewerId         String?
+  reviewer           Author?        @relation("ArticleReviewer", fields: [reviewerId], references: [id])
+  featuredImageId    String?
+  featuredImage      Media?         @relation(fields: [featuredImageId], references: [id])
+  noindex            Boolean        @default(false)
+  adsDisabled        Boolean        @default(false)
+  publishedAt        DateTime?
+  lastSubstantiveAt  DateTime? // drives "Last updated" + sitemap lastmod
+  reviewBy           DateTime? // review queue
+  createdAt          DateTime       @default(now())
+  updatedAt          DateTime       @updatedAt
+  keyword            KeywordTarget?
+  sources            Source[]
+  cities             City[]
+  countries          Country[]
+  tags               Tag[]
+  revisions          Revision[]
+  pinnedRelated      String[] // editor-pinned related item URLs
+
+  @@unique([pillar, slug])
+  @@index([status, pillar])
+}
+
+model Tag {
+  id       String    @id @default(cuid())
+  slug     String    @unique // "families", "retirement", "remote-work"
+  name     String
+  articles Article[]
+}
+
+// Sources cited on any page (articles, destinations, comparisons).
+model Source {
+  id           String       @id @default(cuid())
+  title        String
+  publisher    String // e.g. "Office for National Statistics"
+  url          String
+  sourceType   SourceType
+  accessedOn   DateTime
+  articleId    String?
+  article      Article?     @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  cityId       String?
+  city         City?        @relation(fields: [cityId], references: [id], onDelete: Cascade)
+  countryId    String?
+  country      Country?     @relation(fields: [countryId], references: [id], onDelete: Cascade)
+  comparisonId String?
+  comparison   Comparison?  @relation(fields: [comparisonId], references: [id], onDelete: Cascade)
+}
+
+enum SourceType {
+  OFFICIAL // government / statistics agency / intergovernmental (World Bank, OECD, UN)
+  THIRD_PARTY // reputable non-official dataset or publication
+  OWN_RESEARCH // our own documented price checks
+}
+
+// Every page-level revision (content snapshot) for history & corrections.
+model Revision {
+  id          String   @id @default(cuid())
+  articleId   String
+  article     Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  body        String
+  title       String
+  note        String? // "Updated rent figures"
+  substantive Boolean  @default(false)
+  createdById String
+  createdAt   DateTime @default(now())
+}
+
+// ───────────────────────── Destinations ─────────────────────────
+
+enum Region {
+  NORTH_AMERICA
+  EUROPE
+  MIDDLE_EAST
+  ASIA_PACIFIC
+  OTHER
+}
+
+model Country {
+  id              String        @id @default(cuid())
+  slug            String        @unique // "united-arab-emirates"
+  name            String
+  isoCode         String        @unique // ISO 3166-1 alpha-2, "AE"
+  region          Region
+  currencyCode    String // ISO 4217, "AED"
+  units           UnitSystem    @default(METRIC)
+  snapshot        Json? // languages, capital, time zones, etc.
+  overview        String? // Markdown editorial
+  officialLinks   Json? // [{ label, url }] immigration dept, statistics office…
+  status          ContentStatus @default(DRAFT)
+  metaTitle       String?
+  metaDescription String?
+  heroImageId     String?
+  reviewBy        DateTime?
+  lastSubstantiveAt DateTime?
+  cities          City[]
+  articles        Article[]
+  sources         Source[]
+  costItems       CostItem[]
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+}
+
+enum UnitSystem {
+  METRIC
+  IMPERIAL
+}
+
+model City {
+  id                String        @id @default(cuid())
+  slug              String        @unique // "london", "london-ontario"
+  name              String
+  countryId         String
+  country           Country       @relation(fields: [countryId], references: [id])
+  timeZone          String // IANA, "Europe/London"
+  snapshot          Json?
+  guide             Json? // editorial sections: { neighbourhoods, transport, climate, pros, cons }
+  status            ContentStatus @default(DRAFT)
+  dataPagePublished Boolean       @default(false) // /cities/{slug}/cost-of-living/
+  metaTitle         String?
+  metaDescription   String?
+  heroImageId       String?
+  reviewBy          DateTime?
+  lastSubstantiveAt DateTime?
+  articles          Article[]
+  sources           Source[]
+  costItems         CostItem[]
+  comparisonsA      Comparison[]  @relation("CompareA")
+  comparisonsB      Comparison[]  @relation("CompareB")
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+}
+
+// Editorial comparison pages (approved pairs only; everything else is the noindex tool).
+model Comparison {
+  id              String        @id @default(cuid())
+  slug            String        @unique // canonical order, "london-vs-dubai"
+  cityAId         String
+  cityA           City          @relation("CompareA", fields: [cityAId], references: [id])
+  cityBId         String
+  cityB           City          @relation("CompareB", fields: [cityBId], references: [id])
+  verdict         String? // Markdown
+  sections        Json? // { cost, housing, lifestyle, career }
+  status          ContentStatus @default(DRAFT)
+  metaTitle       String?
+  metaDescription String?
+  reviewBy        DateTime?
+  lastSubstantiveAt DateTime?
+  sources         Source[]
+  keyword         KeywordTarget?
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+
+  @@unique([cityAId, cityBId])
+}
+
+// ───────────────────────── Cost dataset ─────────────────────────
+
+enum CostCategory {
+  HOUSING
+  UTILITIES
+  TRANSPORT
+  GROCERIES
+  DINING
+  HEALTHCARE
+  CHILDCARE
+  EDUCATION
+  LEISURE
+  TAXES_AND_FEES
+  SALARIES
+}
+
+enum FigureStatus {
+  DRAFT
+  VERIFIED
+  RETIRED
+}
+
+// Canonical list of measured items, so every city measures the same thing.
+model CostItemDefinition {
+  id          String       @id @default(cuid())
+  key         String       @unique // "rent_1bed_centre_monthly"
+  label       String // "Rent: 1-bed apartment, city centre (monthly)"
+  category    CostCategory
+  unit        String // "per month", "per litre", "per kWh"
+  description String? // exact definition used for comparability
+  items       CostItem[]
+}
+
+// One sourced figure. Only VERIFIED figures are shown publicly.
+model CostItem {
+  id              String             @id @default(cuid())
+  definitionId    String
+  definition      CostItemDefinition @relation(fields: [definitionId], references: [id])
+  cityId          String?
+  city            City?              @relation(fields: [cityId], references: [id])
+  countryId       String?
+  country         Country?           @relation(fields: [countryId], references: [id])
+  value           Decimal            @db.Decimal(14, 2)
+  valueLow        Decimal?           @db.Decimal(14, 2) // optional range
+  valueHigh       Decimal?           @db.Decimal(14, 2)
+  currencyCode    String
+  sourceType      SourceType
+  sourceName      String
+  sourceUrl       String
+  sourceLicence   String?
+  referencePeriod String // "2026-Q3", "2026-10"
+  retrievedOn     DateTime
+  method          String?
+  status          FigureStatus       @default(DRAFT)
+  createdById     String?
+  verifiedById    String?
+  verifiedAt      DateTime?
+  supersedesId    String? // previous figure this replaces (change log)
+  createdAt       DateTime           @default(now())
+  updatedAt       DateTime           @updatedAt
+
+  @@index([cityId, status])
+  @@index([countryId, status])
+}
+
+// Rates used by tools and the currency toggle.
+model ExchangeRate {
+  id        String   @id @default(cuid())
+  base      String // "USD"
+  quote     String // "INR"
+  rate      Decimal  @db.Decimal(18, 8)
+  asOf      DateTime
+  source    String
+  sourceUrl String?
+  createdAt DateTime @default(now())
+
+  @@unique([base, quote, asOf])
+}
+
+// ───────────────────────── Tools ─────────────────────────
+
+model Tool {
+  id              String          @id @default(cuid())
+  slug            String          @unique // "salary-living-expense-calculator"
+  name            String
+  intro           String
+  methodology     String // Markdown: formula + assumptions shown on page
+  published       Boolean         @default(false)
+  metaTitle       String?
+  metaDescription String?
+  configs         ToolConfig[]
+  updatedAt       DateTime        @updatedAt
+}
+
+// Versioned assumptions/defaults (e.g. household profiles) per tool and optionally per city.
+model ToolConfig {
+  id            String   @id @default(cuid())
+  toolId        String
+  tool          Tool     @relation(fields: [toolId], references: [id], onDelete: Cascade)
+  cityId        String?
+  key           String // "household_profiles", "moving_cost_assumptions"
+  value         Json
+  effectiveFrom DateTime
+  note          String?
+  createdById   String
+  createdAt     DateTime @default(now())
+
+  @@index([toolId, key, effectiveFrom])
+}
+
+// ───────────────────────── SEO, navigation, ads ─────────────────────────
+
+// Keyword ownership register: one primary keyword → one URL (anti-cannibalisation).
+model KeywordTarget {
+  id             String      @id @default(cuid())
+  keyword        String      @unique
+  market         String // "GB", "US", "AE", "GLOBAL"
+  intent         String // informational / commercial-investigation / navigational
+  articleId      String?     @unique
+  article        Article?    @relation(fields: [articleId], references: [id])
+  comparisonId   String?     @unique
+  comparison     Comparison? @relation(fields: [comparisonId], references: [id])
+  pagePath       String? // for non-article pages (city guides, data pages, tools)
+  secondary      String[]
+  createdAt      DateTime    @default(now())
+}
+
+model Redirect {
+  id         String   @id @default(cuid())
+  fromPath   String   @unique
+  toPath     String
+  statusCode Int      @default(301)
+  auto       Boolean  @default(true) // created by slug change
+  hits       Int      @default(0)
+  createdAt  DateTime @default(now())
+}
+
+model NavItem {
+  id        String   @id @default(cuid())
+  menu      String // "header", "footer"
+  parentId  String?
+  label     String
+  href      String
+  column    Int?
+  position  Int
+  featured  Json? // featured card content
+  visible   Boolean  @default(true)
+}
+
+model AdSettings {
+  id             String   @id @default("singleton")
+  enabled        Boolean  @default(false)
+  publisherId    String?
+  templateSlots  Json // { article: ["in-content-1","in-content-2"], cityGuide: [...] }
+  adFreePaths    String[] // trust/legal pages
+  updatedAt      DateTime @updatedAt
+}
+
+// Site-wide settings (one row).
+model SiteSettings {
+  id           String   @id @default("singleton")
+  contactEmail String   @default("myplantorelocate@gmail.com") // shown on Contact, policies, footer; reply-to for site email
+  siteTagline  String   @default("Your World. Your Next Move.")
+  updatedAt    DateTime @updatedAt
+}
+
+model SearchLog {
+  id        String   @id @default(cuid())
+  query     String
+  results   Int
+  createdAt DateTime @default(now())
+
+  @@index([results, createdAt])
+}
+
+// ───────────────────────── Media & audit ─────────────────────────
+
+model Media {
+  id        String    @id @default(cuid())
+  key       String    @unique // object key in R2/S3
+  url       String
+  width     Int
+  height    Int
+  alt       String
+  credit    String?
+  licence   String? // "Own photo", "Unsplash Licence", "CC BY 4.0"…
+  sourceUrl String?
+  articles  Article[]
+  createdAt DateTime  @default(now())
+}
+
+model AuditLog {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id])
+  action     String // "article.publish", "costItem.verify", "redirect.create"
+  entityType String
+  entityId   String
+  diff       Json?
+  createdAt  DateTime @default(now())
+
+  @@index([entityType, entityId])
+}
