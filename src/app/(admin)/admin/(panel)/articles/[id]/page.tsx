@@ -196,7 +196,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
       </form>
       {a && (
         <Panel title="Upload a new featured image" className="mt-6 max-w-3xl">
-          <UploadForm returnTo={`/admin/articles/${a.id}/`} />
+          <UploadForm returnTo={`/admin/articles/${a.id}/`} defaultAlt={a.title} />
         </Panel>
       )}
     </AdminPage>

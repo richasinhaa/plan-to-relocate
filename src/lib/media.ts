@@ -18,3 +18,7 @@ export async function processImage(input: Buffer): Promise<{ data: Buffer; width
 export function mediaUrl(key: string): string {
   return `/media/${key}`;
 }
+
+/** Pre-filled on every upload; the owner adds her own photos. */
+export const DEFAULT_CREDIT = "PlanToRelocate";
+export const DEFAULT_LICENCE = "Own photo";

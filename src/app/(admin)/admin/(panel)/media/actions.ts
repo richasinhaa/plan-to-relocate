@@ -6,19 +6,34 @@ import { prisma } from "@/lib/db";
 import { requireUser } from "@/lib/auth";
 import { audit, optStr, str } from "@/lib/admin";
 import { slugify } from "@/lib/markdown";
-import { MAX_UPLOAD_BYTES, mediaUrl, processImage } from "@/lib/media";
+import { DEFAULT_CREDIT, DEFAULT_LICENCE, MAX_UPLOAD_BYTES, mediaUrl, processImage } from "@/lib/media";
 
 const back = (q: string) => redirect(`/admin/media/?${q}`);
+
+/** "terraced-houses_manchester (2).jpg" → "Terraced houses manchester" */
+function altFromFileName(name: string) {
+  const words = name
+    .replace(/\.[a-z0-9]+$/i, "")
+    .replace(/[_\-.]+/g, " ")
+    .replace(/\(\d+\)|\b(img|dsc|image|photo|screenshot|whatsapp)\b|\b\d{4,}\b/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  return words ? words[0].toUpperCase() + words.slice(1) : "";
+}
 
 export async function uploadMedia(fd: FormData) {
   const user = await requireUser();
   const file = fd.get("file");
-  const alt = str(fd, "alt");
   const returnTo = optStr(fd, "returnTo");
   if (!(file instanceof File) || file.size === 0) back("error=Choose an image to upload");
   const f = file as File;
   if (f.size > MAX_UPLOAD_BYTES) back("error=Image is larger than 15 MB");
-  if (!alt) back("error=Alt text is required (describe the image for people who can't see it)");
+  const articleId = returnTo?.startsWith("/admin/articles/") ? returnTo.split("/")[3] : undefined;
+  const article = articleId ? await prisma.article.findUnique({ where: { id: articleId }, select: { title: true } }) : null;
+  // Alt text: what was typed, else the article title, else words from the file name.
+  const alt = (str(fd, "alt") || article?.title || altFromFileName(f.name) || "Photo").slice(0, 250);
+  const licence = optStr(fd, "licence") ?? DEFAULT_LICENCE;
+  const credit = optStr(fd, "credit") ?? (licence === DEFAULT_LICENCE ? DEFAULT_CREDIT : null);
   let processed;
   try {
     processed = await processImage(Buffer.from(await f.arrayBuffer()));
@@ -31,12 +46,12 @@ export async function uploadMedia(fd: FormData) {
   const m = await prisma.media.create({
     data: {
       key, url: mediaUrl(key), width, height, alt, data: new Uint8Array(data), mimeType: "image/webp", size: data.length,
-      credit: optStr(fd, "credit"), licence: optStr(fd, "licence"), sourceUrl: optStr(fd, "sourceUrl"),
+      credit, licence, sourceUrl: optStr(fd, "sourceUrl"),
     },
   });
   await audit(user.id, "media.upload", "Media", m.id);
-  if (returnTo?.startsWith("/admin/articles/")) {
-    await prisma.article.update({ where: { id: returnTo.split("/")[3] }, data: { featuredImageId: m.id } });
+  if (articleId && returnTo) {
+    await prisma.article.update({ where: { id: articleId }, data: { featuredImageId: m.id } });
     redirect(`${returnTo}?ok=Image uploaded and set as featured image`);
   }
   back("ok=Image uploaded");
