@@ -46,7 +46,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
 
   return (
     <header className="sticky top-0 z-40 px-3 pt-3 sm:px-4">
-      <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 rounded-full border border-slate-200/70 bg-white/90 pl-4 pr-2 shadow-[0_8px_30px_-12px_rgb(2_30_57/0.25)] backdrop-blur-xl sm:h-16 sm:pl-5">
+      <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 rounded-full border border-slate-200/70 bg-white/[0.97] pl-4 pr-2 shadow-[0_8px_30px_-12px_rgb(2_30_57/0.25)] sm:h-16 sm:pl-5">
         <Link href="/" className="shrink-0" aria-label="PlanToRelocate home">
           <Logo priority />
         </Link>
@@ -72,7 +72,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
                   <div className={clsx("absolute left-0 top-full pt-3", open !== m.label && "hidden")}>
                     <div
                       className={clsx(
-                        "rounded-3xl border border-slate-200/80 bg-white/95 p-6 shadow-[0_24px_60px_-20px_rgb(2_30_57/0.35)] backdrop-blur-xl",
+                        "rounded-3xl border border-slate-200/80 bg-white p-6 shadow-[0_24px_60px_-20px_rgb(2_30_57/0.35)]",
                         m.wide ? "grid w-[52rem] grid-cols-3 gap-x-8 gap-y-6" : "flex w-max max-w-[44rem] gap-8",
                       )}
                     >
@@ -117,7 +117,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
 
       {drawer && (
         <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
-          <div className="absolute inset-0 bg-navy-950/50 backdrop-blur-sm" onClick={() => setDrawer(false)} />
+          <div className="absolute inset-0 bg-navy-950/60" onClick={() => setDrawer(false)} />
           <div className="absolute inset-y-2 right-2 flex w-[calc(100%-1rem)] max-w-sm flex-col overflow-hidden rounded-3xl bg-white shadow-2xl">
             <div className="flex h-14 items-center justify-between border-b border-slate-200 px-4">
               <Logo size="sm" />

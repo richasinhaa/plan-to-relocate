@@ -8,7 +8,6 @@ import { AdSlot } from "@/components/ads";
 import { AuthorBox, Byline, Faqs, SourcesList } from "@/components/article/parts";
 import { CommentForm, LikeButton, ShareButtons } from "@/components/article/engage";
 import { MessageCircle } from "lucide-react";
-import { visitorHash } from "@/lib/visitor";
 import { formatDate } from "@/lib/format";
 import { prisma } from "@/lib/db";
 import { articleInclude, notFoundOrRedirect } from "@/lib/data";
@@ -67,10 +66,8 @@ export default async function ArticlePage({ params }: Props) {
   const faqs = (Array.isArray(a.faqs) ? a.faqs : []) as { q: string; a: string }[];
   const updated = a.lastSubstantiveAt ?? a.publishedAt;
 
-  const vh = await visitorHash();
-  const [likeCount, liked, comments] = await Promise.all([
+  const [likeCount, comments] = await Promise.all([
     prisma.articleLike.count({ where: { articleId: a.id } }),
-    vh ? prisma.articleLike.findUnique({ where: { articleId_visitorHash: { articleId: a.id, visitorHash: vh } }, select: { id: true } }) : null,
     prisma.comment.findMany({ where: { articleId: a.id, status: "APPROVED" }, orderBy: { createdAt: "asc" }, select: { id: true, name: true, body: true, createdAt: true, reply: true } }),
   ]);
   const url = absoluteUrl(path);
@@ -147,7 +144,7 @@ export default async function ArticlePage({ params }: Props) {
           <section id="share" aria-label="Share this guide" className="mt-10 scroll-mt-24 rounded-3xl border border-slate-200/80 bg-slate-50/70 p-5 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <p className="font-semibold text-navy-900">Was this guide useful?</p>
-              <LikeButton articleId={a.id} initialCount={likeCount} initialLiked={!!liked} />
+              <LikeButton articleId={a.id} initialCount={likeCount} />
             </div>
             <p className="mt-4 text-sm text-slate-600">Share it with someone planning a move:</p>
             <div className="mt-2">

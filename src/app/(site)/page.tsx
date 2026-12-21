@@ -72,8 +72,8 @@ export default async function HomePage() {
       <section className="relative isolate -mt-[68px] overflow-hidden bg-navy-950 pt-[68px] text-white sm:-mt-[76px] sm:pt-[76px]">
         <div aria-hidden className="absolute inset-0 -z-10">
           <div className="bg-grid absolute inset-0" />
-          <div className="absolute -right-40 -top-40 h-[38rem] w-[38rem] rounded-full bg-orange-600/30 blur-[120px]" />
-          <div className="absolute -left-40 top-40 h-[32rem] w-[32rem] rounded-full bg-sky-500/20 blur-[120px]" />
+          <div className="absolute -right-72 -top-72 h-[60rem] w-[60rem] bg-[radial-gradient(closest-side,rgb(234_88_12/0.3),transparent)]" />
+          <div className="absolute -left-64 top-16 h-[52rem] w-[52rem] bg-[radial-gradient(closest-side,rgb(14_165_233/0.2),transparent)]" />
           <div className="absolute inset-x-0 bottom-0 h-40 bg-linear-to-b from-transparent to-navy-950" />
         </div>
 
@@ -183,7 +183,7 @@ export default async function HomePage() {
           <SectionHeading eyebrow="How it works" title="From “maybe” to a plan in three steps" />
           <ol className="grid grid-cols-1 gap-5 md:grid-cols-3">
             {STEPS.map((s) => (
-              <li key={s.n} className="rounded-3xl border border-slate-200/80 bg-white/80 p-7 backdrop-blur">
+              <li key={s.n} className="rounded-3xl border border-slate-200/80 bg-white/90 p-7">
                 <div className="font-display text-5xl font-bold text-gradient">{s.n}</div>
                 <div className="font-display mt-4 text-xl font-semibold text-navy-900">{s.title}</div>
                 <p className="mt-2 leading-relaxed text-slate-600">{s.text}</p>
@@ -247,13 +247,13 @@ export default async function HomePage() {
         <div className="relative isolate overflow-hidden rounded-[2rem] bg-navy-950 px-6 py-12 text-white sm:px-12 sm:py-16">
           <div aria-hidden className="absolute inset-0 -z-10">
             <div className="bg-grid absolute inset-0" />
-            <div className="absolute -bottom-40 -right-20 h-96 w-96 rounded-full bg-orange-600/30 blur-[100px]" />
+            <div className="absolute -bottom-64 -right-44 h-[40rem] w-[40rem] bg-[radial-gradient(closest-side,rgb(234_88_12/0.3),transparent)]" />
           </div>
           <Eyebrow dark>Our standards</Eyebrow>
           <h2 className="max-w-2xl text-3xl font-bold sm:text-[2.5rem] sm:leading-[1.1]">Research you can check for yourself</h2>
           <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
             {PRINCIPLES.map(({ icon: Icon, title, text }) => (
-              <div key={title} className="rounded-3xl border border-white/10 bg-white/[0.04] p-6 backdrop-blur">
+              <div key={title} className="rounded-3xl border border-white/10 bg-white/[0.06] p-6">
                 <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-linear-to-br from-orange-500 to-amber-400 text-white">
                   <Icon className="h-5 w-5" aria-hidden />
                 </div>
@@ -290,7 +290,7 @@ export default async function HomePage() {
 
 function FloatChip({ className, icon: Icon, title, text }: { className: string; icon: LucideIcon; title: string; text: string }) {
   return (
-    <div className={`animate-float absolute flex items-center gap-3 rounded-2xl border border-white/15 bg-navy-900/70 py-2.5 pl-2.5 pr-4 shadow-2xl backdrop-blur-xl ${className}`}>
+    <div className={`animate-float absolute flex items-center gap-3 rounded-2xl border border-white/15 bg-navy-900/95 py-2.5 pl-2.5 pr-4 shadow-2xl ${className}`}>
       <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-orange-500 to-amber-400">
         <Icon className="h-4 w-4 text-white" />
       </div>
@@ -314,7 +314,7 @@ function ToolTile({ tool, large }: { tool: (typeof TOOLS)[number]; large?: boole
       }`}
     >
       {large && (
-        <div aria-hidden className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-orange-600/40 blur-[90px]" />
+        <div aria-hidden className="absolute -right-48 -top-48 h-[30rem] w-[30rem] bg-[radial-gradient(closest-side,rgb(234_88_12/0.4),transparent)]" />
       )}
       <div
         className={`relative flex h-12 w-12 items-center justify-center rounded-2xl ${

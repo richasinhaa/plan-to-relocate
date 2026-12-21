@@ -36,7 +36,7 @@ export async function SiteFooter() {
   return (
     <footer className="relative isolate mt-24 overflow-hidden bg-navy-950 text-slate-300">
       <div aria-hidden className="absolute inset-0 -z-10">
-        <div className="absolute -top-48 left-1/2 h-96 w-[48rem] -translate-x-1/2 rounded-full bg-orange-600/15 blur-[120px]" />
+        <div className="absolute -top-72 left-1/2 h-[40rem] w-[64rem] -translate-x-1/2 bg-[radial-gradient(closest-side,rgb(234_88_12/0.15),transparent)]" />
       </div>
       <div className="mx-auto max-w-6xl px-4 pb-10 pt-16 sm:px-6">
         <div className="mb-14 flex flex-col items-start justify-between gap-6 border-b border-white/10 pb-12 md:flex-row md:items-end">

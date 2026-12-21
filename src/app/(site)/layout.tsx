@@ -18,8 +18,9 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       </a>
       <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[560px] overflow-hidden">
         <div className="bg-grid-light absolute inset-0" />
-        <div className="absolute -top-40 right-[-10%] h-[28rem] w-[28rem] rounded-full bg-orange-400/15 blur-[110px]" />
-        <div className="absolute -top-20 left-[-10%] h-[26rem] w-[26rem] rounded-full bg-sky-300/25 blur-[110px]" />
+        {/* Soft glows drawn with gradients: same look as a CSS blur, but cheap for phones to paint. */}
+        <div className="absolute -top-56 right-[-18%] h-[44rem] w-[44rem] bg-[radial-gradient(closest-side,rgb(251_146_60/0.16),transparent)]" />
+        <div className="absolute -top-36 left-[-18%] h-[42rem] w-[42rem] bg-[radial-gradient(closest-side,rgb(125_211_252/0.26),transparent)]" />
       </div>
       <SiteHeader />
       <main id="main">{children}</main>

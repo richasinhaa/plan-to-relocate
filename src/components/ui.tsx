@@ -52,13 +52,13 @@ export function ArticleCard({ href, title, children, eyebrow, image }: { href: s
         ) : (
           <div aria-hidden className="absolute inset-0">
             <div className="bg-grid absolute inset-0 opacity-60" />
-            <div className="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-orange-600/40 blur-3xl" />
-            <div className="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-sky-500/30 blur-3xl" />
+            <div className="absolute -right-24 -top-24 h-72 w-72 bg-[radial-gradient(closest-side,rgb(234_88_12/0.4),transparent)]" />
+            <div className="absolute -bottom-24 -left-24 h-72 w-72 bg-[radial-gradient(closest-side,rgb(14_165_233/0.3),transparent)]" />
             <Image src="/brand/plantorelocate-emblem.svg" alt="" width={84} height={70} className="absolute left-1/2 top-1/2 w-20 -translate-x-1/2 -translate-y-1/2 opacity-90" />
           </div>
         )}
         {eyebrow && (
-          <div className="absolute left-4 top-4 rounded-full bg-white/90 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-navy-900 backdrop-blur">{eyebrow}</div>
+          <div className="absolute left-4 top-4 rounded-full bg-white/95 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-navy-900">{eyebrow}</div>
         )}
       </div>
       <div className="flex flex-1 flex-col p-6">
@@ -100,7 +100,7 @@ export function SecondaryButton({ href, children, dark }: { href: string; childr
       className={clsx(
         "inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 font-semibold transition",
         dark
-          ? "border border-white/20 bg-white/5 text-white backdrop-blur hover:bg-white/10"
+          ? "border border-white/20 bg-white/10 text-white hover:bg-white/15"
           : "border border-slate-300 bg-white text-navy-900 hover:border-slate-400 hover:bg-slate-50",
       )}
     >

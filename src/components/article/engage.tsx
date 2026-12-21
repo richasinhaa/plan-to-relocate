@@ -8,27 +8,43 @@ import { postComment, toggleLike, type CommentState } from "@/app/(site)/[pillar
 const pill =
   "inline-flex min-h-11 items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-sm transition hover:border-navy-700/40 hover:text-navy-900";
 
-export function LikeButton({ articleId, initialCount, initialLiked }: { articleId: string; initialCount: number; initialLiked: boolean }) {
-  const [state, setState] = useState({ liked: initialLiked, count: initialCount });
+const likedKey = (id: string) => `ptr-liked:${id}`;
+const storageEvents = (cb: () => void) => {
+  window.addEventListener("storage", cb);
+  return () => window.removeEventListener("storage", cb);
+};
+
+/** The page HTML is the same for everyone (so it can be cached); whether *you* liked it is remembered in this browser. */
+export function LikeButton({ articleId, initialCount }: { articleId: string; initialCount: number }) {
+  const stored = useSyncExternalStore(storageEvents, () => localStorage.getItem(likedKey(articleId)) === "1", () => false);
+  const [state, setState] = useState<{ liked: boolean; count: number } | null>(null);
   const [pending, start] = useTransition();
+  const liked = state?.liked ?? stored;
+  const count = state?.count ?? initialCount;
   return (
     <button
       type="button"
-      aria-pressed={state.liked}
+      aria-pressed={liked}
       disabled={pending}
       onClick={() => {
-        const prev = state;
-        setState({ liked: !prev.liked, count: Math.max(0, prev.count + (prev.liked ? -1 : 1)) });
+        const prev = { liked, count };
+        setState({ liked: !liked, count: Math.max(0, count + (liked ? -1 : 1)) });
         start(async () => {
           const r = await toggleLike(articleId).catch(() => null);
+          if (r) {
+            try {
+              if (r.liked) localStorage.setItem(likedKey(articleId), "1");
+              else localStorage.removeItem(likedKey(articleId));
+            } catch {}
+          }
           setState(r ?? prev);
         });
       }}
-      className={`${pill} ${state.liked ? "border-rose-200 bg-rose-50 text-rose-700 hover:text-rose-800" : ""}`}
+      className={`${pill} ${liked ? "border-rose-200 bg-rose-50 text-rose-700 hover:text-rose-800" : ""}`}
     >
-      <Heart className={`h-4 w-4 ${state.liked ? "fill-rose-500 text-rose-500" : ""}`} />
-      {state.liked ? "Liked" : "Helpful"}
-      <span className="tabular-nums text-slate-500">{state.count}</span>
+      <Heart className={`h-4 w-4 ${liked ? "fill-rose-500 text-rose-500" : ""}`} />
+      {liked ? "Liked" : "Helpful"}
+      <span className="tabular-nums text-slate-500">{count}</span>
     </button>
   );
 }

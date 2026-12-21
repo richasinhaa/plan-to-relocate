@@ -13,12 +13,6 @@ export async function ipHash(): Promise<string | null> {
 
 export const VISITOR_COOKIE = "ptr_vid";
 
-/** Hash of this browser's random id, or null if it has none yet (read-only, for pages). */
-export async function visitorHash(): Promise<string | null> {
-  const id = (await cookies()).get(VISITOR_COOKIE)?.value;
-  return id ? hash(id) : null;
-}
-
 /** Same, creating the cookie if needed. Only callable from a server action or route handler. */
 export async function ensureVisitorHash(): Promise<string> {
   const jar = await cookies();
