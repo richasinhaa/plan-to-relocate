@@ -1,0 +1,43 @@
+{
+  "slug": "portugal",
+  "metaTitle": "Moving to Portugal: Portugal relocation guide for 2026",
+  "metaDescription": "Moving to Portugal? Residence visa and AIMA steps, INE rent data for new leases (Q2 2026), SNS healthcare registration, NIF and tax basics, and Lisbon.",
+  "overview": "Moving to Portugal involves a two-stage residence process for most non-EU nationals, a rental market where prices for new leases are rising quickly, and registrations for tax and healthcare numbers that unlock everyday life. This Portugal relocation guide explains each stage with dated figures and official links.\n\n## Who moves to Portugal and why\n\nPortugal's resident population was 11,424,031 at the end of 2025, according to Statistics Portugal (INE) figures published by the [Portuguese Government](https://portugal.gov.pt/en/gc25/communication/news/ine-data-confirm-drop-in-immigration-rise). Of these, 1,597,539 were foreign citizens, about 14% of the population. [AICEP, the government's trade and investment agency](https://portugalglobal.pt/pt/noticias/2026/junho/populacao-residente-atinge-11-4-milhoes-2025/), reported that the resident population grew by 36,809 people (0.32%) in 2025.\n\nInflows have slowed sharply. The government's summary of the INE data says the foreign population rose by only 59,113 in 2025, compared with 326,090 in 2022 and 275,929 in 2023.\n\nPeople move to Portugal to work, retire, study or join family. The residence route you use depends on which of these applies, so start there.\n\n## Work and visas\n\n*Checked on 21 December 2026.* The official [UK Government guidance on living in Portugal](https://www.gov.uk/guidance/living-in-portugal), written for UK nationals, describes a two-stage process for becoming a resident:\n\n- enter Portugal on a residence visa\n- after arrival, apply for a residence card from the Agency for Integration, Migration and Asylum (AIMA), which is responsible for visa and residency applications\n\nTemporary residence cards must be renewed every 2 to 3 years. After holding a temporary residence card for at least 5 years, you may be able to apply for permanent residency. It is a legal requirement to carry a valid residence document, and you may be fined if you cannot show it to the police. The guidance also points to the Ministry of Foreign Affairs' official advice on visa types, which is where to confirm the visa for your situation.\n\nOur guide to [moving from the US to Portugal](/relocation/moving-us-to-portugal/) covers the route for American citizens in more detail.\n\n*Rules change often. Check the official page before you apply; this is general information, not immigration advice.*\n\n## Cost of living and housing\n\nNew rents are rising quickly. INE data reported by the business news site [ECO](https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/) show that the median rent for new leases signed between April and June 2026 was €10.17 per square metre, up 10.2% on a year earlier and the largest annual rise since the first quarter of 2025. Rents rose in every NUTS III sub-region of the country.\n\nLisbon is the most expensive market. The Greater Lisbon sub-region had the highest median, at €15.24 per square metre, and the municipality of Lisbon had the highest rent among large municipalities, at €17.79 per square metre, though its 5.1% annual rise was below the national rate. Over the 12 months to June 2026, the national median was €9.76 per square metre.\n\nBecause these figures are per square metre, multiply by the floor area of the homes you are considering to estimate monthly rent. Our guide to [renting in Lisbon](/housing/renting-in-lisbon-guide/) explains contracts and deposits, and our [Lisbon salary guide](/cost-of-living/salary-to-live-comfortably-lisbon/) shows how rent shapes the income you need. Add your own figures to the [relocation budget planner](/tools/relocation-budget-planner/).\n\n## Healthcare and schools\n\nOnce you are registered as a resident, you should register with the national health service (SNS), according to [GOV.UK](https://www.gov.uk/guidance/living-in-portugal). You then have the same rights to treatment as a Portuguese citizen. To register, you ask for a healthcare user number (número nacional de utente) at your local health centre, showing documents including your fiscal number (NIF). Private health insurance is optional, but you still need to register for state healthcare.\n\nSchool is compulsory for all children aged 6 to 18 in Portugal, the same guidance says. Contact schools and your local authority early about places; our guide to [moving abroad with kids](/education/moving-abroad-with-kids/) has a general checklist, and our guide to [international vs local schools](/education/international-vs-local-schools/) sets out the choices.\n\n## Money and tax basics\n\nYour fiscal number (NIF) is worth arranging early: GOV.UK lists it among the documents you need to register with the SNS. The [UK Government](https://www.gov.uk/guidance/living-in-portugal) notes that the UK and Portugal have a double taxation agreement so that the same income is not taxed in both countries, and refers questions on double taxation relief to the Portuguese Tax and Customs Authority.\n\nTax residence, pensions and income from abroad can be complex. Check the Portuguese Tax and Customs Authority's guidance or speak to a regulated adviser, and see our general guides to [pensions when moving abroad](/money/pensions-moving-abroad/) and [currency risk](/money/currency-risk-expats/).\n\n## The city we cover\n\n- **Lisbon**: the capital and the country's most expensive rental market, with a median new-lease rent of €17.79 per square metre in the second quarter of 2026. Read our [Lisbon city guide](/cities/lisbon/).\n\nUse the [salary and living expense calculator](/tools/salary-living-expense-calculator/) to test an income against local costs, and the [city comparison tool](/tools/city-comparison/) to compare Lisbon with other cities we cover.",
+  "snapshot": {
+    "Capital": "Lisbon",
+    "Currency": "Euro (EUR)",
+    "Official language": "Portuguese",
+    "Population": "11,424,031 (INE, 31 December 2025)",
+    "Median rent, new leases": "€10.17 per m² (INE, Q2 2026, as reported by ECO)"
+  },
+  "sources": [
+    {
+      "title": "INE data confirm drop in immigration rise",
+      "publisher": "Government of Portugal",
+      "url": "https://portugal.gov.pt/en/gc25/communication/news/ine-data-confirm-drop-in-immigration-rise",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "População residente atinge 11,4 milhões – 2025",
+      "publisher": "AICEP Portugal Global",
+      "url": "https://portugalglobal.pt/pt/noticias/2026/junho/populacao-residente-atinge-11-4-milhoes-2025/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Living in Portugal",
+      "publisher": "GOV.UK (Foreign, Commonwealth & Development Office)",
+      "url": "https://www.gov.uk/guidance/living-in-portugal",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Novas rendas sobem 10,2% num ano e nenhuma região escapa",
+      "publisher": "ECO",
+      "url": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-21"
+    }
+  ]
+}

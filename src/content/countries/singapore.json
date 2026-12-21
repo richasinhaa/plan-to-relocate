@@ -1,0 +1,57 @@
+{
+  "slug": "singapore",
+  "metaTitle": "Moving to Singapore: Singapore relocation guide for 2026",
+  "metaDescription": "Moving to Singapore? Employment Pass salary thresholds and COMPASS, 2027 changes, SingStat population and CPI data, schools and IRAS tax rates.",
+  "overview": "Moving to Singapore usually starts with an employer applying for a work pass on your behalf, so your salary and the job itself decide most of what follows. Housing, schooling and healthcare costs then depend heavily on your pass type and family situation. This Singapore relocation guide sets out how the main pieces fit together, using official data with dates, and links to our detailed guides.\n\n## Who moves to Singapore and why\n\nSingapore's total population was 6.21 million at the end of June 2026, up 1.6% on a year earlier, according to the [Department of Statistics' Population Trends 2026](https://www.singstat.gov.sg/publication-resources/population-trends-2026). The resident population (citizens and permanent residents) grew 0.6% to 4.23 million, which means much of the growth came from non-residents, including people working on passes.\n\nThe same report shows how most residents live: an estimated 3.20 million residents, or about three in four, lived in HDB flats in 2026. The resident population is also ageing, with a median age of 43.6 years and 19.5% of residents aged 65 and over. More than half of residents (51.7%) lived in nine of the 55 planning areas, and Tampines was the most populous, with 296,060 residents.\n\n## Work and visas\n\n*Checked on 21 December 2026.* Foreign professionals can be hired on an [Employment Pass (EP)](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility) from the Ministry of Manpower (MOM). In summary, the official eligibility page says candidates must:\n\n- meet the EP qualifying salary (stage 1)\n- pass the points-based Complementarity Assessment Framework, known as COMPASS (stage 2), unless exempt\n\nThe current minimum qualifying salary is SGD 5,600 a month for most sectors and SGD 6,200 in financial services, rising with age from 23 up to SGD 10,700 (SGD 11,800 in financial services) at 45 and above. MOM has announced higher thresholds for new applications from 1 January 2027 and for renewals of passes expiring from 1 January 2028: SGD 6,000 for most sectors and SGD 6,600 for financial services, rising to SGD 11,500 and SGD 12,700 respectively at 45 and above.\n\nSpouses and children of EP and S Pass holders can apply to join them on a [Dependant's Pass](https://www.mom.gov.sg/passes-and-permits/dependants-pass), subject to MOM's eligibility rules. Our guide to [the COMPASS framework](/career/singapore-compass-framework/) explains how the points work, and our guide to [moving from the UK to Singapore](/relocation/moving-uk-to-singapore/) covers the wider move.\n\n*Rules change often. Check the official page before you apply; this is general information, not immigration advice.*\n\n## Cost of living and housing\n\nConsumer price growth was moderate in late 2026. [SingStat's Consumer Price Index for October 2026](https://www.singstat.gov.sg/news/singapore-consumer-price-index-oct2026) shows all-items inflation of 1.9% year on year, down from 2.2% in September, mainly because of lower inflation for health insurance, healthcare services, airfares, electricity and cars.\n\nHousing is likely to be your largest monthly cost. Rules on who can rent or buy which type of home differ for citizens, permanent residents and foreigners, so check them before you start viewing. Our guide to [HDB vs condo for expats](/housing/hdb-vs-condo-expats/) explains the choice, and our [monthly budget for a single person in Singapore](/cost-of-living/monthly-budget-single-person-singapore/) and [salary guide for Singapore](/cost-of-living/salary-to-live-comfortably-singapore/) show how rent shapes the rest of the budget.\n\nFor a quick estimate, enter your own rent and household size in the [relocation budget planner](/tools/relocation-budget-planner/).\n\n## Healthcare and schools\n\nCheck the Ministry of Health's guidance on what you will pay as a pass holder. Before you accept an offer, also check what medical cover your employer provides for you and any dependants, and whether it includes hospital treatment. Our guide to [local vs international health insurance](/money/expat-health-insurance-local-vs-international/) explains the general trade-offs, and the [CPI release](https://www.singstat.gov.sg/news/singapore-consumer-price-index-oct2026) is a reminder that health insurance and healthcare prices change from year to year.\n\nFor schools, the [Ministry of Education](https://www.moe.gov.sg/international-students) says international students can seek admission to mainstream primary and secondary schools through its admissions exercises, AEIS and S-AEIS, and that all tests are held in Singapore. The next test window is listed as end February to early March 2027 (tentative). If you are weighing international schools as well, our guide to [Singapore schools for expats](/education/singapore-schools-expat/) compares the routes.\n\n## Money and tax basics\n\nIncome tax rates depend on whether you are a tax resident. According to [IRAS](https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates), resident rates are progressive, with a current top rate of 24%. Employment income of non-residents is taxed at a flat 15% or at the progressive resident rates, whichever gives the higher tax. Most other income of non-residents is taxed at 24%.\n\nIRAS publishes its own calculator for estimating tax. For your own position, contact IRAS or a regulated adviser, and see our general guides to [currency risk](/money/currency-risk-expats/) and [sending money abroad](/money/sending-money-abroad-fees/).\n\n## The city we cover\n\n- **Singapore**: a city-state, so the country and city guides overlap. Read our [Singapore city guide](/cities/singapore/) for neighbourhoods, transport and climate.\n\nUse the [salary and living expense calculator](/tools/salary-living-expense-calculator/) to test an offer against local costs, and the [city comparison tool](/tools/city-comparison/) to compare Singapore with other cities we cover.",
+  "snapshot": {
+    "Capital": "Singapore (city-state)",
+    "Currency": "Singapore dollar (SGD)",
+    "Official languages": "English, Malay, Mandarin, Tamil",
+    "Population": "6.21 million (SingStat, end-June 2026)",
+    "Annual CPI inflation": "1.9% (SingStat, October 2026)"
+  },
+  "sources": [
+    {
+      "title": "Population Trends 2026",
+      "publisher": "Department of Statistics Singapore",
+      "url": "https://www.singstat.gov.sg/publication-resources/population-trends-2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Employment Pass eligibility",
+      "publisher": "Ministry of Manpower",
+      "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Dependant's Pass",
+      "publisher": "Ministry of Manpower",
+      "url": "https://www.mom.gov.sg/passes-and-permits/dependants-pass",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Singapore Consumer Price Index, October 2026",
+      "publisher": "Department of Statistics Singapore",
+      "url": "https://www.singstat.gov.sg/news/singapore-consumer-price-index-oct2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Individual income tax rates",
+      "publisher": "Inland Revenue Authority of Singapore",
+      "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Admission for international students",
+      "publisher": "Ministry of Education",
+      "url": "https://www.moe.gov.sg/international-students",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ]
+}
