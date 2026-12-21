@@ -45,8 +45,8 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
   }, [drawer]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85">
-      <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-4 sm:h-16 sm:px-6">
+    <header className="sticky top-0 z-40 px-3 pt-3 sm:px-4">
+      <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 rounded-full border border-slate-200/70 bg-white/90 pl-4 pr-2 shadow-[0_8px_30px_-12px_rgb(2_30_57/0.25)] backdrop-blur-xl sm:h-16 sm:pl-5">
         <Link href="/" className="shrink-0" aria-label="PlanToRelocate home">
           <Logo priority />
         </Link>
@@ -60,7 +60,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
                   aria-expanded={open === m.label}
                   onClick={() => setOpen(open === m.label ? null : m.label)}
                   className={clsx(
-                    "flex items-center gap-1 rounded-lg px-3 py-2 text-[0.95rem] font-medium text-navy-900 hover:bg-slate-100",
+                    "flex items-center gap-1 rounded-full px-4 py-2 text-[0.95rem] font-medium text-navy-900 transition hover:bg-slate-100",
                     open === m.label && "bg-slate-100",
                   )}
                 >
@@ -68,8 +68,8 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
                   <ChevronDown aria-hidden className="h-4 w-4 text-slate-500" />
                 </button>
                 {open === m.label && (
-                  <div className="absolute left-0 top-full pt-2">
-                    <div className="flex w-max max-w-[44rem] gap-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-lg shadow-slate-900/5">
+                  <div className="absolute left-0 top-full pt-3">
+                    <div className="flex w-max max-w-[44rem] gap-8 rounded-3xl border border-slate-200/80 bg-white/95 p-6 shadow-[0_24px_60px_-20px_rgb(2_30_57/0.35)] backdrop-blur-xl">
                       {m.columns.map((c) => (
                         <div key={c.heading} className="min-w-44">
                           <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">{c.heading}</div>
@@ -94,16 +94,16 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
         </nav>
 
         <div className="ml-auto flex items-center gap-2">
-          <Link href="/search/" aria-label="Search" className="rounded-lg p-2 text-navy-900 hover:bg-slate-100">
+          <Link href="/search/" aria-label="Search" className="rounded-full p-2.5 text-navy-900 transition hover:bg-slate-100">
             <Search className="h-5 w-5" />
           </Link>
           <Link
             href="/tools/city-comparison/"
-            className="hidden rounded-xl bg-orange-600 px-4 py-2 text-sm font-bold text-white hover:bg-orange-700 sm:inline-flex"
+            className="hidden rounded-full bg-navy-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-navy-700 sm:inline-flex"
           >
             Compare cities
           </Link>
-          <button type="button" aria-label="Open menu" onClick={() => setDrawer(true)} className="rounded-lg p-2 text-navy-900 hover:bg-slate-100 lg:hidden">
+          <button type="button" aria-label="Open menu" onClick={() => setDrawer(true)} className="rounded-full p-2 text-navy-900 hover:bg-slate-100 lg:hidden">
             <Menu className="h-6 w-6" />
           </button>
         </div>
@@ -111,8 +111,8 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
 
       {drawer && (
         <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
-          <div className="absolute inset-0 bg-navy-900/40" onClick={() => setDrawer(false)} />
-          <div className="absolute inset-y-0 right-0 flex w-full max-w-sm flex-col bg-white">
+          <div className="absolute inset-0 bg-navy-950/50 backdrop-blur-sm" onClick={() => setDrawer(false)} />
+          <div className="absolute inset-y-2 right-2 flex w-[calc(100%-1rem)] max-w-sm flex-col overflow-hidden rounded-3xl bg-white shadow-2xl">
             <div className="flex h-14 items-center justify-between border-b border-slate-200 px-4">
               <Logo size="sm" />
               <button type="button" aria-label="Close menu" onClick={() => setDrawer(false)} className="rounded-lg p-2 hover:bg-slate-100">
@@ -146,7 +146,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
               ))}
             </div>
             <div className="border-t border-slate-200 p-4">
-              <Link href="/tools/city-comparison/" className="flex w-full justify-center rounded-xl bg-orange-600 px-4 py-3 font-bold text-white">
+              <Link href="/tools/city-comparison/" className="flex w-full justify-center rounded-full bg-orange-600 px-4 py-3.5 font-bold text-white">
                 Compare cities
               </Link>
             </div>

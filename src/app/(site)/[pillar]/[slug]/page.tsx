@@ -83,7 +83,7 @@ export default async function ArticlePage({ params }: Props) {
       <Breadcrumbs items={[{ name: d.info.title, path: `/${pillar}/` }, { name: a.title, path }]} />
       <article className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_260px]">
         <div className="min-w-0">
-          <h1 className="text-[2.1rem] font-bold leading-tight tracking-tight sm:text-[2.75rem]">{a.title}</h1>
+          <h1 className="text-[2.4rem] font-bold leading-[1.05] tracking-tight sm:text-[3.4rem]">{a.title}</h1>
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500">
             <Byline author={a.author} reviewer={a.reviewer} updated={updated} minutes={readingMinutes(a.body)} />
           </div>
@@ -97,14 +97,14 @@ export default async function ArticlePage({ params }: Props) {
                 height={a.featuredImage.height}
                 priority
                 sizes="(min-width: 1024px) 760px, 100vw"
-                className="aspect-[16/9] w-full rounded-2xl object-cover"
+                className="aspect-[16/9] w-full rounded-3xl object-cover shadow-[0_24px_60px_-30px_rgb(2_30_57/0.5)]"
               />
               {a.featuredImage.credit && <figcaption className="mt-2 text-xs text-slate-500">Image: {a.featuredImage.credit}</figcaption>}
             </figure>
           )}
 
           {a.summary && (
-            <div className="mt-8 rounded-2xl border border-mist-200 bg-mist-50 p-5 sm:p-6">
+            <div className="mt-8 rounded-3xl border border-amber-200/70 bg-linear-to-br from-orange-50 to-white p-6 sm:p-7">
               <div className="font-semibold">Key takeaways</div>
               <Prose markdown={a.summary} className="mt-2 !text-base" />
             </div>
@@ -132,7 +132,7 @@ export default async function ArticlePage({ params }: Props) {
 
         {words > 1200 && toc.length > 2 && (
           <aside className="hidden lg:block">
-            <nav aria-label="Contents" className="sticky top-24 rounded-2xl border border-slate-200 bg-white p-5 text-sm">
+            <nav aria-label="Contents" className="sticky top-24 rounded-3xl border border-slate-200/80 bg-white p-5 text-sm">
               <div className="mb-2 font-semibold">Contents</div>
               <ul className="space-y-1.5">
                 {toc.map((h) => (

@@ -11,7 +11,7 @@ export function Logo({ size = "md", className, priority }: { size?: "sm" | "md";
         width={58}
         height={48}
         priority={priority}
-        className={size === "sm" ? "h-9 w-auto" : "h-10 w-auto sm:h-12"}
+        className={size === "sm" ? "h-9 w-auto" : "h-9 w-auto sm:h-11"}
       />
       <Image
         src="/brand/plantorelocate-wordmark-compact.svg"
@@ -19,7 +19,7 @@ export function Logo({ size = "md", className, priority }: { size?: "sm" | "md";
         width={172}
         height={24}
         priority={priority}
-        className={size === "sm" ? "h-5 w-auto" : "h-5 w-auto sm:h-7"}
+        className={size === "sm" ? "h-5 w-auto" : "h-5 w-auto sm:h-6"}
       />
     </span>
   );

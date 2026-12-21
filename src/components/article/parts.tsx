@@ -9,7 +9,7 @@ const SOURCE_TONE = { OFFICIAL: "official", THIRD_PARTY: "estimate", OWN_RESEARC
 export function SourcesList({ sources }: { sources: Source[] }) {
   if (!sources.length) return null;
   return (
-    <section className="mt-12 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6" aria-labelledby="sources">
+    <section className="mt-12 rounded-3xl border border-slate-200/80 bg-white p-5 sm:p-6" aria-labelledby="sources">
       <h2 id="sources" className="text-lg font-bold">Sources</h2>
       <ol className="mt-3 space-y-3 text-sm">
         {sources.map((s) => (
@@ -55,7 +55,7 @@ export function Byline({ author, reviewer, updated, minutes }: { author: Author 
 
 export function AuthorBox({ author }: { author: Author }) {
   return (
-    <section className="mt-8 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+    <section className="mt-8 rounded-3xl border border-slate-200/80 bg-white p-5 sm:p-6">
       <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">About the author</div>
       <Link href={`/authors/${author.slug}/`} className="mt-1 block text-lg font-semibold text-navy-900 hover:underline">
         {author.name}
@@ -71,7 +71,7 @@ export function Faqs({ faqs }: { faqs: { q: string; a: string }[] }) {
   return (
     <section className="mt-12" aria-labelledby="faqs">
       <h2 id="faqs" className="text-2xl font-bold">Frequently asked questions</h2>
-      <div className="mt-4 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
+      <div className="mt-4 divide-y divide-slate-200 rounded-3xl border border-slate-200/80 bg-white">
         {faqs.map((f) => (
           <details key={f.q} className="group p-5">
             <summary className="cursor-pointer list-none font-semibold text-navy-900">{f.q}</summary>

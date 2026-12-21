@@ -1,6 +1,7 @@
 import { LogoReversed } from "./logo";
 import { prisma } from "@/lib/db";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { getSettings } from "@/lib/data";
 import { TOOLS } from "@/lib/tools/registry";
 
@@ -35,25 +36,39 @@ export async function SiteFooter() {
     },
   ];
   return (
-    <footer className="mt-20 bg-navy-900 text-slate-300">
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <footer className="relative isolate mt-24 overflow-hidden bg-navy-950 text-slate-300">
+      <div aria-hidden className="absolute inset-0 -z-10">
+        <div className="absolute -top-48 left-1/2 h-96 w-[48rem] -translate-x-1/2 rounded-full bg-orange-600/15 blur-[120px]" />
+      </div>
+      <div className="mx-auto max-w-6xl px-4 pb-10 pt-16 sm:px-6">
+        <div className="mb-14 flex flex-col items-start justify-between gap-6 border-b border-white/10 pb-12 md:flex-row md:items-end">
+          <p className="font-display max-w-xl text-3xl font-semibold leading-tight text-white sm:text-4xl">
+            Your world. <span className="text-gradient">Your next move.</span>
+          </p>
+          <Link
+            href="/tools/salary-living-expense-calculator/"
+            className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 font-semibold text-navy-900 transition hover:bg-slate-100"
+          >
+            Start planning <ArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <LogoReversed />
             <p className="mt-3 text-sm leading-relaxed text-slate-400">
               Sourced, dated information to help you decide where to live, work and build your future.
             </p>
-            <a href={`mailto:${settings.contactEmail}`} className="mt-3 inline-block text-sm text-white underline underline-offset-4">
+            <a href={`mailto:${settings.contactEmail}`} className="mt-4 inline-flex rounded-full border border-white/15 px-4 py-2 text-sm text-white transition hover:bg-white/5">
               {settings.contactEmail}
             </a>
           </div>
           {cols.map((c) => (
             <div key={c.heading}>
-              <div className="text-sm font-semibold text-white">{c.heading}</div>
-              <ul className="mt-3 space-y-2 text-sm">
+              <div className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-500">{c.heading}</div>
+              <ul className="mt-4 space-y-2.5 text-sm">
                 {c.links.map((l) => (
                   <li key={l.href}>
-                    <Link href={l.href} className="hover:text-white">
+                    <Link href={l.href} className="transition hover:text-white">
                       {l.label}
                     </Link>
                   </li>

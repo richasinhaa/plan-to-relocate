@@ -89,12 +89,14 @@ Google Search shows the favicon from the homepage. It must be a multiple of 48 p
 
 ## 4. Visual language
 
-**Design approach: modern product look, aligned with Miro Fertility.** Same principles, PlanToRelocate colours:
-- Cool **slate neutrals** for surfaces (`#F8FAFC` app background, `#FFFFFF` cards, `#E2E8F0` borders, `#64748B` secondary text), navy for text and headers, and **orange reserved for the single primary action per screen**.
-- Rounded cards (12–16 px radius), soft 1 px borders rather than heavy shadows, generous white space, no gradients on surfaces (the logo swoosh is the only gradient).
-- **Cards stack one per row on phones** (city, country, article and tool cards), adding columns from the small breakpoint up, as on Miro.
-- Short, professional copy: say what a thing does, then one clear action.
-- Semantic tints only as small badges: e.g., green "Official data", amber "Estimate", grey "Last reviewed".
+**Design approach (updated 21 December 2026 at the owner's request, "modern 2026 look"):**
+- **Type:** Bricolage Grotesque for headings (display), Inter for UI, Source Serif 4 for long-form article text.
+- **Heroes:** deep navy (`#010F1F`) with soft orange and blue glows and a faint grid; headline accent in an orange→amber gradient. Inner pages get a light version of the glow behind the header.
+- **Header:** floating, translucent pill bar with blur; pill-shaped buttons throughout.
+- **Cards:** 24–28 px radius, hairline borders, soft shadow on hover with a slight lift and an arrow cue. Tools use a bento layout on the homepage.
+- **Orange** stays the main call-to-action colour; gradients are used for accents (icons, CTA band, headline highlight), never behind body text.
+- **Motion:** slow float/orbit on hero decoration only, switched off for `prefers-reduced-motion`; hover transitions ≤ 200 ms.
+- Cards stack one per row on phones; short, plain copy; semantic badges for "Official data" / "Estimate".
 
 - **Photography:** real places at human scale (streets, homes, transit, markets), not airport and suitcase clichés. Natural light, slightly cool grade to match the navy palette. Sources: own photos, licensed stock, or properly attributed CC-licensed images. Every image gets written alt text and a credit.
 - **Icons:** single-weight line icons (e.g., Lucide, ISC licence) in Navy, 1.75 px stroke.
