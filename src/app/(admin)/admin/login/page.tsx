@@ -15,7 +15,12 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
     try {
       await signIn("credentials", { email: fd.get("email"), password: fd.get("password"), redirectTo: "/admin/" });
     } catch (e) {
-      if (e instanceof AuthError) redirect("/admin/login/?error=1");
+      if (e instanceof AuthError) {
+        // Wrong email/password is CredentialsSignin; anything else is a server set-up problem (e.g. AUTH_SECRET missing).
+        if (e.type === "CredentialsSignin") redirect("/admin/login/?error=1");
+        console.error("Admin sign-in failed:", e.type, e.message);
+        redirect("/admin/login/?error=setup");
+      }
       throw e;
     }
   }
@@ -24,7 +29,13 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
       <form action={login} className="w-full max-w-sm rounded-2xl border border-slate-200 bg-white p-6">
         <Image src="/brand/plantorelocate-wordmark-compact.svg" alt="PlanToRelocate" width={180} height={25} className="h-6 w-auto" />
         <h1 className="mt-6 text-xl font-bold">Sign in to admin</h1>
-        {error && <p className="mt-3 rounded-lg bg-red-50 p-3 text-sm text-red-800">Email or password is incorrect.</p>}
+        {error === "setup" ? (
+          <p className="mt-3 rounded-lg bg-red-50 p-3 text-sm text-red-800">
+            Sign-in isn&apos;t set up on the server. Check that AUTH_SECRET is set in Railway, then redeploy.
+          </p>
+        ) : error ? (
+          <p className="mt-3 rounded-lg bg-red-50 p-3 text-sm text-red-800">Email or password is incorrect.</p>
+        ) : null}
         <label className="mt-5 block">
           <span className="text-sm font-medium">Email</span>
           <input name="email" type="email" required autoComplete="username" className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2.5" />

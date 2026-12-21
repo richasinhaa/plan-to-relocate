@@ -25,6 +25,14 @@ Deploy. The first deploy creates the tables, seeds settings, the 8 countries and
 2. **Account** → change the password.
 3. Delete `ADMIN_INITIAL_PASSWORD` from Railway variables.
 
+### Can't sign in?
+Open `/api/health/` on your site. It shows yes/no checks only, never values:
+- **`tables: false`**: the database isn't set up; redeploy.
+- **`authSecret: false`**: add `AUTH_SECRET`.
+- **`adminAccount: false`**: no admin account exists yet.
+
+To set a new password without a shell, add `ADMIN_RESET_PASSWORD` with a new 12+ character password. Railway redeploys, and the deploy log shows "Reset the password for …". Sign in, then delete that variable.
+
 ## 4. Connect the domain (Cloudflare DNS)
 1. Railway → web service → **Settings → Networking → Custom Domain**: add `www.plantorelocate.com` and `plantorelocate.com`.
 2. In Cloudflare DNS, add the CNAME records Railway shows. Leave them **DNS only (grey cloud)** until Railway shows the certificate as issued; you can then switch to **Proxied** with SSL/TLS mode **Full**.

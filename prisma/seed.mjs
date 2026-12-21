@@ -83,6 +83,37 @@ const DEFINITIONS = [
 
 const AD_FREE = ["/about/", "/contact/", "/privacy-policy/", "/cookie-policy/", "/terms/", "/disclaimer/", "/editorial-policy/", "/fact-checking-policy/", "/corrections/", "/methodology/", "/search/"];
 
+// Strip whitespace and accidental surrounding quotes pasted into Railway's variable editor.
+const clean = (v) => (v ?? "").trim().replace(/^(["'])(.*)\1$/, "$2");
+
+/**
+ * Admin account recovery without a shell:
+ * - ADMIN_INITIAL_PASSWORD creates the admin (ADMIN_EMAIL) if that account doesn't exist yet.
+ * - ADMIN_RESET_PASSWORD, if set, resets that admin's password (and re-activates it) on every start.
+ *   Remove it once you can sign in.
+ */
+async function ensureAdmin() {
+  const email = clean(process.env.ADMIN_EMAIL || "myplantorelocate@gmail.com").toLowerCase();
+  const reset = clean(process.env.ADMIN_RESET_PASSWORD);
+  const initial = clean(process.env.ADMIN_INITIAL_PASSWORD);
+  const existing = await prisma.user.findUnique({ where: { email } });
+  const password = reset || initial;
+  if (password && password.length < 12) {
+    console.warn("Admin password variable is shorter than 12 characters; ignored.");
+    return;
+  }
+  if (!existing) {
+    if (!password) return console.warn(`No admin account for ${email}. Set ADMIN_INITIAL_PASSWORD (12+ characters) and redeploy.`);
+    await prisma.user.create({ data: { email, name: "Admin", role: "ADMIN", passwordHash: await bcrypt.hash(password, 12) } });
+    return console.log(`Created admin account ${email}. Sign in, change the password under Account, then remove the password variable.`);
+  }
+  if (reset) {
+    await prisma.user.update({ where: { email }, data: { passwordHash: await bcrypt.hash(reset, 12), active: true, role: "ADMIN" } });
+    return console.log(`Reset the password for ${email} from ADMIN_RESET_PASSWORD. Remove that variable once you can sign in.`);
+  }
+  console.log(`Admin account ${email} exists.`);
+}
+
 async function main() {
   await prisma.siteSettings.upsert({ where: { id: "singleton" }, update: {}, create: { id: "singleton", contactEmail: "myplantorelocate@gmail.com" } });
   await prisma.adSettings.upsert({ where: { id: "singleton" }, update: {}, create: { id: "singleton", enabled: false, templateSlots: {}, adFreePaths: AD_FREE } });
@@ -115,16 +146,7 @@ async function main() {
     await prisma.costItemDefinition.upsert({ where: { key }, update: {}, create: { key, label, category, unit, description } });
   }
 
-  if ((await prisma.user.count()) === 0) {
-    const email = (process.env.ADMIN_EMAIL || "myplantorelocate@gmail.com").toLowerCase();
-    const password = process.env.ADMIN_INITIAL_PASSWORD;
-    if (!password || password.length < 12) {
-      console.warn("No users yet. Set ADMIN_INITIAL_PASSWORD (12+ characters) and redeploy to create the first admin.");
-    } else {
-      await prisma.user.create({ data: { email, name: "Admin", role: "ADMIN", passwordHash: await bcrypt.hash(password, 12) } });
-      console.log(`Created first admin: ${email}. Change the password under Admin → Account, then remove ADMIN_INITIAL_PASSWORD.`);
-    }
-  }
+  await ensureAdmin();
   console.log("Seed complete.");
 }
 

@@ -5,7 +5,7 @@ import { RowsEditor } from "@/components/admin/rows-editor";
 import { prisma } from "@/lib/db";
 import { currentUser, can } from "@/lib/auth";
 import { countInternalLinks } from "@/lib/admin";
-import { PILLARS, pillarInfo } from "@/lib/site";
+import { MIN_ARTICLE_WORDS, PILLARS, pillarInfo } from "@/lib/site";
 import { formatDate } from "@/lib/format";
 import { markReviewed, saveArticle, transitionArticle } from "../actions";
 
@@ -28,6 +28,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
   const authorOptions = [{ value: "", label: "–" }, ...authors.map((x) => ({ value: x.id, label: x.name }))];
   const faqs = (Array.isArray(a?.faqs) ? a!.faqs : []) as { q: string; a: string }[];
   const links = a ? countInternalLinks(a.body) : 0;
+  const words = a ? a.body.split(/\s+/).filter(Boolean).length : 0;
   const publicUrl = a ? `/${pillarInfo(a.pillar).slug}/${a.slug}/` : null;
 
   const transitions: { key: string; label: string; show: boolean }[] = a
@@ -72,7 +73,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
           </form>
           <p className="mt-3 text-xs text-slate-500">
             Draft → In review → Fact-checked → Published. Publishing needs a primary keyword, meta title (≤60) and description (≤155), a source,
-            author, reviewer and at least 3 internal links (currently {links}).
+            author, reviewer, at least 3 internal links (currently {links}) and at least {MIN_ARTICLE_WORDS} words (currently {words}).
           </p>
         </Panel>
       )}
@@ -87,6 +88,14 @@ export default async function EditArticle({ params, searchParams }: Props) {
                 <Select label="Section" name="pillar" defaultValue={a?.pillar ?? "COST_OF_LIVING"} options={PILLARS.map((p) => ({ value: p.pillar, label: p.title }))} />
                 <Field label="Slug" name="slug" defaultValue={a?.slug} hint="Leave empty to create from the title. Changing it on a published article adds a 301 redirect." />
               </div>
+              <TextArea
+                label="Writing brief (internal, never published)"
+                name="brief"
+                defaultValue={a?.brief}
+                rows={a?.brief ? 10 : 3}
+                mono
+                hint="The angle, sources to use and pages to link. Comes from the content roadmap."
+              />
               <TextArea label="Key takeaways (Markdown bullets)" name="summary" defaultValue={a?.summary} rows={4} />
               <TextArea
                 label="Body (Markdown)"

@@ -6,7 +6,7 @@ import { prisma } from "@/lib/db";
 import { can, requireUser } from "@/lib/auth";
 import { audit, bool, countInternalLinks, json, optStr, reviewByFrom, SLUG_RE, str } from "@/lib/admin";
 import { slugify } from "@/lib/markdown";
-import { PILLARS, pillarInfo } from "@/lib/site";
+import { MIN_ARTICLE_WORDS, PILLARS, pillarInfo } from "@/lib/site";
 
 type SourceRow = { title: string; publisher: string; url: string; sourceType: string; accessedOn: string };
 type FaqRow = { q: string; a: string };
@@ -27,6 +27,8 @@ async function publishProblems(articleId: string): Promise<string[]> {
   if (!a.authorId) p.push("author");
   if (!a.reviewerId) p.push("reviewer");
   if (countInternalLinks(a.body) < 3) p.push("at least 3 internal links in the body");
+  const words = a.body.split(/\s+/).filter(Boolean).length;
+  if (words < MIN_ARTICLE_WORDS) p.push(`a fuller body (${words} of at least ${MIN_ARTICLE_WORDS} words)`);
   return p;
 }
 
@@ -62,6 +64,7 @@ export async function saveArticle(fd: FormData) {
     metaDescription: optStr(fd, "metaDescription"),
     summary: optStr(fd, "summary"),
     body: str(fd, "body"),
+    brief: optStr(fd, "brief"),
     faqs: faqs.length ? faqs : undefined,
     hasImmigrationInfo: bool(fd, "hasImmigrationInfo"),
     noindex: bool(fd, "noindex"),
