@@ -102,3 +102,10 @@ Only articles with `result: PASS` are committed.
 - **Banned words**: delve, navigate, landscape, realm, tapestry, embark, journey, seamless, robust, crucial, unlock, game-changer, in today's, it's important/worth noting, whether you're, look no further, rest assured, comprehensive, ultimate, moreover, furthermore, in conclusion, plays a key role.
 
 `scripts/check-articles.mjs` enforces these, including duplicate titles patterns and headings across all articles.
+
+## Market priority and spelling (owner decision, 21 December 2026)
+
+- **Priority order for new content:** USA first, then Canada, then Europe, then the Middle East.
+- **US readers, both directions, equally:** people moving *to* the USA (from India, the UK, Europe and elsewhere) and Americans moving *abroad* (to Canada, Europe, the Middle East). Alternate batches or mix within a batch so both get covered.
+- **American English for all new pages** (color, apartment, center, organize; dates like December 21, 2026; $ amounts first where a US comparison is given). Existing British-English pages will be converted in a dedicated pass. Conversion changes spelling and wording only, never figures, sources or meaning. Local terms that are official names stay as they are (e.g. "Tenancy Deposit Scheme", "council tax", "flat" when quoting a UK body).
+- US immigration topics (H-1B, L-1, green cards, ESTA, SSN) are general information from official sources (USCIS, State Department, SSA, IRS) with the immigration disclaimer, never advice on an individual case.
