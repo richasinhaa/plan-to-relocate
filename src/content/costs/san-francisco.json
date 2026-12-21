@@ -1,0 +1,66 @@
+[
+  {
+    "key": "transit_monthly_pass",
+    "value": 86.0,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "San Francisco Municipal Transportation Agency (SFMTA) – Muni Fares",
+    "sourceUrl": "https://www.sfmta.com/getting-around/muni/fares",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Adult (19–64) 'M' Monthly Pass on Clipper: unlimited rides on all Muni vehicles (including cable car) for a calendar month. Price in force on 21 Dec 2026. SFMTA's 'Muni Fare Changes Effective Jan. 4, 2027' notice says it rises to $90.00 from 4 January 2027. The $104 'A' Pass (adds BART within SF) not used.",
+    "evidence": "Monthly - Adult (ages 19-64) ... Clipper® $86 \"M\" Pass: Muni (includes Cable Car)",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "transit_single_ticket",
+    "value": 2.85,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "San Francisco Municipal Transportation Agency (SFMTA) – Muni Fares",
+    "sourceUrl": "https://www.sfmta.com/getting-around/muni/fares",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Adult (19–64) Muni single ride, valid 120 minutes, paid by Clipper or contactless credit/debit card (cash or Metro ticket machine is $3.00). Price in force on 21 Dec 2026. SFMTA's 'Muni Fare Changes Effective Jan. 4, 2027' notice says the full-fare single ride becomes $3.00 from 4 January 2027.",
+    "evidence": "Single Ride - Adult (ages 19-64) ... MuniMobile / Clipper® / Credit/Debit $2.85 Cash/Metro Ticket Machine $3.00",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 19.61,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "City and County of San Francisco, Office of Labor Standards Enforcement – Minimum Wage Ordinance",
+    "sourceUrl": "https://www.sf.gov/information--minimum-wage-ordinance",
+    "referencePeriod": "2026-07-01 to 2027-06-30",
+    "retrievedOn": "2026-12-21",
+    "method": "San Francisco local minimum wage per hour for work performed in San Francisco, in force 1 July 2026 – 30 June 2027 (higher than the California state rate). The next CPI adjustment is due 1 July 2027, not 1 January 2027.",
+    "evidence": "must be paid no less than the San Francisco minimum wage, currently $19.61 as of July 1, 2026.",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 1.34,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Energy Information Administration – Weekly Retail Gasoline and Diesel Prices: Regular gasoline (dollars per gallon, including taxes)",
+    "sourceUrl": "https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm",
+    "referencePeriod": "2026-12-14",
+    "retrievedOn": "2026-12-21",
+    "method": "EIA weekly average retail price of regular gasoline (all formulations), including taxes, for San Francisco (EIA city series), week of 14 December 2026 (released 15 Dec 2026; latest week published on 21 Dec 2026). Converted from US$ 5.090 per gallon ÷ 3.785411784 litres per gallon = US$ 1.3446 per litre (rounded to 2 decimals).",
+    "evidence": "San Francisco | 12/14/26 | 5.090",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "key": "transit_single_ticket",
+    "value": 3.0,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Metropolitan Transportation Authority (MTA) – Subway and bus fares",
+    "sourceUrl": "https://www.mta.info/fares-tolls/subway-bus",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Standard adult full fare for one ride on New York City subway and local, limited, rush and Select Bus Service buses, as published by the MTA and in force on 21 Dec 2026; paid by tap-and-ride (contactless card, phone or OMNY Card). Includes one free transfer within two hours. Express buses ($7.25) excluded. No monthly pass figure: the MTA publishes only a 7-day tap-and-ride cap ($35), which is not converted.",
+    "evidence": "The fare is $3 for most riders on subways and local, limited, rush, and Select Bus Service buses.",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 17.0,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "New York State Department of Labor – Minimum Wage",
+    "sourceUrl": "https://dol.ny.gov/minimum-wage-0",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-21",
+    "method": "Statutory general minimum wage per hour for New York City (same for Long Island and Westchester), in force from 1 Jan 2026 to 31 Dec 2026 per NYS DOL Fact Sheet P700, so in force on 21 Dec 2026. NYS DOL states it stays $17.00 on 1 January 2027 because an inflation 'off-ramp' was triggered. Tipped, fast-food and home-care rates excluded.",
+    "evidence": "P700 fact sheet: 'From 01/01/2026 to 12/31/2026 ... $17.00 per hour in New York City'; DOL page: 'On January 1, 2027, New York’s minimum wage will stay the same ... $17.00 per hour in New York City'",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 0.91,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Energy Information Administration – Weekly Retail Gasoline and Diesel Prices: Regular gasoline (dollars per gallon, including taxes)",
+    "sourceUrl": "https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm",
+    "referencePeriod": "2026-12-14",
+    "retrievedOn": "2026-12-21",
+    "method": "EIA weekly average retail price of regular gasoline (all formulations), including taxes, for New York City (EIA city series), week of 14 December 2026 (released 15 Dec 2026; latest week published on 21 Dec 2026). Converted from US$ 3.448 per gallon ÷ 3.785411784 litres per gallon = US$ 0.9109 per litre (rounded to 2 decimals).",
+    "evidence": "New York City | 12/14/26 | 3.448",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

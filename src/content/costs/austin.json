@@ -1,0 +1,66 @@
+[
+  {
+    "key": "transit_monthly_pass",
+    "value": 41.25,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Capital Metropolitan Transportation Authority (CapMetro) – Fare Increase 2027 and 2029 (current and new fare caps)",
+    "sourceUrl": "https://www.capmetro.org/fare/general-fares-overview/fare-increase",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Standard adult Local (CapMetro Bus, Rapid, UT Shuttle, Pickup) monthly fare cap: CapMetro describes this as the calendar-month fare cap — once reached, the rest of that calendar month's rides are free. Applies only when paying with the Umo app or the CapMetro Reloadable Fare Card; tap-to-pay with a bank card gets daily capping only and cash gets no capping. Not a pass bought upfront. Cap in force on 21 Dec 2026; CapMetro says it rises to $49.50 from 10 January 2027. Commuter (Rail/Express) cap $96.25 not used.",
+    "evidence": "Fare Cap Time Frame: Per Service Day/Calendar Month | Current Fare $2.50 / $41.25 | January 10, 2027 Fares $3.00 / $49.50; 'When you reach the monthly cap, the rest of that calendar month's rides are free.'",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "transit_single_ticket",
+    "value": 1.25,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Capital Metropolitan Transportation Authority (CapMetro) – Fares",
+    "sourceUrl": "https://www.capmetro.org/fares",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Standard adult Local single ride (CapMetro Bus, Rapid, UT Shuttle, Pickup), as listed on CapMetro's fares page; one price regardless of payment method. Price in force on 21 Dec 2026. CapMetro says it rises to $1.50 from 10 January 2027.",
+    "evidence": "Local Fares ... Single Ride | $1.25",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 7.25,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Department of Labor, Wage and Hour Division – State Minimum Wage Laws (updated November 5, 2026)",
+    "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-21",
+    "method": "Texas law contains no dollar minimum and adopts the federal minimum wage by reference; US DOL lists the Texas basic minimum rate as $7.25 per hour (page updated 5 Nov 2026). Applies in Austin. Rate in force on 21 Dec 2026; no change listed for 1 January 2027.",
+    "evidence": "Texas | Basic Minimum Rate (per hour): $7.25 ... the State adopts the federal minimum wage rate by reference.",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 0.76,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Energy Information Administration – Weekly Retail Gasoline and Diesel Prices: Regular gasoline (dollars per gallon, including taxes)",
+    "sourceUrl": "https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm",
+    "referencePeriod": "2026-12-14",
+    "retrievedOn": "2026-12-21",
+    "method": "EIA weekly average retail price of regular gasoline (all formulations), including taxes, for the State of Texas (statewide average; EIA publishes no Austin series), week of 14 December 2026 (released 15 Dec 2026; latest week published on 21 Dec 2026). Converted from US$ 2.886 per gallon ÷ 3.785411784 litres per gallon = US$ 0.7624 per litre (rounded to 2 decimals).",
+    "evidence": "Texas | 12/14/26 | 2.886",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

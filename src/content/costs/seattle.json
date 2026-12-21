@@ -1,0 +1,66 @@
+[
+  {
+    "key": "transit_monthly_pass",
+    "value": 108.0,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "King County Metro – Fares and payment: Prices (Monthly PugetPass)",
+    "sourceUrl": "https://kingcounty.gov/en/dept/metro/fares-and-payment/prices",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "Adult monthly PugetPass on an ORCA card with a $3.00 trip value: unlimited rides in a calendar month on regional transit for fares up to $3.00, which covers the King County Metro adult single fare. King County Metro prices effective 1 Sep 2025, in force on 21 Dec 2026.",
+    "evidence": "PugetPass ... Trip value $3.00 | Pass total cost per month $108.00",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "transit_single_ticket",
+    "value": 3.0,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "King County Metro – Fares and payment: Prices",
+    "sourceUrl": "https://kingcounty.gov/en/dept/metro/fares-and-payment/prices",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-21",
+    "method": "King County Metro adult (19–64) single bus ride paid with an ORCA card. Prices effective 1 Sep 2025, in force on 21 Dec 2026.",
+    "evidence": "Adult fares (19 to 64 years) ... Single ride $3.00",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 21.3,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "City of Seattle Office of Labor Standards – Minimum Wage Ordinance",
+    "sourceUrl": "https://www.seattle.gov/laborstandards/ordinances/minimum-wage",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-21",
+    "method": "City of Seattle minimum wage per hour for calendar year 2026, same for all employers regardless of size; in force on 21 Dec 2026. A new rate of $22.14 starts on 1 January 2027.",
+    "evidence": "2026 Minimum Wage | $21.30 | 2027 Minimum Wage | $22.14",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 1.17,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Energy Information Administration – Weekly Retail Gasoline and Diesel Prices: Regular gasoline (dollars per gallon, including taxes)",
+    "sourceUrl": "https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm",
+    "referencePeriod": "2026-12-14",
+    "retrievedOn": "2026-12-21",
+    "method": "EIA weekly average retail price of regular gasoline (all formulations), including taxes, for Seattle (EIA city series), week of 14 December 2026 (released 15 Dec 2026; latest week published on 21 Dec 2026). Converted from US$ 4.423 per gallon ÷ 3.785411784 litres per gallon = US$ 1.1684 per litre (rounded to 2 decimals).",
+    "evidence": "Seattle | 12/14/26 | 4.423",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]
