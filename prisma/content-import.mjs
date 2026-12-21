@@ -115,3 +115,38 @@ export async function importContent(prisma) {
   }
   return counts;
 }
+
+/**
+ * Service directory listings from src/content/providers/*.json.
+ * New slugs are created; rows nobody has edited in admin take the file's latest text;
+ * rows edited in admin are left alone, and slugs deleted in admin are never re-created.
+ */
+export async function importProviders(prisma) {
+  const files = listJson("providers/");
+  if (!files.length) return { created: 0, updated: 0 };
+  const deleted = new Set(
+    (await prisma.auditLog.findMany({ where: { action: "provider.delete" }, select: { diff: true } }))
+      .map((r) => r.diff?.slug)
+      .filter(Boolean),
+  );
+  const edited = new Set((await prisma.auditLog.findMany({ where: { action: "provider.save" }, select: { entityId: true } })).map((r) => r.entityId));
+  let created = 0, updated = 0;
+  for (const f of files) {
+    for (const p of readJson(`providers/${f}`)) {
+      if (deleted.has(p.slug) || p.factCheck?.result !== "PASS") continue; // only independently re-checked listings
+      const data = {
+        name: p.name, category: p.category, countries: p.countries, summary: p.summary, website: p.website,
+        verification: p.verification, verifiedOn: p.verifiedOn ? new Date(p.verifiedOn) : null, sortOrder: p.sortOrder ?? 0,
+      };
+      const row = await prisma.serviceProvider.findUnique({ where: { slug: p.slug }, select: { id: true } });
+      if (!row) {
+        await prisma.serviceProvider.create({ data: { ...data, slug: p.slug, published: true } });
+        created++;
+      } else if (!edited.has(row.id)) {
+        await prisma.serviceProvider.update({ where: { id: row.id }, data });
+        updated++;
+      }
+    }
+  }
+  return { created, updated };
+}

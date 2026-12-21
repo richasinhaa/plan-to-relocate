@@ -5,7 +5,7 @@ import bcrypt from "bcryptjs";
 import { createHash } from "node:crypto";
 import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
-import { importContent } from "./content-import.mjs";
+import { importContent, importProviders } from "./content-import.mjs";
 
 const prisma = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL }) });
 
@@ -199,6 +199,7 @@ async function main() {
   await ensureAdmin();
   const imported = await importContent(prisma);
   console.log(`Imported drafts: ${JSON.stringify(imported)}`);
+  console.log(`Service listings: ${JSON.stringify(await importProviders(prisma))}`);
   await openSections();
   const spam = await prisma.comment.deleteMany({ where: { status: "SPAM", createdAt: { lt: new Date(Date.now() - 30 * 86400_000) } } });
   if (spam.count) console.log(`Deleted ${spam.count} spam comment(s) older than 30 days.`);

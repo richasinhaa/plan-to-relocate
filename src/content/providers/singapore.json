@@ -1,0 +1,236 @@
+[
+  {
+    "slug": "allianz-insurance-sg",
+    "name": "Allianz Insurance Singapore",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "SG"
+    ],
+    "summary": "Insurer in Singapore whose products include international healthcare plans, plus hospital income, accident, travel and home insurance.",
+    "website": "https://www.allianz.sg/",
+    "verification": "Listed as a Direct Insurer (Composite) in the MAS Financial Institutions Directory, FID institution ID 232430.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Monetary Authority of Singapore, Financial Institutions Directory",
+      "registerUrl": "https://eservices.mas.gov.sg/fid/institution/detail/232430-ALLIANZ-INSURANCE-SINGAPORE-PTE-LTD",
+      "registerId": "MAS FID institution ID 232430",
+      "legalName": "ALLIANZ INSURANCE SINGAPORE PTE. LTD.",
+      "status": "Direct Insurer (Composite)",
+      "websiteChecked": "https://www.allianz.sg/",
+      "notes": "The FID detail page shows the licence type and activities but no licence number; the FID institution ID from the page URL is used as the reference. FID entry gives website https://www.allianz.sg/, matching."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "cigna-healthcare-sg",
+    "name": "Cigna Healthcare Singapore",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "SG"
+    ],
+    "summary": "Health insurer offering group health insurance for companies in Singapore and health plans for individuals.",
+    "website": "https://www.cigna.com.sg/",
+    "verification": "Listed as a Direct Insurer (General) providing health insurance in the MAS Financial Institutions Directory, FID institution ID 3520.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Monetary Authority of Singapore, Financial Institutions Directory",
+      "registerUrl": "https://eservices.mas.gov.sg/fid/institution/detail/3520-CIGNA-EUROPE-INSURANCE-COMPANY-S-A-N-V-SINGAPORE-BRANCH",
+      "registerId": "MAS FID institution ID 3520",
+      "legalName": "CIGNA EUROPE INSURANCE COMPANY S.A.-N.V. SINGAPORE BRANCH",
+      "status": "Direct Insurer (General); Providing Health Insurance",
+      "websiteChecked": "https://www.cigna.com.sg/",
+      "notes": "The FID detail page shows the licence type and activities but no licence number; the FID institution ID from the page URL is used as the reference. Website footer names Cigna Europe Insurance Company S.A.-N.V. Singapore Branch (Registration Number T10FC0145E)."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "great-eastern-sg",
+    "name": "Great Eastern",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "SG"
+    ],
+    "summary": "Singapore insurer whose website offers health, life, personal accident, travel, car and home insurance.",
+    "website": "https://www.greateasternlife.com/sg/en/",
+    "verification": "Listed as a Direct Insurer (Life) in the MAS Financial Institutions Directory, FID institution ID 103.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Monetary Authority of Singapore, Financial Institutions Directory",
+      "registerUrl": "https://eservices.mas.gov.sg/fid/institution/detail/103-THE-GREAT-EASTERN-LIFE-ASSURANCE-COMPANY-LIMITED",
+      "registerId": "MAS FID institution ID 103",
+      "legalName": "THE GREAT EASTERN LIFE ASSURANCE COMPANY LIMITED",
+      "status": "Direct Insurer (Life)",
+      "websiteChecked": "https://www.greateasternlife.com/sg/en/",
+      "notes": "The FID detail page shows the licence type and activities but no licence number; the FID institution ID from the page URL is used as the reference. Website footer names The Great Eastern Life Assurance Company Limited. Great Eastern General Insurance Limited (FID 104) is a separate entity."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "income-insurance-sg",
+    "name": "Income Insurance",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "SG"
+    ],
+    "summary": "Singapore insurer offering health, life and personal accident insurance, among other products.",
+    "website": "https://www.income.com.sg/",
+    "verification": "Listed as a Direct Insurer (Composite) in the MAS Financial Institutions Directory, FID institution ID 254217.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Monetary Authority of Singapore, Financial Institutions Directory",
+      "registerUrl": "https://eservices.mas.gov.sg/fid/institution/detail/254217-INCOME-INSURANCE-LIMITED",
+      "registerId": "MAS FID institution ID 254217",
+      "legalName": "INCOME INSURANCE LIMITED",
+      "status": "Direct Insurer (Composite)",
+      "websiteChecked": "https://www.income.com.sg/",
+      "notes": "The FID detail page shows the licence type and activities but no licence number; the FID institution ID from the page URL is used as the reference. FID entry gives website http://www.income.com.sg; site footer reads 'Income (UEN 202135698W)'. Some Income health plans (Integrated Shield) are for citizens/PRs; summary kept general."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "lulu-money-sg",
+    "name": "LuLu Money",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "SG"
+    ],
+    "summary": "Money transfer company with branches in Singapore that sends money abroad.",
+    "website": "https://lulumoney.com.sg/",
+    "verification": "Listed as a Major Payment Institution for cross-border money transfer in the MAS Financial Institutions Directory, FID institution ID 1083.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Monetary Authority of Singapore, Financial Institutions Directory",
+      "registerUrl": "https://eservices.mas.gov.sg/fid/institution/detail/1083-LULU-MONEY-SINGAPORE-PTE-LTD",
+      "registerId": "MAS FID institution ID 1083",
+      "legalName": "LULU MONEY (SINGAPORE) PTE. LTD.",
+      "status": "Major Payment Institution; Cross-border Money Transfer Service",
+      "websiteChecked": "https://lulumoney.com.sg/",
+      "notes": "The FID detail page shows the licence type and activities but no licence number; the FID institution ID from the page URL is used as the reference. Website footer: LuLu Money (Singapore) Pte Ltd; site has a branch locator. FID lists http://www.lulumoney.com.sg."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "ofx-sg",
+    "name": "OFX",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "SG"
+    ],
+    "summary": "Offers international money transfers and multi-currency accounts; its Singapore site is aimed mainly at business customers.",
+    "website": "https://www.ofx.com/en-sg/",
+    "verification": "Listed as a Major Payment Institution for cross-border money transfer in the MAS Financial Institutions Directory, FID institution ID 218545.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Monetary Authority of Singapore, Financial Institutions Directory",
+      "registerUrl": "https://eservices.mas.gov.sg/fid/institution/detail/218545-OFX-SINGAPORE-PTE-LIMITED",
+      "registerId": "MAS FID institution ID 218545",
+      "legalName": "OFX SINGAPORE PTE. LIMITED",
+      "status": "Major Payment Institution; Account Issuance, Domestic and Cross-border Money Transfer, E-money Issuance",
+      "websiteChecked": "https://www.ofx.com/en-sg/",
+      "notes": "The FID detail page shows the licence type and activities but no licence number; the FID institution ID from the page URL is used as the reference. Website footer: OFX Singapore Pte. Limited (UEN 201317103N), licence no. PS20200277 (licence number from the company's site, not the FID). Site is business-focused."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "remitly-sg",
+    "name": "Remitly",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "SG"
+    ],
+    "summary": "App-based service for sending money from Singapore to other countries.",
+    "website": "https://www.remitly.com/sg/en",
+    "verification": "Listed as a Major Payment Institution for cross-border money transfer in the MAS Financial Institutions Directory, FID institution ID 229064.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Monetary Authority of Singapore, Financial Institutions Directory",
+      "registerUrl": "https://eservices.mas.gov.sg/fid/institution/detail/229064-REMITLY-SINGAPORE-PTE-LTD",
+      "registerId": "MAS FID institution ID 229064",
+      "legalName": "REMITLY SINGAPORE PTE. LTD.",
+      "status": "Major Payment Institution; Cross-border Money Transfer Service",
+      "websiteChecked": "https://www.remitly.com/sg/en",
+      "notes": "The FID detail page shows the licence type and activities but no licence number; the FID institution ID from the page URL is used as the reference. Website structured data gives legalName 'Remitly Singapore Pte. Ltd'."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "western-union-sg",
+    "name": "Western Union",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "SG"
+    ],
+    "summary": "Sends money from Singapore to other countries online, through its app, or started online and paid in person.",
+    "website": "https://www.westernunion.com/sg/en/home.html",
+    "verification": "Listed as a Major Payment Institution for cross-border money transfer in the MAS Financial Institutions Directory, FID institution ID 1138.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Monetary Authority of Singapore, Financial Institutions Directory",
+      "registerUrl": "https://eservices.mas.gov.sg/fid/institution/detail/1138-WESTERN-UNION-GLOBAL-NETWORK-PTE-LTD",
+      "registerId": "MAS FID institution ID 1138",
+      "legalName": "WESTERN UNION GLOBAL NETWORK PTE LTD",
+      "status": "Major Payment Institution; Cross-border Money Transfer Service",
+      "websiteChecked": "https://www.westernunion.com/sg/en/home.html",
+      "notes": "The FID detail page shows the licence type and activities but no licence number; the FID institution ID from the page URL is used as the reference. Website page is Western Union's Singapore site; the fetched text did not print the legal entity name. FID entry lists no website."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "wise-sg",
+    "name": "Wise",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "SG"
+    ],
+    "summary": "Offers international money transfers and an account that holds and converts multiple currencies, for personal and business customers.",
+    "website": "https://wise.com/sg/",
+    "verification": "Listed as a Major Payment Institution for cross-border money transfer in the MAS Financial Institutions Directory, FID institution ID 200786.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Monetary Authority of Singapore, Financial Institutions Directory",
+      "registerUrl": "https://eservices.mas.gov.sg/fid/institution/detail/200786-WISE-ASIA-PACIFIC-PTE-LTD",
+      "registerId": "MAS FID institution ID 200786",
+      "legalName": "WISE ASIA-PACIFIC PTE. LTD.",
+      "status": "Major Payment Institution; Account Issuance, Domestic and Cross-border Money Transfer, E-money Issuance (also Capital Markets Services Licensee)",
+      "websiteChecked": "https://wise.com/sg/",
+      "notes": "The FID detail page shows the licence type and activities but no licence number; the FID institution ID from the page URL is used as the reference. Website footer: Wise is the trading name of Wise Asia-Pacific Pte Ltd, UEN 201422384R, regulated as a Major Payment Institution. FID lists http://www.wise.com/sg."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

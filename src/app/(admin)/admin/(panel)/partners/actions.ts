@@ -60,7 +60,7 @@ export async function saveProvider(fd: FormData) {
 export async function deleteProvider(fd: FormData) {
   const user = await requireUser(can.publish);
   const id = str(fd, "id");
-  await prisma.serviceProvider.delete({ where: { id } });
-  await audit(user.id, "provider.delete", "ServiceProvider", id);
+  const gone = await prisma.serviceProvider.delete({ where: { id } });
+  await audit(user.id, "provider.delete", "ServiceProvider", id, { slug: gone.slug }); // keeps the deploy import from re-creating it
   redirect("/admin/partners/?ok=Deleted");
 }

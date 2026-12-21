@@ -1,0 +1,236 @@
+[
+  {
+    "slug": "cigna-healthcare-ae",
+    "name": "Cigna Healthcare Middle East",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "AE"
+    ],
+    "summary": "Health insurer offering plans for individuals, families and employers in the UAE, including basic mandated plans for individuals.",
+    "website": "https://www.cigna-me.com/",
+    "verification": "Listed as a permitted insurer (unconditional compliance) on the Dubai Health Authority's ISAHD Permitted Insurers list, eClaimLink ID INS137.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Dubai Health Authority (ISAHD) Permitted Insurers list",
+      "registerUrl": "https://www.isahd.ae/Home/PermittedInsuerers",
+      "registerId": "eClaimLink ID INS137",
+      "legalName": "CIGNA INSURANCE MIDDLE EAST (S.A.L) - DUBAI BRANCH",
+      "status": "Insurance Companies (Unconditional compliance)",
+      "websiteChecked": "https://www.cigna-me.com/",
+      "notes": "Website legal-information page names Cigna Insurance Middle East S.A.L. - Dubai Branch (and an Abu Dhabi branch). cigna.ae did not open; cigna-me.com did."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "daman-ae",
+    "name": "Daman",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "AE"
+    ],
+    "summary": "UAE health insurer offering individual and family plans, plans for Golden Visa holders and retirees, travel cover and group health insurance for businesses.",
+    "website": "https://www.damanhealth.ae/",
+    "verification": "Listed as a permitted insurer (unconditional compliance) on the Dubai Health Authority's ISAHD Permitted Insurers list, eClaimLink ID INS026.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Dubai Health Authority (ISAHD) Permitted Insurers list",
+      "registerUrl": "https://www.isahd.ae/Home/PermittedInsuerers",
+      "registerId": "eClaimLink ID INS026",
+      "legalName": "The National Insurance Company (Daman) PJSC",
+      "status": "Insurance Companies (Unconditional compliance)",
+      "websiteChecked": "https://www.damanhealth.ae/",
+      "notes": "Website calls Daman 'the national insurer' and says its plans comply with DHA and DOH Abu Dhabi rules; legal name not printed on the homepage text we fetched."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "gig-gulf-ae",
+    "name": "GIG Gulf",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "AE"
+    ],
+    "summary": "Insurer offering individual and family health plans, SME and group health insurance in the UAE, alongside car, home and travel cover.",
+    "website": "https://www.giggulf.ae/en",
+    "verification": "Listed as a permitted insurer (unconditional compliance) on the Dubai Health Authority's ISAHD Permitted Insurers list, eClaimLink ID INS010.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Dubai Health Authority (ISAHD) Permitted Insurers list",
+      "registerUrl": "https://www.isahd.ae/Home/PermittedInsuerers",
+      "registerId": "eClaimLink ID INS010",
+      "legalName": "GULF INSURANCE GROUP (GULF) B S C CLOSED DUBAI BRANCH",
+      "status": "Insurance Companies (Unconditional compliance)",
+      "websiteChecked": "https://www.giggulf.ae/en",
+      "notes": "Website says GIG Gulf is part of Gulf Insurance Group (GIG) and is regulated by the Central Bank of the UAE. gig-gulf.com redirects users to country sites; giggulf.ae is the UAE site."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "orient-insurance-ae",
+    "name": "Orient Insurance",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "AE"
+    ],
+    "summary": "UAE insurer offering health, life and general insurance, with over 40 years in the UAE market according to its website.",
+    "website": "https://www.insuranceuae.com/",
+    "verification": "Listed as a permitted insurer (unconditional compliance) on the Dubai Health Authority's ISAHD Permitted Insurers list, eClaimLink ID INS008.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Dubai Health Authority (ISAHD) Permitted Insurers list",
+      "registerUrl": "https://www.isahd.ae/Home/PermittedInsuerers",
+      "registerId": "eClaimLink ID INS008",
+      "legalName": "ORIENT INSURANCE P.J.S.C",
+      "status": "Insurance Companies (Unconditional compliance)",
+      "websiteChecked": "https://www.insuranceuae.com/",
+      "notes": "Website brand 'Orient Insurance'; homepage text does not print the PJSC legal name."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "sukoon-ae",
+    "name": "Sukoon",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "AE"
+    ],
+    "summary": "UAE insurer offering medical and life insurance for individuals and businesses, plus motor and other cover.",
+    "website": "https://www.sukoon.com/",
+    "verification": "Listed as a permitted insurer (unconditional compliance) on the Dubai Health Authority's ISAHD Permitted Insurers list, eClaimLink ID INS012.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Dubai Health Authority (ISAHD) Permitted Insurers list",
+      "registerUrl": "https://www.isahd.ae/Home/PermittedInsuerers",
+      "registerId": "eClaimLink ID INS012",
+      "legalName": "SUKOON INSURANCE PJSC",
+      "status": "Insurance Companies (Unconditional compliance)",
+      "websiteChecked": "https://www.sukoon.com/",
+      "notes": "Website footer: Sukoon Insurance PJSC, regulated by the Central Bank of the UAE under License No. 9. Sukoon Takaful P.J.S.C. (INS016) is a separate listed entity."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "allsopp-and-allsopp-ae",
+    "name": "Allsopp & Allsopp",
+    "category": "RENTAL_AGENTS",
+    "countries": [
+      "AE"
+    ],
+    "summary": "Dubai real estate agency handling property sales, rentals, property management and mortgage advice.",
+    "website": "https://www.allsoppandallsopp.com/",
+    "verification": "Listed as a real estate broker office on the Dubai Land Department broker register, ORN 1815, license expiry 2027-07-16.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Dubai Land Department, Licensed Real Estate Brokers (Offices search)",
+      "registerUrl": "https://b2c.dubailand.gov.ae/properties.wallet/api/tabu?brokerGroup=&officeName=Allsopp&maxRows=20&searchType=2&nationalityId=&brokerName=",
+      "registerId": "ORN (OfficeNumber) 1815",
+      "legalName": "ALLSOPP & ALLSOPP REAL ESTATE BROKER L.L.C",
+      "status": "License issued 2008-07-17, license expiry 2027-07-16 (as shown; no separate status field)",
+      "websiteChecked": "https://www.allsoppandallsopp.com/",
+      "notes": "The public DLD list page (dubailand.gov.ae/en/eservices/licensed-real-estate-brokers/licensed-real-estate-brokers-list) loads results with JavaScript; registerUrl is the DLD JSON endpoint that page's own script calls (searchType=2, offices). Response shows OfficeNumber, OfficeNameEn, LicenseIssueDate, LicenseExpDate. Activities field was null, so lease-broker activity is not confirmed by the register. Website states RERA office registration number 1815. A branch is also listed (ORN 30473)."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "asteco-ae",
+    "name": "Asteco",
+    "category": "RENTAL_AGENTS",
+    "countries": [
+      "AE"
+    ],
+    "summary": "Real estate firm in the UAE offering property management, brokerage, valuation and community management services.",
+    "website": "https://www.asteco.com/en",
+    "verification": "Listed as a real estate broker office on the Dubai Land Department broker register, ORN 180, license expiry 2027-01-25.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Dubai Land Department, Licensed Real Estate Brokers (Offices search)",
+      "registerUrl": "https://b2c.dubailand.gov.ae/properties.wallet/api/tabu?brokerGroup=&officeName=Asteco&maxRows=20&searchType=2&nationalityId=&brokerName=",
+      "registerId": "ORN (OfficeNumber) 180",
+      "legalName": "ASTECO PROPERTY MANAGEMENT (L.L.C.)",
+      "status": "License issued 1989-01-26, license expiry 2027-01-25 (as shown; no separate status field)",
+      "websiteChecked": "https://www.asteco.com/en",
+      "notes": "The public DLD list page (dubailand.gov.ae/en/eservices/licensed-real-estate-brokers/licensed-real-estate-brokers-list) loads results with JavaScript; registerUrl is the DLD JSON endpoint that page's own script calls (searchType=2, offices). Response shows OfficeNumber, OfficeNameEn, LicenseIssueDate, LicenseExpDate. Activities field was null, so lease-broker activity is not confirmed by the register. Website (asteco.com/en) lists brokerage and property management."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "espace-ae",
+    "name": "Espace Real Estate",
+    "category": "RENTAL_AGENTS",
+    "countries": [
+      "AE"
+    ],
+    "summary": "Dubai real estate agency offering property sales, rentals, property management and tenant and landlord guides.",
+    "website": "https://www.espace.ae/",
+    "verification": "Listed as a real estate broker office on the Dubai Land Department broker register, ORN 936, license expiry 2027-12-12.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Dubai Land Department, Licensed Real Estate Brokers (Offices search)",
+      "registerUrl": "https://b2c.dubailand.gov.ae/properties.wallet/api/tabu?brokerGroup=&officeName=Espace&maxRows=20&searchType=2&nationalityId=&brokerName=",
+      "registerId": "ORN (OfficeNumber) 936",
+      "legalName": "ESPACE REAL ESTATE BROKER L.L.C",
+      "status": "License issued 2007-12-13, license expiry 2027-12-12 (as shown; no separate status field)",
+      "websiteChecked": "https://www.espace.ae/",
+      "notes": "The public DLD list page (dubailand.gov.ae/en/eservices/licensed-real-estate-brokers/licensed-real-estate-brokers-list) loads results with JavaScript; registerUrl is the DLD JSON endpoint that page's own script calls (searchType=2, offices). Response shows OfficeNumber, OfficeNameEn, LicenseIssueDate, LicenseExpDate. Activities field was null, so lease-broker activity is not confirmed by the register. Website has 'Rent', 'Why Rent with Espace?' and 'Tenant's Guide' sections."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "haus-and-haus-ae",
+    "name": "haus & haus",
+    "category": "RENTAL_AGENTS",
+    "countries": [
+      "AE"
+    ],
+    "summary": "Dubai real estate agency offering residential sales, residential leasing, commercial property and property management.",
+    "website": "https://www.hausandhaus.com/",
+    "verification": "Listed as a real estate broker office on the Dubai Land Department broker register, ORN 12357, license expiry 2027-06-24.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Dubai Land Department, Licensed Real Estate Brokers (Offices search)",
+      "registerUrl": "https://b2c.dubailand.gov.ae/properties.wallet/api/tabu?brokerGroup=&officeName=Haus&maxRows=20&searchType=2&nationalityId=&brokerName=",
+      "registerId": "ORN (OfficeNumber) 12357",
+      "legalName": "HAUS & HAUS REAL ESTATE BROKER L.L.C",
+      "status": "License issued 2013-06-25, license expiry 2027-06-24 (as shown; no separate status field)",
+      "websiteChecked": "https://www.hausandhaus.com/",
+      "notes": "The public DLD list page (dubailand.gov.ae/en/eservices/licensed-real-estate-brokers/licensed-real-estate-brokers-list) loads results with JavaScript; registerUrl is the DLD JSON endpoint that page's own script calls (searchType=2, offices). Response shows OfficeNumber, OfficeNameEn, LicenseIssueDate, LicenseExpDate. Activities field was null, so lease-broker activity is not confirmed by the register. Website lists Residential Leasing among services."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]
