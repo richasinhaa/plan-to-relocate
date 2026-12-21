@@ -2,7 +2,7 @@ import { cache } from "react";
 import { notFound, permanentRedirect } from "next/navigation";
 import type { Pillar } from "@prisma/client";
 import { prisma } from "@/lib/db";
-import { MIN_CATEGORIES_FOR_DATA_PAGE, MIN_FIGURES_FOR_DATA_PAGE } from "@/lib/site";
+import { MIN_CATEGORIES_FOR_COMPARISON, MIN_CATEGORIES_FOR_DATA_PAGE, MIN_FIGURES_FOR_COMPARISON, MIN_FIGURES_FOR_DATA_PAGE } from "@/lib/site";
 import type { Rate } from "@/lib/tools/currency";
 
 export const getSettings = cache(async () => {
@@ -92,6 +92,11 @@ export async function verifiedFigures(scope: { cityId?: string; countryId?: stri
 export function dataPageReady(figures: { definition: { category: string } }[]): boolean {
   const cats = new Set(figures.map((f) => f.definition.category));
   return figures.length >= MIN_FIGURES_FOR_DATA_PAGE && cats.size >= MIN_CATEGORIES_FOR_DATA_PAGE;
+}
+
+export function comparisonReady(figures: { definition: { category: string } }[]): boolean {
+  const cats = new Set(figures.map((f) => f.definition.category));
+  return figures.length >= MIN_FIGURES_FOR_COMPARISON && cats.size >= MIN_CATEGORIES_FOR_COMPARISON;
 }
 
 /** Latest rate per currency pair, for tools and the currency toggle. */

@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import { ToolShell } from "../_layout-parts";
+import { ToolShell, toolMetadata } from "../_layout-parts";
 import { LivingExpenseCalculator, type Prefill } from "@/components/tools/living-expense-calculator";
 import { prisma } from "@/lib/db";
 import { dataPageReady, verifiedFigures } from "@/lib/data";
-import { pageMetadata } from "@/lib/seo";
 import { TOOLS } from "@/lib/tools/registry";
 import { formatDate } from "@/lib/format";
 
@@ -21,7 +20,7 @@ const PREFILL_MAP: Record<string, string> = {
 
 export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
   const { city } = await searchParams;
-  return pageMetadata({ title: `${tool.name}: can you afford it?`, description: tool.description, path: `/tools/${tool.slug}/`, noindex: Boolean(city) });
+  return toolMetadata(tool, `${tool.name}: can you afford it?`, Boolean(city));
 }
 
 export default async function Page({ searchParams }: Props) {

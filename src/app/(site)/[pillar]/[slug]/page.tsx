@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { LeadCta } from "@/components/lead-cta";
+import { CalculatorCta } from "@/components/calculator-cta";
 import { ArticleCard, Container, Disclaimer, LinkCard } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { JsonLd } from "@/components/json-ld";
@@ -140,6 +141,7 @@ export default async function ArticlePage({ params }: Props) {
             </>
           )}
 
+          <CalculatorCta pillar={a.pillar} className="mt-10" />
           <Faqs faqs={faqs} />
           <SourcesList sources={a.sources} />
           {a.author && <AuthorBox author={a.author} />}

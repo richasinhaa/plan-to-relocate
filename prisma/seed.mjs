@@ -5,7 +5,7 @@ import bcrypt from "bcryptjs";
 import { createHash } from "node:crypto";
 import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
-import { importContent, importProviders } from "./content-import.mjs";
+import { importContent, importCosts, importProviders, importRates } from "./content-import.mjs";
 
 const prisma = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL }) });
 
@@ -86,6 +86,9 @@ const DEFINITIONS = [
   ["intl_primary_school_annual", "International primary school fees", "EDUCATION", "per year", "Tuition only, for a mid-range international school."],
   ["gym_monthly", "Gym membership", "LEISURE", "per month", "Standard adult membership, mid-range chain."],
   ["cinema_ticket", "Cinema ticket", "LEISURE", "per ticket", "Standard adult evening ticket."],
+  ["rent_1bed_official_monthly", "Rent: 1-bedroom home (official average or median)", "HOUSING", "per month", "From an official rent statistic for the city or metro area; the source note says whether it is a mean or median and what it covers."],
+  ["rent_2bed_official_monthly", "Rent: 2-bedroom home (official average or median)", "HOUSING", "per month", "From an official rent statistic for the city or metro area; the source note says whether it is a mean or median and what it covers."],
+  ["minimum_wage_hourly", "Minimum wage (adult)", "SALARIES", "per hour", "Statutory adult minimum wage that applies in the city, including any state or city rate."],
   ["median_gross_salary_annual", "Median gross annual earnings (full-time)", "SALARIES", "per year", "From the official statistics office, full-time employees."],
 ];
 
@@ -200,6 +203,8 @@ async function main() {
   const imported = await importContent(prisma);
   console.log(`Imported drafts: ${JSON.stringify(imported)}`);
   console.log(`Service listings: ${JSON.stringify(await importProviders(prisma))}`);
+  console.log(`Exchange rates: ${JSON.stringify(await importRates(prisma))}`);
+  console.log(`Official cost figures: ${JSON.stringify(await importCosts(prisma))}`);
   await openSections();
   const spam = await prisma.comment.deleteMany({ where: { status: "SPAM", createdAt: { lt: new Date(Date.now() - 30 * 86400_000) } } });
   if (spam.count) console.log(`Deleted ${spam.count} spam comment(s) older than 30 days.`);

@@ -150,3 +150,86 @@ export async function importProviders(prisma) {
   }
   return { created, updated };
 }
+
+const ECB_URL = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml";
+const RATE_CURRENCIES = ["GBP", "EUR", "CAD", "AUD", "SGD", "INR"];
+
+function parseEcb(xml) {
+  const time = /time=['"](\d{4}-\d{2}-\d{2})['"]/.exec(xml)?.[1];
+  const eur = { EUR: 1 };
+  for (const m of xml.matchAll(/currency=['"]([A-Z]{3})['"]\s+rate=['"]([\d.]+)['"]/g)) eur[m[1]] = Number(m[2]);
+  return time && eur.USD ? { time, eur } : null;
+}
+
+/**
+ * Exchange rates for the tools: the ECB's euro reference rates, stored as USD cross rates
+ * (USD→X = EUR→X ÷ EUR→USD). Fetched on each deploy; falls back to the committed snapshot.
+ * AED uses the dirham's fixed rate to the US dollar, from src/content/costs/_aed-peg.json when it has been sourced.
+ */
+export async function importRates(prisma) {
+  let parsed = null;
+  try {
+    const res = await fetch(ECB_URL, { signal: AbortSignal.timeout(8000) });
+    if (res.ok) parsed = parseEcb(await res.text());
+  } catch {}
+  let source = "European Central Bank euro reference rates, USD cross rates";
+  if (!parsed) {
+    const snap = new URL("costs/_ecb-snapshot.xml", root);
+    if (existsSync(snap)) parsed = parseEcb(readFileSync(snap, "utf8"));
+    source += " (snapshot)";
+  }
+  const rows = [];
+  if (parsed) {
+    const asOf = new Date(`${parsed.time}T00:00:00Z`);
+    for (const q of RATE_CURRENCIES) {
+      if (parsed.eur[q]) rows.push({ base: "USD", quote: q, rate: (parsed.eur[q] / parsed.eur.USD).toFixed(8), asOf, source, sourceUrl: ECB_URL });
+    }
+  }
+  if (existsSync(new URL("costs/_aed-peg.json", root))) {
+    const peg = readJson("costs/_aed-peg.json");
+    if (peg.rate && peg.sourceUrl && peg.factCheck?.result === "PASS") {
+      rows.push({ base: "USD", quote: "AED", rate: Number(peg.rate).toFixed(8), asOf: new Date(`${peg.retrievedOn ?? "2026-12-21"}T00:00:00Z`), source: peg.sourceName, sourceUrl: peg.sourceUrl });
+    }
+  }
+  if (!rows.length) return { rates: 0 };
+  const r = await prisma.exchangeRate.createMany({ data: rows, skipDuplicates: true });
+  return { rates: r.count };
+}
+
+/**
+ * Official cost figures from src/content/costs/{city-slug}.json (files starting with "_" are not cities).
+ * Only independently re-checked entries (factCheck PASS) are imported, as VERIFIED.
+ * Figures entered in the admin (createdById set) always win; an imported figure whose value or
+ * period changes replaces the previous imported one, which is retired and linked via supersedesId.
+ */
+export async function importCosts(prisma) {
+  const counts = { created: 0, updated: 0, skipped: 0 };
+  const defs = new Map((await prisma.costItemDefinition.findMany({ select: { id: true, key: true } })).map((d) => [d.key, d.id]));
+  for (const f of listJson("costs/").filter((n) => !n.startsWith("_"))) {
+    const city = await prisma.city.findUnique({ where: { slug: f.replace(/\.json$/, "") }, select: { id: true } });
+    if (!city) continue;
+    for (const c of readJson(`costs/${f}`)) {
+      const definitionId = defs.get(c.key);
+      if (!definitionId || c.factCheck?.result !== "PASS") { counts.skipped++; continue; }
+      const current = await prisma.costItem.findMany({ where: { cityId: city.id, definitionId, status: "VERIFIED" } });
+      if (current.some((x) => x.createdById)) { counts.skipped++; continue; }
+      const data = {
+        value: c.value, valueLow: c.valueLow ?? null, valueHigh: c.valueHigh ?? null, currencyCode: c.currency,
+        sourceType: c.sourceType ?? "OFFICIAL", sourceName: c.sourceName, sourceUrl: c.sourceUrl,
+        referencePeriod: c.referencePeriod, retrievedOn: new Date(c.retrievedOn), method: c.method,
+      };
+      const same = current.find((x) => Number(x.value) === Number(c.value) && x.referencePeriod === c.referencePeriod && x.currencyCode === c.currency);
+      if (same) {
+        await prisma.costItem.update({ where: { id: same.id }, data });
+        counts.updated++;
+        continue;
+      }
+      await prisma.costItem.create({
+        data: { ...data, definitionId, cityId: city.id, status: "VERIFIED", verifiedAt: new Date(c.factCheck.checkedOn), supersedesId: current[0]?.id ?? null },
+      });
+      if (current.length) await prisma.costItem.updateMany({ where: { id: { in: current.map((x) => x.id) } }, data: { status: "RETIRED" } });
+      counts.created++;
+    }
+  }
+  return counts;
+}

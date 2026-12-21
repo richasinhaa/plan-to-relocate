@@ -1,10 +1,11 @@
-import { ToolShell } from "../_layout-parts";
+import { ToolShell, toolMetadata } from "../_layout-parts";
 import { RelocationBudgetPlanner } from "@/components/tools/relocation-budget-planner";
-import { pageMetadata } from "@/lib/seo";
 import { TOOLS } from "@/lib/tools/registry";
 
 const tool = TOOLS.find((t) => t.slug === "relocation-budget-planner")!;
-export const metadata = pageMetadata({ title: `${tool.name}: how much do you need to move?`, description: tool.description, path: `/tools/${tool.slug}/` });
+export function generateMetadata() {
+  return toolMetadata(tool, `${tool.name}: how much do you need to move?`);
+}
 
 export default function Page() {
   return (

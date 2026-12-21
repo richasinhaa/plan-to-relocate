@@ -68,6 +68,9 @@ export const CATEGORY_LABELS: Record<string, string> = {
 /** Minimum verified figures before a city's cost-of-living page goes public (Phase 3 §12). */
 export const MIN_FIGURES_FOR_DATA_PAGE = 15;
 export const MIN_CATEGORIES_FOR_DATA_PAGE = 5;
+/** City vs City needs fewer: it shows only matching official figures and marks the rest n/a. */
+export const MIN_FIGURES_FOR_COMPARISON = 4;
+export const MIN_CATEGORIES_FOR_COMPARISON = 2;
 
 /** A section (pillar hub) goes live once it has at least this many published articles (owner rule: show sections from the first article). */
 export const MIN_ARTICLES_FOR_HUB = 1;

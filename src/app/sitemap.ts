@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { prisma } from "@/lib/db";
-import { dataPageReady } from "@/lib/data";
+import { dataPageReady, comparisonReady } from "@/lib/data";
 import { absoluteUrl, isIndexable, pillarInfo, PILLARS } from "@/lib/site";
 import { STATIC_PAGES } from "@/content/pages";
 import { TOOLS } from "@/lib/tools/registry";
@@ -38,7 +38,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     u("/tools/"),
     u("/relocation-planner/"),
     u("/get-relocation-help/"),
-    ...TOOLS.map((t) => u(`/tools/${t.slug}/`)),
+    ...TOOLS.filter((t) => t.slug !== "city-comparison" || cities.filter((c) => comparisonReady(c.costItems)).length >= 2).map((t) => u(`/tools/${t.slug}/`)),
     ...(authors.length ? [u("/authors/")] : []),
     ...authors.map((a) => u(`/authors/${a.slug}/`)),
     ...STATIC_PAGES.map((p) => u(`/${p.slug}/`)),

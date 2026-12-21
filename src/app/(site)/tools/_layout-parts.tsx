@@ -1,18 +1,41 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
+import type { Source } from "@prisma/client";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Container, Disclaimer, PageHeader } from "@/components/ui";
 import { JsonLd } from "@/components/json-ld";
 import { AdSlot } from "@/components/ads";
+import { Prose } from "@/components/prose";
+import { Faqs, SourcesList } from "@/components/article/parts";
 import { absoluteUrl } from "@/lib/site";
+import { formatDate } from "@/lib/format";
 import type { ToolInfo } from "@/lib/tools/registry";
+import { toolContent } from "@/lib/tools/content";
+import { pageMetadata } from "@/lib/seo";
+
+/** Metadata for a calculator page: the fact-checked content file's title and description when there is one. */
+export function toolMetadata(tool: ToolInfo, fallbackTitle: string, noindex = false) {
+  const c = toolContent(tool.slug);
+  return pageMetadata({
+    title: c?.metaTitle ?? fallbackTitle,
+    description: c?.metaDescription ?? tool.description,
+    path: `/tools/${tool.slug}/`,
+    noindex,
+  });
+}
 
 export function ToolShell({ tool, children, how }: { tool: ToolInfo; children: ReactNode; how: ReactNode }) {
   const path = `/tools/${tool.slug}/`;
+  const c = toolContent(tool.slug);
+  const sources = (c?.sources ?? []).map((s, i) => ({ ...s, id: String(i), accessedOn: new Date(s.accessedOn) })) as unknown as Source[];
   return (
     <Container>
       <Breadcrumbs items={[{ name: "Tools", path: "/tools/" }, { name: tool.name, path }]} />
-      <PageHeader title={tool.name} intro={tool.description} />
+      <PageHeader
+        title={c?.h1 ?? tool.name}
+        intro={c?.intro ?? tool.description}
+        meta={c?.factCheck ? <>Free, no sign-up · Guide checked {formatDate(c.factCheck.checkedOn)}</> : null}
+      />
       {children}
       <section className="mt-14 max-w-3xl">
         <h2 className="text-2xl font-bold">How this is calculated</h2>
@@ -21,20 +44,39 @@ export function ToolShell({ tool, children, how }: { tool: ToolInfo; children: R
           Read our <Link href="/methodology/" className="underline">methodology</Link> for how we source and verify data.
         </p>
       </section>
+      {c && (
+        <article className="mt-14 max-w-3xl">
+          <Prose markdown={c.guide} />
+          <Faqs faqs={c.faqs} />
+          <SourcesList sources={sources} />
+        </article>
+      )}
       <AdSlot position="tool-end" path={path} />
       <Disclaimer>Results are estimates based on the numbers you enter. General information only, not financial advice.</Disclaimer>
       <JsonLd
         data={{
           "@context": "https://schema.org",
           "@type": "WebApplication",
-          name: tool.name,
-          description: tool.description,
+          name: c?.h1 ?? tool.name,
+          alternateName: c ? tool.name : undefined,
+          description: c?.metaDescription ?? tool.description,
           url: absoluteUrl(path),
           applicationCategory: "FinanceApplication",
           operatingSystem: "Any",
+          isAccessibleForFree: true,
           offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+          publisher: { "@type": "Organization", name: "PlanToRelocate", url: absoluteUrl("/") },
         }}
       />
+      {c && c.faqs.length > 0 && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: c.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          }}
+        />
+      )}
     </Container>
   );
 }
