@@ -1,6 +1,6 @@
 // Loads written drafts from src/content into the database on each start.
 // Never overwrites anything edited in the admin and never publishes. A draft that was
-// never saved in the admin is refreshed once its JSON has passed the independent fact-check.
+// never saved in the admin is refreshed whenever its JSON changes.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 
 const root = new URL("../src/content/", import.meta.url);
@@ -32,9 +32,9 @@ export async function importContent(prisma) {
     const existing = await prisma.article.findFirst({ where: { pillar: a.pillar, slug: a.slug }, include: { sources: true, keyword: true } });
     const verified = isVerified(a);
     const emptyDraft = existing && existing.status === "DRAFT" && !existing.body.trim();
-    // A draft nobody has saved in the admin can take the fact-checked version.
-    const refresh = existing && existing.status === "DRAFT" && verified && !existing.factCheckedAt
-      && (await prisma.revision.count({ where: { articleId: existing.id } })) === 0;
+    // A draft nobody has saved in the admin takes the latest version of its JSON (rewrites, fact-check fixes).
+    const changed = existing && (existing.title !== a.title || existing.body !== a.body || existing.metaTitle !== a.metaTitle || (verified && !existing.factCheckedAt));
+    const refresh = changed && existing.status === "DRAFT" && (await prisma.revision.count({ where: { articleId: existing.id } })) === 0;
     if (existing && !emptyDraft && !refresh) continue; // edited, in workflow or already current: leave alone
     const data = {
       title: a.title, metaTitle: a.metaTitle, metaDescription: a.metaDescription, summary: a.summary, body: a.body,

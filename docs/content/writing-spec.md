@@ -92,3 +92,13 @@ Every article is double-checked by a second, independent pass before it is commi
    `PASS` only when nothing is left unconfirmed. Keep useful notes (e.g. "own arithmetic", "update when the January ONS release is out") in `factCheckNotes`.
 
 Only articles with `result: PASS` are committed.
+
+## Sounding human, not mass-produced (owner rule, 21 December 2026)
+
+- **Titles** carry a long-tail phrase a real person searches for, worked in naturally, and are specific (a reader, a situation, a number, a year where the data supports it). No two titles share an opening pattern; no "X explained", "complete/ultimate guide", "everything you need to know". The meta title uses different wording from the title.
+- **Openings** start with the concrete answer, a specific fact or the reader's situation. Never "On our numbers", "In this guide", "This article", "If you're thinking of", or the keyword as the first words.
+- **Headings** are specific to the article. No generic headings ("Next steps", "Illustrative example", "Conclusion", "Key takeaways", "What we mean by…", "How we define…") and no heading used in another article.
+- **Voice**: an experienced relocation journalist: concrete, plain, varied sentence length, structure that differs from sibling articles. Internal links sit where they help in the text rather than in a closing list.
+- **Banned words**: delve, navigate, landscape, realm, tapestry, embark, journey, seamless, robust, crucial, unlock, game-changer, in today's, it's important/worth noting, whether you're, look no further, rest assured, comprehensive, ultimate, moreover, furthermore, in conclusion, plays a key role.
+
+`scripts/check-articles.mjs` enforces these, including duplicate titles patterns and headings across all articles.

@@ -9,7 +9,20 @@ const allowed = new Set([
   "/tools/", "/tools/salary-living-expense-calculator/", "/tools/relocation-budget-planner/", "/tools/city-comparison/", "/methodology/",
   ...roadmap.map((r) => `/${SEC[r.pillar]}/${r.slug}/`), ...CITIES.map((c) => `/cities/${c}/`), ...CITIES.map((c) => `/cities/${c}/cost-of-living/`), ...COUNTRIES.map((c) => `/countries/${c}/`),
 ]);
-const BANNED = [/fast-paced world/i, /\bdelve/i, /navigat\w* the complexit/i, /it'?s important to note/i, /\bunlock\b/i, /game[- ]changer/i];
+// Words and phrases that make writing read as mass-produced (see writing-spec "Sounding human").
+const BANNED = [
+  /fast-paced world/i, /\bdelv(e|es|ing)\b/i, /\bnavigat(e|es|ing)\b/i, /\blandscape\b/i, /\brealm\b/i, /\btapestry\b/i, /\bembark/i,
+  /\bjourney\b/i, /\bseamless/i, /\brobust\b/i, /\bcrucial\b/i, /\bunlock/i, /game[- ]changer/i, /in today'?s\b/i,
+  /it'?s (important|worth) (to note|noting)/i, /whether you'?re/i, /look no further/i, /rest assured/i, /\bcomprehensive\b/i,
+  /\bultimate\b/i, /\bmoreover\b/i, /\bfurthermore\b/i, /in conclusion/i, /plays? a (key|vital|crucial) role/i, /everything you need to know/i,
+];
+const GENERIC_H2 = /^(next steps|illustrative examples?|conclusion|final thoughts|key takeaways|summary|overview|at a glance|faqs?|what we mean by|how we define|what (changes|moves|pushes) the (number|figure|answer))/i;
+const BAD_OPENING = /^(on our (numbers|figures|illustration)|in this (guide|article)|this (guide|article)|if you'?re (thinking|planning)|moving abroad is)/i;
+const norm = (t) => t.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim();
+// Cross-article data: other titles and headings, to catch templated patterns.
+const ALL = readdirSync(new URL("src/content/articles/", root)).filter((f) => f.endsWith(".json"))
+  .map((f) => { try { return JSON.parse(readFileSync(new URL(`src/content/articles/${f}`, root))); } catch { return null; } }).filter(Boolean);
+const h2s = (a) => [...(a.body ?? "").matchAll(/^## (.*)$/gm)].map((m) => norm(m[1]));
 const dir = new URL("src/content/articles/", root);
 const only = process.argv.slice(2).map(Number).filter(Boolean);
 let failed = 0;
@@ -64,7 +77,22 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith(".json")).sort((a, b) 
   const share = (text) => { const t = new Set(text.split(/\s+/).map(stem)); return kwWords.length ? kwWords.filter((w) => t.has(w)).length / kwWords.length : 1; };
   if (share(body.split(/\s+/).slice(0, 120).join(" ")) < 0.75) p.push("primary keyword's main words not in the first ~100 words");
   if (!(body.match(/^##+ .*$/gm) ?? []).some((h) => share(h) >= 0.6)) p.push("primary keyword not reflected in any heading");
-  BANNED.forEach((re) => re.test(body) && p.push(`cliché: ${re}`));
+  const prose = [a.title, a.metaTitle, a.metaDescription, a.summary, body, ...(a.faqs ?? []).flatMap((q) => [q.q, q.a])].join("\n");
+  BANNED.forEach((re) => re.test(prose) && p.push(`sounds mass-produced: ${re}`));
+  // Not templated: own title shape, own headings, own opening.
+  const others = ALL.filter((o) => o.n !== a.n);
+  const head = (t) => norm(t ?? "").split(" ").slice(0, 4).join(" ");
+  const twin = others.find((o) => head(o.title) === head(a.title));
+  if (twin) p.push(`title starts like #${twin.n} ("${twin.title}"): vary the pattern`);
+  if (/ explained\b|complete guide|step-by-step guide/i.test(a.title ?? "")) p.push("title uses a stock pattern");
+  if (norm(a.metaTitle ?? "") === norm(a.title ?? "")) p.push("metaTitle should not just repeat the title");
+  for (const h of h2s(a)) {
+    if (GENERIC_H2.test(h)) p.push(`generic heading: "${h}"`);
+    const dup = others.find((o) => h2s(o).includes(h));
+    if (dup) p.push(`heading "${h}" also used in #${dup.n}`);
+  }
+  const firstLine = body.split("\n").find((l) => l.trim() && !l.startsWith("#")) ?? "";
+  if (BAD_OPENING.test(firstLine.trim())) p.push("opening sentence uses a stock formula");
   if (r?.immigration && !a.hasImmigrationInfo) p.push("roadmap flags immigration: set hasImmigrationInfo true");
   if (a.hasImmigrationInfo && !/not immigration advice/i.test(body)) p.push("immigration disclaimer sentence missing");
   if (!Array.isArray(a.factCheckNotes) || a.factCheckNotes.length < 1) p.push("factCheckNotes missing");
