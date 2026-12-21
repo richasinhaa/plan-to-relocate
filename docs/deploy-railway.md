@@ -59,6 +59,18 @@ Then:
 3. Apply for AdSense. When approved: **Admin → Settings & ads** → enter the publisher ID (this also serves `/ads.txt`), add ad-unit slot IDs, tick **Show ads**.
 4. In AdSense → **Privacy & messaging**, publish the GDPR consent message (Google-certified CMP) for UK/EEA/Swiss visitors.
 
+## 7. Speed: cache public pages at Cloudflare
+
+Pages are built on the Railway server for every visit, which is slow for readers far from it. Cloudflare can keep a copy of each public page in its data centre near the reader.
+
+1. Cloudflare → your site → **Caching → Cache Rules → Create rule**. Name: `Cache public pages`.
+2. **Custom filter expression → Edit expression**, paste:
+   `(http.host eq "www.plantorelocate.com" and not starts_with(http.request.uri.path, "/admin") and not starts_with(http.request.uri.path, "/api") and not starts_with(http.request.uri.path, "/go/") and not starts_with(http.request.uri.path, "/search") and not http.cookie contains "authjs")`
+3. **Cache eligibility:** Eligible for cache. **Edge TTL:** Ignore cache-control header and use this TTL → **10 minutes**. **Browser TTL:** Respect origin. Deploy.
+4. So that publishing shows at once, let the site clear the cache itself: Cloudflare → **My Profile → API Tokens → Create token → Custom token**, permission **Zone → Cache Purge → Purge**, zone **plantorelocate.com**. In Railway add `CLOUDFLARE_API_TOKEN` (the token) and `CLOUDFLARE_ZONE_ID` (Cloudflare → your site → Overview → API → Zone ID). Every admin change and every deploy then clears the cache. Without these, changes still appear within 10 minutes.
+
+Form posts (comments, likes, contact) are never cached by Cloudflare.
+
 ## Local development
 ```bash
 cp .env.example .env   # fill in a local Postgres URL and AUTH_SECRET

@@ -129,6 +129,24 @@ async function ensureAdmin() {
   console.log(`Admin account ${email} exists; password unchanged (the Railway variable has not changed since it was last applied).`);
 }
 
+/** A deploy can change pages, so clear Cloudflare's edge cache (same as purgeEdgeCache in src/lib/admin.ts). */
+async function purgeEdgeCache() {
+  const zone = process.env.CLOUDFLARE_ZONE_ID;
+  const token = process.env.CLOUDFLARE_API_TOKEN;
+  if (!zone || !token) return;
+  try {
+    const res = await fetch(`https://api.cloudflare.com/client/v4/zones/${encodeURIComponent(zone)}/purge_cache`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ purge_everything: true }),
+      signal: AbortSignal.timeout(5000),
+    });
+    console.log(res.ok ? "Cleared the Cloudflare edge cache." : `Cloudflare cache purge failed: HTTP ${res.status}`);
+  } catch (e) {
+    console.warn("Cloudflare cache purge failed:", e.message);
+  }
+}
+
 // Keep in step with MIN_ARTICLES_FOR_HUB in src/lib/site.ts.
 const MIN_ARTICLES_FOR_HUB = 1;
 
@@ -184,6 +202,7 @@ async function main() {
   await openSections();
   const spam = await prisma.comment.deleteMany({ where: { status: "SPAM", createdAt: { lt: new Date(Date.now() - 30 * 86400_000) } } });
   if (spam.count) console.log(`Deleted ${spam.count} spam comment(s) older than 30 days.`);
+  await purgeEdgeCache();
   console.log("Seed complete.");
 }
 

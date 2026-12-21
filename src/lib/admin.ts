@@ -27,6 +27,29 @@ export function date(fd: FormData, k: string): Date | null {
 
 export async function audit(userId: string, action: string, entityType: string, entityId: string, diff?: unknown) {
   await prisma.auditLog.create({ data: { userId, action, entityType, entityId, diff: diff === undefined ? undefined : (diff as object) } }).catch(() => {});
+  await purgeEdgeCache();
+}
+
+/**
+ * Public pages may be cached at Cloudflare's edge (see docs/deploy-railway.md, "Speed").
+ * Every audited admin change clears that cache so readers see it at once.
+ * Needs CLOUDFLARE_ZONE_ID and CLOUDFLARE_API_TOKEN (Zone → Cache Purge permission); does nothing without them.
+ */
+export async function purgeEdgeCache(): Promise<void> {
+  const zone = process.env.CLOUDFLARE_ZONE_ID;
+  const token = process.env.CLOUDFLARE_API_TOKEN;
+  if (!zone || !token) return;
+  try {
+    const res = await fetch(`https://api.cloudflare.com/client/v4/zones/${encodeURIComponent(zone)}/purge_cache`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ purge_everything: true }),
+      signal: AbortSignal.timeout(5000),
+    });
+    if (!res.ok) console.warn(`Cloudflare cache purge failed: HTTP ${res.status}`);
+  } catch (e) {
+    console.warn("Cloudflare cache purge failed:", (e as Error).message);
+  }
 }
 
 /** Months to add for each page type's default review date (Phase 3 §9.2). */
