@@ -85,7 +85,7 @@ export async function saveSection(fd: FormData) {
   const published = bool(fd, "published");
   if (published) {
     const n = await prisma.article.count({ where: { pillar, status: "PUBLISHED" } });
-    if (n < MIN_ARTICLES_FOR_HUB) redirect(`/admin/sections/?error=${encodeURIComponent(`${info.title} needs ${MIN_ARTICLES_FOR_HUB} published articles before it can go live (has ${n}). This avoids empty categories.`)}`);
+    if (n < MIN_ARTICLES_FOR_HUB) redirect(`/admin/sections/?error=${encodeURIComponent(`${info.title} needs at least ${MIN_ARTICLES_FOR_HUB} published article${MIN_ARTICLES_FOR_HUB === 1 ? "" : "s"} before it can go live (has ${n}). This avoids empty categories.`)}`);
   }
   const data = { slug: info.slug, title: str(fd, "title") || info.title, intro: str(fd, "intro"), metaTitle: str(fd, "metaTitle") || info.title, metaDescription: str(fd, "metaDescription") || info.description, published };
   await prisma.pillarHub.upsert({ where: { pillar }, update: data, create: { pillar, ...data } });

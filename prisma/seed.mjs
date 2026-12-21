@@ -123,6 +123,23 @@ async function ensureAdmin() {
   console.log(`Admin account ${email} exists; password unchanged (the Railway variable has not changed since it was last applied).`);
 }
 
+// Keep in step with MIN_ARTICLES_FOR_HUB in src/lib/site.ts.
+const MIN_ARTICLES_FOR_HUB = 1;
+
+/** Open any section that has an intro and enough published articles, unless the owner has edited it in Admin → Sections. */
+async function openSections() {
+  const hubs = await prisma.pillarHub.findMany({ where: { published: false } });
+  for (const h of hubs) {
+    if (!h.intro?.trim()) continue;
+    const n = await prisma.article.count({ where: { pillar: h.pillar, status: "PUBLISHED" } });
+    if (n < MIN_ARTICLES_FOR_HUB) continue;
+    const touched = await prisma.auditLog.count({ where: { entityType: "PillarHub", entityId: h.pillar, action: "section.save" } });
+    if (touched) continue;
+    await prisma.pillarHub.update({ where: { pillar: h.pillar }, data: { published: true } });
+    console.log(`Opened section ${h.slug} (${n} published article${n === 1 ? "" : "s"}).`);
+  }
+}
+
 async function main() {
   await prisma.siteSettings.upsert({ where: { id: "singleton" }, update: {}, create: { id: "singleton", contactEmail: "myplantorelocate@gmail.com" } });
   await prisma.adSettings.upsert({ where: { id: "singleton" }, update: {}, create: { id: "singleton", enabled: false, templateSlots: {}, adFreePaths: AD_FREE } });
@@ -158,6 +175,7 @@ async function main() {
   await ensureAdmin();
   const imported = await importContent(prisma);
   console.log(`Imported drafts: ${JSON.stringify(imported)}`);
+  await openSections();
   console.log("Seed complete.");
 }
 

@@ -69,8 +69,8 @@ export const CATEGORY_LABELS: Record<string, string> = {
 export const MIN_FIGURES_FOR_DATA_PAGE = 15;
 export const MIN_CATEGORIES_FOR_DATA_PAGE = 5;
 
-/** A section (pillar hub) can only be published with at least this many published articles. */
-export const MIN_ARTICLES_FOR_HUB = 8;
+/** A section (pillar hub) goes live once it has at least this many published articles (owner rule: show sections from the first article). */
+export const MIN_ARTICLES_FOR_HUB = 1;
 /** AdSense readiness target before applying (Phase 1 §6.3). */
 export const MIN_ARTICLES_FOR_ADSENSE = 40;
 /** Articles shorter than this are flagged as possibly thin. */

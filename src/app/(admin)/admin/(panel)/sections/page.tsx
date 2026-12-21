@@ -10,7 +10,7 @@ export default async function Sections({ searchParams }: { searchParams: Promise
     prisma.article.groupBy({ by: ["pillar"], where: { status: "PUBLISHED" }, _count: { _all: true } }),
   ]);
   return (
-    <AdminPage title="Sections" intro={`A section appears in the menu only when published, and it needs ${MIN_ARTICLES_FOR_HUB}+ published articles first.`}>
+    <AdminPage title="Sections" intro={`A section appears in the menu once it has ${MIN_ARTICLES_FOR_HUB === 1 ? "a published article" : `${MIN_ARTICLES_FOR_HUB}+ published articles`}. It opens by itself when you publish the first one.`}>
       <Flash message={ok} />
       <Flash message={error} tone="error" />
       <div className="space-y-4">
