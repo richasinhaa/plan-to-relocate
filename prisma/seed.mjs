@@ -22,6 +22,8 @@ const PILLARS = [
 
 // Factual reference fields only. Editorial overviews are written in the admin.
 const COUNTRIES = [
+  { slug: "united-states", name: "United States", isoCode: "US", region: "NORTH_AMERICA", currencyCode: "USD", capital: "Washington, D.C.",
+    links: [["U.S. Citizenship and Immigration Services (USCIS)", "https://www.uscis.gov/"], ["U.S. Department of State: U.S. visas", "https://travel.state.gov/content/travel/en/us-visas.html"], ["U.S. Census Bureau", "https://www.census.gov/"]] },
   { slug: "united-kingdom", name: "United Kingdom", isoCode: "GB", region: "EUROPE", currencyCode: "GBP", capital: "London",
     links: [["UK visas and immigration (GOV.UK)", "https://www.gov.uk/browse/visas-immigration"], ["Office for National Statistics", "https://www.ons.gov.uk/"]] },
   { slug: "united-arab-emirates", name: "United Arab Emirates", isoCode: "AE", region: "MIDDLE_EAST", currencyCode: "AED", capital: "Abu Dhabi",
@@ -41,6 +43,10 @@ const COUNTRIES = [
 ];
 
 const CITIES = [
+  ["new-york", "New York", "US", "America/New_York"],
+  ["san-francisco", "San Francisco", "US", "America/Los_Angeles"],
+  ["austin", "Austin", "US", "America/Chicago"],
+  ["seattle", "Seattle", "US", "America/Los_Angeles"],
   ["london", "London", "GB", "Europe/London"],
   ["manchester", "Manchester", "GB", "Europe/London"],
   ["dubai", "Dubai", "AE", "Asia/Dubai"],
@@ -176,6 +182,8 @@ async function main() {
   const imported = await importContent(prisma);
   console.log(`Imported drafts: ${JSON.stringify(imported)}`);
   await openSections();
+  const spam = await prisma.comment.deleteMany({ where: { status: "SPAM", createdAt: { lt: new Date(Date.now() - 30 * 86400_000) } } });
+  if (spam.count) console.log(`Deleted ${spam.count} spam comment(s) older than 30 days.`);
   console.log("Seed complete.");
 }
 

@@ -219,6 +219,8 @@ PlanToRelocate is responsible for this website. You can contact us about privacy
 ## What we collect
 
 - **Messages you send us.** If you use our contact form, we keep your name, email address, message and any page link you add so we can reply. To limit spam, we also store a one-way scrambled (hashed) version of your IP address, which cannot be turned back into the address.
+- **Comments.** If you comment on a guide, we keep the name you choose to show, your comment and a hashed version of your IP address (to limit spam). We don't ask for your email address. Comments are published only after we review them, and approved comments are public. To have your comment removed, use our [contact form](/contact/?topic=Privacy%20request) and include the page link.
+- **Likes.** If you mark a guide as helpful, we set a cookie (\`ptr_vid\`) holding a random ID so the site remembers your like and counts each browser once. We store only a hashed version of that ID, and it isn't linked to anything else about you.
 - **Usage data.** If analytics is enabled, Google Analytics 4 collects information about how the site is used, such as pages viewed, approximate location (country/region) and device type. We do not use it to identify you personally.
 - **Advertising.** Google AdSense may use cookies or similar technologies to show ads and measure their performance. Where required (including in the UK and EEA), ads are only personalised with your consent, which you can manage through the consent message shown on the site.
 - **Server logs.** Our hosting providers keep technical logs (for example, IP address, time of request and browser type) for security and reliability.
@@ -237,7 +239,7 @@ We use service providers who process data on our behalf: Railway (hosting), Clou
 
 ## How long we keep it
 
-Messages are kept for as long as needed to deal with your request and then for up to two years. Analytics data is kept according to the retention setting in Google Analytics (we use the shortest period that meets our needs). Server logs are kept for a short period by our hosting providers.
+Messages are kept for as long as needed to deal with your request and then for up to two years. Comments stay on the page they were posted on until you ask us to remove them or we take them down; comments we don't publish are deleted, and those marked as spam are removed automatically after 30 days. Analytics data is kept according to the retention setting in Google Analytics (we use the shortest period that meets our needs). Server logs are kept for a short period by our hosting providers.
 
 ## Your rights
 
@@ -260,6 +262,10 @@ Cookies are small files stored on your device. This page explains which ones may
 ## Strictly necessary
 
 Used to make the site work and keep it secure, for example by our content delivery network (Cloudflare). These don't require consent.
+
+## Remembering your likes
+
+If you mark a guide as helpful, we set \`ptr_vid\`, a cookie holding a random ID, for up to one year. It only lets the site remember your like and count each browser once. It is set only when you press the button.
 
 ## Analytics
 

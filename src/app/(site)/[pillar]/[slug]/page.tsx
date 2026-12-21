@@ -6,6 +6,10 @@ import { Prose } from "@/components/prose";
 import { JsonLd } from "@/components/json-ld";
 import { AdSlot } from "@/components/ads";
 import { AuthorBox, Byline, Faqs, SourcesList } from "@/components/article/parts";
+import { CommentForm, LikeButton, ShareButtons } from "@/components/article/engage";
+import { MessageCircle } from "lucide-react";
+import { visitorHash } from "@/lib/visitor";
+import { formatDate } from "@/lib/format";
 import { prisma } from "@/lib/db";
 import { articleInclude, notFoundOrRedirect } from "@/lib/data";
 import { headingsFromMarkdown, readingMinutes } from "@/lib/markdown";
@@ -63,6 +67,14 @@ export default async function ArticlePage({ params }: Props) {
   const faqs = (Array.isArray(a.faqs) ? a.faqs : []) as { q: string; a: string }[];
   const updated = a.lastSubstantiveAt ?? a.publishedAt;
 
+  const vh = await visitorHash();
+  const [likeCount, liked, comments] = await Promise.all([
+    prisma.articleLike.count({ where: { articleId: a.id } }),
+    vh ? prisma.articleLike.findUnique({ where: { articleId_visitorHash: { articleId: a.id, visitorHash: vh } }, select: { id: true } }) : null,
+    prisma.comment.findMany({ where: { articleId: a.id, status: "APPROVED" }, orderBy: { createdAt: "asc" }, select: { id: true, name: true, body: true, createdAt: true, reply: true } }),
+  ]);
+  const url = absoluteUrl(path);
+
   const related = await prisma.article.findMany({
     where: {
       status: "PUBLISHED",
@@ -86,6 +98,10 @@ export default async function ArticlePage({ params }: Props) {
           <h1 className="text-[2.4rem] font-bold leading-[1.05] tracking-tight sm:text-[3.4rem]">{a.title}</h1>
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500">
             <Byline author={a.author} reviewer={a.reviewer} updated={updated} minutes={readingMinutes(a.body)} />
+            <a href="#comments" className="inline-flex items-center gap-1.5 hover:text-navy-900">
+              <MessageCircle className="h-4 w-4" /> {comments.length ? `${comments.length} comment${comments.length === 1 ? "" : "s"}` : "Comments"}
+            </a>
+            <a href="#share" className="hover:text-navy-900">Share</a>
           </div>
 
           {a.featuredImage && (
@@ -127,7 +143,49 @@ export default async function ArticlePage({ params }: Props) {
               ? "Immigration rules change often. This is a summary for general information: always check the official government source linked above before making plans."
               : "General information only. Not financial, tax, legal or immigration advice."}
           </Disclaimer>
+
+          <section id="share" aria-label="Share this guide" className="mt-10 scroll-mt-24 rounded-3xl border border-slate-200/80 bg-slate-50/70 p-5 sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <p className="font-semibold text-navy-900">Was this guide useful?</p>
+              <LikeButton articleId={a.id} initialCount={likeCount} initialLiked={!!liked} />
+            </div>
+            <p className="mt-4 text-sm text-slate-600">Share it with someone planning a move:</p>
+            <div className="mt-2">
+              <ShareButtons url={url} title={a.title} />
+            </div>
+          </section>
+
           <AdSlot position="article-end" path={path} disabled={a.adsDisabled} />
+
+          <section id="comments" aria-labelledby="comments-title" className="mt-12 scroll-mt-24">
+            <h2 id="comments-title" className="text-2xl font-bold">
+              {comments.length ? `Comments (${comments.length})` : "Questions and comments"}
+            </h2>
+            {comments.length === 0 && <p className="mt-2 text-slate-600">No comments yet. Ask a question or share what happened when you made this move.</p>}
+            {comments.length > 0 && (
+              <ol className="mt-5 space-y-4">
+                {comments.map((c) => (
+                  <li key={c.id} className="rounded-3xl border border-slate-200/80 bg-white p-5">
+                    <div className="flex flex-wrap items-baseline gap-x-3 text-sm">
+                      <span className="font-semibold text-navy-900">{c.name}</span>
+                      <time dateTime={c.createdAt.toISOString()} className="text-slate-500">{formatDate(c.createdAt)}</time>
+                    </div>
+                    <p className="mt-2 whitespace-pre-wrap break-words text-slate-800">{c.body}</p>
+                    {c.reply && (
+                      <div className="mt-4 rounded-2xl border-l-4 border-orange-400 bg-orange-50/60 p-4 text-sm">
+                        <div className="font-semibold text-navy-900">PlanToRelocate replied</div>
+                        <p className="mt-1 whitespace-pre-wrap break-words text-slate-700">{c.reply}</p>
+                      </div>
+                    )}
+                  </li>
+                ))}
+              </ol>
+            )}
+            <div className="mt-6">
+              <CommentForm articleId={a.id} />
+            </div>
+            <p className="mt-3 text-xs text-slate-500">Comments share readers&apos; own experiences and are not checked like our guides. They are not legal, tax or immigration advice.</p>
+          </section>
         </div>
 
         {words > 1200 && toc.length > 2 && (
@@ -171,6 +229,7 @@ export default async function ArticlePage({ params }: Props) {
           datePublished: a.publishedAt?.toISOString(),
           dateModified: (updated ?? a.updatedAt).toISOString(),
           mainEntityOfPage: absoluteUrl(path),
+          commentCount: comments.length,
           author: a.author ? { "@type": "Person", name: a.author.name, url: absoluteUrl(`/authors/${a.author.slug}/`) } : undefined,
           publisher: { "@type": "Organization", name: "PlanToRelocate", logo: { "@type": "ImageObject", url: absoluteUrl("/android-chrome-512x512.png") } },
         }}

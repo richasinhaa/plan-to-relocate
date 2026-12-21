@@ -3,8 +3,8 @@ import { readFileSync, readdirSync } from "node:fs";
 const root = new URL("../", import.meta.url);
 const roadmap = JSON.parse(readFileSync(new URL("src/content/roadmap.json", root)));
 const SEC = { WHERE_TO_LIVE: "where-to-live", COST_OF_LIVING: "cost-of-living", RELOCATION: "relocation", HOUSING: "housing", CAREER: "career", MONEY: "money", EDUCATION: "education", LIFESTYLE: "lifestyle" };
-const CITIES = ["london", "manchester", "dubai", "abu-dhabi", "toronto", "vancouver", "sydney", "melbourne", "dublin", "amsterdam", "singapore", "lisbon"];
-const COUNTRIES = ["united-kingdom", "united-arab-emirates", "canada", "australia", "ireland", "netherlands", "singapore", "portugal"];
+const CITIES = ["new-york", "san-francisco", "austin", "seattle", "london", "manchester", "dubai", "abu-dhabi", "toronto", "vancouver", "sydney", "melbourne", "dublin", "amsterdam", "singapore", "lisbon"];
+const COUNTRIES = ["united-states", "united-kingdom", "united-arab-emirates", "canada", "australia", "ireland", "netherlands", "singapore", "portugal"];
 const allowed = new Set([
   "/tools/", "/tools/salary-living-expense-calculator/", "/tools/relocation-budget-planner/", "/tools/city-comparison/", "/methodology/",
   ...roadmap.map((r) => `/${SEC[r.pillar]}/${r.slug}/`), ...CITIES.map((c) => `/cities/${c}/`), ...CITIES.map((c) => `/cities/${c}/cost-of-living/`), ...COUNTRIES.map((c) => `/countries/${c}/`),

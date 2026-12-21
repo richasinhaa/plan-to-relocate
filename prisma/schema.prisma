@@ -89,6 +89,8 @@ model PillarHub {
 
 model Article {
   id                 String         @id @default(cuid())
+  comments           Comment[]
+  likes              ArticleLike[]
   pillar             Pillar
   slug               String // unique within pillar → URL /{pillar}/{slug}/
   title              String
@@ -483,4 +485,41 @@ model ContactMessage {
 
   @@index([createdAt])
   @@index([ipHash, createdAt])
+}
+
+enum CommentStatus {
+  PENDING
+  APPROVED
+  SPAM
+}
+
+/// Reader comments on articles. Nothing is shown until an admin approves it.
+model Comment {
+  id         String        @id @default(cuid())
+  createdAt  DateTime      @default(now())
+  articleId  String
+  article    Article       @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  name       String
+  body       String
+  status     CommentStatus @default(PENDING)
+  ipHash     String?
+  reply      String?
+  repliedAt  DateTime?
+  approvedAt DateTime?
+
+  @@index([articleId, status, createdAt])
+  @@index([status, createdAt])
+  @@index([ipHash, createdAt])
+}
+
+/// One like per browser per article. visitorHash is a salted hash of a random cookie id.
+model ArticleLike {
+  id          String   @id @default(cuid())
+  createdAt   DateTime @default(now())
+  articleId   String
+  article     Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  visitorHash String
+
+  @@unique([articleId, visitorHash])
+  @@index([articleId])
 }
