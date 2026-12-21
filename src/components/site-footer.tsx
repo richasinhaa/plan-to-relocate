@@ -2,12 +2,10 @@ import { LogoReversed } from "./logo";
 import { prisma } from "@/lib/db";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { getSettings } from "@/lib/data";
 import { TOOLS } from "@/lib/tools/registry";
 
 export async function SiteFooter() {
-  const [settings, nCountries, nCities, nComparisons, nAuthors] = await Promise.all([
-    getSettings(),
+  const [nCountries, nCities, nComparisons, nAuthors] = await Promise.all([
     prisma.country.count({ where: { status: "PUBLISHED" } }),
     prisma.city.count({ where: { status: "PUBLISHED" } }),
     prisma.comparison.count({ where: { status: "PUBLISHED" } }),
@@ -58,9 +56,9 @@ export async function SiteFooter() {
             <p className="mt-3 text-sm leading-relaxed text-slate-400">
               Sourced, dated information to help you decide where to live, work and build your future.
             </p>
-            <a href={`mailto:${settings.contactEmail}`} className="mt-4 inline-flex rounded-full border border-white/15 px-4 py-2 text-sm text-white transition hover:bg-white/5">
-              {settings.contactEmail}
-            </a>
+            <Link href="/contact/" className="mt-4 inline-flex rounded-full border border-white/15 px-4 py-2 text-sm text-white transition hover:bg-white/5">
+              Contact us
+            </Link>
           </div>
           {cols.map((c) => (
             <div key={c.heading}>

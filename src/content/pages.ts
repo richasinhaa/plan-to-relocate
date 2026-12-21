@@ -1,4 +1,4 @@
-// Trust and policy pages. "{{email}}" is replaced with the contact email from Site settings.
+// Trust and policy pages. Visitors reach us through the contact form at /contact/; no email address is shown publicly.
 export type StaticPage = { slug: string; title: string; description: string; updated: string; body: string; ads: boolean };
 
 export const STATIC_PAGES: StaticPage[] = [
@@ -28,7 +28,7 @@ PlanToRelocate is supported by advertising served by Google AdSense. Advertisers
 
 ## Contact
 
-Email us at [{{email}}](mailto:{{email}}). We read every message.
+Write to us using our [contact form](/contact/). We read every message.
 `,
   },
   {
@@ -38,13 +38,12 @@ Email us at [{{email}}](mailto:{{email}}). We read every message.
     updated: "2026-12-21",
     ads: false,
     body: `
-The best way to reach us is by email: **[{{email}}](mailto:{{email}})**.
-
-Please include a subject line that says what your message is about, for example:
+Use the form to send us a message. Choose the topic that fits best:
 
 - **Correction:** if you think something we published is wrong or out of date. Include the page link and, if you can, a source. See our [corrections policy](/corrections/).
 - **Privacy request:** to access or delete personal data. See our [privacy policy](/privacy-policy/).
 - **Editorial:** questions about our guides, data or methodology.
+- **Advertising:** questions about ads on the site.
 - **General:** anything else.
 
 We aim to reply within five working days.
@@ -103,7 +102,7 @@ Data pages are reviewed at least every three months and guides at least every si
 
 ## Spotted an error?
 
-Email [{{email}}](mailto:{{email}}). We correct errors quickly and log significant changes on our [corrections page](/corrections/).
+Use our [contact form](/contact/?topic=Correction) and choose **Correction**. We correct errors quickly and log significant changes on our [corrections page](/corrections/).
 `,
   },
   {
@@ -149,7 +148,7 @@ We review content on a fixed schedule and update it when information changes. Se
 
 ## Contact
 
-Questions about this policy: [{{email}}](mailto:{{email}}).
+Questions about this policy: use our [contact form](/contact/).
 `,
   },
   {
@@ -173,7 +172,7 @@ Before anything is published, it goes through these steps:
 - "Last updated" changes only when we make a substantive change to the information, not for typo fixes.
 - Errors are corrected promptly. Significant corrections are noted on the page and on our [corrections page](/corrections/).
 
-To report a possible error, email [{{email}}](mailto:{{email}}) with the page link.
+To report a possible error, use our [contact form](/contact/?topic=Correction) and include the page link.
 `,
   },
   {
@@ -187,7 +186,7 @@ We work hard to get things right, and we fix things quickly when we don't.
 
 ## How to report an error
 
-Email [{{email}}](mailto:{{email}}) with:
+Use our [contact form](/contact/?topic=Correction), choose **Correction** and include:
 
 - the link to the page
 - what you think is wrong
@@ -215,11 +214,11 @@ This policy explains how PlanToRelocate ("we", "us") handles personal data when 
 
 ## Who we are
 
-PlanToRelocate is responsible for this website. You can contact us about privacy at [{{email}}](mailto:{{email}}).
+PlanToRelocate is responsible for this website. You can contact us about privacy through our [contact form](/contact/?topic=Privacy%20request).
 
 ## What we collect
 
-- **Messages you send us.** If you email us, we keep your email address and message so we can reply.
+- **Messages you send us.** If you use our contact form, we keep your name, email address, message and any page link you add so we can reply. To limit spam, we also store a one-way scrambled (hashed) version of your IP address, which cannot be turned back into the address.
 - **Usage data.** If analytics is enabled, Google Analytics 4 collects information about how the site is used, such as pages viewed, approximate location (country/region) and device type. We do not use it to identify you personally.
 - **Advertising.** Google AdSense may use cookies or similar technologies to show ads and measure their performance. Where required (including in the UK and EEA), ads are only personalised with your consent, which you can manage through the consent message shown on the site.
 - **Server logs.** Our hosting providers keep technical logs (for example, IP address, time of request and browser type) for security and reliability.
@@ -238,11 +237,11 @@ We use service providers who process data on our behalf: Railway (hosting), Clou
 
 ## How long we keep it
 
-Emails are kept for as long as needed to deal with your request and then for up to two years. Analytics data is kept according to the retention setting in Google Analytics (we use the shortest period that meets our needs). Server logs are kept for a short period by our hosting providers.
+Messages are kept for as long as needed to deal with your request and then for up to two years. Analytics data is kept according to the retention setting in Google Analytics (we use the shortest period that meets our needs). Server logs are kept for a short period by our hosting providers.
 
 ## Your rights
 
-Depending on where you live, you may have the right to access, correct, delete or restrict the use of your personal data, to object to its use, and to withdraw consent at any time. To make a request, email [{{email}}](mailto:{{email}}). You can also complain to your local data protection authority.
+Depending on where you live, you may have the right to access, correct, delete or restrict the use of your personal data, to object to its use, and to withdraw consent at any time. To make a request, use our [contact form](/contact/?topic=Privacy%20request) and choose **Privacy request**. You can also complain to your local data protection authority.
 
 ## Changes
 
@@ -276,7 +275,7 @@ Google AdSense and its partners may use cookies to show ads, limit how often you
 - You can also block or delete cookies in your browser settings.
 - You can opt out of personalised Google ads at [adssettings.google.com](https://adssettings.google.com).
 
-Questions: [{{email}}](mailto:{{email}}).
+Questions: use our [contact form](/contact/).
 `,
   },
   {
@@ -318,7 +317,7 @@ We may update these terms. The date at the top shows the latest version.
 
 ## Contact
 
-[{{email}}](mailto:{{email}})
+Use our [contact form](/contact/).
 `,
   },
   {
@@ -334,7 +333,7 @@ We may update these terms. The date at the top shows the latest version.
 - **Converted amounts are approximate.** Currency conversions use the rate and date shown and are marked "≈".
 - **Calculators are planning aids.** Results depend on your inputs and the stated assumptions.
 
-If you find an error, please tell us at [{{email}}](mailto:{{email}}).
+If you find an error, please tell us through our [contact form](/contact/?topic=Correction).
 `,
   },
 ];

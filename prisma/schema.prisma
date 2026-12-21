@@ -463,3 +463,18 @@ model AuditLog {
 
   @@index([entityType, entityId])
 }
+
+model ContactMessage {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now())
+  name      String
+  email     String
+  topic     String
+  pageUrl   String?
+  message   String
+  ipHash    String?
+  read      Boolean  @default(false)
+
+  @@index([createdAt])
+  @@index([ipHash, createdAt])
+}

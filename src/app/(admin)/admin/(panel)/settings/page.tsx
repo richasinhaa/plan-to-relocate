@@ -27,7 +27,7 @@ export default async function Settings({ searchParams }: { searchParams: Promise
       <form action={saveSettings} className="max-w-3xl space-y-6">
         <Panel title="Site">
           <div className="space-y-4">
-            <Field label="Contact email" name="contactEmail" type="email" defaultValue={s?.contactEmail ?? "myplantorelocate@gmail.com"} hint="Shown on Contact, policies and the footer." />
+            <Field label="Contact email" name="contactEmail" type="email" defaultValue={s?.contactEmail ?? "myplantorelocate@gmail.com"} hint="Internal only: not shown on the site. Visitors use the contact form." />
             <Field label="Tagline" name="siteTagline" defaultValue={s?.siteTagline} />
             <p className="text-sm text-slate-600">
               Search engines: <strong>{isIndexable() ? "open (SITE_INDEXABLE=true)" : "blocked (noindex)"}</strong>. Change SITE_INDEXABLE in Railway Variables.

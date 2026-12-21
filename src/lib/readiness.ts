@@ -81,7 +81,7 @@ export async function adsenseReadiness(): Promise<Check[]> {
       detail: `${articles.length} published (target ${MIN_ARTICLES_FOR_ADSENSE}+ well-researched, original articles before applying).`,
     },
     { label: "About Us page", status: has("about") ? "pass" : "fail", detail: "/about/ is live." },
-    { label: "Contact page", status: has("contact") && settings?.contactEmail ? "pass" : "fail", detail: `/contact/ shows ${settings?.contactEmail ?? "no email set"}.` },
+    { label: "Contact page", status: has("contact") ? "pass" : "fail", detail: "/contact/ has a contact form; messages arrive in Admin → Messages." },
     { label: "Privacy Policy", status: has("privacy-policy") ? "pass" : "fail", detail: "/privacy-policy/ is live. Have it reviewed by a qualified professional before launch." },
     { label: "Terms and Conditions", status: has("terms") ? "pass" : "fail", detail: "/terms/ and /disclaimer/ are live." },
     {
