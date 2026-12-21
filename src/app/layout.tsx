@@ -8,6 +8,8 @@ const serif = Source_Serif_4({ subsets: ["latin"], variable: "--font-source-seri
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
+  // Google Search Console: set GOOGLE_SITE_VERIFICATION in Railway to the "content" value of the HTML tag method.
+  ...(process.env.GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } } : {}),
   title: { default: `${SITE_NAME}: ${SITE_TAGLINE}`, template: `%s | ${SITE_NAME}` },
   description: SITE_DESCRIPTION,
   robots: isIndexable() ? { index: true, follow: true } : { index: false, follow: false },

@@ -17,6 +17,7 @@ The site is a single Next.js app (public site + admin at `/admin/`) backed by Po
 | `SITE_URL` | `https://www.plantorelocate.com` (or the `*.up.railway.app` URL until the domain is connected) |
 | `SITE_INDEXABLE` | `false` (keep it this way until the AdSense checklist passes) |
 | `GA_MEASUREMENT_ID` | optional, `G-…` |
+| `GOOGLE_SITE_VERIFICATION` | optional: the `content` value from Search Console's HTML-tag method |
 
 Deploy. The first deploy creates the tables, seeds settings, the 8 countries and 12 cities as **drafts**, the cost-data definitions (no values), and the first admin.
 
@@ -39,7 +40,12 @@ To set a new password without a shell, add `ADMIN_RESET_PASSWORD` with a new 8+ 
 3. The app 301-redirects `plantorelocate.com` → `www.plantorelocate.com`.
 4. Set `SITE_URL=https://www.plantorelocate.com` and redeploy.
 
-## 5. Before applying for AdSense
+## 5. Drafts, images and publishing
+- Written drafts (articles, section intros, country overviews, city guides) live in `src/content/` and are loaded into the admin as **drafts** on each deploy. Loading only fills empty drafts; it never overwrites your edits and never publishes.
+- **Admin → Media**: upload images (JPG/PNG/WebP/AVIF, up to 15 MB). They are resized and stored in the database; no extra storage service is needed.
+- To publish an article: open it, check the **Fact-check first** notes in the brief, add a featured image (with alt text), author and reviewer, use **Preview**, then move it through In review → Fact-checked → Published.
+
+## 6. Before applying for AdSense
 The admin dashboard shows a live **AdSense readiness** checklist. In short:
 - Publish 40+ original, well-researched articles (each needs sources, author, reviewer, 3+ internal links).
 - Publish sections (each needs 8+ published articles; empty sections stay hidden and return 404).
