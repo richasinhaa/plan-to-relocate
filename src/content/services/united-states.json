@@ -1,0 +1,182 @@
+{
+  "slug": "united-states",
+  "country": "United States",
+  "isoCode": "US",
+  "metaTitle": "Is my US mover or tax preparer legit? Official checks",
+  "metaDescription": "Look up a US mover's DOT number, an insurance agent's state license, a remitter's FinCEN registration or a preparer's PTIN before you hire anyone.",
+  "intro": "Every for-hire moving company that operates between US states must be licensed and insured, and you can check its registration by U.S. DOT or MC number on the Federal Motor Carrier Safety Administration's own site. Most of the checks on this page work the same way: one agency, one number, one official search.\n\nThis page is where we will list movers, health insurers, money transfer firms, immigration helpers and tax preparers for people moving to the United States. We add a provider only after checking it against the register that covers its line of work, and a listing is never a guarantee. Until a category has listings, the guidance below shows you how to run those checks yourself.\n\nThe rule of thumb for the US: oversight is split between federal agencies and the states. Ask every provider which agency licenses or registers it and for the number, then look it up on that agency's website, not through a link the company sends you. If you are still pricing the move, our [relocation budget planner](/tools/relocation-budget-planner/) is a good place to add these costs up.",
+  "checks": [
+    {
+      "category": "MOVERS",
+      "heading": "DOT and MC numbers for interstate movers, FMC licenses for ocean shipments",
+      "body": "For a move between states, search the company on FMCSA's [mover registration search](https://ai.fmcsa.dot.gov/hhg/search.asp) by name, U.S. DOT number or MC number. The results show registration status, the type of authority (carrier, broker or freight forwarder), complaints and sometimes a safety rating. FMCSA points out that the tool covers interstate movers only, that a listing is not an endorsement, and that every for-hire interstate mover must be licensed and insured, so confirm both.\n\nShipping your belongings abroad by sea falls under the Federal Maritime Commission. Its [moving dos and don'ts](https://www.fmc.gov/about/bureaus-offices/consumer-affairs-dispute-resolution-services/moving-dos-and-donts/) say international movers must be FMC-licensed or registered and bonded. The same page warns that unscrupulous movers often use low quotes to lure customers, and that a mover demanding a large down payment while refusing credit cards leaves you little recourse in a dispute."
+    },
+    {
+      "category": "HEALTH_INSURANCE",
+      "heading": "State insurance departments and Marketplace agent licenses",
+      "body": "Insurance in the US is supervised state by state: every state, the District of Columbia and the five territories has a department of insurance. The National Association of Insurance Commissioners, which is governed by those chief regulators, runs a [Consumer Insurance Search](https://content.naic.org/consumer) showing insurers' licenses, complaints and financial health, and its [insurance departments page](https://content.naic.org/state-insurance-departments) links to each state's agent lookup.\n\nHealthCare.gov says Marketplace [agents and brokers](https://www.healthcare.gov/glossary/agent/) must be licensed in their state, usually earn commissions from insurers, and may sell only some companies' plans. Its [fraud guidance](https://www.healthcare.gov/how-can-i-protect-myself-from-fraud-in-the-health-insurance-marketplace/) is the red-flag list: the Marketplace, its assisters and your state never ask for payment to apply for or keep coverage, so don't pay anyone who says you must; premiums go directly to the plan; and social media ads offering cash or gifts deserve caution. If eligible, citizens, US nationals and lawfully present immigrants can get Marketplace coverage."
+    },
+    {
+      "category": "MONEY_TRANSFER",
+      "heading": "FinCEN registration and your federal remittance rights",
+      "body": "With few exceptions, a money services business must register with the Treasury through FinCEN within 180 days of being set up and renew every two years; a business acting only as another MSB's agent does not register itself. Look the firm, or the company it acts for, up on FinCEN's [MSB Registrant Search](https://www.fincen.gov/resources/msb-state-selector). A listing shows it has registered, nothing more.\n\nThen judge the transfer. The Consumer Financial Protection Bureau [explains](https://www.consumerfinance.gov/ask-cfpb/what-is-a-remittance-transfer-en-1161/) that a remittance transfer provider must tell you its fees, the exchange rate and the amount to be delivered before you pay. You can usually cancel within 30 minutes at no charge, and you have 180 days to report an error. A company that made 500 or fewer transfers last year and makes 500 or fewer this year is not covered, so a small operator may owe you none of these protections, and a firm that won't show the delivered amount up front is a warning sign."
+    },
+    {
+      "category": "IMMIGRATION_ADVICE",
+      "heading": "Attorneys in good standing and DOJ-accredited representatives",
+      "body": "The Justice Department's Executive Office for Immigration Review (EOIR) [tells people](https://www.justice.gov/eoir/UPILFlyer06222011.pdf) with a case in immigration court to take legal advice only from a licensed attorney or an accredited representative. For an attorney, ask which state licensed them, then confirm with that state's bar or supreme court that they hold a bar number and are in good standing. Also search EOIR's [list of currently disciplined practitioners](https://www.justice.gov/eoir/list-of-currently-disciplined-practitioners).\n\nAccredited representatives are non-attorneys approved through EOIR's [Recognition and Accreditation program](https://www.justice.gov/eoir/recognition-and-accreditation-program). They may represent people before the Department of Homeland Security and EOIR, but only through a recognized nonprofit organization, and accreditation lasts three years. Accredited representatives and recognized organizations are listed in the [R&A roster reports](https://www.justice.gov/eoir/recognition-accreditation-roster-reports). A helper who is on neither roster and can't name a state bar falls outside both groups EOIR lists.\n\nThis is general information, not legal advice."
+    },
+    {
+      "category": "TAX_ADVICE",
+      "heading": "PTINs, credentials and the IRS preparer directory",
+      "body": "Anyone paid to prepare a US federal return needs an IRS Preparer Tax Identification Number (PTIN) and must sign the return and include it. Credentials differ a lot. Enrolled agents (licensed by the IRS), CPAs (licensed by state boards of accountancy) and attorneys have unlimited rights to represent you before the IRS; other preparers have limited rights or none, as the IRS [explains](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications).\n\nThe IRS [Directory of Federal Tax Return Preparers](https://www.irs.gov/tax-professionals/choosing-a-tax-professional) lists credentialed preparers and Annual Filing Season Program participants; someone missing from it may still hold a valid PTIN. The IRS [warns](https://www.irs.gov/newsroom/dirty-dozen-irs-urges-taxpayers-to-not-fall-prey-to-untrustworthy-tax-preparers-ghost-preparers-can-disappear-with-taxpayer-cash-information) about \"ghost preparers\" who won't sign the return they prepare, about fees set as a percentage of your refund or demanded in cash without a receipt, and about any preparer who wants your refund paid into their own bank account."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Search by Company (mover registration search)",
+      "publisher": "Federal Motor Carrier Safety Administration",
+      "url": "https://ai.fmcsa.dot.gov/hhg/search.asp",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Moving Dos and Don'ts",
+      "publisher": "Federal Maritime Commission",
+      "url": "https://www.fmc.gov/about/bureaus-offices/consumer-affairs-dispute-resolution-services/moving-dos-and-donts/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Consumer",
+      "publisher": "National Association of Insurance Commissioners",
+      "url": "https://content.naic.org/consumer",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Insurance Departments",
+      "publisher": "National Association of Insurance Commissioners",
+      "url": "https://content.naic.org/state-insurance-departments",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "About the NAIC",
+      "publisher": "National Association of Insurance Commissioners",
+      "url": "https://content.naic.org/about",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Agent and broker (health insurance)",
+      "publisher": "HealthCare.gov (Centers for Medicare & Medicaid Services)",
+      "url": "https://www.healthcare.gov/glossary/agent/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Protect yourself from Marketplace fraud & scams",
+      "publisher": "HealthCare.gov (Centers for Medicare & Medicaid Services)",
+      "url": "https://www.healthcare.gov/how-can-i-protect-myself-from-fraud-in-the-health-insurance-marketplace/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Health coverage for immigrants",
+      "publisher": "HealthCare.gov (Centers for Medicare & Medicaid Services)",
+      "url": "https://www.healthcare.gov/immigrants/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Money Services Business (MSB) Registration",
+      "publisher": "Financial Crimes Enforcement Network (FinCEN)",
+      "url": "https://www.fincen.gov/resources/money-services-business-msb-registration",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "MSB Registrant Search",
+      "publisher": "Financial Crimes Enforcement Network (FinCEN)",
+      "url": "https://www.fincen.gov/resources/msb-state-selector",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "What is a remittance transfer and what are my rights?",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-remittance-transfer-en-1161/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Read This Before You Take Legal Advice",
+      "publisher": "Executive Office for Immigration Review, U.S. Department of Justice",
+      "url": "https://www.justice.gov/eoir/UPILFlyer06222011.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Recognition & Accreditation (R&A) Program",
+      "publisher": "Executive Office for Immigration Review, U.S. Department of Justice",
+      "url": "https://www.justice.gov/eoir/recognition-and-accreditation-program",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Recognition & Accreditation roster reports",
+      "publisher": "Executive Office for Immigration Review, U.S. Department of Justice",
+      "url": "https://www.justice.gov/eoir/recognition-accreditation-roster-reports",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "List of Currently Disciplined Practitioners",
+      "publisher": "Executive Office for Immigration Review, U.S. Department of Justice",
+      "url": "https://www.justice.gov/eoir/list-of-currently-disciplined-practitioners",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Choosing a tax professional",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Understanding tax return preparer credentials and qualifications",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Dirty Dozen: IRS urges taxpayers to not fall prey to untrustworthy tax preparers",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/dirty-dozen-irs-urges-taxpayers-to-not-fall-prey-to-untrustworthy-tax-preparers-ghost-preparers-can-disappear-with-taxpayer-cash-information",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "factCheckNotes": [
+    "MOVERS: FMCSA search page (ai.fmcsa.dot.gov, opened 2026-12-21) supports: interstate movers only; status, authority type, complaints, possible safety rating; no endorsement; all for-hire interstate movers must be licensed and insured. The intro's 'every for-hire mover that carries household goods between US states must be registered' rests on that page ('All for-hire moving companies that operate in interstate commerce must be licensed and insured') plus its statement that the tool checks whether an interstate mover is 'properly registered with the U.S Department of Transportation'.",
+    "MOVERS: www.fmcsa.dot.gov (Protect Your Move, red flags, moving fraud) and protectyourmove.gov returned HTTP 403 (Akamai Access Denied) on 2026-12-21, so FMCSA's own red-flag list is not used; red flags come from the FMC Moving Dos and Don'ts page instead. FTC consumer pages (consumer.ftc.gov) also returned 403.",
+    "MOVERS: FMC page says international movers shipping household goods or automobiles to or from the US by ocean must be FMC-licensed or registered and bonded, and links an OTI list at www2.fmc.gov/oti/; that list returned HTTP 403 to us, so we link the Dos and Don'ts page instead of the list.",
+    "HEALTH_INSURANCE: NAIC consumer page (DOI in every state, DC, five territories; Consumer Insurance Search for complaints, licenses, financial health); NAIC About page (governed by chief insurance regulators of 50 states, DC, five territories); NAIC Insurance Departments page ('Find an Insurance Agent' by state). NAIC is a regulators' standard-setting organization, not a government agency; marked OFFICIAL because it is governed by state regulators. 'Insurance in the US is supervised state by state' is our summary of those pages.",
+    "HEALTH_INSURANCE: HealthCare.gov glossary (agents/brokers licensed in their states, commissions, some sell only certain companies' plans); HealthCare.gov fraud page (no payment to apply/keep coverage; pay premiums directly to the plan; caution about social media ads offering cash/gifts); HealthCare.gov immigrants page (citizens, nationals, lawfully present immigrants). healthcare.gov pages on short-term plans and scams at guessed URLs returned 404.",
+    "MONEY_TRANSFER: FinCEN MSB Registration page (register with Treasury, few exceptions; agent-only exemption; Form 107 within 180 days; renew every two years). FinCEN registrant search page opened but carries no disclaimer text; 'A listing shows it has registered, nothing more' is our wording, not FinCEN's. State money transmitter licensing is not mentioned because NMLS Consumer Access returned 403 (Cloudflare) and no other opened official page confirmed it.",
+    "MONEY_TRANSFER: CFPB Ask CFPB page (last reviewed Oct 3, 2024; modified Oct 10, 2024): disclosures of fees, exchange rate, amount delivered; 30-minute cancellation unless picked up/deposited; 180 days to report errors; providers with 500 or fewer transfers in prior and current year are not remittance transfer providers. 'A firm that won't show the delivered amount up front is a warning sign' is our inference from those disclosure duties.",
+    "IMMIGRATION_ADVICE: EOIR flyer 'Read This Before You Take Legal Advice' (undated PDF, URL contains 06222011; still linked from EOIR 'Find Legal Representation' page updated Oct 11, 2023) supports attorney/accredited representative rule, state bar good-standing check, discipline list. EOIR R&A program page (updated April 29, 2026) supports representation before DHS and EOIR, only through Recognized Organizations, non-profit, accreditation valid three years. Roster page updated April 28, 2025. uscis.gov (find legal services, avoid scams) returned 403, so USCIS's notario/scam guidance is not used. The flyer speaks about immigration court cases specifically; the body says so.",
+    "TAX_ADVICE: IRS 'Choosing a tax professional' (reviewed Aug 21, 2026), 'Understanding tax return preparer credentials' (reviewed Jan 29, 2026), and the Dirty Dozen ghost-preparer release (opened; its date was not visible in the extracted text). The directory itself (irs.treasury.gov/rpo/rpo.jsf) returned a 302 redirect to a session page, so we link the IRS page that hosts the link rather than the directory.",
+    "Not covered: RENTAL_AGENTS (real-estate licensing is state-level and we did not find a single official federal page to cite). census.gov, ssa.gov and travel.state.gov were not needed for this page.",
+    "Independent fact-check 2026-12-21: all 18 sources reopened (HTTP 200). Corrected: intro now uses FMCSA's own wording ('licensed and insured'; search checks registration); FMC low-quote warning attributed to 'unscrupulous movers' as on the page; HealthCare.gov payment warning reworded to match the page (Marketplace, assisters and state never ask for payment; don't pay anyone claiming you must); Marketplace eligibility now says 'if eligible'; CFPB 500-transfer threshold restated exactly (500 or fewer in prior AND current calendar year = not a provider); R&A roster sentence now says it lists accredited representatives and recognized organizations (not attorneys).",
+    "Dates seen 2026-12-21: IRS Dirty Dozen release is IR-2024-96, April 5, 2024 (check for a newer Dirty Dozen release each filing season); IRS credentials page reviewed 29-Jan-2026; IRS choosing page reviewed 21-Aug-2026; EOIR R&A page updated April 29, 2026 (new training-hour requirement for accreditation renewal from Dec 15, 2025); roster page updated April 28, 2025; CFPB page last reviewed Oct 3, 2024; HealthCare.gov fraud page shows 2027 open enrollment Nov 1 - Jan 31 (not used in text)."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-21",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

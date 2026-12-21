@@ -1,0 +1,146 @@
+{
+  "slug": "canada",
+  "country": "Canada",
+  "isoCode": "CA",
+  "metaTitle": "How to check a Canadian immigration consultant's license",
+  "metaDescription": "Verify an RCIC on the College register, a remittance firm with FINTRAC, an insurance agent with your province and an Ontario agent with RECO.",
+  "intro": "Charging a fee for Canadian immigration advice without a license from the College of Immigration and Citizenship Consultants, a Canadian law society or the Chambre des notaires du Québec is an offence. That one rule explains why we start every Canada listing with a register search.\n\nWe are building a list of relocation service providers for people moving to Canada: immigration consultants, health insurance agents, money transfer firms and real estate agents among them. Each one is added only after we have checked it against the official register for its field, and a listing is not an endorsement. Until a category has listings, use the checks below.\n\nThe rule of thumb for Canada: some registers are national (immigration consultants, money services businesses, payment service providers), while insurance and real estate are licensed province by province. Get the provider's full legal name and registration or license number, search it on the regulator's own site, and contact the provider through the details shown on that register rather than the ones in an email or ad. For the money side of the move, our [relocation budget planner](/tools/relocation-budget-planner/) is a good place to start.",
+  "checks": [
+    {
+      "category": "HEALTH_INSURANCE",
+      "heading": "Provincial license lookups for insurance agents and brokers",
+      "body": "Start with the public plan in the province you are moving to. Ontario, for example, [says](https://www.ontario.ca/page/apply-ohip-and-get-health-card) there is no longer a waiting period for OHIP once you are eligible (checked December 21, 2026).\n\nPrivate or top-up cover is sold by licensed people. The Canadian Insurance Services Regulatory Organizations (CISRO), a forum of provincial and territorial licensing regulators, [says](https://www.cisro-ocra.com/Documents/View/2736) salespersons, agents, brokers and adjusters must be licensed, and that you can check a name and license status on your local regulator's website. Its [member list](https://www.cisro-ocra.com/ListofCISROmembers) links to each regulator, and the [CIRDA database](https://www.cisro-ocra.com/CanadianInsuranceRegulatorsDisciplinaryActions%28CIRDA%29Database) holds disciplinary decisions. CISRO's March 2025 [fraud warning](https://www.cisro-ocra.com/Documents/View/2709) names the red flags: unsolicited offers by text, social media or non-business email, requests for e-transfer payment, refusal to provide formal documents, and an agent who can't answer questions in detail."
+    },
+    {
+      "category": "MONEY_TRANSFER",
+      "heading": "FINTRAC's MSB registry and the Bank of Canada payment provider registry",
+      "body": "Money services businesses, which include remittance firms and currency exchangers, must register with FINTRAC before operating in Canada, even if a province has already licensed them. Foreign firms serving clients in Canada must register too. Search the [Money Services Business Registry](https://fintrac-canafe.canada.ca/msb-esm/reg-eng) and check the name, registration number and status: only \"Registered\" is current, while \"Revoked\", \"Expired\" and \"Ceased\" mean the registration has ended. FINTRAC stresses that registration is not an endorsement or a license and that it issues no certificates, so the registry entry is the proof, not a document the firm sends you. FINTRAC also [says](https://fintrac-canafe.canada.ca/msb-esm/msb-eng) it has temporarily stopped adding new businesses to the registry.\n\nPayment service providers covered by the Retail Payment Activities Act register separately with the Bank of Canada, which publishes a [registry](https://www.bankofcanada.ca/core-functions/retail-payments-supervision/psp-registry/) and a list of refused or revoked registrations. The Bank, too, says it does not endorse or license them."
+    },
+    {
+      "category": "IMMIGRATION_ADVICE",
+      "heading": "The College register: Active status and Entitled to Practise",
+      "body": "Search the College of Immigration and Citizenship Consultants' [public register](https://college-ic.ca/protecting-the-public/find-an-immigration-consultant). A Regulated Canadian Immigration Consultant (RCIC) or Regulated International Student Immigration Advisor (RISIA) can advise you only if the register shows an Active status and \"Yes\" under Entitled to Practise. The license class matters as well: only some classes can represent clients before the Immigration and Refugee Board, and RISIAs advise only international students and their dependents.\n\nThe College's [guidance on unauthorized practitioners](https://college-ic.ca/protecting-the-public/unauthorized-practice) says not to pay until you have verified the license, contacted the consultant through the details on the register, and signed a service agreement. It also warns that travel agents, labor recruiters and student recruiters usually can't provide immigration services unless they are also a Canadian lawyer, a Québec notary or a College licensee. Impersonating a licensed consultant is a common fraud, according to the College's [fraud prevention page](https://college-ic.ca/protecting-the-public/fraud-prevention).\n\nThis is general information, not legal advice."
+    },
+    {
+      "category": "RENTAL_AGENTS",
+      "heading": "Ontario agents and brokerages on the RECO register",
+      "body": "To trade in real estate in Ontario, salespersons, brokers and brokerages must be registered with the Real Estate Council of Ontario (RECO), which says to confirm registration before you sign a contract with one. Its [public register](https://registrantsearch.reco.on.ca/) shows the registration number, status and expiry date, and RECO's [explainer](https://www.reco.on.ca/consumers/make-sure-your-real-estate-agent-is-registered/) adds that it lists enforcement activity from the past five years, including discipline decisions, charges and convictions.\n\nTick the \"Unregistered/Formerly Registered\" option to see individuals and brokerages whose registration lapsed, ended or was revoked within the past 10 years. Someone who appears only in that list is not currently registered to trade in Ontario. The register covers Ontario only; if you are renting elsewhere in Canada, ask the agent which provincial body registers them and check that body's own site."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Find an Immigration Consultant (Public Register)",
+      "publisher": "College of Immigration and Citizenship Consultants",
+      "url": "https://college-ic.ca/protecting-the-public/find-an-immigration-consultant",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Unauthorized Practitioners (UAPs)",
+      "publisher": "College of Immigration and Citizenship Consultants",
+      "url": "https://college-ic.ca/protecting-the-public/unauthorized-practice",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Fraud Prevention",
+      "publisher": "College of Immigration and Citizenship Consultants",
+      "url": "https://college-ic.ca/protecting-the-public/fraud-prevention",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Money Services Business Registry",
+      "publisher": "Financial Transactions and Reports Analysis Centre of Canada (FINTRAC)",
+      "url": "https://fintrac-canafe.canada.ca/msb-esm/reg-eng",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Money services businesses: FINTRAC's requirements",
+      "publisher": "Financial Transactions and Reports Analysis Centre of Canada (FINTRAC)",
+      "url": "https://fintrac-canafe.canada.ca/msb-esm/msb-eng",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Registry of payment service providers",
+      "publisher": "Bank of Canada",
+      "url": "https://www.bankofcanada.ca/core-functions/retail-payments-supervision/psp-registry/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Retail payments supervision",
+      "publisher": "Bank of Canada",
+      "url": "https://www.bankofcanada.ca/core-functions/retail-payments-supervision/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "News release: Canadians encouraged to check home insurance coverage on National Insurance Awareness Day (June 26, 2025)",
+      "publisher": "Canadian Insurance Services Regulatory Organizations (CISRO)",
+      "url": "https://www.cisro-ocra.com/Documents/View/2736",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "News release: CISRO Urges Consumers to Stay One Step Ahead of Insurance Fraud (March 3, 2025)",
+      "publisher": "Canadian Insurance Services Regulatory Organizations (CISRO)",
+      "url": "https://www.cisro-ocra.com/Documents/View/2709",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "List of CISRO members",
+      "publisher": "Canadian Insurance Services Regulatory Organizations (CISRO)",
+      "url": "https://www.cisro-ocra.com/ListofCISROmembers",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Canadian Insurance Regulators Disciplinary Actions (CIRDA) Database",
+      "publisher": "Canadian Insurance Services Regulatory Organizations (CISRO)",
+      "url": "https://www.cisro-ocra.com/CanadianInsuranceRegulatorsDisciplinaryActions%28CIRDA%29Database",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Apply for OHIP and get a health card",
+      "publisher": "Government of Ontario",
+      "url": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Search a salesperson, broker or brokerage",
+      "publisher": "Real Estate Council of Ontario (RECO)",
+      "url": "https://registrantsearch.reco.on.ca/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Make sure your real estate agent is registered",
+      "publisher": "Real Estate Council of Ontario (RECO)",
+      "url": "https://www.reco.on.ca/consumers/make-sure-your-real-estate-agent-is-registered/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "factCheckNotes": [
+    "Intro offence rule: College 'Find an Immigration Consultant' page ('It is an offence punishable by law for someone to provide Canadian immigration advice for a fee or other consideration without being licensed by the College, a Canadian law society, or the Chambre des notaires du Québec').",
+    "cicc-ccic.ca returned HTTP 525; the College's current site college-ic.ca opened and is used throughout. canada.ca (IRCC representative pages, CRA, FCAC) did not respond (curl status 000) on 2026-12-21, so no IRCC or CRA pages are cited.",
+    "HEALTH_INSURANCE: Ontario OHIP page ('There is no longer a waiting period for OHIP coverage'); other provinces' rules were not checked. CISRO June 26, 2025 release: sale of insurance regulated; salespersons, agents, brokers, adjusters must be licensed; check name and licence status on provincial/territorial regulator's website. CISRO March 3, 2025 release: red flags quoted. CISRO home page: forum of Canadian regulatory authorities for insurance intermediaries. CIRDA page: public access to regulatory decisions by CISRO and CCIR member regulators. FSRA (Ontario) pages returned 403, so no provincial lookup is linked directly.",
+    "MONEY_TRANSFER: FINTRAC registry page (must register before operating; registration not endorsement or licence; no licences or certificates issued; statuses Registered/Revoked/Ceased/Expired; registry updated monthly). FINTRAC MSB requirements page: must register even if provincially licensed; FMSBs directing services to Canada; 'FINTRAC has temporarily ceased adding new money services businesses to the money services business registry' (existing registrants may renew). 'Registry entry is the proof, not a document the firm sends you' is our inference from 'does not issue licenses or certificates'. Bank of Canada registry page: RPAA PSPs must register; Bank does not endorse or license; retail payments supervision page: publishes registry and list of refused or revoked registrations.",
+    "IMMIGRATION_ADVICE: College register page (Active + Entitled to Practise 'Yes'; classes L1–L5; L2 cannot practise before IRB unless also an LSO paralegal; L3 can; RISIAs). Unauthorized practice page (don't pay until verified, contacted via register details, signed service agreement; travel agents/labor recruiters/student recruiters usually not authorized unless Canadian lawyer, notaire du Québec or College licensee). Fraud prevention page ('Impersonating an immigration consultant is a common form of fraud').",
+    "RENTAL_AGENTS: RECO registrant search page (registration required to trade in Ontario; confirm before entering a contract; unregistered/formerly registered search covers past 10 years; lapsed/voluntarily terminated/revoked). RECO explainer page (register contents, enforcement activity within past 5 years; Trust in Real Estate Services Act, 2002 requires the register). RECO's pages do not mention leasing or rentals specifically; the heading and final sentence frame this as an Ontario real estate agent check. Other provinces' regulators (e.g. BCFSA, which returned 403) were not confirmed and are not named.",
+    "Not covered: MOVERS (no official Canadian page on mover licensing could be confirmed; ISED Office of Consumer Affairs moving pages returned 404) and TAX_ADVICE (CRA on canada.ca unreachable; CPA Ontario returned 403).",
+    "Independent fact-check 2026-12-21: all 14 sources reopened (HTTP 200) and every claim matched. Only change: dropped the unsourced 'because rules differ' about provincial health plans (only Ontario's OHIP page was checked). Intro's 'real estate licensed province by province' is also supported by FINTRAC's MSB requirements glossary (real estate broker or sales representative = 'authorized under provincial legislation').",
+    "Dates seen 2026-12-21: FINTRAC registry page modified 2026-12-16 (registry updated monthly); FINTRAC pause on adding new MSBs still in force (recheck at next update); Bank of Canada retail payments page lists Dec 16-17, 2026 news; CISRO releases dated June 26, 2025 and March 3, 2025 (look for newer CISRO consumer releases); RECO disclaimer shows charges and discipline for last 60 months, unregistered search covers past 10 years."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-21",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

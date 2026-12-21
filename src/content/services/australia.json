@@ -1,0 +1,116 @@
+{
+  "slug": "australia",
+  "country": "Australia",
+  "isoCode": "AU",
+  "metaTitle": "Checking a MARN, health insurer or tax agent in Australia",
+  "metaDescription": "How to check a migration agent's MARN, an Overseas Visitors Health Cover insurer, a bank, a remitter and a tax agent in Australia before you pay.",
+  "intro": "Every registered migration agent in Australia has a Migration Agents Registration Number (MARN), and the government's Register of Migration Agents lets you search by it, by name or by location, including agents based overseas. If someone offers paid visa help and can't give you a MARN, the next question is whether they are an Australian lawyer.\n\nThis page will list relocation service providers for people moving to Australia, and we add each one only after checking it against the official register for its field. A listing is not an endorsement. Until a category has listings, the checks below show you how to verify a provider yourself.\n\nThe rule of thumb for Australia: most of the registers below are national, so one search covers the whole country (lawyers are the exception and are checked with a state or territory body). Ask for the provider's registration number, search it on the regulator's own site and compare the name and details before you sign or pay. If you're still working out what the move will cost, our [salary and living expense calculator](/tools/salary-living-expense-calculator/) is a sensible next stop.",
+  "checks": [
+    {
+      "category": "HEALTH_INSURANCE",
+      "heading": "Overseas Visitors Health Cover and the list of registered insurers",
+      "body": "On a temporary visa, a doctor's visit or hospital stay can leave you responsible for the full cost of treatment, and some visas make cover a condition. Student visa holders need Overseas Student Health Cover, and applicants for working visas such as subclasses 482 and 485 need Overseas Visitors Health Cover (OVHC) that meets their visa requirements, according to the Commonwealth Ombudsman's [PrivateHealth.gov.au](https://www.privatehealth.gov.au/health_insurance/overseas/).\n\nThe same site publishes a [list of registered health insurers](https://www.privatehealth.gov.au/dynamic/insurer) and notes that policies are sometimes sold under secondary brand names or by another company, so find the registered insurer behind any brand you are quoted. For some visas, OVHC can also come from an international insurer, so confirm the policy meets your visa requirements. Its tips double as red flags: most insurers impose a 12-month waiting period on pre-existing conditions, some exclude them permanently, and illnesses that develop while you travel to Australia are usually treated as pre-existing. Check the exclusions before you buy."
+    },
+    {
+      "category": "MONEY_TRANSFER",
+      "heading": "AUSTRAC registration for remitters, APRA's list for banks",
+      "body": "Part 6 of the [Anti-Money Laundering and Counter-Terrorism Financing Act 2006](https://www.legislation.gov.au/C2006A00169/latest/text) says unregistered persons must not provide certain remittance services, and sets up the Remittance Sector Register kept by the AUSTRAC CEO. Ask a money transfer service for its registration details and check them with [AUSTRAC](https://www.austrac.gov.au/).\n\nFor a bank or credit union, look the name up on APRA's [list of authorised deposit-taking institutions](https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions), the institutions it licenses under the Banking Act 1959. ASIC's [registers page](https://www.asic.gov.au/online-services/search-asic-s-registers/) links to its banned and disqualified registers for organizations and people in financial services and credit, and to public warning notices about the conduct of a person or entity. A provider that turns up there, or whose name doesn't match the entity you are paying, is a reason to stop."
+    },
+    {
+      "category": "IMMIGRATION_ADVICE",
+      "heading": "OMARA's register, the MARN and Australian lawyers",
+      "body": "The Department of Home Affairs [says](https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent) only registered migration agents (RMAs) and legal practitioners can lawfully charge you for immigration assistance. Exempt persons, such as close family members and sponsors, may help but cannot charge a fee. Search the [Register of Migration Agents](https://portal.mara.gov.au/search-the-register-of-migration-agents/) run by the Office of the Migration Agents Registration Authority (OMARA). Lawyers do not appear on it, so check them with the relevant state or territory legal professional body, as OMARA's [user guide](https://www.mara.gov.au/get-help-visa-subsite/FIles/find-registered-migration-agent.pdf) explains.\n\nUnder the Code of Conduct summarized in OMARA's [consumer guide](https://www.mara.gov.au/get-help-visa-subsite/FIles/consumer_guide_english.pdf), an agent must give you a written statement of services and estimated fees before starting work, and keep money paid in advance in a separate account. The guide also says nobody can guarantee you a visa, and Home Affairs warns that anyone claiming they can guarantee or fast-track one is lying. OMARA cannot order an agent to refund fees.\n\nThis is general information, not legal advice."
+    },
+    {
+      "category": "TAX_ADVICE",
+      "heading": "Tax Practitioners Board registration for tax agents",
+      "body": "The [Tax Agent Services Act 2009](https://www.legislation.gov.au/C2009A00013/latest/text) prohibits providing or advertising tax agent services while unregistered, and claiming to be a registered tax agent or BAS agent when you are not; these provisions sit in the Act's civil penalties division. The same Act sets up the [Tax Practitioners Board](https://www.tpb.gov.au/) and requires it to keep a register.\n\nSo before you hand over documents for your first Australian return, ask the preparer whether they are a registered tax agent and under which name, then check that name with the TPB. The Act also carries penalties for false or misleading statements to the Commissioner or the Board, and for using the services of deregistered entities. A preparer who won't tell you whether they are registered has answered the question for you."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Using a migration agent",
+      "publisher": "Department of Home Affairs",
+      "url": "https://immi.homeaffairs.gov.au/help-support/who-can-help-with-your-application/using-a-migration-agent",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Search for registered migration agents",
+      "publisher": "Office of the Migration Agents Registration Authority",
+      "url": "https://portal.mara.gov.au/search-the-register-of-migration-agents/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "OMARA website user guide: Find a registered migration agent",
+      "publisher": "Office of the Migration Agents Registration Authority",
+      "url": "https://www.mara.gov.au/get-help-visa-subsite/FIles/find-registered-migration-agent.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Consumer guide – registered migration agents",
+      "publisher": "Office of the Migration Agents Registration Authority",
+      "url": "https://www.mara.gov.au/get-help-visa-subsite/FIles/consumer_guide_english.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Overseas Visitors & Overseas Students",
+      "publisher": "PrivateHealth.gov.au (Commonwealth Ombudsman)",
+      "url": "https://www.privatehealth.gov.au/health_insurance/overseas/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Health Insurers",
+      "publisher": "PrivateHealth.gov.au (Commonwealth Ombudsman)",
+      "url": "https://www.privatehealth.gov.au/dynamic/insurer",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (compilation C64, 27 November 2026)",
+      "publisher": "Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2006A00169/latest/text",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "List of registered authorised deposit-taking institutions",
+      "publisher": "Australian Prudential Regulation Authority",
+      "url": "https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Search ASIC registers",
+      "publisher": "Australian Securities and Investments Commission",
+      "url": "https://www.asic.gov.au/online-services/search-asic-s-registers/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Tax Agent Services Act 2009 (compilation C27, 1 October 2026)",
+      "publisher": "Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2009A00013/latest/text",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "factCheckNotes": [
+    "Intro and IMMIGRATION_ADVICE: Home Affairs 'Using a migration agent' (last updated 5/11/2026; content is embedded as JSON in the page HTML and was read from there): only RMAs and legal practitioners can lawfully charge; exempt persons; Register searchable by location, name, MARN; includes RMAs outside Australia. OMARA user guide (PDF, version 6 August 2021): lawyers since 22 March 2021 may give immigration assistance and are not on the Register; check with state/territory legal professional body. OMARA consumer guide (PDF, July 2021): Code of Conduct duties (written statement of services and estimated fees, separate account for advance payments), 'cannot guarantee you a visa', exempt persons cannot charge a fee, OMARA cannot order refunds. Both PDFs are older but still linked from the live Home Affairs page. The register portal opened but returns results only via script; we did not run a search. 'If someone... can't give you a MARN, the next question is whether they are an Australian lawyer' is our framing of the RMA/lawyer rule.",
+    "HEALTH_INSURANCE: PrivateHealth.gov.au OVHC page (OSHC required for student visas; OVHC meeting requirements for 482/485 applicants; full cost of treatment risk; 12-month pre-existing waiting period at most insurers, some permanent exclusions; illnesses developing while travelling usually pre-existing). Insurers page (list of registered insurers; secondary brand names). The site's metadata identifies it as information from the Commonwealth Ombudsman. health.gov.au did not respond and ombudsman.gov.au returned 403.",
+    "MONEY_TRANSFER: austrac.gov.au (remittance sector register page and home page) failed with an HTTP/2 stream error through the proxy on 2026-12-21, so we name AUSTRAC and link only its home page, relying on the AML/CTF Act table of contents on legislation.gov.au (Part 6 'The Remittance Sector Register'; s 74 'Unregistered persons must not provide certain remittance services'; s 75 'Remittance Sector Register'; s 75C 'Registration by AUSTRAC CEO'). We did not confirm whether AUSTRAC's register is publicly searchable, so the body tells readers to ask for details and check with AUSTRAC rather than describing a search tool. moneysmart.gov.au and scamwatch.gov.au returned 403. APRA ADI list (updated 21 December 2026; regulated under the Banking Act 1959). ASIC registers page (banned and disqualified registers for organisations and people; public warning notices register). 'A provider that turns up there, or whose name doesn't match... is a reason to stop' is our advice.",
+    "TAX_ADVICE: tpb.gov.au and ato.gov.au could not be opened on 2026-12-21 (TPB: HTTP/2 stream error through the proxy; ATO: 403). We name the TPB and link its home page only because the Tax Agent Services Act 2009 (compilation C27, 1 October 2026) table of contents on legislation.gov.au confirms its role: Division 50 'Civil penalties', s 50-5 'Providing tax agent services if unregistered', s 50-10 'Advertising tax agent services if unregistered', s 50-15 'Representing that you are a registered tax agent or BAS agent if unregistered', s 50-20/50-21 false or misleading statements (incl. to Commissioner or Board), s 50-25 'Employing or using the services of deregistered entities', Part 6 'The Tax Practitioners Board', s 60-135 'Register'. Only section headings were read, not section text. We did not describe how the TPB register search works or whether it is online. The final sentence of the body is our advice.",
+    "Not covered: MOVERS (no official Australian licensing page for removalists found) and RENTAL_AGENTS (licensing is state-based; NSW Verify licence and Consumer Affairs Victoria pages opened but gave too little text to support a check).",
+    "Verification pass 2026-12-21: all 10 sources re-opened (HTTP 200; Home Affairs content read from JSON embedded in the page HTML). austrac.gov.au and tpb.gov.au (home, public-register and remittance-register pages) still fail with an HTTP/2 stream error, so they stay as unsourced home-page links with no claim resting on them beyond what the Acts' headings show. Corrected: APRA list contains banks and credit unions but no building society, so 'building society' removed; HEALTH first sentence reworded to match PrivateHealth.gov.au ('could find yourself responsible for the full cost of treatment'), and added the page's note that for some visas OVHC can come from an Australian or international insurer, so not every OVHC seller is on the registered-insurer list; intro 'national registers' qualified for lawyers (state/territory bodies per OMARA user guide); added Home Affairs red flag (anyone saying they can fast track or guarantee a visa 'is lying').",
+    "PrivateHealth.gov.au still labels subclass 482 as 'Temporary Skill Shortage'; the body cites only the subclass numbers. Next update: re-try AUSTRAC and TPB to describe their public register searches; re-check legislation compilations (AML/CTF Act C64 of 27 Nov 2026; TASA C27 of 1 Oct 2026). TASA claims rest on section headings only (Division 50 civil penalties; Division 51 criminal offences also exists)."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-21",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

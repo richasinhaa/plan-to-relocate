@@ -1,0 +1,192 @@
+{
+  "slug": "united-kingdom",
+  "country": "United Kingdom",
+  "isoCode": "GB",
+  "metaTitle": "Is my UK immigration adviser or letting agent registered?",
+  "metaDescription": "Check UK immigration advisers, letting agents, removal firms, money transfer firms and tax agents against official registers, with red flags to spot.",
+  "intro": "Almost all financial firms in the UK must be authorized or registered by the Financial Conduct Authority (FCA), and its Firm Checker shows whether a firm has permission for the exact product it is selling you. Immigration advisers, letting agents and removal firms have their own official checks, and this page collects them.\n\nWe list relocation service providers for people moving to the UK only after checking each one against the register for its field. A listing is not a recommendation, and until a category has listings the guidance below lets you do the same checks yourself.\n\nThe rule of thumb for the UK: trust the contact details on the register, not the ones the firm gives you. The FCA warns that clone firms use a genuine firm's name, address or reference number, then give you a different phone number or email address. Search the register yourself, then call or write using what it shows. Which rules apply can also depend on where you live, since some cover only England, or England and Wales. When you're ready to compare costs, our [city comparison tool](/tools/city-comparison/) can help.",
+  "checks": [
+    {
+      "category": "MOVERS",
+      "heading": "Operator licenses behind a removal firm's lorries",
+      "body": "In Great Britain, a business needs a goods vehicle operator's licence to carry goods in vehicles over 3,500 kg gross plated weight, and a standard international licence to carry other people's goods for hire or reward in Europe, including in vans over 2,500 kg ([GOV.UK](https://www.gov.uk/being-a-goods-vehicle-operator)). Northern Ireland has separate rules. DVSA issues [international removal permits](https://www.gov.uk/guidance/international-road-haulage-removal-permits) for certain ECMT countries only to specialist removal firms holding a standard international operator licence.\n\nSearch the company by name, address or license number on [Find lorry or bus operators](https://www.gov.uk/find-vehicle-operators) and check that the name and address match the quote. Know what the result does not tell you: a firm that only uses vans under these weight limits within Great Britain may lawfully have no license, and a license says nothing about price, insurance cover or how your belongings will be handled. Get those terms in writing."
+    },
+    {
+      "category": "HEALTH_INSURANCE",
+      "heading": "The immigration health surcharge, then FCA permissions for private cover",
+      "body": "Most visa applicants pay the [immigration health surcharge](https://www.gov.uk/healthcare-immigration-application) as part of their application and can use the NHS free of charge from the date their visa starts, though prescriptions, dental treatment and eye tests can still cost money.\n\nArranging and providing insurance is a regulated activity, the FCA says in its [insurance scams guidance](https://www.fca.org.uk/consumers/insurance-warranty-scams), so if you add private medical insurance, look the insurer or broker up on the FCA [Firm Checker](https://www.fca.org.uk/consumers/fca-firm-checker) and confirm it has permission for that product. Watch for appointed representatives: these firms sell on behalf of a principal firm. The FCA's [Financial Services Register page](https://www.fca.org.uk/firms/financial-services-register) warns that if an appointed representative goes beyond what its principal allows, you may not be protected by the Financial Ombudsman Service or the Financial Services Compensation Scheme. Ask the principal to confirm what the representative may sell and how you would be protected."
+    },
+    {
+      "category": "MONEY_TRANSFER",
+      "heading": "Firm reference numbers and the clone firm trap",
+      "body": "Firms that provide payment services or issue e-money must be [authorized or registered by the FCA](https://www.fca.org.uk/firms/electronic-money-payment-institutions). Before sending money through one, search it on the FCA [Firm Checker](https://www.fca.org.uk/consumers/fca-firm-checker) and confirm it is authorized or registered and has permission for the service you want. Then compare its firm reference number (FRN), phone number, email and website with what the Firm Checker shows.\n\nThe FCA's guidance on [clone firms](https://www.fca.org.uk/consumers/clone-firms-individuals) explains why that second step matters. Scammers use a genuine firm's name, address or FRN, copy its website with a changed phone number, or write from Gmail or Outlook addresses. If a firm claims its register details are out of date, the FCA says that is unlikely because it updates them every 24 hours on average; call the FCA on 0800 111 6768 instead. Its [scam guidance](https://www.fca.org.uk/consumers/avoid-scams-unauthorised-firms) adds two classic warning signs: contact out of the blue and pressure to act quickly."
+    },
+    {
+      "category": "IMMIGRATION_ADVICE",
+      "heading": "Immigration Advice Authority registration and adviser levels",
+      "body": "GOV.UK says all immigration advisers must be registered with the Immigration Advice Authority (IAA) or be a member of an approved professional body, and that you should check registration and fees before using one. Use the IAA Adviser Finder linked from [Find an immigration adviser](https://www.gov.uk/find-an-immigration-adviser), and check the adviser's [level](https://www.gov.uk/find-an-immigration-adviser/what-advisers-can-do): Level 1 covers simple applications, Level 2 adds casework such as asylum claims and administrative reviews, and only Level 3 advisers can appear for you at a tribunal. For a solicitor, use the SRA's [Solicitors Register](https://www.sra.org.uk/consumers/register/), which lists the solicitors and law firms the SRA regulates.\n\nWhen you hire an adviser, they must give you a letter straight away setting out the work, the charge and how you'll pay, and you should get a signed, dated receipt for any payment ([GOV.UK](https://www.gov.uk/find-an-immigration-adviser/hiring-an-adviser)). GOV.UK warns you cannot get your money back if an adviser is not regulated, and it links to a list of people banned from acting as immigration advisers.\n\nThis is general information, not legal advice."
+    },
+    {
+      "category": "TAX_ADVICE",
+      "heading": "HMRC doesn't regulate tax agents, so check the professional body",
+      "body": "Anyone in the UK can call themselves a tax agent. HMRC says agents need no qualifications or training and that it does not regulate them, so the useful check is whether your adviser holds a relevant qualification or belongs to an accountancy or tax professional body. Those bodies review members' conduct, and their members are more likely to hold professional indemnity insurance.\n\nHMRC's guide on [how to choose a tax agent](https://www.gov.uk/guidance/how-to-choose-a-tax-agent) also suggests confirming that the agent knows and meets HMRC's agent standards, reading the terms and fees before you sign, and meeting the person who will deal with HMRC for you. Even with an agent, the figures on your return remain your responsibility. Two red flags from that guide: an agent who asks you to sign a blank return, and one who asks for your HMRC online sign-in details. HMRC says you should never do either."
+    },
+    {
+      "category": "RENTAL_AGENTS",
+      "heading": "Redress schemes, client money protection and the Tenant Fees Act",
+      "body": "Letting agents and property managers in England and Wales must belong to a government-approved [redress scheme](https://www.gov.uk/redress-scheme-estate-agencies), either The Property Ombudsman or the Property Redress Scheme, so you can complain if a dispute isn't resolved. In England, an agent holding clients' money must also join a [client money protection scheme](https://www.gov.uk/client-money-protection-scheme-property-agents) and display its membership certificate in its office and on its website, and give a copy free to anyone who asks.\n\nUnder the [Tenant Fees Act 2019](https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants), which applies in England and covers letting agents as well as landlords, the payments you can be asked for are limited. A holding deposit is capped at one week's rent and a tenancy deposit at five weeks' rent where annual rent is below GBP 50,000. You should not pay any rent before signing the tenancy agreement. A request for any fee not on GOV.UK's list is a red flag."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Financial Services Register",
+      "publisher": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/firms/financial-services-register",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "FCA Firm Checker",
+      "publisher": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/consumers/fca-firm-checker",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Clone firms and individuals",
+      "publisher": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/consumers/clone-firms-individuals",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Protect yourself from scams",
+      "publisher": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/consumers/avoid-scams-unauthorised-firms",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Insurance and warranty scams",
+      "publisher": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/consumers/insurance-warranty-scams",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Electronic money and payment institutions",
+      "publisher": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/firms/electronic-money-payment-institutions",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Being a goods vehicle operator",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/being-a-goods-vehicle-operator",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Find lorry or bus operators",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/find-vehicle-operators",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "International road haulage removal permits for specialist removal companies",
+      "publisher": "Driver and Vehicle Standards Agency",
+      "url": "https://www.gov.uk/guidance/international-road-haulage-removal-permits",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Pay for UK healthcare as part of your immigration application",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/healthcare-immigration-application",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Find an immigration adviser",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/find-an-immigration-adviser",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Find an immigration adviser: What advisers can do",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/find-an-immigration-adviser/what-advisers-can-do",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Find an immigration adviser: Hiring an adviser",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/find-an-immigration-adviser/hiring-an-adviser",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Immigration Advice Authority",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/government/organisations/immigration-advice-authority",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Solicitors Register",
+      "publisher": "Solicitors Regulation Authority",
+      "url": "https://www.sra.org.uk/consumers/register/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "How to choose a tax agent",
+      "publisher": "HM Revenue & Customs",
+      "url": "https://www.gov.uk/guidance/how-to-choose-a-tax-agent",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Registering with a redress scheme as a property agent",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/redress-scheme-estate-agencies",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Protecting clients' money if you're a property agent",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/client-money-protection-scheme-property-agents",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Tenant Fees Act 2019: guidance for tenants",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "url": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "factCheckNotes": [
+    "Intro: FCA Firm Checker page ('almost all financial firms must be authorised or registered by us'; checks permission for the service). Clone-firm description from FCA clone firms page (last updated 11/12/2026).",
+    "MOVERS: GOV.UK 'Being a goods vehicle operator' (3,500 kg gross plated weight / 1,525 kg unladen; standard international licence for hire or reward in Europe incl. vans over 2,500 kg MAM; NI rules differ). DVSA removal permits page (last updated 9 Dec 2025; standard international operator licence required; ECMT countries). 'Find lorry or bus operators' (search by name, address, licence number). No official page offering consumer red flags for removal firms was found; 'a firm using only small vans may lawfully have no licence' follows from the weight thresholds; 'a licence says nothing about price, insurance cover or handling' and 'get terms in writing' are our own advice. Note: we did not confirm whether the 3,500 kg threshold has exemptions relevant to removals beyond what the page says ('Some goods vehicles do not need an operator's licence').",
+    "HEALTH_INSURANCE: GOV.UK IHS page (most people pay IHS; NHS free from visa start date; still pay for prescriptions, dental, eye tests, assisted conception). FCA Register page (appointed representatives; FOS/FSCS protection may not apply if AR exceeds principal's permissions). FCA 'Insurance and warranty scams' (last updated 19/05/2026): 'arranging and providing insurance is a regulated activity'; a firm or broker must be authorised and have permission for the right activities, otherwise no FSCS/FOS access.",
+    "MONEY_TRANSFER: FCA Firm Checker and clone-firm pages (FRN checks; Gmail/Outlook; register updated every 24 hours on average; 0800 111 6768). FCA scams page (unexpected contact; pressure to act quickly). FCA 'Electronic money and payment institutions' (firms page): firms must be authorised or registered with the FCA to provide payment services or issue e-money.",
+    "IMMIGRATION_ADVICE: GOV.UK 'Find an immigration adviser' (all advisers must be IAA-registered or members of an approved professional body; cannot get money back if not regulated; list of banned/suspended advisers). The IAA Adviser Finder (portal.immigrationadviceauthority.gov.uk) did not respond (status 000), so we link the GOV.UK page that hosts it. The IAA's former name (OISC) is not mentioned because no opened page stated it explicitly. Levels from 'What advisers can do'; letter and receipt from 'Hiring an adviser'. SRA register page ('definitive impartial source' on law firms and people the SRA regulates); it does not state geography, so the body no longer says 'England and Wales'. GOV.UK page points to the Law Society (England/Wales), Law Society of Scotland and Law Society of Northern Ireland. Banned-adviser list wording now follows GOV.UK ('list of people who are banned from acting as immigration advisers').",
+    "TAX_ADVICE: HMRC 'How to choose a tax agent' (published 22 Sep 2022, last updated 23 Jul 2024): anyone can call themselves a tax agent; no qualifications needed; HMRC does not regulate agents; professional bodies; PI insurance; never sign a blank return; never share HMRC sign-in details. No official register of tax agents exists to cite.",
+    "RENTAL_AGENTS: GOV.UK redress page (estate agents UK-wide; letting agents/property managers England and Wales; two approved schemes). GOV.UK CMP page (England; display certificate; up to GBP 30,000 fine for not joining — not used in body). Tenant Fees Act guidance (published 7 Apr 2026, updated 12 Nov 2026, applies to England; 'landlord' includes letting agent; holding deposit max 1 week; tenancy deposit max 5 weeks if annual rent under GBP 50,000, 6 weeks if GBP 50,000–100,000; no rent before signing). Scotland and Northern Ireland letting rules were not researched.",
+    "All six brief categories are covered; MOVERS has no official consumer red-flag source (see above).",
+    "Verification pass 2026-12-21: all 17 original sources re-opened (HTTP 200) plus two FCA pages added. Corrected: intro clone-firm wording (FCA says name, address OR FRN, with different contact details, not 'only the phone number'); MOVERS 'small vans' qualified (international hire-or-reward work in vans over 2,500 kg MAM needs a standard international licence); SRA register no longer described as England and Wales only. IHS page, Tenant Fees Act figures (1 week holding deposit; 5 weeks under GBP 50,000), redress/CMP rules, HMRC tax agent guidance, IAA levels, FCA 24-hour/0800 111 6768 details all re-confirmed.",
+    "Next update: re-check Tenant Fees Act guidance (Renters' Rights Act changes from 1 May 2026 are referenced on the page) and the DVSA removal permits page."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-21",
+    "result": "PASS",
+    "unresolved": []
+  }
+}
