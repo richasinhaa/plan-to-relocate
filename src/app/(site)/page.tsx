@@ -4,7 +4,13 @@ import {
   ArrowRight,
   ArrowRightLeft,
   BadgeCheck,
+  Briefcase,
   CalendarClock,
+  GraduationCap,
+  Home as HomeIcon,
+  MapPin,
+  Plane,
+  Sun,
   Calculator,
   FileSearch,
   Globe2,
@@ -13,11 +19,12 @@ import {
   Wallet,
   type LucideIcon,
 } from "lucide-react";
-import { Container, Eyebrow, LinkCard, PrimaryButton, SecondaryButton, SectionHeading } from "@/components/ui";
+import { ArticleCard, Container, Eyebrow, LinkCard, PrimaryButton, SecondaryButton, SectionHeading } from "@/components/ui";
 import { JsonLd } from "@/components/json-ld";
-import { latestArticles, publishedCities, publishedComparisons } from "@/lib/data";
+import { latestArticles, liveSections, publishedCities, publishedComparisons } from "@/lib/data";
 import { pageMetadata } from "@/lib/seo";
-import { REGION_LABELS, SITE_DESCRIPTION, SITE_NAME, absoluteUrl, pillarInfo } from "@/lib/site";
+import { PILLARS, REGION_LABELS, SITE_DESCRIPTION, SITE_NAME, absoluteUrl, pillarInfo } from "@/lib/site";
+import type { Pillar } from "@prisma/client";
 import { TOOLS } from "@/lib/tools/registry";
 
 export const metadata = pageMetadata({
@@ -44,8 +51,20 @@ const STEPS = [
   { n: "03", title: "Run your numbers", text: "Put your own salary and budget through our calculators to see whether the move works." },
 ];
 
+const SECTION_ICONS: Record<Pillar, LucideIcon> = {
+  WHERE_TO_LIVE: MapPin,
+  COST_OF_LIVING: Wallet,
+  RELOCATION: Plane,
+  HOUSING: HomeIcon,
+  CAREER: Briefcase,
+  MONEY: PiggyBank,
+  EDUCATION: GraduationCap,
+  LIFESTYLE: Sun,
+};
+
 export default async function HomePage() {
-  const [cities, articles, comparisons] = await Promise.all([publishedCities(), latestArticles(6), publishedComparisons(4)]);
+  const [cities, articles, comparisons, sections] = await Promise.all([publishedCities(), latestArticles(9), publishedComparisons(4), liveSections()]);
+  const topics = PILLARS.filter((p) => sections.count(p.pillar) > 0);
   const [featuredTool, ...otherTools] = TOOLS;
   return (
     <>
@@ -104,6 +123,36 @@ export default async function HomePage() {
           </div>
         </Container>
       </section>
+
+      {/* TOPICS — every live section */}
+      {topics.length > 0 && (
+        <Container className="pt-20 sm:pt-28">
+          <SectionHeading eyebrow="Topics" title="Browse guides by topic" />
+          <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+            {topics.map((t) => {
+              const Icon = SECTION_ICONS[t.pillar];
+              const n = sections.count(t.pillar);
+              return (
+                <Link
+                  key={t.pillar}
+                  href={`/${t.slug}/`}
+                  className="group flex flex-col rounded-3xl border border-slate-200 bg-white p-4 transition sm:p-6 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-[0_18px_40px_-20px_rgb(2_30_57/0.35)]"
+                >
+                  <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-navy-900 text-white">
+                    <Icon className="h-5 w-5" aria-hidden />
+                  </div>
+                  <div className="font-display mt-4 text-base font-semibold text-navy-900 sm:mt-5 sm:text-lg">{t.title}</div>
+                  <p className="mt-1.5 hidden flex-1 text-sm leading-relaxed text-slate-600 sm:block">{t.description}</p>
+                  <div className="mt-3 flex flex-1 items-end justify-between text-sm font-semibold text-orange-700 sm:mt-4 sm:flex-none">
+                    <span>{n} guide{n === 1 ? "" : "s"}</span>
+                    <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" aria-hidden />
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </Container>
+      )}
 
       {/* TOOLS — bento grid */}
       <Container className="py-20 sm:py-28">
@@ -184,9 +233,9 @@ export default async function HomePage() {
             {articles.map((a) => {
               const p = pillarInfo(a.pillar);
               return (
-                <LinkCard key={a.id} href={`/${p.slug}/${a.slug}/`} title={a.title} eyebrow={p.short}>
+                <ArticleCard key={a.id} href={`/${p.slug}/${a.slug}/`} title={a.title} eyebrow={p.short} image={a.featuredImage}>
                   {a.metaDescription}
-                </LinkCard>
+                </ArticleCard>
               );
             })}
           </div>

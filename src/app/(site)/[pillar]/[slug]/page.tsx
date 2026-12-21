@@ -1,7 +1,7 @@
 import Image from "next/image";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
-import { Container, Disclaimer, LinkCard } from "@/components/ui";
+import { ArticleCard, Container, Disclaimer, LinkCard } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { JsonLd } from "@/components/json-ld";
 import { AdSlot } from "@/components/ads";
@@ -75,7 +75,7 @@ export default async function ArticlePage({ params }: Props) {
     },
     take: 3,
     orderBy: { publishedAt: "desc" },
-    select: { id: true, slug: true, pillar: true, title: true, metaDescription: true },
+    select: { id: true, slug: true, pillar: true, title: true, metaDescription: true, featuredImage: { select: { url: true, alt: true, width: true, height: true } } },
   });
 
   return (
@@ -153,9 +153,9 @@ export default async function ArticlePage({ params }: Props) {
           <h2 className="mb-4 text-2xl font-bold">Keep planning</h2>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
             {related.map((r) => (
-              <LinkCard key={r.id} href={`/${pillarInfo(r.pillar).slug}/${r.slug}/`} title={r.title} eyebrow={pillarInfo(r.pillar).short}>
+              <ArticleCard key={r.id} href={`/${pillarInfo(r.pillar).slug}/${r.slug}/`} title={r.title} eyebrow={pillarInfo(r.pillar).short} image={r.featuredImage}>
                 {r.metaDescription}
-              </LinkCard>
+              </ArticleCard>
             ))}
           </div>
         </section>

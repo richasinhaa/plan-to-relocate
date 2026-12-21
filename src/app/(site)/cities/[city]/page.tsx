@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
-import { Badge, Card, Container, LinkCard, Notice, PageHeader, PrimaryButton } from "@/components/ui";
+import { ArticleCard, Badge, Card, Container, Notice, PageHeader, PrimaryButton } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { JsonLd } from "@/components/json-ld";
 import { AdSlot } from "@/components/ads";
@@ -115,9 +115,9 @@ export default async function CityPage({ params }: Props) {
               <h2 className="mb-4 text-2xl font-bold">Guides about {c.name}</h2>
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {articles.map((a) => (
-                  <LinkCard key={a.id} href={`/${pillarInfo(a.pillar).slug}/${a.slug}/`} title={a.title} eyebrow={pillarInfo(a.pillar).short}>
+                  <ArticleCard key={a.id} href={`/${pillarInfo(a.pillar).slug}/${a.slug}/`} title={a.title} eyebrow={pillarInfo(a.pillar).short} image={a.featuredImage}>
                     {a.metaDescription}
-                  </LinkCard>
+                  </ArticleCard>
                 ))}
               </div>
             </section>

@@ -60,16 +60,22 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
                   aria-expanded={open === m.label}
                   onClick={() => setOpen(open === m.label ? null : m.label)}
                   className={clsx(
-                    "flex items-center gap-1 rounded-full px-4 py-2 text-[0.95rem] font-medium text-navy-900 transition hover:bg-slate-100",
+                    "flex items-center gap-1 whitespace-nowrap rounded-full px-3 py-2 text-[0.95rem] font-medium text-navy-900 transition hover:bg-slate-100 xl:px-4",
                     open === m.label && "bg-slate-100",
                   )}
                 >
                   {m.label}
                   <ChevronDown aria-hidden className="h-4 w-4 text-slate-500" />
                 </button>
-                {open === m.label && (
-                  <div className="absolute left-0 top-full pt-3">
-                    <div className="flex w-max max-w-[44rem] gap-8 rounded-3xl border border-slate-200/80 bg-white/95 p-6 shadow-[0_24px_60px_-20px_rgb(2_30_57/0.35)] backdrop-blur-xl">
+                {/* Always rendered (hidden when closed) so the links are in the page for search engines. */}
+                {(
+                  <div className={clsx("absolute left-0 top-full pt-3", open !== m.label && "hidden")}>
+                    <div
+                      className={clsx(
+                        "rounded-3xl border border-slate-200/80 bg-white/95 p-6 shadow-[0_24px_60px_-20px_rgb(2_30_57/0.35)] backdrop-blur-xl",
+                        m.wide ? "grid w-[52rem] grid-cols-3 gap-x-8 gap-y-6" : "flex w-max max-w-[44rem] gap-8",
+                      )}
+                    >
                       {m.columns.map((c) => (
                         <div key={c.heading} className="min-w-44">
                           <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">{c.heading}</div>

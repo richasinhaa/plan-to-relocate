@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
-import { Container, LinkCard, PageHeader } from "@/components/ui";
+import { ArticleCard, Container, PageHeader } from "@/components/ui";
 import { JsonLd } from "@/components/json-ld";
 import { prisma } from "@/lib/db";
 import { notFoundOrRedirect } from "@/lib/data";
@@ -20,7 +20,7 @@ export default async function AuthorPage({ params }: Props) {
   const { slug } = await params;
   const a = await prisma.author.findUnique({
     where: { slug },
-    include: { written: { where: { status: "PUBLISHED" }, orderBy: { publishedAt: "desc" }, select: { id: true, slug: true, pillar: true, title: true } } },
+    include: { written: { where: { status: "PUBLISHED" }, orderBy: { publishedAt: "desc" }, select: { id: true, slug: true, pillar: true, title: true, featuredImage: { select: { url: true, alt: true, width: true, height: true } } } } },
   });
   if (!a) return notFoundOrRedirect(`/authors/${slug}/`);
   const links = (a.links ?? {}) as Record<string, string>;
@@ -47,7 +47,7 @@ export default async function AuthorPage({ params }: Props) {
           <h2 className="mb-4 text-2xl font-bold">Articles by {a.name}</h2>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {a.written.map((w) => (
-              <LinkCard key={w.id} href={`/${pillarInfo(w.pillar).slug}/${w.slug}/`} title={w.title} eyebrow={pillarInfo(w.pillar).short} />
+              <ArticleCard key={w.id} href={`/${pillarInfo(w.pillar).slug}/${w.slug}/`} title={w.title} eyebrow={pillarInfo(w.pillar).short} image={w.featuredImage} />
             ))}
           </div>
         </section>

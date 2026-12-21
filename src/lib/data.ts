@@ -19,6 +19,17 @@ export const getPublishedPillars = cache(async () => {
   return new Set(hubs.map((h) => h.pillar));
 });
 
+/** Live sections (published hub with at least one published article), in menu order, with article counts. */
+export const liveSections = cache(async () => {
+  const [hubs, counts] = await Promise.all([
+    prisma.pillarHub.findMany({ where: { published: true }, select: { pillar: true } }),
+    prisma.article.groupBy({ by: ["pillar"], where: { status: "PUBLISHED" }, _count: { _all: true } }),
+  ]);
+  const live = new Set(hubs.map((h) => h.pillar));
+  const n = new Map(counts.map((c) => [c.pillar, c._count._all]));
+  return { live, count: (p: Pillar) => (live.has(p) ? n.get(p) ?? 0 : 0) };
+});
+
 /** Look up a redirect for a missing path; otherwise 404. Call instead of notFound() on public pages. */
 export async function notFoundOrRedirect(path: string): Promise<never> {
   const normalised = path.endsWith("/") ? path : `${path}/`;
@@ -49,7 +60,7 @@ export async function latestArticles(take = 6, where: { pillar?: Pillar; citySlu
     },
     orderBy: [{ lastSubstantiveAt: "desc" }, { publishedAt: "desc" }],
     take,
-    select: { id: true, slug: true, pillar: true, title: true, summary: true, metaDescription: true, publishedAt: true, lastSubstantiveAt: true },
+    select: { id: true, slug: true, pillar: true, title: true, summary: true, metaDescription: true, publishedAt: true, lastSubstantiveAt: true, featuredImage: { select: { url: true, alt: true, width: true, height: true } } },
   });
 }
 

@@ -24,15 +24,31 @@ export async function SiteHeader() {
   const published = new Set(hubs.map((h) => h.pillar));
 
   const menus: NavMenu[] = [];
-  for (const p of PILLARS) {
-    if (!published.has(p.pillar)) continue;
-    const latest = articles.filter((a) => a.pillar === p.pillar).slice(0, 6);
+  const live = PILLARS.filter((p) => published.has(p.pillar) && articles.some((a) => a.pillar === p.pillar));
+  // Up to 4 sections get their own menu; with more, they share one "Guides" menu so the bar never overflows.
+  if (live.length <= 4) {
+    for (const p of live) {
+      const latest = articles.filter((a) => a.pillar === p.pillar).slice(0, 6);
+      menus.push({
+        label: p.short,
+        href: `/${p.slug}/`,
+        columns: [
+          { heading: p.title, links: [{ label: `All ${p.short.toLowerCase()} guides`, href: `/${p.slug}/` }, ...latest.map((a) => ({ label: a.title, href: `/${p.slug}/${a.slug}/` }))] },
+        ],
+      });
+    }
+  } else {
     menus.push({
-      label: p.short,
-      href: `/${p.slug}/`,
-      columns: [
-        { heading: p.title, links: [{ label: `All ${p.short.toLowerCase()} guides`, href: `/${p.slug}/` }, ...latest.map((a) => ({ label: a.title, href: `/${p.slug}/${a.slug}/` }))] },
-      ],
+      label: "Guides",
+      href: `/${live[0].slug}/`,
+      wide: true,
+      columns: live.map((p) => ({
+        heading: p.title,
+        links: [
+          ...articles.filter((a) => a.pillar === p.pillar).slice(0, 3).map((a) => ({ label: a.title, href: `/${p.slug}/${a.slug}/` })),
+          { label: `All ${p.short.toLowerCase()} guides →`, href: `/${p.slug}/` },
+        ],
+      })),
     });
   }
 

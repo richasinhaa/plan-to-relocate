@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import clsx from "clsx";
 import { ArrowUpRight } from "lucide-react";
@@ -26,6 +27,44 @@ export function LinkCard({ href, title, children, eyebrow }: { href: string; tit
       )}
       <div className="font-display pr-8 text-xl font-semibold leading-snug text-navy-900">{title}</div>
       {children && <div className="mt-2 text-[0.95rem] leading-relaxed text-slate-600">{children}</div>}
+    </Link>
+  );
+}
+
+export type CardImage = { url: string; alt: string; width: number; height: number } | null | undefined;
+
+/** Article card with the featured image on top; a branded panel stands in until an image is added. */
+export function ArticleCard({ href, title, children, eyebrow, image }: { href: string; title: string; children?: ReactNode; eyebrow?: string; image?: CardImage }) {
+  return (
+    <Link
+      href={href}
+      className="group flex flex-col overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgb(2_30_57/0.04)] transition duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.25)]"
+    >
+      <div className="relative aspect-[16/9] overflow-hidden bg-navy-950">
+        {image ? (
+          <Image
+            src={image.url}
+            alt={image.alt}
+            fill
+            sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw"
+            className="object-cover transition duration-500 group-hover:scale-[1.03]"
+          />
+        ) : (
+          <div aria-hidden className="absolute inset-0">
+            <div className="bg-grid absolute inset-0 opacity-60" />
+            <div className="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-orange-600/40 blur-3xl" />
+            <div className="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-sky-500/30 blur-3xl" />
+            <Image src="/brand/plantorelocate-emblem.svg" alt="" width={84} height={70} className="absolute left-1/2 top-1/2 w-20 -translate-x-1/2 -translate-y-1/2 opacity-90" />
+          </div>
+        )}
+        {eyebrow && (
+          <div className="absolute left-4 top-4 rounded-full bg-white/90 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-navy-900 backdrop-blur">{eyebrow}</div>
+        )}
+      </div>
+      <div className="flex flex-1 flex-col p-6">
+        <div className="font-display text-lg font-semibold leading-snug text-navy-900 group-hover:text-orange-700 sm:text-xl">{title}</div>
+        {children && <div className="mt-2 line-clamp-3 text-[0.95rem] leading-relaxed text-slate-600">{children}</div>}
+      </div>
     </Link>
   );
 }

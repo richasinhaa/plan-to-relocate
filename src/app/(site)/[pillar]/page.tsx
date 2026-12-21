@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
-import { Container, LinkCard, PageHeader } from "@/components/ui";
+import { ArticleCard, Container, PageHeader } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { AdSlot } from "@/components/ads";
 import { prisma } from "@/lib/db";
@@ -50,7 +50,7 @@ export default async function PillarPage({ params, searchParams }: Props) {
       orderBy: [{ publishedAt: "desc" }],
       skip: (page - 1) * PER_PAGE,
       take: PER_PAGE,
-      select: { id: true, slug: true, title: true, metaDescription: true },
+      select: { id: true, slug: true, title: true, metaDescription: true, featuredImage: { select: { url: true, alt: true, width: true, height: true } } },
     }),
     prisma.article.count({ where: { pillar: d.info.pillar, status: "PUBLISHED" } }),
   ]);
@@ -64,9 +64,9 @@ export default async function PillarPage({ params, searchParams }: Props) {
       <h2 className="mb-4 text-xl font-bold">All guides ({total})</h2>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {articles.map((a) => (
-          <LinkCard key={a.id} href={`/${pillar}/${a.slug}/`} title={a.title}>
+          <ArticleCard key={a.id} href={`/${pillar}/${a.slug}/`} title={a.title} image={a.featuredImage}>
             {a.metaDescription}
-          </LinkCard>
+          </ArticleCard>
         ))}
       </div>
       {pages > 1 && (
