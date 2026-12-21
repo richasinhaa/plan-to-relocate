@@ -1,0 +1,192 @@
+{
+  "slug": "germany",
+  "country": "Germany",
+  "isoCode": "DE",
+  "metaTitle": "Checking a German Steuerberater, Makler or insurer is legit",
+  "metaDescription": "Official German registers for tax advisers, lawyers, health insurers and payment firms, plus the letting agent fee rules that protect tenants in Germany.",
+  "intro": "Germany protects many professional titles and activities by law, so the useful check is often a name search: is this Steuerberater actually appointed, is this Rechtsanwalt actually admitted, is this insurer authorized to do business in Germany? Each has an official register, some of them only in German, so we give the German names you will need to search. We list a provider below only after finding it in the relevant register, and we do not rank providers.\n\nThe rule of thumb for Germany: look the person or firm up by name before you sign anything, and be wary of anyone whose job title is vague, such as \"visa consultant\" or \"tax helper\", when the work itself is something the law limits to authorized providers. For renting, the Housing Brokerage Act sharply limits when a tenant can be charged an agent's fee at all. We have not covered moving companies, because we found no official register for them.",
+  "checks": [
+    {
+      "category": "HEALTH_INSURANCE",
+      "heading": "Private health cover has to come from an insurer authorized in Germany",
+      "body": "If you live in Germany and are not in the statutory system or one of a few exempt groups, Section 193(3) of the Insurance Contract Act ([VVG](https://www.gesetze-im-internet.de/vvg_2008/__193.html)) requires you to hold a private policy with an insurer authorized to do business in Germany, covering at least outpatient and inpatient treatment, with deductibles capped at EUR 5,000 a calendar year. Look up a private insurer in BaFin's [company database](https://portal.mvp.bafin.de/database/InstInfo/?locale=en_GB) under Health insurers (VA). Statutory funds (Krankenkassen) are on the GKV-Spitzenverband's [list of all statutory health insurers](https://www.gkv-spitzenverband.de/service/krankenkassenliste/krankenkassen.jsp).\n\nThe red flag is a cheap expat or travel policy from an insurer that is not authorized in Germany: under Section 193 it does not meet that legal duty. Apply for compliant private cover more than a month after the duty begins and the law adds a one-off surcharge of one monthly premium for each started month uninsured, and one-sixth of a monthly premium for each further month from the sixth month on."
+    },
+    {
+      "category": "MONEY_TRANSFER",
+      "heading": "Banks and transfer firms: BaFin's two registers and its warnings",
+      "body": "BaFin, the federal financial supervisor, says banks, financial services providers and insurers need official authorization to do business in Germany, and it publishes [warnings](https://www.bafin.de/EN/verbraucherinnen-verbraucher/news-warnungen/warnmeldungen/warnmeldungen_node_en.html) about companies operating without it. Check banks in the [BaFin company database](https://portal.mvp.bafin.de/database/InstInfo/?locale=en_GB) and payment or e-money firms in its separate [register of payment and e-money institutions](https://portal.mvp.bafin.de/database/ZahlInstInfo/?locale=en_GB) under the Payment Services Supervision Act (ZAG).\n\nFor cash transfer services, BaFin's [consumer guide](https://www.bafin.de/EN/verbraucherinnen-verbraucher/themen-finanzprodukte/konten-zahlungen/zahlungen/bargeldtransfer/bargeldtransfer_node_en.html) warns that costs usually exceed a bank transfer, at least within the eurozone, and that an unfavorable exchange rate can add more. It also flags fraud such as an online seller asking you to send cash to a made-up name \"to protect the payment\". Its advice: use cash transfers only if you know and trust the recipient. For complaints, BaFin is the supervisor for providers with a German branch; for cross-border firms without one, the home country's supervisor is responsible."
+    },
+    {
+      "category": "IMMIGRATION_ADVICE",
+      "heading": "Help with a residence permit: who may legally advise on your case",
+      "body": "Germany's Legal Services Act ([RDG](https://www.gesetze-im-internet.de/rdg/__2.html)) treats work on someone else's concrete matter that needs a legal assessment of the individual case as a legal service, and Section 3 allows it outside court only where the RDG or another law permits. Under the Federal Lawyers' Act ([BRAO, Section 3](https://www.gesetze-im-internet.de/brao/__3.html)), lawyers (Rechtsanwälte) may advise and represent clients in all legal matters. The Bundesweites Amtliches Anwaltsverzeichnis, run by the German Federal Bar (BRAK), lists every lawyer admitted in Germany, including European and other foreign lawyers allowed to practice there ([BRAK lawyer search page](https://www.brak.de/service/verbraucherinformationen/anwaltssuche/)). Regional bars award the specialist title Fachanwalt für Migrationsrecht.\n\nSection 8 also allows advice from public bodies, publicly funded consumer organizations and recognized welfare associations within their remit. If a paid \"visa consultant\" is none of these, ask which law lets them advise on your case before you pay. The Federal Office of Justice (BfJ) handles complaints against legal service providers under the RDG. This is general information, not legal advice."
+    },
+    {
+      "category": "TAX_ADVICE",
+      "heading": "Steuerberater: confirm the appointment in the official directory",
+      "body": "The Tax Advisory Act (StBerG) gives unrestricted authority to help with tax matters as a business to Steuerberater, Steuerbevollmächtigte, lawyers, auditors and their firms ([Section 3](https://www.gesetze-im-internet.de/stberg/__3.html)); anyone else may do so only within a specific, limited permission ([Section 5](https://www.gesetze-im-internet.de/stberg/__5.html)). The Federal Chamber of Tax Advisers (BStBK) keeps the [Amtliches Steuerberaterverzeichnis](https://steuerberaterverzeichnis.berufs-org.de/), the official directory of every appointed Steuerberater and Steuerbevollmächtigter and registered tax firm in Germany, open to anyone. Search by surname or firm and town or postal code.\n\nA Lohnsteuerhilfeverein (wage-tax help association) may help members who have employment income, but [Section 4](https://www.gesetze-im-internet.de/stberg/__4.html) bars it, with narrow exceptions, from helping members with self-employed, business or farm income or VAT-liable sales. Using the title Steuerberater without authority is a crime under [Section 132a](https://www.gesetze-im-internet.de/stgb/__132a.html) of the Criminal Code, and tax offices and chambers must report suspected cases."
+    },
+    {
+      "category": "RENTAL_AGENTS",
+      "heading": "Letting agents (Makler): the permit, and when tenants pay nothing",
+      "body": "Brokering leases of homes as a business needs a permit under [Section 34c](https://www.gesetze-im-internet.de/gewo/__34c.html) of the Trade Regulation Code (GewO) from the competent authority. It must be refused to applicants found unreliable, which as a rule includes anyone convicted of offenses such as fraud in the five years before applying, or to those with disordered finances. Ask the agent for the permit (Erlaubnis nach § 34c GewO) and the office that issued it.\n\nThe Housing Brokerage Act ([WoVermRG, Section 2](https://www.gesetze-im-internet.de/wovermrg/__2.html)) sets the main red flags for tenants. An agent may not demand or accept a fee from you, the tenant, unless they took on the listing solely because of your search contract with them. Agents may not demand or accept advance payments. A fee is due only if a lease is actually signed as a result of their work, the brokerage agreement must be in text form, and any agreement making you pay a fee owed by the landlord is void."
+    }
+  ],
+  "sources": [
+    {
+      "title": "§ 193 VVG – Versicherte Person; Versicherungspflicht (Insurance Contract Act, insured person; duty to insure)",
+      "publisher": "Federal Ministry of Justice / gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__193.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "BaFin database of companies (Unternehmensdatenbank)",
+      "publisher": "BaFin",
+      "url": "https://portal.mvp.bafin.de/database/InstInfo/?locale=en_GB",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Public register for payment and e-money institutions pursuant to sections 43, 44 of the ZAG",
+      "publisher": "BaFin",
+      "url": "https://portal.mvp.bafin.de/database/ZahlInstInfo/?locale=en_GB",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Warnings",
+      "publisher": "BaFin",
+      "url": "https://www.bafin.de/EN/verbraucherinnen-verbraucher/news-warnungen/warnmeldungen/warnmeldungen_node_en.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Cash transfers",
+      "publisher": "BaFin",
+      "url": "https://www.bafin.de/EN/verbraucherinnen-verbraucher/themen-finanzprodukte/konten-zahlungen/zahlungen/bargeldtransfer/bargeldtransfer_node_en.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Krankenkassenliste (list of statutory health insurers)",
+      "publisher": "GKV-Spitzenverband",
+      "url": "https://www.gkv-spitzenverband.de/service/krankenkassenliste/krankenkassen.jsp",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "§ 2 RDG – Begriff der Rechtsdienstleistung (Legal Services Act, definition of legal service)",
+      "publisher": "Federal Ministry of Justice / gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/rdg/__2.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "§ 3 RDG – Befugnis zur Erbringung außergerichtlicher Rechtsdienstleistungen (authority to provide out-of-court legal services)",
+      "publisher": "Federal Ministry of Justice / gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/rdg/__3.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "§ 8 RDG – Öffentliche und öffentlich anerkannte Stellen (public and publicly recognized bodies)",
+      "publisher": "Federal Ministry of Justice / gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/rdg/__8.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "§ 3 BRAO – Recht zur Beratung und Vertretung (Federal Lawyers' Act, right to advise and represent)",
+      "publisher": "Federal Ministry of Justice / gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/brao/__3.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Anwaltssuche der Rechtsanwaltskammern (lawyer search of the bars)",
+      "publisher": "Bundesrechtsanwaltskammer (BRAK)",
+      "url": "https://www.brak.de/service/verbraucherinformationen/anwaltssuche/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Bundesweites Amtliches Anwaltsverzeichnis (information page)",
+      "publisher": "Bundesrechtsanwaltskammer (BRAK)",
+      "url": "https://www.brak.de/service/bundesweites-amtliches-anwaltsverzeichnis/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Rechtsdienstleistungsregister – Registersuche (Legal Services Register)",
+      "publisher": "Bundesamt für Justiz",
+      "url": "https://www.rechtsdienstleistungsregister.de/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "§ 3 StBerG – Befugnis zu unbeschränkter Hilfeleistung in Steuersachen (unrestricted authority in tax matters)",
+      "publisher": "Federal Ministry of Justice / gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/stberg/__3.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "§ 4 StBerG – Lohnsteuerhilfevereine (wage-tax help associations)",
+      "publisher": "Federal Ministry of Justice / gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/stberg/__4.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "§ 5 StBerG – Verbot der unbefugten Hilfeleistung in Steuersachen (ban on unauthorized help in tax matters)",
+      "publisher": "Federal Ministry of Justice / gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/stberg/__5.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Amtliches Steuerberaterverzeichnis (official directory of tax advisers)",
+      "publisher": "Bundessteuerberaterkammer (BStBK)",
+      "url": "https://steuerberaterverzeichnis.berufs-org.de/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "§ 132a StGB – Mißbrauch von Titeln, Berufsbezeichnungen und Abzeichen (Criminal Code, misuse of titles and professional designations)",
+      "publisher": "Federal Ministry of Justice / gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/stgb/__132a.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "§ 34c GewO – Immobilienmakler … (Trade Regulation Code, real estate brokers)",
+      "publisher": "Federal Ministry of Justice / gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/gewo/__34c.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "§ 2 WoVermRG – Gesetz zur Regelung der Wohnungsvermittlung (Housing Brokerage Act)",
+      "publisher": "Federal Ministry of Justice / gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/wovermrg/__2.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "factCheckNotes": [
+    "Translations are ours from the German statute pages on gesetze-im-internet.de (the federal law portal run for the Federal Ministry of Justice); the pages are titled e.g. '§ 193 VVG - Einzelnorm'. Statute quotations are paraphrased, not verbatim.",
+    "HEALTH_INSURANCE: duty to hold Krankheitskostenversicherung 'bei einem in Deutschland zum Geschäftsbetrieb zugelassenen Versicherungsunternehmen', minimum ambulant + stationär cover, deductibles capped at EUR 5,000 per calendar year, exemptions (statutory insured, Heilfürsorge/Beihilfe, AsylbLG, certain SGB XII recipients), late-enrolment surcharge of one monthly premium per started month, one-sixth from the sixth month — § 193(3)-(4) VVG. The surcharge applies to private cover under § 193; we did not check statutory (GKV) back-contribution rules, so the body says 'compliant private cover'. 'Health insurers (VA)' category — BaFin company database (English view). GKV-Spitzenverband list of all statutory funds — its Krankenkassenliste page; GKV-Spitzenverband is a statutory public-law body, labelled OFFICIAL here. make-it-in-germany.com returned a Radware bot check and could not be used.",
+    "MONEY_TRANSFER: 'In Germany, banks, financial services providers and insurers need official authorisation to conduct business. BaFin publishes warnings about companies operating without the required authorisation' — BaFin Warnings page. The company database has no payment-institution category, so payment/e-money firms are pointed to the separate ZAG register (opened, data as of 20.12.2026). Fees, exchange-rate markup, fake-name fraud example, 'only use cash transfers if you know and trust the recipient', BaFin competent for providers with a German branch — BaFin 'Cash transfers' page.",
+    "IMMIGRATION_ADVICE: definition of legal service — § 2(1) RDG; permitted only as allowed by RDG or another law — § 3 RDG; public bodies, consumer organisations, welfare associations within remit — § 8(1) RDG. Lawyers' right to advise and represent in all legal matters — § 3(1) BRAO (opened 2026-12-21; replaces the earlier editorial line 'lawyers are the obvious choice'). Official nationwide lawyer directory covering all admitted lawyers incl. European and foreign lawyers — BRAK Anwaltssuche and Anwaltsverzeichnis info pages; Fachanwalt titles incl. Migrationsrecht awarded by regional bars — BRAK Anwaltssuche page. BfJ handles complaints under the RDG — rechtsdienstleistungsregister.de. The directory itself (rechtsanwaltsregister.org) returned HTTP 503 (beA system outage) on 2026-12-21, so we link BRAK's page about it rather than the search. We did not mention RDG § 10 'foreign law' registrations because their scope (they may also cover EU law) could mislead in a short summary. The 'visa consultant' sentence is framed as practical advice (ask which law permits them), not as an official warning; we found no BfJ/BRAK warning page on this.",
+    "TAX_ADVICE: unrestricted authority list — § 3 StBerG; ban on others beyond limited permissions — § 5(1) StBerG; reporting of suspected title misuse — § 5(4) StBerG; title misuse is a criminal offense (up to one year or a fine) — § 132a(1) no. 2 StGB; Lohnsteuerhilfeverein limits — § 4(3) StBerG (current wording opened 2026-12-21). Directory description, open to anyone, search by name/town/postal code — Amtliches Steuerberaterverzeichnis home page (BStBK, under § 86b StBerG). bstbk.de English pages returned 404; German pages used.",
+    "RENTAL_AGENTS: permit requirement for brokering contracts on Wohnräume, refusal grounds (convictions in the last five years incl. fraud; disordered finances) — § 34c(1)-(2) GewO. Fee only on successful lease, text form, no fee from tenant unless mandate obtained solely due to tenant's contract, no advances, void agreements — § 2(1), (1a), (4), (5) WoVermRG. Footnote on § 2: Berlin/Saarland version per § 9(3) WoVermRG — checked: it only swaps the 20 June 1948 date in § 2(3) (subsidized housing), so nothing in the body changes. We did not find an official public register of § 34c permit holders, so the body only tells readers to ask for the permit.",
+    "Skipped MOVERS: no official register of removal firms found.",
+    "Fact-check 2026-12-21: all 20 source pages re-opened (gesetze-im-internet.de returned HTTP 000 on first try for § 193 VVG, § 5 StBerG and § 132a StGB; all opened on retry). Changes: surcharge wording aligned to § 193(4) VVG ('per started month'; one-sixth 'from the sixth month', not 'after'); cash-transfer cost wording aligned to BaFin page (costs exceed bank transfers at least within eurozone, exchange rate an extra cost); BaFin's branch competence framed as complaints, as on the page; § 34c refusal grounds now say 'as a rule' and 'five years'; Lohnsteuerhilfeverein 'employees often use' (unsourced) replaced with § 4(1) scope and § 4(3) exceptions noted; intro 'most registers German only' changed to 'some' (BaFin databases and the Steuerberaterverzeichnis offer English); intro 'more than many newcomers expect' removed."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-21",
+    "result": "PASS",
+    "unresolved": []
+  }
+}
