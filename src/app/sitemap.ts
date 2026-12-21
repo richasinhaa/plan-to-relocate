@@ -23,7 +23,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const u = (path: string, lastModified?: Date | null) => ({ url: absoluteUrl(path), ...(lastModified ? { lastModified } : {}) });
   return [
     u("/"),
-    ...PILLARS.filter((p) => hubs.some((h) => h.pillar === p.pillar)).map((p) => u(`/${p.slug}/`)),
+    ...PILLARS.filter((p) => hubs.some((h) => h.pillar === p.pillar) && articles.some((a) => a.pillar === p.pillar)).map((p) => u(`/${p.slug}/`)),
     ...articles.map((a) => u(`/${pillarInfo(a.pillar).slug}/${a.slug}/`, a.lastSubstantiveAt ?? a.publishedAt)),
     ...(countries.length ? [u("/countries/")] : []),
     ...(cities.length ? [u("/cities/")] : []),

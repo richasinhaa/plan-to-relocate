@@ -4,7 +4,7 @@ import { Container, LinkCard, PageHeader } from "@/components/ui";
 import { prisma } from "@/lib/db";
 import { pageMetadata } from "@/lib/seo";
 
-export const metadata = pageMetadata({ title: "Our team", description: "The writers and editors behind PlanToRelocate.", path: "/authors/" });
+export const metadata = pageMetadata({ title: "Our team", description: "Who researches, writes and checks the relocation guides on PlanToRelocate, and how our editorial team works.", path: "/authors/" });
 
 export default async function AuthorsPage() {
   const authors = await prisma.author.findMany({ orderBy: { name: "asc" } });

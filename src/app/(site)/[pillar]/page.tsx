@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Container, LinkCard, PageHeader } from "@/components/ui";
@@ -39,7 +40,10 @@ export default async function PillarPage({ params, searchParams }: Props) {
   const { pillar } = await params;
   const d = await load(pillar);
   if (!d) return notFoundOrRedirect(`/${pillar}/`);
-  const page = Math.max(1, Number((await searchParams).page ?? 1) || 1);
+  const raw = (await searchParams).page;
+  const page = raw === undefined ? 1 : Number(raw);
+  // "?page=1", "?page=abc" and pages past the end are not real pages: 404 so they are never indexed as duplicates.
+  if (!Number.isInteger(page) || page < 1 || (raw !== undefined && page === 1)) notFound();
   const [articles, total] = await Promise.all([
     prisma.article.findMany({
       where: { pillar: d.info.pillar, status: "PUBLISHED" },
@@ -51,6 +55,7 @@ export default async function PillarPage({ params, searchParams }: Props) {
     prisma.article.count({ where: { pillar: d.info.pillar, status: "PUBLISHED" } }),
   ]);
   const pages = Math.max(1, Math.ceil(total / PER_PAGE));
+  if (page > pages) notFound();
   return (
     <Container>
       <Breadcrumbs items={[{ name: d.info.title, path: `/${pillar}/` }]} />

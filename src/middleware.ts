@@ -4,8 +4,23 @@ import { authConfig } from "@/auth.config";
 
 const { auth } = NextAuth(authConfig);
 
+// One canonical host for search engines: the bare domain and the *.up.railway.app address 301 to SITE_URL.
+const canonical = (() => {
+  try {
+    return process.env.SITE_URL ? new URL(process.env.SITE_URL) : null;
+  } catch {
+    return null;
+  }
+})();
+const bare = (h: string) => h.replace(/^www\./, "");
+
 export default auth((req) => {
   const { pathname } = req.nextUrl;
+
+  const host = (req.headers.get("x-forwarded-host") ?? req.headers.get("host") ?? "").split(":")[0].toLowerCase();
+  if (canonical && host && host !== canonical.hostname && (bare(host) === bare(canonical.hostname) || host.endsWith(".up.railway.app"))) {
+    return NextResponse.redirect(new URL(pathname + req.nextUrl.search, canonical.origin), 301);
+  }
 
   if (pathname.startsWith("/admin") && !pathname.startsWith("/admin/login") && !req.auth) {
     const url = req.nextUrl.clone();

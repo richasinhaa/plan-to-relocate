@@ -14,8 +14,10 @@ export function pageMetadata(opts: {
   const images = opts.image ? [{ url: absoluteUrl(opts.image.url), width: opts.image.width, height: opts.image.height, alt: opts.image.alt }] : undefined;
   const index = isIndexable() && !opts.noindex;
   const url = absoluteUrl(opts.path);
+  // The layout adds " | PlanToRelocate". Drop it when the full title would be cut off in search results (over 60 characters).
+  const withBrand = `${opts.title} | ${SITE_NAME}`;
   return {
-    title: opts.title,
+    title: withBrand.length <= 60 ? opts.title : { absolute: opts.title },
     description: opts.description ?? undefined,
     alternates: { canonical: url },
     robots: index ? { index: true, follow: true } : { index: false, follow: !opts.noindex },

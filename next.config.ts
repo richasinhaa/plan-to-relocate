@@ -23,13 +23,14 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // Canonical host: apex → www (only when the request uses the apex host).
-      {
-        source: "/:path*",
-        has: [{ type: "host", value: "plantorelocate.com" }],
-        destination: "https://www.plantorelocate.com/:path*",
+      // Canonical host for the files the middleware skips. Page paths are redirected in src/middleware.ts,
+      // which keeps the trailing slash so it is a single hop.
+      ...["/robots.txt", "/sitemap.xml", "/ads.txt"].map((file) => ({
+        source: file,
+        has: [{ type: "host" as const, value: "plantorelocate.com" }],
+        destination: `https://www.plantorelocate.com${file}`,
         permanent: true,
-      },
+      })),
     ];
   },
 };
