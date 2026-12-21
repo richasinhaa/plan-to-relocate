@@ -1,12 +1,26 @@
 import Link from "next/link";
-import { AdminPage, LinkButton, StatusPill, Table } from "@/components/admin/ui";
+import { AdminPage, Button, Flash, LinkButton, StatusPill, Table } from "@/components/admin/ui";
+import { publishAllDestinations } from "../destinations-actions";
 import { prisma } from "@/lib/db";
 import { REGION_LABELS } from "@/lib/site";
 
-export default async function CountriesAdmin() {
+export default async function CountriesAdmin({ searchParams }: { searchParams: Promise<{ ok?: string; error?: string }> }) {
+  const { ok, error } = await searchParams;
   const countries = await prisma.country.findMany({ orderBy: { name: "asc" }, include: { _count: { select: { cities: true } } } });
   return (
-    <AdminPage title="Countries" actions={<LinkButton href="/admin/countries/new/">Add country</LinkButton>}>
+    <AdminPage title="Countries" actions={
+        <>
+          {countries.some((c) => c.status === "DRAFT") && (
+            <form action={publishAllDestinations}>
+              <input type="hidden" name="kind" value="countries" />
+              <Button>Publish all drafts</Button>
+            </form>
+          )}
+          <LinkButton href="/admin/countries/new/" variant="secondary">Add country</LinkButton>
+        </>
+      }>
+      <Flash message={ok} />
+      <Flash message={error} tone="error" />
       <Table head={["Country", "Region", "Currency", "Cities", "Status"]}>
         {countries.map((c) => (
           <tr key={c.id}>

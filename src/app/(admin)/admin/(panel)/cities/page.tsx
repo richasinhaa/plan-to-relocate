@@ -1,15 +1,29 @@
 import Link from "next/link";
-import { AdminPage, LinkButton, StatusPill, Table } from "@/components/admin/ui";
+import { AdminPage, Button, Flash, LinkButton, StatusPill, Table } from "@/components/admin/ui";
+import { publishAllDestinations } from "../destinations-actions";
 import { prisma } from "@/lib/db";
 import { dataPageReady } from "@/lib/data";
 
-export default async function CitiesAdmin() {
+export default async function CitiesAdmin({ searchParams }: { searchParams: Promise<{ ok?: string; error?: string }> }) {
+  const { ok, error } = await searchParams;
   const cities = await prisma.city.findMany({
     orderBy: { name: "asc" },
     include: { country: { select: { name: true } }, costItems: { where: { status: "VERIFIED" }, select: { definition: { select: { category: true } } } } },
   });
   return (
-    <AdminPage title="Cities" actions={<LinkButton href="/admin/cities/new/">Add city</LinkButton>}>
+    <AdminPage title="Cities" actions={
+        <>
+          {cities.some((c) => c.status === "DRAFT") && (
+            <form action={publishAllDestinations}>
+              <input type="hidden" name="kind" value="cities" />
+              <Button>Publish all drafts</Button>
+            </form>
+          )}
+          <LinkButton href="/admin/cities/new/" variant="secondary">Add city</LinkButton>
+        </>
+      }>
+      <Flash message={ok} />
+      <Flash message={error} tone="error" />
       <Table head={["City", "Country", "Verified figures", "Data page", "Status"]}>
         {cities.map((c) => (
           <tr key={c.id}>

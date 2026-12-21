@@ -83,3 +83,33 @@ export async function saveCity(fd: FormData) {
     back("cities", id ?? "new", "error=Could not save: the slug may already be in use");
   }
 }
+
+/** Publish every draft city and country that has its guide written. Pages without content stay drafts. */
+export async function publishAllDestinations(fd: FormData) {
+  const user = await requireUser(can.editDestinations);
+  const kind = str(fd, "kind") === "countries" ? "countries" : "cities";
+  const now = new Date();
+  let done = 0;
+  let skipped = 0;
+  if (kind === "countries") {
+    const drafts = await prisma.country.findMany({ where: { status: "DRAFT" }, select: { id: true, overview: true } });
+    for (const c of drafts) {
+      if (!c.overview?.trim()) { skipped++; continue; }
+      await prisma.country.update({ where: { id: c.id }, data: { status: "PUBLISHED", lastSubstantiveAt: now, reviewBy: reviewByFrom(now, 3) } });
+      await audit(user.id, "country.publish", "Country", c.id);
+      done++;
+    }
+  } else {
+    const drafts = await prisma.city.findMany({ where: { status: "DRAFT" }, select: { id: true, guide: true } });
+    for (const c of drafts) {
+      const g = (c.guide ?? {}) as CityGuide;
+      const filled = CITY_GUIDE_SECTIONS.filter((s) => typeof g[s.key] === "string" && g[s.key]!.trim()).length;
+      if (filled < MIN_CITY_GUIDE_SECTIONS) { skipped++; continue; }
+      await prisma.city.update({ where: { id: c.id }, data: { status: "PUBLISHED", lastSubstantiveAt: now, reviewBy: reviewByFrom(now, 6) } });
+      await audit(user.id, "city.publish", "City", c.id);
+      done++;
+    }
+  }
+  const msg = `Published ${done}.` + (skipped ? ` ${skipped} still need their guide written first.` : "");
+  redirect(`/admin/${kind}/?ok=${encodeURIComponent(msg)}`);
+}
