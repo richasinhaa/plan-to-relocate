@@ -1,2093 +1,2259 @@
 [
- {
-  "n": 1,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "What salary do you need to live comfortably in London?",
-  "slug": "salary-to-live-comfortably-london",
-  "keyword": "salary needed to live comfortably in london",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in London' (owned by the data page).",
-  "sources": [
-   "Office for National Statistics (earnings, rents); HMRC income tax rates"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/london/",
-   "/cities/london/cost-of-living/"
-  ]
- },
- {
-  "n": 2,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "What salary do you need to live comfortably in Dubai?",
-  "slug": "salary-to-live-comfortably-dubai",
-  "keyword": "salary needed to live comfortably in dubai",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Dubai' (owned by the data page).",
-  "sources": [
-   "Dubai Statistics Center; Dubai Land Department rental index; DEWA tariffs"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/dubai/",
-   "/cities/dubai/cost-of-living/"
-  ]
- },
- {
-  "n": 3,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "What salary do you need to live comfortably in Toronto?",
-  "slug": "salary-to-live-comfortably-toronto",
-  "keyword": "salary needed to live comfortably in toronto",
-  "market": "CA",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Toronto' (owned by the data page).",
-  "sources": [
-   "Statistics Canada (earnings, CPI); CMHC rental market report; Canada Revenue Agency tax rates"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/toronto/",
-   "/cities/toronto/cost-of-living/"
-  ]
- },
- {
-  "n": 4,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "What salary do you need to live comfortably in Sydney?",
-  "slug": "salary-to-live-comfortably-sydney",
-  "keyword": "salary needed to live comfortably in sydney",
-  "market": "AU",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Sydney' (owned by the data page).",
-  "sources": [
-   "Australian Bureau of Statistics (earnings, CPI); NSW rental bond data; ATO tax rates"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/sydney/",
-   "/cities/sydney/cost-of-living/"
-  ]
- },
- {
-  "n": 5,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "What salary do you need to live comfortably in Singapore?",
-  "slug": "salary-to-live-comfortably-singapore",
-  "keyword": "salary needed to live comfortably in singapore",
-  "market": "SG",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Singapore' (owned by the data page).",
-  "sources": [
-   "Ministry of Manpower wage statistics; SingStat household expenditure; HDB/URA rental data; IRAS tax rates"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/singapore/",
-   "/cities/singapore/cost-of-living/"
-  ]
- },
- {
-  "n": 6,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "What salary do you need to live comfortably in Dublin?",
-  "slug": "salary-to-live-comfortably-dublin",
-  "keyword": "salary needed to live comfortably in dublin",
-  "market": "IE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Dublin' (owned by the data page).",
-  "sources": [
-   "Central Statistics Office (earnings, CPI); RTB rent index; Revenue tax rates"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/dublin/",
-   "/cities/dublin/cost-of-living/"
-  ]
- },
- {
-  "n": 7,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "What salary do you need to live comfortably in Amsterdam?",
-  "slug": "salary-to-live-comfortably-amsterdam",
-  "keyword": "salary needed to live comfortably in amsterdam",
-  "market": "NL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Amsterdam' (owned by the data page).",
-  "sources": [
-   "CBS Statistics Netherlands; Belastingdienst tax rates; Amsterdam municipality (OIS) data"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/amsterdam/",
-   "/cities/amsterdam/cost-of-living/"
-  ]
- },
- {
-  "n": 8,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "How to compare the cost of living between two countries",
-  "slug": "compare-cost-of-living-between-countries",
-  "keyword": "how to compare cost of living between countries",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Method piece: like-for-like baskets, exchange rates vs purchasing power, tax, and common mistakes (averages, tourist prices).",
-  "sources": [
-   "World Bank / OECD purchasing power parity data",
-   "National statistics offices (CPI methodology)"
-  ],
-  "links": [
-   "/tools/city-comparison/",
-   "/tools/salary-living-expense-calculator/",
-   "/methodology/"
-  ]
- },
- {
-  "n": 9,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "Purchasing power parity explained for people moving abroad",
-  "slug": "purchasing-power-parity-explained",
-  "keyword": "purchasing power parity explained",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Plain-English PPP with worked examples; when PPP helps a mover and when market exchange rates matter more.",
-  "sources": [
-   "World Bank International Comparison Program",
-   "OECD PPP statistics"
-  ],
-  "links": [
-   "/tools/city-comparison/",
-   "/methodology/",
-   "/cost-of-living/compare-cost-of-living-between-countries/"
-  ]
- },
- {
-  "n": 10,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "Monthly budget for a single person in Dubai, line by line",
-  "slug": "monthly-budget-single-person-dubai",
-  "keyword": "monthly budget single person dubai",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Line-by-line monthly budget using verified figures; show the housing share and what changes in a shared flat vs a studio.",
-  "sources": [
-   "Dubai Statistics Center",
-   "Dubai Land Department rental index",
-   "DEWA tariffs"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/dubai/",
-   "/cost-of-living/salary-to-live-comfortably-dubai/"
-  ]
- },
- {
-  "n": 11,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "Monthly budget for a family of four in London",
-  "slug": "family-budget-london",
-  "keyword": "monthly cost family of four london",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Family budget including childcare and school-age costs; separate fixed and flexible costs.",
-  "sources": [
-   "ONS family spending survey",
-   "GOV.UK childcare support schemes",
-   "Council tax bands (GOV.UK)"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/london/",
-   "/cost-of-living/salary-to-live-comfortably-london/"
-  ]
- },
- {
-  "n": 12,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "Is a job offer abroad worth it? How to compare salaries across countries",
-  "slug": "compare-job-offers-across-countries",
-  "keyword": "how to compare salaries between countries",
-  "market": "GLOBAL",
-  "intent": "commercial-investigation",
-  "immigration": false,
-  "angle": "Step-by-step: net pay, housing, benefits, pension, currency; a worked example with the calculator.",
-  "sources": [
-   "OECD Taxing Wages",
-   "National tax authorities"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/tools/city-comparison/",
-   "/cost-of-living/compare-cost-of-living-between-countries/"
-  ]
- },
- {
-  "n": 13,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "The hidden costs of living abroad that most budgets miss",
-  "slug": "hidden-costs-living-abroad",
-  "keyword": "hidden costs of living abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Checklist of overlooked costs: visas and renewals, deposits, insurance, home visits, currency fees, school fees.",
-  "sources": [
-   "Official visa fee pages for the 8 launch countries"
-  ],
-  "links": [
-   "/tools/relocation-budget-planner/",
-   "/tools/salary-living-expense-calculator/",
-   "/relocation/cost-to-move-abroad/"
-  ]
- },
- {
-  "n": 14,
-  "wave": 1,
-  "pillar": "COST_OF_LIVING",
-  "title": "DEWA bills explained: what electricity and water cost in Dubai",
-  "slug": "dewa-bills-explained",
-  "keyword": "dewa bill average",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "How DEWA slab tariffs and fuel surcharge work, housing fee, summer vs winter bills, worked examples.",
-  "sources": [
-   "DEWA official tariff page",
-   "Dubai Municipality housing fee"
-  ],
-  "links": [
-   "/cities/dubai/",
-   "/cost-of-living/monthly-budget-single-person-dubai/",
-   "/housing/renting-in-dubai-guide/"
-  ]
- },
- {
-  "n": 15,
-  "wave": 1,
-  "pillar": "HOUSING",
-  "title": "Renting in the UK as a newcomer: what to expect",
-  "slug": "renting-in-the-uk-newcomers",
-  "keyword": "renting in the uk as a newcomer",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Right-to-rent checks, references without UK history, deposits and protection schemes, holding deposits.",
-  "sources": [
-   "GOV.UK How to rent guide",
-   "GOV.UK Right to Rent",
-   "Tenancy deposit protection (GOV.UK)"
-  ],
-  "links": [
-   "/cities/london/",
-   "/cities/manchester/",
-   "/housing/upfront-rent-costs-moving-abroad/"
-  ]
- },
- {
-  "n": 16,
-  "wave": 1,
-  "pillar": "HOUSING",
-  "title": "Renting in Dubai: Ejari, deposits and cheques explained",
-  "slug": "renting-in-dubai-guide",
-  "keyword": "renting in dubai guide",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Ejari registration, cheque schedules, agent fees, RERA rental index and rent increases.",
-  "sources": [
-   "Dubai Land Department (Ejari, RERA rental index)"
-  ],
-  "links": [
-   "/cities/dubai/",
-   "/cost-of-living/monthly-budget-single-person-dubai/",
-   "/housing/upfront-rent-costs-moving-abroad/"
-  ]
- },
- {
-  "n": 17,
-  "wave": 1,
-  "pillar": "HOUSING",
-  "title": "Renting in Toronto as a newcomer: credit history, deposits and your rights",
-  "slug": "renting-in-toronto-newcomer",
-  "keyword": "renting in toronto as a newcomer",
-  "market": "CA",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Ontario standard lease, last-month's-rent deposit rules, applying without Canadian credit.",
-  "sources": [
-   "Ontario Landlord and Tenant Board",
-   "Ontario standard lease (ontario.ca)",
-   "CMHC rental market report"
-  ],
-  "links": [
-   "/cities/toronto/",
-   "/relocation/first-week-in-canada-checklist/",
-   "/housing/upfront-rent-costs-moving-abroad/"
-  ]
- },
- {
-  "n": 18,
-  "wave": 1,
-  "pillar": "HOUSING",
-  "title": "Renting in Sydney: bonds, applications and what agents ask for",
-  "slug": "renting-in-sydney-guide",
-  "keyword": "renting in sydney",
-  "market": "AU",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Bond lodgement, application documents, inspections, rental history alternatives.",
-  "sources": [
-   "NSW Fair Trading",
-   "NSW Rental Bonds Online"
-  ],
-  "links": [
-   "/cities/sydney/",
-   "/relocation/first-week-in-australia-checklist/",
-   "/housing/upfront-rent-costs-moving-abroad/"
-  ]
- },
- {
-  "n": 19,
-  "wave": 1,
-  "pillar": "HOUSING",
-  "title": "Renting in Dublin: RTB registration, deposits and rent pressure zones",
-  "slug": "renting-in-dublin-guide",
-  "keyword": "renting in dublin",
-  "market": "IE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "How the rental market works, RPZ rules, RTB registration, what to send landlords.",
-  "sources": [
-   "Residential Tenancies Board (RTB)",
-   "Citizens Information"
-  ],
-  "links": [
-   "/cities/dublin/",
-   "/housing/upfront-rent-costs-moving-abroad/",
-   "/housing/rental-scams-moving-abroad/"
-  ]
- },
- {
-  "n": 20,
-  "wave": 1,
-  "pillar": "HOUSING",
-  "title": "Renting in Amsterdam: registration, the points system and avoiding scams",
-  "slug": "renting-in-amsterdam-guide",
-  "keyword": "renting in amsterdam",
-  "market": "NL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "BRP registration, regulated vs free-sector rents, points system, common scams.",
-  "sources": [
-   "Rijksoverheid (government.nl) renting",
-   "Huurcommissie",
-   "Amsterdam municipality"
-  ],
-  "links": [
-   "/cities/amsterdam/",
-   "/housing/rental-scams-moving-abroad/",
-   "/housing/upfront-rent-costs-moving-abroad/"
-  ]
- },
- {
-  "n": 21,
-  "wave": 1,
-  "pillar": "HOUSING",
-  "title": "HDB or condo? Renting in Singapore as an expat",
-  "slug": "hdb-vs-condo-expats",
-  "keyword": "hdb vs condo for expats",
-  "market": "SG",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Eligibility for renting HDB flats, condo facilities and costs, stamp duty on leases, diplomatic clause.",
-  "sources": [
-   "Housing & Development Board (HDB)",
-   "IRAS stamp duty on leases",
-   "URA rental statistics"
-  ],
-  "links": [
-   "/cities/singapore/",
-   "/cost-of-living/salary-to-live-comfortably-singapore/",
-   "/housing/upfront-rent-costs-moving-abroad/"
-  ]
- },
- {
-  "n": 22,
-  "wave": 1,
-  "pillar": "HOUSING",
-  "title": "Rental scams targeting people moving abroad, and how to spot them",
-  "slug": "rental-scams-moving-abroad",
-  "keyword": "rental scams abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Common patterns (pay before viewing, fake agents), verification steps per country, where to report.",
-  "sources": [
-   "Action Fraud (UK)",
-   "Canadian Anti-Fraud Centre",
-   "Scamwatch (Australia)",
-   "Dutch police / government scam guidance"
-  ],
-  "links": [
-   "/housing/renting-in-the-uk-newcomers/",
-   "/housing/renting-in-amsterdam-guide/",
-   "/relocation/international-relocation-checklist/"
-  ]
- },
- {
-  "n": 23,
-  "wave": 1,
-  "pillar": "HOUSING",
-  "title": "Deposits and upfront rent: what to budget for when you move abroad",
-  "slug": "upfront-rent-costs-moving-abroad",
-  "keyword": "upfront costs renting abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Table of deposit and advance-rent norms by launch country with official rules; how to budget them.",
-  "sources": [
-   "Official tenancy bodies for each launch country"
-  ],
-  "links": [
-   "/tools/relocation-budget-planner/",
-   "/housing/renting-in-the-uk-newcomers/",
-   "/housing/renting-in-dubai-guide/"
-  ]
- },
- {
-  "n": 24,
-  "wave": 1,
-  "pillar": "HOUSING",
-  "title": "Furnished or unfurnished? Choosing a rental when you relocate",
-  "slug": "furnished-vs-unfurnished-relocation",
-  "keyword": "furnished vs unfurnished rental",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Decision guide linked to shipping costs, lease length and resale; worked cost comparison.",
-  "sources": [
-   "Official tenancy bodies (what 'furnished' must include)"
-  ],
-  "links": [
-   "/relocation/ship-or-sell-furniture-moving-abroad/",
-   "/tools/relocation-budget-planner/",
-   "/housing/upfront-rent-costs-moving-abroad/"
-  ]
- },
- {
-  "n": 25,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "International relocation checklist: 12 weeks to moving day",
-  "slug": "international-relocation-checklist",
-  "keyword": "international relocation checklist",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Week-by-week checklist with documents, money, housing, school and admin tasks.",
-  "sources": [
-   "Official government 'moving abroad' guidance (GOV.UK living abroad, travel.state.gov)"
-  ],
-  "links": [
-   "/tools/relocation-budget-planner/",
-   "/relocation/cost-to-move-abroad/",
-   "/relocation/open-bank-account-before-moving-abroad/"
-  ]
- },
- {
-  "n": 26,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "How much does it cost to move abroad? Building your relocation budget",
-  "slug": "cost-to-move-abroad",
-  "keyword": "how much does it cost to move abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Categories of one-off costs with how to price each; worked example with the budget planner.",
-  "sources": [
-   "Official visa fee pages",
-   "Official tenancy deposit rules"
-  ],
-  "links": [
-   "/tools/relocation-budget-planner/",
-   "/housing/upfront-rent-costs-moving-abroad/",
-   "/cost-of-living/dewa-bills-explained/"
-  ]
- },
- {
-  "n": 27,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "Should you ship your furniture or sell it before moving abroad?",
-  "slug": "ship-or-sell-furniture-moving-abroad",
-  "keyword": "should i ship my furniture abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Decision framework: volume, replacement cost, customs allowances, timing.",
-  "sources": [
-   "Customs authorities' household goods relief (HMRC, CBSA, ABF, Dubai Customs)"
-  ],
-  "links": [
-   "/tools/relocation-budget-planner/",
-   "/relocation/compare-international-movers-quotes/",
-   "/housing/furnished-vs-unfurnished-relocation/"
-  ]
- },
- {
-  "n": 28,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "Moving from the UK to the UAE: a step-by-step plan",
-  "slug": "moving-uk-to-uae",
-  "keyword": "moving from uk to uae",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Timeline from offer to first month: visa via employer, attestation, housing, banking. Visa rules summarised with links.",
-  "sources": [
-   "UAE government portal (u.ae)",
-   "ICP",
-   "FCDO UAE travel advice (GOV.UK)"
-  ],
-  "links": [
-   "/relocation/uae-residence-visa-emirates-id-steps/",
-   "/housing/renting-in-dubai-guide/",
-   "/countries/united-arab-emirates/"
-  ]
- },
- {
-  "n": 29,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "Moving from the UK to Canada: a planning timeline",
-  "slug": "moving-uk-to-canada",
-  "keyword": "moving from uk to canada",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Routes overview (linked, not advised), timeline, money transfer, first steps on arrival.",
-  "sources": [
-   "IRCC (canada.ca)",
-   "GOV.UK living in Canada"
-  ],
-  "links": [
-   "/relocation/first-week-in-canada-checklist/",
-   "/housing/renting-in-toronto-newcomer/",
-   "/countries/canada/"
-  ]
- },
- {
-  "n": 30,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "Moving from the UK to Australia: a planning timeline",
-  "slug": "moving-uk-to-australia",
-  "keyword": "moving from uk to australia",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Visa options overview with official links, timeline, pensions note, arrival checklist.",
-  "sources": [
-   "Department of Home Affairs",
-   "GOV.UK living in Australia"
-  ],
-  "links": [
-   "/relocation/first-week-in-australia-checklist/",
-   "/housing/renting-in-sydney-guide/",
-   "/countries/australia/"
-  ]
- },
- {
-  "n": 31,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "Moving from the US to the UK: a planning timeline",
-  "slug": "moving-us-to-uk",
-  "keyword": "moving from us to uk",
-  "market": "US",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Visa routes overview, US tax filing reminder (general), NHS surcharge, housing and banking.",
-  "sources": [
-   "GOV.UK visas",
-   "IRS: US citizens abroad",
-   "GOV.UK immigration health surcharge"
-  ],
-  "links": [
-   "/relocation/first-week-in-the-uk-checklist/",
-   "/housing/renting-in-the-uk-newcomers/",
-   "/countries/united-kingdom/"
-  ]
- },
- {
-  "n": 32,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "Moving from the US to Portugal: a planning timeline",
-  "slug": "moving-us-to-portugal",
-  "keyword": "moving from us to portugal",
-  "market": "US",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Residence routes overview with AIMA links, NIF, banking, renting in Lisbon.",
-  "sources": [
-   "AIMA",
-   "Portuguese tax authority (NIF)",
-   "US Embassy Portugal"
-  ],
-  "links": [
-   "/housing/renting-in-lisbon-guide/",
-   "/cities/lisbon/",
-   "/countries/portugal/"
-  ]
- },
- {
-  "n": 33,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "UAE residence visa and Emirates ID: the steps after you land",
-  "slug": "uae-residence-visa-emirates-id-steps",
-  "keyword": "emirates id process",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Sequence: entry permit, medical, biometrics, Emirates ID; typical documents. 1-month review cycle.",
-  "sources": [
-   "ICP",
-   "UAE government portal (u.ae)"
-  ],
-  "links": [
-   "/relocation/moving-uk-to-uae/",
-   "/housing/renting-in-dubai-guide/",
-   "/lifestyle/uae-healthcare-explained/"
-  ]
- },
- {
-  "n": 34,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "Your first week in the UK: bank account, NI number and GP",
-  "slug": "first-week-in-the-uk-checklist",
-  "keyword": "things to do after moving to the uk",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Ordered checklist for week one with official links.",
-  "sources": [
-   "GOV.UK National Insurance number",
-   "NHS: register with a GP",
-   "GOV.UK BRP/eVisa"
-  ],
-  "links": [
-   "/housing/renting-in-the-uk-newcomers/",
-   "/lifestyle/register-gp-uk-newcomer/",
-   "/relocation/open-bank-account-before-moving-abroad/"
-  ]
- },
- {
-  "n": 35,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "Your first week in Canada: SIN, health card and bank account",
-  "slug": "first-week-in-canada-checklist",
-  "keyword": "things to do after arriving in canada",
-  "market": "CA",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Provincial health card waiting periods, SIN, phone, banking.",
-  "sources": [
-   "Service Canada (SIN)",
-   "Provincial health ministries"
-  ],
-  "links": [
-   "/housing/renting-in-toronto-newcomer/",
-   "/relocation/moving-uk-to-canada/",
-   "/relocation/open-bank-account-before-moving-abroad/"
-  ]
- },
- {
-  "n": 36,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "Your first week in Australia: TFN, Medicare and bank account",
-  "slug": "first-week-in-australia-checklist",
-  "keyword": "things to do after arriving in australia",
-  "market": "AU",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "TFN application, Medicare eligibility, banking, Opal/myki cards.",
-  "sources": [
-   "ATO (TFN)",
-   "Services Australia (Medicare)"
-  ],
-  "links": [
-   "/housing/renting-in-sydney-guide/",
-   "/relocation/moving-uk-to-australia/",
-   "/lifestyle/medicare-newcomers-australia/"
-  ]
- },
- {
-  "n": 37,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "Opening a bank account before you move abroad",
-  "slug": "open-bank-account-before-moving-abroad",
-  "keyword": "open bank account before moving abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "What's possible per launch country before arrival, documents, and interim options.",
-  "sources": [
-   "Central bank / financial regulator consumer pages (FCA, MAS, CBUAE)"
-  ],
-  "links": [
-   "/money/sending-money-abroad-fees/",
-   "/money/keep-home-bank-account-abroad/",
-   "/relocation/international-relocation-checklist/"
-  ]
- },
- {
-  "n": 38,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "Moving abroad with pets: costs, timelines and paperwork",
-  "slug": "moving-abroad-with-pets",
-  "keyword": "moving abroad with pets",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Import rules summary per launch country, rabies titre timelines, quarantine (AU), cost categories.",
-  "sources": [
-   "DAFF Australia",
-   "APHA / GOV.UK pet travel",
-   "CFIA Canada",
-   "UAE MOCCAE"
-  ],
-  "links": [
-   "/relocation/international-relocation-checklist/",
-   "/relocation/cost-to-move-abroad/",
-   "/tools/relocation-budget-planner/"
-  ]
- },
- {
-  "n": 39,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "International movers: how to get and compare quotes",
-  "slug": "compare-international-movers-quotes",
-  "keyword": "international movers quotes",
-  "market": "GLOBAL",
-  "intent": "commercial-investigation",
-  "immigration": false,
-  "angle": "How quotes are built (volume, door-to-door, insurance), red flags, questions to ask.",
-  "sources": [
-   "Consumer protection guidance (Citizens Advice, FTC)"
-  ],
-  "links": [
-   "/relocation/ship-or-sell-furniture-moving-abroad/",
-   "/relocation/cost-to-move-abroad/",
-   "/tools/relocation-budget-planner/"
-  ]
- },
- {
-  "n": 40,
-  "wave": 1,
-  "pillar": "RELOCATION",
-  "title": "Shipping your car abroad or buying locally: how to decide",
-  "slug": "ship-car-abroad-or-buy",
-  "keyword": "shipping car abroad worth it",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Import duties and compliance rules summary, worked comparison.",
-  "sources": [
-   "Customs authorities for launch countries"
-  ],
-  "links": [
-   "/relocation/cost-to-move-abroad/",
-   "/lifestyle/uae-driving-licence-exchange/",
-   "/lifestyle/exchange-foreign-driving-licence-uk/"
-  ]
- },
- {
-  "n": 41,
-  "wave": 2,
-  "pillar": "CAREER",
-  "title": "How UAE salary packages work: basic pay, housing and transport allowances",
-  "slug": "uae-salary-package-explained",
-  "keyword": "uae salary package breakdown",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Why basic salary matters (gratuity), typical allowance structures, what to check in the offer.",
-  "sources": [
-   "MOHRE (UAE labour law)",
-   "UAE government portal"
-  ],
-  "links": [
-   "/career/uae-end-of-service-gratuity/",
-   "/tools/salary-living-expense-calculator/",
-   "/cost-of-living/compare-job-offers-across-countries/"
-  ]
- },
- {
-  "n": 42,
-  "wave": 2,
-  "pillar": "CAREER",
-  "title": "End-of-service gratuity in the UAE explained",
-  "slug": "uae-end-of-service-gratuity",
-  "keyword": "uae gratuity calculation",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "How gratuity is calculated under current law, with worked examples; link to MOHRE calculator.",
-  "sources": [
-   "MOHRE end-of-service calculator",
-   "UAE Labour Law (Federal Decree-Law 33/2021)"
-  ],
-  "links": [
-   "/career/uae-salary-package-explained/",
-   "/money/uae-income-tax-explained/",
-   "/money/pensions-moving-abroad/"
-  ]
- },
- {
-  "n": 43,
-  "wave": 2,
-  "pillar": "CAREER",
-  "title": "Getting a job in Canada from abroad: what employers expect",
-  "slug": "job-in-canada-from-abroad",
-  "keyword": "how to get a job in canada from abroad",
-  "market": "CA",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Job Bank, credential recognition, Canadian-style CV, LMIA overview.",
-  "sources": [
-   "Job Bank (canada.ca)",
-   "IRCC work permits"
-  ],
-  "links": [
-   "/relocation/moving-uk-to-canada/",
-   "/career/cv-format-by-country/",
-   "/relocation/first-week-in-canada-checklist/"
-  ]
- },
- {
-  "n": 44,
-  "wave": 2,
-  "pillar": "CAREER",
-  "title": "How to get a job in Dubai from the UK",
-  "slug": "job-in-dubai-from-uk",
-  "keyword": "how to get a job in dubai from uk",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Recruitment norms, attestation of degrees, offer letters and visa sponsorship.",
-  "sources": [
-   "MOHRE",
-   "UAE government portal",
-   "FCDO legalisation service"
-  ],
-  "links": [
-   "/relocation/moving-uk-to-uae/",
-   "/career/uae-salary-package-explained/",
-   "/career/cv-format-by-country/"
-  ]
- },
- {
-  "n": 45,
-  "wave": 2,
-  "pillar": "CAREER",
-  "title": "UK Skilled Worker visa salary thresholds explained",
-  "slug": "uk-skilled-worker-salary-threshold",
-  "keyword": "skilled worker visa salary threshold",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "How the general and occupation thresholds interact; always link to the current GOV.UK figures. 1-month review.",
-  "sources": [
-   "GOV.UK Skilled Worker visa",
-   "Home Office immigration rules appendix"
-  ],
-  "links": [
-   "/relocation/moving-us-to-uk/",
-   "/career/cv-format-by-country/",
-   "/cost-of-living/salary-to-live-comfortably-london/"
-  ]
- },
- {
-  "n": 46,
-  "wave": 2,
-  "pillar": "CAREER",
-  "title": "Singapore Employment Pass: the COMPASS framework in plain English",
-  "slug": "singapore-compass-framework",
-  "keyword": "compass framework singapore",
-  "market": "SG",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "How points are assessed, qualifying salary, where to check; 1-month review.",
-  "sources": [
-   "Ministry of Manpower (COMPASS)"
-  ],
-  "links": [
-   "/cost-of-living/salary-to-live-comfortably-singapore/",
-   "/housing/hdb-vs-condo-expats/",
-   "/career/uk-skilled-worker-salary-threshold/"
-  ]
- },
- {
-  "n": 47,
-  "wave": 2,
-  "pillar": "CAREER",
-  "title": "Negotiating a relocation package: what to ask for",
-  "slug": "negotiate-relocation-package",
-  "keyword": "relocation package negotiation",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Checklist of components (flights, shipping, temporary housing, school fees, tax support) and how to frame asks.",
-  "sources": [
-   "Tax authorities on taxable relocation benefits (HMRC, CRA)"
-  ],
-  "links": [
-   "/relocation/cost-to-move-abroad/",
-   "/cost-of-living/compare-job-offers-across-countries/",
-   "/tools/relocation-budget-planner/"
-  ]
- },
- {
-  "n": 48,
-  "wave": 2,
-  "pillar": "CAREER",
-  "title": "Working remotely from another country: what to check first",
-  "slug": "working-remotely-from-abroad",
-  "keyword": "working remotely from another country",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Employer permission, right to work, tax and social security questions; signpost official sources.",
-  "sources": [
-   "GOV.UK working abroad",
-   "OECD guidance on remote work and tax residence"
-  ],
-  "links": [
-   "/money/uk-statutory-residence-test/",
-   "/money/pensions-moving-abroad/",
-   "/money/currency-risk-expats/"
-  ]
- },
- {
-  "n": 49,
-  "wave": 2,
-  "pillar": "CAREER",
-  "title": "CV formats by country: UK, US, Canada, Australia and the UAE",
-  "slug": "cv-format-by-country",
-  "keyword": "cv format by country",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Length, photo, personal details norms, and examples; based on official job-board guidance.",
-  "sources": [
-   "Job Bank (Canada)",
-   "National Careers Service (UK)",
-   "Workforce Australia"
-  ],
-  "links": [
-   "/career/job-in-canada-from-abroad/",
-   "/career/job-in-dubai-from-uk/",
-   "/career/negotiate-relocation-package/"
-  ]
- },
- {
-  "n": 50,
-  "wave": 2,
-  "pillar": "CAREER",
-  "title": "Notice periods, probation and contracts: how they differ abroad",
-  "slug": "employment-contracts-abroad-differences",
-  "keyword": "employment contract differences by country",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Comparison table of statutory minimums in launch countries with links.",
-  "sources": [
-   "GOV.UK employment rights",
-   "MOHRE",
-   "MOM Singapore",
-   "Fair Work Ombudsman"
-  ],
-  "links": [
-   "/career/uae-salary-package-explained/",
-   "/career/uae-end-of-service-gratuity/",
-   "/career/negotiate-relocation-package/"
-  ]
- },
- {
-  "n": 51,
-  "wave": 2,
-  "pillar": "MONEY",
-  "title": "How international money transfer fees and exchange-rate margins work",
-  "slug": "sending-money-abroad-fees",
-  "keyword": "how international money transfer fees work",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Explain margin vs fee with worked examples; how to compare providers without naming 'best'.",
-  "sources": [
-   "FCA / Bank of England consumer guidance",
-   "World Bank Remittance Prices Worldwide"
-  ],
-  "links": [
-   "/money/currency-risk-expats/",
-   "/relocation/open-bank-account-before-moving-abroad/",
-   "/tools/city-comparison/"
-  ]
- },
- {
-  "n": 52,
-  "wave": 2,
-  "pillar": "MONEY",
-  "title": "Emergency fund for moving abroad: how much to save",
-  "slug": "emergency-fund-moving-abroad",
-  "keyword": "how much to save before moving abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Method: months of essentials plus one-off costs; worked examples by city.",
-  "sources": [
-   "National statistics offices (household spending)"
-  ],
-  "links": [
-   "/tools/relocation-budget-planner/",
-   "/relocation/cost-to-move-abroad/",
-   "/money/first-three-months-abroad-budget/"
-  ]
- },
- {
-  "n": 53,
-  "wave": 2,
-  "pillar": "MONEY",
-  "title": "Building a credit history in a new country",
-  "slug": "build-credit-history-new-country",
-  "keyword": "build credit history new country",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "How credit files work in UK, Canada, Australia, UAE; first steps.",
-  "sources": [
-   "FCA (UK)",
-   "Financial Consumer Agency of Canada",
-   "AECB (UAE)",
-   "OAIC credit reporting (Australia)"
-  ],
-  "links": [
-   "/relocation/open-bank-account-before-moving-abroad/",
-   "/money/keep-home-bank-account-abroad/",
-   "/housing/renting-in-the-uk-newcomers/"
-  ]
- },
- {
-  "n": 54,
-  "wave": 2,
-  "pillar": "MONEY",
-  "title": "Does the UAE have income tax? What newcomers should know",
-  "slug": "uae-income-tax-explained",
-  "keyword": "does uae have income tax",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "No personal income tax on salaries (state current position), VAT, corporate tax distinction, home-country tax still applies. General info only.",
-  "sources": [
-   "UAE Ministry of Finance",
-   "Federal Tax Authority"
-  ],
-  "links": [
-   "/money/uk-statutory-residence-test/",
-   "/career/uae-salary-package-explained/",
-   "/where-to-live/tax-free-salary-countries-explained/"
-  ]
- },
- {
-  "n": 55,
-  "wave": 2,
-  "pillar": "MONEY",
-  "title": "The UK Statutory Residence Test in plain English",
-  "slug": "uk-statutory-residence-test",
-  "keyword": "statutory residence test explained",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "How the automatic tests and ties work; signpost HMRC RDR3; not advice.",
-  "sources": [
-   "HMRC RDR3 guidance",
-   "GOV.UK tax on foreign income"
-  ],
-  "links": [
-   "/money/uae-income-tax-explained/",
-   "/money/pensions-moving-abroad/",
-   "/career/working-remotely-from-abroad/"
-  ]
- },
- {
-  "n": 56,
-  "wave": 2,
-  "pillar": "MONEY",
-  "title": "What happens to your pension when you move abroad",
-  "slug": "pensions-moving-abroad",
-  "keyword": "what happens to my pension if i move abroad",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "State pension abroad (frozen vs uprated countries), workplace pensions, questions to ask a regulated adviser.",
-  "sources": [
-   "GOV.UK State Pension if you retire abroad",
-   "MoneyHelper"
-  ],
-  "links": [
-   "/money/uk-statutory-residence-test/",
-   "/career/uae-end-of-service-gratuity/",
-   "/relocation/moving-uk-to-australia/"
-  ]
- },
- {
-  "n": 57,
-  "wave": 2,
-  "pillar": "MONEY",
-  "title": "Currency risk when your salary and costs are in different currencies",
-  "slug": "currency-risk-expats",
-  "keyword": "currency risk expats",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Explain with historical official reference rates; practical ways to reduce exposure; no product advice.",
-  "sources": [
-   "Central bank reference rates (ECB, Bank of England)"
-  ],
-  "links": [
-   "/money/sending-money-abroad-fees/",
-   "/tools/city-comparison/",
-   "/cost-of-living/compare-job-offers-across-countries/"
-  ]
- },
- {
-  "n": 58,
-  "wave": 2,
-  "pillar": "MONEY",
-  "title": "Health insurance abroad: local plans vs international cover",
-  "slug": "expat-health-insurance-local-vs-international",
-  "keyword": "international health insurance vs local",
-  "market": "GLOBAL",
-  "intent": "commercial-investigation",
-  "immigration": false,
-  "angle": "Mandatory schemes by launch country (UAE, NL), public system access, what to compare.",
-  "sources": [
-   "Dubai Health Authority",
-   "Dutch government (zorgverzekering)",
-   "Services Australia Medicare"
-  ],
-  "links": [
-   "/lifestyle/uae-healthcare-explained/",
-   "/lifestyle/register-gp-uk-newcomer/",
-   "/lifestyle/medicare-newcomers-australia/"
-  ]
- },
- {
-  "n": 59,
-  "wave": 2,
-  "pillar": "MONEY",
-  "title": "Budgeting your first three months abroad",
-  "slug": "first-three-months-abroad-budget",
-  "keyword": "budget first months abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Cash-flow view: before first salary, deposits, temporary housing.",
-  "sources": [
-   "National statistics offices"
-  ],
-  "links": [
-   "/tools/relocation-budget-planner/",
-   "/money/emergency-fund-moving-abroad/",
-   "/housing/upfront-rent-costs-moving-abroad/"
-  ]
- },
- {
-  "n": 60,
-  "wave": 2,
-  "pillar": "MONEY",
-  "title": "Keeping your home bank account after you move abroad",
-  "slug": "keep-home-bank-account-abroad",
-  "keyword": "can i keep my uk bank account if i move abroad",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Bank policies vary; regulatory reasons; options. Based on FCA/consumer guidance.",
-  "sources": [
-   "FCA",
-   "MoneyHelper"
-  ],
-  "links": [
-   "/relocation/open-bank-account-before-moving-abroad/",
-   "/money/build-credit-history-new-country/",
-   "/money/sending-money-abroad-fees/"
-  ]
- },
- {
-  "n": 61,
-  "wave": 2,
-  "pillar": "COST_OF_LIVING",
-  "title": "What salary do you need to live comfortably in Manchester?",
-  "slug": "salary-to-live-comfortably-manchester",
-  "keyword": "salary needed to live comfortably in manchester",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Manchester' (owned by the data page).",
-  "sources": [
-   "Office for National Statistics (earnings, private rents); HMRC income tax rates"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/manchester/",
-   "/cities/manchester/cost-of-living/"
-  ]
- },
- {
-  "n": 62,
-  "wave": 2,
-  "pillar": "COST_OF_LIVING",
-  "title": "What salary do you need to live comfortably in Abu Dhabi?",
-  "slug": "salary-to-live-comfortably-abu-dhabi",
-  "keyword": "salary needed to live comfortably in abu dhabi",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Abu Dhabi' (owned by the data page).",
-  "sources": [
-   "Statistics Centre Abu Dhabi; ADDC/TAQA utility tariffs"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/abu-dhabi/",
-   "/cities/abu-dhabi/cost-of-living/"
-  ]
- },
- {
-  "n": 63,
-  "wave": 2,
-  "pillar": "COST_OF_LIVING",
-  "title": "What salary do you need to live comfortably in Vancouver?",
-  "slug": "salary-to-live-comfortably-vancouver",
-  "keyword": "salary needed to live comfortably in vancouver",
-  "market": "CA",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Vancouver' (owned by the data page).",
-  "sources": [
-   "Statistics Canada; CMHC rental market report; BC and federal tax rates (CRA)"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/vancouver/",
-   "/cities/vancouver/cost-of-living/"
-  ]
- },
- {
-  "n": 64,
-  "wave": 2,
-  "pillar": "COST_OF_LIVING",
-  "title": "What salary do you need to live comfortably in Melbourne?",
-  "slug": "salary-to-live-comfortably-melbourne",
-  "keyword": "salary needed to live comfortably in melbourne",
-  "market": "AU",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Melbourne' (owned by the data page).",
-  "sources": [
-   "Australian Bureau of Statistics; Homes Victoria rental report; ATO tax rates"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/melbourne/",
-   "/cities/melbourne/cost-of-living/"
-  ]
- },
- {
-  "n": 65,
-  "wave": 2,
-  "pillar": "COST_OF_LIVING",
-  "title": "What salary do you need to live comfortably in Lisbon?",
-  "slug": "salary-to-live-comfortably-lisbon",
-  "keyword": "salary needed to live comfortably in lisbon",
-  "market": "PT",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Lisbon' (owned by the data page).",
-  "sources": [
-   "Statistics Portugal (INE) earnings and rents; Autoridade Tributária tax rates"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cities/lisbon/",
-   "/cities/lisbon/cost-of-living/"
-  ]
- },
- {
-  "n": 66,
-  "wave": 2,
-  "pillar": "COST_OF_LIVING",
-  "title": "Monthly budget for a single person in Singapore",
-  "slug": "monthly-budget-single-person-singapore",
-  "keyword": "monthly budget single person singapore",
-  "market": "SG",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Line-by-line budget, HDB room vs condo studio scenarios.",
-  "sources": [
-   "SingStat",
-   "URA/HDB rental data",
-   "SP Group tariffs"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cost-of-living/salary-to-live-comfortably-singapore/",
-   "/housing/hdb-vs-condo-expats/"
-  ]
- },
- {
-  "n": 67,
-  "wave": 2,
-  "pillar": "COST_OF_LIVING",
-  "title": "Monthly budget for a single person in Toronto",
-  "slug": "monthly-budget-single-person-toronto",
-  "keyword": "monthly budget single person toronto",
-  "market": "CA",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Line-by-line budget, TTC, utilities, renters insurance.",
-  "sources": [
-   "Statistics Canada",
-   "CMHC",
-   "TTC fares"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/cost-of-living/salary-to-live-comfortably-toronto/",
-   "/housing/renting-in-toronto-newcomer/"
-  ]
- },
- {
-  "n": 68,
-  "wave": 2,
-  "pillar": "HOUSING",
-  "title": "Renting in Lisbon: contracts, deposits and finding a flat",
-  "slug": "renting-in-lisbon-guide",
-  "keyword": "renting in lisbon",
-  "market": "PT",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Contract registration, deposits and guarantor norms, NIF requirement.",
-  "sources": [
-   "Portal da Habitação",
-   "Autoridade Tributária"
-  ],
-  "links": [
-   "/cities/lisbon/",
-   "/relocation/moving-us-to-portugal/",
-   "/housing/upfront-rent-costs-moving-abroad/"
-  ]
- },
- {
-  "n": 69,
-  "wave": 2,
-  "pillar": "HOUSING",
-  "title": "Renting in Vancouver: the Residential Tenancy Branch and your rights",
-  "slug": "renting-in-vancouver-guide",
-  "keyword": "renting in vancouver",
-  "market": "CA",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "BC rules on deposits, allowable rent increases, applications.",
-  "sources": [
-   "BC Residential Tenancy Branch",
-   "CMHC"
-  ],
-  "links": [
-   "/cities/vancouver/",
-   "/cost-of-living/salary-to-live-comfortably-vancouver/",
-   "/housing/upfront-rent-costs-moving-abroad/"
-  ]
- },
- {
-  "n": 70,
-  "wave": 2,
-  "pillar": "HOUSING",
-  "title": "Buying or renting after a move abroad: the break-even question",
-  "slug": "buy-or-rent-after-moving-abroad",
-  "keyword": "should i buy or rent after moving abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Framework: time horizon, transaction costs by country, foreign buyer rules (summarised with links).",
-  "sources": [
-   "Stamp duty / transfer tax pages (HMRC, IRAS, DLD)"
-  ],
-  "links": [
-   "/housing/upfront-rent-costs-moving-abroad/",
-   "/housing/furnished-vs-unfurnished-relocation/",
-   "/money/pensions-moving-abroad/"
-  ]
- },
- {
-  "n": 71,
-  "wave": 3,
-  "pillar": "EDUCATION",
-  "title": "International schools in Dubai: fees, KHDA ratings and how to choose",
-  "slug": "international-schools-dubai-fees-ratings",
-  "keyword": "international schools dubai fees",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Use KHDA ratings and fee framework; how to read inspection reports.",
-  "sources": [
-   "KHDA (Knowledge and Human Development Authority)"
-  ],
-  "links": [
-   "/cities/dubai/",
-   "/education/international-vs-local-schools/",
-   "/education/moving-abroad-with-kids/"
-  ]
- },
- {
-  "n": 72,
-  "wave": 3,
-  "pillar": "EDUCATION",
-  "title": "International or local school? Choosing when you relocate",
-  "slug": "international-vs-local-schools",
-  "keyword": "international vs local schools",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Curriculum continuity, cost, language, admissions timing.",
-  "sources": [
-   "Ministries of education for launch countries"
-  ],
-  "links": [
-   "/education/international-schools-dubai-fees-ratings/",
-   "/education/moving-abroad-with-kids/",
-   "/education/choose-neighbourhood-schools/"
-  ]
- },
- {
-  "n": 73,
-  "wave": 3,
-  "pillar": "EDUCATION",
-  "title": "Moving abroad with children: a planning checklist",
-  "slug": "moving-abroad-with-kids",
-  "keyword": "moving abroad with children",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Documents, school timing, healthcare registration, settling in.",
-  "sources": [
-   "GOV.UK, IRCC, Home Affairs pages on dependants"
-  ],
-  "links": [
-   "/relocation/international-relocation-checklist/",
-   "/education/international-vs-local-schools/",
-   "/education/childcare-costs-abroad/"
-  ]
- },
- {
-  "n": 74,
-  "wave": 3,
-  "pillar": "EDUCATION",
-  "title": "Childcare costs abroad: what to budget for under-3s",
-  "slug": "childcare-costs-abroad",
-  "keyword": "childcare costs abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Official subsidy schemes and fee data per launch country.",
-  "sources": [
-   "GOV.UK Childcare Choices",
-   "Canada-wide early learning",
-   "Australian Child Care Subsidy"
-  ],
-  "links": [
-   "/education/moving-abroad-with-kids/",
-   "/cost-of-living/family-budget-london/",
-   "/tools/salary-living-expense-calculator/"
-  ]
- },
- {
-  "n": 75,
-  "wave": 3,
-  "pillar": "EDUCATION",
-  "title": "UK school admissions for children arriving from abroad",
-  "slug": "uk-school-admissions-from-abroad",
-  "keyword": "school admissions uk moving from abroad",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "In-year admissions, council process, eligibility.",
-  "sources": [
-   "GOV.UK school admissions",
-   "Local council admissions pages"
-  ],
-  "links": [
-   "/cost-of-living/family-budget-london/",
-   "/relocation/first-week-in-the-uk-checklist/",
-   "/education/moving-abroad-with-kids/"
-  ]
- },
- {
-  "n": 76,
-  "wave": 3,
-  "pillar": "EDUCATION",
-  "title": "Schools in Singapore for expat families",
-  "slug": "singapore-schools-expat",
-  "keyword": "schools in singapore for expats",
-  "market": "SG",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Local school places for foreigners (AEIS), international schools, costs.",
-  "sources": [
-   "Ministry of Education Singapore"
-  ],
-  "links": [
-   "/cost-of-living/salary-to-live-comfortably-singapore/",
-   "/housing/hdb-vs-condo-expats/",
-   "/education/international-vs-local-schools/"
-  ]
- },
- {
-  "n": 77,
-  "wave": 3,
-  "pillar": "EDUCATION",
-  "title": "Studying in Canada or Australia: costs and work rights compared",
-  "slug": "study-canada-vs-australia",
-  "keyword": "study in canada vs australia",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Tuition, living cost requirements, work-hour limits, post-study routes. 1-month review.",
-  "sources": [
-   "IRCC study permits",
-   "Department of Home Affairs student visa"
-  ],
-  "links": [
-   "/relocation/moving-uk-to-canada/",
-   "/relocation/moving-uk-to-australia/",
-   "/money/emergency-fund-moving-abroad/"
-  ]
- },
- {
-  "n": 78,
-  "wave": 3,
-  "pillar": "EDUCATION",
-  "title": "Choosing a neighbourhood around schools after a move",
-  "slug": "choose-neighbourhood-schools",
-  "keyword": "choosing a neighbourhood for schools",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Catchments vs choice systems in launch countries; commute trade-offs.",
-  "sources": [
-   "Official school-finder tools (GOV.UK, KHDA, MOE)"
-  ],
-  "links": [
-   "/education/international-schools-dubai-fees-ratings/",
-   "/education/uk-school-admissions-from-abroad/",
-   "/housing/upfront-rent-costs-moving-abroad/"
-  ]
- },
- {
-  "n": 79,
-  "wave": 3,
-  "pillar": "LIFESTYLE",
-  "title": "Healthcare in the UAE: mandatory insurance and how it works",
-  "slug": "uae-healthcare-explained",
-  "keyword": "uae healthcare system for expats",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Mandatory insurance by emirate, employer obligations, accessing care.",
-  "sources": [
-   "Dubai Health Authority",
-   "Department of Health Abu Dhabi"
-  ],
-  "links": [
-   "/money/expat-health-insurance-local-vs-international/",
-   "/relocation/uae-residence-visa-emirates-id-steps/",
-   "/relocation/moving-uk-to-uae/"
-  ]
- },
- {
-  "n": 80,
-  "wave": 3,
-  "pillar": "LIFESTYLE",
-  "title": "Registering with a GP in the UK as a newcomer",
-  "slug": "register-gp-uk-newcomer",
-  "keyword": "how to register with a gp uk",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Step-by-step, who can register, immigration health surcharge link.",
-  "sources": [
-   "NHS: how to register with a GP"
-  ],
-  "links": [
-   "/relocation/first-week-in-the-uk-checklist/",
-   "/money/expat-health-insurance-local-vs-international/",
-   "/relocation/moving-us-to-uk/"
-  ]
- },
- {
-  "n": 81,
-  "wave": 3,
-  "pillar": "LIFESTYLE",
-  "title": "Medicare for newcomers to Australia: who qualifies",
-  "slug": "medicare-newcomers-australia",
-  "keyword": "medicare eligibility new migrants",
-  "market": "AU",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Eligibility, reciprocal agreements, enrolment.",
-  "sources": [
-   "Services Australia"
-  ],
-  "links": [
-   "/relocation/first-week-in-australia-checklist/",
-   "/money/expat-health-insurance-local-vs-international/",
-   "/relocation/moving-uk-to-australia/"
-  ]
- },
- {
-  "n": 82,
-  "wave": 3,
-  "pillar": "LIFESTYLE",
-  "title": "Getting a UAE driving licence: exchange or tests",
-  "slug": "uae-driving-licence-exchange",
-  "keyword": "uae driving licence exchange",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Eligible countries for direct exchange, process, costs (official fees).",
-  "sources": [
-   "RTA Dubai",
-   "Abu Dhabi Police / ITC"
-  ],
-  "links": [
-   "/relocation/ship-car-abroad-or-buy/",
-   "/relocation/moving-uk-to-uae/",
-   "/lifestyle/exchange-foreign-driving-licence-uk/"
-  ]
- },
- {
-  "n": 83,
-  "wave": 3,
-  "pillar": "LIFESTYLE",
-  "title": "Exchanging a foreign driving licence in the UK",
-  "slug": "exchange-foreign-driving-licence-uk",
-  "keyword": "exchange foreign driving licence uk",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Designated countries, 12-month rule, process.",
-  "sources": [
-   "GOV.UK exchange a foreign driving licence (DVLA)"
-  ],
-  "links": [
-   "/relocation/ship-car-abroad-or-buy/",
-   "/relocation/first-week-in-the-uk-checklist/",
-   "/lifestyle/uae-driving-licence-exchange/"
-  ]
- },
- {
-  "n": 84,
-  "wave": 3,
-  "pillar": "LIFESTYLE",
-  "title": "Culture shock and settling in: practical steps for the first year",
-  "slug": "culture-shock-settling-in",
-  "keyword": "culture shock moving abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Stages, practical routines, when to seek support (signpost services, no clinical advice).",
-  "sources": [
-   "Government newcomer services (Settlement.org, GOV.UK)"
-  ],
-  "links": [
-   "/lifestyle/making-friends-after-moving-abroad/",
-   "/education/moving-abroad-with-kids/",
-   "/relocation/repatriation-moving-back-home/"
-  ]
- },
- {
-  "n": 85,
-  "wave": 3,
-  "pillar": "LIFESTYLE",
-  "title": "Making friends after moving abroad",
-  "slug": "making-friends-after-moving-abroad",
-  "keyword": "making friends after moving abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Practical, experience-led guide; community and newcomer programmes.",
-  "sources": [
-   "Government newcomer programmes"
-  ],
-  "links": [
-   "/lifestyle/culture-shock-settling-in/",
-   "/education/moving-abroad-with-kids/",
-   "/where-to-live/relocation-scouting-trip-checklist/"
-  ]
- },
- {
-  "n": 86,
-  "wave": 3,
-  "pillar": "LIFESTYLE",
-  "title": "How climate should factor into where you live",
-  "slug": "climate-choosing-where-to-live",
-  "keyword": "climate when choosing where to live",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Use official climate normals; heat, daylight, seasonality and cost impacts.",
-  "sources": [
-   "National meteorological services (Met Office, BoM, NCM UAE)"
-  ],
-  "links": [
-   "/where-to-live/how-to-choose-a-country-to-move-to/",
-   "/cost-of-living/dewa-bills-explained/",
-   "/cities/"
-  ]
- },
- {
-  "n": 87,
-  "wave": 3,
-  "pillar": "WHERE_TO_LIVE",
-  "title": "Choosing a city as an English speaker moving abroad: a decision framework",
-  "slug": "choosing-a-city-english-speakers",
-  "keyword": "best cities for english speakers to move to",
-  "market": "GLOBAL",
-  "intent": "commercial-investigation",
-  "immigration": false,
-  "angle": "Framework not a ranking: language, work rights, cost, climate; uses our verified data.",
-  "sources": [
-   "OECD Better Life Index",
-   "National statistics offices"
-  ],
-  "links": [
-   "/tools/city-comparison/",
-   "/where-to-live/how-to-choose-a-country-to-move-to/",
-   "/where-to-live/quality-of-life-index-explained/"
-  ]
- },
- {
-  "n": 88,
-  "wave": 3,
-  "pillar": "WHERE_TO_LIVE",
-  "title": "How to choose a country to move to: a step-by-step framework",
-  "slug": "how-to-choose-a-country-to-move-to",
-  "keyword": "how to choose a country to move to",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Weighted decision matrix with downloadable worksheet; links to official visa pages.",
-  "sources": [
-   "OECD Better Life Index",
-   "Official immigration portals"
-  ],
-  "links": [
-   "/where-to-live/choosing-a-city-english-speakers/",
-   "/where-to-live/quality-of-life-index-explained/",
-   "/where-to-live/relocation-scouting-trip-checklist/"
-  ]
- },
- {
-  "n": 89,
-  "wave": 3,
-  "pillar": "WHERE_TO_LIVE",
-  "title": "Where could you afford to live on a £50,000 salary?",
-  "slug": "where-can-i-afford-50000-salary",
-  "keyword": "where can i live on 50k salary",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Use the calculator across launch cities with verified data; explain assumptions.",
-  "sources": [
-   "ONS earnings",
-   "National tax authorities"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/tools/city-comparison/",
-   "/cost-of-living/compare-job-offers-across-countries/"
-  ]
- },
- {
-  "n": 90,
-  "wave": 3,
-  "pillar": "WHERE_TO_LIVE",
-  "title": "'Tax-free salary' destinations: what tax-free really means",
-  "slug": "tax-free-salary-countries-explained",
-  "keyword": "tax free salary countries",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Personal income tax vs other taxes and costs; home-country tax residence caveat.",
-  "sources": [
-   "UAE Ministry of Finance",
-   "HMRC residence guidance"
-  ],
-  "links": [
-   "/money/uae-income-tax-explained/",
-   "/money/uk-statutory-residence-test/",
-   "/career/uae-salary-package-explained/"
-  ]
- },
- {
-  "n": 91,
-  "wave": 3,
-  "pillar": "WHERE_TO_LIVE",
-  "title": "Quality-of-life indexes explained: what they measure and what they miss",
-  "slug": "quality-of-life-index-explained",
-  "keyword": "quality of life index explained",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Compare methodologies of official/intergovernmental indexes; how to use them.",
-  "sources": [
-   "OECD Better Life Index",
-   "UN Human Development Index"
-  ],
-  "links": [
-   "/where-to-live/how-to-choose-a-country-to-move-to/",
-   "/where-to-live/choosing-a-city-english-speakers/",
-   "/where-to-live/work-life-balance-abroad/"
-  ]
- },
- {
-  "n": 92,
-  "wave": 3,
-  "pillar": "WHERE_TO_LIVE",
-  "title": "Moving abroad for a better work-life balance: what the data shows",
-  "slug": "work-life-balance-abroad",
-  "keyword": "countries with best work life balance",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "OECD hours worked and leave data; caveats.",
-  "sources": [
-   "OECD Better Life Index (work-life balance)",
-   "OECD hours worked"
-  ],
-  "links": [
-   "/where-to-live/quality-of-life-index-explained/",
-   "/career/working-remotely-from-abroad/",
-   "/where-to-live/choosing-a-city-english-speakers/"
-  ]
- },
- {
-  "n": 93,
-  "wave": 3,
-  "pillar": "WHERE_TO_LIVE",
-  "title": "How to read city crime and safety statistics",
-  "slug": "read-city-crime-statistics",
-  "keyword": "how to read crime statistics",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Why rankings mislead; using police and statistics-office data.",
-  "sources": [
-   "ONS crime statistics",
-   "Statistics Canada",
-   "ABS crime victimisation"
-  ],
-  "links": [
-   "/where-to-live/how-to-choose-a-country-to-move-to/",
-   "/where-to-live/relocation-scouting-trip-checklist/",
-   "/where-to-live/quality-of-life-index-explained/"
-  ]
- },
- {
-  "n": 94,
-  "wave": 3,
-  "pillar": "WHERE_TO_LIVE",
-  "title": "Planning a scouting trip before you move",
-  "slug": "relocation-scouting-trip-checklist",
-  "keyword": "relocation scouting trip checklist",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "What to test in a week: commute, neighbourhoods, schools, prices.",
-  "sources": [
-   "Official tourism/transport authorities"
-  ],
-  "links": [
-   "/relocation/international-relocation-checklist/",
-   "/where-to-live/choosing-a-city-english-speakers/",
-   "/education/choose-neighbourhood-schools/"
-  ]
- },
- {
-  "n": 95,
-  "wave": 3,
-  "pillar": "RELOCATION",
-  "title": "Moving from the UK to Singapore: a planning timeline",
-  "slug": "moving-uk-to-singapore",
-  "keyword": "moving from uk to singapore",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Pass types overview via MOM, housing, schools, banking.",
-  "sources": [
-   "Ministry of Manpower",
-   "ICA"
-  ],
-  "links": [
-   "/career/singapore-compass-framework/",
-   "/housing/hdb-vs-condo-expats/",
-   "/cities/singapore/"
-  ]
- },
- {
-  "n": 96,
-  "wave": 3,
-  "pillar": "RELOCATION",
-  "title": "Moving from the UK to the Netherlands: a planning timeline",
-  "slug": "moving-uk-to-netherlands",
-  "keyword": "moving from uk to netherlands",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Residence routes after Brexit, BRP registration, 30% ruling overview, housing.",
-  "sources": [
-   "IND",
-   "Belastingdienst",
-   "Government.nl"
-  ],
-  "links": [
-   "/housing/renting-in-amsterdam-guide/",
-   "/cities/amsterdam/",
-   "/countries/netherlands/"
-  ]
- },
- {
-  "n": 97,
-  "wave": 3,
-  "pillar": "RELOCATION",
-  "title": "Moving from the US to Canada: a planning timeline",
-  "slug": "moving-us-to-canada",
-  "keyword": "moving from us to canada",
-  "market": "US",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Routes overview, cross-border tax reminder, healthcare waiting periods.",
-  "sources": [
-   "IRCC",
-   "CRA",
-   "IRS US citizens abroad"
-  ],
-  "links": [
-   "/relocation/first-week-in-canada-checklist/",
-   "/housing/renting-in-toronto-newcomer/",
-   "/countries/canada/"
-  ]
- },
- {
-  "n": 98,
-  "wave": 3,
-  "pillar": "RELOCATION",
-  "title": "Moving from the UK to Ireland: a planning timeline",
-  "slug": "moving-uk-to-ireland",
-  "keyword": "moving from uk to ireland",
-  "market": "GB",
-  "intent": "informational",
-  "immigration": true,
-  "angle": "Common Travel Area rights, PPS number, renting in Dublin.",
-  "sources": [
-   "Citizens Information",
-   "Irish Immigration Service",
-   "GOV.UK CTA"
-  ],
-  "links": [
-   "/housing/renting-in-dublin-guide/",
-   "/cities/dublin/",
-   "/countries/ireland/"
-  ]
- },
- {
-  "n": 99,
-  "wave": 3,
-  "pillar": "RELOCATION",
-  "title": "Moving back home: planning repatriation",
-  "slug": "repatriation-moving-back-home",
-  "keyword": "moving back home after living abroad",
-  "market": "GLOBAL",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Reverse checklist: tax residence exit, gratuity, closing accounts, shipping, re-registering.",
-  "sources": [
-   "GOV.UK returning to the UK",
-   "HMRC P85"
-  ],
-  "links": [
-   "/career/uae-end-of-service-gratuity/",
-   "/money/uk-statutory-residence-test/",
-   "/relocation/international-relocation-checklist/"
-  ]
- },
- {
-  "n": 100,
-  "wave": 3,
-  "pillar": "COST_OF_LIVING",
-  "title": "Monthly budget for a family in Dubai",
-  "slug": "family-budget-dubai",
-  "keyword": "cost of living family dubai",
-  "market": "AE",
-  "intent": "informational",
-  "immigration": false,
-  "angle": "Family budget with school fees (KHDA), housing, insurance and utilities.",
-  "sources": [
-   "Dubai Statistics Center",
-   "KHDA fees",
-   "DLD rental index",
-   "DEWA"
-  ],
-  "links": [
-   "/tools/salary-living-expense-calculator/",
-   "/education/international-schools-dubai-fees-ratings/",
-   "/cost-of-living/monthly-budget-single-person-dubai/"
-  ]
- }
+  {
+    "n": 1,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "What salary do you need to live comfortably in London?",
+    "slug": "salary-to-live-comfortably-london",
+    "keyword": "salary needed to live comfortably in london",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in London' (owned by the data page).",
+    "sources": [
+      "Office for National Statistics (earnings, rents); HMRC income tax rates"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/london/",
+      "/cities/london/cost-of-living/"
+    ]
+  },
+  {
+    "n": 2,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "What salary do you need to live comfortably in Dubai?",
+    "slug": "salary-to-live-comfortably-dubai",
+    "keyword": "salary needed to live comfortably in dubai",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Dubai' (owned by the data page).",
+    "sources": [
+      "Dubai Statistics Center; Dubai Land Department rental index; DEWA tariffs"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/dubai/",
+      "/cities/dubai/cost-of-living/"
+    ]
+  },
+  {
+    "n": 3,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "What salary do you need to live comfortably in Toronto?",
+    "slug": "salary-to-live-comfortably-toronto",
+    "keyword": "salary needed to live comfortably in toronto",
+    "market": "CA",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Toronto' (owned by the data page).",
+    "sources": [
+      "Statistics Canada (earnings, CPI); CMHC rental market report; Canada Revenue Agency tax rates"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/toronto/",
+      "/cities/toronto/cost-of-living/"
+    ]
+  },
+  {
+    "n": 4,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "What salary do you need to live comfortably in Sydney?",
+    "slug": "salary-to-live-comfortably-sydney",
+    "keyword": "salary needed to live comfortably in sydney",
+    "market": "AU",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Sydney' (owned by the data page).",
+    "sources": [
+      "Australian Bureau of Statistics (earnings, CPI); NSW rental bond data; ATO tax rates"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/sydney/",
+      "/cities/sydney/cost-of-living/"
+    ]
+  },
+  {
+    "n": 5,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "What salary do you need to live comfortably in Singapore?",
+    "slug": "salary-to-live-comfortably-singapore",
+    "keyword": "salary needed to live comfortably in singapore",
+    "market": "SG",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Singapore' (owned by the data page).",
+    "sources": [
+      "Ministry of Manpower wage statistics; SingStat household expenditure; HDB/URA rental data; IRAS tax rates"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/singapore/",
+      "/cities/singapore/cost-of-living/"
+    ]
+  },
+  {
+    "n": 6,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "What salary do you need to live comfortably in Dublin?",
+    "slug": "salary-to-live-comfortably-dublin",
+    "keyword": "salary needed to live comfortably in dublin",
+    "market": "IE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Dublin' (owned by the data page).",
+    "sources": [
+      "Central Statistics Office (earnings, CPI); RTB rent index; Revenue tax rates"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/dublin/",
+      "/cities/dublin/cost-of-living/"
+    ]
+  },
+  {
+    "n": 7,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "What salary do you need to live comfortably in Amsterdam?",
+    "slug": "salary-to-live-comfortably-amsterdam",
+    "keyword": "salary needed to live comfortably in amsterdam",
+    "market": "NL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Amsterdam' (owned by the data page).",
+    "sources": [
+      "CBS Statistics Netherlands; Belastingdienst tax rates; Amsterdam municipality (OIS) data"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/amsterdam/",
+      "/cities/amsterdam/cost-of-living/"
+    ]
+  },
+  {
+    "n": 8,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "How to compare the cost of living between two countries",
+    "slug": "compare-cost-of-living-between-countries",
+    "keyword": "how to compare cost of living between countries",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Method piece: like-for-like baskets, exchange rates vs purchasing power, tax, and common mistakes (averages, tourist prices).",
+    "sources": [
+      "World Bank / OECD purchasing power parity data",
+      "National statistics offices (CPI methodology)"
+    ],
+    "links": [
+      "/tools/city-comparison/",
+      "/tools/salary-living-expense-calculator/",
+      "/methodology/"
+    ]
+  },
+  {
+    "n": 9,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "Purchasing power parity explained for people moving abroad",
+    "slug": "purchasing-power-parity-explained",
+    "keyword": "purchasing power parity explained",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Plain-English PPP with worked examples; when PPP helps a mover and when market exchange rates matter more.",
+    "sources": [
+      "World Bank International Comparison Program",
+      "OECD PPP statistics"
+    ],
+    "links": [
+      "/tools/city-comparison/",
+      "/methodology/",
+      "/cost-of-living/compare-cost-of-living-between-countries/"
+    ]
+  },
+  {
+    "n": 10,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "Monthly budget for a single person in Dubai, line by line",
+    "slug": "monthly-budget-single-person-dubai",
+    "keyword": "monthly budget single person dubai",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Line-by-line monthly budget using verified figures; show the housing share and what changes in a shared flat vs a studio.",
+    "sources": [
+      "Dubai Statistics Center",
+      "Dubai Land Department rental index",
+      "DEWA tariffs"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/dubai/",
+      "/cost-of-living/salary-to-live-comfortably-dubai/"
+    ]
+  },
+  {
+    "n": 11,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "Monthly budget for a family of four in London",
+    "slug": "family-budget-london",
+    "keyword": "monthly cost family of four london",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Family budget including childcare and school-age costs; separate fixed and flexible costs.",
+    "sources": [
+      "ONS family spending survey",
+      "GOV.UK childcare support schemes",
+      "Council tax bands (GOV.UK)"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/london/",
+      "/cost-of-living/salary-to-live-comfortably-london/"
+    ]
+  },
+  {
+    "n": 12,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "Is a job offer abroad worth it? How to compare salaries across countries",
+    "slug": "compare-job-offers-across-countries",
+    "keyword": "how to compare salaries between countries",
+    "market": "GLOBAL",
+    "intent": "commercial-investigation",
+    "immigration": false,
+    "angle": "Step-by-step: net pay, housing, benefits, pension, currency; a worked example with the calculator.",
+    "sources": [
+      "OECD Taxing Wages",
+      "National tax authorities"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/tools/city-comparison/",
+      "/cost-of-living/compare-cost-of-living-between-countries/"
+    ]
+  },
+  {
+    "n": 13,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "The hidden costs of living abroad that most budgets miss",
+    "slug": "hidden-costs-living-abroad",
+    "keyword": "hidden costs of living abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Checklist of overlooked costs: visas and renewals, deposits, insurance, home visits, currency fees, school fees.",
+    "sources": [
+      "Official visa fee pages for the 8 launch countries"
+    ],
+    "links": [
+      "/tools/relocation-budget-planner/",
+      "/tools/salary-living-expense-calculator/",
+      "/relocation/cost-to-move-abroad/"
+    ]
+  },
+  {
+    "n": 14,
+    "wave": 1,
+    "pillar": "COST_OF_LIVING",
+    "title": "DEWA bills explained: what electricity and water cost in Dubai",
+    "slug": "dewa-bills-explained",
+    "keyword": "dewa bill average",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "How DEWA slab tariffs and fuel surcharge work, housing fee, summer vs winter bills, worked examples.",
+    "sources": [
+      "DEWA official tariff page",
+      "Dubai Municipality housing fee"
+    ],
+    "links": [
+      "/cities/dubai/",
+      "/cost-of-living/monthly-budget-single-person-dubai/",
+      "/housing/renting-in-dubai-guide/"
+    ]
+  },
+  {
+    "n": 15,
+    "wave": 1,
+    "pillar": "HOUSING",
+    "title": "Renting in the UK as a newcomer: what to expect",
+    "slug": "renting-in-the-uk-newcomers",
+    "keyword": "renting in the uk as a newcomer",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Right-to-rent checks, references without UK history, deposits and protection schemes, holding deposits.",
+    "sources": [
+      "GOV.UK How to rent guide",
+      "GOV.UK Right to Rent",
+      "Tenancy deposit protection (GOV.UK)"
+    ],
+    "links": [
+      "/cities/london/",
+      "/cities/manchester/",
+      "/housing/upfront-rent-costs-moving-abroad/"
+    ]
+  },
+  {
+    "n": 16,
+    "wave": 1,
+    "pillar": "HOUSING",
+    "title": "Renting in Dubai: Ejari, deposits and cheques explained",
+    "slug": "renting-in-dubai-guide",
+    "keyword": "renting in dubai guide",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Ejari registration, cheque schedules, agent fees, RERA rental index and rent increases.",
+    "sources": [
+      "Dubai Land Department (Ejari, RERA rental index)"
+    ],
+    "links": [
+      "/cities/dubai/",
+      "/cost-of-living/monthly-budget-single-person-dubai/",
+      "/housing/upfront-rent-costs-moving-abroad/"
+    ]
+  },
+  {
+    "n": 17,
+    "wave": 1,
+    "pillar": "HOUSING",
+    "title": "Renting in Toronto as a newcomer: credit history, deposits and your rights",
+    "slug": "renting-in-toronto-newcomer",
+    "keyword": "renting in toronto as a newcomer",
+    "market": "CA",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Ontario standard lease, last-month's-rent deposit rules, applying without Canadian credit.",
+    "sources": [
+      "Ontario Landlord and Tenant Board",
+      "Ontario standard lease (ontario.ca)",
+      "CMHC rental market report"
+    ],
+    "links": [
+      "/cities/toronto/",
+      "/relocation/first-week-in-canada-checklist/",
+      "/housing/upfront-rent-costs-moving-abroad/"
+    ]
+  },
+  {
+    "n": 18,
+    "wave": 1,
+    "pillar": "HOUSING",
+    "title": "Renting in Sydney: bonds, applications and what agents ask for",
+    "slug": "renting-in-sydney-guide",
+    "keyword": "renting in sydney",
+    "market": "AU",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Bond lodgement, application documents, inspections, rental history alternatives.",
+    "sources": [
+      "NSW Fair Trading",
+      "NSW Rental Bonds Online"
+    ],
+    "links": [
+      "/cities/sydney/",
+      "/relocation/first-week-in-australia-checklist/",
+      "/housing/upfront-rent-costs-moving-abroad/"
+    ]
+  },
+  {
+    "n": 19,
+    "wave": 1,
+    "pillar": "HOUSING",
+    "title": "Renting in Dublin: RTB registration, deposits and rent pressure zones",
+    "slug": "renting-in-dublin-guide",
+    "keyword": "renting in dublin",
+    "market": "IE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "How the rental market works, RPZ rules, RTB registration, what to send landlords.",
+    "sources": [
+      "Residential Tenancies Board (RTB)",
+      "Citizens Information"
+    ],
+    "links": [
+      "/cities/dublin/",
+      "/housing/upfront-rent-costs-moving-abroad/",
+      "/housing/rental-scams-moving-abroad/"
+    ]
+  },
+  {
+    "n": 20,
+    "wave": 1,
+    "pillar": "HOUSING",
+    "title": "Renting in Amsterdam: registration, the points system and avoiding scams",
+    "slug": "renting-in-amsterdam-guide",
+    "keyword": "renting in amsterdam",
+    "market": "NL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "BRP registration, regulated vs free-sector rents, points system, common scams.",
+    "sources": [
+      "Rijksoverheid (government.nl) renting",
+      "Huurcommissie",
+      "Amsterdam municipality"
+    ],
+    "links": [
+      "/cities/amsterdam/",
+      "/housing/rental-scams-moving-abroad/",
+      "/housing/upfront-rent-costs-moving-abroad/"
+    ]
+  },
+  {
+    "n": 21,
+    "wave": 1,
+    "pillar": "HOUSING",
+    "title": "HDB or condo? Renting in Singapore as an expat",
+    "slug": "hdb-vs-condo-expats",
+    "keyword": "hdb vs condo for expats",
+    "market": "SG",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Eligibility for renting HDB flats, condo facilities and costs, stamp duty on leases, diplomatic clause.",
+    "sources": [
+      "Housing & Development Board (HDB)",
+      "IRAS stamp duty on leases",
+      "URA rental statistics"
+    ],
+    "links": [
+      "/cities/singapore/",
+      "/cost-of-living/salary-to-live-comfortably-singapore/",
+      "/housing/upfront-rent-costs-moving-abroad/"
+    ]
+  },
+  {
+    "n": 22,
+    "wave": 1,
+    "pillar": "HOUSING",
+    "title": "Rental scams targeting people moving abroad, and how to spot them",
+    "slug": "rental-scams-moving-abroad",
+    "keyword": "rental scams abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Common patterns (pay before viewing, fake agents), verification steps per country, where to report.",
+    "sources": [
+      "Action Fraud (UK)",
+      "Canadian Anti-Fraud Centre",
+      "Scamwatch (Australia)",
+      "Dutch police / government scam guidance"
+    ],
+    "links": [
+      "/housing/renting-in-the-uk-newcomers/",
+      "/housing/renting-in-amsterdam-guide/",
+      "/relocation/international-relocation-checklist/"
+    ]
+  },
+  {
+    "n": 23,
+    "wave": 1,
+    "pillar": "HOUSING",
+    "title": "Deposits and upfront rent: what to budget for when you move abroad",
+    "slug": "upfront-rent-costs-moving-abroad",
+    "keyword": "upfront costs renting abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Table of deposit and advance-rent norms by launch country with official rules; how to budget them.",
+    "sources": [
+      "Official tenancy bodies for each launch country"
+    ],
+    "links": [
+      "/tools/relocation-budget-planner/",
+      "/housing/renting-in-the-uk-newcomers/",
+      "/housing/renting-in-dubai-guide/"
+    ]
+  },
+  {
+    "n": 24,
+    "wave": 1,
+    "pillar": "HOUSING",
+    "title": "Furnished or unfurnished? Choosing a rental when you relocate",
+    "slug": "furnished-vs-unfurnished-relocation",
+    "keyword": "furnished vs unfurnished rental",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Decision guide linked to shipping costs, lease length and resale; worked cost comparison.",
+    "sources": [
+      "Official tenancy bodies (what 'furnished' must include)"
+    ],
+    "links": [
+      "/relocation/ship-or-sell-furniture-moving-abroad/",
+      "/tools/relocation-budget-planner/",
+      "/housing/upfront-rent-costs-moving-abroad/"
+    ]
+  },
+  {
+    "n": 25,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "International relocation checklist: 12 weeks to moving day",
+    "slug": "international-relocation-checklist",
+    "keyword": "international relocation checklist",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Week-by-week checklist with documents, money, housing, school and admin tasks.",
+    "sources": [
+      "Official government 'moving abroad' guidance (GOV.UK living abroad, travel.state.gov)"
+    ],
+    "links": [
+      "/tools/relocation-budget-planner/",
+      "/relocation/cost-to-move-abroad/",
+      "/relocation/open-bank-account-before-moving-abroad/"
+    ]
+  },
+  {
+    "n": 26,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "How much does it cost to move abroad? Building your relocation budget",
+    "slug": "cost-to-move-abroad",
+    "keyword": "how much does it cost to move abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Categories of one-off costs with how to price each; worked example with the budget planner.",
+    "sources": [
+      "Official visa fee pages",
+      "Official tenancy deposit rules"
+    ],
+    "links": [
+      "/tools/relocation-budget-planner/",
+      "/housing/upfront-rent-costs-moving-abroad/",
+      "/cost-of-living/dewa-bills-explained/"
+    ]
+  },
+  {
+    "n": 27,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "Should you ship your furniture or sell it before moving abroad?",
+    "slug": "ship-or-sell-furniture-moving-abroad",
+    "keyword": "should i ship my furniture abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Decision framework: volume, replacement cost, customs allowances, timing.",
+    "sources": [
+      "Customs authorities' household goods relief (HMRC, CBSA, ABF, Dubai Customs)"
+    ],
+    "links": [
+      "/tools/relocation-budget-planner/",
+      "/relocation/compare-international-movers-quotes/",
+      "/housing/furnished-vs-unfurnished-relocation/"
+    ]
+  },
+  {
+    "n": 28,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "Moving from the UK to the UAE: a step-by-step plan",
+    "slug": "moving-uk-to-uae",
+    "keyword": "moving from uk to uae",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Timeline from offer to first month: visa via employer, attestation, housing, banking. Visa rules summarised with links.",
+    "sources": [
+      "UAE government portal (u.ae)",
+      "ICP",
+      "FCDO UAE travel advice (GOV.UK)"
+    ],
+    "links": [
+      "/relocation/uae-residence-visa-emirates-id-steps/",
+      "/housing/renting-in-dubai-guide/",
+      "/countries/united-arab-emirates/"
+    ]
+  },
+  {
+    "n": 29,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "Moving from the UK to Canada: a planning timeline",
+    "slug": "moving-uk-to-canada",
+    "keyword": "moving from uk to canada",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Routes overview (linked, not advised), timeline, money transfer, first steps on arrival.",
+    "sources": [
+      "IRCC (canada.ca)",
+      "GOV.UK living in Canada"
+    ],
+    "links": [
+      "/relocation/first-week-in-canada-checklist/",
+      "/housing/renting-in-toronto-newcomer/",
+      "/countries/canada/"
+    ]
+  },
+  {
+    "n": 30,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "Moving from the UK to Australia: a planning timeline",
+    "slug": "moving-uk-to-australia",
+    "keyword": "moving from uk to australia",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Visa options overview with official links, timeline, pensions note, arrival checklist.",
+    "sources": [
+      "Department of Home Affairs",
+      "GOV.UK living in Australia"
+    ],
+    "links": [
+      "/relocation/first-week-in-australia-checklist/",
+      "/housing/renting-in-sydney-guide/",
+      "/countries/australia/"
+    ]
+  },
+  {
+    "n": 31,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "Moving from the US to the UK: a planning timeline",
+    "slug": "moving-us-to-uk",
+    "keyword": "moving from us to uk",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Visa routes overview, US tax filing reminder (general), NHS surcharge, housing and banking.",
+    "sources": [
+      "GOV.UK visas",
+      "IRS: US citizens abroad",
+      "GOV.UK immigration health surcharge"
+    ],
+    "links": [
+      "/relocation/first-week-in-the-uk-checklist/",
+      "/housing/renting-in-the-uk-newcomers/",
+      "/countries/united-kingdom/"
+    ]
+  },
+  {
+    "n": 32,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "Moving from the US to Portugal: a planning timeline",
+    "slug": "moving-us-to-portugal",
+    "keyword": "moving from us to portugal",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Residence routes overview with AIMA links, NIF, banking, renting in Lisbon.",
+    "sources": [
+      "AIMA",
+      "Portuguese tax authority (NIF)",
+      "US Embassy Portugal"
+    ],
+    "links": [
+      "/housing/renting-in-lisbon-guide/",
+      "/cities/lisbon/",
+      "/countries/portugal/"
+    ]
+  },
+  {
+    "n": 33,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "UAE residence visa and Emirates ID: the steps after you land",
+    "slug": "uae-residence-visa-emirates-id-steps",
+    "keyword": "emirates id process",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Sequence: entry permit, medical, biometrics, Emirates ID; typical documents. 1-month review cycle.",
+    "sources": [
+      "ICP",
+      "UAE government portal (u.ae)"
+    ],
+    "links": [
+      "/relocation/moving-uk-to-uae/",
+      "/housing/renting-in-dubai-guide/",
+      "/lifestyle/uae-healthcare-explained/"
+    ]
+  },
+  {
+    "n": 34,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "Your first week in the UK: bank account, NI number and GP",
+    "slug": "first-week-in-the-uk-checklist",
+    "keyword": "things to do after moving to the uk",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Ordered checklist for week one with official links.",
+    "sources": [
+      "GOV.UK National Insurance number",
+      "NHS: register with a GP",
+      "GOV.UK BRP/eVisa"
+    ],
+    "links": [
+      "/housing/renting-in-the-uk-newcomers/",
+      "/lifestyle/register-gp-uk-newcomer/",
+      "/relocation/open-bank-account-before-moving-abroad/"
+    ]
+  },
+  {
+    "n": 35,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "Your first week in Canada: SIN, health card and bank account",
+    "slug": "first-week-in-canada-checklist",
+    "keyword": "things to do after arriving in canada",
+    "market": "CA",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Provincial health card waiting periods, SIN, phone, banking.",
+    "sources": [
+      "Service Canada (SIN)",
+      "Provincial health ministries"
+    ],
+    "links": [
+      "/housing/renting-in-toronto-newcomer/",
+      "/relocation/moving-uk-to-canada/",
+      "/relocation/open-bank-account-before-moving-abroad/"
+    ]
+  },
+  {
+    "n": 36,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "Your first week in Australia: TFN, Medicare and bank account",
+    "slug": "first-week-in-australia-checklist",
+    "keyword": "things to do after arriving in australia",
+    "market": "AU",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "TFN application, Medicare eligibility, banking, Opal/myki cards.",
+    "sources": [
+      "ATO (TFN)",
+      "Services Australia (Medicare)"
+    ],
+    "links": [
+      "/housing/renting-in-sydney-guide/",
+      "/relocation/moving-uk-to-australia/",
+      "/lifestyle/medicare-newcomers-australia/"
+    ]
+  },
+  {
+    "n": 37,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "Opening a bank account before you move abroad",
+    "slug": "open-bank-account-before-moving-abroad",
+    "keyword": "open bank account before moving abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "What's possible per launch country before arrival, documents, and interim options.",
+    "sources": [
+      "Central bank / financial regulator consumer pages (FCA, MAS, CBUAE)"
+    ],
+    "links": [
+      "/money/sending-money-abroad-fees/",
+      "/money/keep-home-bank-account-abroad/",
+      "/relocation/international-relocation-checklist/"
+    ]
+  },
+  {
+    "n": 38,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "Moving abroad with pets: costs, timelines and paperwork",
+    "slug": "moving-abroad-with-pets",
+    "keyword": "moving abroad with pets",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Import rules summary per launch country, rabies titre timelines, quarantine (AU), cost categories.",
+    "sources": [
+      "DAFF Australia",
+      "APHA / GOV.UK pet travel",
+      "CFIA Canada",
+      "UAE MOCCAE"
+    ],
+    "links": [
+      "/relocation/international-relocation-checklist/",
+      "/relocation/cost-to-move-abroad/",
+      "/tools/relocation-budget-planner/"
+    ]
+  },
+  {
+    "n": 39,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "International movers: how to get and compare quotes",
+    "slug": "compare-international-movers-quotes",
+    "keyword": "international movers quotes",
+    "market": "GLOBAL",
+    "intent": "commercial-investigation",
+    "immigration": false,
+    "angle": "How quotes are built (volume, door-to-door, insurance), red flags, questions to ask.",
+    "sources": [
+      "Consumer protection guidance (Citizens Advice, FTC)"
+    ],
+    "links": [
+      "/relocation/ship-or-sell-furniture-moving-abroad/",
+      "/relocation/cost-to-move-abroad/",
+      "/tools/relocation-budget-planner/"
+    ]
+  },
+  {
+    "n": 40,
+    "wave": 1,
+    "pillar": "RELOCATION",
+    "title": "Shipping your car abroad or buying locally: how to decide",
+    "slug": "ship-car-abroad-or-buy",
+    "keyword": "shipping car abroad worth it",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Import duties and compliance rules summary, worked comparison.",
+    "sources": [
+      "Customs authorities for launch countries"
+    ],
+    "links": [
+      "/relocation/cost-to-move-abroad/",
+      "/lifestyle/uae-driving-licence-exchange/",
+      "/lifestyle/exchange-foreign-driving-licence-uk/"
+    ]
+  },
+  {
+    "n": 41,
+    "wave": 2,
+    "pillar": "CAREER",
+    "title": "How UAE salary packages work: basic pay, housing and transport allowances",
+    "slug": "uae-salary-package-explained",
+    "keyword": "uae salary package breakdown",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Why basic salary matters (gratuity), typical allowance structures, what to check in the offer.",
+    "sources": [
+      "MOHRE (UAE labour law)",
+      "UAE government portal"
+    ],
+    "links": [
+      "/career/uae-end-of-service-gratuity/",
+      "/tools/salary-living-expense-calculator/",
+      "/cost-of-living/compare-job-offers-across-countries/"
+    ]
+  },
+  {
+    "n": 42,
+    "wave": 2,
+    "pillar": "CAREER",
+    "title": "End-of-service gratuity in the UAE explained",
+    "slug": "uae-end-of-service-gratuity",
+    "keyword": "uae gratuity calculation",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "How gratuity is calculated under current law, with worked examples; link to MOHRE calculator.",
+    "sources": [
+      "MOHRE end-of-service calculator",
+      "UAE Labour Law (Federal Decree-Law 33/2021)"
+    ],
+    "links": [
+      "/career/uae-salary-package-explained/",
+      "/money/uae-income-tax-explained/",
+      "/money/pensions-moving-abroad/"
+    ]
+  },
+  {
+    "n": 43,
+    "wave": 2,
+    "pillar": "CAREER",
+    "title": "Getting a job in Canada from abroad: what employers expect",
+    "slug": "job-in-canada-from-abroad",
+    "keyword": "how to get a job in canada from abroad",
+    "market": "CA",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Job Bank, credential recognition, Canadian-style CV, LMIA overview.",
+    "sources": [
+      "Job Bank (canada.ca)",
+      "IRCC work permits"
+    ],
+    "links": [
+      "/relocation/moving-uk-to-canada/",
+      "/career/cv-format-by-country/",
+      "/relocation/first-week-in-canada-checklist/"
+    ]
+  },
+  {
+    "n": 44,
+    "wave": 2,
+    "pillar": "CAREER",
+    "title": "How to get a job in Dubai from the UK",
+    "slug": "job-in-dubai-from-uk",
+    "keyword": "how to get a job in dubai from uk",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Recruitment norms, attestation of degrees, offer letters and visa sponsorship.",
+    "sources": [
+      "MOHRE",
+      "UAE government portal",
+      "FCDO legalisation service"
+    ],
+    "links": [
+      "/relocation/moving-uk-to-uae/",
+      "/career/uae-salary-package-explained/",
+      "/career/cv-format-by-country/"
+    ]
+  },
+  {
+    "n": 45,
+    "wave": 2,
+    "pillar": "CAREER",
+    "title": "UK Skilled Worker visa salary thresholds explained",
+    "slug": "uk-skilled-worker-salary-threshold",
+    "keyword": "skilled worker visa salary threshold",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "How the general and occupation thresholds interact; always link to the current GOV.UK figures. 1-month review.",
+    "sources": [
+      "GOV.UK Skilled Worker visa",
+      "Home Office immigration rules appendix"
+    ],
+    "links": [
+      "/relocation/moving-us-to-uk/",
+      "/career/cv-format-by-country/",
+      "/cost-of-living/salary-to-live-comfortably-london/"
+    ]
+  },
+  {
+    "n": 46,
+    "wave": 2,
+    "pillar": "CAREER",
+    "title": "Singapore Employment Pass: the COMPASS framework in plain English",
+    "slug": "singapore-compass-framework",
+    "keyword": "compass framework singapore",
+    "market": "SG",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "How points are assessed, qualifying salary, where to check; 1-month review.",
+    "sources": [
+      "Ministry of Manpower (COMPASS)"
+    ],
+    "links": [
+      "/cost-of-living/salary-to-live-comfortably-singapore/",
+      "/housing/hdb-vs-condo-expats/",
+      "/career/uk-skilled-worker-salary-threshold/"
+    ]
+  },
+  {
+    "n": 47,
+    "wave": 2,
+    "pillar": "CAREER",
+    "title": "Negotiating a relocation package: what to ask for",
+    "slug": "negotiate-relocation-package",
+    "keyword": "relocation package negotiation",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Checklist of components (flights, shipping, temporary housing, school fees, tax support) and how to frame asks.",
+    "sources": [
+      "Tax authorities on taxable relocation benefits (HMRC, CRA)"
+    ],
+    "links": [
+      "/relocation/cost-to-move-abroad/",
+      "/cost-of-living/compare-job-offers-across-countries/",
+      "/tools/relocation-budget-planner/"
+    ]
+  },
+  {
+    "n": 48,
+    "wave": 2,
+    "pillar": "CAREER",
+    "title": "Working remotely from another country: what to check first",
+    "slug": "working-remotely-from-abroad",
+    "keyword": "working remotely from another country",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Employer permission, right to work, tax and social security questions; signpost official sources.",
+    "sources": [
+      "GOV.UK working abroad",
+      "OECD guidance on remote work and tax residence"
+    ],
+    "links": [
+      "/money/uk-statutory-residence-test/",
+      "/money/pensions-moving-abroad/",
+      "/money/currency-risk-expats/"
+    ]
+  },
+  {
+    "n": 49,
+    "wave": 2,
+    "pillar": "CAREER",
+    "title": "CV formats by country: UK, US, Canada, Australia and the UAE",
+    "slug": "cv-format-by-country",
+    "keyword": "cv format by country",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Length, photo, personal details norms, and examples; based on official job-board guidance.",
+    "sources": [
+      "Job Bank (Canada)",
+      "National Careers Service (UK)",
+      "Workforce Australia"
+    ],
+    "links": [
+      "/career/job-in-canada-from-abroad/",
+      "/career/job-in-dubai-from-uk/",
+      "/career/negotiate-relocation-package/"
+    ]
+  },
+  {
+    "n": 50,
+    "wave": 2,
+    "pillar": "CAREER",
+    "title": "Notice periods, probation and contracts: how they differ abroad",
+    "slug": "employment-contracts-abroad-differences",
+    "keyword": "employment contract differences by country",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Comparison table of statutory minimums in launch countries with links.",
+    "sources": [
+      "GOV.UK employment rights",
+      "MOHRE",
+      "MOM Singapore",
+      "Fair Work Ombudsman"
+    ],
+    "links": [
+      "/career/uae-salary-package-explained/",
+      "/career/uae-end-of-service-gratuity/",
+      "/career/negotiate-relocation-package/"
+    ]
+  },
+  {
+    "n": 51,
+    "wave": 2,
+    "pillar": "MONEY",
+    "title": "How international money transfer fees and exchange-rate margins work",
+    "slug": "sending-money-abroad-fees",
+    "keyword": "how international money transfer fees work",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Explain margin vs fee with worked examples; how to compare providers without naming 'best'.",
+    "sources": [
+      "FCA / Bank of England consumer guidance",
+      "World Bank Remittance Prices Worldwide"
+    ],
+    "links": [
+      "/money/currency-risk-expats/",
+      "/relocation/open-bank-account-before-moving-abroad/",
+      "/tools/city-comparison/"
+    ]
+  },
+  {
+    "n": 52,
+    "wave": 2,
+    "pillar": "MONEY",
+    "title": "Emergency fund for moving abroad: how much to save",
+    "slug": "emergency-fund-moving-abroad",
+    "keyword": "how much to save before moving abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Method: months of essentials plus one-off costs; worked examples by city.",
+    "sources": [
+      "National statistics offices (household spending)"
+    ],
+    "links": [
+      "/tools/relocation-budget-planner/",
+      "/relocation/cost-to-move-abroad/",
+      "/money/first-three-months-abroad-budget/"
+    ]
+  },
+  {
+    "n": 53,
+    "wave": 2,
+    "pillar": "MONEY",
+    "title": "Building a credit history in a new country",
+    "slug": "build-credit-history-new-country",
+    "keyword": "build credit history new country",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "How credit files work in UK, Canada, Australia, UAE; first steps.",
+    "sources": [
+      "FCA (UK)",
+      "Financial Consumer Agency of Canada",
+      "AECB (UAE)",
+      "OAIC credit reporting (Australia)"
+    ],
+    "links": [
+      "/relocation/open-bank-account-before-moving-abroad/",
+      "/money/keep-home-bank-account-abroad/",
+      "/housing/renting-in-the-uk-newcomers/"
+    ]
+  },
+  {
+    "n": 54,
+    "wave": 2,
+    "pillar": "MONEY",
+    "title": "Does the UAE have income tax? What newcomers should know",
+    "slug": "uae-income-tax-explained",
+    "keyword": "does uae have income tax",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "No personal income tax on salaries (state current position), VAT, corporate tax distinction, home-country tax still applies. General info only.",
+    "sources": [
+      "UAE Ministry of Finance",
+      "Federal Tax Authority"
+    ],
+    "links": [
+      "/money/uk-statutory-residence-test/",
+      "/career/uae-salary-package-explained/",
+      "/where-to-live/tax-free-salary-countries-explained/"
+    ]
+  },
+  {
+    "n": 55,
+    "wave": 2,
+    "pillar": "MONEY",
+    "title": "The UK Statutory Residence Test in plain English",
+    "slug": "uk-statutory-residence-test",
+    "keyword": "statutory residence test explained",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "How the automatic tests and ties work; signpost HMRC RDR3; not advice.",
+    "sources": [
+      "HMRC RDR3 guidance",
+      "GOV.UK tax on foreign income"
+    ],
+    "links": [
+      "/money/uae-income-tax-explained/",
+      "/money/pensions-moving-abroad/",
+      "/career/working-remotely-from-abroad/"
+    ]
+  },
+  {
+    "n": 56,
+    "wave": 2,
+    "pillar": "MONEY",
+    "title": "What happens to your pension when you move abroad",
+    "slug": "pensions-moving-abroad",
+    "keyword": "what happens to my pension if i move abroad",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "State pension abroad (frozen vs uprated countries), workplace pensions, questions to ask a regulated adviser.",
+    "sources": [
+      "GOV.UK State Pension if you retire abroad",
+      "MoneyHelper"
+    ],
+    "links": [
+      "/money/uk-statutory-residence-test/",
+      "/career/uae-end-of-service-gratuity/",
+      "/relocation/moving-uk-to-australia/"
+    ]
+  },
+  {
+    "n": 57,
+    "wave": 2,
+    "pillar": "MONEY",
+    "title": "Currency risk when your salary and costs are in different currencies",
+    "slug": "currency-risk-expats",
+    "keyword": "currency risk expats",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Explain with historical official reference rates; practical ways to reduce exposure; no product advice.",
+    "sources": [
+      "Central bank reference rates (ECB, Bank of England)"
+    ],
+    "links": [
+      "/money/sending-money-abroad-fees/",
+      "/tools/city-comparison/",
+      "/cost-of-living/compare-job-offers-across-countries/"
+    ]
+  },
+  {
+    "n": 58,
+    "wave": 2,
+    "pillar": "MONEY",
+    "title": "Health insurance abroad: local plans vs international cover",
+    "slug": "expat-health-insurance-local-vs-international",
+    "keyword": "international health insurance vs local",
+    "market": "GLOBAL",
+    "intent": "commercial-investigation",
+    "immigration": false,
+    "angle": "Mandatory schemes by launch country (UAE, NL), public system access, what to compare.",
+    "sources": [
+      "Dubai Health Authority",
+      "Dutch government (zorgverzekering)",
+      "Services Australia Medicare"
+    ],
+    "links": [
+      "/lifestyle/uae-healthcare-explained/",
+      "/lifestyle/register-gp-uk-newcomer/",
+      "/lifestyle/medicare-newcomers-australia/"
+    ]
+  },
+  {
+    "n": 59,
+    "wave": 2,
+    "pillar": "MONEY",
+    "title": "Budgeting your first three months abroad",
+    "slug": "first-three-months-abroad-budget",
+    "keyword": "budget first months abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Cash-flow view: before first salary, deposits, temporary housing.",
+    "sources": [
+      "National statistics offices"
+    ],
+    "links": [
+      "/tools/relocation-budget-planner/",
+      "/money/emergency-fund-moving-abroad/",
+      "/housing/upfront-rent-costs-moving-abroad/"
+    ]
+  },
+  {
+    "n": 60,
+    "wave": 2,
+    "pillar": "MONEY",
+    "title": "Keeping your home bank account after you move abroad",
+    "slug": "keep-home-bank-account-abroad",
+    "keyword": "can i keep my uk bank account if i move abroad",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Bank policies vary; regulatory reasons; options. Based on FCA/consumer guidance.",
+    "sources": [
+      "FCA",
+      "MoneyHelper"
+    ],
+    "links": [
+      "/relocation/open-bank-account-before-moving-abroad/",
+      "/money/build-credit-history-new-country/",
+      "/money/sending-money-abroad-fees/"
+    ]
+  },
+  {
+    "n": 61,
+    "wave": 2,
+    "pillar": "COST_OF_LIVING",
+    "title": "What salary do you need to live comfortably in Manchester?",
+    "slug": "salary-to-live-comfortably-manchester",
+    "keyword": "salary needed to live comfortably in manchester",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Manchester' (owned by the data page).",
+    "sources": [
+      "Office for National Statistics (earnings, private rents); HMRC income tax rates"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/manchester/",
+      "/cities/manchester/cost-of-living/"
+    ]
+  },
+  {
+    "n": 62,
+    "wave": 2,
+    "pillar": "COST_OF_LIVING",
+    "title": "What salary do you need to live comfortably in Abu Dhabi?",
+    "slug": "salary-to-live-comfortably-abu-dhabi",
+    "keyword": "salary needed to live comfortably in abu dhabi",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Abu Dhabi' (owned by the data page).",
+    "sources": [
+      "Statistics Centre Abu Dhabi; ADDC/TAQA utility tariffs"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/abu-dhabi/",
+      "/cities/abu-dhabi/cost-of-living/"
+    ]
+  },
+  {
+    "n": 63,
+    "wave": 2,
+    "pillar": "COST_OF_LIVING",
+    "title": "What salary do you need to live comfortably in Vancouver?",
+    "slug": "salary-to-live-comfortably-vancouver",
+    "keyword": "salary needed to live comfortably in vancouver",
+    "market": "CA",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Vancouver' (owned by the data page).",
+    "sources": [
+      "Statistics Canada; CMHC rental market report; BC and federal tax rates (CRA)"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/vancouver/",
+      "/cities/vancouver/cost-of-living/"
+    ]
+  },
+  {
+    "n": 64,
+    "wave": 2,
+    "pillar": "COST_OF_LIVING",
+    "title": "What salary do you need to live comfortably in Melbourne?",
+    "slug": "salary-to-live-comfortably-melbourne",
+    "keyword": "salary needed to live comfortably in melbourne",
+    "market": "AU",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Melbourne' (owned by the data page).",
+    "sources": [
+      "Australian Bureau of Statistics; Homes Victoria rental report; ATO tax rates"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/melbourne/",
+      "/cities/melbourne/cost-of-living/"
+    ]
+  },
+  {
+    "n": 65,
+    "wave": 2,
+    "pillar": "COST_OF_LIVING",
+    "title": "What salary do you need to live comfortably in Lisbon?",
+    "slug": "salary-to-live-comfortably-lisbon",
+    "keyword": "salary needed to live comfortably in lisbon",
+    "market": "PT",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Build three budgets (single, couple, family) from verified figures, define 'comfortable' explicitly, and show take-home pay needed after tax. Not 'cost of living in Lisbon' (owned by the data page).",
+    "sources": [
+      "Statistics Portugal (INE) earnings and rents; Autoridade Tributária tax rates"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/lisbon/",
+      "/cities/lisbon/cost-of-living/"
+    ]
+  },
+  {
+    "n": 66,
+    "wave": 2,
+    "pillar": "COST_OF_LIVING",
+    "title": "Monthly budget for a single person in Singapore",
+    "slug": "monthly-budget-single-person-singapore",
+    "keyword": "monthly budget single person singapore",
+    "market": "SG",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Line-by-line budget, HDB room vs condo studio scenarios.",
+    "sources": [
+      "SingStat",
+      "URA/HDB rental data",
+      "SP Group tariffs"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cost-of-living/salary-to-live-comfortably-singapore/",
+      "/housing/hdb-vs-condo-expats/"
+    ]
+  },
+  {
+    "n": 67,
+    "wave": 2,
+    "pillar": "COST_OF_LIVING",
+    "title": "Monthly budget for a single person in Toronto",
+    "slug": "monthly-budget-single-person-toronto",
+    "keyword": "monthly budget single person toronto",
+    "market": "CA",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Line-by-line budget, TTC, utilities, renters insurance.",
+    "sources": [
+      "Statistics Canada",
+      "CMHC",
+      "TTC fares"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cost-of-living/salary-to-live-comfortably-toronto/",
+      "/housing/renting-in-toronto-newcomer/"
+    ]
+  },
+  {
+    "n": 68,
+    "wave": 2,
+    "pillar": "HOUSING",
+    "title": "Renting in Lisbon: contracts, deposits and finding a flat",
+    "slug": "renting-in-lisbon-guide",
+    "keyword": "renting in lisbon",
+    "market": "PT",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Contract registration, deposits and guarantor norms, NIF requirement.",
+    "sources": [
+      "Portal da Habitação",
+      "Autoridade Tributária"
+    ],
+    "links": [
+      "/cities/lisbon/",
+      "/relocation/moving-us-to-portugal/",
+      "/housing/upfront-rent-costs-moving-abroad/"
+    ]
+  },
+  {
+    "n": 69,
+    "wave": 2,
+    "pillar": "HOUSING",
+    "title": "Renting in Vancouver: the Residential Tenancy Branch and your rights",
+    "slug": "renting-in-vancouver-guide",
+    "keyword": "renting in vancouver",
+    "market": "CA",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "BC rules on deposits, allowable rent increases, applications.",
+    "sources": [
+      "BC Residential Tenancy Branch",
+      "CMHC"
+    ],
+    "links": [
+      "/cities/vancouver/",
+      "/cost-of-living/salary-to-live-comfortably-vancouver/",
+      "/housing/upfront-rent-costs-moving-abroad/"
+    ]
+  },
+  {
+    "n": 70,
+    "wave": 2,
+    "pillar": "HOUSING",
+    "title": "Buying or renting after a move abroad: the break-even question",
+    "slug": "buy-or-rent-after-moving-abroad",
+    "keyword": "should i buy or rent after moving abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Framework: time horizon, transaction costs by country, foreign buyer rules (summarised with links).",
+    "sources": [
+      "Stamp duty / transfer tax pages (HMRC, IRAS, DLD)"
+    ],
+    "links": [
+      "/housing/upfront-rent-costs-moving-abroad/",
+      "/housing/furnished-vs-unfurnished-relocation/",
+      "/money/pensions-moving-abroad/"
+    ]
+  },
+  {
+    "n": 71,
+    "wave": 3,
+    "pillar": "EDUCATION",
+    "title": "International schools in Dubai: fees, KHDA ratings and how to choose",
+    "slug": "international-schools-dubai-fees-ratings",
+    "keyword": "international schools dubai fees",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Use KHDA ratings and fee framework; how to read inspection reports.",
+    "sources": [
+      "KHDA (Knowledge and Human Development Authority)"
+    ],
+    "links": [
+      "/cities/dubai/",
+      "/education/international-vs-local-schools/",
+      "/education/moving-abroad-with-kids/"
+    ]
+  },
+  {
+    "n": 72,
+    "wave": 3,
+    "pillar": "EDUCATION",
+    "title": "International or local school? Choosing when you relocate",
+    "slug": "international-vs-local-schools",
+    "keyword": "international vs local schools",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Curriculum continuity, cost, language, admissions timing.",
+    "sources": [
+      "Ministries of education for launch countries"
+    ],
+    "links": [
+      "/education/international-schools-dubai-fees-ratings/",
+      "/education/moving-abroad-with-kids/",
+      "/education/choose-neighbourhood-schools/"
+    ]
+  },
+  {
+    "n": 73,
+    "wave": 3,
+    "pillar": "EDUCATION",
+    "title": "Moving abroad with children: a planning checklist",
+    "slug": "moving-abroad-with-kids",
+    "keyword": "moving abroad with children",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Documents, school timing, healthcare registration, settling in.",
+    "sources": [
+      "GOV.UK, IRCC, Home Affairs pages on dependants"
+    ],
+    "links": [
+      "/relocation/international-relocation-checklist/",
+      "/education/international-vs-local-schools/",
+      "/education/childcare-costs-abroad/"
+    ]
+  },
+  {
+    "n": 74,
+    "wave": 3,
+    "pillar": "EDUCATION",
+    "title": "Childcare costs abroad: what to budget for under-3s",
+    "slug": "childcare-costs-abroad",
+    "keyword": "childcare costs abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Official subsidy schemes and fee data per launch country.",
+    "sources": [
+      "GOV.UK Childcare Choices",
+      "Canada-wide early learning",
+      "Australian Child Care Subsidy"
+    ],
+    "links": [
+      "/education/moving-abroad-with-kids/",
+      "/cost-of-living/family-budget-london/",
+      "/tools/salary-living-expense-calculator/"
+    ]
+  },
+  {
+    "n": 75,
+    "wave": 3,
+    "pillar": "EDUCATION",
+    "title": "UK school admissions for children arriving from abroad",
+    "slug": "uk-school-admissions-from-abroad",
+    "keyword": "school admissions uk moving from abroad",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "In-year admissions, council process, eligibility.",
+    "sources": [
+      "GOV.UK school admissions",
+      "Local council admissions pages"
+    ],
+    "links": [
+      "/cost-of-living/family-budget-london/",
+      "/relocation/first-week-in-the-uk-checklist/",
+      "/education/moving-abroad-with-kids/"
+    ]
+  },
+  {
+    "n": 76,
+    "wave": 3,
+    "pillar": "EDUCATION",
+    "title": "Schools in Singapore for expat families",
+    "slug": "singapore-schools-expat",
+    "keyword": "schools in singapore for expats",
+    "market": "SG",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Local school places for foreigners (AEIS), international schools, costs.",
+    "sources": [
+      "Ministry of Education Singapore"
+    ],
+    "links": [
+      "/cost-of-living/salary-to-live-comfortably-singapore/",
+      "/housing/hdb-vs-condo-expats/",
+      "/education/international-vs-local-schools/"
+    ]
+  },
+  {
+    "n": 77,
+    "wave": 3,
+    "pillar": "EDUCATION",
+    "title": "Studying in Canada or Australia: costs and work rights compared",
+    "slug": "study-canada-vs-australia",
+    "keyword": "study in canada vs australia",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Tuition, living cost requirements, work-hour limits, post-study routes. 1-month review.",
+    "sources": [
+      "IRCC study permits",
+      "Department of Home Affairs student visa"
+    ],
+    "links": [
+      "/relocation/moving-uk-to-canada/",
+      "/relocation/moving-uk-to-australia/",
+      "/money/emergency-fund-moving-abroad/"
+    ]
+  },
+  {
+    "n": 78,
+    "wave": 3,
+    "pillar": "EDUCATION",
+    "title": "Choosing a neighbourhood around schools after a move",
+    "slug": "choose-neighbourhood-schools",
+    "keyword": "choosing a neighbourhood for schools",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Catchments vs choice systems in launch countries; commute trade-offs.",
+    "sources": [
+      "Official school-finder tools (GOV.UK, KHDA, MOE)"
+    ],
+    "links": [
+      "/education/international-schools-dubai-fees-ratings/",
+      "/education/uk-school-admissions-from-abroad/",
+      "/housing/upfront-rent-costs-moving-abroad/"
+    ]
+  },
+  {
+    "n": 79,
+    "wave": 3,
+    "pillar": "LIFESTYLE",
+    "title": "Healthcare in the UAE: mandatory insurance and how it works",
+    "slug": "uae-healthcare-explained",
+    "keyword": "uae healthcare system for expats",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Mandatory insurance by emirate, employer obligations, accessing care.",
+    "sources": [
+      "Dubai Health Authority",
+      "Department of Health Abu Dhabi"
+    ],
+    "links": [
+      "/money/expat-health-insurance-local-vs-international/",
+      "/relocation/uae-residence-visa-emirates-id-steps/",
+      "/relocation/moving-uk-to-uae/"
+    ]
+  },
+  {
+    "n": 80,
+    "wave": 3,
+    "pillar": "LIFESTYLE",
+    "title": "Registering with a GP in the UK as a newcomer",
+    "slug": "register-gp-uk-newcomer",
+    "keyword": "how to register with a gp uk",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Step-by-step, who can register, immigration health surcharge link.",
+    "sources": [
+      "NHS: how to register with a GP"
+    ],
+    "links": [
+      "/relocation/first-week-in-the-uk-checklist/",
+      "/money/expat-health-insurance-local-vs-international/",
+      "/relocation/moving-us-to-uk/"
+    ]
+  },
+  {
+    "n": 81,
+    "wave": 3,
+    "pillar": "LIFESTYLE",
+    "title": "Medicare for newcomers to Australia: who qualifies",
+    "slug": "medicare-newcomers-australia",
+    "keyword": "medicare eligibility new migrants",
+    "market": "AU",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Eligibility, reciprocal agreements, enrolment.",
+    "sources": [
+      "Services Australia"
+    ],
+    "links": [
+      "/relocation/first-week-in-australia-checklist/",
+      "/money/expat-health-insurance-local-vs-international/",
+      "/relocation/moving-uk-to-australia/"
+    ]
+  },
+  {
+    "n": 82,
+    "wave": 3,
+    "pillar": "LIFESTYLE",
+    "title": "Getting a UAE driving licence: exchange or tests",
+    "slug": "uae-driving-licence-exchange",
+    "keyword": "uae driving licence exchange",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Eligible countries for direct exchange, process, costs (official fees).",
+    "sources": [
+      "RTA Dubai",
+      "Abu Dhabi Police / ITC"
+    ],
+    "links": [
+      "/relocation/ship-car-abroad-or-buy/",
+      "/relocation/moving-uk-to-uae/",
+      "/lifestyle/exchange-foreign-driving-licence-uk/"
+    ]
+  },
+  {
+    "n": 83,
+    "wave": 3,
+    "pillar": "LIFESTYLE",
+    "title": "Exchanging a foreign driving licence in the UK",
+    "slug": "exchange-foreign-driving-licence-uk",
+    "keyword": "exchange foreign driving licence uk",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Designated countries, 12-month rule, process.",
+    "sources": [
+      "GOV.UK exchange a foreign driving licence (DVLA)"
+    ],
+    "links": [
+      "/relocation/ship-car-abroad-or-buy/",
+      "/relocation/first-week-in-the-uk-checklist/",
+      "/lifestyle/uae-driving-licence-exchange/"
+    ]
+  },
+  {
+    "n": 84,
+    "wave": 3,
+    "pillar": "LIFESTYLE",
+    "title": "Culture shock and settling in: practical steps for the first year",
+    "slug": "culture-shock-settling-in",
+    "keyword": "culture shock moving abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Stages, practical routines, when to seek support (signpost services, no clinical advice).",
+    "sources": [
+      "Government newcomer services (Settlement.org, GOV.UK)"
+    ],
+    "links": [
+      "/lifestyle/making-friends-after-moving-abroad/",
+      "/education/moving-abroad-with-kids/",
+      "/relocation/repatriation-moving-back-home/"
+    ]
+  },
+  {
+    "n": 85,
+    "wave": 3,
+    "pillar": "LIFESTYLE",
+    "title": "Making friends after moving abroad",
+    "slug": "making-friends-after-moving-abroad",
+    "keyword": "making friends after moving abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Practical, experience-led guide; community and newcomer programmes.",
+    "sources": [
+      "Government newcomer programmes"
+    ],
+    "links": [
+      "/lifestyle/culture-shock-settling-in/",
+      "/education/moving-abroad-with-kids/",
+      "/where-to-live/relocation-scouting-trip-checklist/"
+    ]
+  },
+  {
+    "n": 86,
+    "wave": 3,
+    "pillar": "LIFESTYLE",
+    "title": "How climate should factor into where you live",
+    "slug": "climate-choosing-where-to-live",
+    "keyword": "climate when choosing where to live",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Use official climate normals; heat, daylight, seasonality and cost impacts.",
+    "sources": [
+      "National meteorological services (Met Office, BoM, NCM UAE)"
+    ],
+    "links": [
+      "/where-to-live/how-to-choose-a-country-to-move-to/",
+      "/cost-of-living/dewa-bills-explained/",
+      "/cities/"
+    ]
+  },
+  {
+    "n": 87,
+    "wave": 3,
+    "pillar": "WHERE_TO_LIVE",
+    "title": "Choosing a city as an English speaker moving abroad: a decision framework",
+    "slug": "choosing-a-city-english-speakers",
+    "keyword": "best cities for english speakers to move to",
+    "market": "GLOBAL",
+    "intent": "commercial-investigation",
+    "immigration": false,
+    "angle": "Framework not a ranking: language, work rights, cost, climate; uses our verified data.",
+    "sources": [
+      "OECD Better Life Index",
+      "National statistics offices"
+    ],
+    "links": [
+      "/tools/city-comparison/",
+      "/where-to-live/how-to-choose-a-country-to-move-to/",
+      "/where-to-live/quality-of-life-index-explained/"
+    ]
+  },
+  {
+    "n": 88,
+    "wave": 3,
+    "pillar": "WHERE_TO_LIVE",
+    "title": "How to choose a country to move to: a step-by-step framework",
+    "slug": "how-to-choose-a-country-to-move-to",
+    "keyword": "how to choose a country to move to",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Weighted decision matrix with downloadable worksheet; links to official visa pages.",
+    "sources": [
+      "OECD Better Life Index",
+      "Official immigration portals"
+    ],
+    "links": [
+      "/where-to-live/choosing-a-city-english-speakers/",
+      "/where-to-live/quality-of-life-index-explained/",
+      "/where-to-live/relocation-scouting-trip-checklist/"
+    ]
+  },
+  {
+    "n": 89,
+    "wave": 3,
+    "pillar": "WHERE_TO_LIVE",
+    "title": "Where could you afford to live on a £50,000 salary?",
+    "slug": "where-can-i-afford-50000-salary",
+    "keyword": "where can i live on 50k salary",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Use the calculator across launch cities with verified data; explain assumptions.",
+    "sources": [
+      "ONS earnings",
+      "National tax authorities"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/tools/city-comparison/",
+      "/cost-of-living/compare-job-offers-across-countries/"
+    ]
+  },
+  {
+    "n": 90,
+    "wave": 3,
+    "pillar": "WHERE_TO_LIVE",
+    "title": "'Tax-free salary' destinations: what tax-free really means",
+    "slug": "tax-free-salary-countries-explained",
+    "keyword": "tax free salary countries",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Personal income tax vs other taxes and costs; home-country tax residence caveat.",
+    "sources": [
+      "UAE Ministry of Finance",
+      "HMRC residence guidance"
+    ],
+    "links": [
+      "/money/uae-income-tax-explained/",
+      "/money/uk-statutory-residence-test/",
+      "/career/uae-salary-package-explained/"
+    ]
+  },
+  {
+    "n": 91,
+    "wave": 3,
+    "pillar": "WHERE_TO_LIVE",
+    "title": "Quality-of-life indexes explained: what they measure and what they miss",
+    "slug": "quality-of-life-index-explained",
+    "keyword": "quality of life index explained",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Compare methodologies of official/intergovernmental indexes; how to use them.",
+    "sources": [
+      "OECD Better Life Index",
+      "UN Human Development Index"
+    ],
+    "links": [
+      "/where-to-live/how-to-choose-a-country-to-move-to/",
+      "/where-to-live/choosing-a-city-english-speakers/",
+      "/where-to-live/work-life-balance-abroad/"
+    ]
+  },
+  {
+    "n": 92,
+    "wave": 3,
+    "pillar": "WHERE_TO_LIVE",
+    "title": "Moving abroad for a better work-life balance: what the data shows",
+    "slug": "work-life-balance-abroad",
+    "keyword": "countries with best work life balance",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "OECD hours worked and leave data; caveats.",
+    "sources": [
+      "OECD Better Life Index (work-life balance)",
+      "OECD hours worked"
+    ],
+    "links": [
+      "/where-to-live/quality-of-life-index-explained/",
+      "/career/working-remotely-from-abroad/",
+      "/where-to-live/choosing-a-city-english-speakers/"
+    ]
+  },
+  {
+    "n": 93,
+    "wave": 3,
+    "pillar": "WHERE_TO_LIVE",
+    "title": "How to read city crime and safety statistics",
+    "slug": "read-city-crime-statistics",
+    "keyword": "how to read crime statistics",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Why rankings mislead; using police and statistics-office data.",
+    "sources": [
+      "ONS crime statistics",
+      "Statistics Canada",
+      "ABS crime victimisation"
+    ],
+    "links": [
+      "/where-to-live/how-to-choose-a-country-to-move-to/",
+      "/where-to-live/relocation-scouting-trip-checklist/",
+      "/where-to-live/quality-of-life-index-explained/"
+    ]
+  },
+  {
+    "n": 94,
+    "wave": 3,
+    "pillar": "WHERE_TO_LIVE",
+    "title": "Planning a scouting trip before you move",
+    "slug": "relocation-scouting-trip-checklist",
+    "keyword": "relocation scouting trip checklist",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "What to test in a week: commute, neighbourhoods, schools, prices.",
+    "sources": [
+      "Official tourism/transport authorities"
+    ],
+    "links": [
+      "/relocation/international-relocation-checklist/",
+      "/where-to-live/choosing-a-city-english-speakers/",
+      "/education/choose-neighbourhood-schools/"
+    ]
+  },
+  {
+    "n": 95,
+    "wave": 3,
+    "pillar": "RELOCATION",
+    "title": "Moving from the UK to Singapore: a planning timeline",
+    "slug": "moving-uk-to-singapore",
+    "keyword": "moving from uk to singapore",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Pass types overview via MOM, housing, schools, banking.",
+    "sources": [
+      "Ministry of Manpower",
+      "ICA"
+    ],
+    "links": [
+      "/career/singapore-compass-framework/",
+      "/housing/hdb-vs-condo-expats/",
+      "/cities/singapore/"
+    ]
+  },
+  {
+    "n": 96,
+    "wave": 3,
+    "pillar": "RELOCATION",
+    "title": "Moving from the UK to the Netherlands: a planning timeline",
+    "slug": "moving-uk-to-netherlands",
+    "keyword": "moving from uk to netherlands",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Residence routes after Brexit, BRP registration, 30% ruling overview, housing.",
+    "sources": [
+      "IND",
+      "Belastingdienst",
+      "Government.nl"
+    ],
+    "links": [
+      "/housing/renting-in-amsterdam-guide/",
+      "/cities/amsterdam/",
+      "/countries/netherlands/"
+    ]
+  },
+  {
+    "n": 97,
+    "wave": 3,
+    "pillar": "RELOCATION",
+    "title": "Moving from the US to Canada: a planning timeline",
+    "slug": "moving-us-to-canada",
+    "keyword": "moving from us to canada",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Routes overview, cross-border tax reminder, healthcare waiting periods.",
+    "sources": [
+      "IRCC",
+      "CRA",
+      "IRS US citizens abroad"
+    ],
+    "links": [
+      "/relocation/first-week-in-canada-checklist/",
+      "/housing/renting-in-toronto-newcomer/",
+      "/countries/canada/"
+    ]
+  },
+  {
+    "n": 98,
+    "wave": 3,
+    "pillar": "RELOCATION",
+    "title": "Moving from the UK to Ireland: a planning timeline",
+    "slug": "moving-uk-to-ireland",
+    "keyword": "moving from uk to ireland",
+    "market": "GB",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Common Travel Area rights, PPS number, renting in Dublin.",
+    "sources": [
+      "Citizens Information",
+      "Irish Immigration Service",
+      "GOV.UK CTA"
+    ],
+    "links": [
+      "/housing/renting-in-dublin-guide/",
+      "/cities/dublin/",
+      "/countries/ireland/"
+    ]
+  },
+  {
+    "n": 99,
+    "wave": 3,
+    "pillar": "RELOCATION",
+    "title": "Moving back home: planning repatriation",
+    "slug": "repatriation-moving-back-home",
+    "keyword": "moving back home after living abroad",
+    "market": "GLOBAL",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Reverse checklist: tax residence exit, gratuity, closing accounts, shipping, re-registering.",
+    "sources": [
+      "GOV.UK returning to the UK",
+      "HMRC P85"
+    ],
+    "links": [
+      "/career/uae-end-of-service-gratuity/",
+      "/money/uk-statutory-residence-test/",
+      "/relocation/international-relocation-checklist/"
+    ]
+  },
+  {
+    "n": 100,
+    "wave": 3,
+    "pillar": "COST_OF_LIVING",
+    "title": "Monthly budget for a family in Dubai",
+    "slug": "family-budget-dubai",
+    "keyword": "cost of living family dubai",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Family budget with school fees (KHDA), housing, insurance and utilities.",
+    "sources": [
+      "Dubai Statistics Center",
+      "KHDA fees",
+      "DLD rental index",
+      "DEWA"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/education/international-schools-dubai-fees-ratings/",
+      "/cost-of-living/monthly-budget-single-person-dubai/"
+    ]
+  },
+  {
+    "n": 101,
+    "wave": 4,
+    "pillar": "COST_OF_LIVING",
+    "title": "Salary needed to live comfortably in New York City",
+    "slug": "salary-to-live-comfortably-new-york",
+    "keyword": "salary to live comfortably in new york",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "For newcomers and movers: build a monthly NYC budget from official data (Census ACS rents, BLS consumer expenditure / CPI for NY area, MTA fares, NY State + NYC + federal income tax), then show the gross salary it implies for a single renter and a couple. Borough differences where official data allows.",
+    "sources": [
+      "US Census Bureau ACS",
+      "BLS (CPI New York area, Consumer Expenditure)",
+      "MTA fares",
+      "IRS tax brackets",
+      "NY State Department of Taxation and Finance",
+      "NYC Department of Finance"
+    ],
+    "links": [
+      "/cost-of-living/compare-job-offers-across-countries/",
+      "/cost-of-living/hidden-costs-living-abroad/",
+      "/tools/salary-living-expense-calculator/"
+    ]
+  },
+  {
+    "n": 102,
+    "wave": 4,
+    "pillar": "HOUSING",
+    "title": "Renting an apartment in the US with no credit history",
+    "slug": "renting-apartment-us-no-credit-history",
+    "keyword": "rent an apartment with no credit history",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "What US landlords check (credit report, income ratio, references), what newcomers can offer instead (larger deposit where state law allows, guarantor, bank statements, offer letter), state security-deposit limits for big states (NY, CA, TX, WA, MA, IL) from official state sources, fair-housing rules, and avoiding rental scams.",
+    "sources": [
+      "CFPB",
+      "HUD fair housing",
+      "NY State Attorney General / NY Homes and Community Renewal",
+      "California Courts / California DRE tenant guide",
+      "Texas Property Code",
+      "FTC rental scams"
+    ],
+    "links": [
+      "/housing/rental-scams-moving-abroad/",
+      "/housing/upfront-rent-costs-moving-abroad/",
+      "/relocation/international-relocation-checklist/"
+    ]
+  },
+  {
+    "n": 103,
+    "wave": 4,
+    "pillar": "RELOCATION",
+    "title": "How to get a Social Security number as a newcomer to the US",
+    "slug": "social-security-number-newcomer",
+    "keyword": "how to get a social security number as a new immigrant",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Who can get an SSN, applying through the immigrant visa (Enumeration Beyond Entry) vs in person at SSA, documents, timing, what to do while waiting (ITIN is different), why SSN matters for work, banking, credit. General information only.",
+    "sources": [
+      "Social Security Administration",
+      "USCIS",
+      "IRS ITIN"
+    ],
+    "links": [
+      "/housing/renting-apartment-us-no-credit-history/",
+      "/relocation/international-relocation-checklist/",
+      "/relocation/moving-india-to-usa/"
+    ]
+  },
+  {
+    "n": 104,
+    "wave": 4,
+    "pillar": "LIFESTYLE",
+    "title": "How US health insurance works for new immigrants",
+    "slug": "us-health-insurance-newcomers",
+    "keyword": "health insurance for new immigrants in the us",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Employer plans vs HealthCare.gov Marketplace (lawfully present immigrants), special enrollment period after moving, premiums/deductibles/out-of-pocket maximum explained with official figures, Medicaid eligibility rules for immigrants in general terms, gap cover on arrival.",
+    "sources": [
+      "HealthCare.gov",
+      "CMS",
+      "Medicaid.gov",
+      "USCIS"
+    ],
+    "links": [
+      "/cost-of-living/hidden-costs-living-abroad/",
+      "/relocation/international-relocation-checklist/",
+      "/cost-of-living/salary-to-live-comfortably-new-york/"
+    ]
+  },
+  {
+    "n": 105,
+    "wave": 4,
+    "pillar": "RELOCATION",
+    "title": "Moving from India to the USA: what to do, in order",
+    "slug": "moving-india-to-usa",
+    "keyword": "moving from india to usa",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Timeline from visa approval to first month: main visa categories overview (H-1B, L-1, F-1, green card) linking to official pages, documents and apostille from MEA, Indian bank accounts as an NRI (RBI/FEMA basics), arriving: SSN, bank, phone, renting, credit. General information only.",
+    "sources": [
+      "US State Department travel.state.gov",
+      "USCIS",
+      "Ministry of External Affairs (apostille)",
+      "RBI",
+      "Social Security Administration"
+    ],
+    "links": [
+      "/relocation/social-security-number-newcomer/",
+      "/housing/renting-apartment-us-no-credit-history/",
+      "/relocation/international-relocation-checklist/"
+    ]
+  },
+  {
+    "n": 106,
+    "wave": 4,
+    "pillar": "MONEY",
+    "title": "US taxes for Americans living abroad: what still applies",
+    "slug": "us-taxes-americans-abroad",
+    "keyword": "us taxes for americans living abroad",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Citizenship-based taxation, filing threshold, automatic 2-month extension, Foreign Earned Income Exclusion amount for the current tax year, foreign tax credit, FBAR (FinCEN 114) threshold, FATCA Form 8938 thresholds, state tax residency. General information, not tax advice.",
+    "sources": [
+      "IRS: US citizens and resident aliens abroad",
+      "IRS Publication 54",
+      "FinCEN FBAR",
+      "IRS Form 8938"
+    ],
+    "links": [
+      "/relocation/moving-us-to-uk/",
+      "/relocation/moving-us-to-portugal/",
+      "/relocation/moving-us-to-canada/"
+    ]
+  },
+  {
+    "n": 107,
+    "wave": 4,
+    "pillar": "RELOCATION",
+    "title": "Moving from the US to the Netherlands: a planning timeline",
+    "slug": "moving-us-to-netherlands",
+    "keyword": "moving from us to netherlands",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Residence routes overview incl. the Dutch American Friendship Treaty (DAFT) and highly skilled migrant, IND links, BSN registration with the municipality, health insurance obligation, renting in Amsterdam, US tax reminder.",
+    "sources": [
+      "IND",
+      "Government.nl",
+      "Business.gov.nl",
+      "Zorgverzekering / Government.nl health insurance",
+      "IRS US citizens abroad"
+    ],
+    "links": [
+      "/housing/renting-in-amsterdam-guide/",
+      "/cities/amsterdam/",
+      "/countries/netherlands/"
+    ]
+  }
 ]

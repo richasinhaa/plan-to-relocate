@@ -39,7 +39,7 @@ Run `node scripts/check-articles.mjs` and fix everything it reports.
 - Do not copy text from any source. Paraphrase and add analysis; short quotations of law or official wording are fine if quoted and linked.
 
 ## Writing and SEO
-- British English (US spelling and units only for `market: "US"` articles). Natural, calm, precise. Short paragraphs (2–4 sentences). No hype.
+- American English for all new pages (owner decision, 21 December 2026; see "Market priority and spelling" below). Natural, calm, precise. Short paragraphs (2–4 sentences). No hype.
 - Use the **primary keyword** naturally in: the title, the first 100 words, at least one `##` heading, and the meta title. Use secondary keywords where they read naturally. No stuffing.
 - Structure: opening paragraph that answers the question directly → `##` sections (H3 `###` allowed) → practical steps/checklists or a table where useful → "Illustrative example" where relevant → a short "Next steps" section linking our tools.
 - No H1 in the body (the page title is the H1). No raw HTML. Markdown tables are fine.
@@ -57,7 +57,7 @@ Run `node scripts/check-articles.mjs` and fix everything it reports.
 
 # Destination and section content
 
-Same research rules as articles (official sources, dated figures, no invented facts, British English, immigration disclaimer where relevant). Links: same allowed internal paths. These are drafts; an editor publishes them.
+Same research rules as articles (official sources, dated figures, no invented facts, American English for new pages, immigration disclaimer where relevant). Links: same allowed internal paths. These are drafts; an editor publishes them.
 
 ## Section intros: `src/content/sections.json`
 Array of 8 objects, one per section:
