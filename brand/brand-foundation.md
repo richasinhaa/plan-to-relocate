@@ -1,48 +1,195 @@
-# PlanToRelocate — Brand Foundation (logo adopted)
+# PlanToRelocate — Phase 2: Brand Identity & Domain Strategy
 
-**Status:** Primary logo provided by the owner and **adopted**, 21 December 2026.
-Phase 2 no longer explores logo concepts. It now builds the system around this logo.
+**Status:** Draft for approval · 21 December 2026
+**Decided by owner:** primary logo ✅ · favicon ✅ · hosting on Railway ✅ · backend admin ✅ · modern look like Miro Fertility ✅ · beachhead Option 1 ✅
+Visual sheet: [`brand-guidelines.html`](brand-guidelines.html), a single page that shows the logos, colours and type together.
 
-![PlanToRelocate primary logo](logo/plantorelocate-logo-primary.png)
+---
 
-Files:
-- `logo/plantorelocate-logo-primary.webp`: original as supplied (2000 × 762 px, transparent background)
-- `logo/plantorelocate-logo-primary.png`: lossless PNG copy, same pixels
+## 1. Logo system
 
-## 1. What the logo already establishes
+### 1.1 Files
 
-| Element | Meaning | Fit with strategy |
+| Asset | File | Use |
 |---|---|---|
-| Globe + flight swoosh + plane | International movement | Strong, clear |
-| Skyline: Big Ben (London), Empire State (New York), CN Tower (Toronto), Burj Al Arab (Dubai), Sydney Opera House | The destination hubs | Matches the recommended beachhead (Phase 1, Option 1): UK, US, Canada, UAE, Australia |
-| Two-colour wordmark: "PlanTo" navy, "Relocate" orange | Trust (navy) + energy/action (orange) | Good contrast; memorable |
-| Tagline in spaced caps with orange rules | "Your World. Your Next Move." | Premium, editorial |
+| Original (as supplied) | `logo/plantorelocate-logo-primary.webp` / `.png` | Archive / reference only |
+| **Horizontal logo (vector)** | `logo/svg/plantorelocate-logo-horizontal.svg` | Homepage hero, About page, social banners, press, email header |
+| **Compact wordmark** | `logo/svg/plantorelocate-wordmark-compact.svg` | **Website header (desktop and mobile)** |
+| Compact wordmark, reversed | `logo/svg/plantorelocate-wordmark-compact-reversed.svg` | Header/footer on navy or photo backgrounds |
+| Wordmark + tagline | `logo/svg/plantorelocate-wordmark.svg` / `-reversed.svg` | Footer, documents |
+| Emblem (globe + skyline) | `logo/svg/plantorelocate-emblem.svg` | Social posts, loading states, decoration |
+| Monochrome navy | `logo/svg/plantorelocate-logo-mono-navy.svg` | Single-colour print, watermark |
+| Monochrome white | `logo/svg/plantorelocate-logo-mono-white.svg` | On photography and dark backgrounds |
+| **Favicon (circle badge, owner-supplied)** | `favicon/plantorelocate-favicon-source.webp` → `../public/*` | Browser tab, bookmarks, home-screen icon, AdSense/Search site icon |
 
-## 2. Colour palette, sampled from the logo
+**About the SVGs:** they were traced from your raster logo, so they scale cleanly for web use, and the wordmark and skyline match the original closely. Two simplifications: the globe uses flat colour (light globe, mid-blue continents, no glow), and the swoosh uses a subtle two-stop amber gradient. For print work at very large sizes, have a designer refine the vector master once. That's optional.
 
-| Role | Name | Hex | Source in logo | Contrast on white |
-|---|---|---|---|---|
-| Primary | **Relocate Navy** | `#021E39` | "PlanTo" wordmark, tagline | 16.8 : 1 (AAA) |
-| Primary dark accent | Flight Blue | `#0A335B` | Plane | 12.8 : 1 (AAA) |
-| Secondary | Skyline Blue | `#1A4169` | Skyline silhouette | 10.5 : 1 (AAA) |
-| Accent | **Relocate Orange** | `#D84B05` | "Relocate" wordmark | 4.26 : 1 (passes **large text/UI only**) |
-| Accent (text-safe) | Deep Orange *(derived)* | `#B83F04` | Darker shade of the wordmark orange | 5.6 : 1 (AA body text) |
-| Highlight | Horizon Amber | `#F59123` | Flight swoosh (mid) | 2.3 : 1 (decorative only) |
-| Tint | Globe Mist | `#BDD5E9` | Globe | Backgrounds/charts only |
-| Neutral | Paper | `#FFFFFF` / warm off-white `#F7F5F2` *(proposed)* | — | — |
+### 1.2 Usage rules
+- **Clear space:** keep space around the logo at least the height of the capital **"P"** in PlanTo, on all sides.
+- **Minimum sizes:** horizontal logo **≥ 220 px wide** (below that the tagline can't be read); compact wordmark **≥ 120 px wide**; emblem **≥ 48 px**.
+- **Header:** use the compact wordmark at about 28–36 px tall on desktop and 24–28 px on mobile. Don't put the full horizontal logo in the sticky header; it's too tall and the tagline becomes unreadable.
+- **Don't:** recolour "PlanTo"/"Relocate", stretch, add shadows or outlines, rotate, put the full-colour logo on busy photos (use mono white with a dark overlay), or rewrite the tagline in another font.
 
-**Accessibility rule:** use Relocate Orange for buttons with white **bold ≥ 18.66px** text, large headings and icons. Use **Deep Orange `#B83F04`** for links and small orange text. Amber is decorative only, never for text. *(Contrast ratios calculated with the WCAG 2.x formula.)*
+### 1.3 Favicon (your supplied badge)
+Generated files in `public/`: `favicon.ico` (16/32/48), `favicon-16x16.png`, `favicon-32x32.png`, `favicon-48x48.png`, `favicon-96x96.png`, `apple-touch-icon.png` (180, white background), `android-chrome-192x192.png`, `android-chrome-512x512.png`, `maskable-icon-512x512.png` (80% safe zone), and `site.webmanifest`. The area outside the circle is transparent.
 
-## 3. Issues to resolve in Phase 2 (honest review)
+**Small-size check:** the badge reads well at 48 px and above (Google search results, bookmarks, phone home screen) and is acceptable at 32 px. **At 16 px (classic browser tab) the skyline turns into a blur.** This is normal for detailed badges. If you want, a 16 px-only cut could keep the ring, swoosh and plane and drop the skyline. Your call: we'll keep your badge as is unless you approve that.
 
-1. **Small-size legibility.** The detailed globe, skyline and plane will blur below roughly 120 px wide. The site header on mobile, favicon, social avatars and the AdSense site icon all need simpler variants:
-   - **Wordmark-only** (no globe) for the mobile header and dense layouts
-   - **Icon mark**: a simplified globe + swoosh + plane, without the skyline, for favicon/app icon/social avatars
-   - **Monochrome** (navy, and white for dark backgrounds/photo overlays)
-2. **Vector master needed.** The supplied file is a raster image (WebP). For crisp output on retina screens and in print, the logo should be **redrawn as SVG**. Phase 2 will specify this; it can be done by a designer or traced and cleaned up.
-3. **Landmark use check.** Some landmark images can carry trademark or commercial-use restrictions (the Sydney Opera House name and image are a known example). Add this to the trademark check in the Phase 1 validation sprint (Task 6) before the logo goes into wide use.
-4. **Gradients/effects.** The globe uses soft gradients and glow. That's fine for the hero logo; the simplified variants should use flat colour, in line with the brief's "no excessive gradients".
+HTML to add to every page:
+```html
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#021E39">
+```
+Google Search shows the favicon from the homepage. It must be a multiple of 48 px square and crawlable, which these files meet.
 
-## 4. Typography direction (to finalise in Phase 2)
-- The wordmark is a heavy geometric sans. UI and headings should use a related but open-licensed family. Candidates to test: *Inter*, *Manrope* or *Plus Jakarta Sans* for UI; a serif such as *Source Serif 4* or *Newsreader* for long-form article text, for the "premium editorial" feel.
-- Final choice is based on readability, weight range and Core Web Vitals (self-hosted, subset fonts).
+---
+
+## 2. Colour palette (sampled from the logo)
+
+| Token | Hex | Role | Contrast on white |
+|---|---|---|---|
+| `--navy-900` **Relocate Navy** | `#021E39` | Headlines, body text, header/footer backgrounds | 16.8 : 1 |
+| `--navy-700` Flight Blue | `#0A335B` | Secondary headings, hover states | 12.8 : 1 |
+| `--navy-600` Skyline Blue | `#1A4169` | Icons, chart series 1 | 10.5 : 1 |
+| `--orange-600` **Relocate Orange** | `#D84B05` | Primary buttons (white bold text ≥ 18.66 px), key highlights | 4.26 : 1 (large text only) |
+| `--orange-700` Deep Orange | `#B83F04` | Links, small orange text, button hover | 5.6 : 1 ✔ AA |
+| `--amber-400` Horizon Amber | `#F59123` | Decorative accents, chart highlight | decorative only |
+| `--blue-200` Globe Mist | `#BDD5E9` | Table stripes, info panels, chart backgrounds | background only |
+| `--blue-50` | `#E3EEF7` | Calculator panels, callouts | background only |
+| `--paper` | `#FFFFFF` | Page background | — |
+| `--sand-50` | `#F7F5F2` | Alternate section background (warm, editorial) | — |
+| `--grey-600` | `#5B6573` | Meta text (dates, bylines, sources) | ≈ 5.9 : 1 |
+| `--line` | `#E3E6EA` | Dividers, table borders | — |
+| Status: success / warning / error | `#1F7A4D` / `#B26B00` / `#B3261E` | Calculator validation, data flags | all ≥ 4.5 : 1 |
+
+**Proportion guide:** about 70% white/sand, 20% navy, 8% blue tints, **≤ 2% orange**. Orange is the call-to-action colour, so scarcity keeps it effective.
+**Ad safety:** keep ad slots on neutral backgrounds with a small grey "Advertisement" label. Never style them in brand orange or navy, so ads can't be mistaken for content (AdSense policy and user trust).
+
+*Contrast ratios calculated with the WCAG 2.x formula. Values marked "≈" are to be re-verified when the CSS is built.*
+
+---
+
+## 3. Typography
+
+| Role | Typeface | Why |
+|---|---|---|
+| Headlines & UI | **Inter** (variable, open source, SIL OFL) | Neutral, very readable, close in feel to the geometric wordmark; excellent numerals for tables and calculators (`font-variant-numeric: tabular-nums`) |
+| Long-form article text | **Source Serif 4** (variable, SIL OFL) | Gives the "premium editorial publication" feel; comfortable for 2,000-word guides |
+| Data / tables | Inter with tabular figures | Columns of costs line up |
+
+**Scale (desktop / mobile):** H1 48/34 px · H2 32/26 · H3 24/21 · body (serif) 19/18 px with line-height 1.65 · UI 16 px · meta 14 px. Article text column: **max 68 characters (~680 px)**.
+**Performance:** self-host both as WOFF2, Latin subset, `font-display: swap`, preload only the two critical files. No Google Fonts call at runtime (faster, and better for privacy under GDPR).
+
+---
+
+## 4. Visual language
+
+**Design approach: modern product look, aligned with Miro Fertility.** Same principles, PlanToRelocate colours:
+- Cool **slate neutrals** for surfaces (`#F8FAFC` app background, `#FFFFFF` cards, `#E2E8F0` borders, `#64748B` secondary text), navy for text and headers, and **orange reserved for the single primary action per screen**.
+- Rounded cards (12–16 px radius), soft 1 px borders rather than heavy shadows, generous white space, no gradients on surfaces (the logo swoosh is the only gradient).
+- **Cards stack one per row on phones** (city, country, article and tool cards), adding columns from the small breakpoint up, as on Miro.
+- Short, professional copy: say what a thing does, then one clear action.
+- Semantic tints only as small badges: e.g., green "Official data", amber "Estimate", grey "Last reviewed".
+
+- **Photography:** real places at human scale (streets, homes, transit, markets), not airport and suitcase clichés. Natural light, slightly cool grade to match the navy palette. Sources: own photos, licensed stock, or properly attributed CC-licensed images. Every image gets written alt text and a credit.
+- **Icons:** single-weight line icons (e.g., Lucide, ISC licence) in Navy, 1.75 px stroke.
+- **Data visualisation:** navy, skyline blue and amber as the first three series; Globe Mist for gridlines. Every chart gets a source line and date beneath it.
+- **Motion:** none beyond small hover/focus transitions (≤ 150 ms). No parallax, carousels or auto-playing media (better for Core Web Vitals and ad viewability).
+- **Trust patterns, used everywhere:** "Last updated" date, "Sources" box, "Official data" vs "Estimate" badges, author box with credentials.
+
+---
+
+## 5. Voice and tone
+**Voice:** a well-informed friend who has done the research: calm, precise, honest.
+
+| We are | We are not |
+|---|---|
+| Clear: "Rent takes about 40% of a typical salary here." | Hype: "Dubai is a TAX-FREE PARADISE!" |
+| Specific and dated: "As of Q3 2026, …" | Vague: "Prices are quite high." |
+| Balanced: pros *and* trade-offs | Promotional or salesy |
+| Honest about limits: "This is an estimate; check the official source." | Giving personal legal, tax or financial advice |
+| International English, with UK/US variants handled consistently | Slang, clickbait, fear-based headlines |
+
+**House style:** British English spelling site-wide (our main markets are UK, UAE, AU, IE and EU), except pages targeting US readers, which use US spelling and units. Currencies are always shown with an ISO code on first mention (e.g., "AED 8,500 (≈ US$2,315, rate as of 1 Dec 2026)"). Dates use "21 December 2026" format.
+
+**Standard disclaimers** (short, at the end of relevant pages, linked to full policies):
+- *Money:* "General information only, not financial or tax advice."
+- *Immigration:* "Rules change. Always check the official government source linked above before making decisions. Last reviewed: {date}."
+
+---
+
+## 6. Domain, hosting & infrastructure strategy
+
+### 6.1 Domain
+- **Canonical host:** `https://www.plantorelocate.com`. Redirect the apex `plantorelocate.com` → `www` with a 301. *(Why www: simpler CNAME setup on Railway, and cookie isolation. Apex is also fine if you prefer; just pick one and never change it.)*
+- **One global domain with subfolders**, not ccTLDs or subdomains per country. All authority builds on one domain, which suits a small team. Country targeting is done in the content (e.g., `/countries/united-arab-emirates/`). Add **hreflang** only if we later publish genuine en-US / en-GB variants of the same page.
+- **Defensive registrations (optional, low cost):** `plantorelocate.co.uk`, `plantorelocate.ae` (has registration requirements; check eligibility), `plantorelocate.net`, all 301-redirected to `.com`. Also consider common typos such as `plan2relocate.com`.
+- **Registrar settings:** enable registrar lock, auto-renew, 2FA, and WHOIS privacy.
+
+### 6.2 Hosting on Railway (your choice) and what it means
+Railway runs containerised apps with Git-based deploys, which works well for this project. Recommended setup:
+
+```
+Visitor → Cloudflare (DNS, CDN cache, WAF, SSL) → Railway service (web app) → [optional] Railway Postgres
+```
+
+- **Put Cloudflare in front.** Railway serves from a limited set of regions. Your readers are in the US, UK, EU, UAE, AU and SG, so a global CDN cache is essential for speed (Core Web Vitals) and to keep Railway compute costs low. Cloudflare also handles CNAME flattening if you ever want the apex domain.
+- **Stack (updated: same foundation as Miro Fertility).** You want a backend admin and a modern site like Miro Fertility, so the recommendation is now to **reuse the Miro Fertility stack**, which is already proven on Railway:
+  - **Next.js (App Router, TypeScript) + Tailwind CSS 4 + lucide icons**, the same as Miro. Public pages are statically generated or ISR-cached, so they stay fast with ads.
+  - **Railway Postgres + Prisma** for articles, cities, countries and the cost dataset.
+  - **NextAuth with an `ADMIN` / `EDITOR` role** protecting `/admin` (Google sign-in + password), enforced in middleware like Miro.
+  - Reuse proven Miro patterns rather than rebuilding them: Markdown blog editor with draft/publish, FAQ JSON-LD, AdSense loader and cookie-consent banner, `sitemap.ts`, `robots.ts`, RSS, `llms.txt`, `ads.txt`, IndexNow, `/api/health` + `railway.json` health checks.
+  - Why not WordPress: two systems to run on Railway (PHP + MySQL), plugin patching, heavier pages, and none of the Miro code could be reused. Why not pure static (Astro): no real admin for non-technical editing.
+- **Backend admin (`/admin`): planned modules**. Detailed specs come in Phase 3:
+
+  | Module | What it does |
+  |---|---|
+  | Dashboard | Drafts awaiting review, pages due for re-review, stale data alerts, top pages |
+  | Articles | Markdown editor; workflow **Draft → In review → Fact-checked → Published**; author, reviewer, "last reviewed" date, sources list, FAQs, featured image + alt text, internal-link suggestions |
+  | Countries & Cities | Structured guide data (currency, units, summary, key facts) feeding country/city page templates |
+  | Cost dataset | Every figure with **value, currency, unit, source URL, source type (Official / Estimate), reference date**; CSV import; change history |
+  | Exchange rates | Rates used across tools, with date and source |
+  | Tools | Assumptions and default values for each calculator, editable without a code deploy |
+  | Authors & Editors | Profiles, credentials, bios (E-E-A-T); user roles |
+  | SEO & redirects | Meta titles/descriptions, canonical, noindex flag, 301 redirect manager |
+  | Ads | Toggle ad slots per template/page, keep ads off trust and policy pages |
+  | Media | Image library with credits, licence and alt text |
+  | Audit log | Who changed what, when (supports fact-checking and corrections) |
+- **Environments:** `production` (main branch) and `staging` (preview) on Railway; staging is noindexed and password-protected.
+
+### 6.3 Email
+- Use a proper mailbox on the domain: `hello@`, `editorial@`, `corrections@`, `privacy@` (Google Workspace or Zoho Mail).
+- Set up **SPF, DKIM and DMARC** DNS records in Cloudflare. They're needed for deliverability, and a professional contact address helps trust and AdSense review.
+
+### 6.4 Social handles to secure now (even if unused)
+`plantorelocate` on: X, Instagram, LinkedIn (company page), Facebook, YouTube, Pinterest (useful for "best cities" visual content), Threads, TikTok, Reddit (account for listening only, no self-promotion).
+Use the **emblem** or **favicon badge** as the avatar and the horizontal logo on banners.
+
+### 6.5 Accounts to create in Phase 2/3
+Google Search Console (domain property via DNS TXT record), Google Analytics 4, Google Ads account (only for Keyword Planner access during validation), AdSense (apply later, after Phase 7 readiness), Cloudflare, Railway, Bing Webmaster Tools.
+
+---
+
+## 7. Risks & checks for this phase
+
+| Item | Action |
+|---|---|
+| Landmark imagery in logo (e.g., Sydney Opera House) | Include in the trademark/clearance check (Phase 1, Task 6) before print or merchandise use |
+| Trademark for "PlanToRelocate" | Search USPTO, UKIPO, EUIPO, IP India; consider filing in India and the UK |
+| Favicon at 16 px | Accept as is, or approve a simplified 16 px cut |
+| Railway region latency | Mitigated by Cloudflare caching; test TTFB from US/UK/UAE/AU after launch |
+
+---
+
+## 8. Decisions requested before Phase 3 (website architecture)
+
+1. Approve the **logo system** (§1), including the compact wordmark in the site header.
+2. Approve the **palette and typography** (§2–3): Inter + Source Serif 4.
+3. Approve the **voice and British-English house style** (§5).
+4. Approve **www.plantorelocate.com + Cloudflare in front of Railway** (§6.1–6.2).
+5. Approve the stack: **Next.js + Postgres + custom `/admin` on Railway, reusing Miro Fertility patterns** (§6.2).
+6. Favicon at 16 px: keep as is, or approve a simplified small cut.

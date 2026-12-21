@@ -8,11 +8,17 @@ A global relocation decision platform that helps people decide where to live, wo
 
 | Phase | Deliverable | Status |
 |---|---|---|
-| 1. Business & market validation | [docs/phase-1-business-validation.md](docs/phase-1-business-validation.md) | Draft, awaiting approval |
-| 2. Brand identity & domain | [brand/brand-foundation.md](brand/brand-foundation.md) (logo adopted) | Started |
+| 1. Business & market validation | [docs/phase-1-business-validation.md](docs/phase-1-business-validation.md) | Approved (Option 1 beachhead) |
+| 2. Brand identity & domain | [brand/brand-foundation.md](brand/brand-foundation.md) · [visual sheet](brand/brand-guidelines.html) | Draft, awaiting approval |
 | 3. Website architecture | — | Not started |
 | 4. Keyword research & first 100 articles | — | Not started |
 | 5. Homepage & website design | — | Not started |
 | 6. Interactive tools | — | Not started |
 | 7. SEO, analytics & AdSense | — | Not started |
 | 8. Launch & growth | — | Not started |
+
+## Owner decisions so far
+- Beachhead: Option 1, English-speaking movers → global hubs (about 12 cities)
+- Logo and favicon: owner-supplied (`brand/`), vector variants traced into `brand/logo/svg/`
+- Hosting: Railway, with Cloudflare in front
+- Backend admin at `/admin`, and a modern product look like Miro Fertility. The proposed stack reuses Miro Fertility's foundation (Next.js, Tailwind, Prisma/Postgres, NextAuth).

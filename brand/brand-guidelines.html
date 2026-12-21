@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlanToRelocate — Brand Guidelines</title>
+<link rel="icon" href="../public/favicon-32x32.png">
+<!-- Preview only. Production self-hosts fonts as WOFF2. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{--navy:#021E39;--flight:#0A335B;--skyline:#1A4169;--orange:#D84B05;--orange-text:#B83F04;--amber:#F59123;--mist:#BDD5E9;--mist-50:#E3EEF7;--bg:#F8FAFC;--line:#E2E8F0;--muted:#64748B}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--navy);font:16px/1.6 Inter,system-ui,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:2}
+header img{height:30px}header nav{display:flex;gap:20px;font-weight:500;font-size:15px}header nav a{color:var(--navy);text-decoration:none}
+.btn{background:var(--orange);color:#fff;font-weight:700;border:0;border-radius:10px;padding:12px 18px;font-size:17px}
+main{max-width:1120px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:40px;line-height:1.15;margin:0 0 6px;letter-spacing:-.02em}h2{font-size:26px;margin:48px 0 16px;letter-spacing:-.01em}
+.lede{color:var(--muted);margin:0 0 24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:640px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}}
+.logo-hero img{width:100%;max-width:760px;display:block;margin:auto}
+.tile{display:flex;align-items:center;justify-content:center;min-height:150px;border-radius:14px;border:1px solid var(--line);padding:20px}
+.tile img{max-width:100%;max-height:110px}.dark{background:var(--navy);border-color:var(--navy)}
+.cap{font-size:13px;color:var(--muted);margin-top:8px}
+.sw{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff}.sw div:first-child{height:84px}.sw div:last-child{padding:10px 12px;font-size:13px}
+.sw b{display:block;font-size:14px}
+.serif{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.65;max-width:680px}
+.badge{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;margin-right:6px}
+.b-off{background:#ECFDF5;color:#047857}.b-est{background:#FFFBEB;color:#B45309}.b-rev{background:#F1F5F9;color:#475569}
+.fav{display:flex;align-items:end;gap:18px}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600;font-size:13px}
+td.n{text-align:right}a.link{color:var(--orange-text);font-weight:600}
+.ad{border:1px dashed #CBD5E1;border-radius:10px;color:#94A3B8;font-size:12px;text-align:center;padding:28px;background:#F8FAFC}
+@media(max-width:639px){header nav{display:none}header img{height:24px}h1{font-size:32px}}
+</style>
+</head>
+<body>
+<header>
+  <img src="logo/svg/plantorelocate-wordmark-compact.svg" alt="PlanToRelocate">
+  <nav><a href="#">Where to live</a><a href="#">Cost of living</a><a href="#">Tools</a><a href="#">Countries</a></nav>
+</header>
+<main>
+  <h1>Brand guidelines</h1>
+  <p class="lede">PlanToRelocate · Your World. Your Next Move. · v1, 21 December 2026</p>
+
+  <div class="card logo-hero"><img src="logo/svg/plantorelocate-logo-horizontal.svg" alt="PlanToRelocate logo"></div>
+
+  <h2>Logo variants</h2>
+  <div class="grid g3">
+    <div><div class="tile" style="background:#fff"><img src="logo/svg/plantorelocate-wordmark-compact.svg" alt=""></div><div class="cap">Compact wordmark: site header</div></div>
+    <div><div class="tile dark"><img src="logo/svg/plantorelocate-wordmark-compact-reversed.svg" alt=""></div><div class="cap">Compact reversed: navy header/footer</div></div>
+    <div><div class="tile" style="background:#fff"><img src="logo/svg/plantorelocate-emblem.svg" alt=""></div><div class="cap">Emblem: social, decoration</div></div>
+    <div><div class="tile dark"><img src="logo/svg/plantorelocate-logo-mono-white.svg" alt=""></div><div class="cap">Mono white: photos, dark backgrounds</div></div>
+    <div><div class="tile" style="background:#F8FAFC"><img src="logo/svg/plantorelocate-logo-mono-navy.svg" alt=""></div><div class="cap">Mono navy: single-colour use</div></div>
+    <div><div class="tile" style="background:#fff"><div class="fav"><img src="../public/favicon-16x16.png" alt="" style="height:16px"><img src="../public/favicon-32x32.png" alt="" style="height:32px"><img src="../public/favicon-48x48.png" alt="" style="height:48px"><img src="../public/android-chrome-192x192.png" alt="" style="height:96px"></div></div><div class="cap">Favicon badge: 16 · 32 · 48 · 96 px</div></div>
+  </div>
+
+  <h2>Colour</h2>
+  <div class="grid g4">
+    <div class="sw"><div style="background:#021E39"></div><div><b>Relocate Navy</b>#021E39 · text, headers</div></div>
+    <div class="sw"><div style="background:#D84B05"></div><div><b>Relocate Orange</b>#D84B05 · primary action only</div></div>
+    <div class="sw"><div style="background:#B83F04"></div><div><b>Deep Orange</b>#B83F04 · links, small text</div></div>
+    <div class="sw"><div style="background:#F59123"></div><div><b>Horizon Amber</b>#F59123 · decorative</div></div>
+    <div class="sw"><div style="background:#0A335B"></div><div><b>Flight Blue</b>#0A335B · hover, H3</div></div>
+    <div class="sw"><div style="background:#1A4169"></div><div><b>Skyline Blue</b>#1A4169 · icons, charts</div></div>
+    <div class="sw"><div style="background:#BDD5E9"></div><div><b>Globe Mist</b>#BDD5E9 · tints</div></div>
+    <div class="sw"><div style="background:#F8FAFC"></div><div><b>Slate 50</b>#F8FAFC · app background</div></div>
+  </div>
+
+  <h2>Typography</h2>
+  <div class="grid g2">
+    <div class="card"><div class="cap">Inter: headlines, UI, tables</div><div style="font-size:34px;font-weight:700;letter-spacing:-.02em;line-height:1.2">Is that job offer in Dubai worth it?</div><p style="margin:8px 0 0;color:var(--muted)">Compare salary, rent and everyday costs before you decide.</p></div>
+    <div class="card"><div class="cap">Source Serif 4: article body</div><p class="serif" style="margin:0">Rent is usually the biggest variable in any move. Whether a city feels affordable depends less on its reputation and more on what you will earn there, where you choose to live, and how your household spends each month.</p></div>
+  </div>
+
+  <h2>Components</h2>
+  <div class="grid g2">
+    <div class="card">
+      <div style="margin-bottom:12px"><span class="badge b-off">Official data</span><span class="badge b-est">Estimate</span><span class="badge b-rev">Last reviewed 1 Dec 2026</span></div>
+      <table>
+        <tr><th>Monthly cost (illustrative layout)</th><th style="text-align:right">London</th><th style="text-align:right">Dubai</th></tr>
+        <tr><td>Rent, 1-bed centre</td><td class="n">—</td><td class="n">—</td></tr>
+        <tr><td>Transport pass</td><td class="n">—</td><td class="n">—</td></tr>
+        <tr><td>Groceries, 1 person</td><td class="n">—</td><td class="n">—</td></tr>
+      </table>
+      <p class="cap">Values intentionally blank: real figures come from the sourced dataset. <a class="link" href="#">See methodology</a></p>
+    </div>
+    <div class="card">
+      <div class="cap">Primary action (one per screen)</div>
+      <button class="btn">Compare cities</button>
+      <div class="cap" style="margin-top:20px">Ad slot: neutral, labelled, never brand-coloured</div>
+      <div class="ad">Advertisement</div>
+    </div>
+  </div>
+</main>
+</body>
+</html>
