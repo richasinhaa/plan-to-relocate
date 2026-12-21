@@ -94,7 +94,7 @@ export async function SiteHeader() {
     label: "Tools",
     href: "/tools/",
     columns: [
-      { heading: "Plan your move", links: TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/`, note: t.short })) },
+      { heading: "Plan your move", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/`, note: t.short })), { label: "Relocation Planner (PDF)", href: "/relocation-planner/", note: "Free printable moving checklist and workbook" }] },
       { heading: "How it works", links: [{ label: "Our methodology", href: "/methodology/" }, { label: "All tools", href: "/tools/" }] },
     ],
   });

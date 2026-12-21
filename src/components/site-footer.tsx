@@ -23,7 +23,7 @@ export async function SiteFooter() {
   const year = new Date().getUTCFullYear();
   const cols: { heading: string; links: { label: string; href: string }[] }[] = [
     ...(destinations.length > 0 ? [{ heading: "Destinations", links: destinations }] : []),
-    { heading: "Tools", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/` })), { label: "Methodology", href: "/methodology/" }] },
+    { heading: "Tools", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/` })), { label: "Printable relocation planner (PDF)", href: "/relocation-planner/" }, { label: "Methodology", href: "/methodology/" }] },
     {
       heading: "Company",
       links: [
