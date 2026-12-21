@@ -1,0 +1,262 @@
+[
+  {
+    "slug": "allianz-private-health-de",
+    "name": "Allianz Private Krankenversicherung",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "DE"
+    ],
+    "summary": "Allianz's private health insurer in Germany, offering private health insurance (PKV) for employees, the self-employed and civil servants.",
+    "website": "https://www.allianz.de/gesundheit/private-krankenversicherung/",
+    "verification": "Listed in BaFin's company database as Allianz Private Krankenversicherungs-AG, a health insurer under federal supervision, BaFin-ID 50016274, authorized for sickness insurance.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "BaFin company database (Unternehmensdatenbank)",
+      "registerUrl": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=4034&locale=en_GB",
+      "registerId": "BaFin-ID 50016274; Reg Nr. 4034",
+      "legalName": "Allianz Private Krankenversicherungs-Aktiengesellschaft",
+      "status": "Health insurer under federal supervision; sickness authorizations with no end date",
+      "websiteChecked": "https://www.allianz.de/gesundheit/private-krankenversicherung/",
+      "notes": "Munich address on register. allianz.de imprint names Allianz Private Krankenversicherungs-AG as a service provider. Re-checked 2026-12-21."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "axa-health-de",
+    "name": "AXA Krankenversicherung",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "DE"
+    ],
+    "summary": "AXA's German health insurer, offering private health insurance (PKV) along with supplementary and travel health cover.",
+    "website": "https://www.axa.de/krankenversicherung/private-krankenversicherung",
+    "verification": "Listed in BaFin's company database as AXA Krankenversicherung AG, a health insurer under federal supervision, BaFin-ID 10004095, authorized for sickness insurance.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "BaFin company database (Unternehmensdatenbank)",
+      "registerUrl": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=4095&locale=en_GB",
+      "registerId": "BaFin-ID 10004095; Reg Nr. 4095",
+      "legalName": "AXA Krankenversicherung Aktiengesellschaft",
+      "status": "Health insurer under federal supervision; sickness authorizations with no end date",
+      "websiteChecked": "https://www.axa.de/krankenversicherung/private-krankenversicherung",
+      "notes": "Cologne address on register. axa.de imprint names AXA Krankenversicherung AG; axa.de links supplementary (Zusatz) and travel insurance pages under Gesundheit."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "dkv-health-de",
+    "name": "DKV",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "DE"
+    ],
+    "summary": "German private health insurer offering private health insurance plus supplementary and travel health cover.",
+    "website": "https://www.dkv.com/",
+    "verification": "Listed in BaFin's company database as DKV Deutsche Krankenversicherung AG, a health insurer under federal supervision, BaFin-ID 50016299, authorized for sickness insurance.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "BaFin company database (Unternehmensdatenbank)",
+      "registerUrl": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=4044&locale=en_GB",
+      "registerId": "BaFin-ID 50016299; Reg Nr. 4044",
+      "legalName": "DKV Deutsche Krankenversicherung Aktiengesellschaft",
+      "status": "Health insurer under federal supervision; sickness authorizations with no end date",
+      "websiteChecked": "https://www.dkv.com/",
+      "notes": "Website title/branding names DKV Deutsche Krankenversicherung AG."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "hansemerkur-health-de",
+    "name": "HanseMerkur",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "DE"
+    ],
+    "summary": "Hamburg-based insurer offering private health insurance, supplementary health cover and travel insurance.",
+    "website": "https://www.hansemerkur.de/",
+    "verification": "Listed in BaFin's company database as HanseMerkur Krankenversicherung AG, a health insurer under federal supervision, BaFin-ID 10004144, authorized for sickness insurance.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "BaFin company database (Unternehmensdatenbank)",
+      "registerUrl": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=4144&locale=en_GB",
+      "registerId": "BaFin-ID 10004144; Reg Nr. 4144",
+      "legalName": "HanseMerkur Krankenversicherung AG",
+      "status": "Health insurer under federal supervision; sickness authorizations with no end date",
+      "websiteChecked": "https://www.hansemerkur.de/",
+      "notes": "A second entity, HanseMerkur Krankenversicherung auf Gegenseitigkeit (Reg Nr. 4018), also exists; this listing relies on the AG."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "ottonova-health-de",
+    "name": "ottonova",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "DE"
+    ],
+    "summary": "Munich-based private health insurer offering what it calls digital private health insurance, with an English-language website.",
+    "website": "https://www.ottonova.de/en",
+    "verification": "Listed in BaFin's company database as ottonova Krankenversicherung AG, a health insurer under federal supervision, BaFin-ID 50081819, authorized for sickness insurance since June 20, 2017.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "BaFin company database (Unternehmensdatenbank)",
+      "registerUrl": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=4146&locale=en_GB",
+      "registerId": "BaFin-ID 50081819; Reg Nr. 4146",
+      "legalName": "ottonova Krankenversicherung AG",
+      "status": "Health insurer under federal supervision; sickness authorizations issued 20/06/2017, no end date",
+      "websiteChecked": "https://www.ottonova.de/en",
+      "notes": "Website structured data names legalName 'ottonova Krankenversicherung AG'."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "western-union-de",
+    "name": "Western Union",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "DE"
+    ],
+    "summary": "International money transfer service for sending money from Germany; the German site's company information page names Western Union International Bank GmbH as the provider of its online money transfers.",
+    "website": "https://www.westernunion.com/de/en/home.html",
+    "verification": "BaFin's company database lists Western Union International Bank GmbH Niederlassung Deutschland (BaFin-ID 10119988), authorized for money remittance since December 3, 2024.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "BaFin company database (Unternehmensdatenbank)",
+      "registerUrl": "https://portal.mvp.bafin.de/database/InstInfo/institutDetails.do?cmd=loadInstitutAction&institutId=119988&locale=en_GB",
+      "registerId": "BaFin-ID 10119988; Bak Nr. 119988",
+      "legalName": "Western Union International Bank GmbH Niederlassung Deutschland",
+      "status": "German branch (§ 53b KWG) of an SSM institution; 'Finanztransfers' authorization dated 03/12/2024 with no end date",
+      "websiteChecked": "https://www.westernunion.com/de/en/home.html",
+      "notes": "Parent Western Union International Bank GmbH (Vienna) is also listed, BaFin-ID 10120270. The provider statement is on westernunion.com/de/en/legal/corporate-info.html (not the privacy statement)."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "baker-tilly-tax-de",
+    "name": "Baker Tilly",
+    "category": "TAX_ADVICE",
+    "countries": [
+      "DE"
+    ],
+    "summary": "Audit, tax and legal firm; its German expat tax service is aimed at employers sending staff abroad, and covers the assigned employees' tax returns, wage tax and social security.",
+    "website": "https://www.bakertilly.de/steuerberatung/entsendung-lohnsteuer-sozialversicherung",
+    "verification": "Listed in the official German tax adviser directory (BStBK) as Baker Tilly Steuerberatungsgesellschaft mbH & Co. KG, Düsseldorf, recognized October 12, 2018.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Amtliches Steuerberaterverzeichnis (Bundessteuerberaterkammer)",
+      "registerUrl": "https://steuerberaterverzeichnis.berufs-org.de/details/07-8D-E7-C3-6C-5B-4F-56-8C-85-1A-48-32-19-CF-D9/?lang=en",
+      "registerId": "Safe ID DE.BStBK.ccffdaed-a395-482b-9912-fe1e00977f89.40b2",
+      "legalName": "Baker Tilly Steuerberatungsgesellschaft mbH & Co. KG",
+      "status": "Recognized tax advisory firm (date of recognition 12.10.2018)",
+      "websiteChecked": "https://www.bakertilly.de/steuerberatung/entsendung-lohnsteuer-sozialversicherung",
+      "notes": "Search is a POST form on the directory; the detail page opens by GET. Website imprint lists this entity among the companies the site is run for. Services page is aimed at employers."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "ecovis-tax-de",
+    "name": "Ecovis",
+    "category": "TAX_ADVICE",
+    "countries": [
+      "DE"
+    ],
+    "summary": "Tax, audit and legal group with over 150 offices in Germany, run by separately registered Ecovis firms; it says it advises family businesses, freelancers and private individuals.",
+    "website": "https://de.ecovis.com/",
+    "verification": "Listed in the official German tax adviser directory (BStBK) as ECOVIS AG Steuerberatungsgesellschaft, Berlin, recognized February 7, 2006.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Amtliches Steuerberaterverzeichnis (Bundessteuerberaterkammer)",
+      "registerUrl": "https://steuerberaterverzeichnis.berufs-org.de/details/0E-32-28-B3-F9-98-92-FB-06-30-E7-FE-C0-DC-87-DE/?lang=en",
+      "registerId": "Safe ID DE.BStBK.b0a8bb41-7f65-4f63-b739-a1b7b08905fc.7517",
+      "legalName": "ECOVIS AG Steuerberatungsgesellschaft",
+      "status": "Recognized tax advisory firm (date of recognition 07.02.2006)",
+      "websiteChecked": "https://de.ecovis.com/",
+      "notes": "Register gives www.ecovis.com as the firm's website. de.ecovis.com is run by ECOVIS Webservice GmbH (same Berlin address); its imprint says services are provided by the individual Ecovis firms. Many separately registered ECOVIS local firms exist. Website changed from /ausland/ (business-focused international page) to the homepage on re-check; international claim dropped."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "forvis-mazars-tax-de",
+    "name": "Forvis Mazars",
+    "category": "TAX_ADVICE",
+    "countries": [
+      "DE"
+    ],
+    "summary": "Audit and tax firm whose German global mobility service is aimed at employers; for their assigned employees it prepares income tax returns, checks tax assessments and handles contact with tax offices.",
+    "website": "https://www.forvismazars.com/de/de/services/steuerberatung/global-mobility-entsendung-lohnsteuer",
+    "verification": "Listed in the official German tax adviser directory (BStBK) as Forvis Mazars GmbH & Co. KG, Hamburg, recognized May 19, 1976.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Amtliches Steuerberaterverzeichnis (Bundessteuerberaterkammer)",
+      "registerUrl": "https://steuerberaterverzeichnis.berufs-org.de/details/AB-5F-4B-54-88-42-64-7C-10-65-C7-4C-33-9C-18-72/?lang=en",
+      "registerId": "Safe ID DE.BStBK.f0f03b13-cc72-4987-a674-36e79ae929f7.c8ae",
+      "legalName": "Forvis Mazars GmbH & Co. KG Wirtschaftsprüfungsgesellschaft Steuerberatungsgesellschaft",
+      "status": "Recognized tax advisory firm (date of recognition 19.05.1976)",
+      "websiteChecked": "https://www.forvismazars.com/de/de/services/steuerberatung/global-mobility-entsendung-lohnsteuer",
+      "notes": "Register lists www.mazars.de, which redirects to forvismazars.com/de/de; site imprint names Forvis Mazars GmbH & Co. KG."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "rsm-ebner-stolz-tax-de",
+    "name": "RSM Ebner Stolz",
+    "category": "TAX_ADVICE",
+    "countries": [
+      "DE"
+    ],
+    "summary": "Audit, tax and legal firm whose global mobility service is aimed at employers; it prepares German tax returns for their employees sent to or from Germany and advises on tax and social security.",
+    "website": "https://www.ebnerstolz.de/de/themen/international-business/global-mobility/",
+    "verification": "Listed in the official German tax adviser directory (BStBK) as RSM Ebner Stolz GmbH & Co. KG, Stuttgart, recognized July 8, 1991.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Amtliches Steuerberaterverzeichnis (Bundessteuerberaterkammer)",
+      "registerUrl": "https://steuerberaterverzeichnis.berufs-org.de/details/0A-71-35-7B-09-40-53-D8-0E-51-CB-0C-38-98-DF-05/?lang=en",
+      "registerId": "Safe ID DE.BStBK.1452f129-03d0-45a3-844f-1a0bbd0a1753.1c08",
+      "legalName": "RSM Ebner Stolz GmbH & Co. KG Wirtschaftsprüfungsgesellschaft Steuerberatungsgesellschaft",
+      "status": "Recognized tax advisory firm (date of recognition 08.07.1991)",
+      "websiteChecked": "https://www.ebnerstolz.de/de/themen/international-business/global-mobility/",
+      "notes": "Register gives www.ebnerstolz.de as the firm's website. Global mobility page lists German tax returns for employees seconded to Germany among its services."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

@@ -1,0 +1,288 @@
+[
+  {
+    "slug": "australian-unity-ovhc-au",
+    "name": "Australian Unity",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "AU"
+    ],
+    "summary": "Australian health insurer selling Overseas Visitors Health Cover for working and non-working visa holders; it says a cover confirmation letter is sent by email on purchase.",
+    "website": "https://www.australianunity.com.au/health-insurance/overseas-visitor-cover",
+    "verification": "Listed on PrivateHealth.gov.au's list of registered health insurers as Australian Unity Health Limited, ID AUF, type Open.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "PrivateHealth.gov.au list of registered health insurers (Commonwealth Ombudsman)",
+      "registerUrl": "https://www.privatehealth.gov.au/dynamic/Insurer/",
+      "registerId": "AUF",
+      "legalName": "Australian Unity Health Limited",
+      "status": "On the list of registered health insurers; type Open",
+      "websiteChecked": "https://www.australianunity.com.au/health-insurance/overseas-visitor-cover",
+      "notes": "List page shows name, ID and type. Detail page https://www.privatehealth.gov.au/dynamic/Insurer/Details/AUF lists overseas cover information links."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "hif-ovhc-au",
+    "name": "HIF",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "AU"
+    ],
+    "summary": "Not-for-profit Australian health fund (Health Insurance Fund of Australia) offering Overseas Visitors Health Cover for people visiting or migrating to Australia.",
+    "website": "https://www.hif.com.au/health-insurance/visitor-cover",
+    "verification": "Listed on PrivateHealth.gov.au's list of registered health insurers as Health Insurance Fund of Australia Limited, ID HIF, type Open.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "PrivateHealth.gov.au list of registered health insurers (Commonwealth Ombudsman)",
+      "registerUrl": "https://www.privatehealth.gov.au/dynamic/Insurer/",
+      "registerId": "HIF",
+      "legalName": "Health Insurance Fund of Australia Limited",
+      "status": "On the list of registered health insurers; type Open",
+      "websiteChecked": "https://www.hif.com.au/health-insurance/visitor-cover",
+      "notes": "List page shows name, ID and type. Detail page https://www.privatehealth.gov.au/dynamic/Insurer/Details/HIF lists overseas cover information links. Detail page says it is a mutual operating on a not-for-profit basis."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "medibank-ovhc-au",
+    "name": "Medibank",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "AU"
+    ],
+    "summary": "Australian health insurer offering Overseas Workers Health Cover and Overseas Student Health Cover for visa holders, with a visa health insurance certificate issued when you buy online.",
+    "website": "https://www.medibank.com.au/overseas-health-insurance/",
+    "verification": "Listed on PrivateHealth.gov.au's list of registered health insurers as Medibank Private Limited, ID MBP, type Open.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "PrivateHealth.gov.au list of registered health insurers (Commonwealth Ombudsman)",
+      "registerUrl": "https://www.privatehealth.gov.au/dynamic/Insurer/",
+      "registerId": "MBP",
+      "legalName": "Medibank Private Limited",
+      "status": "On the list of registered health insurers; type Open",
+      "websiteChecked": "https://www.medibank.com.au/overseas-health-insurance/",
+      "notes": "List page shows name, ID and type. Detail page https://www.privatehealth.gov.au/dynamic/Insurer/Details/MBP lists overseas cover information links. ahm (code AHM) is a separate Medibank-owned listing and was not added."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "nib-ovhc-au",
+    "name": "nib",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "AU"
+    ],
+    "summary": "Australian health insurer that says its Overseas Visitor Health Cover meets visa condition 8501 requirements for subclasses including 407, 408, 417, 462, 482 and 485.",
+    "website": "https://www.nib.com.au/overseas-working-visitors",
+    "verification": "Listed on PrivateHealth.gov.au's list of registered health insurers as nib Health Funds Ltd., ID NIB, type Open.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "PrivateHealth.gov.au list of registered health insurers (Commonwealth Ombudsman)",
+      "registerUrl": "https://www.privatehealth.gov.au/dynamic/Insurer/",
+      "registerId": "NIB",
+      "legalName": "nib Health Funds Ltd.",
+      "status": "On the list of registered health insurers; type Open",
+      "websiteChecked": "https://www.nib.com.au/overseas-working-visitors",
+      "notes": "List page shows name, ID and type. Detail page https://www.privatehealth.gov.au/dynamic/Insurer/Details/NIB lists overseas cover information links. Several secondary brands are sold under nib's registration."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "remitly-au",
+    "name": "Remitly",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "AU"
+    ],
+    "summary": "International money transfer service, online and in its app, serving 175+ countries; its Australian site names Remitly Australia, Pty Ltd as the local company.",
+    "website": "https://www.remitly.com/au/en",
+    "verification": "Listed on AUSTRAC's Remittance Sector Register as Remitly Australia, Pty Ltd, ABN 28 618 869 980, with no conditions shown.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "AUSTRAC Remittance Sector Register",
+      "registerUrl": "https://online.apps.austrac.gov.au/rsr/remitters/?searchTerm=remitly&page=0&orderBy=legalName&pageSize=20&direction=1&vasprSearch=false",
+      "registerId": "ABN 28618869980 (AUSTRAC record 35492)",
+      "legalName": "REMITLY AUSTRALIA, PTY LTD",
+      "status": "Listed on the Remittance Sector Register; no conditions shown",
+      "websiteChecked": "https://www.remitly.com/au/en",
+      "notes": "Opened the register's own JSON search endpoint (the data the AUSTRAC register page at online.austrac.gov.au/ao/public/rsregister.seam loads; the page itself is JavaScript-only). Detail endpoint /rsr/remitters/{id} returned 404/500, so the search result is the evidence. Website structured data names legalName 'Remitly Australia, Pty Ltd'."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "western-union-au",
+    "name": "Western Union",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "AU"
+    ],
+    "summary": "International money transfer service for sending from Australia online, in its app or at agent locations; its Australian terms name Western Union Financial Services (Australia) Pty Ltd, with authorized partners.",
+    "website": "https://www.westernunion.com/au/en/home.html",
+    "verification": "Listed on AUSTRAC's Remittance Sector Register as Western Union Financial Services (Australia) Pty Ltd, trading as Western Union, ABN 77 082 282 773, no conditions shown.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "AUSTRAC Remittance Sector Register",
+      "registerUrl": "https://online.apps.austrac.gov.au/rsr/remitters/?searchTerm=western%20union&page=0&orderBy=legalName&pageSize=20&direction=1&vasprSearch=false",
+      "registerId": "ABN 77082282773 (AUSTRAC record 1077)",
+      "legalName": "WESTERN UNION FINANCIAL SERVICES (AUSTRALIA) PTY LTD",
+      "status": "Listed on the Remittance Sector Register; no conditions shown",
+      "websiteChecked": "https://www.westernunion.com/au/en/home.html",
+      "notes": "Opened the register's own JSON search endpoint (the data the JavaScript-only AUSTRAC register page loads). WU's Australian digital terms name 'Network of authorised Partners in conjunction with Western Union Financial Services (Australia) Pty. Ltd (ACN: 082 282 773)'; ACN matches the register."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "worldremit-au",
+    "name": "WorldRemit",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "AU"
+    ],
+    "summary": "Online international money transfer service; its Australian site states WorldRemit Pty Ltd (Sydney) is registered with AUSTRAC for remittance services and gives the same ABN as the register.",
+    "website": "https://www.worldremit.com/en-au/",
+    "verification": "Listed on AUSTRAC's Remittance Sector Register as WorldRemit Pty Ltd, ABN 23 154 871 011, with no conditions shown.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "AUSTRAC Remittance Sector Register",
+      "registerUrl": "https://online.apps.austrac.gov.au/rsr/remitters/?searchTerm=worldremit&page=0&orderBy=legalName&pageSize=20&direction=1&vasprSearch=false",
+      "registerId": "ABN 23154871011 (AUSTRAC record 26209)",
+      "legalName": "WORLDREMIT PTY LTD",
+      "status": "Listed on the Remittance Sector Register; no conditions shown",
+      "websiteChecked": "https://www.worldremit.com/en-au/",
+      "notes": "Opened the register's own JSON search endpoint (the data the AUSTRAC register page at online.austrac.gov.au/ao/public/rsregister.seam loads; the page itself is JavaScript-only). Detail endpoint /rsr/remitters/{id} returned 404/500, so the search result is the evidence. Website footer gives the same ABN. Site returned a 503 on first try and opened on retry."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "xe-au",
+    "name": "Xe",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "AU"
+    ],
+    "summary": "International money transfers and multi-currency accounts; Xe says HiFX joined it in 2019, and its terms say HiFX provides the XE Money Transfer service.",
+    "website": "https://www.xe.com/en-au/",
+    "verification": "Listed on AUSTRAC's Remittance Sector Register as HiFX Australia Pty Ltd, trading as XE Australia, ABN 78 105 106 045, no conditions shown.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "AUSTRAC Remittance Sector Register",
+      "registerUrl": "https://online.apps.austrac.gov.au/rsr/remitters/?searchTerm=xe%20&page=0&orderBy=legalName&pageSize=20&direction=1&vasprSearch=false",
+      "registerId": "ABN 78105106045 (AUSTRAC record 3351)",
+      "legalName": "HIFX AUSTRALIA PTY LTD",
+      "status": "Listed on the Remittance Sector Register; no conditions shown",
+      "websiteChecked": "https://www.xe.com/en-au/",
+      "notes": "Opened the register's own JSON search endpoint (the data the AUSTRAC register page at online.austrac.gov.au/ao/public/rsregister.seam loads; the page itself is JavaScript-only). Detail endpoint /rsr/remitters/{id} returned 404/500, so the search result is the evidence. Xe's legal page says its money transfer services are provided by HiFX; Xe's AU homepage says it is supervised by AUSTRAC."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "deloitte-migration-au",
+    "name": "Deloitte Migration Services",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "AU"
+    ],
+    "summary": "Deloitte Australia's mobility, payroll and immigration practice; its immigration services are aimed at employers and HR teams managing internationally mobile staff, not individual applicants.",
+    "website": "https://www.deloitte.com/au/en/services/tax/services/mobility-payroll-immigration.html",
+    "verification": "A migration agent working under this business name appears on the OMARA register: MARN 2117171, status Registered.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "OMARA Register of Migration Agents",
+      "registerUrl": "https://portal.mara.gov.au/search-the-register-of-migration-agents/register-of-migration-agent-details/?ContactID=922247e7-a739-eb11-944f-000d3ad152db",
+      "registerId": "MARN 2117171 (one of several agents at this business)",
+      "legalName": "Deloitte Migration Services Pty Ltd (business name on agent record)",
+      "status": "Agent status: Registered",
+      "websiteChecked": "https://www.deloitte.com/au/en/services/tax/services/mobility-payroll-immigration.html",
+      "notes": "The org itself has no MARN; MARNs belong to individual agents. Agent record gives business name Deloitte Migration Services Pty Ltd, Melbourne, website deloitte.com.au and a deloitte.com.au email. Deloitte's site does not name the Pty Ltd itself."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "rails-au",
+    "name": "RAILS (Refugee and Immigration Legal Service)",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "AU"
+    ],
+    "summary": "Queensland community legal centre giving free immigration and refugee legal help, including protection visas and visa issues linked to family violence.",
+    "website": "https://rails.org.au/",
+    "verification": "A migration agent working under this business name appears on the OMARA register: MARN 0965157, status Registered.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "OMARA Register of Migration Agents",
+      "registerUrl": "https://portal.mara.gov.au/search-the-register-of-migration-agents/register-of-migration-agent-details/?ContactID=fed0726f-a352-e311-9402-005056ab0eca",
+      "registerId": "MARN 0965157",
+      "legalName": "REFUGEE AND IMMIGRATION LEGAL SERVICE INC (business name on agent record)",
+      "status": "Agent status: Registered",
+      "websiteChecked": "https://rails.org.au/",
+      "notes": "Agent record address: Level 3/43 Peel Street, South Brisbane QLD 4101. The org itself has no MARN."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "refugee-legal-au",
+    "name": "Refugee Legal",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "AU"
+    ],
+    "summary": "Melbourne-based service giving free legal advice and casework to people seeking asylum, refugees and disadvantaged migrants, including Family Stream visa applications and sponsorship.",
+    "website": "https://refugeelegal.org.au/",
+    "verification": "A migration agent working under this business name appears on the OMARA register: MARN 1569222, status Registered.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "OMARA Register of Migration Agents",
+      "registerUrl": "https://portal.mara.gov.au/search-the-register-of-migration-agents/register-of-migration-agent-details/?ContactID=c60a50d2-ca81-e411-9403-005056ab0eca",
+      "registerId": "MARN 1569222",
+      "legalName": "Refugee Legal (business name on agent record)",
+      "status": "Agent status: Registered",
+      "websiteChecked": "https://refugeelegal.org.au/",
+      "notes": "Agent record business name Refugee Legal, Melbourne. The org itself has no MARN. Researcher reported 4 registered agents at Refugee Legal via business-name search (not re-run)."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]
