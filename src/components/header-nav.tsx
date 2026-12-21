@@ -46,7 +46,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
 
   return (
     <header className="sticky top-0 z-40 px-3 pt-3 sm:px-4">
-      <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 rounded-full border border-slate-200/70 bg-white/[0.97] pl-4 pr-2 shadow-[0_8px_30px_-12px_rgb(2_30_57/0.25)] sm:h-16 sm:pl-5">
+      <div className="mx-auto flex h-14 max-w-6xl items-center gap-2 rounded-full border border-slate-200/70 bg-white/[0.97] pl-3 pr-1.5 shadow-[0_8px_30px_-12px_rgb(2_30_57/0.25)] sm:h-16 sm:gap-4 sm:pl-5 sm:pr-2">
         <Link href="/" className="shrink-0" aria-label="PlanToRelocate home">
           <Logo priority />
         </Link>
@@ -99,7 +99,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
           </ul>
         </nav>
 
-        <div className="ml-auto flex items-center gap-2">
+        <div className="ml-auto flex items-center gap-0.5 sm:gap-2">
           <Link href="/search/" aria-label="Search" className="rounded-full p-2.5 text-navy-900 transition hover:bg-slate-100">
             <Search className="h-5 w-5" />
           </Link>

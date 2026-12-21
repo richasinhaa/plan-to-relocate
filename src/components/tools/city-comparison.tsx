@@ -66,8 +66,44 @@ export function CityComparison({ cities, rates, initialA, initialB }: { cities: 
       </div>
 
       {ca && cb && (
-        <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white">
-          <table className="tabular w-full min-w-[560px] text-sm">
+        <ul className="tabular space-y-3 sm:hidden">
+          {rows.map((r, i) => (
+            <li key={r.key}>
+              {(i === 0 || rows[i - 1].category !== r.category) && (
+                <div className="mb-2 mt-4 text-xs font-semibold uppercase tracking-wide text-slate-500">{CATEGORY_LABELS[r.category] ?? r.category}</div>
+              )}
+              <div className="rounded-2xl border border-slate-200 bg-white p-4">
+                <div className="font-medium text-navy-900">{r.label}</div>
+                <div className="text-xs text-slate-500">{r.unit}</div>
+                <dl className="mt-3 grid grid-cols-2 gap-3 text-sm">
+                  <div className="min-w-0">
+                    <dt className="truncate text-xs text-slate-500">{ca.name}</dt>
+                    <dd className="font-semibold">{cell(r.a, fig(ca, r.key))}</dd>
+                  </div>
+                  <div className="min-w-0">
+                    <dt className="truncate text-xs text-slate-500">{cb.name}</dt>
+                    <dd className="font-semibold">{cell(r.b, fig(cb, r.key))}</dd>
+                  </div>
+                </dl>
+                <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-2 text-sm">
+                  <span className="text-xs text-slate-500">Difference</span>
+                  <span
+                    className={`font-semibold ${
+                      r.diff === null ? "text-slate-400" : r.category === "SALARIES" ? "text-navy-900" : r.diff > 0 ? "text-red-700" : "text-emerald-700"
+                    }`}
+                  >
+                    {r.diff === null ? "–" : `${r.diff > 0 ? "+" : ""}${(r.diff * 100).toFixed(0)}%`}
+                  </span>
+                </div>
+              </div>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {ca && cb && (
+        <div className="hidden overflow-x-auto rounded-2xl border border-slate-200 bg-white sm:block">
+          <table className="tabular w-full text-sm">
             <thead>
               <tr className="border-b border-slate-200 text-left text-xs uppercase tracking-wide text-slate-500">
                 <th className="p-4 font-semibold">Item</th>
@@ -121,7 +157,7 @@ export function CityComparison({ cities, rates, initialA, initialB }: { cities: 
                     .map((r) => fig(c, r.key))
                     .filter((f): f is Figure => Boolean(f))
                     .map((f) => (
-                      <li key={f.key}>
+                      <li key={f.key} className="break-words">
                         <span className="font-medium">{f.label}:</span>{" "}
                         {formatMoney(f.value, f.currency)} {f.unit}.{" "}
                         {f.sourceUrl ? (
