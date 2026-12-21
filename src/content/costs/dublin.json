@@ -1,0 +1,66 @@
+[
+  {
+    "key": "transit_single_ticket",
+    "value": 2.0,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Transport for Ireland (National Transport Authority) – Bus fares: Dublin fares (Zone 1: TFI Dublin City)",
+    "sourceUrl": "https://www.transportforireland.ie/fares/bus-fares/",
+    "referencePeriod": "2026 (in force on 2026-12-21)",
+    "retrievedOn": "2026-12-21",
+    "method": "Adult TFI 90 Minute fare paid with a TFI Leap Card, Zone 1 (TFI Dublin City): covers Dublin City Bus (Dublin Bus and Go-Ahead Ireland), Luas, DART and commuter rail within Zone 1 for 90 minutes. The cash fare (€2.00 short / €2.60 long, bus only) is not used.",
+    "evidence": "TFI Leap Fares | Adult … TFI 90 Minute Fare | €2.00",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_official_monthly",
+    "value": 1705,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Residential Tenancies Board / ESRI – RTB Rent Index Q2 2026, Figure 13 data (sheet 'RIQ226 Existing': standardised average rent in existing tenancies, apartments, by number of bedrooms)",
+    "sourceUrl": "https://rtb.ie/wp-content/uploads/2026/12/RTBRIQ226-Figure-13.xlsx",
+    "referencePeriod": "2026-Q2",
+    "retrievedOn": "2026-12-21",
+    "method": "County Dublin (RTB 'Dublin' region: Dublin City, Fingal, Dún Laoghaire-Rathdown, South Dublin). RTB standardised (mix-adjusted) average monthly rent for one-bedroom APARTMENTS ONLY (houses excluded) in EXISTING tenancies (of at least one year in duration), Q2 2026, rounded to the nearest euro as RTB publishes it. Existing tenancies are used for comparability with the ONS figures for London and Manchester, which cover all private tenancies. RTB publishes bedroom splits only for apartments or houses, not for all homes.",
+    "evidence": "Figure 13 … Existing* Tenancies … Apartments, by Number of Bedrooms, Q2 2026: Dublin | 1 Bedroom 1705.3059 (*Of at least one year in duration)",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_2bed_official_monthly",
+    "value": 2095,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Residential Tenancies Board / ESRI – RTB Rent Index Q2 2026, Figure 13 data (sheet 'RIQ226 Existing': standardised average rent in existing tenancies, apartments, by number of bedrooms)",
+    "sourceUrl": "https://rtb.ie/wp-content/uploads/2026/12/RTBRIQ226-Figure-13.xlsx",
+    "referencePeriod": "2026-Q2",
+    "retrievedOn": "2026-12-21",
+    "method": "County Dublin (RTB 'Dublin' region: Dublin City, Fingal, Dún Laoghaire-Rathdown, South Dublin). RTB standardised (mix-adjusted) average monthly rent for two-bedroom APARTMENTS ONLY (houses excluded) in EXISTING tenancies (of at least one year in duration), Q2 2026, rounded to the nearest euro as RTB publishes it. Existing tenancies are used for comparability with the ONS figures for London and Manchester, which cover all private tenancies. RTB publishes bedroom splits only for apartments or houses, not for all homes.",
+    "evidence": "Figure 13 … Existing* Tenancies … Apartments, by Number of Bedrooms, Q2 2026: Dublin | 2 Bedrooms 2094.5962 (*Of at least one year in duration)",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 14.15,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Irish Statute Book – S.I. No. 472/2025, National Minimum Wage Order 2025; Workplace Relations Commission – National Minimum Wage",
+    "sourceUrl": "https://www.irishstatutebook.ie/eli/2025/si/472/made/en/print",
+    "referencePeriod": "2026-01-01 to 2026-12-31",
+    "retrievedOn": "2026-12-21",
+    "method": "Ireland national minimum hourly rate of pay (adult rate, aged 20 and over), in force from 1 January 2026 to 31 December 2026. No separate Dublin rate. The Workplace Relations Commission lists €14.94 from 1 January 2027.",
+    "evidence": "This Order comes into operation on 1 January 2026 … national minimum hourly rate of pay … shall be €14.15",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

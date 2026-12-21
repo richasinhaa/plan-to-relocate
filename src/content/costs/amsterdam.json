@@ -1,0 +1,50 @@
+[
+  {
+    "key": "transit_monthly_pass",
+    "value": 129.0,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Vervoerregio Amsterdam – Nieuwe ov-tarieven 2027 bekend (12 November 2026)",
+    "sourceUrl": "https://vervoerregio.nl/artikel/20261112-nieuwe-ov-tarieven-2027-bekend",
+    "referencePeriod": "2026 (in force on 2026-12-21)",
+    "retrievedOn": "2026-12-21",
+    "method": "GVB Vrij adult monthly subscription: unlimited travel on GVB bus, tram and metro (the Amsterdam city network), current 2026 price as stated by the regional transport authority (Vervoerregio Amsterdam). With the 2027 fares, which take effect on 1 January 2027, it falls to €126 per month. GVB's own site blocked automated access.",
+    "evidence": "GVB verlaagt de prijs van het abonnement GVB Vrij … van € 129 naar € 126 per maand",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 14.99,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Government of the Netherlands – Minimum wage amounts (government.nl / rijksoverheid.nl)",
+    "sourceUrl": "https://www.government.nl/topics/minimum-wage/minimum-wage-amounts",
+    "referencePeriod": "2026-07-01 to 2026-12-31",
+    "retrievedOn": "2026-12-21",
+    "method": "Netherlands statutory gross hourly minimum wage for employees aged 21 and over, in force from 1 July 2026. No separate Amsterdam rate. From 1 January 2027 it rises to €15.29 (rijksoverheid.nl, bedragen minimumloon per 1 januari 2027).",
+    "evidence": "1 July 2026 … 21 years and older | € 14.99",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 2.08,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Netherlands (CBS) – Pump prices motor fuels; per type, per day (table 80416ENG)",
+    "sourceUrl": "https://opendata.cbs.nl/ODataApi/odata/80416ENG/TypedDataSet?$format=json&$filter=substring(Periods,0,6)%20eq%20'202612'",
+    "referencePeriod": "2026-12-14",
+    "retrievedOn": "2026-12-21",
+    "method": "Netherlands national average (not city-specific): CBS weighted average daily pump price of Euro 95 (regular unleaded) petrol including VAT and excise duties, 14 December 2026 (latest day published): €2.082 per litre, rounded to 2 decimals.",
+    "evidence": "Periods 20261214, Euro95 (euro/litre) 2.082",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "key": "transit_single_ticket",
+    "value": 2.0,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Greater Manchester Combined Authority – GMCA Transport Revenue Budget 2026/27 (Budget Paper D, 13 February 2026)",
+    "sourceUrl": "https://democracy.greatermanchester-ca.gov.uk/documents/s42231/Paper%20D%20-%20GMCA%20Transport%20Revenue%20Budget%20202627%20Final.pdf",
+    "referencePeriod": "2026/27 (financial year to 2027-03-31)",
+    "retrievedOn": "2026-12-21",
+    "method": "Flat adult Bee Network BUS single fare (a 'hopper': unlimited bus changes within 60 minutes), the same price anywhere in Greater Manchester with no zones. This is the bus fare only, NOT a Metrolink tram fare. The figure is the 'current £2 (hopper)' fare that GMCA's 2026/27 transport budget (13 February 2026) funds for the financial year to 31 March 2027. TfGM's fares pages blocked automated access, so the figure comes from the combined authority's budget paper.",
+    "evidence": "support GM's current £2 (hopper), £5 (daily), £20 (weekly), £80 (monthly) and £800 … bus fare structure; £2/£1 Single 'hopper' tickets",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_official_monthly",
+    "value": 1015,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Price Index of Private Rents, UK: monthly price statistics (16 December 2026 edition), Table 1",
+    "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-21",
+    "method": "City of Manchester local authority only (E08000003), NOT Greater Manchester. ONS Price Index of Private Rents (PIPR) average monthly private rent for one-bedroom homes, November 2026. Covers all private tenancies, new and existing. Not seasonally adjusted; rounded to the nearest £1; official statistics in development.",
+    "evidence": "2026-11 | E08000003 | Manchester | Rental price one bed 1015",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_2bed_official_monthly",
+    "value": 1250,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Price Index of Private Rents, UK: monthly price statistics (16 December 2026 edition), Table 1",
+    "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-21",
+    "method": "City of Manchester local authority only (E08000003), NOT Greater Manchester. ONS Price Index of Private Rents (PIPR) average monthly private rent for two-bedroom homes, November 2026. Covers all private tenancies, new and existing. Not seasonally adjusted; rounded to the nearest £1; official statistics in development.",
+    "evidence": "2026-11 | E08000003 | Manchester | Rental price two bed 1250",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "median_gross_salary_annual",
+    "value": 42553.1,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – ASHE Table 7.7a Annual pay – Gross, work geography, 2026 provisional (Full-Time sheet)",
+    "sourceUrl": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/placeofworkbylocalauthorityashetable7/2026provisional/ashetable72026provisional.zip",
+    "referencePeriod": "2026 (ASHE, April 2026, provisional)",
+    "retrievedOn": "2026-12-21",
+    "method": "Median gross annual pay of full-time employee jobs located in the City of Manchester local authority (workplace basis, E08000003; not all of Greater Manchester). ASHE 2026 PROVISIONAL results (ONS revises them a year later): pay for the tax year ending 5 April 2026, employees in the same job for more than a year.",
+    "evidence": "Full-Time: Manchester E08000003 … Median 42553.1",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 12.71,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "GOV.UK – National Minimum Wage and National Living Wage rates",
+    "sourceUrl": "https://www.gov.uk/national-minimum-wage-rates",
+    "referencePeriod": "2026-04 to 2027-03",
+    "retrievedOn": "2026-12-21",
+    "method": "UK National Living Wage, statutory hourly minimum for workers aged 21 and over, in force since 1 April 2026 and on 2026-12-21. No separate city rate. The next rate, £13.21, starts in April 2027 (rates change on 1 April each year), not on 1 January 2027.",
+    "evidence": "Current rates: April 2026 | 21 and over £12.71; April 2027 | £13.21",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 1.51,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Department for Energy Security and Net Zero (GOV.UK) – Weekly road fuel prices (CSV, 2018 onwards)",
+    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b20196b06c5a490a9c7309f/CSV__2018_-__.csv",
+    "referencePeriod": "2026-12-14",
+    "retrievedOn": "2026-12-21",
+    "method": "UK national average (not city-specific) pump price of ultra low sulphur unleaded petrol (ULSP), week commencing 14 December 2026: 150.60 pence per litre, converted to pounds (÷100) and rounded to 2 decimals.",
+    "evidence": "14/12/2026, ULSP pump price in pence/litre: 150.6",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "key": "transit_monthly_pass",
+    "value": 171.7,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Transport for London – Adult caps and Travelcard prices 2026 (PDF)",
+    "sourceUrl": "https://content.tfl.gov.uk/adult-fares.pdf",
+    "referencePeriod": "2026 (fares from 2026-03-01)",
+    "retrievedOn": "2026-12-21",
+    "method": "Adult monthly Travelcard, Zones 1-2 (central London), from TfL's 2026 adult price list (prices from 1 March 2026; Travelcard prices were not raised in March 2026, per the GLA fares decision annex). This is a monthly Travelcard, not a pay-as-you-go cap.",
+    "evidence": "Adult rate prices 2026 … Zones 1-2 … Travelcards Monthly £171.70",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "transit_single_ticket",
+    "value": 3.1,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Greater London Authority – Mayoral decision on March 2026 TfL fare changes, Annex Table A1 (Zones 1 to 6: PAYG rail fares in 2025 and 2026)",
+    "sourceUrl": "https://www.london.gov.uk/media/111831/download",
+    "referencePeriod": "2026 (fares from 2026-03-01)",
+    "retrievedOn": "2026-12-21",
+    "method": "Adult pay-as-you-go (Oyster/contactless) single fare for a Tube journey within Zone 1 at peak times (06:30-09:30 and 16:00-19:00 Mon-Fri), in force from 1 March 2026. The off-peak Zone 1 fare is £3.00. TfL's own fare finder blocked automated access, so the figure comes from the Mayor's signed fares decision.",
+    "evidence": "Peak … TfL fares … Adult 1: Current £2.90, March 2026 £3.10",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_official_monthly",
+    "value": 1774,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Price Index of Private Rents, UK: monthly price statistics (16 December 2026 edition), Table 1",
+    "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-21",
+    "method": "Greater London (ONS London region, E12000007), ONS Price Index of Private Rents (PIPR) average monthly private rent for one-bedroom homes, November 2026. Covers all private tenancies, new and existing (the whole stock, not just new lets). Not seasonally adjusted; rounded to the nearest £1; official statistics in development.",
+    "evidence": "2026-11 | E12000007 | London | Rental price one bed 1774",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_2bed_official_monthly",
+    "value": 2253,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Price Index of Private Rents, UK: monthly price statistics (16 December 2026 edition), Table 1",
+    "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-21",
+    "method": "Greater London (ONS London region, E12000007), ONS Price Index of Private Rents (PIPR) average monthly private rent for two-bedroom homes, November 2026. Covers all private tenancies, new and existing (the whole stock, not just new lets). Not seasonally adjusted; rounded to the nearest £1; official statistics in development.",
+    "evidence": "2026-11 | E12000007 | London | Rental price two bed 2253",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "median_gross_salary_annual",
+    "value": 53132.2,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – ASHE Table 7.7a Annual pay – Gross, work geography, 2026 provisional (Full-Time sheet)",
+    "sourceUrl": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/placeofworkbylocalauthorityashetable7/2026provisional/ashetable72026provisional.zip",
+    "referencePeriod": "2026 (ASHE, April 2026, provisional)",
+    "retrievedOn": "2026-12-21",
+    "method": "Median gross annual pay of full-time employee jobs located in the London region (Greater London, workplace basis, E12000007). ASHE 2026 PROVISIONAL results (ONS revises them a year later): pay for the tax year ending 5 April 2026, employees in the same job for more than a year.",
+    "evidence": "Full-Time: London E12000007 … Median 53132.2",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 12.71,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "GOV.UK – National Minimum Wage and National Living Wage rates",
+    "sourceUrl": "https://www.gov.uk/national-minimum-wage-rates",
+    "referencePeriod": "2026-04 to 2027-03",
+    "retrievedOn": "2026-12-21",
+    "method": "UK National Living Wage, statutory hourly minimum for workers aged 21 and over, in force since 1 April 2026 and on 2026-12-21. No separate city rate. The next rate, £13.21, starts in April 2027 (rates change on 1 April each year), not on 1 January 2027.",
+    "evidence": "Current rates: April 2026 | 21 and over £12.71; April 2027 | £13.21",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 1.51,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Department for Energy Security and Net Zero (GOV.UK) – Weekly road fuel prices (CSV, 2018 onwards)",
+    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b20196b06c5a490a9c7309f/CSV__2018_-__.csv",
+    "referencePeriod": "2026-12-14",
+    "retrievedOn": "2026-12-21",
+    "method": "UK national average (not city-specific) pump price of ultra low sulphur unleaded petrol (ULSP), week commencing 14 December 2026: 150.60 pence per litre, converted to pounds (÷100) and rounded to 2 decimals.",
+    "evidence": "14/12/2026, ULSP pump price in pence/litre: 150.6",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

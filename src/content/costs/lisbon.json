@@ -1,0 +1,34 @@
+[
+  {
+    "key": "transit_monthly_pass",
+    "value": 30.0,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Carris – Viagens Frequentes (passes navegante); TML – Conselho Metropolitano aprova congelamento dos preços do navegante pelo oitavo ano consecutivo",
+    "sourceUrl": "https://www.carris.pt/compre/viagens-frequentes/",
+    "referencePeriod": "2026 (in force on 2026-12-21)",
+    "retrievedOn": "2026-12-21",
+    "method": "navegante Municipal monthly pass, normal adult price, for the municipality of Lisbon: unlimited travel on all regular public transport within one chosen municipality, valid for the calendar month. The metropolitan-wide navegante Metropolitano is €40. TML (Transportes Metropolitanos de Lisboa, the regional transport authority) confirmed both prices stay the same in 2027.",
+    "evidence": "Navegante Municipal (mensal) … Normal 30,00 €; Navegante Metropolitano (mensal) 40,00 €",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "transit_single_ticket",
+    "value": 1.9,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Carris – Viagens Ocasionais (tarifário)",
+    "sourceUrl": "https://www.carris.pt/compre/viagens-ocasionais/",
+    "referencePeriod": "2026 (in force on 2026-12-21)",
+    "retrievedOn": "2026-12-21",
+    "method": "Adult 'Viagem CARRIS/METRO' ticket loaded on a navegante card (price published by Carris, the city-owned bus and tram operator): unlimited travel for 60 minutes on the whole Carris bus/tram and Lisbon Metro network. Not used: stored-value Zapping (€1.72 on Carris) and the bus on-board fare (€2.30).",
+    "evidence": "Viagem CARRIS/METRO | 1,90 €",
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]
