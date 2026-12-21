@@ -106,6 +106,8 @@ model Article {
   noindex            Boolean        @default(false)
   adsDisabled        Boolean        @default(false)
   brief              String? // internal writing brief (never shown publicly)
+  factCheckedAt      DateTime? // a person confirmed every figure against its source (required to publish)
+  factCheckedBy      String? // name/email of who confirmed it
   publishedAt        DateTime?
   lastSubstantiveAt  DateTime? // drives "Last updated" + sitemap lastmod
   reviewBy           DateTime? // review queue
