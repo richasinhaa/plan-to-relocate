@@ -9,8 +9,8 @@ A global relocation decision platform that helps people decide where to live, wo
 | Phase | Deliverable | Status |
 |---|---|---|
 | 1. Business & market validation | [docs/phase-1-business-validation.md](docs/phase-1-business-validation.md) | Approved (Option 1 beachhead) |
-| 2. Brand identity & domain | [brand/brand-foundation.md](brand/brand-foundation.md) · [visual sheet](brand/brand-guidelines.html) | Draft, awaiting approval |
-| 3. Website architecture | — | Not started |
+| 2. Brand identity & domain | [brand/brand-foundation.md](brand/brand-foundation.md) · [visual sheet](brand/brand-guidelines.html) | Approved |
+| 3. Website architecture | [docs/phase-3-website-architecture.md](docs/phase-3-website-architecture.md) · [draft data model](docs/architecture/schema.prisma) | Draft, awaiting approval |
 | 4. Keyword research & first 100 articles | — | Not started |
 | 5. Homepage & website design | — | Not started |
 | 6. Interactive tools | — | Not started |
