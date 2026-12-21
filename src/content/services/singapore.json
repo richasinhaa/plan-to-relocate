@@ -1,0 +1,105 @@
+{
+  "slug": "singapore",
+  "country": "Singapore",
+  "isoCode": "SG",
+  "metaTitle": "Singapore insurer, remittance app or recruiter: licensed?",
+  "metaDescription": "How to look up a Singapore insurer, insurance broker, money transfer firm or employment agency in the MAS and MOM directories, and the red flags to spot.",
+  "intro": "Singapore makes the basic check easy: the Monetary Authority of Singapore (MAS) keeps one searchable Financial Institutions Directory covering banks, insurers, insurance brokers and payment firms, and the Ministry of Manpower (MOM) runs a directory of licensed employment agencies and their personnel. We list a provider below only after finding it in the right one, and we do not rank providers.\n\nThe rule of thumb here is to check identity as well as license. MAS warns that scammers impersonate regulated firms, so a real company name on a fake website gets you nowhere. Find the firm in the directory, then use the phone number and website shown there, not the ones in the message you received. For property agents, the body to know is the Council for Estate Agencies (CEA), which leads the government's plan for the real estate agency industry. Its website would not open for us when we checked this page on December 21, 2026, so we have left that section out until we can verify it. There is no section on movers either, as we found no official register for them.",
+  "checks": [
+    {
+      "category": "HEALTH_INSURANCE",
+      "heading": "Health insurers and brokers: match the license type in the MAS directory",
+      "body": "Insurers and insurance brokers that MAS regulates appear in its [Financial Institutions Directory](https://eservices.mas.gov.sg/fid) under Insurance, each with its license type, for example Direct Insurer (Life), Direct Insurer (General), Direct Insurer (Composite) or Registered Insurance Broker; some brokers are listed as Exempt Insurance Broker. Search the firm's legal name rather than its brand, and compare the phone number, address and website on the entry with the ones you were given.\n\nThe red flag MAS itself puts at the top of the directory: scammers impersonate MAS-regulated institutions, often with unsolicited offers, so verify who you are dealing with and use only official channels before you transfer money. If an overseas plan is sold to you by a firm you cannot find in the directory, ask who the insurer is and which regulator supervises it before you pay a premium."
+    },
+    {
+      "category": "MONEY_TRANSFER",
+      "heading": "Remittance firms: look for Cross-border Money Transfer Service on the license",
+      "body": "Money transfer companies appear in the [MAS directory](https://eservices.mas.gov.sg/fid) under Payments, licensed as a Major Payment Institution or Standard Payment Institution; money changers have their own Money-changing Licensee category. The Major Payment Institution list can also be filtered by payment activity, such as Cross-border Money Transfer Service, Domestic Money Transfer Service or Money-changing Service. Before you send a large sum abroad, filter for the cross-border activity and make sure the firm still shows up, then check that the app or website matches the entry.\n\nMAS warns that impostors posing as regulated firms tend to promise high returns with little or no risk, so a \"transfer service\" that also pitches investments is a bad sign. MOM says its officers, and the tax authority IRAS says government officials, will never ask you to transfer money over a phone call; both point you to the ScamShield Helpline on 1799 if unsure."
+    },
+    {
+      "category": "IMMIGRATION_ADVICE",
+      "heading": "Recruiters and work-pass agents need an MOM license",
+      "body": "Under Singapore law, anyone who places jobseekers with employers, collects their résumés for that purpose or submits a work pass application on behalf of an employer or jobseeker needs an employment agency (EA) license from MOM, subject to listed exemptions ([MOM: who needs a license](https://www.mom.gov.sg/employment-agencies/eligibility-and-requirements/who-needs-to-get-a-licence)). Look the agency and the individual up in MOM's [EA Directory](https://www.mom.gov.sg/eservices/services/employment-agencies-and-personnel-search); MOM says agencies to avoid are on its \"Under revocation / suspension / surveillance\" tab.\n\nMOM caps what a Singapore EA may collect from a foreign worker at one month of fixed monthly salary per year of service, up to two months' salary, and EAs may not charge agency fees for work pass renewals. Your in-principle approval (IPA) letter shows the fees paid to the Singapore EA, so compare it with what you are asked for and report overcharging to MOM. This is general information, not legal advice."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Financial Institutions Directory",
+      "publisher": "Monetary Authority of Singapore",
+      "url": "https://eservices.mas.gov.sg/fid",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Financial Institutions Directory: Registered Insurance Broker",
+      "publisher": "Monetary Authority of Singapore",
+      "url": "https://eservices.mas.gov.sg/fid/institution?sector=Insurance&category=Registered%20Insurance%20Broker",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Financial Institutions Directory: Major Payment Institution",
+      "publisher": "Monetary Authority of Singapore",
+      "url": "https://eservices.mas.gov.sg/fid/institution?sector=Payments&category=Major%20Payment%20Institution",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Employment agencies and personnel search (EA Directory)",
+      "publisher": "Ministry of Manpower",
+      "url": "https://www.mom.gov.sg/eservices/services/employment-agencies-and-personnel-search",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Who needs to get a licence",
+      "publisher": "Ministry of Manpower",
+      "url": "https://www.mom.gov.sg/employment-agencies/eligibility-and-requirements/who-needs-to-get-a-licence",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "How will foreign workers know how much they have to pay the Singapore employment agency (EA)?",
+      "publisher": "Ministry of Manpower",
+      "url": "https://www.mom.gov.sg/faq/employment-agencies/how-will-foreign-workers-know-the-amount-that-they-are-expected-to-pay-the-singapore-ea",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Are employment agencies (EAs) allowed to charge foreign workers fees for work pass renewals?",
+      "publisher": "Ministry of Manpower",
+      "url": "https://www.mom.gov.sg/faq/employment-agencies/are-eas-allowed-to-charge-foreign-workers-fees-for-work-pass-renewals",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "IRAS home page (impersonation scam notice)",
+      "publisher": "Inland Revenue Authority of Singapore",
+      "url": "https://www.iras.gov.sg/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Real Estate (Real Estate Industry Transformation Map)",
+      "publisher": "Ministry of National Development",
+      "url": "https://www.mnd.gov.sg/our-work/creating-future-ready-industries/real-estate",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "factCheckNotes": [
+    "Fact-check 2026-12-21: all 9 sources re-opened. FID home lists Direct Insurer (Life/General/Composite), Registered and Exempt Insurance Broker, Money-changing Licensee, Standard and Major Payment Institution, and carries the impersonation warning ('unsolicited offers of high returns and little or no risk'; check official contact details on the firm's website or the FID). Activity filters confirmed on the MPI listing only, so the body now says the MPI list can be filtered by activity rather than that every entry shows its activities.",
+    "HEALTH_INSURANCE and MONEY_TRANSFER: licence categories (Direct Insurer Life/General/Composite, Registered and Exempt Insurance Broker, Major and Standard Payment Institution, Money-changing Licensee) and the impersonation warning are on the FID home page; the activity names (Cross-border Money Transfer Service, Domestic Money Transfer Service, Money-changing Service) are filters on the Major Payment Institution listing. We confirmed the activity filters on the MPI listing only, not on the SPI listing. Directory counts change daily, so none are quoted.",
+    "HEALTH_INSURANCE: we found no official statement that buying from an unlisted overseas insurer is illegal or unregulated, so the body only tells readers to ask who the insurer and regulator are. moh.gov.sg (MediShield Life pages) returned 403, so nothing about public cover for foreigners is included.",
+    "mas.gov.sg (home, consumer alerts, Investor Alert List) showed a maintenance page on 2026-12-21; only the FID at eservices.mas.gov.sg opened. The Investor Alert List is therefore not mentioned.",
+    "MONEY_TRANSFER: 'MOM officers will never ask you to transfer money or disclose bank log-in details over a phone call or email' and ScamShield Helpline 1799 — MOM EA Directory page (updated 30 April 2025). 'Government officials will NEVER … ask you to transfer money' over a phone call and ScamShield Helpline 1799 — IRAS home page. Wording now attributes each statement to the right body.",
+    "IMMIGRATION_ADVICE: licence triggers and exemptions — MOM 'Who needs to get a licence' (updated 2 July 2026). Note MOM exempts 'organisations who submit work pass applications and who do not otherwise carry out any matching or placement', hence 'subject to listed exemptions'. 'Under revocation / suspension / surveillance' tab — EA Directory page. Fee cap of 1 month's fixed salary per year of service, max 2 months, and IPA letter shows fees — MOM FAQ (updated 3 July 2024). No agency fees for work pass renewals; excessive fees against the law — MOM FAQ (updated 28 April 2026). This category is framed around recruiters/work-pass agents because Singapore has no separate official register of 'immigration advisers' that we could find.",
+    "RENTAL_AGENTS skipped: cea.gov.sg returned CloudFront 403 again on 2026-12-21 fact-check. The MND Real Estate page (text sits in the page's embedded content; the plain-text fetch shows only the heading) says CEA launched the refreshed Real Estate ITM 2025 in 2022 to transform the real estate agency industry. The intro now says only that, rather than that property agents 'come under' CEA. No opened page describes CEA's public register, so it is not described or linked. Add this section when cea.gov.sg can be checked.",
+    "Skipped MOVERS and TAX_ADVICE: no official register found for either."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-21",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

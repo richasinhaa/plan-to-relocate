@@ -1,0 +1,97 @@
+{
+  "slug": "united-arab-emirates",
+  "country": "United Arab Emirates",
+  "isoCode": "AE",
+  "metaTitle": "Before paying a Dubai rental broker or UAE exchange house",
+  "metaDescription": "Look up a Dubai letting broker, health insurer or UAE exchange house on the DLD, DHA and Central Bank lists before you pay a deposit or send money.",
+  "intro": "Licensing in the UAE is split between federal regulators and the individual emirates, so the right register depends on the service and, for housing and health cover, on where you live. This page covers the Central Bank's federal checks and Dubai's own registers. We add a provider below only after we have found it in the relevant official register ourselves, and we do not rank anyone.\n\nOur rule of thumb for the UAE: get the license or registration number before you pay anything, then look it up yourself on the regulator's own site. A license screenshot sent over chat proves little. Dubai's licensed broker list can be searched by a brokerage office's ORN, individual brokers carry a RERA broker card, and health insurers and their intermediaries appear on the Dubai Health Authority's permitted lists. If the number does not come up, or the name on the register differs from the company you are dealing with, stop there. Movers, visa services and tax agents are not covered yet: we found no official register for the first two, and the Federal Tax Authority's website would not open when we checked this page on December 21, 2026.",
+  "checks": [
+    {
+      "category": "HEALTH_INSURANCE",
+      "heading": "Dubai health cover: the DHA's permitted and suspended lists",
+      "body": "Health insurance is mandatory in Dubai for UAE nationals living there, expatriate residents and visitors under Dubai Health Insurance Law No. 11 of 2013, according to the Dubai Health Authority (DHA). The DHA says you can buy cover directly from a permitted insurer or through a permitted intermediary, and it publishes both lists, plus permitted claims administrators (TPAs), on its [ISAHD permitted companies page](https://www.isahd.ae/Home/PermittedCompanies). Match the exact company name, and check the separate **Suspended Intermediaries** list too.\n\nTwo things the DHA's [own FAQ](https://www.isahd.ae/Home/FAQ) rules out: an employer who takes the premium out of your salary (employers must pay employees' cover in full, and deductions are not allowed), and a plan below the Essential Benefits Plan, the DHA's minimum. Insurers themselves are licensed federally by the Central Bank of the UAE, according to the [UAE government portal](https://u.ae/en/information-and-services/finance-and-investment/insurance). These lists cover Dubai only, so if you live in another emirate, check with the health authority there."
+    },
+    {
+      "category": "MONEY_TRANSFER",
+      "heading": "Exchange houses and payment apps answer to the Central Bank",
+      "body": "The Central Bank of the UAE (CBUAE) licenses banks, exchange businesses, stored value facilities and retail payment services, and the [UAE government portal's banking page](https://u.ae/en/information-and-services/finance-and-investment/banking-in-uae) says firms and individuals must apply to the CBUAE for authorization before carrying out any activity it regulates. Under the CBUAE's Exchange Business Regulation No. C 7/2025, licensed exchange houses may buy and sell foreign currency, send money within the UAE and abroad, and pay wages through the Wages Protection System.\n\nTo check a firm, use the CBUAE list of banks, financial institutions, insurance companies and licensed related professions, which that portal page links to. Because sending money abroad is one of those licensed activities, ask anyone offering to move your money which CBUAE license they hold, and walk away if they can't tell you, however good the rate. If you have a problem with a bank, the portal points banking complaints to Sanadak and also links the CBUAE's own online complaint channel."
+    },
+    {
+      "category": "RENTAL_AGENTS",
+      "heading": "Dubai letting brokers: search the ORN on the DLD list",
+      "body": "In Dubai, a real estate broker must hold a brokerage license, be entered in the brokers registry and hold a broker card from the Real Estate Regulatory Agency (RERA), and no one may practice before applying for that license, according to the [Dubai Land Department (DLD) FAQ](https://dubailand.gov.ae/en/faq/). Search the [DLD licensed brokers list](https://dubailand.gov.ae/en/eservices/licensed-real-estate-brokers/licensed-real-estate-brokers-list) by broker or office name, mobile number or ORN, and filter for lease brokers. DLD issues advertisement permits for listings through its Trakheesi system, and its [verification page](https://dubailand.gov.ae/en/eservices/dld-certificate-verification/) checks a license, listing number or permit once you sign in (UAE PASS works).\n\nGet the commission in writing: DLD notes that under Law No. 85 of 2006 the broker's fee is whatever the agreement says, or prevailing custom if it says nothing. After signing, make sure the lease is registered in Ejari; DLD says registering it is the responsibility of both tenant and landlord."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Frequently Asked Questions (health insurance in Dubai)",
+      "publisher": "Dubai Health Authority (ISAHD)",
+      "url": "https://www.isahd.ae/Home/FAQ",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Permitted Companies (insurers, TPAs, intermediaries, suspended intermediaries)",
+      "publisher": "Dubai Health Authority (ISAHD)",
+      "url": "https://www.isahd.ae/Home/PermittedCompanies",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Insurance",
+      "publisher": "The Official Portal of the UAE Government (u.ae)",
+      "url": "https://u.ae/en/information-and-services/finance-and-investment/insurance",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Banking",
+      "publisher": "The Official Portal of the UAE Government (u.ae)",
+      "url": "https://u.ae/en/information-and-services/finance-and-investment/banking-in-uae",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Licensed Real Estate Brokers",
+      "publisher": "Dubai Land Department",
+      "url": "https://dubailand.gov.ae/en/eservices/licensed-real-estate-brokers/licensed-real-estate-brokers-list",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "DLD Certificate Verification (licences and permits)",
+      "publisher": "Dubai Land Department",
+      "url": "https://dubailand.gov.ae/en/eservices/dld-certificate-verification/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Frequently Asked Questions",
+      "publisher": "Dubai Land Department",
+      "url": "https://dubailand.gov.ae/en/faq/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Top questions (permits, licensing, broker cards)",
+      "publisher": "Dubai Land Department",
+      "url": "https://dubailand.gov.ae/en/top-questions-list/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    }
+  ],
+  "factCheckNotes": [
+    "Fact-check 2026-12-21: all 8 remaining sources re-opened and read in full.",
+    "HEALTH_INSURANCE: mandatory cover for UAE nationals residing in Dubai, expatriate residents and visitors under Dubai Health Insurance Law No. 11 of 2013; cover bought direct from permitted insurers or via permitted intermediaries; employers bear the full premium and may not deduct it from salaries; Essential Benefits Plan (EBP) as the DHA minimum — isahd.ae/Home/FAQ (last modified 25-03-2026). Permitted Insurers, Permitted TPAs, Permitted Intermediaries and Suspended Intermediaries lists — isahd.ae/Home/PermittedCompanies. CBUAE registers and licenses insurance companies — u.ae Insurance page (updated 28 Oct 2026). 'Essential Benefits Plan' is the DHA's official plan name and stays as written even though 'essential' trips the banned-word check.",
+    "HEALTH_INSURANCE: Dubai only. Other emirates' health regulators not checked; the body only advises readers elsewhere to check with their local health authority.",
+    "MONEY_TRANSFER: licence types (banks, exchange business, SVF, retail payment services); 'Firms and individuals must apply to the CBUAE for authorisation to carry out any of the activities that it regulates'; Exchange Business Regulation No. C 7/2025 activities (currency exchange, domestic and international remittance, WPS wage payments) — u.ae Banking page (updated 28 Oct 2026). On that page the 'List of banks, financial institutions, insurance companies and licensed related professions' link now points to centralbank.ae/en/licensing; 'Filing a banking-related complaint' links to sanadak.gov.ae; 'Whistleblowing/File an online complaint with the Central bank' links to eservices.centralbank.ae. centralbank.ae itself was not opened. The 'ask which CBUAE license they hold' line is framed as advice derived from the u.ae authorisation statement, not as a CBUAE warning (the previous draft's 'informal agent' red flag was the writer's inference and was reworded). Sanadak is described only for bank complaints, as the u.ae link text says.",
+    "RENTAL_AGENTS: brokerage licence + brokers registry + RERA broker card; no individual may practise before applying for a licence; Law No. (85) of 2006 on commission (agreement, else prevailing custom); Ejari registration responsibility borne by both tenant and landlord — DLD FAQ. Search by brokers, offices, mobile number, area and ORN with a Lease Brokers filter — DLD Licensed Real Estate Brokers page (site updated 17 Dec 2026). Licence, listing number and permit checks need sign-in, UAE PASS accepted — DLD Certificate Verification page. Advertisement permits applied for in the Trakheesi system — DLD Top questions. 'ORN' is not expanded on any DLD page opened, so the text no longer expands it; it only says the broker list can be searched by an office's ORN.",
+    "TAX_ADVICE removed in fact-check: tax.gov.ae (both FTA pages and the home page) gave connection reset / HTTP 000 on repeated tries on 2026-12-21, and the u.ae Taxation, VAT, Corporate tax, EmaraTax and tax-disputes pages do not mention tax agents. Restore the section (TAAN search, registration requirements, renewal) only after the FTA pages open again.",
+    "Skipped: MOVERS (no official UAE register for removal firms found), IMMIGRATION_ADVICE (no official register of visa advisers found; GDRFA/ICP typing-center lists not checked)."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-21",
+    "result": "PASS",
+    "unresolved": []
+  }
+}
