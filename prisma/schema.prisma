@@ -105,6 +105,7 @@ model Article {
   featuredImage      Media?         @relation(fields: [featuredImageId], references: [id])
   noindex            Boolean        @default(false)
   adsDisabled        Boolean        @default(false)
+  brief              String? // internal writing brief (never shown publicly)
   publishedAt        DateTime?
   lastSubstantiveAt  DateTime? // drives "Last updated" + sitemap lastmod
   reviewBy           DateTime? // review queue

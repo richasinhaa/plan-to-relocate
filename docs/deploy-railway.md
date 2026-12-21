@@ -1,6 +1,6 @@
 # Deploying PlanToRelocate on Railway
 
-The site is a single Next.js app (public site + admin at `/admin/`) backed by Postgres. Railway runs migrations and an idempotent seed before every deploy (`railway.json` → `npm run deploy:db`), then checks `/api/health/`.
+The site is a single Next.js app (public site + admin at `/admin/`) backed by Postgres. On every start, `npm start` applies pending database migrations and runs an idempotent seed, then starts the server; Railway then checks `/api/health/`.
 
 ## 1. Create the project
 1. Railway → **New Project** → **Deploy from GitHub repo** → `richasinhaa/plan-to-relocate`.
