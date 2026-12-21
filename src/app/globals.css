@@ -140,3 +140,12 @@ h1, h2, h3, .font-display {
   /* 16px text stops iPhones zooming into form fields. */
   .admin-shell input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), .admin-shell select, .admin-shell textarea { font-size: 16px; }
 }
+
+/* Top progress bar while the next page loads (src/components/nav-progress.tsx). */
+@keyframes nav-progress {
+  0% { width: 0; }
+  20% { width: 45%; }
+  60% { width: 75%; }
+  100% { width: 92%; }
+}
+.animate-nav-progress { animation: nav-progress 6s cubic-bezier(0.1, 0.7, 0.3, 1) forwards; }

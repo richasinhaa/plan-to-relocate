@@ -1,4 +1,6 @@
+import { Suspense } from "react";
 import { headers } from "next/headers";
+import { NavProgress } from "@/components/nav-progress";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { AdsScript } from "@/components/ads";
@@ -22,6 +24,9 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
         <div className="absolute -top-56 right-[-18%] h-[44rem] w-[44rem] bg-[radial-gradient(closest-side,rgb(251_146_60/0.16),transparent)]" />
         <div className="absolute -top-36 left-[-18%] h-[42rem] w-[42rem] bg-[radial-gradient(closest-side,rgb(125_211_252/0.26),transparent)]" />
       </div>
+      <Suspense fallback={null}>
+        <NavProgress />
+      </Suspense>
       <SiteHeader />
       <main id="main">{children}</main>
       <SiteFooter />
