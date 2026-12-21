@@ -1,5 +1,7 @@
 import { renderMarkdown } from "@/lib/markdown";
+import { livePaths, unlinkDead } from "@/lib/live-links";
 
-export function Prose({ markdown, className }: { markdown: string | null | undefined; className?: string }) {
-  return <div className={`prose-ptr ${className ?? ""}`} dangerouslySetInnerHTML={{ __html: renderMarkdown(markdown) }} />;
+export async function Prose({ markdown, className }: { markdown: string | null | undefined; className?: string }) {
+  const live = await livePaths();
+  return <div className={`prose-ptr ${className ?? ""}`} dangerouslySetInnerHTML={{ __html: renderMarkdown(unlinkDead(markdown ?? "", live)) }} />;
 }

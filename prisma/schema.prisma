@@ -434,7 +434,7 @@ model SearchLog {
 
 model Media {
   id        String    @id @default(cuid())
-  key       String    @unique // object key in R2/S3
+  key       String    @unique // file name, served at /media/{key}
   url       String
   width     Int
   height    Int
@@ -442,6 +442,9 @@ model Media {
   credit    String?
   licence   String? // "Own photo", "Unsplash Licence", "CC BY 4.0"…
   sourceUrl String?
+  mimeType  String    @default("image/webp")
+  size      Int       @default(0)
+  data      Bytes? // image bytes (stored in Postgres; no external storage needed)
   articles  Article[]
   createdAt DateTime  @default(now())
 }

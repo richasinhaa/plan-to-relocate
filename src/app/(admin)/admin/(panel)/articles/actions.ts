@@ -17,13 +17,15 @@ function fail(id: string | null, msg: string): never {
 
 /** Checks a page must pass before it can be published (Phase 3 §9.2). */
 async function publishProblems(articleId: string): Promise<string[]> {
-  const a = await prisma.article.findUnique({ where: { id: articleId }, include: { sources: true, keyword: true } });
+  const a = await prisma.article.findUnique({ where: { id: articleId }, include: { sources: true, keyword: true, featuredImage: { select: { alt: true } } } });
   if (!a) return ["Article not found"];
   const p: string[] = [];
   if (!a.keyword) p.push("primary keyword");
   if (!a.metaTitle || a.metaTitle.length > 60) p.push("meta title (1–60 characters)");
   if (!a.metaDescription || a.metaDescription.length > 155) p.push("meta description (1–155 characters)");
   if (a.sources.length === 0) p.push("at least one source");
+  if (!a.featuredImage) p.push("a featured image");
+  else if (!a.featuredImage.alt.trim()) p.push("alt text on the featured image");
   if (!a.authorId) p.push("author");
   if (!a.reviewerId) p.push("reviewer");
   if (countInternalLinks(a.body) < 3) p.push("at least 3 internal links in the body");
@@ -70,6 +72,7 @@ export async function saveArticle(fd: FormData) {
     noindex: bool(fd, "noindex"),
     adsDisabled: bool(fd, "adsDisabled"),
     authorId: optStr(fd, "authorId"),
+    featuredImageId: optStr(fd, "featuredImageId"),
     reviewerId: optStr(fd, "reviewerId"),
     cities: { set: fd.getAll("cityIds").map((v) => ({ id: String(v) })) },
     countries: { set: fd.getAll("countryIds").map((v) => ({ id: String(v) })) },

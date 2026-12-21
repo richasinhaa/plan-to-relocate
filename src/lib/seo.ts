@@ -9,7 +9,9 @@ export function pageMetadata(opts: {
   type?: "website" | "article";
   publishedTime?: Date | null;
   modifiedTime?: Date | null;
+  image?: { url: string; width: number; height: number; alt: string } | null;
 }): Metadata {
+  const images = opts.image ? [{ url: absoluteUrl(opts.image.url), width: opts.image.width, height: opts.image.height, alt: opts.image.alt }] : undefined;
   const index = isIndexable() && !opts.noindex;
   const url = absoluteUrl(opts.path);
   return {
@@ -26,8 +28,9 @@ export function pageMetadata(opts: {
       locale: "en_GB",
       ...(opts.publishedTime ? { publishedTime: opts.publishedTime.toISOString() } : {}),
       ...(opts.modifiedTime ? { modifiedTime: opts.modifiedTime.toISOString() } : {}),
+      ...(images ? { images } : {}),
     },
-    twitter: { card: "summary_large_image", title: opts.title, description: opts.description ?? undefined },
+    twitter: { card: "summary_large_image", title: opts.title, description: opts.description ?? undefined, ...(images ? { images: images.map((i) => i.url) } : {}) },
   };
 }
 

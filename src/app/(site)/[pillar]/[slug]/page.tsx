@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Container, Disclaimer, LinkCard } from "@/components/ui";
@@ -37,6 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     type: "article",
     publishedTime: a.publishedAt,
     modifiedTime: a.lastSubstantiveAt,
+    image: a.featuredImage,
   });
 }
 
@@ -85,6 +87,21 @@ export default async function ArticlePage({ params }: Props) {
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500">
             <Byline author={a.author} reviewer={a.reviewer} updated={updated} minutes={readingMinutes(a.body)} />
           </div>
+
+          {a.featuredImage && (
+            <figure className="mt-8">
+              <Image
+                src={a.featuredImage.url}
+                alt={a.featuredImage.alt}
+                width={a.featuredImage.width}
+                height={a.featuredImage.height}
+                priority
+                sizes="(min-width: 1024px) 760px, 100vw"
+                className="aspect-[16/9] w-full rounded-2xl object-cover"
+              />
+              {a.featuredImage.credit && <figcaption className="mt-2 text-xs text-slate-500">Image: {a.featuredImage.credit}</figcaption>}
+            </figure>
+          )}
 
           {a.summary && (
             <div className="mt-8 rounded-2xl border border-mist-200 bg-mist-50 p-5 sm:p-6">
@@ -149,6 +166,7 @@ export default async function ArticlePage({ params }: Props) {
           "@context": "https://schema.org",
           "@type": "Article",
           headline: a.title,
+          image: a.featuredImage ? [absoluteUrl(a.featuredImage.url)] : undefined,
           description: a.metaDescription ?? undefined,
           datePublished: a.publishedAt?.toISOString(),
           dateModified: (updated ?? a.updatedAt).toISOString(),

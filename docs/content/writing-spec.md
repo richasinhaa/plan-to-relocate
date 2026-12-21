@@ -1,0 +1,80 @@
+# Article writing spec (PlanToRelocate)
+
+Every article is a **draft**: a human adds images, fact-checks and publishes. Write it so the fact-checker's job is quick: every figure has a dated, linked source.
+
+## Output
+One JSON file per article: `src/content/articles/{n}-{slug}.json` (n = roadmap number, from `src/content/roadmap.json`).
+
+```json
+{
+  "n": 1,
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-london",
+  "title": "…",
+  "primaryKeyword": "…",            // exactly as in roadmap.json
+  "secondaryKeywords": ["…"],       // 3–6 natural variants / long-tail
+  "metaTitle": "…",                 // ≤ 60 characters, includes the primary keyword or a close form
+  "metaDescription": "…",           // 120–155 characters, specific, no clickbait
+  "summary": "- …\n- …",            // "Key takeaways": 3–5 Markdown bullets
+  "body": "…",                      // Markdown, 1,500–2,000 words
+  "faqs": [{ "q": "…", "a": "…" }], // 4–6; answers 40–90 words, not copied from the body
+  "sources": [{ "title": "…", "publisher": "…", "url": "https://…", "sourceType": "OFFICIAL", "accessedOn": "2026-12-21" }],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": ["…"]           // the claims a checker should verify first (figures, dates, rules)
+}
+```
+`sourceType`: `OFFICIAL` (government, statistics agency, regulator, World Bank/OECD/UN), `THIRD_PARTY` (reputable non-official), `OWN_RESEARCH` (not used by writers).
+
+Run `node scripts/check-articles.mjs` and fix everything it reports.
+
+## Research rules (non-negotiable)
+- **Never invent a number, rule, fee, date, quote, study or person.** If you cannot verify something from a source you actually opened, leave it out or say plainly that it varies and where to check.
+- **Official sources first**: World Bank, OECD, UN, national statistics offices, tax authorities, official immigration departments, regulators, education agencies. Third-party data only when no official source exists, and say it is an estimate.
+- **Date every figure** in the text, with the period it covers: "median full-time earnings were £39,039 in April 2025 (ONS ASHE)". Prefer the latest official release available today (21 December 2026); say which period it is.
+- **Currencies**: ISO code on first mention ("AED 8,500"); give conversions only with the rate and its date, or not at all.
+- **Immigration/visa content**: summarise and link to the official page, include "checked on {date}", end that section with: *Rules change often. Check the official page before you apply; this is general information, not immigration advice.* Set `hasImmigrationInfo: true`.
+- **Tax, money, legal**: general information only. No personal recommendations, no product picks, no "best bank/insurer". Point to the official source or a regulated adviser.
+- **Worked examples** must be labelled "Illustrative example", show every assumption, and use only figures cited elsewhere in the article.
+- No fabricated personal experience ("when I moved…"), no fake testimonials, no invented case studies. Write as the publication ("we").
+- Do not copy text from any source. Paraphrase and add analysis; short quotations of law or official wording are fine if quoted and linked.
+
+## Writing and SEO
+- British English (US spelling and units only for `market: "US"` articles). Natural, calm, precise. Short paragraphs (2–4 sentences). No hype.
+- Use the **primary keyword** naturally in: the title, the first 100 words, at least one `##` heading, and the meta title. Use secondary keywords where they read naturally. No stuffing.
+- Structure: opening paragraph that answers the question directly → `##` sections (H3 `###` allowed) → practical steps/checklists or a table where useful → "Illustrative example" where relevant → a short "Next steps" section linking our tools.
+- No H1 in the body (the page title is the H1). No raw HTML. Markdown tables are fine.
+- **Internal links: at least 4**, relative with trailing slash, only to:
+  - tools: `/tools/salary-living-expense-calculator/`, `/tools/relocation-budget-planner/`, `/tools/city-comparison/`
+  - `/methodology/`
+  - roadmap articles: `/{section-slug}/{slug}/` from `roadmap.json` (section slugs: where-to-live, cost-of-living, relocation, housing, career, money, education, lifestyle)
+  - city/country guides: `/cities/{london|manchester|dubai|abu-dhabi|toronto|vancouver|sydney|melbourne|dublin|amsterdam|singapore|lisbon}/`, `/countries/{united-kingdom|united-arab-emirates|canada|australia|ireland|netherlands|singapore|portugal}/`
+  Links to pages that are not live yet are shown as plain text automatically until those pages are published, so link to the right roadmap articles freely. Use the roadmap's planned links as a starting point.
+- **External links**: link official sources inline where the figure or rule is stated. Every `sources[]` entry must be a page you opened.
+- Avoid filler and AI clichés ("in today's fast-paced world", "delve", "navigate the complexities", "it's important to note", "unlock", "game-changer").
+- Do not target keywords owned by other pages: "cost of living in {city}" (city data page), "moving to / living in {city}" (city guide), "{city} vs {city}" (comparison page).
+
+---
+
+# Destination and section content
+
+Same research rules as articles (official sources, dated figures, no invented facts, British English, immigration disclaimer where relevant). Links: same allowed internal paths. These are drafts; an editor publishes them.
+
+## Section intros: `src/content/sections.json`
+Array of 8 objects, one per section:
+`{ "pillar": "COST_OF_LIVING", "title": "Cost of Living", "intro": "…", "metaTitle": "…(≤60)", "metaDescription": "…(110–155)" }`
+`intro`: 150–250 words of Markdown explaining what the section covers and how to use it, linking 2–4 tools/roadmap articles. No figures needed.
+
+## Country overviews: `src/content/countries/{slug}.json`
+`{ "slug": "canada", "metaTitle": "…", "metaDescription": "…", "overview": "…", "snapshot": { "Capital": "Ottawa", "Currency": "Canadian dollar (CAD)", "Official languages": "English, French", "Population": "41.5 million (Statistics Canada, Q3 2025)" }, "sources": [ … as articles … ] }`
+`overview`: 800–1,200 words of Markdown with `##` sections: who moves there and why; work and visas (summary + official links + disclaimer); cost of living and housing (dated official figures); healthcare and schools (how the system works for newcomers); money and tax basics (general info); the cities we cover. Targets "moving to {country}" / "{country} relocation guide".
+`snapshot` values must be verifiable; include source and period for any statistic.
+
+## City guides: `src/content/cities/{slug}.json`
+`{ "slug": "london", "metaTitle": "…", "metaDescription": "…", "guide": { "overview": "…", "neighbourhoods": "…", "transport": "…", "climate": "…", "pros": "…", "cons": "…" }, "snapshot": { "Population": "…", "Time zone": "Europe/London", … }, "sources": [ … ] }`
+Each guide section: 150–350 words of Markdown (bullets allowed). Targets "living in {city}" / "moving to {city}" (not "cost of living in {city}", which is the data page; link to `/cities/{slug}/cost-of-living/` instead).
+- neighbourhoods: describe areas factually (character, housing type, transport links); no crime claims without official data.
+- transport: official operator names, fare systems and passes, with dated fares from the operator.
+- climate: national met-office climate averages with the period.
+- pros / cons: balanced, specific, sourced where factual.
+
+Validate with `node scripts/check-destinations.mjs`.

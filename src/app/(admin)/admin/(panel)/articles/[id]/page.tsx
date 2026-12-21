@@ -1,3 +1,5 @@
+import Image from "next/image";
+import { UploadForm } from "@/components/admin/media-upload";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AdminPage, Button, Checkbox, Field, Flash, Panel, Select, StatusPill, TextArea } from "@/components/admin/ui";
@@ -20,11 +22,13 @@ export default async function EditArticle({ params, searchParams }: Props) {
     ? null
     : await prisma.article.findUnique({ where: { id }, include: { sources: true, keyword: true, cities: true, countries: true } });
   if (!isNew && !a) notFound();
-  const [authors, cities, countries] = await Promise.all([
+  const [authors, cities, countries, media] = await Promise.all([
     prisma.author.findMany({ orderBy: { name: "asc" } }),
     prisma.city.findMany({ orderBy: { name: "asc" } }),
     prisma.country.findMany({ orderBy: { name: "asc" } }),
+    prisma.media.findMany({ orderBy: { createdAt: "desc" }, select: { id: true, url: true, alt: true, width: true, height: true } }),
   ]);
+  const featured = media.find((m) => m.id === a?.featuredImageId);
   const authorOptions = [{ value: "", label: "–" }, ...authors.map((x) => ({ value: x.id, label: x.name }))];
   const faqs = (Array.isArray(a?.faqs) ? a!.faqs : []) as { q: string; a: string }[];
   const links = a ? countInternalLinks(a.body) : 0;
@@ -51,6 +55,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
             <StatusPill status={a.status} />
             {a.status === "PUBLISHED" && publicUrl && <Link href={publicUrl} target="_blank" className="underline">{publicUrl}</Link>}
             {a.reviewBy && <span>Review by {formatDate(a.reviewBy)}</span>}
+            <Link href={`/admin/articles/${a.id}/preview/`} className="font-semibold underline">Preview</Link>
           </span>
         )
       }
@@ -137,6 +142,22 @@ export default async function EditArticle({ params, searchParams }: Props) {
               <Checkbox label="Hide from search engines (noindex)" name="noindex" defaultChecked={a?.noindex} />
             </div>
           </Panel>
+          <Panel title="Featured image">
+            <div className="space-y-3">
+              {featured ? (
+                <Image src={featured.url} alt={featured.alt} width={featured.width} height={featured.height} className="aspect-[16/9] w-full rounded-lg object-cover" />
+              ) : (
+                <p className="rounded-lg bg-amber-50 p-3 text-sm text-amber-900">No image yet. Required before publishing.</p>
+              )}
+              <Select
+                label="Choose from the media library"
+                name="featuredImageId"
+                defaultValue={a?.featuredImageId}
+                options={[{ value: "", label: "– none –" }, ...media.map((m) => ({ value: m.id, label: m.alt.slice(0, 70) }))]}
+              />
+              <p className="text-xs text-slate-500">Or upload a new image at the bottom of this page.</p>
+            </div>
+          </Panel>
           <Panel title="People">
             <div className="space-y-4">
               <Select label="Author" name="authorId" defaultValue={a?.authorId} options={authorOptions} />
@@ -173,6 +194,11 @@ export default async function EditArticle({ params, searchParams }: Props) {
           </div>
         </div>
       </form>
+      {a && (
+        <Panel title="Upload a new featured image" className="mt-6 max-w-3xl">
+          <UploadForm returnTo={`/admin/articles/${a.id}/`} />
+        </Panel>
+      )}
     </AdminPage>
   );
 }

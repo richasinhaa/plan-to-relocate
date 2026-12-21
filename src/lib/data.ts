@@ -36,7 +36,7 @@ export const articleInclude = {
   sources: true,
   cities: { select: { slug: true, name: true } },
   countries: { select: { slug: true, name: true } },
-  featuredImage: true,
+  featuredImage: { select: { id: true, url: true, width: true, height: true, alt: true, credit: true } },
 } as const;
 
 export async function latestArticles(take = 6, where: { pillar?: Pillar; citySlug?: string; countrySlug?: string } = {}) {
