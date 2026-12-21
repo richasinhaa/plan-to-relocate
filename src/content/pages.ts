@@ -83,7 +83,7 @@ For every number we publish, we record:
 
 ## Verification
 
-A figure is only shown on the site once a second person has checked it against the source. Until then it stays in our internal dataset. If we don't have a verified figure, we say "not available" rather than estimate one.
+A figure is only shown on the site once it has been checked against its source. Until then it stays in our internal dataset. If we don't have a verified figure, we say "not available" rather than estimate one.
 
 ## Comparability
 
@@ -119,7 +119,7 @@ We publish information to help people make decisions about where to live and how
 
 ## Independence
 
-- Editorial decisions are made by our editors alone.
+- Editorial decisions are made by PlanToRelocate alone.
 - We do not accept payment for coverage, rankings or links.
 - Advertising is served by Google AdSense. Advertisers do not see or influence our content before publication. Ads are labelled "Advertisement" and kept visually separate from editorial content.
 
@@ -162,10 +162,10 @@ Questions about this policy: [{{email}}](mailto:{{email}}).
 Before anything is published, it goes through these steps:
 
 1. **Sourcing.** The writer lists a source for every factual claim, statistic and price. Official sources are used wherever they exist.
-2. **Independent review.** A second person checks each claim against its source, confirms dates and units, and checks that calculations are correct.
+2. **Verification.** As a separate step from writing, each claim is checked again against its source: dates, units and calculations are confirmed, and anything that cannot be confirmed is corrected or removed.
 3. **Data verification.** Figures in our cost dataset are only shown publicly after they have been individually verified.
 4. **Immigration content.** Anything about visas or residency is checked against the official government website on the day of review and linked so readers can confirm it.
-5. **Sign-off.** An editor approves publication. The page then shows who wrote it, who reviewed it and when.
+5. **Sign-off.** A page is published only after verification is complete. It then shows its byline and when it was last updated.
 
 ## After publication
 

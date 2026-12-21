@@ -35,7 +35,7 @@ const TOOL_ICONS: Record<string, LucideIcon> = {
 const PRINCIPLES = [
   { icon: FileSearch, title: "Official sources first", text: "Government statistics agencies, the World Bank and the OECD come before estimates, and we label which is which." },
   { icon: CalendarClock, title: "Every figure is dated", text: "Each number shows its reference period and when we checked it, so you know how current it is." },
-  { icon: BadgeCheck, title: "Checked before publishing", text: "A second person verifies figures and sources before anything goes live, and we correct errors openly." },
+  { icon: BadgeCheck, title: "Checked before publishing", text: "Every figure is re-checked against its source before anything goes live, and we correct errors openly." },
 ];
 
 const STEPS = [
