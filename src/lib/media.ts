@@ -3,6 +3,10 @@ import sharp from "sharp";
 export const MAX_UPLOAD_BYTES = 15 * 1024 * 1024;
 const MAX_WIDTH = 2000;
 
+// Keep memory low on a small Railway container: no libvips cache, one thread per image.
+sharp.cache(false);
+sharp.concurrency(1);
+
 /** Resize to at most 2000px wide and convert to WebP. Rejects anything that isn't a real image. */
 export async function processImage(input: Buffer): Promise<{ data: Buffer; width: number; height: number }> {
   const img = sharp(input, { failOn: "error" }).rotate(); // honour EXIF orientation, then strip metadata
