@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "gherson-gb",
+    "name": "Gherson",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "GB"
+    ],
+    "summary": "London law firm advising on UK immigration, human rights and asylum, as well as other areas such as extradition and regulatory matters.",
+    "website": "https://www.gherson.co.uk/",
+    "verification": "Listed as an SRA-regulated firm on the SRA Solicitors Register, SRA number 824641, authorized for all legal services.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "SRA Solicitors Register",
+      "registerUrl": "https://www.sra.org.uk/consumers/register/organisation/?sraNumber=824641",
+      "registerId": "824641",
+      "legalName": "Gherson Solicitors LLP",
+      "status": "SRA-regulated firm; Licensed body since 01/04/2022; no decisions published",
+      "websiteChecked": "https://www.gherson.co.uk/",
+      "notes": "IAA Adviser Finder could not be opened (TLS certificate error, Salesforce JS app), so the check's SRA route was used. Register lists this website."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "kingsley-napley-gb",
+    "name": "Kingsley Napley",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "GB"
+    ],
+    "summary": "London law firm whose immigration team advises businesses and individuals, including families moving to the UK, on UK immigration and nationality law.",
+    "website": "https://www.kingsleynapley.co.uk/",
+    "verification": "Listed as an SRA-regulated firm on the SRA Solicitors Register, SRA number 500046, authorized for all legal services.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "SRA Solicitors Register",
+      "registerUrl": "https://www.sra.org.uk/consumers/register/organisation/?sraNumber=500046",
+      "registerId": "500046",
+      "legalName": "KINGSLEY NAPLEY LLP",
+      "status": "SRA-regulated firm; Licensed body since 01/07/2025; no decisions published",
+      "websiteChecked": "https://www.kingsleynapley.co.uk/",
+      "notes": "IAA Adviser Finder could not be opened (TLS certificate error, Salesforce JS app), so the check's SRA route was used. Register lists this website."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "magrath-sheldrick-gb",
+    "name": "Magrath Sheldrick",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "GB"
+    ],
+    "summary": "London law firm focused on immigration and employment law.",
+    "website": "https://www.magrath.co.uk/",
+    "verification": "Listed as an SRA-regulated firm on the SRA Solicitors Register, SRA number 484817, authorized for all legal services.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "SRA Solicitors Register",
+      "registerUrl": "https://www.sra.org.uk/consumers/register/organisation/?sraNumber=484817",
+      "registerId": "484817",
+      "legalName": "MAGRATH SHELDRICK LLP",
+      "status": "SRA-regulated firm; Recognised body since 01/11/2011; no decisions published",
+      "websiteChecked": "https://www.magrath.co.uk/",
+      "notes": "IAA Adviser Finder could not be opened (TLS certificate error, Salesforce JS app), so the check's SRA route was used. Register lists this website."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "penningtons-manches-cooper-gb",
+    "name": "Penningtons Manches Cooper",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "GB"
+    ],
+    "summary": "UK law firm with immigration teams advising businesses and individuals.",
+    "website": "https://www.penningtonslaw.com/",
+    "verification": "Listed as an SRA-regulated firm on the SRA Solicitors Register, SRA number 419867, authorized for all legal services.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "SRA Solicitors Register",
+      "registerUrl": "https://www.sra.org.uk/consumers/register/organisation/?sraNumber=419867",
+      "registerId": "419867",
+      "legalName": "PENNINGTONS MANCHES COOPER LLP",
+      "status": "SRA-regulated firm; Recognised body since 01/11/2011; no decisions published",
+      "websiteChecked": "https://www.penningtonslaw.com/",
+      "notes": "IAA Adviser Finder could not be opened (TLS certificate error, Salesforce JS app), so the check's SRA route was used. Register lists this website."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "seraphus-gb",
+    "name": "Seraphus",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "GB"
+    ],
+    "summary": "London law firm specializing in UK immigration law for individuals, civil society organizations and businesses.",
+    "website": "https://www.seraphus.co.uk/",
+    "verification": "Listed as an SRA-regulated firm on the SRA Solicitors Register, SRA number 546810, authorized for all legal services.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "SRA Solicitors Register",
+      "registerUrl": "https://www.sra.org.uk/consumers/register/organisation/?sraNumber=546810",
+      "registerId": "546810",
+      "legalName": "SERAPHUS LIMITED",
+      "status": "SRA-regulated firm; Recognised body since 01/11/2011; no decisions published",
+      "websiteChecked": "https://www.seraphus.co.uk/",
+      "notes": "IAA Adviser Finder could not be opened (TLS certificate error, Salesforce JS app), so the check's SRA route was used. Register lists this website."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "wesley-gryk-gb",
+    "name": "Wesley Gryk Solicitors",
+    "category": "IMMIGRATION_ADVICE",
+    "countries": [
+      "GB"
+    ],
+    "summary": "London law firm specializing in UK immigration and nationality law.",
+    "website": "https://www.gryklaw.com/",
+    "verification": "Listed as an SRA-regulated firm on the SRA Solicitors Register, SRA number 446311, authorized for all legal services.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "SRA Solicitors Register",
+      "registerUrl": "https://www.sra.org.uk/consumers/register/organisation/?sraNumber=446311",
+      "registerId": "446311",
+      "legalName": "WESLEY GRYK SOLICITORS LLP",
+      "status": "SRA-regulated firm; Recognised body since 01/11/2011; no decisions published",
+      "websiteChecked": "https://www.gryklaw.com/",
+      "notes": "IAA Adviser Finder could not be opened (TLS certificate error, Salesforce JS app), so the check's SRA route was used. Register lists this website."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]

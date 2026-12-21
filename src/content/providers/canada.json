@@ -1,0 +1,340 @@
+[
+  {
+    "slug": "ingle-international-ca",
+    "name": "Ingle International",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "CA"
+    ],
+    "summary": "Toronto-based insurance agency offering visitor emergency medical, Super Visa and international student plans, among other travel insurance.",
+    "website": "https://www.ingleinternational.com/",
+    "verification": "Agency licensed in Saskatchewan: shown as Active (Life and Accident & Sickness) on the Insurance Councils of Saskatchewan licensee search, licence 09208.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Insurance Councils of Saskatchewan licensee search",
+      "registerUrl": "https://licenseesearch.skcouncil.sk.ca/",
+      "registerId": "09208",
+      "legalName": "Ingle Travel & Health Insurance Services Inc. o/a Ingle International",
+      "status": "Active (Life and Accident & Sickness)",
+      "websiteChecked": "https://www.ingleinternational.com/",
+      "notes": "Agency-name search on the Councils' form (POST, no permalink); results page showed the agency, licence numbers, classes and status. Saskatchewan licence only; licensing in other provinces not checked. Several older Ingle entities appear as Inactive; only 09208 is Active. Verified on the Saskatchewan register only."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "travelance-ca",
+    "name": "Travelance",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "CA"
+    ],
+    "summary": "Hamilton, Ontario, insurance agency offering Visitors to Canada emergency medical insurance and plans for international students studying in Canada, sold online and through brokers.",
+    "website": "https://www.travelance.ca/",
+    "verification": "Agency licensed in Saskatchewan: shown as Active on the Insurance Councils of Saskatchewan licensee search, licences 07858 (Life and A&S) and 06842 (A&S).",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Insurance Councils of Saskatchewan licensee search",
+      "registerUrl": "https://licenseesearch.skcouncil.sk.ca/",
+      "registerId": "07858; 06842; 06843",
+      "legalName": "Travelance Inc.",
+      "status": "Active",
+      "websiteChecked": "https://www.travelance.ca/",
+      "notes": "Agency-name search on the Councils' form (POST, no permalink); results page showed the agency, licence numbers, classes and status. Saskatchewan licence only; licensing in other provinces not checked. 06843 is Restricted Travel, also Active. Verified on the Saskatchewan register only."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "tugo-ca",
+    "name": "TuGo",
+    "category": "HEALTH_INSURANCE",
+    "countries": [
+      "CA"
+    ],
+    "summary": "Richmond, BC, travel insurance agency that sells Visitors to Canada emergency medical plans.",
+    "website": "https://www.tugo.com/",
+    "verification": "Agency licensed in Saskatchewan: shown as Active (Accident & Sickness) on the Insurance Councils of Saskatchewan licensee search, licence 04740.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "Insurance Councils of Saskatchewan licensee search",
+      "registerUrl": "https://licenseesearch.skcouncil.sk.ca/",
+      "registerId": "04740",
+      "legalName": "North American Air Travel Insurance Agents Ltd. o/a Travel Underwriters a/o/a TUGO",
+      "status": "Active (Accident & Sickness)",
+      "websiteChecked": "https://www.tugo.com/",
+      "notes": "Agency-name search on the Councils' form (POST, no permalink); results page showed the agency, licence numbers, classes and status. Saskatchewan licence only; licensing in other provinces not checked. Also 00418 Property & Casualty, Active. TuGo legal page names North American Air Travel Insurance Agents Ltd. doing business as TuGo. Verified on the Saskatchewan register only."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "knightsbridgefx-ca",
+    "name": "KnightsbridgeFX",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "CA"
+    ],
+    "summary": "Toronto currency exchange firm that converts and transfers money, including for buying US real estate, moving to another country and paying foreign tuition.",
+    "website": "https://www.knightsbridgefx.com/",
+    "verification": "Listed as Registered on FINTRAC's Money Services Business Registry, registration M09819788.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "FINTRAC Money Services Business Registry (downloadable version)",
+      "registerUrl": "https://fintrac-canafe.canada.ca/msb-esm/reg-eng.csv",
+      "registerId": "M09819788",
+      "legalName": "KNIGHTSBRIDGE FOREIGN EXCHANGE INC (operating name KNIGHTSBRIDGEFX)",
+      "status": "Registered (expiry 10/7/2028)",
+      "websiteChecked": "https://www.knightsbridgefx.com/",
+      "notes": "Row in FINTRAC's official downloadable registry linked from https://fintrac-canafe.canada.ca/msb-esm/reg-eng. Website states the same MSB number."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "remitly-ca",
+    "name": "Remitly",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "CA"
+    ],
+    "summary": "Online and app-based money transfer service that says it serves over 175 countries; recipients can get money in a bank account or mobile wallet, or by cash pickup.",
+    "website": "https://www.remitly.com/ca/en",
+    "verification": "Listed as Registered on FINTRAC's Money Services Business Registry, registration M15481516.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "FINTRAC Money Services Business Registry (downloadable version)",
+      "registerUrl": "https://fintrac-canafe.canada.ca/msb-esm/reg-eng.csv",
+      "registerId": "M15481516",
+      "legalName": "REMITLY CANADA INC. (operating name REMITLY)",
+      "status": "Registered (expiry 6/15/2028)",
+      "websiteChecked": "https://www.remitly.com/ca/en",
+      "notes": "Row in FINTRAC's official downloadable registry linked from https://fintrac-canafe.canada.ca/msb-esm/reg-eng. Registry website field: www.remitly.com."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "western-union-ca",
+    "name": "Western Union",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "CA"
+    ],
+    "summary": "International money transfer service; customers in Canada can send online, through its app or in person at agent locations.",
+    "website": "https://www.westernunion.com/ca/en/home.html",
+    "verification": "Listed as Registered on FINTRAC's Money Services Business Registry, registration M08938050.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "FINTRAC Money Services Business Registry (downloadable version)",
+      "registerUrl": "https://fintrac-canafe.canada.ca/msb-esm/reg-eng.csv",
+      "registerId": "M08938050",
+      "legalName": "WESTERN UNION FINANCIAL SERVICES (CANADA), INC. (operating name WESTERN UNION)",
+      "status": "Registered (expiry 1/17/2027)",
+      "websiteChecked": "https://www.westernunion.com/ca/en/home.html",
+      "notes": "Row in FINTRAC's official downloadable registry linked from https://fintrac-canafe.canada.ca/msb-esm/reg-eng. Registration expiry date is 1/17/2027 (January 17, 2027); re-check status after that date."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "wise-ca",
+    "name": "Wise",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "CA"
+    ],
+    "summary": "Online service for sending money abroad and holding and spending multiple currencies, with an account and card usable in Canada and abroad.",
+    "website": "https://wise.com/ca/",
+    "verification": "Listed as Registered on FINTRAC's Money Services Business Registry, registration M15193392.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "FINTRAC Money Services Business Registry (downloadable version)",
+      "registerUrl": "https://fintrac-canafe.canada.ca/msb-esm/reg-eng.csv",
+      "registerId": "M15193392",
+      "legalName": "WISE PAYMENTS CANADA INC. (operating name WISE)",
+      "status": "Registered (expiry 5/11/2028)",
+      "websiteChecked": "https://wise.com/ca/",
+      "notes": "Row in FINTRAC's official downloadable registry linked from https://fintrac-canafe.canada.ca/msb-esm/reg-eng. Registry website field: https://wise.com/ca/."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "xe-ca",
+    "name": "Xe",
+    "category": "MONEY_TRANSFER",
+    "countries": [
+      "CA"
+    ],
+    "summary": "Online international money transfer service sending to 170+ countries, alongside its currency converter and exchange-rate tools.",
+    "website": "https://www.xe.com/en-ca/",
+    "verification": "Listed as Registered on FINTRAC's Money Services Business Registry, registration C100000469.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "FINTRAC Money Services Business Registry (downloadable version)",
+      "registerUrl": "https://fintrac-canafe.canada.ca/msb-esm/reg-eng.csv",
+      "registerId": "C100000469",
+      "legalName": "XE Corporation (operating name XE)",
+      "status": "Registered (expiry 11/30/2027)",
+      "websiteChecked": "https://www.xe.com/en-ca/",
+      "notes": "Row in FINTRAC's official downloadable registry linked from https://fintrac-canafe.canada.ca/msb-esm/reg-eng. Do not confuse with the unrelated XE MONEY EXCHANGE CORP. (M18612239, Richmond BC), which lists no website."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "bosley-real-estate-ca",
+    "name": "Bosley Real Estate",
+    "category": "RENTAL_AGENTS",
+    "countries": [
+      "CA"
+    ],
+    "summary": "Toronto-area brokerage whose agents represent tenants and landlords in rentals, as well as buyers and sellers.",
+    "website": "https://www.bosleyrealestate.com/",
+    "verification": "Listed as REGISTERED on the RECO register as a brokerage, registration 1075011.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "RECO Registrant Search",
+      "registerUrl": "https://registrantsearch.reco.on.ca/",
+      "registerId": "1075011",
+      "legalName": "BOSLEY REAL ESTATE LTD",
+      "status": "REGISTERED (expiry 2027/06/10)",
+      "websiteChecked": "https://www.bosleyrealestate.com/",
+      "notes": "Brokerage-name search (POST form, no permalink); head-office entry (Category: Brokerage) showed legal name, number and status. Rental service page: https://www.bosleyrealestate.com/renting-with-bosley/. Conditions and discipline history: None."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "chestnut-park-ca",
+    "name": "Chestnut Park Real Estate",
+    "category": "RENTAL_AGENTS",
+    "countries": [
+      "CA"
+    ],
+    "summary": "Toronto brokerage that lists properties for rent as well as for sale on its website.",
+    "website": "https://www.chestnutpark.com/",
+    "verification": "Listed as REGISTERED on the RECO register as a brokerage, registration 3253662.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "RECO Registrant Search",
+      "registerUrl": "https://registrantsearch.reco.on.ca/",
+      "registerId": "3253662",
+      "legalName": "Chestnut Park Real Estate Limited",
+      "status": "REGISTERED (expiry 2028/06/18)",
+      "websiteChecked": "https://www.chestnutpark.com/",
+      "notes": "Brokerage-name search (POST form, no permalink); head-office entry (Category: Brokerage) showed legal name, number and status. Rental listings page: https://www.chestnutpark.com/rent. Conditions and discipline history: None."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "harvey-kalles-ca",
+    "name": "Harvey Kalles Real Estate",
+    "category": "RENTAL_AGENTS",
+    "countries": [
+      "CA"
+    ],
+    "summary": "Toronto brokerage; its website's property search has a Rent option and its contact form takes renting inquiries.",
+    "website": "https://www.harveykalles.com/",
+    "verification": "Listed as REGISTERED on the RECO register as a brokerage, registration 1272053.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "RECO Registrant Search",
+      "registerUrl": "https://registrantsearch.reco.on.ca/",
+      "registerId": "1272053",
+      "legalName": "HARVEY KALLES REAL ESTATE LTD",
+      "status": "REGISTERED (expiry 2027/05/28)",
+      "websiteChecked": "https://www.harveykalles.com/",
+      "notes": "Brokerage-name search (POST form, no permalink); head-office entry (Category: Brokerage) showed legal name, number and status. A separate entity HARVEY KALLES REALTY INC. (4777978) is also registered. Conditions and discipline history: None."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "property-ca-ca",
+    "name": "Property.ca",
+    "category": "RENTAL_AGENTS",
+    "countries": [
+      "CA"
+    ],
+    "summary": "Toronto brokerage whose website lists homes for rent across Toronto, including MLS listings from other brokerages.",
+    "website": "https://property.ca/",
+    "verification": "Listed as REGISTERED on the RECO register as a brokerage, registration 4775982.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "RECO Registrant Search",
+      "registerUrl": "https://registrantsearch.reco.on.ca/",
+      "registerId": "4775982",
+      "legalName": "PROPERTY.CA INC.",
+      "status": "REGISTERED (expiry 2028/08/20)",
+      "websiteChecked": "https://property.ca/",
+      "notes": "Brokerage-name search (POST form, no permalink); head-office entry (Category: Brokerage) showed legal name, number and status. Rental listings: https://property.ca/toronto/homes-for-rent. Conditions and discipline history: None."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "slug": "right-at-home-realty-ca",
+    "name": "Right at Home Realty",
+    "category": "RENTAL_AGENTS",
+    "countries": [
+      "CA"
+    ],
+    "summary": "Toronto brokerage with branch offices in other Ontario cities, per the RECO register; its website links to a search of homes for rent.",
+    "website": "https://www.rightathomerealty.com/",
+    "verification": "Listed as REGISTERED on the RECO register as a brokerage, registration 4721253.",
+    "verifiedOn": "2026-12-21",
+    "sortOrder": 0,
+    "evidence": {
+      "registerName": "RECO Registrant Search",
+      "registerUrl": "https://registrantsearch.reco.on.ca/",
+      "registerId": "4721253",
+      "legalName": "1000085532 Ontario Inc. (Right At Home Realty)",
+      "status": "REGISTERED (expiry 2028/06/14)",
+      "websiteChecked": "https://www.rightathomerealty.com/",
+      "notes": "Brokerage-name search (POST form, no permalink); head-office entry (Category: Brokerage) showed legal name, number and status. Legal name is a numbered company; brand match via register name and brokerofrecord@rightathomerealty.com email. Rental search link /listings?forSale=rent loads via JS."
+    },
+    "factCheck": {
+      "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  }
+]
