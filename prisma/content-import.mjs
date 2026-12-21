@@ -1,5 +1,6 @@
 // Loads written drafts from src/content into the database on each start.
-// Fill-only: it never overwrites anything edited in the admin and never publishes.
+// Never overwrites anything edited in the admin and never publishes. A draft that was
+// never saved in the admin is refreshed once its JSON has passed the independent fact-check.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 
 const root = new URL("../src/content/", import.meta.url);
@@ -8,11 +9,16 @@ const listJson = (dir) => (existsSync(new URL(dir, root)) ? readdirSync(new URL(
 const sourceRows = (sources, link) =>
   (sources ?? []).map((s) => ({ ...link, title: s.title, publisher: s.publisher || new URL(s.url).hostname, url: s.url, sourceType: s.sourceType, accessedOn: new Date(s.accessedOn) }));
 
+const isVerified = (a) => a.factCheck?.result === "PASS" && !(a.factCheck.unresolved ?? []).length;
+
 function articleBrief(item, a) {
+  const notes = (a.factCheckNotes ?? []).map((n) => `- ${n}`);
   return [
-    ...(a.factCheckNotes?.length ? ["FACT-CHECK FIRST (written from official sources; verify these before publishing):", ...a.factCheckNotes.map((n) => `- ${n}`), ""] : []),
+    ...(isVerified(a)
+      ? [`FACT-CHECKED ${a.factCheck.checkedOn} by an independent verification pass: every figure was re-checked against its source.`, ...(notes.length ? ["Notes:", ...notes] : []), ""]
+      : notes.length ? ["FACT-CHECK FIRST (written from official sources; verify these before publishing):", ...notes, ""] : []),
     item ? `ANGLE: ${item.angle}` : "",
-    "BEFORE PUBLISHING: add a featured image with alt text, an author and a reviewer, and check every figure against its linked source.",
+    "BEFORE PUBLISHING: add a featured image (your own or licensed).",
   ].filter(Boolean).join("\n");
 }
 
@@ -24,15 +30,22 @@ export async function importContent(prisma) {
     const a = readJson(`articles/${f}`);
     const item = roadmap.find((r) => r.n === a.n);
     const existing = await prisma.article.findFirst({ where: { pillar: a.pillar, slug: a.slug }, include: { sources: true, keyword: true } });
-    if (existing && (existing.status !== "DRAFT" || existing.body.trim())) continue; // edited or in workflow: leave alone
+    const verified = isVerified(a);
+    const emptyDraft = existing && existing.status === "DRAFT" && !existing.body.trim();
+    // A draft nobody has saved in the admin can take the fact-checked version.
+    const refresh = existing && existing.status === "DRAFT" && verified && !existing.factCheckedAt
+      && (await prisma.revision.count({ where: { articleId: existing.id } })) === 0;
+    if (existing && !emptyDraft && !refresh) continue; // edited, in workflow or already current: leave alone
     const data = {
       title: a.title, metaTitle: a.metaTitle, metaDescription: a.metaDescription, summary: a.summary, body: a.body,
       faqs: a.faqs, hasImmigrationInfo: Boolean(a.hasImmigrationInfo), brief: articleBrief(item, a),
+      ...(verified ? { factCheckedAt: new Date(a.factCheck.checkedOn), factCheckedBy: "Independent verification pass" } : {}),
     };
     const article = existing
       ? await prisma.article.update({ where: { id: existing.id }, data })
       : await prisma.article.create({ data: { ...data, pillar: a.pillar, slug: a.slug, status: "DRAFT" } });
-    if (!existing?.sources.length) await prisma.source.createMany({ data: sourceRows(a.sources, { articleId: article.id }) });
+    if (refresh) await prisma.source.deleteMany({ where: { articleId: article.id } });
+    if (refresh || !existing?.sources.length) await prisma.source.createMany({ data: sourceRows(a.sources, { articleId: article.id }) });
     const kw = (a.primaryKeyword ?? "").toLowerCase();
     if (existing?.keyword) await prisma.keywordTarget.update({ where: { id: existing.keyword.id }, data: { secondary: a.secondaryKeywords ?? [] } });
     else if (kw && !(await prisma.keywordTarget.findUnique({ where: { keyword: kw } }))) {

@@ -40,7 +40,14 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith(".json")).sort((a, b) 
     if (!["OFFICIAL", "THIRD_PARTY"].includes(s.sourceType)) p.push(`source ${i + 1} sourceType`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(s.accessedOn ?? "")) p.push(`source ${i + 1} accessedOn`);
   });
-  if (!(a.sources ?? []).some((s) => s.sourceType === "OFFICIAL")) p.push("need at least one OFFICIAL source");
+  if ((a.sources ?? []).filter((s) => s.sourceType === "OFFICIAL").length < 2) p.push("need at least 2 OFFICIAL sources");
+  if (a.factCheck) {
+    const fc = a.factCheck;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(fc.checkedOn ?? "")) p.push("factCheck.checkedOn");
+    if (!["PASS", "FAIL"].includes(fc.result)) p.push("factCheck.result must be PASS or FAIL");
+    if (!Array.isArray(fc.unresolved)) p.push("factCheck.unresolved must be an array");
+    if (fc.result === "PASS" && fc.unresolved?.length) p.push("factCheck PASS with unresolved items");
+  }
   const body = a.body ?? "";
   if (/^# /m.test(body)) p.push("no H1 (#) in body");
   if (/<[a-z][^>]*>/i.test(body)) p.push("raw HTML in body");

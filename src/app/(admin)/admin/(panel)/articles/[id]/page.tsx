@@ -40,7 +40,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
   const checkNotes: string[] = [];
   if (a?.brief) {
     const lines = a.brief.split("\n");
-    const start = lines.findIndex((l) => l.startsWith("FACT-CHECK FIRST"));
+    const start = lines.findIndex((l) => l.startsWith("FACT-CHECK FIRST") || l === "Notes:");
     if (start >= 0) for (const l of lines.slice(start + 1)) { if (!l.startsWith("- ")) break; checkNotes.push(l.slice(2)); }
   }
 
@@ -100,7 +100,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
             <Panel title="Fact-check before publishing" className={a.factCheckedAt ? "border-emerald-200 bg-emerald-50/40" : "border-amber-300 bg-amber-50/50"}>
               {checkNotes.length > 0 && (
                 <>
-                  <p className="text-sm font-medium text-slate-700">The writer could not fully verify these points. Check each one:</p>
+                  <p className="text-sm font-medium text-slate-700">{a.factCheckedAt ? "Notes from the fact-check:" : "Not yet verified. Points the writer flagged:"}</p>
                   <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-slate-700">
                     {checkNotes.map((n, i) => <li key={i}>{n}</li>)}
                   </ul>
@@ -113,7 +113,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
               <div className="mt-4">
                 {can.review(user.role) ? (
                   <Checkbox
-                    label="I have checked every figure against its source and this article is accurate"
+                    label="Fact-check confirmed: every figure matches its source"
                     name="factChecked"
                     defaultChecked={Boolean(a.factCheckedAt)}
                     hint={a.factCheckedAt ? `Confirmed by ${a.factCheckedBy ?? "an editor"} on ${formatDate(a.factCheckedAt)}. Untick if you change any figures and need to re-check.` : "Required before the article can be published."}
