@@ -43,6 +43,10 @@ export default async function Page({ searchParams }: Props) {
         unit: f.definition.unit,
         value: Number(f.value),
         currency: f.currencyCode,
+        sourceName: f.sourceName,
+        sourceUrl: f.sourceUrl,
+        referencePeriod: f.referencePeriod,
+        method: f.method,
       })),
     }));
   return (

@@ -1,6 +1,17 @@
 import { convert, type Rate } from "./currency";
 
-export type Figure = { key: string; label: string; category: string; unit: string; value: number; currency: string };
+export type Figure = {
+  key: string;
+  label: string;
+  category: string;
+  unit: string;
+  value: number;
+  currency: string;
+  sourceName?: string;
+  sourceUrl?: string;
+  referencePeriod?: string;
+  method?: string | null;
+};
 export type CompareRow = {
   key: string;
   label: string;

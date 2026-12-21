@@ -19,6 +19,9 @@ export function CityComparison({ cities, rates, initialA, initialB }: { cities: 
   const [currency, setCurrency] = useState(ca?.currency ?? "USD");
 
   const rows = useMemo(() => (ca && cb ? compareCities(ca.figures, cb.figures, currency, rates) : []), [ca, cb, currency, rates]);
+  const fig = (c: CityOption | undefined, key: string) => c?.figures.find((f) => f.key === key);
+  const cell = (v: number | null, f: Figure | undefined) =>
+    v === null ? <span className="text-slate-400">n/a</span> : `${f && f.currency !== currency ? "≈ " : ""}${formatMoney(v, currency)}`;
   const rateDate = rates.reduce<string | null>((m, r) => (!m || r.asOf > m ? r.asOf : m), null);
   const missingRate = rows.some((r) => (r.a === null && ca?.figures.some((f) => f.key === r.key)) || (r.b === null && cb?.figures.some((f) => f.key === r.key)));
 
@@ -35,7 +38,7 @@ export function CityComparison({ cities, rates, initialA, initialB }: { cities: 
         <div className="font-semibold">Comparison data is on its way</div>
         <p className="mt-1 text-sm text-slate-700">
           This tool compares cities using our verified, sourced figures only. It will open as soon as at least two cities have verified data.
-          Meanwhile, the Salary &amp; Living-Expense Calculator works with your own numbers.
+          Meanwhile, the relocation salary calculator works with your own numbers.
         </p>
       </div>
     );
@@ -83,9 +86,13 @@ export function CityComparison({ cities, rates, initialA, initialB }: { cities: 
                     <div className="font-medium text-navy-900">{r.label}</div>
                     <div className="text-xs text-slate-500">{r.unit}</div>
                   </td>
-                  <td className="p-4 text-right">{r.a === null ? <span className="text-slate-400">n/a</span> : `≈ ${formatMoney(r.a, currency)}`}</td>
-                  <td className="p-4 text-right">{r.b === null ? <span className="text-slate-400">n/a</span> : `≈ ${formatMoney(r.b, currency)}`}</td>
-                  <td className={`p-4 text-right font-semibold ${r.diff === null ? "text-slate-400" : r.diff > 0 ? "text-red-700" : "text-emerald-700"}`}>
+                  <td className="p-4 text-right">{cell(r.a, fig(ca, r.key))}</td>
+                  <td className="p-4 text-right">{cell(r.b, fig(cb, r.key))}</td>
+                  <td
+                    className={`p-4 text-right font-semibold ${
+                      r.diff === null ? "text-slate-400" : r.category === "SALARIES" ? "text-navy-900" : r.diff > 0 ? "text-red-700" : "text-emerald-700"
+                    }`}
+                  >
                     {r.diff === null ? "–" : `${r.diff > 0 ? "+" : ""}${(r.diff * 100).toFixed(0)}%`}
                   </td>
                 </tr>
@@ -97,8 +104,43 @@ export function CityComparison({ cities, rates, initialA, initialB }: { cities: 
       <p className="text-xs text-slate-500">
         Verified figures only; &quot;n/a&quot; means we don&apos;t have a verified figure yet. Difference shows {cb?.name} compared with {ca?.name}.
         Converted amounts are approximate{rateDate ? `, using exchange rates as of ${formatDate(rateDate)}` : ""}.
-        {missingRate && " Some prices can't be converted because an exchange rate is missing."}
+        {missingRate && " Some prices can't be converted because an exchange rate is missing."} For costs, red means the second city is
+        more expensive; earnings are shown without color.
       </p>
+
+      {ca && cb && (
+        <section aria-labelledby="cmp-sources" className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+          <h2 id="cmp-sources" className="text-lg font-semibold">Where these figures come from</h2>
+          <p className="mt-1 text-sm text-slate-600">Every figure is from an official source: a government, statistics office, regulator or transit authority.</p>
+          <div className="mt-4 grid gap-6 md:grid-cols-2">
+            {[ca, cb].map((c) => (
+              <div key={c.slug}>
+                <div className="font-semibold text-navy-900">{c.name}</div>
+                <ul className="mt-2 space-y-2.5 text-sm">
+                  {rows
+                    .map((r) => fig(c, r.key))
+                    .filter((f): f is Figure => Boolean(f))
+                    .map((f) => (
+                      <li key={f.key}>
+                        <span className="font-medium">{f.label}:</span>{" "}
+                        {formatMoney(f.value, f.currency)} {f.unit}.{" "}
+                        {f.sourceUrl ? (
+                          <a href={f.sourceUrl} target="_blank" rel="noopener" className="text-navy-700 underline">
+                            {f.sourceName}
+                          </a>
+                        ) : (
+                          f.sourceName
+                        )}
+                        {f.referencePeriod ? `, ${f.referencePeriod}` : ""}.
+                        {f.method && <span className="block text-xs text-slate-500">{f.method}</span>}
+                      </li>
+                    ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }
