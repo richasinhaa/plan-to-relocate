@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { UploadForm } from "@/components/admin/media-upload";
+import { CopyButton } from "@/components/admin/copy-button";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AdminPage, Button, Checkbox, Field, Flash, Panel, Select, StatusPill, TextArea } from "@/components/admin/ui";
@@ -61,6 +62,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
         a && (
           <span className="flex flex-wrap items-center gap-2">
             <StatusPill status={a.status} />
+            <CopyButton text={a.title} />
             {a.status === "PUBLISHED" && publicUrl && <Link href={publicUrl} target="_blank" className="underline">{publicUrl}</Link>}
             {a.reviewBy && <span>Review by {formatDate(a.reviewBy)}</span>}
             <Link href={`/admin/articles/${a.id}/preview/`} className="font-semibold underline">Preview</Link>
@@ -70,6 +72,34 @@ export default async function EditArticle({ params, searchParams }: Props) {
     >
       <Flash message={ok} />
       <Flash message={error} tone="error" />
+
+      {a && (
+        <Panel className="mb-6" title="Featured image">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-[minmax(0,280px)_1fr]">
+            <div className="space-y-3">
+              {featured ? (
+                <Image src={featured.url} alt={featured.alt} width={featured.width} height={featured.height} className="aspect-[16/9] w-full rounded-lg object-cover" />
+              ) : (
+                <p className="rounded-lg bg-amber-50 p-3 text-sm text-amber-900">No image yet. Required before publishing.</p>
+              )}
+            </div>
+            <div>
+              <UploadForm returnTo={`/admin/articles/${a.id}/`} defaultAlt={a.title} compact />
+              <p className="mt-2 text-xs text-slate-500">Uploading reloads this page and sets the image straight away. Save any text changes first.</p>
+            </div>
+            <div className="md:col-span-2">
+              <Select
+                form="article-form"
+                label="Or pick an image you uploaded before"
+                name="featuredImageId"
+                defaultValue={a.featuredImageId}
+                options={[{ value: "", label: "– none –" }, ...media.map((m) => ({ value: m.id, label: m.alt.slice(0, 70) }))]}
+                hint="Applied when you save the article."
+              />
+            </div>
+          </div>
+        </Panel>
+      )}
 
       {a && (
         <Panel className="mb-6" title="Workflow">
@@ -84,27 +114,26 @@ export default async function EditArticle({ params, searchParams }: Props) {
               <Button variant="secondary" formAction={markReviewed}>Mark reviewed today</Button>
             )}
           </form>
-          <p className="mt-3 text-xs text-slate-500">
-            Draft → Published in one click. Publishing needs a featured image, a primary keyword, meta title (≤60) and description (≤155), 3+ sources (2+ official),
+          <details className="mt-3 text-xs text-slate-500">
+            <summary className="cursor-pointer py-1 font-medium">What publishing needs</summary>
+            Publishing needs a featured image, a primary keyword, meta title (≤60) and description (≤155), 3+ sources (2+ official),
             at least 3 internal links (currently {links}) and at least {MIN_ARTICLE_WORDS} words (currently {words}). If no author or reviewer is chosen, the
             byline is &ldquo;PlanToRelocate Editorial Team&rdquo;. A section goes live by itself once it has enough published articles.
-          </p>
+          </details>
         </Panel>
       )}
 
-      <form action={saveArticle} className="grid grid-cols-1 gap-6 xl:grid-cols-[minmax(0,1fr)_340px]">
+      <form id="article-form" action={saveArticle} className="grid grid-cols-1 gap-6 xl:grid-cols-[minmax(0,1fr)_340px]">
         {a && <input type="hidden" name="id" value={a.id} />}
         <div className="space-y-6">
           {a && checkNotes.length > 0 && (
-            <Panel title="Fact-check notes (internal)">
-              {checkNotes.length > 0 && (
-                <>
-                  <p className="text-sm font-medium text-slate-700">Notes from research and the fact-check:</p>
-                  <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-slate-700">
-                    {checkNotes.map((n, i) => <li key={i}>{n}</li>)}
-                  </ul>
-                </>
-              )}
+            <Panel>
+              <details>
+                <summary className="cursor-pointer text-base font-semibold">Fact-check notes (internal, {checkNotes.length})</summary>
+                <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-slate-700">
+                  {checkNotes.map((n, i) => <li key={i}>{n}</li>)}
+                </ul>
+              </details>
             </Panel>
           )}
           <Panel>
@@ -163,22 +192,6 @@ export default async function EditArticle({ params, searchParams }: Props) {
               <Checkbox label="Hide from search engines (noindex)" name="noindex" defaultChecked={a?.noindex} />
             </div>
           </Panel>
-          <Panel title="Featured image">
-            <div className="space-y-3">
-              {featured ? (
-                <Image src={featured.url} alt={featured.alt} width={featured.width} height={featured.height} className="aspect-[16/9] w-full rounded-lg object-cover" />
-              ) : (
-                <p className="rounded-lg bg-amber-50 p-3 text-sm text-amber-900">No image yet. Required before publishing.</p>
-              )}
-              <Select
-                label="Choose from the media library"
-                name="featuredImageId"
-                defaultValue={a?.featuredImageId}
-                options={[{ value: "", label: "– none –" }, ...media.map((m) => ({ value: m.id, label: m.alt.slice(0, 70) }))]}
-              />
-              <p className="text-xs text-slate-500">Or upload a new image at the bottom of this page.</p>
-            </div>
-          </Panel>
           <Panel title="People">
             <div className="space-y-4">
               <Select label="Author" name="authorId" defaultValue={a?.authorId} options={authorOptions} />
@@ -210,23 +223,18 @@ export default async function EditArticle({ params, searchParams }: Props) {
               <Field label="Change note (optional)" name="note" />
             </div>
           </Panel>
-          <div className="sticky bottom-4">
+          <div className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur xl:sticky xl:bottom-4 xl:border-0 xl:bg-transparent xl:p-0">
             {a && a.status !== "PUBLISHED" && can.publish(user.role) ? (
-              <div className="flex flex-wrap gap-2 rounded-2xl bg-white/90 p-2 shadow-lg ring-1 ring-slate-200 backdrop-blur">
+              <div className="grid grid-cols-2 gap-2 xl:flex xl:flex-wrap xl:rounded-2xl xl:bg-white/90 xl:p-2 xl:shadow-lg xl:ring-1 xl:ring-slate-200 xl:backdrop-blur">
                 <Button variant="secondary">Save draft</Button>
                 <Button name="intent" value="publish">Save and publish</Button>
               </div>
             ) : (
-              <Button>Save article</Button>
+              <div className="grid xl:block"><Button>Save article</Button></div>
             )}
           </div>
         </div>
       </form>
-      {a && (
-        <Panel title="Upload a new featured image" className="mt-6 max-w-3xl">
-          <UploadForm returnTo={`/admin/articles/${a.id}/`} defaultAlt={a.title} />
-        </Panel>
-      )}
     </AdminPage>
   );
 }

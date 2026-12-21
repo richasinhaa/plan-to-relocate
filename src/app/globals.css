@@ -125,3 +125,18 @@ h1, h2, h3, .font-display {
 .prose-ptr hr { border: 0; border-top: 1px solid #e2e8f0; }
 
 .tabular { font-variant-numeric: tabular-nums; }
+
+/* ── Admin on phones ── */
+@media (max-width: 767px) {
+  /* Tables become one card per row; each cell shows its column name. */
+  .admin-table thead { display: none; }
+  .admin-table tr { display: block; padding: 0.75rem 1rem; }
+  .admin-table td { display: flex; gap: 0.75rem; align-items: baseline; padding: 0.2rem 0 !important; min-width: 0; overflow-wrap: anywhere; }
+  .admin-table td::before { content: attr(data-label); flex: 0 0 6.5rem; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--color-slate-500); }
+  .admin-table td:first-child { font-size: 1rem; padding-bottom: 0.4rem !important; }
+  .admin-table td:first-child::before, .admin-table td[data-label=""]::before { display: none; }
+}
+@media (max-width: 639px) {
+  /* 16px text stops iPhones zooming into form fields. */
+  .admin-shell input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), .admin-shell select, .admin-shell textarea { font-size: 16px; }
+}

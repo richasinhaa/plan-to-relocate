@@ -1,16 +1,16 @@
 import Link from "next/link";
 import clsx from "clsx";
-import type { ReactNode } from "react";
+import { Children, cloneElement, isValidElement, type ReactElement, type ReactNode } from "react";
 
 export function AdminPage({ title, actions, children, intro }: { title: string; actions?: ReactNode; children: ReactNode; intro?: ReactNode }) {
   return (
     <div className="mx-auto max-w-6xl">
       <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h1 className="text-2xl font-bold tracking-tight">{title}</h1>
+          <h1 className="break-words text-xl font-bold tracking-tight sm:text-2xl">{title}</h1>
           {intro && <div className="mt-1 text-sm text-slate-600">{intro}</div>}
         </div>
-        {actions && <div className="flex gap-2">{actions}</div>}
+        {actions && <div className="flex flex-wrap gap-2">{actions}</div>}
       </div>
       {children}
     </div>
@@ -19,14 +19,14 @@ export function AdminPage({ title, actions, children, intro }: { title: string; 
 
 export function Panel({ title, children, className }: { title?: string; children: ReactNode; className?: string }) {
   return (
-    <section className={clsx("rounded-2xl border border-slate-200 bg-white p-5", className)}>
+    <section className={clsx("rounded-2xl border border-slate-200 bg-white p-4 sm:p-5", className)}>
       {title && <h2 className="mb-4 text-base font-semibold">{title}</h2>}
       {children}
     </section>
   );
 }
 
-const inputCls = "mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-navy-700 focus:ring-2 focus:ring-mist-200";
+const inputCls = "mt-1 w-full min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-base sm:py-2 sm:text-sm outline-none focus:border-navy-700 focus:ring-2 focus:ring-mist-200";
 
 export function Field({ label, name, defaultValue, type = "text", hint, required, placeholder, maxLength, step }: {
   label: string; name: string; defaultValue?: string | number | null; type?: string; hint?: ReactNode; required?: boolean; placeholder?: string; maxLength?: number; step?: string;
@@ -50,11 +50,11 @@ export function TextArea({ label, name, defaultValue, rows = 6, hint, mono }: { 
   );
 }
 
-export function Select({ label, name, defaultValue, options, hint }: { label: string; name: string; defaultValue?: string | null; options: { value: string; label: string }[]; hint?: ReactNode }) {
+export function Select({ label, name, defaultValue, options, hint, form }: { label: string; name: string; defaultValue?: string | null; options: { value: string; label: string }[]; hint?: ReactNode; form?: string }) {
   return (
     <label className="block">
       <span className="text-sm font-medium">{label}</span>
-      <select name={name} defaultValue={defaultValue ?? ""} className={inputCls}>
+      <select name={name} form={form} defaultValue={defaultValue ?? ""} className={inputCls}>
         {options.map((o) => (
           <option key={o.value} value={o.value}>{o.label}</option>
         ))}
@@ -67,7 +67,7 @@ export function Select({ label, name, defaultValue, options, hint }: { label: st
 export function Checkbox({ label, name, defaultChecked, hint }: { label: string; name: string; defaultChecked?: boolean; hint?: ReactNode }) {
   return (
     <label className="flex items-start gap-2">
-      <input type="checkbox" name={name} defaultChecked={defaultChecked} className="mt-1 h-4 w-4 rounded border-slate-300" />
+      <input type="checkbox" name={name} defaultChecked={defaultChecked} className="mt-0.5 h-5 w-5 shrink-0 rounded border-slate-300 sm:mt-1 sm:h-4 sm:w-4" />
       <span>
         <span className="text-sm font-medium">{label}</span>
         {hint && <span className="block text-xs text-slate-500">{hint}</span>}
@@ -83,7 +83,7 @@ export function Button({ children, variant = "primary", name, value, formAction 
     danger: "border border-red-200 bg-white text-red-700 hover:bg-red-50",
   }[variant];
   return (
-    <button type="submit" name={name} value={value} formAction={formAction} className={clsx("rounded-lg px-4 py-2 text-sm font-semibold", cls)}>
+    <button type="submit" name={name} value={value} formAction={formAction} className={clsx("min-h-11 rounded-lg px-4 py-2 text-sm font-semibold sm:min-h-0", cls)}>
       {children}
     </button>
   );
@@ -91,7 +91,7 @@ export function Button({ children, variant = "primary", name, value, formAction 
 
 export function LinkButton({ href, children, variant = "primary" }: { href: string; children: ReactNode; variant?: "primary" | "secondary" }) {
   return (
-    <Link href={href} className={clsx("rounded-lg px-4 py-2 text-sm font-semibold", variant === "primary" ? "bg-navy-900 text-white hover:bg-navy-700" : "border border-slate-300 bg-white hover:bg-slate-50")}>
+    <Link href={href} className={clsx("inline-flex min-h-11 items-center rounded-lg px-4 py-2 text-sm font-semibold sm:min-h-0", variant === "primary" ? "bg-navy-900 text-white hover:bg-navy-700" : "border border-slate-300 bg-white hover:bg-slate-50")}>
       {children}
     </Link>
   );
@@ -111,10 +111,26 @@ export function StatusPill({ status }: { status: string }) {
   return <span className={clsx("inline-flex rounded-full px-2 py-0.5 text-xs font-semibold", tone[status] ?? "bg-slate-100")}>{status.replace("_", " ").toLowerCase()}</span>;
 }
 
+/** Adds the column name to each cell so the CSS in globals.css can show rows as cards on phones. */
+function labelCells(rows: ReactNode, head: string[]): ReactNode {
+  return Children.map(rows, (row) => {
+    if (!isValidElement(row)) return row;
+    const tr = row as ReactElement<{ children?: ReactNode }>;
+    if (tr.type !== "tr") return row;
+    let i = 0;
+    const cells = Children.map(tr.props.children, (cell) => {
+      if (!isValidElement(cell)) return cell;
+      const label = head[i++] ?? "";
+      return cloneElement(cell as ReactElement<Record<string, unknown>>, { "data-label": label });
+    });
+    return cloneElement(tr, {}, cells);
+  });
+}
+
 export function Table({ head, children }: { head: string[]; children: ReactNode }) {
   return (
-    <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white">
-      <table className="w-full min-w-[640px] text-sm">
+    <div className="admin-table overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+      <table className="w-full text-sm md:min-w-[640px]">
         <thead>
           <tr className="border-b border-slate-200 text-left text-xs uppercase tracking-wide text-slate-500">
             {head.map((h) => (
@@ -122,7 +138,7 @@ export function Table({ head, children }: { head: string[]; children: ReactNode 
             ))}
           </tr>
         </thead>
-        <tbody className="divide-y divide-slate-100">{children}</tbody>
+        <tbody className="divide-y divide-slate-100">{labelCells(children, head)}</tbody>
       </table>
     </div>
   );

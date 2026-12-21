@@ -3,8 +3,10 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import type { Metadata } from "next";
 import { currentUser, signOut } from "@/lib/auth";
+import { AdminNav } from "@/components/admin/mobile-nav";
 
 export const metadata: Metadata = { title: "Admin", robots: { index: false, follow: false } };
+export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
 export const dynamic = "force-dynamic";
 
 const NAV = [
@@ -29,42 +31,35 @@ const NAV = [
 export default async function PanelLayout({ children }: { children: React.ReactNode }) {
   const user = await currentUser();
   if (!user) redirect("/admin/login/");
+  const footer = (
+    <>
+      <div className="font-medium text-navy-900">{user.email}</div>
+      <div>{user.role.replace("_", " ").toLowerCase()}</div>
+      <div className="mt-3 flex gap-4">
+        <Link href="/admin/account/" className="underline">Account</Link>
+        <form
+          action={async () => {
+            "use server";
+            await signOut({ redirectTo: "/admin/login/" });
+          }}
+        >
+          <button className="underline">Sign out</button>
+        </form>
+      </div>
+    </>
+  );
   return (
-    <div className="min-h-screen bg-slate-50 lg:grid lg:grid-cols-[230px_1fr]">
-      <aside className="border-b border-slate-200 bg-white lg:min-h-screen lg:border-b-0 lg:border-r">
-        <div className="flex items-center justify-between p-4 lg:block">
+    <div className="admin-shell min-h-screen bg-slate-50 lg:grid lg:grid-cols-[230px_1fr]">
+      <aside className="bg-white lg:min-h-screen lg:border-r lg:border-slate-200">
+        <div className="hidden p-4 lg:block">
           <Link href="/admin/">
             <Logo size="sm" />
             <span className="mt-1 block text-xs font-semibold uppercase tracking-wider text-slate-500">Admin</span>
           </Link>
         </div>
-        <nav className="flex gap-1 overflow-x-auto px-3 pb-3 lg:flex-col lg:overflow-visible">
-          {NAV.map((n) => (
-            <Link key={n.href} href={n.href} className="whitespace-nowrap rounded-lg px-3 py-2 text-sm font-medium text-navy-900 hover:bg-slate-100">
-              {n.label}
-            </Link>
-          ))}
-          <Link href="/" target="_blank" className="whitespace-nowrap rounded-lg px-3 py-2 text-sm text-slate-500 hover:bg-slate-100">
-            View site ↗
-          </Link>
-        </nav>
-        <div className="hidden border-t border-slate-200 p-4 text-xs text-slate-500 lg:block">
-          <div className="font-medium text-navy-900">{user.email}</div>
-          <div>{user.role.replace("_", " ").toLowerCase()}</div>
-          <div className="mt-2 flex gap-3">
-            <Link href="/admin/account/" className="underline">Account</Link>
-            <form
-              action={async () => {
-                "use server";
-                await signOut({ redirectTo: "/admin/login/" });
-              }}
-            >
-              <button className="underline">Sign out</button>
-            </form>
-          </div>
-        </div>
+        <AdminNav items={NAV} footer={footer} />
       </aside>
-      <main className="p-4 sm:p-8">{children}</main>
+      <main className="min-w-0 px-3 py-4 pb-28 sm:p-8">{children}</main>
     </div>
   );
 }
