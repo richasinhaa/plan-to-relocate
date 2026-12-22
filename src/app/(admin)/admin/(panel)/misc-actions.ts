@@ -169,11 +169,12 @@ export async function saveSettings(fd: FormData) {
   const user = await requireUser(can.manageSettings);
   const email = str(fd, "contactEmail");
   if (!email.includes("@")) redirect("/admin/settings/?error=Enter a valid contact email");
-  await prisma.siteSettings.upsert({
-    where: { id: "singleton" },
-    update: { contactEmail: email, siteTagline: str(fd, "siteTagline") || "Your World. Your Next Move." },
-    create: { id: "singleton", contactEmail: email, siteTagline: str(fd, "siteTagline") || "Your World. Your Next Move." },
-  });
+  // Homepage photos: fields named home_<slot>, each a Media id (empty = no photo).
+  const picked = [...fd.keys()].filter((k) => k.startsWith("home_")).map((k) => [k.slice(5), str(fd, k)] as const).filter(([, v]) => v);
+  const known = new Set((await prisma.media.findMany({ where: { id: { in: picked.map(([, v]) => v) } }, select: { id: true } })).map((m) => m.id));
+  const homeImages = Object.fromEntries(picked.filter(([, v]) => known.has(v)));
+  const site = { contactEmail: email, siteTagline: str(fd, "siteTagline") || "Your World. Your Next Move.", homeImages };
+  await prisma.siteSettings.upsert({ where: { id: "singleton" }, update: site, create: { id: "singleton", ...site } });
   const pub = str(fd, "publisherId");
   if (pub && !/^ca-pub-\d{10,20}$/.test(pub)) redirect("/admin/settings/?error=Publisher ID should look like ca-pub-1234567890123456");
   const positions = ["article-top", "article-mid", "article-end", "guide-mid", "data-end", "hub-mid", "tool-end"];

@@ -1,4 +1,7 @@
-import { AdminPage, Button, Checkbox, Field, Flash, Panel, TextArea } from "@/components/admin/ui";
+import Link from "next/link";
+import { AdminPage, Button, Checkbox, Field, Flash, Panel, Select, TextArea } from "@/components/admin/ui";
+import { homeImageSlots } from "@/lib/home-images";
+import { categoryLabel } from "@/lib/services";
 import { prisma } from "@/lib/db";
 import { currentUser, can } from "@/lib/auth";
 import { isIndexable } from "@/lib/site";
@@ -18,7 +21,14 @@ export default async function Settings({ searchParams }: { searchParams: Promise
   const { ok, error } = await searchParams;
   const me = (await currentUser())!;
   if (!can.manageSettings(me.role)) return <AdminPage title="Settings"><p className="text-sm">Only admins can change settings.</p></AdminPage>;
-  const [s, ads] = await Promise.all([prisma.siteSettings.findUnique({ where: { id: "singleton" } }), prisma.adSettings.findUnique({ where: { id: "singleton" } })]);
+  const [s, ads, media, countries] = await Promise.all([
+    prisma.siteSettings.findUnique({ where: { id: "singleton" } }),
+    prisma.adSettings.findUnique({ where: { id: "singleton" } }),
+    prisma.media.findMany({ select: { id: true, key: true, alt: true, url: true }, orderBy: { createdAt: "desc" } }),
+    prisma.country.findMany({ where: { status: "PUBLISHED" }, select: { slug: true, name: true }, orderBy: { name: "asc" } }),
+  ]);
+  const home = (s?.homeImages ?? {}) as Record<string, string>;
+  const mediaOptions = [{ value: "", label: "No photo (branded panel)" }, ...media.map((m) => ({ value: m.id, label: `${m.alt || m.key}`.slice(0, 80) }))];
   const slots = (ads?.templateSlots ?? {}) as Record<string, string>;
   return (
     <AdminPage title="Settings & ads">
@@ -32,6 +42,29 @@ export default async function Settings({ searchParams }: { searchParams: Promise
             <p className="text-sm text-slate-600">
               Search engines: <strong>{isIndexable() ? "open" : "blocked (noindex)"}</strong>. Open by default in production; set SITE_INDEXABLE=false in Railway to hide the site.
             </p>
+          </div>
+        </Panel>
+        <Panel title="Homepage photos">
+          <p className="mb-4 text-sm text-slate-600">
+            Upload photos in <Link href="/admin/media/" className="underline">Media</Link> first (with alt text), then pick one for each spot. Spots without a photo show a branded panel.
+          </p>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {homeImageSlots(countries, categoryLabel).map((slot) => {
+              const current = media.find((m) => m.id === home[slot.key]);
+              return (
+                <div key={slot.key} className="flex gap-3">
+                  {current ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={current.url} alt="" className="mt-6 h-14 w-20 shrink-0 rounded-lg object-cover" />
+                  ) : (
+                    <div className="mt-6 h-14 w-20 shrink-0 rounded-lg bg-slate-100" />
+                  )}
+                  <div className="min-w-0 flex-1">
+                    <Select label={slot.label} name={`home_${slot.key}`} defaultValue={home[slot.key] ?? ""} options={mediaOptions} hint={slot.hint} />
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </Panel>
         <Panel title="Google AdSense">

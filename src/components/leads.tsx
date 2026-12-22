@@ -119,7 +119,7 @@ export function MoveHelpForm({ destinations, to, service, compact }: { destinati
 }
 
 /** One-field email signup. */
-export function UpdatesForm({ to, dark, label = "Get new guides and checklists by email" }: { to?: string; dark?: boolean; label?: string }) {
+export function UpdatesForm({ to, dark, label = "Get new guides and checklists by email", formId = "updates" }: { to?: string; dark?: boolean; label?: string; formId?: string }) {
   const [state, action, pending] = useActionState<LeadState, FormData>(subscribeUpdates, {});
   const [started] = useState(() => Date.now());
   const path = usePathname();
@@ -130,9 +130,9 @@ export function UpdatesForm({ to, dark, label = "Get new guides and checklists b
       <Traps started={started} />
       <input type="hidden" name="source" value={path} />
       {to && <input type="hidden" name="to" value={to} />}
-      <label className={`text-sm font-medium ${dark ? "text-white" : "text-slate-800"}`} htmlFor={`updates-${path}`}>{label}</label>
+      <label className={`text-sm font-medium ${dark ? "text-white" : "text-slate-800"}`} htmlFor={`${formId}-${path}`}>{label}</label>
       <div className="mt-2 flex flex-col gap-2 sm:flex-row">
-        <input id={`updates-${path}`} name="email" type="email" required maxLength={200} autoComplete="email" placeholder="you@example.com"
+        <input id={`${formId}-${path}`} name="email" type="email" required maxLength={200} autoComplete="email" placeholder="you@example.com"
           className={`min-w-0 flex-1 rounded-full border px-4 py-2.5 text-sm outline-none focus:ring-2 ${dark ? "border-white/15 bg-white/5 text-white placeholder:text-slate-500 focus:ring-white/20" : "border-slate-200 bg-white text-slate-900 focus:ring-navy-700/15"}`} />
         <button disabled={pending} className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-600 disabled:opacity-60">
           <Mail className="h-4 w-4" /> {pending ? "Adding…" : "Sign up"}

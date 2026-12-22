@@ -4,28 +4,36 @@ import {
   ArrowRight,
   ArrowRightLeft,
   BadgeCheck,
+  Banknote,
   Briefcase,
-  CalendarClock,
-  GraduationCap,
-  Home as HomeIcon,
-  MapPin,
-  Plane,
-  Sun,
+  Building2,
   Calculator,
-  FileSearch,
-  Globe2,
+  CheckCircle2,
+  ClipboardCheck,
+  FileDown,
+  HeartPulse,
+  Home as HomeIcon,
+  LifeBuoy,
+  PawPrint,
   PiggyBank,
-  Sparkles,
+  Plane,
+  Scale,
+  Search,
+  Truck,
   Wallet,
   type LucideIcon,
 } from "lucide-react";
-import { ArticleCard, Container, Eyebrow, LinkCard, PrimaryButton, SecondaryButton, SectionHeading } from "@/components/ui";
+import type { ServiceCategory } from "@prisma/client";
+import { Container, type CardImage } from "@/components/ui";
 import { JsonLd } from "@/components/json-ld";
-import { latestArticles, liveSections, publishedCities, publishedComparisons } from "@/lib/data";
+import { UpdatesForm } from "@/components/leads";
+import { GuideTabs, type GuideItem } from "@/components/home/guide-tabs";
+import { prisma } from "@/lib/db";
+import { latestArticles, liveSections } from "@/lib/data";
+import { COUNTRY_PRIORITY, COUNTRY_SHORT, HOME_SERVICE_CATEGORIES, homeImages } from "@/lib/home-images";
 import { pageMetadata } from "@/lib/seo";
-import { PILLARS, REGION_LABELS, SITE_DESCRIPTION, SITE_NAME, absoluteUrl, pillarInfo } from "@/lib/site";
-import type { Pillar } from "@prisma/client";
-import { TOOLS } from "@/lib/tools/registry";
+import { SERVICE_CATEGORIES } from "@/lib/services";
+import { PILLARS, SITE_DESCRIPTION, SITE_NAME, absoluteUrl, pillarInfo } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "PlanToRelocate: Your World. Your Next Move.",
@@ -33,312 +41,320 @@ export const metadata = pageMetadata({
   path: "/",
 });
 
-const TOOL_ICONS: Record<string, LucideIcon> = {
-  "salary-living-expense-calculator": Wallet,
-  "relocation-budget-planner": PiggyBank,
-  "city-comparison": ArrowRightLeft,
+const SERVICE_ICONS: Partial<Record<ServiceCategory, LucideIcon>> = {
+  MOVERS: Truck,
+  HEALTH_INSURANCE: HeartPulse,
+  RENTAL_AGENTS: HomeIcon,
+  IMMIGRATION_ADVICE: Scale,
+  MONEY_TRANSFER: Banknote,
+  PET_RELOCATION: PawPrint,
 };
 
-const PRINCIPLES = [
-  { icon: FileSearch, title: "Official sources first", text: "Government statistics agencies, the World Bank and the OECD come before estimates, and we label which is which." },
-  { icon: CalendarClock, title: "Every figure is dated", text: "Each number shows its reference period and when we checked it, so you know how current it is." },
-  { icon: BadgeCheck, title: "Checked before publishing", text: "Every figure is re-checked against its source before anything goes live, and we correct errors openly." },
-];
-
-const STEPS = [
-  { n: "01", title: "Shortlist places", text: "Start with the cities and countries you are weighing up, and what matters most to you." },
-  { n: "02", title: "Check real costs", text: "See rent, bills and everyday costs from dated, sourced data, not guesses." },
-  { n: "03", title: "Run your numbers", text: "Put your own salary and budget through our calculators to see whether the move works." },
-];
-
-const SECTION_ICONS: Record<Pillar, LucideIcon> = {
-  WHERE_TO_LIVE: MapPin,
-  COST_OF_LIVING: Wallet,
-  RELOCATION: Plane,
-  HOUSING: HomeIcon,
-  CAREER: Briefcase,
-  MONEY: PiggyBank,
-  EDUCATION: GraduationCap,
-  LIFESTYLE: Sun,
-};
+const shortDate = (d: Date | null) => (d ? new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }).format(d) : null);
+const plural = (n: number, word: string) => `${n.toLocaleString("en-US")} ${word}${n === 1 ? "" : "s"}`;
 
 export default async function HomePage() {
-  const [cities, articles, comparisons, sections] = await Promise.all([publishedCities(), latestArticles(9), publishedComparisons(4), liveSections()]);
-  const topics = PILLARS.filter((p) => sections.count(p.pillar) > 0);
-  const [featuredTool, ...otherTools] = TOOLS;
+  const [countriesRaw, articles, sections, images, providerGroups, counts] = await Promise.all([
+    prisma.country.findMany({
+      where: { status: "PUBLISHED" },
+      select: { slug: true, name: true, cities: { where: { status: "PUBLISHED" }, select: { name: true }, orderBy: { name: "asc" } } },
+    }),
+    latestArticles(24),
+    liveSections(),
+    homeImages(),
+    prisma.serviceProvider.findMany({ where: { published: true }, select: { category: true } }),
+    Promise.all([
+      prisma.article.count({ where: { status: "PUBLISHED" } }),
+      prisma.city.count({ where: { status: "PUBLISHED" } }),
+      prisma.serviceProvider.count({ where: { published: true } }),
+      prisma.costItem.count({ where: { status: "VERIFIED" } }),
+    ]),
+  ]);
+  const [guideCount, cityCount, providerCount, figureCount] = counts;
+
+  const rank = (slug: string) => (COUNTRY_PRIORITY.indexOf(slug) + 1 || 99);
+  const countries = countriesRaw.sort((a, b) => rank(a.slug) - rank(b.slug) || a.name.localeCompare(b.name));
+  const live = (slug: string) => PILLARS.some((p) => p.slug === slug && sections.count(p.pillar) > 0);
+
+  const quick: { href: string; icon: LucideIcon; label: string }[] = [
+    { href: "/relocation-planner/", icon: ClipboardCheck, label: "Step-by-step planner" },
+    { href: "/tools/", icon: Calculator, label: "Cost calculators" },
+    ...(live("housing") ? [{ href: "/housing/", icon: HomeIcon, label: "Housing and rentals" }] : []),
+    ...(live("career") ? [{ href: "/career/", icon: Briefcase, label: "Work abroad" }] : []),
+    { href: "/services/", icon: Truck, label: "Relocation services" },
+    ...(live("relocation") ? [{ href: "/relocation/", icon: Plane, label: "Moving guides" }] : []),
+  ].slice(0, 5);
+
+  const tools: { href: string; icon: LucideIcon; label: string }[] = [
+    { href: "/tools/relocation-budget-planner/", icon: PiggyBank, label: "Relocation cost calculator" },
+    { href: "/tools/salary-living-expense-calculator/", icon: Wallet, label: "Salary calculator" },
+    { href: "/tools/city-comparison/", icon: ArrowRightLeft, label: "City vs City" },
+    { href: "/relocation-planner/", icon: FileDown, label: "Relocation planner (PDF)" },
+    { href: "/get-relocation-help/", icon: LifeBuoy, label: "Get help with your move" },
+  ];
+
+  const perCategory = (k: ServiceCategory) => providerGroups.filter((p) => p.category === k).length;
+  const services = HOME_SERVICE_CATEGORIES.map((k) => ({ ...SERVICE_CATEGORIES.find((c) => c.key === k)!, n: perCategory(k), image: images[`service:${k}`] })).filter((s) => s.n > 0);
+
+  const guides: GuideItem[] = articles.map((a) => {
+    const p = pillarInfo(a.pillar);
+    return { id: a.id, href: `/${p.slug}/${a.slug}/`, title: a.title, pillar: a.pillar, pillarLabel: p.short, date: shortDate(a.lastSubstantiveAt ?? a.publishedAt), image: a.featuredImage };
+  });
+  const tabs = PILLARS.filter((p) => guides.some((g) => g.pillar === p.pillar)).map((p) => ({ pillar: p.pillar, label: p.short }));
+
+  const stats = [
+    { icon: ClipboardCheck, value: guideCount, label: "Relocation guides" },
+    { icon: Building2, value: countries.length, label: `Countries, with ${plural(cityCount, "city guide")}` },
+    { icon: BadgeCheck, value: providerCount, label: "Service providers checked" },
+    { icon: Calculator, value: figureCount, label: "Official cost figures" },
+  ].filter((s) => s.value > 0);
+
+  const hero = images.hero;
+  const coverage = countries.map((c) => COUNTRY_SHORT[c.slug] ?? c.name);
+
   return (
     <>
-      {/* HERO — dark, full-bleed, sits behind the floating header */}
-      <section className="relative isolate -mt-[68px] overflow-hidden bg-navy-950 pt-[68px] text-white sm:-mt-[76px] sm:pt-[76px]">
-        <div aria-hidden className="absolute inset-0 -z-10">
-          <div className="bg-grid absolute inset-0" />
-          <div className="absolute -right-72 -top-72 h-[60rem] w-[60rem] bg-[radial-gradient(closest-side,rgb(234_88_12/0.3),transparent)]" />
-          <div className="absolute -left-64 top-16 h-[52rem] w-[52rem] bg-[radial-gradient(closest-side,rgb(14_165_233/0.2),transparent)]" />
-          <div className="absolute inset-x-0 bottom-0 h-40 bg-linear-to-b from-transparent to-navy-950" />
-        </div>
-
-        <Container className="grid grid-cols-1 items-center gap-14 pb-20 pt-16 sm:pb-28 sm:pt-24 lg:grid-cols-[1.15fr_1fr]">
-          <div>
-            <Eyebrow dark>Your World. Your Next Move.</Eyebrow>
-            <h1 className="text-[2.9rem] font-bold leading-[1.02] tracking-tight sm:text-7xl">
-              Where should you <span className="text-gradient">live next?</span>
-            </h1>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-300 sm:text-xl">
-              Compare cities, check what life really costs and plan your move with sourced, dated data and calculators that do the maths for you.
-            </p>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <PrimaryButton href="/tools/city-comparison/">
-                Compare cities <ArrowRight className="h-4 w-4" />
-              </PrimaryButton>
-              <SecondaryButton href="/tools/salary-living-expense-calculator/" dark>
-                Can I afford it?
-              </SecondaryButton>
+      {/* HERO: photo-led, with search */}
+      <section className="relative isolate -mt-[68px] overflow-hidden bg-[#f4f7fb] pt-[68px] sm:-mt-[76px] sm:pt-[76px]">
+        {hero ? (
+          <div aria-hidden className="absolute inset-0 -z-10">
+            <div className="absolute inset-0 lg:left-[30%]">
+              <Image src={hero.url} alt="" fill priority sizes="(min-width: 1024px) 70vw, 100vw" className="object-cover object-right" />
             </div>
-            <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-400">
-              {["Free to use", "Official sources first", "Every figure dated"].map((t) => (
-                <li key={t} className="flex items-center gap-2">
-                  <BadgeCheck className="h-4 w-4 text-amber-400" aria-hidden />
-                  {t}
-                </li>
-              ))}
-            </ul>
+            <div className="absolute inset-0 bg-linear-to-b from-[#f4f7fb]/95 via-[#f4f7fb]/85 to-[#f4f7fb]/70 lg:bg-linear-to-r lg:from-[#f4f7fb] lg:from-30% lg:via-[#f4f7fb]/80 lg:via-45% lg:to-transparent lg:to-70%" />
+          </div>
+        ) : (
+          <div aria-hidden className="absolute inset-0 -z-10">
+            <div className="bg-grid-light absolute inset-0" />
+            <div className="absolute -right-40 -top-40 h-[44rem] w-[44rem] bg-[radial-gradient(closest-side,rgb(251_146_60/0.28),transparent)]" />
+            <div className="absolute -left-40 top-20 h-[40rem] w-[40rem] bg-[radial-gradient(closest-side,rgb(56_189_248/0.2),transparent)]" />
+            <div className="absolute right-[6%] top-1/2 hidden h-[26rem] w-[26rem] -translate-y-1/2 rounded-full bg-linear-to-br from-sky-100 to-white shadow-[0_0_120px_-10px_rgb(245_145_35/0.45)] lg:block">
+              <Image src="/brand/plantorelocate-emblem.svg" alt="" width={420} height={350} priority className="absolute left-1/2 top-1/2 w-[64%] -translate-x-1/2 -translate-y-1/2" />
+            </div>
+          </div>
+        )}
+
+        <Container className="pb-10 pt-12 sm:pb-14 sm:pt-20">
+          <div className="max-w-2xl">
+            <div className="text-xs font-bold uppercase tracking-[0.14em] text-navy-700 sm:text-sm">The international relocation platform</div>
+            <h1 className="mt-3 text-[2.5rem] font-bold leading-[1.04] tracking-tight text-navy-950 sm:text-6xl">Plan, move and settle abroad with confidence</h1>
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-700">
+              Practical guides, official cost figures, free calculators and checked services for your move to {coverage.length > 1 ? `${coverage.slice(0, -1).join(", ")} and ${coverage.at(-1)}` : "your next country"}.
+            </p>
+
+            <form action="/search/" method="get" role="search" className="mt-7 flex items-center gap-2 rounded-2xl border border-slate-200 bg-white p-1.5 pl-4 shadow-[0_12px_40px_-16px_rgb(2_30_57/0.35)]">
+              <Search className="h-5 w-5 shrink-0 text-slate-400" aria-hidden />
+              <label htmlFor="home-search" className="sr-only">Search guides</label>
+              <input id="home-search" name="q" type="search" minLength={2} maxLength={100} placeholder="Search guides, costs, housing…" className="min-w-0 flex-1 bg-transparent py-2.5 text-base outline-none placeholder:text-slate-400" />
+              <button className="rounded-xl bg-orange-600 px-4 py-2.5 font-semibold text-white transition hover:bg-orange-700 sm:px-6">Search</button>
+            </form>
+
+            {countries.length > 0 && (
+              <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
+                <span className="font-semibold text-navy-900">Popular:</span>
+                {countries.slice(0, 6).map((c) => (
+                  <Link key={c.slug} href={`/countries/${c.slug}/`} className="rounded-full border border-slate-200 bg-white/90 px-3 py-1 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
+                    {COUNTRY_SHORT[c.slug] ?? c.name}
+                  </Link>
+                ))}
+              </div>
+            )}
           </div>
 
-          {/* Visual: emblem in a glowing orb, with orbit ring and floating feature chips */}
-          <div className="relative mx-auto hidden aspect-square w-full max-w-[30rem] lg:block" aria-hidden>
-            <div className="animate-orbit absolute inset-0 rounded-full border border-dashed border-white/15" />
-            <div className="absolute inset-10 rounded-full border border-white/10 bg-white/[0.03]" />
-            <div className="absolute inset-20 rounded-full bg-linear-to-br from-sky-200/90 to-white shadow-[0_0_120px_-10px_rgb(245_145_35/0.6)]" />
-            <Image
-              src="/brand/plantorelocate-emblem.svg"
-              alt=""
-              width={420}
-              height={350}
-              priority
-              className="absolute left-1/2 top-1/2 w-[62%] -translate-x-1/2 -translate-y-1/2"
-            />
-            <FloatChip className="left-0 top-14" icon={Calculator} title="Salary check" text="Will your pay cover it?" />
-            <FloatChip className="-right-4 top-1/2 [animation-delay:1.5s]" icon={ArrowRightLeft} title="City vs city" text="Side-by-side costs" />
-            <FloatChip className="bottom-8 left-8 [animation-delay:3s]" icon={Globe2} title="Sourced data" text="Dated and referenced" />
-          </div>
+          <nav aria-label="Start here" className="mt-10 grid grid-cols-2 gap-2 rounded-2xl border border-white/70 bg-white/90 p-2 shadow-[0_10px_30px_-18px_rgb(2_30_57/0.35)] backdrop-blur sm:grid-cols-3 lg:max-w-4xl lg:grid-cols-5">
+            {quick.map(({ href, icon: Icon, label }) => (
+              <Link key={href} href={href} className="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold leading-tight text-navy-900 transition hover:bg-orange-50">
+                <Icon className="h-6 w-6 shrink-0 text-navy-700" aria-hidden /> {label}
+              </Link>
+            ))}
+          </nav>
         </Container>
       </section>
 
-      {/* TOPICS — every live section */}
-      {topics.length > 0 && (
-        <Container className="pt-20 sm:pt-28">
-          <SectionHeading eyebrow="Topics" title="Browse guides by topic" />
-          <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-            {topics.map((t) => {
-              const Icon = SECTION_ICONS[t.pillar];
-              const n = sections.count(t.pillar);
-              return (
-                <Link
-                  key={t.pillar}
-                  href={`/${t.slug}/`}
-                  className="group flex flex-col rounded-3xl border border-slate-200 bg-white p-4 transition sm:p-6 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-[0_18px_40px_-20px_rgb(2_30_57/0.35)]"
-                >
-                  <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-navy-900 text-white">
-                    <Icon className="h-5 w-5" aria-hidden />
+      {/* DESTINATIONS */}
+      {countries.length > 0 && (
+        <Container className="pt-14 sm:pt-20">
+          <Heading title="Explore relocation destinations" href="/countries/" link="View all destinations" />
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-6">
+            {countries.slice(0, 6).map((c) => (
+              <Link key={c.slug} href={`/countries/${c.slug}/`} className="group overflow-hidden rounded-2xl border border-slate-200/80 bg-white transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.3)]">
+                <Photo image={images[`country:${c.slug}`]} label={COUNTRY_SHORT[c.slug] ?? c.name} className="aspect-[4/3]" sizes="(min-width: 1024px) 190px, (min-width: 640px) 33vw, 50vw" />
+                <div className="flex items-end justify-between gap-2 p-3 sm:p-4">
+                  <div className="min-w-0">
+                    <div className="font-display text-lg font-bold text-navy-950">{COUNTRY_SHORT[c.slug] ?? c.name}</div>
+                    <div className="mt-0.5 line-clamp-2 text-xs leading-snug text-slate-600">
+                      {c.cities.length ? `${c.cities.slice(0, 2).map((x) => x.name).join(", ")}${c.cities.length > 2 ? ` +${c.cities.length - 2}` : ""}` : "Country guide"}
+                    </div>
                   </div>
-                  <div className="font-display mt-4 text-base font-semibold text-navy-900 sm:mt-5 sm:text-lg">{t.title}</div>
-                  <p className="mt-1.5 hidden flex-1 text-sm leading-relaxed text-slate-600 sm:block">{t.description}</p>
-                  <div className="mt-3 flex flex-1 items-end justify-between text-sm font-semibold text-orange-700 sm:mt-4 sm:flex-none">
-                    <span>{n} guide{n === 1 ? "" : "s"}</span>
-                    <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" aria-hidden />
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-orange-200 text-orange-600 transition group-hover:bg-orange-600 group-hover:text-white">
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </Container>
+      )}
+
+      {/* TOOLS */}
+      <Container className="pt-14 sm:pt-20">
+        <div className="grid grid-cols-1 items-center gap-8 overflow-hidden rounded-[2rem] bg-linear-to-br from-orange-50 via-amber-50/60 to-sky-50 p-5 sm:p-8 lg:grid-cols-[1fr_1.15fr] lg:p-10">
+          <Link href="/tools/relocation-budget-planner/" className="group order-last block rounded-2xl lg:order-first border border-slate-200/80 bg-white p-5 shadow-[0_24px_60px_-28px_rgb(2_30_57/0.45)] sm:p-6">
+            <div className="flex items-center gap-2 text-sm font-semibold text-orange-700">
+              <PiggyBank className="h-4 w-4" aria-hidden /> Relocation cost calculator
+            </div>
+            <div className="font-display mt-2 text-xl font-bold text-navy-950">What will your move cost?</div>
+            <ol className="mt-4 space-y-2.5 text-sm text-slate-700">
+              {["Where you're moving from and to", "Who's moving with you", "One-off and first-month costs"].map((t, i) => (
+                <li key={t} className="flex items-center gap-3 rounded-xl border border-slate-100 bg-slate-50 px-3 py-2.5">
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-navy-900 text-xs font-bold text-white">{i + 1}</span>
+                  {t}
+                </li>
+              ))}
+            </ol>
+            <span className="mt-5 inline-flex items-center gap-2 rounded-full bg-navy-900 px-5 py-2.5 text-sm font-semibold text-white transition group-hover:bg-navy-700">
+              Work out my number <ArrowRight className="h-4 w-4" aria-hidden />
+            </span>
+          </Link>
+          <div>
+            <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Free relocation tools</div>
+            <h2 className="mt-2 text-3xl font-bold leading-tight text-navy-950 sm:text-4xl">Plan your move with real numbers</h2>
+            <p className="mt-3 text-slate-700">Work out costs, check a salary and compare cities. No sign-up, and every assumption is shown.</p>
+            <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
+              {tools.map(({ href, icon: Icon, label }) => (
+                <Link key={href} href={href} className="flex flex-col items-center gap-2 rounded-2xl border border-white bg-white/90 px-2 py-4 text-center text-sm font-semibold leading-tight text-navy-900 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-200">
+                  <Icon className="h-7 w-7 text-orange-600" aria-hidden /> {label}
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+      </Container>
+
+      {/* SERVICES */}
+      {services.length > 0 && (
+        <Container className="pt-14 sm:pt-20">
+          <Heading title="Find trusted relocation services" href="/services/" link="View all services" />
+          <div className={`grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 ${services.length === 6 ? "lg:grid-cols-6" : services.length === 5 ? "lg:grid-cols-5" : "lg:grid-cols-4"}`}>
+            {services.map((s) => {
+              const Icon = SERVICE_ICONS[s.key] ?? Truck;
+              return (
+                <Link key={s.key} href="/services/" className="group overflow-hidden rounded-2xl border border-slate-200/80 bg-white transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.3)]">
+                  <Photo image={s.image} icon={Icon} className="aspect-[16/10]" sizes="(min-width: 1024px) 190px, (min-width: 640px) 33vw, 50vw" />
+                  <div className="p-3 sm:p-4">
+                    <div className="flex items-center gap-2 font-display font-bold leading-tight text-navy-950">
+                      <Icon className="h-5 w-5 shrink-0 text-orange-600" aria-hidden /> {s.label}
+                    </div>
+                    <p className="mt-1.5 line-clamp-3 text-xs leading-snug text-slate-600">{s.blurb}</p>
+                    <div className="mt-2 text-xs font-semibold text-navy-700">{plural(s.n, "provider")} checked</div>
                   </div>
                 </Link>
               );
             })}
           </div>
+          <p className="mt-4 flex items-start gap-2 text-sm text-slate-600">
+            <BadgeCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" aria-hidden />
+            Every listing is checked on the official register where the law requires a license, and paid or affiliate listings are always labeled.
+          </p>
         </Container>
       )}
 
-      {/* TOOLS — bento grid */}
-      <Container className="py-20 sm:py-28">
-        <SectionHeading
-          eyebrow="Free tools"
-          title="Plan with real numbers"
-          intro="Calculators that show every assumption, so you can see exactly how each result was worked out."
-          action={
-            <Link href="/tools/" className="inline-flex items-center gap-1 font-semibold text-orange-700 hover:underline">
-              All tools <ArrowRight className="h-4 w-4" />
-            </Link>
-          }
-        />
-        <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
-          <ToolTile tool={featuredTool} large />
-          <div className="grid grid-cols-1 gap-5">
-            {otherTools.map((t) => (
-              <ToolTile key={t.slug} tool={t} />
-            ))}
+      {/* LATEST GUIDES */}
+      {guides.length > 0 && (
+        <Container className="pt-14 sm:pt-20">
+          <Heading title="Latest relocation guides" href="/search/" link="" />
+          <GuideTabs guides={guides} tabs={tabs} />
+        </Container>
+      )}
+
+      {/* EMAIL SIGN-UP */}
+      <section className="mt-14 sm:mt-20">
+        <div className="grid grid-cols-1 overflow-hidden bg-navy-950 text-white lg:grid-cols-[minmax(0,28rem)_1fr]">
+          <div className="relative hidden min-h-64 lg:block">
+            {images.newsletter ? (
+              <Image src={images.newsletter.url} alt={images.newsletter.alt} fill sizes="28rem" className="object-cover" />
+            ) : (
+              <div aria-hidden className="absolute inset-0">
+                <div className="bg-grid absolute inset-0" />
+                <div className="absolute -bottom-40 -left-20 h-[30rem] w-[30rem] bg-[radial-gradient(closest-side,rgb(234_88_12/0.4),transparent)]" />
+                <Image src="/brand/plantorelocate-emblem.svg" alt="" width={160} height={133} className="absolute left-1/2 top-1/2 w-36 -translate-x-1/2 -translate-y-1/2" />
+              </div>
+            )}
+          </div>
+          <div className="grid grid-cols-1 gap-8 px-5 py-12 sm:px-10 md:grid-cols-[1.4fr_1fr] md:items-center lg:px-14">
+            <div>
+              <h2 className="text-3xl font-bold leading-tight">Get the best relocation insights</h2>
+              <p className="mt-2 text-slate-300">New guides, country updates and changes to the costs we track, sent now and then. Never daily.</p>
+              <div className="mt-6 max-w-lg">
+                <UpdatesForm dark formId="home-updates" label="Your email address" />
+              </div>
+            </div>
+            <ul className="space-y-3 text-sm text-slate-200">
+              {["New relocation guides", "Country and policy updates", "Changes to cost figures", "New tools and checklists"].map((t) => (
+                <li key={t} className="flex items-center gap-2.5">
+                  <CheckCircle2 className="h-4 w-4 shrink-0 text-amber-400" aria-hidden /> {t}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
-      </Container>
-
-      {/* HOW IT WORKS */}
-      <section className="relative overflow-hidden border-y border-slate-200/70 bg-white">
-        <div aria-hidden className="bg-grid-light absolute inset-0" />
-        <Container className="relative py-20 sm:py-24">
-          <SectionHeading eyebrow="How it works" title="From “maybe” to a plan in three steps" />
-          <ol className="grid grid-cols-1 gap-5 md:grid-cols-3">
-            {STEPS.map((s) => (
-              <li key={s.n} className="rounded-3xl border border-slate-200/80 bg-white/90 p-7">
-                <div className="font-display text-5xl font-bold text-gradient">{s.n}</div>
-                <div className="font-display mt-4 text-xl font-semibold text-navy-900">{s.title}</div>
-                <p className="mt-2 leading-relaxed text-slate-600">{s.text}</p>
-              </li>
-            ))}
-          </ol>
-        </Container>
       </section>
 
-      {cities.length > 0 && (
-        <Container className="py-20 sm:py-24">
-          <SectionHeading
-            eyebrow="Destinations"
-            title="Popular destinations"
-            intro="City guides and cost-of-living data for the places people move to most."
-            action={
-              <Link href="/cities/" className="inline-flex items-center gap-1 font-semibold text-orange-700 hover:underline">
-                All cities <ArrowRight className="h-4 w-4" />
-              </Link>
-            }
-          />
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {cities.slice(0, 12).map((c) => (
-              <LinkCard key={c.slug} href={`/cities/${c.slug}/`} title={c.name} eyebrow={REGION_LABELS[c.country.region]}>
-                {c.country.name} · {c.country.currencyCode}
-              </LinkCard>
-            ))}
-          </div>
-        </Container>
-      )}
-
-      {comparisons.length > 0 && (
-        <Container className="py-20 sm:py-24">
-          <SectionHeading eyebrow="Head to head" title="Popular comparisons" />
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
-            {comparisons.map((c) => (
-              <LinkCard key={c.slug} href={`/compare/${c.slug}/`} title={`${c.cityA.name} vs ${c.cityB.name}`} eyebrow="Comparison" />
-            ))}
-          </div>
-        </Container>
-      )}
-
-      {articles.length > 0 && (
-        <Container className="py-20 sm:py-24">
-          <SectionHeading eyebrow="Guides" title="Latest guides" />
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {articles.map((a) => {
-              const p = pillarInfo(a.pillar);
-              return (
-                <ArticleCard key={a.id} href={`/${p.slug}/${a.slug}/`} title={a.title} eyebrow={p.short} image={a.featuredImage}>
-                  {a.metaDescription}
-                </ArticleCard>
-              );
-            })}
-          </div>
-        </Container>
-      )}
-
-      {/* RESEARCH — dark panel with glow */}
-      <Container className="py-20 sm:py-24">
-        <div className="relative isolate overflow-hidden rounded-[2rem] bg-navy-950 px-6 py-12 text-white sm:px-12 sm:py-16">
-          <div aria-hidden className="absolute inset-0 -z-10">
-            <div className="bg-grid absolute inset-0" />
-            <div className="absolute -bottom-64 -right-44 h-[40rem] w-[40rem] bg-[radial-gradient(closest-side,rgb(234_88_12/0.3),transparent)]" />
-          </div>
-          <Eyebrow dark>Our standards</Eyebrow>
-          <h2 className="max-w-2xl text-3xl font-bold sm:text-[2.5rem] sm:leading-[1.1]">Research you can check for yourself</h2>
-          <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
-            {PRINCIPLES.map(({ icon: Icon, title, text }) => (
-              <div key={title} className="rounded-3xl border border-white/10 bg-white/[0.06] p-6">
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-linear-to-br from-orange-500 to-amber-400 text-white">
-                  <Icon className="h-5 w-5" aria-hidden />
+      {/* NUMBERS: live counts from the database, never targets */}
+      {stats.length > 0 && (
+        <Container className="py-10 sm:py-12">
+          <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
+            {stats.map(({ icon: Icon, value, label }) => (
+              <div key={label} className="flex items-center gap-3">
+                <Icon className="h-9 w-9 shrink-0 text-navy-700" strokeWidth={1.5} aria-hidden />
+                <div>
+                  <div className="font-display text-2xl font-bold text-navy-950">{value.toLocaleString("en-US")}</div>
+                  <div className="text-sm leading-snug text-slate-600">{label}</div>
                 </div>
-                <div className="font-display mt-5 text-lg font-semibold">{title}</div>
-                <p className="mt-2 text-sm leading-relaxed text-slate-300">{text}</p>
               </div>
             ))}
           </div>
-          <Link href="/methodology/" className="mt-10 inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 font-semibold text-navy-900 transition hover:bg-slate-100">
-            Read our methodology <ArrowRight className="h-4 w-4" />
-          </Link>
-        </div>
-      </Container>
+          <p className="mt-6 text-center text-xs text-slate-500">
+            Every figure is dated and linked to its source. <Link href="/methodology/" className="underline">How we research</Link>
+          </p>
+        </Container>
+      )}
 
-      {/* CTA */}
-      <Container className="pb-4">
-        <div className="relative isolate overflow-hidden rounded-[2rem] bg-linear-to-br from-orange-600 via-orange-500 to-amber-400 px-6 py-12 text-center text-white sm:px-12 sm:py-16">
-          <Sparkles aria-hidden className="mx-auto h-8 w-8 opacity-90" />
-          <h2 className="mx-auto mt-4 max-w-2xl text-3xl font-bold sm:text-5xl sm:leading-[1.05]">Know your number before you move</h2>
-          <p className="mx-auto mt-4 max-w-xl text-lg text-white/90">Check whether a salary covers rent, bills and everyday life in the city you have in mind.</p>
-          <Link
-            href="/tools/salary-living-expense-calculator/"
-            className="mt-8 inline-flex items-center gap-2 rounded-full bg-navy-950 px-7 py-4 font-bold text-white shadow-xl transition hover:-translate-y-0.5 hover:bg-navy-900"
-          >
-            Try the salary calculator <ArrowRight className="h-4 w-4" />
-          </Link>
-        </div>
-      </Container>
-
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: SITE_NAME, url: absoluteUrl("/") }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: SITE_NAME, url: absoluteUrl("/"), potentialAction: { "@type": "SearchAction", target: `${absoluteUrl("/search/")}?q={search_term_string}`, "query-input": "required name=search_term_string" } }} />
     </>
   );
 }
 
-function FloatChip({ className, icon: Icon, title, text }: { className: string; icon: LucideIcon; title: string; text: string }) {
+function Heading({ title, href, link }: { title: string; href: string; link: string }) {
   return (
-    <div className={`animate-float absolute flex items-center gap-3 rounded-2xl border border-white/15 bg-navy-900/95 py-2.5 pl-2.5 pr-4 shadow-2xl ${className}`}>
-      <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-orange-500 to-amber-400">
-        <Icon className="h-4 w-4 text-white" />
-      </div>
-      <div>
-        <div className="text-sm font-semibold text-white">{title}</div>
-        <div className="text-xs text-slate-400">{text}</div>
-      </div>
+    <div className="mb-6 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+      <h2 className="text-2xl font-bold text-navy-950 sm:text-3xl">{title}</h2>
+      {link && (
+        <Link href={href} className="inline-flex items-center gap-1 text-sm font-semibold text-navy-700 hover:text-orange-700">
+          {link} <ArrowRight className="h-4 w-4" aria-hidden />
+        </Link>
+      )}
     </div>
   );
 }
 
-function ToolTile({ tool, large }: { tool: (typeof TOOLS)[number]; large?: boolean }) {
-  const Icon = TOOL_ICONS[tool.slug] ?? Calculator;
+/** A photo chosen in admin, or a branded panel until one is added. */
+function Photo({ image, label, icon: Icon, className, sizes }: { image: CardImage; label?: string; icon?: LucideIcon; className: string; sizes: string }) {
   return (
-    <Link
-      href={`/tools/${tool.slug}/`}
-      className={`group relative flex flex-col overflow-hidden rounded-[1.75rem] border p-7 transition duration-200 hover:-translate-y-1 sm:p-8 ${
-        large
-          ? "border-navy-900 bg-navy-900 text-white hover:shadow-[0_30px_60px_-25px_rgb(2_30_57/0.6)]"
-          : "border-slate-200/80 bg-white hover:border-slate-300 hover:shadow-[0_24px_50px_-24px_rgb(2_30_57/0.3)]"
-      }`}
-    >
-      {large && (
-        <div aria-hidden className="absolute -right-48 -top-48 h-[30rem] w-[30rem] bg-[radial-gradient(closest-side,rgb(234_88_12/0.4),transparent)]" />
-      )}
-      <div
-        className={`relative flex h-12 w-12 items-center justify-center rounded-2xl ${
-          large ? "bg-linear-to-br from-orange-500 to-amber-400 text-white" : "bg-orange-50 text-orange-700"
-        }`}
-      >
-        <Icon className="h-6 w-6" aria-hidden />
-      </div>
-      <div className={`font-display relative mt-6 font-semibold leading-tight ${large ? "text-3xl" : "text-2xl text-navy-900"}`}>{tool.name}</div>
-      <p className={`relative mt-3 max-w-md leading-relaxed ${large ? "text-slate-300" : "text-slate-600"}`}>{tool.description}</p>
-      {large && (
-        <div aria-hidden className="relative mt-8 flex flex-1 items-end gap-2">
-          {[38, 62, 48, 80, 56, 92, 70].map((h, i) => (
-            <div
-              key={i}
-              className="flex-1 rounded-t-lg bg-linear-to-t from-white/10 to-white/30 transition-all duration-500 group-hover:from-orange-500/40 group-hover:to-amber-300/70"
-              style={{ height: `${h}px` }}
-            />
-          ))}
+    <div className={`relative overflow-hidden bg-navy-900 ${className}`}>
+      {image ? (
+        <Image src={image.url} alt={image.alt} fill sizes={sizes} className="object-cover transition duration-500 group-hover:scale-[1.04]" />
+      ) : (
+        <div aria-hidden className="absolute inset-0 bg-linear-to-br from-navy-900 via-navy-700 to-sky-900">
+          <div className="bg-grid absolute inset-0 opacity-50" />
+          <div className="absolute -right-16 -top-16 h-48 w-48 bg-[radial-gradient(closest-side,rgb(234_88_12/0.45),transparent)]" />
+          {Icon ? (
+            <Icon className="absolute left-1/2 top-1/2 h-10 w-10 -translate-x-1/2 -translate-y-1/2 text-white/80" strokeWidth={1.5} />
+          ) : (
+            <span className="font-display absolute inset-x-0 bottom-2 truncate px-3 text-2xl font-bold leading-none text-white/15">{label}</span>
+          )}
         </div>
       )}
-      <div className={`relative mt-6 inline-flex items-center gap-1.5 font-semibold ${large ? "text-amber-400" : "text-orange-700"}`}>
-        Open tool <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
-      </div>
-    </Link>
+    </div>
   );
 }

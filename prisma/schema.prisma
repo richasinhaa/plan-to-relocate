@@ -428,6 +428,8 @@ model SiteSettings {
   id           String   @id @default("singleton")
   contactEmail String   @default("myplantorelocate@gmail.com") // shown on Contact, policies, footer; reply-to for site email
   siteTagline  String   @default("Your World. Your Next Move.")
+  /// Homepage photos chosen in admin: { "hero": mediaId, "country:canada": mediaId, "service:MOVERS": mediaId, … }
+  homeImages   Json?
   updatedAt    DateTime @updatedAt
 }
 
