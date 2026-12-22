@@ -30,5 +30,195 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "milk_1l",
+    "value": 7.15,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Union Coop – online store product page: Al Rawabi Full Fat Fresh Milk - 1 L",
+    "sourceUrl": "https://www.unioncoop.ae/al-rawabi-milk-full-fat-1ltr-5300775.html",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Shelf price of a 1-litre bottle of Al Rawabi full-fat fresh milk (a mainstream local dairy brand, not organic or premium) at Union Coop, a major Dubai supermarket cooperative, online store, VAT included. Listed as in stock on 22 Dec 2026; no special-offer price shown.",
+    "evidence": "Al Rawabi Full Fat Fresh Milk - 1 L · In stock · All prices are including VAT · AED 7.15",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices and promotions change week to week.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "bread_500g",
+    "value": 4.38,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Union Coop – online store product page: Lusine (L'usine) White Sliced Bread - 600g",
+    "sourceUrl": "https://www.unioncoop.ae/english/soft-white-sliced-bread-600g-4935556.html",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Mainstream packaged white sliced loaf (Almarai's L'usine brand, 600 g) at Union Coop's online store, VAT included. Scaled to 500 g: AED 5.25 × 500/600 = AED 4.375, rounded to 4.38. The page showed the item as 'Back Soon' (temporarily unavailable online) on 22 Dec 2026 but still published the price.",
+    "evidence": "Lusine White Sliced Bread - 600g · Back Soon · All prices are including VAT · AED 5.25 · Size: 600 g",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices and promotions change week to week.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "eggs_12",
+    "value": 9.4,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Union Coop – online store product page: Al Ain Farms White Large Eggs 30's",
+    "sourceUrl": "https://www.unioncoop.ae/english/eggs-large-trayx30-2382757.html",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Tray of 30 large white eggs from Al Ain Farms (a mainstream UAE brand) at Union Coop's online store, VAT included, in stock on 22 Dec 2026. Union Coop sells mainstream large eggs in trays of 15 or 30, not 12, so scaled to 12: AED 23.50 × 12/30 = AED 9.40.",
+    "evidence": "al ain poultry eggs tray large 30's · In stock · AED 23.50 · With 30 eggs per pack",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices and promotions change week to week.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "chicken_breast_1kg",
+    "value": 25.25,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Union Coop – online store product page: Americana Tender Chicken Breast 1 Kg",
+    "sourceUrl": "https://www.unioncoop.ae/chicken-tender-breast-1000gm-2397309.html",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "1 kg pack of boneless chicken breast (Americana, a mainstream regional brand) at Union Coop's online store, VAT included, in stock on 22 Dec 2026. The page does not say whether it is fresh or frozen. Fresh local breast fillet costs more (e.g. Saha 450 g AED 23.95, listed but out of stock).",
+    "evidence": "Americana Tender Chicken Breast 1 Kg · In stock · All prices are including VAT · AED 25.25 · premium-quality, boneless chicken breast",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices and promotions change week to week.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 189.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Virgin Mobile UAE – Moving to the UAE (plans)",
+    "sourceUrl": "https://www.virginmobile.ae/moving-to-uae/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "SIM-only plan from Virgin Mobile UAE (du's digital brand): 14 GB data, 50 local min/SMS, 500 international min, paid as 12 months upfront (Virgin's standard 12-month price, shown as 'Save 50%' against the monthly rate). AED 2,160 / 12 = AED 180/month excl. VAT; plus 5% VAT = AED 189.00. 14 GB is the smallest plan of at least 10 GB on the page; Virgin's no-commitment monthly plans shown go up to 6 GB (AED 119). The page shows prices excluding VAT by default (toggle 'View prices with 5% VAT'). The 12-month upfront price is Virgin's yearly plan offered to any new customer signing up online (passport is enough; no Emirates ID needed); it is not a time-limited promo.",
+    "evidence": "Data 14GB · Local 50 min/SMS · Intl. 500 min/SMS · AED 4,320.00 Save 50% AED 2,160.00 12 months upfront · View prices with 5% VAT",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Carriers change plan prices and promotions several times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed AED 2,160 for 12 months upfront (excl. VAT, default display) and 2160/12 x 1.05 = 189.00. Added to method that prices are shown excl. VAT by default and that the yearly upfront price is open to any new customer."
+  },
+  {
+    "key": "cappuccino",
+    "value": 21,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Jones the Grocer UAE – Drinks menu (PDF)",
+    "sourceUrl": "https://www.jonesthegrocer.com/downloads/67e5169e07ebe391Drinks_Menu_Alcohol_COCO_2025.pdf",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Small (regular) cappuccino at Jones the Grocer, a UAE café chain with several Dubai branches; large is AED 27. Prices in AED including 5% VAT, as printed on the café menu linked from the chain's Cafe menu page (file last modified Oct 2026). One café = one data point.",
+    "evidence": "cappuccino sml | lge 21|27 · All prices are in AED and inclusive of 5% VAT.",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Café menu prices change irregularly, typically once or twice a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "health_insurance_individual_monthly",
+    "value": 60.42,
+    "valueLow": 53.58,
+    "valueHigh": 68.83,
+    "currency": "AED",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Dubai Health Authority (ISAHD) – DHA Participating Insurers Results (Essential Benefits Plan index rates)",
+    "sourceUrl": "https://www.isahd.ae/Home/DHAPIResults",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-22",
+    "method": "Median annual index rate across the 20 insurers DHA approves to sell the Essential Benefits Plan (the legal minimum health cover in Dubai, for residents earning AED 4,000/month or less), including Basmah fee and VAT: median AED 725/year ÷ 12 = AED 60.42/month. Range AED 643–826/year = AED 53.58–68.83/month. This is the mandatory minimum plan; typical employer plans for professionals are richer and cost much more. The table does not state 'per year' explicitly; it is the annual per-person premium (Sukoon's own EBP page quotes AED 635/person/year excl. VAT, consistent with its AED 679 index rate). Page last modified 25-03-2026.",
+    "evidence": "Index Rate (Including Basmah & VAT): Cigna 826 · Medgulf 819 · Liva 714 · Union 643 · National General 643 · Salama 721 · Takaful 748 · Alliance 748 · Al-Buhaira 716 · QIC 730 · Watania 748 · ADNIC 725 · RAK 774 · MetLife 786 · Sukoon 679 · Al Sagr 721 · GIG 708 · Orient 725 · DNI 732 · Dubai Insurance 696",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "DHA re-approves participating insurers and their index rates each year (expressions of interest in November).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 50099,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "GEMS Wellington Academy – Silicon Oasis – Tuition Fees (KHDA Approved Tuition Fees 2026-27)",
+    "sourceUrl": "https://www.gemswellingtonacademy-dso.com/en/tuition-fees",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-22",
+    "method": "Annual tuition 2026-27, Year 1 to Year 6, at GEMS Wellington Academy – Silicon Oasis, a British-curriculum school run by GEMS Education (Dubai's largest school operator), as approved by KHDA. Tuition only, paid in three terms (20,039 / 15,030 / 15,030); excludes AED 525 application fee, 10% registration deposit (adjustable against fees), transport, uniforms and exam fees. One school = one data point; Dubai British-curriculum primary fees range widely (roughly AED 20k–100k+).",
+    "evidence": "Year 1 · KHDA Approved Tuition Fees 2026-27 · Annual Fee AED 50,099 · Term 1 20,039 · Term 2 15,030 · Term 3 15,030 (same for Year 2 to Year 6)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-05-01",
+    "why": "KHDA approves fee changes once a year for the next academic year (fees frozen for 2026-27); 2027-28 decisions are usually announced in spring.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "childcare_fulltime_monthly",
+    "value": 3785.67,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "GEMS Wellington Academy – Silicon Oasis – Tuition Fees (Nursery 2 to 3 Years, 2026-27)",
+    "sourceUrl": "https://www.gemswellingtonacademy-dso.com/en/tuition-fees",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-22",
+    "method": "Full-time nursery (5 days a week, 7:30am–3:30pm) for a child aged 2 to 3 at GEMS Wellington Academy – Silicon Oasis's in-school nursery, 2026-27 annual fee AED 45,428 ÷ 12 = AED 3,785.67 per month (averaged over 12 months; paid in three terms of 18,168 / 13,630 / 13,630). Same fee for 1–2 years; 6–12 months up to AED 47,699. The page shows it both as 'up to' and 'from' AED 45,428. No public subsidy applies. One provider = one data point.",
+    "evidence": "Nursery 2 to 3 Years · KHDA Approved Tuition Fees 2026-27 · AED up to 45,428* · Term 1 18,168 · Term 2 13,630 · Term 3 13,630 · AED from 45,428 /year · *Published nursery fees are based on five days per week from 7:30am to 3:30pm.",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-05-01",
+    "why": "Nursery fees are set once a year for the academic year starting in August/September.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
   }
 ]
