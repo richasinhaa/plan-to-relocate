@@ -214,7 +214,7 @@ async function main() {
     ids[c.isoCode] = row.id;
   }
   for (const [slug, name, iso, timeZone] of CITIES) {
-    await prisma.city.upsert({ where: { slug }, update: {}, create: { slug, name, timeZone, countryId: ids[iso], status: "DRAFT", snapshot: { "Time zone": timeZone } } });
+    await prisma.city.upsert({ where: { slug }, update: {}, create: { slug, name, timeZone, countryId: ids[iso], status: "DRAFT", dataPagePublished: true, snapshot: { "Time zone": timeZone } } });
   }
   for (const [key, label, category, unit, description] of DEFINITIONS) {
     await prisma.costItemDefinition.upsert({ where: { key }, update: {}, create: { key, label, category, unit, description } });

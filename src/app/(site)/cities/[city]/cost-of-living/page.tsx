@@ -62,13 +62,14 @@ export default async function CityCostPage({ params }: Props) {
         <CostTable figures={figures} />
         <div className="mt-8">
           <Notice title="How to read these figures">
-            <strong>Official</strong> figures come from government or intergovernmental statistics. <strong>Estimate</strong> figures come from
-            reputable third-party data. <strong>Own research</strong> figures are our documented price checks. See our{" "}
+            <strong>Official</strong> figures come from governments, statistics offices, regulators and transit authorities. <strong>Published data</strong>{" "}
+            figures come from a reputable published dataset or market report. <strong>Own research</strong> figures are a named business&apos;s own published
+            price, which we recorded and re-checked. See our{" "}
             <Link href="/methodology/" className="underline">methodology</Link>.
           </Notice>
         </div>
         <AdSlot position="data-end" path={path} />
-        <Disclaimer>Prices vary by neighbourhood, lifestyle and time. General information only, not financial advice.</Disclaimer>
+        <Disclaimer>Prices vary by neighborhood, lifestyle and time. General information only, not financial advice.</Disclaimer>
       </div>
       <JsonLd
         data={{

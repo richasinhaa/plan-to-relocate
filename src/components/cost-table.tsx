@@ -5,7 +5,7 @@ import { formatDate, formatMoney } from "@/lib/format";
 
 type Fig = CostItem & { definition: CostItemDefinition };
 const TONE = { OFFICIAL: "official", THIRD_PARTY: "estimate", OWN_RESEARCH: "own" } as const;
-const LABEL = { OFFICIAL: "Official", THIRD_PARTY: "Estimate", OWN_RESEARCH: "Own research" } as const;
+const LABEL = { OFFICIAL: "Official", THIRD_PARTY: "Published data", OWN_RESEARCH: "Own research" } as const;
 
 export function CostTable({ figures }: { figures: Fig[] }) {
   const groups = new Map<string, Fig[]>();
