@@ -78,5 +78,283 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "rent_1bed_centre_monthly",
+    "value": 3510.0,
+    "valueLow": 3033.33,
+    "valueHigh": 3965.0,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "NSW Department of Communities and Justice – Rent and Sales Report, Rent tables September 2026 quarter, Table 1 Weekly rents statistics by NSW LGA",
+    "sourceUrl": "https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/families-and-communities-statistics/housing-and-rent-sales/rent-tables-september-2026-quarter.xlsx",
+    "referencePeriod": "2026-Q3",
+    "retrievedOn": "2026-12-22",
+    "method": "Median weekly rent for new bonds lodged, Flat/Unit dwellings, 1 bedroom, City of Sydney LGA (the CBD and inner suburbs such as Surry Hills, Pyrmont, Redfern), July–September 2026 quarter, private market (3,674 new bonds). Converted: weekly median $810 × 52 ÷ 12 = $3,510.00. Low/high are the first and third quartiles ($700 and $915 a week) converted the same way.",
+    "evidence": "Greater Sydney | Inner Ring | Sydney | Dwelling Types: Flat/Unit | 1 Bedroom | First Quartile Weekly Rent for New Bonds $: 700 | Median Weekly Rent for New Bonds $: 810 | Third Quartile Weekly Rent for New Bonds $: 915 | New Bonds Lodged No.: 3,674",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-15",
+    "why": "New-bond median rents are published quarterly by NSW DCJ; the December 2026 quarter tables are due in early 2027.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Changed from the all-dwelling-types (Total) row to the Flat/Unit row for the same area and bedroom count, because the key is defined as apartments; value and quartiles updated (was $3,380.00/month)."
+  },
+  {
+    "key": "rent_1bed_outside_monthly",
+    "value": 2946.67,
+    "valueLow": 2595.67,
+    "valueHigh": 3250.0,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "NSW Department of Communities and Justice – Rent and Sales Report, Rent tables September 2026 quarter, Table 1 Weekly rents statistics by NSW LGA",
+    "sourceUrl": "https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/families-and-communities-statistics/housing-and-rent-sales/rent-tables-september-2026-quarter.xlsx",
+    "referencePeriod": "2026-Q3",
+    "retrievedOn": "2026-12-22",
+    "method": "Median weekly rent for new bonds lodged, Flat/Unit dwellings, 1 bedroom, Greater Sydney 'Middle Ring' (the DCJ grouping of middle-distance LGAs between the Inner Ring, which includes the City of Sydney, and the Outer Ring), July–September 2026 quarter, private market (3,632 new bonds). Converted: weekly median $680 × 52 ÷ 12 = $2,946.67. Low/high are the first and third quartiles ($599 and $750 a week) converted the same way. The Middle Ring was chosen as our 'outside the centre' grouping; for comparison, the Outer Ring Flat/Unit 1-bedroom median is $580 a week ($2,513.33 a month).",
+    "evidence": "Greater Sydney | Middle Ring | Total | Dwelling Types: Flat/Unit | 1 Bedroom | First Quartile 599 | Median 680 | Third Quartile 750 | New Bonds 3,632. Outer Ring | Flat/Unit | 1 Bedroom | Median 580",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-15",
+    "why": "New-bond median rents are published quarterly by NSW DCJ; the December 2026 quarter tables are due in early 2027.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Changed from the all-dwelling-types (Total) row to the Flat/Unit row for the same area and bedroom count, because the key is defined as apartments; value and quartiles updated (was $2,903.33/month)."
+  },
+  {
+    "key": "rent_3bed_centre_monthly",
+    "value": 6500.0,
+    "valueLow": 5850.0,
+    "valueHigh": 7366.67,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "NSW Department of Communities and Justice – Rent and Sales Report, Rent tables September 2026 quarter, Table 1 Weekly rents statistics by NSW LGA",
+    "sourceUrl": "https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/families-and-communities-statistics/housing-and-rent-sales/rent-tables-september-2026-quarter.xlsx",
+    "referencePeriod": "2026-Q3",
+    "retrievedOn": "2026-12-22",
+    "method": "Median weekly rent for new bonds lodged, Flat/Unit dwellings, 3 bedrooms, City of Sydney LGA, July–September 2026 quarter, private market (451 new bonds). Converted: weekly median $1,500 × 52 ÷ 12 = $6,500.00. Low/high are the first and third quartiles ($1,350 and $1,700 a week) converted the same way.",
+    "evidence": "Greater Sydney | Inner Ring | Sydney | Dwelling Types: Flat/Unit | 3 Bedrooms | First Quartile Weekly Rent for New Bonds $: 1350 | Median Weekly Rent for New Bonds $: 1500 | Third Quartile Weekly Rent for New Bonds $: 1700 | New Bonds Lodged No.: 451",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-15",
+    "why": "New-bond median rents are published quarterly by NSW DCJ; the December 2026 quarter tables are due in early 2027.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Changed from the all-dwelling-types (Total) row to the Flat/Unit row for the same area and bedroom count, because the key is defined as apartments; value and quartiles updated (was $6,283.33/month)."
+  },
+  {
+    "key": "rent_3bed_outside_monthly",
+    "value": 4333.33,
+    "valueLow": 3553.33,
+    "valueHigh": 5416.67,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "NSW Department of Communities and Justice – Rent and Sales Report, Rent tables September 2026 quarter, Table 1 Weekly rents statistics by NSW LGA",
+    "sourceUrl": "https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/families-and-communities-statistics/housing-and-rent-sales/rent-tables-september-2026-quarter.xlsx",
+    "referencePeriod": "2026-Q3",
+    "retrievedOn": "2026-12-22",
+    "method": "Median weekly rent for new bonds lodged, Flat/Unit dwellings, 3 bedrooms, Greater Sydney 'Middle Ring' (the DCJ grouping of middle-distance LGAs between the Inner Ring and the Outer Ring), July–September 2026 quarter, private market (1,407 new bonds). Converted: weekly median $1,000 × 52 ÷ 12 = $4,333.33. Low/high are the first and third quartiles ($820 and $1,250 a week) converted the same way. The Middle Ring was chosen as our 'outside the centre' grouping; for comparison, the Outer Ring Flat/Unit 3-bedroom median is $850 a week ($3,683.33 a month).",
+    "evidence": "Greater Sydney | Middle Ring | Total | Dwelling Types: Flat/Unit | 3 Bedrooms | First Quartile 820 | Median 1000 | Third Quartile 1250 | New Bonds 1,407. Outer Ring | Flat/Unit | 3 Bedrooms | Median 850",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-15",
+    "why": "New-bond median rents are published quarterly by NSW DCJ; the December 2026 quarter tables are due in early 2027.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Changed from the all-dwelling-types (Total) row to the Flat/Unit row for the same area and bedroom count, because the key is defined as apartments; value and quartiles updated (was $3,900.00/month)."
+  },
+  {
+    "key": "transit_monthly_pass",
+    "value": 216.67,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Transport for NSW – Adult Opal fares (Daily and Weekly Caps)",
+    "sourceUrl": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Sydney has no monthly pass: Opal is pay-as-you-go with a weekly cap. This is the most a standard adult can pay for unlimited metro, train, bus, ferry and light rail travel on the Opal network in a month: weekly cap $50 × 52 ÷ 12 = $216.67 (Opal week runs Monday–Sunday; Sydney Airport station access fee excluded). Paid with an Adult Opal card or contactless card/device.",
+    "evidence": "Travel as much as you want on metro, train, bus, ferry and light rail services within the Opal network and you never pay more than: $19.30 a day (Mondays to Thursdays), $9.65 on Fridays, Saturdays, Sundays and public holidays, $50 a week",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-07-02",
+    "why": "Opal fares and caps are set by the NSW Government and usually change once a year (recently in July).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "internet_home_monthly",
+    "value": 94.99,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "TPG – nbn® Plans",
+    "sourceUrl": "https://www.tpg.com.au/nbn",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "TPG (one of Australia's largest ISPs) NBN100 plan: unlimited data, 98 Mbps typical evening download speed, standard monthly price $94.99. TPG's cheaper NBN25/NBN50 tiers are below 60 Mbps, so NBN100 is its entry plan meeting the >= 60 Mbps definition. A 6-month $30/mth new-customer discount ($64.99) is time-limited and not used. Price is national (same in Sydney).",
+    "evidence": "NBN100 Unlimited Data 98Mbps Download ... Save $30/mth for 6 months ... then $94.99/mth",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Retail broadband prices change at the provider's discretion, often when NBN wholesale prices change (usually July).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 58,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Vodafone Australia – SIM Only plans",
+    "sourceUrl": "https://www.vodafone.com.au/plans/sim-only",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Vodafone (one of Australia's three mobile network operators) Small SIM Only Plan, postpaid month to month: 65 GB data, unlimited standard national calls and texts, standard price $58/mth. The $39/mth for the first 12 months offer is a time-limited new-connection promotion (ends 18/01/27) and is not used. National price.",
+    "evidence": "65 GB $ 39 per month $ 58 Small Plan ... Get our Small SIM Only Plan for $39/mth for the first 12 months, then $58/mth. New connections only. Ends 18/01/27 (unless extended).",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Mobile plan prices change at the carrier's discretion, typically a few times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "milk_1l",
+    "value": 1.7,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "ALDI Australia – Milk (online product range)",
+    "sourceUrl": "https://www.aldi.com.au/products/dairy-eggs-fridge/milk/k/950000000",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "ALDI own-brand Farmdale Full Cream Milk 2L, $3.39; value is ALDI's published unit price per litre ($1.70/L). ALDI is a major national supermarket chain with many Sydney stores; regular shelf price, not a special.",
+    "evidence": "FARMDALE Full Cream Milk 2L 2 l ($1.70 per 1 L) $3.39",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices change at the retailer's discretion.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "bread_500g",
+    "value": 1.84,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "ALDI Australia – Sliced Breads (online product range)",
+    "sourceUrl": "https://www.aldi.com.au/products/bakery/sliced-breads/k/1111111132",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "ALDI own-brand Bakers Life White Sandwich Sliced Bread 650g, $2.39 (standard supermarket white sandwich loaf; no 500 g loaf listed). Converted to 500 g: $2.39 ÷ 650 × 500 = $1.84 (ALDI's unit price is $0.37 per 100 g). Regular shelf price.",
+    "evidence": "BAKERS LIFE White Sandwich Sliced Bread 650g 650 g ($0.37 per 100 g) $2.39",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices change at the retailer's discretion.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "chicken_breast_1kg",
+    "value": 11.99,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "ALDI Australia – Poultry (online product range)",
+    "sourceUrl": "https://www.aldi.com.au/products/meat-seafood/poultry/k/1111111146",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "ALDI Broad Oak Farms RSPCA Approved Chicken Breast Fillets, standard pack (approx. 0.6 kg, $7.19), priced per kg at $11.99/kg (bulk and value packs are cheaper per kg and not used). Regular shelf price.",
+    "evidence": "BROAD OAK FARMS RSPCA Approved Chicken Breast Fillets per kg approx. 0.6 kg per package ($11.99 per 1 kg) $7.19",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices change at the retailer's discretion.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gp_visit_private",
+    "value": 121,
+    "valueLow": 110,
+    "valueHigh": 132,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "East Sydney Doctors – Fees",
+    "sourceUrl": "https://www.eastsydneydoctors.com.au/fees",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Private-billing general practice in Darlinghurst (inner Sydney): full fee for a standard GP consultation (6–19 minutes, 1–2 simple issues), published as a range $110–$132 including a $9.90 levy; value is the midpoint of the published range ((110 + 132) ÷ 2 = 121). Patients with Medicare get a $43.90 rebate back (out of pocket about $66–$88). Many Sydney GPs bulk-bill or mixed-bill, so this is the private (non-bulk-billed) price.",
+    "evidence": "6-19 minutes service $110-$132 Inclusive of $9.90 levy $43.90 Medicare Rebate 1-2 simple issues.",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Private GP fees are set by each practice and usually reviewed once a year, often around the 1 July Medicare indexation.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "childcare_fulltime_monthly",
+    "value": 4176.25,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Waverley Council – Our early education centres (Fees and charges)",
+    "sourceUrl": "https://www.waverley.nsw.gov.au/community/children_youth_and_family_support/early_education_centres",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Council-run long day care (Waverley Council's four early education centres, Bondi Junction/Bronte, eastern Sydney): maximum daily fee for children aged 0–3, before Child Care Subsidy, includes meals. Full-time monthly: $192.75 × 5 days × 52 weeks ÷ 12 = $4,176.25 (assumes fees are charged for every weekday of the year; the centres open 50 weeks a year and the page does not say whether closure weeks are charged). The page lists a single daily fee for 0–3 year olds (a separate one for 3+), and shows 'Page last updated: 05 Dec 2026'.",
+    "evidence": "Maximum daily fee – children aged 0-3 | $192.75 ... *Child Care Subsidy applies for eligible families.",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-07-02",
+    "why": "Council childcare fees are usually reviewed with the council's fees and charges each 1 July.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Method corrected: the page is dated (last updated 05 Dec 2026), not undated. It lists only one 0–3 daily fee ($192.75), so this is the full daily fee, not a top band among several. × 52 assumption is stated."
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 27578,
+    "valueLow": 27041,
+    "valueHigh": 28409,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "International Grammar School (IGS), Ultimo – Kindergarten to Year 12 2027 Fee Schedule (PDF)",
+    "sourceUrl": "https://igssyd-wp-01.s3.ap-southeast-2.amazonaws.com/production/2026/12/07124525/2027-K-To-Year-12-Fee-Schedule.pdf",
+    "referencePeriod": "2027",
+    "retrievedOn": "2026-12-22",
+    "method": "Annual tuition fee, local students, Year 3, 2027, at International Grammar School, a non-denominational independent K–12 school in central Sydney (Ultimo) with a bilingual/international programme. Primary range Kindergarten $27,041 to Years 4–6 $28,409 (low/high). Excludes one-off enrolment fee $3,500, acceptance fee $1,200, ICT levy $500 and camps; overseas-student fees are on request only.",
+    "evidence": "Annual Tuition Fees - Local Students ... Primary Kindergarten $27,041 Year 1-2 $27,491 Year 3 $27,578 Year 4-6 $28,409",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-12-01",
+    "why": "Independent school fees are set once a year; IGS published its 2027 schedule in December 2026.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
   }
 ]
