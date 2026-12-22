@@ -109,3 +109,13 @@ Only articles with `result: PASS` are committed.
 - **US readers, both directions, equally:** people moving *to* the USA (from India, the UK, Europe and elsewhere) and Americans moving *abroad* (to Canada, Europe, the Middle East). Alternate batches or mix within a batch so both get covered.
 - **American English for all new pages** (color, apartment, center, organize; dates like December 21, 2026; $ amounts first where a US comparison is given). Existing British-English pages will be converted in a dedicated pass. Conversion changes spelling and wording only, never figures, sources or meaning. Local terms that are official names stay as they are (e.g. "Tenancy Deposit Scheme", "council tax", "flat" when quoting a UK body).
 - US immigration topics (H-1B, L-1, green cards, ESTA, SSN) are general information from official sources (USCIS, State Department, SSA, IRS) with the immigration disclaimer, never advice on an individual case.
+
+## E-E-A-T: experience, expertise, authority, trust (owner rule, December 22, 2026)
+
+Google judges relocation, money and immigration pages by E-E-A-T. Every article must earn it honestly:
+
+- **Experience, without inventing it.** Never write invented first-hand experience: no "when I moved", "we relocated", "a reader told us", "in my experience", case studies or quotes from people who don't exist. Show practical, on-the-ground knowledge instead, taken from official process pages: the form numbers, which office or website, what to bring, the order of steps, official wait times, the mistakes official bodies warn about (CFPB, FTC, tenancy boards). Worked examples are fine when labeled as illustrations with stated assumptions.
+- **Expertise.** Explain why a rule works the way it does, name the exact law, regulation or section (e.g. "8 U.S.C. 1305(a)", "RCW 59.18.610"), show every calculation, and say what changes the answer for different readers.
+- **Authority.** Cite primary sources in the text itself, not only in the source list: name the agency, the document and its date next to the figure. Prefer the law or the agency over summaries of it.
+- **Trust.** Say who the article is for and what it does not cover, state limitations and assumptions plainly, give the date each figure applies to and when it is due to change, and keep the required disclaimers. Commercial links never change what the article recommends; the article recommends no specific provider.
+- **People.** Bylines and reviewer names are set by the owner in admin. Writers never add a person's name, title or credentials to an article.

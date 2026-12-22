@@ -1,9 +1,10 @@
 import Link from "next/link";
+import { BadgeCheck } from "lucide-react";
 import type { Author, Source } from "@prisma/client";
 import { Badge } from "@/components/ui";
 import { formatDate } from "@/lib/format";
 
-const SOURCE_LABEL = { OFFICIAL: "Official", THIRD_PARTY: "Estimate", OWN_RESEARCH: "Own research" } as const;
+const SOURCE_LABEL = { OFFICIAL: "Official", THIRD_PARTY: "Third-party", OWN_RESEARCH: "Own research" } as const;
 const SOURCE_TONE = { OFFICIAL: "official", THIRD_PARTY: "estimate", OWN_RESEARCH: "own" } as const;
 
 export function SourcesList({ sources }: { sources: Source[] }) {
@@ -28,7 +29,7 @@ export function SourcesList({ sources }: { sources: Source[] }) {
   );
 }
 
-export function Byline({ author, reviewer, updated, minutes }: { author: Author | null; reviewer: Author | null; updated: Date | null; minutes?: number }) {
+export function Byline({ author, reviewer, updated, minutes, checkedAt }: { author: Author | null; reviewer: Author | null; updated: Date | null; minutes?: number; checkedAt?: Date | null }) {
   return (
     <>
       {author && (
@@ -48,6 +49,11 @@ export function Byline({ author, reviewer, updated, minutes }: { author: Author 
         </span>
       )}
       {updated && <Badge>Last updated {formatDate(updated)}</Badge>}
+      {checkedAt && (
+        <a href="#how-checked" className="inline-flex items-center gap-1 font-medium text-emerald-700 hover:underline">
+          <BadgeCheck className="h-4 w-4" aria-hidden /> Fact-checked {formatDate(checkedAt)}
+        </a>
+      )}
       {minutes ? <span>{minutes} min read</span> : null}
     </>
   );
@@ -79,6 +85,32 @@ export function Faqs({ faqs }: { faqs: { q: string; a: string }[] }) {
           </details>
         ))}
       </div>
+    </section>
+  );
+}
+
+/** What a reader needs to judge the guide: when it was checked, against what, and when it is next reviewed. */
+export function CheckedPanel({ sources, checkedAt, reviewBy, updated }: { sources: Source[]; checkedAt: Date | null; reviewBy: Date | null; updated: Date | null }) {
+  if (!sources.length) return null;
+  const official = sources.filter((s) => s.sourceType === "OFFICIAL").length;
+  return (
+    <section id="how-checked" aria-labelledby="how-checked-h" className="mt-12 scroll-mt-24 rounded-3xl border border-emerald-200/80 bg-emerald-50/50 p-5 sm:p-6">
+      <h2 id="how-checked-h" className="flex items-center gap-2 text-lg font-bold">
+        <BadgeCheck className="h-5 w-5 text-emerald-700" aria-hidden /> How we checked this guide
+      </h2>
+      <ul className="mt-3 space-y-1.5 text-sm text-slate-700">
+        <li>
+          Built from {sources.length} source{sources.length === 1 ? "" : "s"}, {official} of them official (government, regulator, statistics or legal texts). Each is listed below with the date we opened it.
+        </li>
+        {checkedAt && <li>Every figure, date and rule was re-checked against its source on {formatDate(checkedAt)}, separately from the writing.</li>}
+        {updated && <li>Last substantive update: {formatDate(updated)}.</li>}
+        {reviewBy && <li>Due for review by {formatDate(reviewBy)}, or sooner if a source changes.</li>}
+      </ul>
+      <p className="mt-3 text-sm text-slate-600">
+        <Link href="/fact-checking-policy/" className="font-medium text-navy-800 underline">Our fact-checking policy</Link> ·{" "}
+        <Link href="/corrections/" className="font-medium text-navy-800 underline">Corrections</Link> ·{" "}
+        <Link href="/contact/" className="font-medium text-navy-800 underline">Report an error</Link>
+      </p>
     </section>
   );
 }

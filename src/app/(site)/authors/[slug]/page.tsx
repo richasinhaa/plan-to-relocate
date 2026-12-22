@@ -56,7 +56,7 @@ export default async function AuthorPage({ params }: Props) {
         data={{
           "@context": "https://schema.org",
           "@type": "ProfilePage",
-          mainEntity: { "@type": "Person", name: a.name, jobTitle: a.role, description: a.bio, url: absoluteUrl(`/authors/${a.slug}/`), sameAs: Object.values(links) },
+          mainEntity: { "@type": a.isTeam ? "Organization" : "Person", name: a.name, ...(a.isTeam ? {} : { jobTitle: a.role }), description: a.bio, url: absoluteUrl(`/authors/${a.slug}/`), sameAs: Object.values(links) },
         }}
       />
     </Container>

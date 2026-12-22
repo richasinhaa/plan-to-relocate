@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { AdminPage, Button, Field, Flash, Panel, Select, TextArea } from "@/components/admin/ui";
+import { AdminPage, Button, Checkbox, Field, Flash, Panel, Select, TextArea } from "@/components/admin/ui";
 import { RowsEditor } from "@/components/admin/rows-editor";
 import { prisma } from "@/lib/db";
 import { saveAuthor } from "../../misc-actions";
@@ -27,6 +27,7 @@ export default async function EditAuthor({ params, searchParams }: { params: Pro
             <TextArea label="Bio" name="bio" defaultValue={a?.bio} rows={5} />
             <TextArea label="Background and credentials" name="credentials" defaultValue={a?.credentials} rows={3} />
             <Field label="Focus areas" name="expertise" defaultValue={a?.expertise.join(", ")} hint="Comma-separated" />
+            <Checkbox label="This is a team, not a person" name="isTeam" defaultChecked={a?.isTeam} hint="Team bylines are described to Google as an organization. Use a person's name only for a real person." />
           </div>
         </Panel>
         <Panel title="Profile links">

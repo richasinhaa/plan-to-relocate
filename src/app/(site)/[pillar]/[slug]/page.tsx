@@ -8,7 +8,7 @@ import { ArticleCard, Container, Disclaimer, LinkCard } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { JsonLd } from "@/components/json-ld";
 import { AdSlot } from "@/components/ads";
-import { AuthorBox, Byline, Faqs, SourcesList } from "@/components/article/parts";
+import { AuthorBox, Byline, CheckedPanel, Faqs, SourcesList } from "@/components/article/parts";
 import { CommentForm, LikeButton, ShareButtons } from "@/components/article/engage";
 import { CommercialDisclosure } from "@/components/services";
 import { partnerSlugs } from "@/components/prose";
@@ -103,7 +103,7 @@ export default async function ArticlePage({ params }: Props) {
         <div className="min-w-0">
           <h1 className="text-[2.4rem] font-bold leading-[1.05] tracking-tight sm:text-[3.4rem]">{a.title}</h1>
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500">
-            <Byline author={a.author} reviewer={a.reviewer} updated={updated} minutes={readingMinutes(a.body)} />
+            <Byline author={a.author} reviewer={a.reviewer} updated={updated} minutes={readingMinutes(a.body)} checkedAt={a.factCheckedAt} />
             <a href="#comments" className="inline-flex items-center gap-1.5 hover:text-navy-900">
               <MessageCircle className="h-4 w-4" /> {comments.length ? `${comments.length} comment${comments.length === 1 ? "" : "s"}` : "Comments"}
             </a>
@@ -147,6 +147,7 @@ export default async function ArticlePage({ params }: Props) {
           <SeriesNav pillar={pillar} slug={slug} className="mt-10" />
           <CalculatorCta pillar={a.pillar} className="mt-10" />
           <Faqs faqs={faqs} />
+          <CheckedPanel sources={a.sources} checkedAt={a.factCheckedAt} reviewBy={a.reviewBy} updated={updated} />
           <SourcesList sources={a.sources} />
           {a.author && <AuthorBox author={a.author} />}
           <Disclaimer>
@@ -243,7 +244,8 @@ export default async function ArticlePage({ params }: Props) {
           dateModified: (updated ?? a.updatedAt).toISOString(),
           mainEntityOfPage: absoluteUrl(path),
           commentCount: comments.length,
-          author: a.author ? { "@type": "Person", name: a.author.name, url: absoluteUrl(`/authors/${a.author.slug}/`) } : undefined,
+          author: a.author ? { "@type": a.author.isTeam ? "Organization" : "Person", name: a.author.name, url: absoluteUrl(`/authors/${a.author.slug}/`) } : undefined,
+          citation: a.sources.length ? a.sources.map((s) => s.url) : undefined,
           publisher: { "@type": "Organization", name: "PlanToRelocate", logo: { "@type": "ImageObject", url: absoluteUrl("/android-chrome-512x512.png") } },
         }}
       />

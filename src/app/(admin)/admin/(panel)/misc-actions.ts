@@ -64,7 +64,7 @@ export async function saveAuthor(fd: FormData) {
   if (!SLUG_RE.test(slug) || !str(fd, "name") || !str(fd, "bio")) redirect(`/admin/authors/${id ?? "new"}/?error=Name, slug and bio are required`);
   const links = Object.fromEntries(json<{ key: string; value: string }[]>(fd, "links", []).filter((l) => l.key && l.value).map((l) => [l.key, l.value]));
   const data = {
-    slug, name: str(fd, "name"), role: str(fd, "role"), bio: str(fd, "bio"), credentials: optStr(fd, "credentials"),
+    slug, name: str(fd, "name"), role: str(fd, "role"), bio: str(fd, "bio"), credentials: optStr(fd, "credentials"), isTeam: bool(fd, "isTeam"),
     expertise: str(fd, "expertise").split(",").map((s) => s.trim()).filter(Boolean), links, userId: optStr(fd, "userId"),
   };
   try {

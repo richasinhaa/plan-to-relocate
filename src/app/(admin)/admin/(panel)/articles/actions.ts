@@ -37,9 +37,10 @@ async function publishProblems(articleId: string): Promise<string[]> {
 async function editorialTeamId() {
   const t = await prisma.author.upsert({
     where: { slug: "plantorelocate-editorial-team" },
-    update: {},
+    update: { isTeam: true },
     create: {
       slug: "plantorelocate-editorial-team",
+      isTeam: true,
       name: "PlanToRelocate Editorial Team",
       role: "Research and editorial team",
       bio: "Guides by the PlanToRelocate editorial team are researched from official sources such as government statistics agencies, tax authorities and regulators. Every figure is dated and sourced, and we correct errors openly. Read our editorial and fact-checking policies for how we work.",

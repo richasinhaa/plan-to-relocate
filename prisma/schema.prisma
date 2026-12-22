@@ -40,6 +40,8 @@ model Author {
   slug        String    @unique
   name        String
   role        String // e.g. "Senior Editor, Cost of Living"
+  /// A team byline (e.g. the editorial team), described to search engines as an Organization, never as a person.
+  isTeam      Boolean   @default(false)
   bio         String
   credentials String? // qualifications / relevant experience
   expertise   String[] // e.g. ["cost of living", "UAE"]

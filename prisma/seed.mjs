@@ -154,6 +154,27 @@ async function purgeEdgeCache() {
 const MIN_ARTICLES_FOR_HUB = 1;
 
 /** Open any section that has an intro and enough published articles, unless the owner has edited it in Admin → Sections. */
+/** Every published article carries a byline: the editorial team (an organization) where no named author is set. */
+async function ensureBylines() {
+  const missing = await prisma.article.count({ where: { status: "PUBLISHED", OR: [{ authorId: null }, { reviewerId: null }] } });
+  if (!missing) return;
+  const team = await prisma.author.upsert({
+    where: { slug: "plantorelocate-editorial-team" },
+    update: { isTeam: true },
+    create: {
+      slug: "plantorelocate-editorial-team",
+      isTeam: true,
+      name: "PlanToRelocate Editorial Team",
+      role: "Research and editorial team",
+      bio: "Guides by the PlanToRelocate editorial team are researched from official sources such as government statistics agencies, tax authorities and regulators. Every figure is dated and sourced, and we correct errors openly. Read our editorial and fact-checking policies for how we work.",
+      expertise: ["cost of living", "relocation", "housing"],
+    },
+  });
+  await prisma.article.updateMany({ where: { status: "PUBLISHED", authorId: null }, data: { authorId: team.id } });
+  await prisma.article.updateMany({ where: { status: "PUBLISHED", reviewerId: null }, data: { reviewerId: team.id } });
+  console.log(`Bylines added: ${missing}`);
+}
+
 async function openSections() {
   const hubs = await prisma.pillarHub.findMany({ where: { published: false } });
   for (const h of hubs) {
@@ -205,6 +226,7 @@ async function main() {
   console.log(`Service listings: ${JSON.stringify(await importProviders(prisma))}`);
   console.log(`Exchange rates: ${JSON.stringify(await importRates(prisma))}`);
   console.log(`Official cost figures: ${JSON.stringify(await importCosts(prisma))}`);
+  await ensureBylines();
   await openSections();
   const spam = await prisma.comment.deleteMany({ where: { status: "SPAM", createdAt: { lt: new Date(Date.now() - 30 * 86400_000) } } });
   if (spam.count) console.log(`Deleted ${spam.count} spam comment(s) older than 30 days.`);
