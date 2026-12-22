@@ -44,6 +44,17 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
     document.body.style.overflow = drawer ? "hidden" : "";
   }, [drawer]);
 
+  // Hover opens at once and closes after a short pause, so the pointer can cross the gap between a button and its panel.
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const hoverOpen = (label: string) => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    setOpen(label);
+  };
+  const hoverClose = () => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    closeTimer.current = setTimeout(() => setOpen(null), 220);
+  };
+
   // Keep the open dropdown inside the window: measure it and slide it left or right if it would be cut off.
   const panelRef = useRef<HTMLDivElement>(null);
   const [shift, setShift] = useState(0);
@@ -62,56 +73,66 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
 
   return (
     <header className="sticky top-0 isolate z-40 px-3 pt-3 sm:px-4">
-      <div className="mx-auto flex h-14 max-w-7xl items-center gap-2 rounded-full border border-slate-200/70 bg-white/[0.97] pl-3 pr-1.5 shadow-[0_8px_30px_-12px_rgb(2_30_57/0.25)] sm:h-16 sm:gap-4 sm:pl-5 sm:pr-2">
+      <div className="relative mx-auto flex h-14 max-w-7xl items-center gap-2 rounded-full border border-slate-200/70 bg-white/[0.97] pl-3 pr-1.5 shadow-[0_8px_30px_-12px_rgb(2_30_57/0.25)] sm:h-16 sm:gap-4 sm:pl-5 sm:pr-2">
         <Link href="/" className="shrink-0" aria-label="PlanToRelocate home">
           <Logo priority />
         </Link>
 
         <nav ref={navRef} aria-label="Main" className="ml-2 hidden min-w-0 flex-1 xl:block">
           <ul className="flex items-center">
-            {menus.map((m) => (
-              <li key={m.label} className="relative" onMouseEnter={() => setOpen(m.label)} onMouseLeave={() => setOpen(null)}>
+            {menus.map((m) => {
+              // Menus with three or more columns open as a full-width panel under the whole bar (a mega menu), so they
+              // can never run off the screen; small menus open under their own button.
+              const mega = m.wide || m.columns.length >= 3;
+              const isOpen = open === m.label;
+              return (
+              <li key={m.label} className={mega ? "static" : "relative"} onMouseEnter={() => hoverOpen(m.label)} onMouseLeave={hoverClose}>
                 <button
                   type="button"
-                  aria-expanded={open === m.label}
-                  onClick={() => setOpen(open === m.label ? null : m.label)}
+                  aria-expanded={isOpen}
+                  onClick={() => setOpen(isOpen ? null : m.label)}
                   className={clsx(
                     "flex items-center gap-0.5 whitespace-nowrap rounded-full px-2.5 py-2 text-[0.94rem] font-medium text-navy-900 transition hover:bg-slate-100 2xl:px-3.5",
-                    open === m.label && "bg-slate-100",
+                    isOpen && "bg-slate-100",
                   )}
                 >
                   {m.label}
-                  <ChevronDown aria-hidden className="h-4 w-4 text-slate-500" />
+                  <ChevronDown aria-hidden className={clsx("h-4 w-4 text-slate-500 transition", isOpen && "rotate-180")} />
                 </button>
                 {/* Always rendered (hidden when closed) so the links are in the page for search engines. */}
-                {(
-                  <div ref={open === m.label ? panelRef : undefined} style={open === m.label ? { transform: `translateX(${shift}px)` } : undefined} className={clsx("absolute left-0 top-full pt-3", open !== m.label && "hidden")}>
-                    <div
-                      className={clsx(
-                        "rounded-3xl border border-slate-200/80 bg-white p-6 shadow-[0_24px_60px_-20px_rgb(2_30_57/0.35)]",
-                        m.wide ? "grid w-[52rem] grid-cols-3 gap-x-8 gap-y-6" : "flex w-max max-w-[44rem] gap-8",
-                      )}
-                    >
-                      {m.columns.map((c) => (
-                        <div key={c.heading} className="min-w-44">
-                          <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">{c.heading}</div>
-                          <ul className="space-y-1.5">
-                            {c.links.map((l) => (
-                              <li key={l.href}>
-                                <Link href={l.href} className="block text-[0.95rem] text-navy-900 hover:text-orange-700">
-                                  {l.label}
-                                  {l.note && <span className="block text-xs text-slate-500">{l.note}</span>}
-                                </Link>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      ))}
-                    </div>
+                <div
+                  ref={isOpen && !mega ? panelRef : undefined}
+                  style={isOpen && !mega ? { transform: `translateX(${shift}px)` } : undefined}
+                  className={clsx("absolute top-full z-50 pt-3", mega ? "inset-x-0" : "left-0", !isOpen && "hidden")}
+                >
+                  <div
+                    className={clsx(
+                      "overflow-y-auto overscroll-contain rounded-3xl border border-slate-200/80 bg-white shadow-[0_24px_60px_-20px_rgb(2_30_57/0.35)]",
+                      "max-h-[calc(100dvh-6.5rem)]",
+                      mega ? "grid gap-x-10 gap-y-7 p-7" : "flex w-max max-w-[44rem] gap-8 p-6",
+                    )}
+                    style={mega ? { gridTemplateColumns: `repeat(${Math.min(m.columns.length, 4)}, minmax(0, 1fr))` } : undefined}
+                  >
+                    {m.columns.map((c) => (
+                      <div key={c.heading} className={mega ? "min-w-0" : "min-w-44"}>
+                        <div className="mb-2.5 text-xs font-semibold uppercase tracking-wide text-slate-500">{c.heading}</div>
+                        <ul className="space-y-1.5">
+                          {c.links.map((l) => (
+                            <li key={l.href}>
+                              <Link href={l.href} className="block rounded-md text-[0.95rem] leading-snug text-navy-900 hover:text-orange-700">
+                                {l.label}
+                                {l.note && <span className="block text-xs text-slate-500">{l.note}</span>}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
                   </div>
-                )}
+                </div>
               </li>
-            ))}
+              );
+            })}
           </ul>
         </nav>
 
