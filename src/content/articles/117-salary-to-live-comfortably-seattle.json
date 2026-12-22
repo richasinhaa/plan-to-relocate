@@ -1,0 +1,183 @@
+{
+  "n": 117,
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-seattle",
+  "title": "Why the salary needed to live comfortably in Seattle runs from $45,500 sharing to $120,000 for a family of four",
+  "primaryKeyword": "salary needed to live comfortably in seattle",
+  "secondaryKeywords": [
+    "salary to live comfortably in seattle wa",
+    "what is a good salary in seattle",
+    "hourly wage to live comfortably in seattle",
+    "Seattle take-home pay 2027",
+    "Seattle salary after tax no state income tax",
+    "WA Cares deduction 0.58%"
+  ],
+  "metaTitle": "Seattle comfortable salary 2027: $45,500 to $120,000",
+  "metaDescription": "The salary needed to live comfortably in Seattle: about $63,200 alone in a one-bedroom, $45,500 sharing, $120,000 for a family. 2027 tax shown.",
+  "summary": "- On our test (rent, groceries, transit and health premiums at no more than 60% of take-home pay), one adult in a median Seattle one-bedroom needs about $63,200 a year, or $30.38 an hour.\n- Sharing a two-bedroom brings the line down to about $45,500; a couple needs about $89,100 combined and a family of four about $120,000 before childcare.\n- At the 2024 recent-mover median rent of $2,126, the single figure rises to about $68,500.\n- State law bars a Washington income tax at these pay levels (a new 9.9% tax from 2028 starts only above a $1 million standard deduction), so federal tax, Social Security, Medicare, the paid leave premium and WA Cares (at its 0.58% legal ceiling) take roughly 13% to 18% of pay.\n- Seattle's minimum wage rises to $22.14 an hour on January 1, 2027, about $46,051 for a full-time year.",
+  "body": "One adult renting a typical one-bedroom in Seattle needs a gross salary of about **$63,200 a year** to live comfortably on our definition, which works out at roughly $30 an hour full time. Share a two-bedroom and the figure drops to about $45,500; a family of four in a three-bedroom needs about $120,000 on one paycheck or two. Washington does not tax wages at these pay levels, which keeps the salary needed to live comfortably in Seattle lower than it would be under a state income tax, even though rents here are high.\n\nEach answer comes from the same steps. We price a monthly budget from dated official figures, set the share of take-home pay it may use, then work back through 2027 federal tax and payroll deductions to a gross salary. Change any input and you can redo the sums in our [salary and living expense calculator](/tools/salary-living-expense-calculator/).\n\n## The 60/40 test we apply to a Seattle paycheck\n\nNo agency defines \"comfortable\", so we set our own line and state it: **rent, groceries, transit and health premiums should take no more than 60% of take-home pay.** The other 40% covers everything we can't price from official data (phone, internet, clothes, eating out, flights home) and leaves room to save. It is an assumption, explained on our [methodology page](/methodology/), and you can tighten or loosen it.\n\nThe four priced costs, all monthly:\n\n- **Rent.** Median gross rent for Seattle from the Census Bureau's American Community Survey (ACS) for 2024, which includes the utilities tenants pay: $1,917 for a one-bedroom, $2,435 for a two-bedroom and $2,951 for a three-bedroom ([ACS table B25031](https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25064,B25031&geo_ids=16000US5363000), read through the third-party Census Reporter tool because census.gov blocked us).\n- **Transit.** A monthly PugetPass with a $3.00 trip value, $108 per adult, which covers any King County Metro bus or Link ride ([King County Metro](https://kingcounty.gov/en/dept/metro/fares-and-payment/prices), prices effective September 1, 2025). Riders 18 and under travel free.\n- **Groceries.** The USDA [moderate-cost food plan](https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf) for November 2026, with USDA's suggested size adjustments. It is a national average for food cooked at home.\n- **Health insurance.** The average worker contribution to employer coverage in 2026: $1,672 a year for single cover and $7,471 for family cover, from the [KFF Employer Health Benefits Survey](https://www.kff.org/health-costs/2026-employer-health-benefits-survey/) (a third-party estimate).\n\n## What Washington payroll takes, and what it doesn't\n\nWashington law says neither the state nor any city may tax an individual's personal income ([RCW 1.90.100](https://app.leg.wa.gov/RCW/default.aspx?cite=1.90.100), from Initiative 2111 of 2024). The one exception is a 9.90% tax on Washington taxable income that starts on January 1, 2028 ([RCW 82A.04.030](https://app.leg.wa.gov/RCW/default.aspx?cite=82A.04.030)), and it applies only after a $1 million standard deduction, according to the Legislature's [final bill report on ESSB 6346](https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/Senate/6346-S.E%20SBR%20FBR%2026.pdf). None of the salaries here come close, so a Seattle paycheck loses four things. This is general information, not tax advice.\n\n- **Federal income tax, tax year 2027.** The [IRS](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts) set the standard deduction at $16,600 for single filers and $33,200 for married couples filing jointly (IR-2026-133, November 5, 2026). Single rates are 10% up to $12,800 of taxable income, 12% above that, 22% above $52,025 and 24% above $109,125; the joint thresholds are $25,600, $104,050 and $218,250. The child tax credit is up to $2,300 per child for 2027.\n- **Social Security and Medicare.** Employees pay 6.2% and 1.45%; the Social Security part stops at $192,300 of 2027 earnings ([IRS Topic 751](https://www.irs.gov/taxtopics/tc751)).\n- **WA Cares Fund.** Washington's long-term care premium started at 0.58% of wages, and from January 1, 2026 it may not be set any higher, under [RCW 50B.04.080](https://app.leg.wa.gov/RCW/default.aspx?cite=50B.04.080). We could not confirm the rate set for 2027, so we deduct that 0.58% statutory ceiling; a lower rate would leave slightly more take-home pay.\n\n- **Paid Family and Medical Leave.** The total premium is set each year and may not exceed 1.20% of wages ([RCW 50A.10.030](https://app.leg.wa.gov/RCW/default.aspx?cite=50A.10.030)). For 2027 it is that full 1.2% of gross wages, with employees paying 70.7% and employers 29.3%, according to the Employment Security Department's [November 2026 employer newsletter](https://content.govdelivery.com/accounts/WAESD/bulletins/433525e); collection stops at the $192,300 Social Security cap. We deduct the employee share, about 0.85% of pay. The law lets an employer pay all or part of that share, so check your first paystub.\n\nThe state's capital gains excise tax ([RCW 82.87.040](https://app.leg.wa.gov/RCW/default.aspx?cite=82.87.040)) applies to the sale of certain long-term assets, not to salaries.\n\n## Salary needed to live comfortably in Seattle, household by household\n\nEach household's priced costs are divided by 0.6 to get the take-home pay they need, then grossed up through the deductions above. We assume no 401(k) contributions and treat health premiums as paid from take-home pay, as a cautious simplification.\n\n| Household and home | Priced costs a month | Take-home needed a month | Gross salary needed | Hourly, 2,080 hours |\n|---|---|---|---|---|\n| One adult sharing a two-bedroom (half of $2,435) | $1,908 | $3,180 | about $45,500 | about $21.88 |\n| One adult, one-bedroom ($1,917) | $2,608 | $4,346 | about $63,200 | about $30.38 |\n| Couple, both working, two-bedroom ($2,435) | $3,743 | $6,238 | about $89,100 combined | about $21.42 each |\n| Two adults, children aged 6–8 and 9–11, three-bedroom ($2,951) | $5,190 | $8,650 | about $120,000 | about $57.69 (one earner) |\n\nHow the lines are built: the single budgets use the average of USDA's plans for a man and a woman aged 19 to 50 plus USDA's 20% one-person adjustment ($443.40); the couple's adds 10% to both adult plans ($812.90) and two single health contributions; the family's food is $1,400.50, with family health cover at $622.58 a month and two adult PugetPasses. The family figure assumes married filing jointly and two children who qualify for the $2,300 credit; without the credit, the gross needed rises to about $125,800. Childcare is not included, and for many families it would be the biggest bill of all.\n\nAt these salaries, federal tax, payroll taxes, the paid leave premium and WA Cares together take between about 13% and 18% of gross pay, on our arithmetic.\n\n## Why newcomers should add about $5,000\n\nThe medians above cover every renter, including people who have stayed in the same apartment for a decade. For Seattle households that moved in during 2023 or later, the ACS 2024 median gross rent was **$2,126**, against $2,007 for all tenants ([ACS table B25113](https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US5363000)). The survey does not split recent movers by bedroom count, so we can't give a newcomer rent for each home size.\n\nWhat we can do is run the single budget at $2,126 instead of $1,917. Priced costs rise to $2,817 a month, take-home needed to $4,695, and the gross salary to about **$68,500**, around $5,300 more. Treat that as the safer figure if you are signing a new lease rather than taking over an old one, and remember that the ACS describes 2024, not the market you will meet in 2027.\n\n## Is $63,200 a good salary in Seattle?\n\nIt is below what most Seattle households earn. The [City of Seattle](https://www.seattle.gov/opcd/population-and-demographics) puts median household income at $118,745 in 2024 (ACS), and the median for renter households was $87,642 ([ACS table B25119](https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US5363000), via Census Reporter). Notice how close the family figure in our table, $120,000, sits to the citywide household median.\n\nThe bottom of the scale is high too. Seattle's minimum wage, which applies to employers of every size, is $21.30 an hour in 2026 and **$22.14 from January 1, 2027**, according to the [Office of Labor Standards](https://www.seattle.gov/laborstandards/ordinances/minimum-wage). Washington's statewide rate for 2027 is $17.73 ([Department of Labor & Industries](https://lni.wa.gov/workers-rights/wages/minimum-wage/)), but Seattle's higher rate applies inside city limits. A full-time year at $22.14 is $46,051, just above our sharing figure, which makes a shared apartment a realistic test of comfort at that wage.\n\nHere is what each benchmark leaves a single filer each month in 2027, after federal tax, Social Security, Medicare, WA Cares and the employee share of the paid leave premium:\n\n| Gross salary | Federal income tax | Social Security + Medicare | WA Cares | Paid leave | Take-home a month |\n|---|---|---|---|---|---|\n| $46,051 (full-time at $22.14) | $3,278 | $3,523 | $267 | $391 | $3,216 |\n| $63,200 | $5,336 | $4,835 | $367 | $536 | $4,344 |\n| $68,500 | $5,972 | $5,240 | $397 | $581 | $4,692 |\n| $87,642 (renter median) | $10,171 | $6,705 | $508 | $744 | $5,793 |\n| $118,745 (household median) | $17,013 | $9,084 | $689 | $1,007 | $7,579 |\n\nThese are our estimates from the published rates, rounded to the dollar, before any 401(k) or pre-tax health deduction.\n\n## Hourly wage to live comfortably in Seattle\n\nDivided across 2,080 working hours, our lines become about $21.88 an hour for a sharer, $30.38 for someone renting a one-bedroom alone and $32.93 at the recent-mover rent. A couple both earning about $21.42 an hour clears the two-bedroom line, which is less than Seattle's 2027 minimum wage, so on our test two full-time earners can rent a two-bedroom comfortably even near the bottom of the pay scale. For a family on one income the hourly figure is about $57.69.\n\n## Where the Seattle numbers are weakest\n\nFour caveats. The rents are 2024 survey medians, and the data stop there. Groceries and health premiums are national averages; KFF found an average deductible of $1,955 for single cover in 2026 among workers whose plan has one, which our budget leaves out. WA Cares is taken at its legal ceiling, and an employer that pays some of your paid leave premium would leave you more. And the 60/40 split is ours: a reader who wants to save 20% of pay on top would need more.\n\nIf you are still deciding whether to take a Seattle offer, our guide to [moving to Seattle for a job](/relocation/moving-to-seattle-for-a-job/) prices the first month, from the City's deposit cap to ORCA fares. Our guide to the [salary to live comfortably in New York](/cost-of-living/salary-to-live-comfortably-new-york/) uses a different yardstick, rent at no more than 30% of gross pay, so compare the two with that in mind. Our [salary to live comfortably series](/guides/salary-to-live-comfortably/) compares other cities, the [Moving to the USA series](/guides/moving-to-the-usa/) covers the paperwork, the [Seattle cost of living page](/cities/seattle/cost-of-living/) tracks everyday prices, and our [Seattle city guide](/cities/seattle/) covers neighborhoods. Employer plans and the Marketplace are compared in our guide to [health insurance for new immigrants in the US](/lifestyle/us-health-insurance-newcomers/).",
+  "faqs": [
+    {
+      "q": "Is $100,000 a good salary in Seattle?",
+      "a": "For one person, comfortably so on our test: it is well above the roughly $63,200 we estimate for renting a median one-bedroom alone, and above the $87,642 median income of Seattle renter households in 2024. It sits below the citywide household median of $118,745, though, and a family of four with two children would need around $120,000 on our numbers before paying for childcare."
+    },
+    {
+      "q": "What hourly wage do you need to live comfortably in Seattle?",
+      "a": "About $30 an hour for one person renting a median one-bedroom alone, based on 2,080 working hours a year, or about $32.93 at the rent recent movers paid. Someone sharing a two-bedroom needs roughly $21.88, which is below Seattle's 2027 minimum wage of $22.14. These figures use 2027 federal tax rates and include the employee share of Washington's paid leave premium."
+    },
+    {
+      "q": "What comes out of a Seattle paycheck if Washington doesn't tax wages?",
+      "a": "Federal income tax, Social Security at 6.2% (up to $192,300 of 2027 earnings), Medicare at 1.45%, and the WA Cares Fund premium, which state law caps at 0.58% of wages. In 2027 there is also the Paid Family and Medical Leave premium: 1.2% of wages, with employees paying 70.7% of it (about 0.85% of pay) unless the employer covers more. Pre-tax 401(k) and health deductions lower your taxable pay. Your first paystub shows the exact lines."
+    },
+    {
+      "q": "Does the family budget include childcare?",
+      "a": "No. We could not find an official, dated Seattle childcare price to use, so the $120,000 figure covers rent for a three-bedroom, groceries for two adults and two school-age children, two adult transit passes and family health premiums only. Families with younger children in paid care should add that cost on top before comparing an offer."
+    },
+    {
+      "q": "Why is the Seattle figure lower than the one in your New York guide?",
+      "a": "Mostly because the two guides measure comfort differently. The New York guide holds the rent recent movers paid ($2,538 in 2024) to 30% of gross pay, so tax plays no part in its answer. This one caps rent, groceries, transit and health premiums at 60% of take-home pay and uses all-tenant bedroom medians. Seattle's recent-mover median rent was also lower, at $2,126."
+    }
+  ],
+  "sources": [
+    {
+      "title": "IRS releases tax inflation adjustments for tax year 2027 (IR-2026-133)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Topic no. 751, Social Security and Medicare withholding rates",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/taxtopics/tc751",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "RCW 50B.04.080: WA Cares premium assessment, rate, collection",
+      "publisher": "Washington State Legislature",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=50B.04.080",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "RCW 50A.10.030: Paid family and medical leave premiums",
+      "publisher": "Washington State Legislature",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=50A.10.030",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "RCW 1.90.100: Personal income tax prohibition",
+      "publisher": "Washington State Legislature",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=1.90.100",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "RCW 82A.04.030: Tax imposed, rates",
+      "publisher": "Washington State Legislature",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=82A.04.030",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Final Bill Report, ESSB 6346 (C 238 L 26): Establishing a tax on millionaires",
+      "publisher": "Washington State Legislature",
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/Senate/6346-S.E%20SBR%20FBR%2026.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Employer Newsletter, November 2026 (What to know about Paid Leave in 2027)",
+      "publisher": "Washington State Employment Security Department",
+      "url": "https://content.govdelivery.com/accounts/WAESD/bulletins/433525e",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "RCW 82.87.040: Capital gains excise tax imposed",
+      "publisher": "Washington State Legislature",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=82.87.040",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Minimum Wage Ordinance",
+      "publisher": "City of Seattle Office of Labor Standards",
+      "url": "https://www.seattle.gov/laborstandards/ordinances/minimum-wage",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Minimum wage",
+      "publisher": "Washington State Department of Labor & Industries",
+      "url": "https://lni.wa.gov/workers-rights/wages/minimum-wage/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Population and Demographics",
+      "publisher": "City of Seattle, Office of Planning and Community Development",
+      "url": "https://www.seattle.gov/opcd/population-and-demographics",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "ACS 2024 1-year, Seattle city: tables B25064 and B25031",
+      "publisher": "Census Reporter (U.S. Census Bureau American Community Survey data)",
+      "url": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25064,B25031&geo_ids=16000US5363000",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "ACS 2024 1-year, Seattle city: tables B25113 and B25119",
+      "publisher": "Census Reporter (U.S. Census Bureau American Community Survey data)",
+      "url": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US5363000",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Fares and payment: Prices",
+      "publisher": "King County Metro",
+      "url": "https://kingcounty.gov/en/dept/metro/fares-and-payment/prices",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Official USDA Food Plans: Cost of Food at Home at Three Levels, November 2026",
+      "publisher": "US Department of Agriculture",
+      "url": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026 Employer Health Benefits Survey",
+      "publisher": "KFF",
+      "url": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Independent fact-check December 22, 2026: every source re-opened; all figures below confirmed on the pages themselves.",
+    "Comfort test is our stated assumption: priced costs (gross rent incl. utilities, groceries, transit, health premium) <= 60% of take-home; take-home needed = costs / 0.6; gross solved by bisection (checker's own arithmetic). Salaries rounded to nearest $100; hourly = rounded salary / 2,080.",
+    "No WA income tax on wages: RCW 1.90.100 (Initiative 2111, amended by 2026 c 238 s 1201) bars state/local tax on individuals' personal income, except the new chapter 82A.04 RCW tax while the standard deduction is at least $1M per household. RCW 82A.04.030: 9.90% on Washington taxable income from January 1, 2028. ESSB 6346 final bill report (C 238 L 26, signed March 30, 2026): $1M standard deduction (spouses combined $1M), first returns 2029; whole act void if a court of final jurisdiction invalidates the tax. Same sourcing as articles 115/116. dor.wa.gov/wa.gov still 403. Revisit before the 2028 tax year or if litigation succeeds.",
+    "PFML now INCLUDED (was left out by the writer): ESD employer newsletter November 20, 2026 (govdelivery): 2027 premium 1.2% of gross wages excluding tips, employees 70.7%, employers 29.3%, stop at SS cap $192,300. Employee share 1.2% x 0.707 = 0.8484% (own arithmetic). RCW 50A.10.030: total rate cap 1.20%, employer may pay all or part of employee share. paidleave.wa.gov / esd.wa.gov 403.",
+    "WA Cares: RCW 50B.04.080 initial .58%; from January 1, 2026 set biennially by the pension funding council at no more than .58%. Actual 2026/27 rate not confirmed (wacaresfund.wa.gov 403), so the ceiling is applied and labeled as such.",
+    "Federal 2027 (IR-2026-133, Nov. 5, 2026): SD $16,600 single / $33,200 MFJ; single 10% to $12,800, 12%, 22% over $52,025, 24% over $109,125; MFJ $25,600 / $104,050 / $218,250; CTC max $2,300 per child. FICA 6.2% / 1.45%, 2027 SS wage base $192,300 (IRS Topic 751).",
+    "Rents and incomes: ACS 2024 1-year via Census Reporter API (third party; census.gov blocked): B25031 1-bed $1,917, 2-bed $2,435, 3-bed $2,951; B25064 $2,007; B25113 moved in 2023 or later $2,126; B25119 renter median income $87,642, all households $118,745 (also on City of Seattle OPCD page). Update when ACS 2025 1-year appears on Census Reporter.",
+    "Inputs: PugetPass $3.00 value = $108 (KCM, prices effective September 1, 2025; youth 0-18 ride free). USDA moderate plan November 2026: M 19-50 $400.20, F 19-50 $338.80, child 6-8 $307.60, 9-11 $353.90; single (400.20+338.80)/2 x 1.2 = $443.40; couple x 1.1 = $812.90; family $1,400.50. KFF 2026 (third party): worker contribution $1,672 single ($139.33/mo), $7,471 family ($622.58/mo); average single deductible $1,955 among workers with a general annual deductible.",
+    "Results recomputed with PFML employee share 0.8484% and WA Cares 0.58%: sharer costs $1,908.23 / take-home $3,180.39 / gross ~$45,509 -> $45,500 ($21.88/h); single $2,607.73 / $4,346.22 / ~$63,236 -> $63,200 ($30.38); recent-mover $2,816.73 / $4,694.56 / ~$68,532 -> $68,500 ($32.93); couple MFJ two equal earners $3,742.57 / $6,237.61 / ~$89,146 -> $89,100 ($21.42 each); family MFJ with $4,600 CTC $5,190.08 / $8,650.14 / ~$120,000 ($57.69); without CTC ~$125,828 -> $125,800. Deductions 13.5%-17.8% of gross.",
+    "Take-home table (single filer): $46,051 -> $3,216/mo; $63,200 -> $4,344; $68,500 -> $4,692; $87,642 -> $5,793; $118,745 -> $7,579.",
+    "Minimum wage: Seattle $21.30 (2026), $22.14 from January 1, 2027, all employer sizes (OLS); Washington $17.73 for 2027 (L&I). $22.14 x 2,080 = $46,051. Next update: 2028 rates announced around September 30, 2027.",
+    "New York text/FAQ corrected: article 101 uses rent <= 30% of gross pay on the $2,538 recent-mover rent, so tax does not drive its answer; earlier text wrongly said 'same method' and 'mostly tax'.",
+    "Childcare excluded: no official dated Seattle childcare price was opened."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-22",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

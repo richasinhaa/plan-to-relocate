@@ -1,0 +1,127 @@
+{
+  "n": 113,
+  "pillar": "MONEY",
+  "slug": "first-year-green-card-tax-return",
+  "title": "Got your green card in 2026? The first-year green card holder tax return, dual status and FBAR",
+  "primaryKeyword": "first year green card holder tax return",
+  "secondaryKeywords": [
+    "first time green card holder",
+    "dual status tax return first year",
+    "green card test residency starting date",
+    "first-year choice IRS",
+    "FBAR for green card holders"
+  ],
+  "metaTitle": "Tax return in your green card year: dual status and 1040",
+  "metaDescription": "First year green card holder tax return: when residency starts, dual-status rules, spouse elections, the first-year choice and FBAR, from IRS sources.",
+  "summary": "- Under the IRS green card test, residency starts on the first day you are in the US as a permanent resident; if you were a US resident the year before (for example on an H-1B), you are a resident from January 1 instead.\n- Arriving mid-year without earlier US residence usually means a dual-status year: Form 1040 as the return, a 1040-NR statement for the nonresident months, no standard deduction and, for 2025 returns, no e-filing.\n- Married couples can elect to be treated as residents for the whole year and file jointly, but then both are taxed on worldwide income.\n- Foreign accounts may need an FBAR (over $10,000 combined at any time) and Form 8938; this is general information, not tax advice.",
+  "body": "The year your green card arrives is usually the year your US tax status flips. Under the green card test, the IRS treats you as a resident from the first day you are in the United States as a lawful permanent resident, and that day often falls mid-year. So a first year green card holder tax return can look unlike anything you filed before: a Form 1040 marked as a dual-status return, a Form 1040-NR attached as a statement, no standard deduction, and possibly a report of your bank accounts back home.\n\nWhat follows is general information from IRS Publication 519, the [U.S. Tax Guide for Aliens](https://www.irs.gov/publications/p519), and IRS and FinCEN pages we read on December 22, 2026. It is not tax advice. The edition on irs.gov that day was the 2025 one, \"for use in preparing 2025 Returns\", so forms and filing details below are stated for 2025 returns; check the 2026 edition when the IRS publishes it before you file a 2026 return.\n\n## Two tests decide when you became a US tax resident\n\nIf you are not a US citizen, the IRS treats you as a nonresident unless you pass [one of two tests](https://www.irs.gov/individuals/international-taxpayers/determining-an-individuals-tax-residency-status) for the calendar year.\n\n**The green card test.** You are a resident for federal tax purposes if you were a lawful permanent resident at any time during the year, according to the IRS [green card test page](https://www.irs.gov/individuals/international-taxpayers/alien-residency-green-card-test). That status continues until you give it up in writing to USCIS or it is terminated administratively or by a federal court.\n\n**The substantial presence test.** This catches people who were in the US on a visa before the green card. The [substantial presence test](https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test) needs at least 31 days in the current year and a weighted total of 183 days over three years: every day this year, one third of last year's days and one sixth of the days the year before. The IRS's own example: 120 days in each of 2023, 2024 and 2025 gives 120 + 40 + 20 = 180, which is short of 183.\n\nSome days do not count. Students on F, J, M or Q visas who comply with their visa terms, and teachers or trainees on J or Q visas, are \"exempt individuals\" for those days, and they generally file Form 8843 to exclude them.\n\n## Your residency starting date, and why many H-1B holders skip dual status\n\nThe date matters more than the test. Under the green card test alone, your residency starts on the first day in the year you are present in the US as a permanent resident. If you meet both tests, Publication 519 uses the earlier of the two starting dates.\n\nThen comes the rule that surprises people who held a work visa first. If you were a US resident during any part of the previous year, and you are a resident in the current year, you are treated as a resident from January 1. Publication 519 gives the example of a Swiss citizen who was a resident from May to November 2024, returned as a permanent resident in March 2025, and was a resident for all of 2025.\n\nOur reading of that rule, not an IRS sentence: someone who was already a tax resident the year before, for example on an H-1B or L-1, starts the green card year as a resident on January 1 and so would usually file an ordinary full-year Form 1040 rather than a dual-status return. Dual status mostly affects people who arrive from abroad on an immigrant visa, or who were nonresidents the previous year.\n\n## How a first year green card holder's tax return is put together\n\nThe IRS page on [taxation of dual-status individuals](https://www.irs.gov/individuals/international-taxpayers/taxation-of-dual-status-individuals) describes a year split into two periods with different rules.\n\n| Part of the year | What the US taxes |\n|---|---|\n| Before your residency starting date (nonresident) | US-source income, plus income effectively connected with a US trade or business |\n| From your residency starting date (resident) | Income from all sources worldwide |\n\nTwo timing points cut both ways. Foreign income you **receive** while a resident is taxable even if you earned it before you arrived, so a final bonus from your old employer paid after you land counts. Foreign income that is not connected with a US business is not taxable if you receive it while still a nonresident.\n\nIf you are a resident on December 31, you file Form 1040 as the return and attach a statement showing the nonresident part of the year; Form 1040-NR can serve as that statement. For 2025 returns, Publication 519 says to check the \"Other\" box at the top of each form and write \"Dual Status Return\" on the 1040 and \"Dual Status Stmt\" on the 1040-NR. The same chapter says dual-status taxpayers **cannot e-file** a 2025 return, so expect to mail it.\n\nThe restrictions catch first-timers out:\n\n- no standard deduction, although you can itemize allowable deductions\n- no head of household rates\n- no joint return, unless you make one of the elections in the next section\n- married people who do not file jointly generally use the married filing separately rates, with narrow exceptions\n- the education credits, earned income credit and credit for the elderly or disabled are off the table unless you elect full-year residence with your spouse\n\n### A June 2026 arrival, worked through\n\nIllustrative example: assume someone with no earlier US presence enters on an immigrant visa on June 1, 2026 and stays for the rest of the year. They meet the green card test, and their 214 days from June 1 to December 31 also meet the substantial presence test, so their residency starts June 1. Their January to May salary from a job abroad, paid before they left, is not US-taxable. Interest paid on their home-country savings from June onward is. They file a 2026 Form 1040 as a dual-status return with a 1040-NR statement, due April 15, 2027. This illustration applies the 2025 publication's rules to the 2026 tax year; check the 2026 edition before relying on it.\n\n## Married? Two elections replace a dual status tax return in the first year\n\nCouples have a way out of the restrictions. Publication 519 allows you to choose to be treated as a US resident for the whole year if you were a nonresident on January 1, a resident or citizen on December 31, married at year end to a US citizen or resident, and your spouse joins the choice. It covers couples who both arrive in the same year. A related [election for a nonresident spouse](https://www.irs.gov/individuals/international-taxpayers/nonresident-spouse) lets a resident or citizen treat a spouse who is still a nonresident as a resident.\n\nThe trade-off is plain. You file a joint return for that year, and the dual-status restrictions, including the ban on the standard deduction, no longer apply, but both of you are taxed on worldwide income for the whole year. With the nonresident-spouse election, worldwide income stays reportable in later years too, until the choice is suspended or ended. The IRS calls that election once in a lifetime: if it ends, neither spouse can make it again. Your spouse needs a Social Security number or an ITIN either way; see our guide to [getting a Social Security number as a newcomer](/relocation/social-security-number-newcomer/).\n\nWhether the election saves money depends on how much each of you earns abroad. This is a common place to ask a professional to run both versions.\n\n## The first-year choice for people who arrive late in the year\n\nThe [first-year choice](https://www.irs.gov/individuals/international-taxpayers/dual-status-aliens) is for a different situation: you met neither test in the year you arrived or the year before, but you meet the substantial presence test the next year, typically after a late-year arrival. Publication 519 lets you choose residence from part-way through the arrival year if you were present at least 31 days in a row, and present for at least 75% of the days from the start of that run to December 31. Up to five days of absence can count as presence.\n\nYou can only make the choice once you have met the substantial presence test for the following year, so the IRS allows a Form 4868 extension, to October 15, and expects you to pay what you would owe as a nonresident with it. Once made, the choice cannot be revoked without IRS approval.\n\n## Accounts back home: FBAR, Form 8938 and foreign tax credits\n\nBecoming a resident also brings reporting duties that have nothing to do with tax owed.\n\n**FBAR.** A US person, which includes resident aliens, must file FinCEN Form 114 if the combined value of foreign financial accounts tops $10,000 at any time in the calendar year, according to [FinCEN](https://www.fincen.gov/report-foreign-bank-and-financial-accounts). It goes to FinCEN online, not to the IRS, and the IRS [comparison table](https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements) gives the due date as April 15 with an automatic extension to October 15. How it applies to the months before your residency started is a question for your adviser.\n\n**Form 8938.** Publication 519 says a resident alien for any part of the year may have to file it with the tax return. For someone living in the US, the same IRS table gives thresholds of more than $50,000 on the last day of the year or more than $75,000 at any time for unmarried people (and married people filing separately), and $100,000 or $150,000 for joint filers.\n\n**Double tax.** If you pay income tax abroad on foreign income, you may be able to claim the foreign tax credit on Form 1116. Tax treaties generally apply only to the nonresident part of a dual-status year. Our guide to [US taxes for Americans living abroad](/money/us-taxes-americans-abroad/) covers the expat side of these forms.\n\n## Deadlines, and when an enrolled agent or CPA earns their fee\n\nIf you are a resident on December 31, the return is due April 15 of the following year; a Form 4868 extension moves filing to October 15 but not payment. Publication 519 adds a warning green card holders should take seriously: a permanent resident who is required to file as a resident and fails to do so may be regarded as having abandoned that status. *Rules change often. Check the official page before you apply; this is general information, not immigration advice.*\n\nThe [IRS guide to preparer credentials](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications) explains that enrolled agents are licensed by the IRS, CPAs by state boards of accountancy, and attorneys by state courts or bars; all three can represent you before the IRS on any matter. Preparers without those credentials have limited or no representation rights. The IRS keeps a public directory you can use to check credentials.\n\nWe suggest paying for one of them if your first year includes any of these: a dual-status return, a spouse election, foreign salary or bonuses paid around your move date, foreign pensions or investment funds, a treaty claim, or the first-year choice. We don't recommend specific firms.\n\nBefore you file, gather payslips from both countries, account statements for every foreign account and your exact entry date. The rest of your first-year paperwork is in our [checklist for moving to the USA](/relocation/moving-to-usa-checklist/) and the [Moving to the USA guides](/guides/moving-to-the-usa/), and our [salary and living expense calculator](/tools/salary-living-expense-calculator/) helps you see what your US pay leaves after tax and rent.",
+  "faqs": [
+    {
+      "q": "Do I file as a resident or nonresident in my first year as a green card holder?",
+      "a": "Often both. If you were not a US resident the year before, you are a nonresident until your residency starting date and a resident after it, which the IRS calls a dual-status year. If you already met the substantial presence test in the previous year, for example while working on a visa, you are generally treated as a resident for the entire year and file a normal Form 1040."
+    },
+    {
+      "q": "Can a first time green card holder take the standard deduction?",
+      "a": "Not on a dual-status return. IRS rules bar the standard deduction for a dual-status year, although you may itemize allowable deductions. Married couples who elect to be treated as US residents for the whole year file jointly, and the dual-status restrictions then stop applying, so the standard deduction comes back into play. That election also brings in worldwide income for the full year."
+    },
+    {
+      "q": "Is my foreign salary from before I moved taxable in the US?",
+      "a": "Generally not, if it is foreign-source pay unconnected with US business and you received it while still a nonresident. The timing of receipt matters: foreign income received after your residency starting date is taxable even if earned earlier, so a bonus or final paycheck from an old employer paid after you arrive can fall into US tax."
+    },
+    {
+      "q": "When is the first-year tax return due for a new green card holder?",
+      "a": "If you are a US resident on December 31, the return is due April 15 of the following year, or the next business day if that falls on a weekend or holiday. Form 4868 gives an automatic six-month extension to file, to October 15, but tax owed is still due in April. The FBAR has its own April 15 date with an automatic extension to October 15."
+    },
+    {
+      "q": "Do green card holders have to report foreign bank accounts?",
+      "a": "Resident aliens are US persons for FBAR purposes, so if your foreign accounts together exceed $10,000 at any point in the calendar year, a FinCEN Form 114 is generally required. Form 8938 is a separate IRS form with higher thresholds, filed with your tax return. Neither form is a tax bill in itself, but the penalties for missing them can be large."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Publication 519 (2025), U.S. Tax Guide for Aliens",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/publications/p519",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Determining an individual's tax residency status",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/determining-an-individuals-tax-residency-status",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "U.S. tax residency – Green card test",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/alien-residency-green-card-test",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Substantial presence test",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Taxation of dual-status individuals",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/taxation-of-dual-status-individuals",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Dual-status aliens (first-year choice)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/dual-status-aliens",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Nonresident spouse",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/nonresident-spouse",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Comparison of Form 8938 and FBAR requirements",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Report Foreign Bank and Financial Accounts (FBAR)",
+      "publisher": "Financial Crimes Enforcement Network (FinCEN)",
+      "url": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Understanding tax return preparer credentials and qualifications",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    }
+  ],
+  "hasImmigrationInfo": true,
+  "factCheckNotes": [
+    "Verified 2026-12-22 (independent pass): all 10 sources reopened. Pub 519 on irs.gov is still the 2025 edition ('For use in preparing 2025 Returns'). Recheck the 'Other' box wording, the no-e-file rule for dual-status returns and the first-year choice dates against the 2026 edition before the 2026 filing season.",
+    "IRS dual-status web page says to write 'Dual-Status Return' across the top; Pub 519 (2025) says check the 'Other' box and write 'Dual Status Return' on the entry line. Text follows Pub 519 for 2025 returns.",
+    "June 1, 2026 example is our own illustration (labeled in text) applying 2025 rules to 2026: 214 days June 1–December 31 inclusive (recounted); meets 31-day and 183-day tests with no earlier presence; residency start June 1 under both tests; April 15, 2027 is a Thursday.",
+    "H-1B/L-1 full-year 1040 line is our inference from Pub 519 'Residency during the preceding year' (Robert Bach example) and is labeled as such in the text.",
+    "First-year choice conditions (neither test in arrival year or prior year; SPT met next year; 31 consecutive days; 75% with up to 5 days' absence; Form 4868 to October 15; not revocable without IRS approval) from Pub 519 ch. 1 and the IRS 'Dual-status individuals' page.",
+    "FBAR $10,000 from fincen.gov; April 15/October 15 and Form 8938 thresholds ($50k/$75k unmarried or MFS; $100k/$150k joint, living in US) from the IRS comparison page (updated September 19, 2026). FBAR treatment of the nonresident months was not confirmed, so readers are pointed to an adviser.",
+    "Abandonment warning from Pub 519 ch. 1 ('Resident status abandoned'); immigration disclaimer present."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-22",
+    "result": "PASS",
+    "unresolved": []
+  }
+}
