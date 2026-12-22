@@ -7,10 +7,23 @@ import type { Rate } from "@/lib/tools/currency";
 import { CATEGORY_LABELS } from "@/lib/site";
 import { formatDate, formatMoney } from "@/lib/format";
 import { CurrencySelect } from "./fields";
+import { CityPicker, type PickerCity } from "./city-picker";
 
 export type CityOption = { slug: string; name: string; currency: string; figures: Figure[] };
 
-export function CityComparison({ cities, rates, initialA, initialB }: { cities: CityOption[]; rates: Rate[]; initialA?: string; initialB?: string }) {
+export function CityComparison({
+  cities,
+  upcoming = [],
+  rates,
+  initialA,
+  initialB,
+}: {
+  cities: CityOption[];
+  upcoming?: string[];
+  rates: Rate[];
+  initialA?: string;
+  initialB?: string;
+}) {
   const router = useRouter();
   const [a, setA] = useState(initialA ?? cities[0]?.slug ?? "");
   const [b, setB] = useState(initialB ?? cities[1]?.slug ?? "");
@@ -44,17 +57,12 @@ export function CityComparison({ cities, rates, initialA, initialB }: { cities: 
     );
   }
 
+  const pickable: PickerCity[] = [
+    ...cities.map((c) => ({ slug: c.slug, name: c.name, ready: true })),
+    ...upcoming.map((name) => ({ slug: `soon-${name}`, name, ready: false })),
+  ];
   const select = (value: string, onChange: (v: string) => void, label: string) => (
-    <label className="block">
-      <span className="text-sm font-medium">{label}</span>
-      <select value={value} onChange={(e) => onChange(e.target.value)} className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-base">
-        {cities.map((c) => (
-          <option key={c.slug} value={c.slug}>
-            {c.name}
-          </option>
-        ))}
-      </select>
-    </label>
+    <CityPicker label={label} value={value} cities={pickable} onChange={onChange} />
   );
 
   return (

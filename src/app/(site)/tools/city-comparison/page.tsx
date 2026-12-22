@@ -20,7 +20,9 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 export default async function Page({ searchParams }: Props) {
   const { a, b } = await searchParams;
   const [cities, rates] = await Promise.all([cityFigures(), latestRates()]);
-  const options: CityOption[] = cities.filter((c) => comparisonReady(c.figures.map((f) => ({ definition: { category: f.category } }))));
+  const isReady = (c: (typeof cities)[number]) => comparisonReady(c.figures.map((f) => ({ definition: { category: f.category } })));
+  const options: CityOption[] = cities.filter(isReady);
+  const upcoming = cities.filter((c) => !isReady(c)).map((c) => c.name);
   return (
     <ToolShell
       tool={tool}
@@ -37,7 +39,7 @@ export default async function Page({ searchParams }: Props) {
         </>
       }
     >
-      <CityComparison cities={options} rates={rates} initialA={a} initialB={b} />
+      <CityComparison cities={options} upcoming={upcoming} rates={rates} initialA={a} initialB={b} />
     </ToolShell>
   );
 }
