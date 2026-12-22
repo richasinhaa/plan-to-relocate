@@ -1,23 +1,11 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, ListOrdered } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, ListOrdered } from "lucide-react";
 import { prisma } from "@/lib/db";
-import { CLUSTERS, MIN_ARTICLES_FOR_CLUSTER, clusterRefs, publishedClusterRefs } from "@/lib/clusters";
+import { seriesPositions } from "@/lib/clusters";
 import { PILLARS } from "@/lib/site";
 
-type Ctx = { name: string; slug: string; hub: boolean; position: number; total: number; prev?: string; next?: string };
-
 /** Where an article sits in its guide series: published siblings only. */
-async function seriesFor(ref: string): Promise<Ctx[]> {
-  const mine = CLUSTERS.filter((c) => clusterRefs(c).includes(ref));
-  if (!mine.length) return [];
-  const live = await publishedClusterRefs();
-  return mine.flatMap((c) => {
-    const refs = live.get(c.slug) ?? [];
-    const i = refs.indexOf(ref);
-    if (i < 0 || refs.length < 2) return [];
-    return [{ name: c.name, slug: c.slug, hub: refs.length >= MIN_ARTICLES_FOR_CLUSTER, position: i + 1, total: refs.length, prev: refs[i - 1], next: refs[i + 1] }];
-  });
-}
+const seriesFor = (ref: string) => seriesPositions(ref);
 
 async function titles(refs: string[]) {
   const pairs = refs.map((r) => r.split("/")).map(([p, slug]) => ({ pillar: PILLARS.find((x) => x.slug === p)!.pillar, slug }));
@@ -26,14 +14,56 @@ async function titles(refs: string[]) {
   return new Map(rows.map((r) => [`${PILLARS.find((p) => p.pillar === r.pillar)!.slug}/${r.slug}`, r.title]));
 }
 
-/** Compact line under the title: tells readers (and crawlers) which series this guide belongs to. */
+/**
+ * Step tracker under the title: which series this guide belongs to, every step of the journey with the current
+ * one highlighted, and previous / next guide right there, so readers can follow the series without the menu.
+ */
 export async function SeriesBadge({ pillar, slug }: { pillar: string; slug: string }) {
   const s = (await seriesFor(`${pillar}/${slug}`)).find((x) => x.hub);
   if (!s) return null;
+  const t = await titles([s.prev, s.next].filter((x): x is string => Boolean(x)));
   return (
-    <Link href={`/guides/${s.slug}/`} className="mt-4 inline-flex items-center gap-2 rounded-full border border-orange-200 bg-orange-50 px-3 py-1 text-sm font-medium text-orange-800 hover:bg-orange-100">
-      <ListOrdered className="h-4 w-4" aria-hidden /> Part of the series: {s.name} · guide {s.position} of {s.total}
-    </Link>
+    <nav aria-label={`${s.name}: your place in the series`} className="mt-5 rounded-2xl border border-orange-200/70 bg-linear-to-br from-orange-50 to-white p-4 sm:p-5">
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+        <Link href={`/guides/${s.slug}/`} className="inline-flex items-center gap-2 text-sm font-semibold text-orange-800 hover:underline">
+          <ListOrdered className="h-4 w-4" aria-hidden /> {s.name}
+        </Link>
+        <span className="text-xs font-medium text-slate-600">
+          Step {s.stageIndex + 1} of {s.stages.length} · guide {s.position} of {s.total}
+        </span>
+      </div>
+      <ol className="mt-3 flex gap-1.5" aria-label="Steps">
+        {s.stages.map((st, k) => {
+          const state = k < s.stageIndex ? "done" : k === s.stageIndex ? "now" : "next";
+          return (
+            <li key={st.name} className="min-w-0 flex-1">
+              <Link href={st.firstHref} aria-current={state === "now" ? "step" : undefined} className="group block" title={`Step ${k + 1}: ${st.name}`}>
+                <span className={`block h-1.5 rounded-full ${state === "next" ? "bg-slate-200 group-hover:bg-slate-300" : "bg-orange-500"}`} />
+                <span className={`mt-1.5 hidden items-center gap-1 truncate text-xs sm:flex ${state === "now" ? "font-semibold text-navy-900" : "text-slate-500 group-hover:text-navy-900"}`}>
+                  {state === "done" ? <Check className="h-3 w-3 shrink-0 text-orange-600" aria-hidden /> : <span className="shrink-0">{k + 1}.</span>}
+                  <span className="truncate">{st.name}</span>
+                </span>
+              </Link>
+            </li>
+          );
+        })}
+      </ol>
+      <p className="mt-2 text-xs font-medium text-navy-900 sm:hidden">Step {s.stageIndex + 1}: {s.stages[s.stageIndex]?.name}</p>
+      {(s.prev || s.next) && (
+        <div className="mt-3 flex flex-wrap gap-2 text-sm">
+          {s.prev && t.get(s.prev) && (
+            <Link href={`/${s.prev}/`} title={t.get(s.prev)} className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-3 py-1 font-medium text-navy-900 hover:border-orange-300 hover:text-orange-700">
+              <ArrowLeft className="h-3.5 w-3.5" aria-hidden /> Previous guide
+            </Link>
+          )}
+          {s.next && t.get(s.next) && (
+            <Link href={`/${s.next}/`} title={t.get(s.next)} className="inline-flex items-center gap-1 rounded-full bg-navy-900 px-3 py-1 font-semibold text-white hover:bg-navy-700">
+              Next guide <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+            </Link>
+          )}
+        </div>
+      )}
+    </nav>
   );
 }
 

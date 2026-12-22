@@ -54,3 +54,65 @@ export async function clusterArticles(c: Cluster) {
     .map((s) => ({ name: s.name, articles: s.articles.flatMap((ref) => (byRef.has(ref) ? [{ ref, href: `/${ref}/`, ...byRef.get(ref)! }] : [])) }))
     .filter((s) => s.articles.length);
 }
+
+export type Journey = {
+  slug: string;
+  name: string;
+  total: number;
+  firstHref: string;
+  /** Published steps only, in order, each with how many guides it holds and where it starts. */
+  stages: { name: string; count: number; firstHref: string }[];
+};
+
+/** Live series as step-by-step journeys: what the homepage and menus show. */
+export async function liveJourneys(): Promise<Journey[]> {
+  const refs = await publishedClusterRefs();
+  return CLUSTERS.flatMap((c) => {
+    const live = new Set(refs.get(c.slug) ?? []);
+    if (live.size < MIN_ARTICLES_FOR_CLUSTER) return [];
+    const stages = c.stages
+      .map((s) => ({ name: s.name, refs: s.articles.filter((r) => live.has(r)) }))
+      .filter((s) => s.refs.length)
+      .map((s) => ({ name: s.name, count: s.refs.length, firstHref: `/${s.refs[0]}/` }));
+    return [{ slug: c.slug, name: c.name, total: live.size, firstHref: stages[0].firstHref, stages }];
+  });
+}
+
+export type SeriesPosition = {
+  slug: string;
+  name: string;
+  hub: boolean;
+  position: number;
+  total: number;
+  prev?: string;
+  next?: string;
+  stageIndex: number;
+  stages: { name: string; count: number; firstHref: string }[];
+};
+
+/** Where one article ("pillar/slug") sits in each series it belongs to: published guides only. */
+export async function seriesPositions(ref: string): Promise<SeriesPosition[]> {
+  const mine = CLUSTERS.filter((c) => clusterRefs(c).includes(ref));
+  if (!mine.length) return [];
+  const refs = await publishedClusterRefs();
+  return mine.flatMap((c) => {
+    const list = refs.get(c.slug) ?? [];
+    const i = list.indexOf(ref);
+    if (i < 0 || list.length < 2) return [];
+    const live = new Set(list);
+    const stages = c.stages
+      .map((s) => ({ name: s.name, refs: s.articles.filter((r) => live.has(r)) }))
+      .filter((s) => s.refs.length);
+    return [{
+      slug: c.slug,
+      name: c.name,
+      hub: list.length >= MIN_ARTICLES_FOR_CLUSTER,
+      position: i + 1,
+      total: list.length,
+      prev: list[i - 1],
+      next: list[i + 1],
+      stageIndex: stages.findIndex((s) => s.refs.includes(ref)),
+      stages: stages.map((s) => ({ name: s.name, count: s.refs.length, firstHref: `/${s.refs[0]}/` })),
+    }];
+  });
+}

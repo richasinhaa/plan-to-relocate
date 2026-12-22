@@ -39,13 +39,37 @@ export default async function ClusterHub({ params }: Props) {
         <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Guide series · {total} guides</div>
         <h1 className="mt-2 text-[2.3rem] font-bold leading-[1.06] tracking-tight text-navy-950 sm:text-5xl">{c.h1}</h1>
         <Prose markdown={c.intro} className="mt-5" />
+        <div className="mt-6 flex flex-wrap items-center gap-3">
+          <Link href={stages[0].articles[0].href} className="inline-flex items-center gap-1.5 rounded-xl bg-orange-600 px-5 py-3 font-semibold text-white transition hover:bg-orange-700">
+            Start with step 1 <ArrowRight className="h-4 w-4" aria-hidden />
+          </Link>
+          <span className="text-sm text-slate-600">Every guide ends with a link to the next one.</span>
+        </div>
       </div>
+
+      {/* The journey at a glance: jump to any step */}
+      <ol className="mt-8 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4" aria-label="Steps in this series">
+        {stages.map((st, si) => (
+          <li key={st.name}>
+            <a href={`#step-${si + 1}`} className="group flex h-full items-center gap-3 rounded-2xl border border-slate-200/80 bg-white p-3 transition hover:border-orange-200">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-navy-900 text-sm font-bold text-white group-hover:bg-orange-600">{si + 1}</span>
+              <span className="min-w-0">
+                <span className="block text-sm font-semibold leading-snug text-navy-900">{st.name}</span>
+                <span className="block text-xs text-slate-500">{st.articles.length} guide{st.articles.length === 1 ? "" : "s"}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ol>
 
       <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_280px]">
         <div className="space-y-10">
           {stages.map((s, si) => (
-            <section key={s.name} aria-labelledby={`stage-${s.name}`}>
-              <h2 id={`stage-${s.name}`} className="text-xl font-bold text-navy-950 sm:text-2xl">{s.name}</h2>
+            <section key={s.name} id={`step-${si + 1}`} aria-labelledby={`stage-${si}`} className="scroll-mt-28">
+              <h2 id={`stage-${si}`} className="flex items-center gap-3 text-xl font-bold text-navy-950 sm:text-2xl">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-orange-600 text-base text-white">{si + 1}</span>
+                <span><span className="block text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Step {si + 1}</span>{s.name}</span>
+              </h2>
               <ol className="mt-4 space-y-3">
                 {s.articles.map((a, ai) => {
                   const step = offsets[si] + ai + 1;
@@ -60,7 +84,7 @@ export default async function ClusterHub({ params }: Props) {
                           )}
                         </div>
                         <div className="min-w-0 flex-1">
-                          <div className="text-xs font-semibold text-orange-700">Step {step}</div>
+                          <div className="text-xs font-semibold text-orange-700">Guide {step}</div>
                           <div className="font-display mt-0.5 font-semibold leading-snug text-navy-900 group-hover:text-orange-700">{a.title}</div>
                           {a.metaDescription && <p className="mt-1 line-clamp-2 text-sm text-slate-600">{a.metaDescription}</p>}
                           {shortDate(a.lastSubstantiveAt ?? a.publishedAt) && <div className="mt-1.5 text-xs text-slate-500">Updated {shortDate(a.lastSubstantiveAt ?? a.publishedAt)}</div>}
