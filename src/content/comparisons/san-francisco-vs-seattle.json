@@ -1,0 +1,262 @@
+{
+  "slug": "san-francisco-vs-seattle",
+  "cityA": "san-francisco",
+  "cityB": "seattle",
+  "market": "US",
+  "primaryKeyword": "san francisco vs seattle cost of living",
+  "secondaryKeywords": [
+    "is seattle cheaper than san francisco",
+    "california vs washington state income tax on a tech salary",
+    "moving from san francisco to seattle",
+    "san francisco or seattle for software engineers",
+    "seattle vs san francisco rent 2026"
+  ],
+  "metaTitle": "Is Seattle Cheaper Than San Francisco on a $150k Salary?",
+  "metaDescription": "San Francisco vs Seattle cost of living: state tax on $150,000, 2025 Census rents, deposit rules, NOAA weather and jobs data, compared.",
+  "verdict": "Seattle wins on money for most single renters; San Francisco wins on pay and on winter weather. Washington law bars state and city taxes on personal income ([RCW 1.90.100](https://app.leg.wa.gov/RCW/default.aspx?cite=1.90.100)), except a planned tax aimed at million-dollar households, while the Franchise Tax Board's 2026 schedules tax a single filer's income between $75,197 and $384,109 at 9.3%. On a $150,000 salary, that works out to roughly $9,500 a year more in state-level deductions in San Francisco, even after Washington's two payroll premiums, one of them counted at its legal maximum (our illustration below). Add the Census Bureau's 2025 median gross rent for a one-bedroom, $2,398 in San Francisco against $1,961 in Seattle, and the San Francisco vs Seattle cost of living gap passes $14,000 a year for a single renter at that salary.\n\nSan Francisco gives some of it back. Full-time workers living in the city had median earnings of $117,501 in 2025, against $102,737 in Seattle, and its winters are milder, with far fewer wet days a year. Pick Seattle if you want more left over from each dollar you earn. Pick San Francisco if the job, the pay premium or the climate matters more than the tax bill.",
+  "sections": {
+    "cost": "Federal income tax, Social Security and Medicare follow the same rules in both cities, so the gap between two paychecks of the same size is almost entirely state-level. California taxes wages on a scale that runs from 1% to 12.3% ([FTB 2026 tax rate schedules](https://www.ftb.ca.gov/forms/2026/2026-540-tax-rate-schedules.pdf)). Washington has no income tax on wages. Its new 9.90% tax on Washington taxable income starts on January 1, 2028 ([RCW 82A.04.030](https://app.leg.wa.gov/RCW/default.aspx?cite=82A.04.030)), and the Legislature's findings say it is aimed at households with adjusted gross income of $1 million or more.\n\n### A $150,000 paycheck in each state\n\nThis is an illustration, not tax advice. It assumes a single filer, $150,000 in wages, the standard deduction and no 401(k) or other pre-tax deductions. The years are mixed on purpose: California's 2027 income tax schedules are not out yet, so the income tax line uses the FTB's 2026 schedules, while the payroll premiums use the 2027 rates that start on January 1, 2027.\n\n| State-level deduction | San Francisco | Seattle |\n|---|---|---|\n| State income tax | $9,584 | $0 |\n| Disability and paid leave premium | $2,100 (SDI, 1.4%) | $1,273 (Paid Leave, employee share) |\n| Long-term care premium | none | $870 (WA Cares, at the 0.58% legal maximum) |\n| **Total a year** | **$11,684** | **$2,143** |\n\nHow we got there: $150,000 minus California's $5,706 standard deduction leaves $144,294 of taxable income. Tax on that is $3,310.88 plus 9.3% of the excess over $75,197, or $9,736.90, less the $153 personal exemption credit from the [2025 Form 540](https://www.ftb.ca.gov/forms/2025/2025-540.pdf), which the FTB's [2026 estimated-tax instructions](https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html) tell residents to use. The EDD sets the 2027 State Disability Insurance rate at 1.4% of all wages, up from 1.3% in 2026 ([EDD](https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/)). In Washington, the Employment Security Department puts the 2027 Paid Leave premium at 1.2% of gross wages, with employees paying 70.7% of it ([ESD, November 2026](https://content.govdelivery.com/accounts/WAESD/bulletins/433525e)). For WA Cares we used 0.58%, the highest rate the law allows ([RCW 50B.04.080](https://app.leg.wa.gov/RCW/default.aspx?cite=50B.04.080)), not a confirmed rate: since 2026 a state council may set it lower, and we could not confirm the rate in force. If it is lower, the gap is slightly wider.\n\nThe difference is about $9,540 a year, or $795 a month.\n\n### Rent, gas and childcare change the picture\n\n- **Rent** is the other big gap: $437 a month for a one-bedroom and $697 for a two-bedroom on the 2025 ACS medians, or $5,244 and $8,364 a year.\n- **Transit** runs the other way. A Muni \"M\" pass is $86 a month, $90 from January 4, 2027; a $3.00 PugetPass in Seattle is $108.\n- **Gas** averaged $5.090 a gallon in San Francisco and $4.423 in Seattle in the week of December 14, 2026 ([EIA](https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm)).\n- **Health cover** costs about the same: the cheapest bronze marketplace plan for a 40-year-old averages $471 a month in California and $468 in Washington for 2027 (KFF, an independent health-policy nonprofit; statewide averages). With employer cover, KFF's 2026 survey found workers paid $1,672 a year on average for single coverage and $7,471 for a family nationally ([KFF](https://www.kff.org/health-costs/2026-employer-health-benefits-survey/)).\n- **Childcare** in the table looks cheaper in San Francisco, but it is not a fair match. The San Francisco number is a state subsidy ceiling built on 2018 prices; Seattle's is the 2025 King County market median for infant care.\n\nAdd the tax gap and the one-bedroom rent gap, subtract the $264 a year saved on a Muni pass, and a single renter on $150,000 pays roughly $14,500 a year more to live in San Francisco. Our guides to the [salary to live comfortably in San Francisco](/cost-of-living/salary-to-live-comfortably-san-francisco/) and [in Seattle](/cost-of-living/salary-to-live-comfortably-seattle/) work through other household sizes.",
+    "housing": "The 2025 ACS medians in the price table cover every renter, including people who signed a lease ten years ago. In San Francisco that matters more than in Seattle, because of how rent control works.\n\n### San Francisco's rent cap protects the sitting tenant, not the newcomer\n\nUnder the San Francisco Rent Ordinance, covered units can go up by 1.6% between March 1, 2026 and February 28, 2027, and by 2.3% from March 1, 2027, according to the [Rent Board](https://www.sf.gov/learn-about-rent-increases-san-francisco/). The same page says there is no limit on the first rent a landlord charges when an empty covered unit is let again. So long-term tenants pull the city median down, and a newcomer signing a lease today is likely to be quoted more than $2,398 for a one-bedroom. Outside local rent control, California's Tenant Protection Act caps most increases at 10% or 5% plus inflation, whichever is lower, over 12 months, and also lets the landlord set the starting rent for new tenants ([California Attorney General](https://oag.ca.gov/consumers/general/landlord-tenant-issues)).\n\nSeattle's median, $1,961 for a one-bedroom, also includes long-standing tenancies, so treat both figures as floors, not quotes.\n\n### Deposit rules: one month in both, counted differently\n\n| Rule | San Francisco (California law) | Seattle (City rules) |\n|---|---|---|\n| Security deposit | Up to one month's rent for most rentals | Deposit plus all non-refundable fees capped at one month's rent |\n| Fees on top | Any \"cleaning\" or \"move-in\" fee counts as part of the deposit | Only cleaning and screening fees, at most 10% of a month's rent |\n| Pets | Counts toward the one-month limit | Extra pet deposit of up to 25% of a month's rent |\n| Other rules | Deposit back within 21 days of move-out, with an itemized statement | A holding deposit must be put toward first month's rent or the deposit |\n\nSources: [California Attorney General](https://oag.ca.gov/consumers/general/landlord-tenant-issues); [City of Seattle, Move-in Costs](https://www.seattle.gov/rentinginseattle/renters/moving-in/move-in-costs).\n\nSeattle is stricter on fees, but in either city budget for first month's rent plus up to one month's deposit. Our article on [upfront rent costs when you move](/housing/upfront-rent-costs-moving-abroad/) lists the other first-week bills.\n\n### Applying from another state or country\n\nA thin or missing US credit file is where many newcomers from abroad get stuck; [renting an apartment in the US with no credit history](/housing/renting-apartment-us-no-credit-history/) covers the usual workarounds. For Seattle, [moving to Seattle for a job](/relocation/moving-to-seattle-for-a-job/) prices the first month step by step. The [San Francisco](/cities/san-francisco/) and [Seattle](/cities/seattle/) city guides describe the neighborhoods by transit line.",
+    "lifestyle": "The day-to-day difference that newcomers notice first is the weather.\n\n### Cool summers in one, long wet winters in the other\n\nNOAA's 1991–2020 climate normals compare the San Francisco Downtown station with Seattle–Tacoma International Airport. The stations differ (city center against airport), so treat this as a guide to the pattern rather than a street-level forecast.\n\n| Normal (1991–2020) | San Francisco Downtown | Seattle–Tacoma Airport |\n|---|---|---|\n| January daily average | 52.2°F | 42.8°F |\n| Warmest month, daily average | September, 62.9°F | August, 67.4°F |\n| Precipitation a year | 22.89 in | 39.34 in |\n| Days with 0.01 in or more | 71.2 | 156.2 |\n| Days at 90°F or above | 3.3 | 3.8 |\n| Nights at 32°F or below | 0.0 | 25.2 |\n\nSources: NOAA NCEI normals for [San Francisco](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00023272&format=csv&dataTypes=ANN-TAVG-NORMAL,ANN-PRCP-NORMAL,ANN-PRCP-AVGNDS-GE001HI,ANN-TMAX-AVGNDS-GRTH090,ANN-TMIN-AVGNDS-LSTH032&units=standard&includeStationName=true) and [Seattle](https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024233&format=csv&dataTypes=ANN-TAVG-NORMAL,ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-PRCP-AVGNDS-GE001HI,ANN-TMAX-AVGNDS-GRTH090,ANN-TMIN-AVGNDS-LSTH032&units=standard&includeStationName=true).\n\nThe numbers explain the reputations. San Francisco's rain is concentrated in winter and its summers are cool: July's daily high downtown averages 66.3°F. Seattle gets measurable rain on more than twice as many days, averages 6.3 inches of snow a year at the airport and drops below freezing on about 25 nights. In exchange, its summers are warmer and mostly dry, with 0.60 inches of rain in July.\n\n### Getting around, and what children ride for free\n\nSan Francisco's single Muni fare is $2.85 on Clipper or a contactless card and rises to $3.00 on January 4, 2027; a King County Metro bus ride is $3.00. Both systems let children ride regular service free: under-19s on Muni, with cable cars excepted ([SFMTA](https://www.sfmta.com/getting-around/muni/fares)), and riders 18 and under on King County Metro ([King County Metro](https://kingcounty.gov/en/dept/metro/fares-and-payment/prices)). For a family that narrows the transport gap in the price table.\n\nGas is pricier in San Francisco, as the cost section shows, so a household that needs a car for a commute down the Peninsula or across Lake Washington should price that trip before choosing a neighborhood.\n\nWe do not rank either city on safety. If it matters for a particular street, check the local police department's published crime data for that area before you sign a lease.",
+    "career": "### Unemployment: 4.2% around the Bay, 4.8% around Puget Sound\n\nThe Bureau of Labor Statistics' local area estimates put unemployment at 4.2% in the San Francisco–Oakland metro area and 4.8% in the Seattle–Tacoma–Bellevue metro area in October 2026 (smoothed, seasonally adjusted; read via FRED for [San Francisco](https://fred.stlouisfed.org/series/SANF806UR) and [Seattle](https://fred.stlouisfed.org/series/SEAT653UR)). Seattle's rate has eased from 5.2% in June 2026. The November figures are due on December 30, 2026.\n\n### What residents actually do for work\n\nThe American Community Survey sorts employed residents by industry. We read the 2024 one-year estimates through Census Reporter, an independent site that republishes Census Bureau tables ([table C24050](https://api.censusreporter.org/1.0/data/show/latest?table_ids=C24050&geo_ids=16000US0667000,16000US5363000,16000US3651000)):\n\n| Industry group (share of employed residents, 2024) | San Francisco | Seattle |\n|---|---|---|\n| Professional, scientific, management and administrative | 28.2% | 23.2% |\n| Education, health care and social assistance | 20.4% | 22.9% |\n| Retail trade | 7.5% | 11.3% |\n| Finance, insurance and real estate | 8.3% | 5.9% |\n| Information | 5.0% | 6.0% |\n\nThese shares count where people live, not where they work, so commuters to the Peninsula or to Bellevue and Redmond are counted in their home city. San Francisco's residents lean further toward professional and technical services and finance; Seattle has a larger share in retail trade.\n\n### The pay premium against the cost premium\n\nFull-time, year-round workers living in San Francisco had median earnings of $117,501 in 2025, $14,764 more before tax than Seattle's $102,737 (ACS 2025). That premium is close to the roughly $14,500 a year our illustration in the cost section found for a single renter. The two are not strictly comparable (our tax figures assume $150,000, and the pay gap shrinks after tax), but the extra pay and the extra costs are of a similar size.\n\nAt the bottom of the pay scale Seattle is ahead. Its minimum wage is $21.30 an hour in 2026 and $22.14 from January 1, 2027, against San Francisco's $19.61 until June 30, 2027. If you are weighing two offers, our guide to [comparing job offers across countries](/cost-of-living/compare-job-offers-across-countries/) sets out what to put side by side, and the [city comparison tool](/tools/city-comparison/) runs the numbers.\n\n### Work authorization is the same in both\n\nImmigration is federal, so the same visa categories apply in both cities. For most temporary work visas, including the H-1B, the employer first files a petition with U.S. Citizenship and Immigration Services ([USAGov](https://www.usa.gov/temporary-work-visa)). Visa and work-permit rules change often: check the official government site before making plans."
+  },
+  "sources": [
+    {
+      "title": "2026 California Tax Rate Schedules",
+      "publisher": "California Franchise Tax Board",
+      "url": "https://www.ftb.ca.gov/forms/2026/2026-540-tax-rate-schedules.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026 Instructions for Form 540-ES, Estimated Tax for Individuals",
+      "publisher": "California Franchise Tax Board",
+      "url": "https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2025 Form 540, California Resident Income Tax Return",
+      "publisher": "California Franchise Tax Board",
+      "url": "https://www.ftb.ca.gov/forms/2025/2025-540.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Contribution Rates, Withholding Schedules, and Meals and Lodging Values",
+      "publisher": "California Employment Development Department",
+      "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "RCW 1.90.100: Personal income tax prohibition",
+      "publisher": "Washington State Legislature",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=1.90.100",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "RCW 82A.04.030: Tax imposed, rates",
+      "publisher": "Washington State Legislature",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=82A.04.030",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "RCW 50B.04.080: Premium assessment, rate, collection (WA Cares)",
+      "publisher": "Washington State Legislature",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=50B.04.080",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Employer Newsletter, November 2026 (2027 Paid Leave premium rate)",
+      "publisher": "Washington State Employment Security Department",
+      "url": "https://content.govdelivery.com/accounts/WAESD/bulletins/433525e",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "ACS 2025 1-year, Table B25031 Median Gross Rent by Bedrooms, San Francisco city",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://data.census.gov/table/ACSDT1Y2025.B25031?g=160XX00US0667000",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "ACS 2025 1-year, Table B25031 Median Gross Rent by Bedrooms, Seattle city",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://data.census.gov/table/ACSDT1Y2025.B25031?g=160XX00US5363000",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "ACS 2025 1-year, Table S2001 Earnings in the Past 12 Months, San Francisco city",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://data.census.gov/table/ACSST1Y2025.S2001?g=160XX00US0667000",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "ACS 2025 1-year, Table S2001 Earnings in the Past 12 Months, Seattle city",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://data.census.gov/table/ACSST1Y2025.S2001?g=160XX00US5363000",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "ACS 2024 1-year, Table C24050 Industry by Occupation (San Francisco, Seattle, New York)",
+      "publisher": "Census Reporter (U.S. Census Bureau ACS data)",
+      "url": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=C24050&geo_ids=16000US0667000,16000US5363000,16000US3651000",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Learn about rent increases in San Francisco",
+      "publisher": "City and County of San Francisco, Rent Board",
+      "url": "https://www.sf.gov/learn-about-rent-increases-san-francisco/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Landlord-Tenant Issues",
+      "publisher": "California Department of Justice, Office of the Attorney General",
+      "url": "https://oag.ca.gov/consumers/general/landlord-tenant-issues",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Move in Costs",
+      "publisher": "City of Seattle, Renting in Seattle",
+      "url": "https://www.seattle.gov/rentinginseattle/renters/moving-in/move-in-costs",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Muni Fares",
+      "publisher": "San Francisco Municipal Transportation Agency",
+      "url": "https://www.sfmta.com/getting-around/muni/fares",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Muni Fare Changes Effective Jan. 4, 2027",
+      "publisher": "San Francisco Municipal Transportation Agency",
+      "url": "https://www.sfmta.com/notices/muni-fare-changes-effective-jan-4-2027",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Fares and payment: Prices",
+      "publisher": "King County Metro",
+      "url": "https://kingcounty.gov/en/dept/metro/fares-and-payment/prices",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Weekly Retail Gasoline and Diesel Prices",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Average Monthly Marketplace Premiums by Metal Tier (2027)",
+      "publisher": "KFF State Health Facts",
+      "url": "https://www.kff.org/affordable-care-act/state-indicator/average-marketplace-premiums-by-metal-tier/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026 Employer Health Benefits Survey",
+      "publisher": "KFF",
+      "url": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Reimbursement Ceilings for Subsidized Child Care (Regional Market Rate ceilings)",
+      "publisher": "California Department of Social Services",
+      "url": "https://rcscc.adm.dss.ca.gov/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026 Washington State Cost of Quality Child Care and Market Rate Study",
+      "publisher": "Washington State Department of Children, Youth, and Families",
+      "url": "https://app.leg.wa.gov/ReportsToTheLegislature/Home/GetPDF?fileName=CostChildCare-MarketRateStudy-2026+%281%29_9d55d94f-bfeb-4250-a66c-464e277b6ef3.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "1991–2020 annual/seasonal normals, San Francisco Downtown (USW00023272)",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00023272&format=csv&dataTypes=ANN-TAVG-NORMAL,ANN-PRCP-NORMAL,ANN-PRCP-AVGNDS-GE001HI,ANN-TMAX-AVGNDS-GRTH090,ANN-TMIN-AVGNDS-LSTH032&units=standard&includeStationName=true",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "1991–2020 monthly normals, San Francisco Downtown (USW00023272)",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00023272&format=csv&dataTypes=MLY-TAVG-NORMAL,MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL&units=standard",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "1991–2020 annual/seasonal normals, Seattle–Tacoma Intl Airport (USW00024233)",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024233&format=csv&dataTypes=ANN-TAVG-NORMAL,ANN-PRCP-NORMAL,ANN-SNOW-NORMAL,ANN-PRCP-AVGNDS-GE001HI,ANN-TMAX-AVGNDS-GRTH090,ANN-TMIN-AVGNDS-LSTH032&units=standard&includeStationName=true",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "1991–2020 monthly normals, Seattle–Tacoma Intl Airport (USW00024233)",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00024233&format=csv&dataTypes=MLY-TAVG-NORMAL,MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-PRCP-NORMAL,MLY-SNOW-NORMAL&units=standard",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Unemployment Rate in San Francisco-Oakland-Hayward, CA (MSA), SANF806UR (BLS LAUS)",
+      "publisher": "Federal Reserve Bank of St. Louis (FRED), data from U.S. Bureau of Labor Statistics",
+      "url": "https://fred.stlouisfed.org/series/SANF806UR",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Unemployment Rate in Seattle-Tacoma-Bellevue, WA (MSA), SEAT653UR (BLS LAUS)",
+      "publisher": "Federal Reserve Bank of St. Louis (FRED), data from U.S. Bureau of Labor Statistics",
+      "url": "https://fred.stlouisfed.org/series/SEAT653UR",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Minimum Wage Ordinance",
+      "publisher": "City and County of San Francisco, Office of Labor Standards Enforcement",
+      "url": "https://www.sf.gov/information--minimum-wage-ordinance",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Minimum Wage Ordinance",
+      "publisher": "City of Seattle Office of Labor Standards",
+      "url": "https://www.seattle.gov/laborstandards/ordinances/minimum-wage",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Temporary visa to work in the U.S.",
+      "publisher": "USAGov",
+      "url": "https://www.usa.gov/temporary-work-visa",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    }
+  ],
+  "factCheckNotes": "Checked 2026-12-22 (independent fact-check). Own arithmetic, single filer, $150,000 wages, no pre-tax deductions: CA taxable $150,000 - $5,706 (standard deduction in FTB 2026 540-ES instructions) = $144,294; 2026 Schedule X: $3,310.88 + 9.3% x $69,097 = $9,736.90; less $153 exemption credit (2025 Form 540, as the 2026 540-ES instructions direct) = $9,583.90. Year mix stated in text: 2026 income tax schedules with 2027 SDI (1.4%, EDD) and 2027 WA Paid Leave (1.2% x 70.7% employee share = 0.8484%, $1,272.60; ESD November 2026 newsletter). WA Cares at the 0.58% statutory maximum (RCW 50B.04.080) = $870; since 1 Jan 2026 the pension funding council may set a lower rate; wacaresfund.wa.gov and paidleave.wa.gov returned 403 on 2026-12-22, so the actual rate is unconfirmed and the text says the figure is the legal maximum. Totals $11,683.90 vs $2,142.60, gap $9,541.30 ($795/month). Rent gaps (ACS 2025 B25031 via cost files): ($2,398-$1,961)x12 = $5,244; ($3,294-$2,597)x12 = $8,364. Muni M pass $86 (rises to $90 on Jan 4, 2027) vs PugetPass $108: $264/yr. Single renter: $9,541 + $5,244 - $264 = $14,521 (with the $90 pass it would be $14,569). Earnings gap $117,501 - $102,737 = $14,764 (pre-tax). Census figures (rents, earnings) taken from the PASS entries in src/content/costs (data.census.gov is JavaScript-only and api.census.gov needs a key, so not re-read directly). Industry shares recomputed from Census Reporter's ACS 2024 1-year C24050 JSON (third-party, labelled in text; 2025 not yet on Census Reporter). NOAA 1991-2020 normals re-read; note SF winter (Dec-Feb) precipitation 13.53 in vs Seattle 15.26 in, so the verdict now says fewer wet days rather than 'much drier' winters. Unemployment: BLS LAUS via FRED (St. Louis Fed), Oct 2026, smoothed SA; next release Dec 30, 2026. EIA now also shows the week of Dec 21, 2026 (SF $5.069, Seattle $4.368); page keeps the Dec 14 figures to match the cost files. Removed unsourced 'Pacific time zone' line. Next updates: FTB 2027 schedules, WA Cares rate (once the site opens), SF Rent Board 2.3% from March 1, 2027, Muni fares Jan 4, 2027, Seattle minimum wage $22.14 Jan 1, 2027, ACS 2026 1-year (Sept 2027).",
+  "factCheck": {
+    "checkedOn": "2026-12-22",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "slug": "new-york-vs-toronto",
+  "cityA": "new-york",
+  "cityB": "toronto",
+  "market": "US",
+  "primaryKeyword": "new york vs toronto cost of living",
+  "secondaryKeywords": [
+    "is toronto cheaper than new york",
+    "rent in toronto vs new york city",
+    "moving from new york to toronto",
+    "new york or toronto take home pay",
+    "toronto vs nyc salary after tax"
+  ],
+  "metaTitle": "Is Toronto cheaper than New York? Rent, tax, pay in 2026",
+  "metaDescription": "New York vs Toronto cost of living: Manhattan and Toronto rents, take-home pay on $100,000 vs CAD 100,000, child care, deposits and jobs, dated December 2026.",
+  "verdict": "A one-bedroom in Manhattan was listed at a median **$4,975 a month** in November 2026 on StreetEasy, while CMHC's October 2026 survey put the average one-bedroom in central Toronto at **CAD 2,005** (about $1,397). That gap drives most of the New York vs. Toronto cost of living question, and it is wider than any difference in tax.\n\n**Toronto suits** renters who want a lower housing bill, families with preschoolers (licensed care in Ontario's program is capped at CAD 22 a day) and anyone who would rather not shop for a health plan. **New York suits** people whose pay rises with the city: on our tax illustration a $100,000 salary keeps about $70,500 after tax, while CAD 100,000 in Toronto keeps about CAD 74,000, which is only around $51,500 at the December 22, 2026 exchange rate. The job market looked firmer in New York too: seasonally adjusted unemployment was 4.7% in the five boroughs in November 2026 against 7.6% in the wider Toronto metro area (different geographies, so a rough signal only). See the full guides to [New York](/cities/new-york/) and [Toronto](/cities/toronto/).",
+  "sections": {
+    "cost": "### What $100,000 in New York and CAD 100,000 in Toronto leave after tax\n\nThe price table compares rents and groceries; it cannot show what payroll takes first. Below is an **illustration**, not tax advice: one single employee, no dependents, wage income only, standard deduction or basic personal amounts, no pre-tax retirement or health deductions, tax year 2026.\n\n| 2026, single filer | New York City, $100,000 | Toronto, CAD 100,000 |\n|---|---|---|\n| Federal income tax | $13,170 | CAD 13,512 |\n| State or provincial income tax | NY State $4,861 | Ontario CAD 5,973 (incl. surtax) |\n| City income tax | NYC $3,441 | none |\n| Social Security and Medicare / CPP and EI | $7,650 | CAD 5,770 |\n| Paid Family Leave / Ontario Health Premium | $412 | CAD 750 |\n| **Total and share of pay** | **$29,533 (29.5%)** | **CAD 26,004 (26.0%)** |\n| **Left to spend** | **about $70,467** | **about CAD 73,996** |\n\nUS figures use the [IRS 2026 brackets and $16,100 standard deduction](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill), the 6.2% and 1.45% payroll rates in [IRS Topic 751](https://www.irs.gov/taxtopics/tc751), the New York State and City rate schedules and $8,000 standard deduction in the [2026 IT-201 instructions](https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm) and New York's [0.432% Paid Family Leave contribution, capped at $411.91](https://paidfamilyleave.ny.gov/2026). New York's small disability-insurance deduction is left out. On the Toronto side, Ontario's 2026 brackets (5.05% and 9.15% at this income), CAD 12,989 basic personal amount and surtax come from the [Ontario Ministry of Finance](https://data.ontario.ca/dataset/personal-income-tax-rates-and-credits); the CAD 750 health premium is set by section 24 of Ontario's [Taxation Act, 2007](https://www.ontario.ca/laws/statute/07t11); EI is 1.63% up to CAD 68,900, as confirmed in the federal Chief Actuary's [2027 EI report](https://www.osfi-bsif.gc.ca/en/oca/actuarial-reports/2027-actuarial-report-employment-insurance-premium-rate). The federal brackets (14% to 33%), CAD 16,452 federal basic personal amount and 2026 CPP rates (5.95% up to CAD 74,600, plus CPP2) are from [TaxTips.ca](https://www.taxtips.ca/taxrates/canada.htm), an independent tax site ([CPP page](https://www.taxtips.ca/cpp-qpp-and-ei/cpp-qpp-contribution-rates.htm)), because the Canada Revenue Agency's pages would not open for us. Smaller credits such as the Canada employment amount are left out, so Toronto tax is slightly overstated.\n\nThe lesson: Toronto's take is lower as a share, but the paycheck itself is usually smaller. CAD 100,000 was worth about $69,664 on December 22, 2026, using the [ECB euro reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) (USD 1.0690 and CAD 1.5345 per euro, so $1 = CAD 1.4355).\n\n### Health insurance and child care, the two lines the table leaves out\n\nIn New York, health cover comes through your job or the state marketplace. KFF's [2026 Employer Health Benefits Survey](https://www.kff.org/health-costs/2026-employer-health-benefits-survey/) found covered workers nationwide paid on average $1,672 a year for single cover and $7,471 for family cover. Without an employer plan, the lowest-cost bronze plan averaged $672 a month across New York State for 2027 ([KFF](https://www.kff.org/affordable-care-act/state-indicator/average-marketplace-premiums-by-metal-tier/)). Ontario says there is [no longer a waiting period for OHIP](https://www.ontario.ca/page/apply-ohip-and-get-health-card); eligible new residents are covered from the start, provided they meet its physical-presence rules (153 days in the first 183).\n\nChild care is where Toronto pulls furthest ahead. Ontario's [fee cap for programs in the Canada-wide system](https://www.ontario.ca/page/canada-ontario-early-years-and-child-care-agreement) has been CAD 22 a day since January 1, 2025, roughly CAD 477 a month on 21.7 working days (our arithmetic). New York's market rate for full-time center care for a child under 18 months is $500 a week, about $2,167 a month ([ACS Form FS-023](https://www.nyc.gov/assets/acs/pdf/earlycare/2024/FS023.pdf), effective October 2024); that is a state subsidy ceiling, not an average price. Our [family budget for New York](/cost-of-living/family-budget-new-york/) shows how that fits a full household.",
+    "housing": "### Why the rent gap is even wider than the table suggests\n\nThe two rent lines in our table are not built the same way. New York's center and outer figures are StreetEasy **asking** rents for new listings in November 2026: $4,975 for a one-bedroom in Manhattan and $2,814 in Queens. Toronto's are CMHC **survey averages** for October 2026 across purpose-built rental buildings, which include tenants who moved in years ago: CAD 2,005 in central Toronto, CAD 1,633 in the rest of the city and CAD 1,748 for the metro area ([CMHC Toronto data tables](https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb)). CMHC's figures exclude condominiums rented out by individual owners, a separate market that this survey does not price.\n\nNew York has a like-for-like sitting-tenant number too: the Census Bureau's [2025 American Community Survey](https://data.census.gov/table/ACSDT1Y2025.B25031?g=160XX00US3651000) put the median gross rent for a one-bedroom across the five boroughs at $1,804, utilities included. That figure is low because it counts every sitting tenant, rent-stabilized apartments included. A newcomer rarely lands one of those, so plan around asking rents in New York and expect Toronto listings to sit above CMHC's averages.\n\n### Deposits and fees on signing\n\n| | New York | Toronto (Ontario) |\n|---|---|---|\n| Deposit limit | One month's rent; no last month's rent on top | Rent deposit up to one month, used for the last month |\n| Damage or pet deposit | Counts toward the one-month limit | Not allowed: the rent deposit is the only security deposit allowed (s. 105) |\n| Interest on the deposit | Buildings with six or more units must hold it in an interest-bearing account; landlord may keep 1% a year | Paid yearly at the rent increase guideline rate (s. 106(6)) |\n\nSources: the New York Attorney General's [Residential Tenants' Rights Guide](https://ag.ny.gov/publications/residential-tenants-rights-guide); section 106 of Ontario's [Residential Tenancies Act, 2006](https://www.ontario.ca/laws/statute/06r17); [Renting in Ontario: your rights](https://www.ontario.ca/page/renting-ontario-your-rights), which also says landlords of most private units must use Ontario's standard lease. In New York, a landlord can charge no more than $20 for a credit and background check, and must return a deposit on a non-regulated unit within 14 days with an itemized list of any deductions.\n\n### Rent increases once you are in\n\nNew York's Rent Guidelines Board [set 0% for both one-year and two-year stabilized leases](https://rentguidelinesboard.cityofnewyork.us/2026-27-apartment-loft-order-58/) starting between October 1, 2026 and September 30, 2027. Market-rate apartments have no cap. Ontario's [rent increase guideline](https://www.ontario.ca/page/residential-rent-increases) is 1.9% for 2027 (2.1% in 2026), with 90 days' written notice, but it does not cover units first occupied after November 15, 2018, which includes most newer condos. Ask about the building's age before you sign. Our guides on [renting in Toronto as a newcomer](/housing/renting-in-toronto-newcomer/) and [renting a US apartment with no credit history](/housing/renting-apartment-us-no-credit-history/) cover the credit-check problem on each side.",
+    "lifestyle": "### Same time zone, but January in Toronto is about 8°F colder\n\nBoth cities run on Eastern Time, so a move between them changes nothing about calls with family or colleagues. Winter is where they differ. On the 1991–2020 normals, Central Park's January daily average is 33.7°F (0.9°C) ([National Weather Service](https://www.weather.gov/media/okx/Climate/CentralPark/nycnormals.pdf)), against −3.5°C (25.7°F) at the downtown Toronto station ([Environment and Climate Change Canada](https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=toronto&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6158350&dispBack=0)). Toronto's normals show 34.7 cm of snow in January, 28.8 cm in February and 25.9 cm in December; across the season that adds up to about 122 cm (48 inches), against a seasonal average of 29.8 inches at Central Park. Toronto is drier overall at 822.7 mm of precipitation a year, compared with 49.52 inches (about 1,258 mm) in New York.\n\nSummers favor Toronto if you dislike heat. Toronto's July daily maximum is 27.0°C (80.6°F); Central Park's July average high is 84.9°F, and its July daily average of 77.5°F is about 5°F warmer than Toronto's 22.5°C (72.5°F). Celsius and Fahrenheit conversions are ours.\n\n### Getting around without a car\n\nThe two fare systems have converged:\n\n- **New York**: $3.00 a ride on subway and local bus, with one free transfer within two hours; tap the same card or phone and you pay no more than $35 in any seven-day period ([MTA](https://www.mta.info/fares-tolls/subway-bus)).\n- **Toronto**: CAD 3.30 a ride on PRESTO or a bank card, and further taps within two hours are not charged. After 47 paid fares in a calendar month the rest are free, so a heavy rider tops out at CAD 155.10 a month. Most TTC monthly passes ended on August 31, 2026 ([TTC](https://www.ttc.ca/Fares-and-passes)).\n\nAt the weekly cap, 30 days of heavy riding in New York costs up to about $150 ($35 x 30 / 7, our arithmetic), against CAD 155.10, or about $108, in Toronto.\n\n### The US tax return that follows Americans north\n\nAmericans in Toronto still file US tax returns every year; our guide to [US taxes for Americans abroad](/money/us-taxes-americans-abroad/) explains what that involves, and [moving from the US to Canada](/relocation/moving-us-to-canada/) covers the first weeks. Canadians heading the other way should start with the [moving to the USA checklist](/relocation/moving-to-usa-checklist/).",
+    "career": "### A 4.7% jobless rate in New York against 7.6% in Toronto\n\nThe [New York State Department of Labor](https://dol.ny.gov/labor-statistics-new-york-city-region) put New York City's seasonally adjusted unemployment rate at 4.7% in November 2026, unchanged from October. Statistics Canada's [Labour Force Survey](https://www150.statcan.gc.ca/n1/daily-quotidien/261204/t008a-eng.htm) for the same month put the Toronto census metropolitan area at 7.6%, up from 7.4% in October. The areas differ (the five boroughs against a metro area of about 6.1 million people aged 15 and over), so treat it as a broad signal rather than an exact comparison. Still, a three-point gap is large, and Ontario's provincial rate was 7.2% in November ([Table 3](https://www150.statcan.gc.ca/n1/daily-quotidien/261204/t003a-eng.htm)).\n\nNew York's private sector added 18,900 jobs in the year to November 2026, reaching 4,254,600. The New York State Department of Labor reports the biggest gains in private education and health services (+16,900) and in trade, transportation and utilities (+10,000); leisure and hospitality lost 11,400.\n\n### Similar median pay, in different currencies\n\nThe headline medians look almost identical until you notice the currency:\n\n- **New York City**: $73,622 median earnings for full-time, year-round workers living in the city, from the [2025 American Community Survey](https://data.census.gov/table/ACSST1Y2025.S2001?g=160XX00US3651000).\n- **Toronto CMA**: CAD 74,600 median employment income for full-year, full-time workers in 2024, from [Statistics Canada table 11-10-0240-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110024001). That is about $51,970 at the December 22, 2026 ECB rate.\n\nThe years differ by one, but the point stands: a Toronto offer in Canadian dollars needs to be about 1.44 times a New York offer to match it on paper, before the rent and tax differences in this comparison. Our guide to [comparing job offers across countries](/cost-of-living/compare-job-offers-across-countries/) walks through that calculation. Wage floors are close: New York City's minimum wage is $17.00 an hour in 2026, Ontario's CAD 17.95 since October 1, 2026.\n\n### Who can work where\n\nNeither move comes with a right to work. Canada's immigration department says most foreign workers need a work permit, often backed by a Labour Market Impact Assessment or an offer submitted through the IRCC Employer Portal ([IRCC](https://www.cic.gc.ca/english/helpcentre/answer.asp?qnum=161&top=17), page updated December 14, 2026). Chapter 16 of the [Canada-United States-Mexico Agreement](https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/16.aspx?lang=eng) sets out temporary entry for professionals in listed occupations, such as engineers, computer systems analysts and management consultants, usually with a bachelor's degree; it applies in both directions. Our guide to [finding a job in Canada from abroad](/career/job-in-canada-from-abroad/) covers the search itself.\n\nVisa and work-permit rules change often: check the official government site before making plans."
+  },
+  "sources": [
+    {
+      "title": "StreetEasy Data Dashboard: Median Asking Rent, 1 bedroom (November 2026, via site cost file)",
+      "publisher": "StreetEasy",
+      "url": "https://cdn-charts.streeteasy.com/rentals/OneBd/medianAskingRent_OneBd.zip",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Rental Market Survey 2026, Toronto data tables, Table 1.1.2",
+      "publisher": "Canada Mortgage and Housing Corporation (CMHC)",
+      "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "American Community Survey 2025 1-year, Table B25031: Median Gross Rent by Bedrooms, New York city",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://data.census.gov/table/ACSDT1Y2025.B25031?g=160XX00US3651000",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "American Community Survey 2025 1-year, Table S2001: Earnings, New York city",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://data.census.gov/table/ACSST1Y2025.S2001?g=160XX00US3651000",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Table 11-10-0240-01: Distribution of employment income of individuals by gender and work activity",
+      "publisher": "Statistics Canada",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110024001",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "Euro foreign exchange reference rates, 22 December 2026",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "IRS releases tax inflation adjustments for tax year 2026",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Topic no. 751, Social Security and Medicare withholding rates",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/taxtopics/tc751",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Instructions for Form IT-201 (2026): NYS and NYC tax rate schedules",
+      "publisher": "New York State Department of Taxation and Finance",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "New York Paid Family Leave Updates for 2026",
+      "publisher": "New York State Paid Family Leave",
+      "url": "https://paidfamilyleave.ny.gov/2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Canada's 2026 & 2027 Federal Tax Rates & Tax Brackets",
+      "publisher": "TaxTips.ca",
+      "url": "https://www.taxtips.ca/taxrates/canada.htm",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "CPP and QPP contribution rates",
+      "publisher": "TaxTips.ca",
+      "url": "https://www.taxtips.ca/cpp-qpp-and-ei/cpp-qpp-contribution-rates.htm",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Personal income tax rates and credits, 2026 (Ontario Data Catalogue)",
+      "publisher": "Ontario Ministry of Finance",
+      "url": "https://data.ontario.ca/dataset/personal-income-tax-rates-and-credits",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Taxation Act, 2007, S.O. 2007, c. 11, Sched. A, s. 24 (Ontario Health Premium)",
+      "publisher": "Government of Ontario (e-Laws)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2027 Actuarial Report on the Employment Insurance Premium Rate",
+      "publisher": "Office of the Chief Actuary, Office of the Superintendent of Financial Institutions",
+      "url": "https://www.osfi-bsif.gc.ca/en/oca/actuarial-reports/2027-actuarial-report-employment-insurance-premium-rate",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026 Employer Health Benefits Survey",
+      "publisher": "KFF",
+      "url": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Average Monthly Marketplace Premiums by Metal Tier (2027)",
+      "publisher": "KFF State Health Facts",
+      "url": "https://www.kff.org/affordable-care-act/state-indicator/average-marketplace-premiums-by-metal-tier/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Apply for OHIP and get a health card",
+      "publisher": "Government of Ontario",
+      "url": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Canada-Ontario Early Years and Child Care Agreement",
+      "publisher": "Government of Ontario",
+      "url": "https://www.ontario.ca/page/canada-ontario-early-years-and-child-care-agreement",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Form FS-023: Child care market rates, effective October 1, 2024",
+      "publisher": "NYC Administration for Children's Services",
+      "url": "https://www.nyc.gov/assets/acs/pdf/earlycare/2024/FS023.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Residential Tenants' Rights Guide",
+      "publisher": "New York State Office of the Attorney General",
+      "url": "https://ag.ny.gov/publications/residential-tenants-rights-guide",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026-27 Apartment/Loft Order #58",
+      "publisher": "NYC Rent Guidelines Board",
+      "url": "https://rentguidelinesboard.cityofnewyork.us/2026-27-apartment-loft-order-58/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Residential Tenancies Act, 2006, S.O. 2006, c. 17",
+      "publisher": "Government of Ontario (e-Laws)",
+      "url": "https://www.ontario.ca/laws/statute/06r17",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Residential rent increases",
+      "publisher": "Government of Ontario",
+      "url": "https://www.ontario.ca/page/residential-rent-increases",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Renting in Ontario: your rights",
+      "publisher": "Government of Ontario",
+      "url": "https://www.ontario.ca/page/renting-ontario-your-rights",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Normals and Extremes, Central Park, NY (1991-2020 normals)",
+      "publisher": "National Weather Service, New York, NY",
+      "url": "https://www.weather.gov/media/okx/Climate/CentralPark/nycnormals.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Canadian Climate Normals 1991-2020: Toronto (City)",
+      "publisher": "Environment and Climate Change Canada",
+      "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=toronto&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6158350&dispBack=0",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Labor Statistics for the New York City Region",
+      "publisher": "New York State Department of Labor",
+      "url": "https://dol.ny.gov/labor-statistics-new-york-city-region",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Labour Force Survey, November 2026, Table 8: Montréal, Toronto and Vancouver CMAs",
+      "publisher": "Statistics Canada",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/t008a-eng.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "What do I need to work in Canada?",
+      "publisher": "Immigration, Refugees and Citizenship Canada",
+      "url": "https://www.cic.gc.ca/english/helpcentre/answer.asp?qnum=161&top=17",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "CUSMA Chapter 16: Temporary Entry for Business Persons",
+      "publisher": "Global Affairs Canada",
+      "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/16.aspx?lang=eng",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Subway and bus fares",
+      "publisher": "Metropolitan Transportation Authority (MTA)",
+      "url": "https://www.mta.info/fares-tolls/subway-bus",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Fares and passes",
+      "publisher": "Toronto Transit Commission (TTC)",
+      "url": "https://www.ttc.ca/Fares-and-passes",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Labour Force Survey, November 2026, Table 3: Labour force characteristics by province",
+      "publisher": "Statistics Canada",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/t003a-eng.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    }
+  ],
+  "factCheckNotes": "Independent check December 22, 2026. Own arithmetic re-run: ECB December 22, 2026 (USD 1.0690, CAD 1.5345 per EUR; $1 = CAD 1.4355): CAD 2,005 = $1,397; 100,000 = $69,664; 74,600 = $51,969; 73,996 = $51,548; 155.10 = $108.05. NYC, tax year 2026 single: federal on $83,900 = $13,170; FICA $7,650; NYS on $92,000 (SD $8,000; AGI under $107,650 so plain schedule) = 4,191 + 5.9% x 11,350 = 4,860.65; NYC = 1,813 + 3.876% x 42,000 = 3,440.92; PFL capped $411.91; total 29,533.48, net 70,466.52. NY SDI omitted. Toronto: CPP 4,230.45 + CPP2 416 + EI 1,123.07 = 5,769.52; taxable 98,873; federal 13,511.74; Ontario 6,837.35 - 5.05% x 17,631.52 = 5,946.96 + surtax 20% x 128.96 = 25.79 -> 5,972.75; OHP 750 (Taxation Act s. 24: 600 + 25% of income over 72,000, max 750 below 200,000); total 26,004.01, net 73,995.99. Canada employment amount omitted. Official status of inputs: Ontario brackets, BPA 12,989 and surtax thresholds confirmed in the Ontario Ministry of Finance 2026 XLSX on data.ontario.ca; OHP confirmed in Taxation Act, 2007 s. 24 (e-Laws); EI 1.63%/68,900 confirmed in OSFI Chief Actuary 2027 EI report; federal brackets, federal BPA and CPP only from TaxTips.ca (THIRD_PARTY, labelled) because canada.ca, cra-arc.gc.ca and laws-lois.justice.gc.ca were blocked. Corrected: MTA cap wording (the '12 rides' claim is not on the MTA page; $35 per 7 days is); TTC 'most' monthly passes ended August 31, 2026; removed unsourced 'one million rent-stabilized apartments', unsourced 'no standard lease' row and 'more space for the rent' claims; KFF employer figures labelled national; Ontario 7.2% now cited to LFS Table 3; unemployment geographies flagged in verdict. Could not re-open on recheck: StatCan table 11-10-0240-01 (403) and ACS FS-023 PDF (403); figures match PASS cost-file entries. Toronto snowfall total 122.4 cm is our sum of monthly normals (ECCC gives no annual snowfall for this station). Next: LFS December 2026 (early January 2027), NY DOL monthly, IRS/NYS/CRA 2027 schedules from January 1, 2027, RGB vote June 2027, NY PFL 2027 rate, Ontario 2028 rent guideline (summer 2027).",
+  "factCheck": {
+    "checkedOn": "2026-12-22",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

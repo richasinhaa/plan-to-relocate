@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ToolShell } from "../_layout-parts";
 import { CityComparison, type CityOption } from "@/components/tools/city-comparison";
 import { cityFigures } from "@/lib/tools/city-options";
-import { comparisonReady, latestRates } from "@/lib/data";
+import { comparisonReady, latestRates, publishedComparisons } from "@/lib/data";
 import { pageMetadata } from "@/lib/seo";
 import { comparisonCityCount } from "@/lib/tools/ready";
 import { TOOLS } from "@/lib/tools/registry";
@@ -19,7 +19,7 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 
 export default async function Page({ searchParams }: Props) {
   const { a, b } = await searchParams;
-  const [cities, rates] = await Promise.all([cityFigures(), latestRates()]);
+  const [cities, rates, written] = await Promise.all([cityFigures(), latestRates(), publishedComparisons()]);
   const isReady = (c: (typeof cities)[number]) => comparisonReady(c.figures.map((f) => ({ definition: { category: f.category } })));
   const options: CityOption[] = cities.filter(isReady);
   const upcoming = cities.filter((c) => !isReady(c)).map((c) => c.name);
@@ -39,7 +39,7 @@ export default async function Page({ searchParams }: Props) {
         </>
       }
     >
-      <CityComparison cities={options} upcoming={upcoming} rates={rates} initialA={a} initialB={b} />
+      <CityComparison cities={options} upcoming={upcoming} guides={written.map((c) => c.slug)} rates={rates} initialA={a} initialB={b} />
     </ToolShell>
   );
 }

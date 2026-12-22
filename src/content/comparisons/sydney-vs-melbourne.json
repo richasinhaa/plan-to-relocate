@@ -1,0 +1,199 @@
+{
+  "slug": "sydney-vs-melbourne",
+  "cityA": "sydney",
+  "cityB": "melbourne",
+  "market": "AU",
+  "primaryKeyword": "sydney vs melbourne cost of living",
+  "secondaryKeywords": [
+    "is melbourne cheaper than sydney",
+    "rent in sydney vs melbourne 2027",
+    "moving from sydney to melbourne for lower rent",
+    "sydney or melbourne salary after tax",
+    "which is cheaper to live in sydney or melbourne"
+  ],
+  "metaTitle": "Is Melbourne cheaper than Sydney? Rent, pay and tax in 2027",
+  "metaDescription": "Sydney vs Melbourne cost of living: a $200 weekly rent gap against a $98 after-tax pay gap, plus bonds, fares from 2027, climate and jobs data.",
+  "verdict": "Melbourne is the cheaper city to rent in, and Sydney pays more; the rent gap is wider than the pay gap. On the Sydney vs Melbourne cost of living question, the clearest dated numbers are these: Cotality, a private property-data firm, put Melbourne's median rent at $641 a week in June 2026, $200 a week below Sydney's $841. The ABS put median full-time earnings at $95,992 a year in Greater Sydney and $88,475 in Greater Melbourne in August 2025, a gap of about $98 a week after federal income tax and the Medicare levy (our arithmetic, below).\n\nSo Sydney suits people whose job, industry or salary offer is clearly better there, or who value a warmer winter and the harbor. Melbourne suits renters on a typical income, households for whom rent is the biggest bill, and anyone happy to trade some winter warmth for lower rent. One caution: Victoria's labor market was weaker in November 2026, with unemployment at 5.3% against 4.6% in New South Wales (ABS, seasonally adjusted).",
+  "sections": {
+    "cost": "### Where a typical salary ends up in each city\nAustralia's income tax and the Medicare levy are federal, so the same salary is taxed the same way in Sydney and Melbourne. What differs is what each city typically pays and what it charges you to live there.\n\nFor tax year 2026–27, the 16% rate on income between $18,201 and $45,000 fell to 15% from July 1, 2026 (Schedule 7 of the [Income Tax Rates Act 1986](https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html), as announced by [Treasury Ministers on March 25, 2025](https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/new-cost-living-tax-cuts-under-labor)); the 30% rate on income from $45,001 to $135,000 is unchanged from 2024–25 ([Treasury](https://treasury.gov.au/tax-cuts)). The Medicare levy is 2% of taxable income under section 6 of the [Medicare Levy Act 1986](https://www.legislation.gov.au/C2004A03351/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html).\n\nIllustration, assuming a resident taxpayer whose taxable income equals the city's median full-time earnings ([ABS Employee Earnings, August 2025, Table 2](https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/employee-earnings/aug-2025/63370_Table02.xlsx)), no offsets, no deductions and no Medicare levy surcharge:\n\n| | Greater Sydney | Greater Melbourne |\n|---|---|---|\n| Median full-time earnings | $95,992 | $88,475 |\n| Income tax, 2026–27 rates | $19,318 | $17,063 |\n| Medicare levy (2%) | $1,920 | $1,770 |\n| Left after tax | $74,755 | $69,643 |\n\nThe Sydney earner keeps about $5,111 more a year, close to $98 a week. Cotality's June 2026 figures put Sydney's median rent $200 a week above Melbourne's (see Housing). On these assumptions, the typical Sydney pay premium covers roughly half the typical rent premium. That is the core of the comparison: on these figures, a renter on the median wage paying the median rent ends up about $102 a week better off in Melbourne, so a Sydney offer would need to be worth roughly $200 a week more after tax just to break even.\n\n### Prices that are rising faster in Sydney\nIn the 12 months to October 2026, the ABS Consumer Price Index rose 5.1% in Sydney and 4.4% in Melbourne; rents in the CPI rose 3.4% and 2.4% respectively ([ABS CPI, October 2026](https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release)). Electricity was up 25.2% nationally over the same year, largely because Commonwealth electricity rebates ended, the ABS says, so expect higher power bills in both cities.\n\n### What the price table leaves out\n- **Transit after January 1, 2027.** Victoria's half-price fares run until January 1, 2027 inclusive ([Victorian Fares and Ticketing Conditions](https://www.vic.gov.au/sites/default/files/2026-10/Victorian-Fares-and-Ticketing-Conditions-for-13.10.2026.docx)). From January 2, a full-fare 30-day Zone 1+2 myki Pass works out at $205.20, close to the $216.67 monthly ceiling implied by Sydney's $50 weekly Opal cap. Sydney's off-peak and Friday-to-Sunday discounts can bring a light user well below that.\n- **A GP visit.** Private fees vary by clinic. Our sample clinics charge $110 to $132 in Darlinghurst and $93 in Footscray before the Medicare rebate; some practices bulk-bill. Check [Medicare for newcomers](/lifestyle/medicare-newcomers-australia/) to see whether you are covered.\n- **Childcare.** Our Sydney figure is a council-run center at $192.75 a day before the Child Care Subsidy; we have no verified Melbourne equivalent yet. See [childcare costs abroad](/education/childcare-costs-abroad/).\n\nFor line-by-line budgets, read [the salary needed in Sydney](/cost-of-living/salary-to-live-comfortably-sydney/) and [in Melbourne](/cost-of-living/salary-to-live-comfortably-melbourne/), or run your own numbers in the [salary and living expense calculator](/tools/salary-living-expense-calculator/).",
+    "housing": "### Why the rent table shows Sydney only\nThe price table above has Sydney rents but no Melbourne rents, and that is deliberate. Sydney's figures come from the NSW Department of Communities and Justice [Rent and Sales Report for the September 2026 quarter](https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/families-and-communities-statistics/housing-and-rent-sales/rent-tables-september-2026-quarter.xlsx), built from bonds lodged with NSW Fair Trading. Victoria's equivalent, the Homes Victoria Rental Report based on Residential Tenancies Bond Authority data, is listed on the [DataVic catalog](https://discover.data.vic.gov.au/en_AU/dataset/rental-report-quarterly-quarterly-median-rents-by-lga) (latest edition: June quarter 2026; catalog entry last updated November 4, 2026), but the file is hosted on a Victorian government site we could not reach on December 22, 2026. Rather than guess, we have left Melbourne rents out of the table.\n\nThe best comparable figures we could open are private-sector ones. [Cotality](https://www.cotality.com/au/insights/articles/rental-growth-accelerates-annually-as-perth-and-brisbane-close-the-gap-to-sydney), a property-data company, put the median rent at $841 a week in Sydney and $641 in Melbourne in June 2026. Its [September quarter review](https://www.cotality.com/au/insights/articles/rental-growth-loses-momentum-as-vacancy-rates-rise) had Sydney at $843 a week, with Sydney the only capital where rents fell over the quarter (down 0.4%). Treat these as a private dataset built on a different method from the government bond data.\n\nOn the official Sydney numbers, a one-bedroom unit on a new bond had a median of $810 a week in the City of Sydney and $680 in the middle-ring suburbs in July–September 2026.\n\n### Bonds and upfront cash\n- **New South Wales:** the bond is capped at four weeks' rent, rent in advance at two weeks, and a holding fee at one week ([NSW Government](https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving)). On a $700-a-week unit, that is up to $2,800 bond plus $1,400 in advance.\n- **Victoria:** a bond usually cannot exceed one month's rent unless the rent is over $900 a week, and it must be lodged with the RTBA ([Consumer Affairs Victoria, updated September 28, 2026](https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/bond/bond-payments-and-amounts)). On a $640-a-week home (close to Cotality's Melbourne median), one month is about $2,773.\n\n### Rent rises and moving between rentals\nBoth states now limit increases to once every 12 months in most cases ([NSW](https://www.nsw.gov.au/housing-and-construction/rules/when-and-how-rent-can-be-increased); [Victoria](https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/rent/rent-increases)). Victoria requires 90 days' written notice of an increase. NSW has ended no-grounds terminations and since August 10, 2026 has offered optional Smart Rental Bonds, which let tenants transfer an existing bond when moving within NSW and reduce the need to pay a second bond up front ([NSW Fair Trading](https://www.nsw.gov.au/departments-and-agencies/fair-trading/news/changes-to-rental-laws)); Victoria has a Portable Rental Bond Scheme.\n\nNewcomers without a local rental history should read [what Sydney agents ask for](/housing/renting-in-sydney-guide/) and [upfront rent costs](/housing/upfront-rent-costs-moving-abroad/) before applying.",
+    "lifestyle": "### Two very different winters\nSummer is almost identical: January's mean daily maximum is 26.5°C in Sydney and 26.3°C in Melbourne on the Bureau of Meteorology's 1981–2010 averages, published through the WMO ([Sydney](https://worldweather.wmo.int/en/city.html?cityId=300); [Melbourne](https://worldweather.wmo.int/en/city.html?cityId=301)). Winter is where they part. July averages a high of 17.4°C in Sydney and 14.2°C in Melbourne, and Melbourne has 14.4 rain days that month.\n\nRain runs the other way from what many people expect. Sydney's monthly averages add up to about 1,223 mm a year, roughly double Melbourne's 602 mm, but Melbourne's is spread over slightly more rain days (about 139 a year against 134), so a typical wet day in Melbourne brings less than half the rain of one in Sydney. If cool, damp winters bother you, a July visit before signing a lease will tell you more than any average. Our guide to [how climate should factor into where you live](/lifestyle/climate-choosing-where-to-live/) helps you weigh it.\n\n### Getting around without a car\nSydney's Opal network mixes metro, trains, buses, light rail and ferries, with fares by distance and a 30% off-peak discount. A 0–10 km metro or train trip costs $4.33 at peak, and an adult never pays more than $50 a week ([Transport for NSW](https://transportnsw.info/tickets-fares/fares/adult-opal-fares)). Melbourne's myki network of trains, trams and buses has a Free Tram Zone in the center and two metropolitan fare zones. Both cities sprawl, and the [Melbourne city guide](/cities/melbourne/) notes that in the fast-growing new estates of the outer west, schools, shops and transport are still catching up and commutes can be long. Our [Sydney guide](/cities/sydney/) covers the ferry and metro options.\n\n### Growth and who is arriving\nMelbourne grew faster in 2024–25: up 105,030 people (2.0%) to 5,435,590, against 75,230 (1.4%) for Sydney's 5,638,830 ([ABS Regional population](https://www.abs.gov.au/statistics/people/population/regional-population/latest-release)). Both drew most of that growth from overseas migration, about 81,000 people for Melbourne and 78,000 for Sydney. The telling difference is domestic movement: Sydney lost a net 33,282 residents to the rest of Australia, Melbourne 8,554. The ABS figures do not say why people moved.\n\n### Time zone and safety\nBoth cities keep the same clock, including daylight saving (UTC+11 in summer on the WMO city pages), so the move changes nothing for calls home. We do not rank either city on safety. For New South Wales, the [Bureau of Crime Statistics and Research](https://www.bocsar.nsw.gov.au/) publishes local data; Victoria's crime statistics site did not open for us on December 22, 2026, so check it directly rather than relying on reputation.\n\nCulture is a matter of taste. Melbourne leans toward laneway cafés, live music and major sporting events; Sydney toward beaches, the harbor and outdoor weekends.",
+    "career": "### Pay: Sydney ahead by about 8.5%\nThe ABS's Employee Earnings survey for August 2025 (released December 12, 2025) put median weekly earnings for full-time employees at $1,846 in Greater Sydney and about $1,701 in Greater Melbourne. Annualized, that is $95,992 against $88,475, a gap of 8.5%. These are medians in each employee's main job, so a single sector can look quite different; compare actual offers, not city averages.\n\nThe legal floor is the same everywhere: the National Minimum Wage has been $26.44 an hour, or $1,004.90 for a 38-hour week, since July 1, 2026 ([Study Australia, Australian Government](https://www.studyaustralia.gov.au/en/tools-and-resources/news/australian-minimum-wage-increase)), and most jobs are covered by an award that sets minimum rates for that industry or occupation.\n\n### Job market: Victoria softer in late 2026\nIn November 2026 the seasonally adjusted unemployment rate was 4.6% in New South Wales and 5.3% in Victoria, against 4.8% nationally ([ABS Labour Force, released December 17, 2026](https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release)). These are state figures, not city ones, and the ABS noted it adjusted the weighting of about 1,380 Victorian respondents that month, so read one month's numbers with care. Still, if you are moving without a job lined up, the gap between the two states is worth watching in the next monthly releases.\n\n### Where the work is\nSydney's guide lists finance, professional services, technology, health and education as major employers, and Greater Sydney is the larger city, with 5,638,830 residents in June 2025 against Greater Melbourne's 5,435,590. Melbourne's draws on health, education, professional services, construction and the public sector. City-wide medians cannot tell you what your own field pays in each city, so compare job ads and salary bands for your role. If you work remotely for an employer elsewhere, Melbourne's lower rent makes the same salary go further.\n\n### Work rights\nWork rights come from your visa, which is issued by the federal Department of Home Affairs rather than by New South Wales or Victoria, so check your visa conditions before choosing a city. If you are coming from overseas, start with [working in Australia](https://immi.homeaffairs.gov.au/visas/working-in-australia) on the official site. Visa and work-permit rules change often: check the official government site before making plans. Then work through the [first week in Australia checklist](/relocation/first-week-in-australia-checklist/) for your Tax File Number and bank account, and use the [city comparison tool](/tools/city-comparison/) to test a specific offer."
+  },
+  "sources": [
+    {
+      "title": "Employee Earnings, August 2025, Table 2 (released December 12, 2025)",
+      "publisher": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/employee-earnings/aug-2025/63370_Table02.xlsx",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Consumer Price Index, Australia, October 2026 (incl. Table 11, rents by capital city)",
+      "publisher": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Labour Force, Australia, November 2026",
+      "publisher": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Regional population, 2024-25 financial year",
+      "publisher": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/statistics/people/population/regional-population/latest-release",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "New cost of living tax cuts under Labor (joint media release, March 25, 2025)",
+      "publisher": "Treasury Ministers, Australian Government",
+      "url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/new-cost-living-tax-cuts-under-labor",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Tax cuts to help with the cost of living (rates and thresholds from 2024-25)",
+      "publisher": "The Treasury",
+      "url": "https://treasury.gov.au/tax-cuts",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Income Tax Rates Act 1986, compilation in force from July 1, 2026, Schedule 7",
+      "publisher": "Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Medicare Levy Act 1986, compilation in force from July 1, 2026, section 6",
+      "publisher": "Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2004A03351/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Rent and Sales Report, rent tables September 2026 quarter",
+      "publisher": "NSW Department of Communities and Justice",
+      "url": "https://dcj.nsw.gov.au/content/dam/dcj/dcj-website/documents/about-us/families-and-communities-statistics/housing-and-rent-sales/rent-tables-september-2026-quarter.xlsx",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Rental Report - Quarterly: Quarterly Median Rents by LGA (catalog entry)",
+      "publisher": "DataVic / Homes Victoria",
+      "url": "https://discover.data.vic.gov.au/en_AU/dataset/rental-report-quarterly-quarterly-median-rents-by-lga",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Signing a lease and moving in",
+      "publisher": "NSW Government (NSW Fair Trading)",
+      "url": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "When and how rent can be increased",
+      "publisher": "NSW Government (NSW Fair Trading)",
+      "url": "https://www.nsw.gov.au/housing-and-construction/rules/when-and-how-rent-can-be-increased",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Changes to rental laws",
+      "publisher": "NSW Fair Trading",
+      "url": "https://www.nsw.gov.au/departments-and-agencies/fair-trading/news/changes-to-rental-laws",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Bond amounts and payments",
+      "publisher": "Consumer Affairs Victoria",
+      "url": "https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/bond/bond-payments-and-amounts",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Rent increases",
+      "publisher": "Consumer Affairs Victoria",
+      "url": "https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/rent/rent-increases",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Rental growth accelerates annually as Perth and Brisbane close the gap to Sydney (July 9, 2026)",
+      "publisher": "Cotality",
+      "url": "https://www.cotality.com/au/insights/articles/rental-growth-accelerates-annually-as-perth-and-brisbane-close-the-gap-to-sydney",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Rental growth loses momentum as vacancy rates rise (October 9, 2026)",
+      "publisher": "Cotality",
+      "url": "https://www.cotality.com/au/insights/articles/rental-growth-loses-momentum-as-vacancy-rates-rise",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Adult Opal fares",
+      "publisher": "Transport for NSW",
+      "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Victorian Fares and Ticketing Conditions (effective October 13, 2026)",
+      "publisher": "Victorian Government",
+      "url": "https://www.vic.gov.au/sites/default/files/2026-10/Victorian-Fares-and-Ticketing-Conditions-for-13.10.2026.docx",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "World Weather Information Service: Sydney (Bureau of Meteorology data)",
+      "publisher": "World Meteorological Organization",
+      "url": "https://worldweather.wmo.int/en/city.html?cityId=300",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "World Weather Information Service: Melbourne (Bureau of Meteorology data)",
+      "publisher": "World Meteorological Organization",
+      "url": "https://worldweather.wmo.int/en/city.html?cityId=301",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "The 2026 Australian minimum wage increase",
+      "publisher": "Study Australia (Austrade, Australian Government)",
+      "url": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/australian-minimum-wage-increase",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Working in Australia",
+      "publisher": "Department of Home Affairs",
+      "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "NSW Bureau of Crime Statistics and Research",
+      "publisher": "NSW Government",
+      "url": "https://www.bocsar.nsw.gov.au/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    }
+  ],
+  "factCheckNotes": "Independent check Dec 22, 2026: all 24 sources reopened. Cotality July 9, 2026 review confirms June 2026 medians Sydney $841/wk, Melbourne $641/wk, '$200 a week cheaper'; Oct 9, 2026 review confirms Sydney $843/wk, -0.4% q/q, no Melbourne median. Cotality is labeled in the text as a private dataset. Melbourne rents still not in the price table: Homes Victoria Rental Report (RTBA) listed on DataVic (June quarter 2026, catalog updated Nov 4, 2026) but dffh.vic.gov.au timed out again on Dec 22, 2026; replace Cotality when reachable.\nTax: 2026-27 rates confirmed in Income Tax Rates Act 1986 Sch 7 (compilation in force July 1, 2026): 15% to $45,000, 30% to $135,000; Medicare levy 2% (Medicare Levy Act 1986 s6(1)). ATO pages 403. Own arithmetic: tax = 26,800x15% + (income-45,000)x30%. Sydney $1,846x52 = $95,992: tax $19,317.60, levy $1,919.84, net $74,754.56. Melbourne $1,701.447x52 = $88,475.24: tax $17,062.57, levy $1,769.50, net $69,643.17. Gap $5,111.40/yr = $98.30/wk. Rent gap $200 - $98 = $102/wk in Melbourne's favor at the medians. LITO assumed nil at these incomes (not verified; ATO blocked). Pay gap 7,516.76/88,475.24 = 8.5%. Medians from ABS 63370 Table 2 (same as cost files).\nUnemployment Nov 2026 SA is state-level (NSW 4.6%, Vic 5.3%, Aus 4.8%), labeled as such; ABS reweighted ~1,380 Victorian respondents. CPI Oct 2026: Sydney 5.1%, Melbourne 4.4%; Table 11 (oct-2026/6401011.xlsx) rents Sydney 3.4%, Melbourne 2.4%; electricity +25.2% national.\nClimate from WMO/BoM 1981-2010 JSON behind the WMO city pages: rain totals 1,222.9 mm vs 601.9 mm; rain days 133.9 vs 138.7; both UTC+11 with DST. Removed unsourced 'sunnier', 'gray, drizzly', 'many suburbs assume a car', the causal hint on internal migration, 'Fair Work Commission' and 'many awards set higher rates' (not on the cited page), and the unopened Crime Statistics Agency name.\nBonds: NSW 4 x $700 = $2,800, 2 weeks = $1,400; Vic $640 x 52 / 12 = $2,773.33. Myki: half-price Schedule 1A applies June 1, 2026 to Jan 1, 2027 inclusive; from Jan 2, 30 x $6.84 = $205.20.\nNext: ABS CPI Nov 2026 (Jan 2027); Labour Force monthly; ABS Employee Earnings Aug 2026; NSW DCJ December 2026 quarter rent tables; Homes Victoria September quarter 2026 rents; remove half-price fare wording after Jan 1, 2027; 2027-28 rate falls to 14%.",
+  "factCheck": {
+    "checkedOn": "2026-12-22",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

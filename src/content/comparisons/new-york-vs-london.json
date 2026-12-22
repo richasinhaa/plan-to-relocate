@@ -1,0 +1,276 @@
+{
+  "slug": "new-york-vs-london",
+  "cityA": "new-york",
+  "cityB": "london",
+  "market": "US",
+  "primaryKeyword": "new york vs london cost of living",
+  "secondaryKeywords": [
+    "is london cheaper than new york",
+    "new york or london salary after tax",
+    "moving from new york to london",
+    "london vs nyc rent for a one bedroom",
+    "uk vs us take-home pay on $150,000"
+  ],
+  "metaTitle": "NYC or London on $150k: Take-Home Pay, Rent and Tax Traps",
+  "metaDescription": "New York vs London cost of living on a $150,000 salary: 2026 take-home pay, the £100k tax trap, rents, deposit caps, climate and jobs data.",
+  "verdict": "A $150,000 salary leaves surprisingly similar take-home pay in both cities: about $100,100 in New York City after federal, state and city income tax and payroll deductions for tax year 2026, and about £75,100 in London for 2026/27, or roughly $96,100 at the ECB's December 21, 2026 reference rates. So the New York vs London cost of living question turns on rent and on what each system makes you buy privately.\n\nOn the figures available, rent looks heavier in New York. Manhattan's median asking rent for a one-bedroom was $4,975 in November 2026 (StreetEasy, a private listings site), about 60% of that New York take-home pay. The ONS average across all private one-bedroom tenancies in Westminster was £2,554, about 41% of the London figure, though the two measures differ (see Housing). New York suits people whose offer is big enough to absorb Manhattan rents, US health premiums and childcare at US prices. London suits people who want a public health service and rolling tenancies with capped upfront fees, and who can live with the UK's tax cliff between £100,000 and £125,140.",
+  "sections": {
+    "cost": "Tax is where the two cities look most alike at this salary, and where the details differ most. The table below is an illustration, not tax advice. It assumes a single person with no children, no pension or 401(k) contributions and the standard deductions. The pound salary is $150,000 converted at the ECB reference rates for December 21, 2026 ($1.0707 and £0.83743 per euro, so $1 = £0.7821).\n\n### Take-home pay on $150,000, side by side\n\n| | New York City, tax year 2026 | London, tax year 2026/27 |\n|---|---|---|\n| Gross salary | $150,000 | £117,320 |\n| Income tax | $38,024 (federal $24,734, state $8,291, city $4,999 after school tax credits) | £37,824 |\n| Social insurance | $11,887 (Social Security and Medicare $11,475, Paid Family Leave $412) | £4,357 National Insurance |\n| Take-home a year | $100,089 (66.7%) | £75,139 (64.0%) |\n| Take-home a month | $8,341 | £6,262 |\n\nWhere the New York figures come from: the IRS's [2026 brackets and $16,100 standard deduction](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill); 6.2% Social Security and 1.45% Medicare ([IRS Topic 751](https://www.irs.gov/taxtopics/tc751)); the state and city rate schedules, the $8,000 state standard deduction and the two New York City school tax credits ($63 plus $317 at this income) in the [2026 IT-201 instructions](https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm); and the 2026 Paid Family Leave cap of $411.91 ([NY Paid Family Leave](https://paidfamilyleave.ny.gov/2026)), which rises to $451.81 in 2027 ([2027 update](https://paidfamilyleave.ny.gov/2027)). The small state disability deduction is left out.\n\nLondon: the [£12,570 Personal Allowance, 20% and 40% bands](https://www.gov.uk/income-tax-rates), and employee National Insurance of 8% between £12,570 and £50,270 and 2% above it ([HMRC rates for 2026 to 2027](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027); [rates and categories](https://www.gov.uk/national-insurance-rates-letters)).\n\n### Both cities have a high-earner trap\n\nIn London, the Personal Allowance shrinks by £1 for every £2 of income above £100,000 and is gone at £125,140. At £117,320 it is down to £3,910, so each extra pound in that range is taxed at 40% plus another 20% through the lost allowance, before 2% National Insurance. Crossing £100,000 of adjusted net income also ends eligibility for England's [Free Childcare for Working Parents](https://www.gov.uk/30-hours-free-childcare), which gives 30 hours a week for 38 weeks a year to children aged 9 months to 4 years. For a parent, that can outweigh a raise.\n\nNew York's version is milder. Once state adjusted gross income passes $107,650, a recapture worksheet phases out the lower brackets; at $150,000 it adds $481 to the state bill.\n\n### What the price table does not show\n\n- **Health care.** KFF's 2026 survey found that workers with employer cover paid $1,672 a year on average for single coverage and $7,471 for a family, with an average single deductible of $1,955 ([KFF](https://www.kff.org/health-costs/2026-employer-health-benefits-survey/)). In the UK, the immigration health surcharge for adult visa applicants other than students and Youth Mobility Scheme visa holders is £1,035 a year, paid up front, so £3,105 for a three-year visa ([GOV.UK](https://www.gov.uk/healthcare-immigration-application/how-much-pay)).\n- **Council tax** is a separate bill in London, set by each local council by property band ([GOV.UK](https://www.gov.uk/council-tax)).\n- **US tax follows Americans abroad.** US citizens are taxed on worldwide income wherever they live ([IRS](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad)); see [US taxes for Americans abroad](/money/us-taxes-americans-abroad/).\n\nBudgets by household are in [the salary to live comfortably in New York](/cost-of-living/salary-to-live-comfortably-new-york/) and [in London](/cost-of-living/salary-to-live-comfortably-london/).",
+    "housing": "The rent rows in the price table do not measure the same thing in the two cities, and that matters more than any other caveat on this page.\n\n### Asking rents in New York, sitting rents in London\n\nThe New York figures for Manhattan and Queens are StreetEasy median asking rents on listings in November 2026: $4,975 and $2,814 for a one-bedroom. The London figures come from the ONS Price Index of Private Rents, which averages all private tenancies, new and existing, for November 2026: £2,554 for a one-bedroom in Westminster and £1,278 in Croydon. Because it includes tenants who moved in years ago, the ONS figure is likely to sit below what a new tenant is quoted, so read the London numbers as a floor. StreetEasy is a private listings site, not an official statistic.\n\nMeasured against the take-home pay in the cost section, a Manhattan one-bedroom at the median asking rent takes about 60% of the New York figure and Queens about 34%, though the two sides measure different things. Westminster takes about 41% of the London figure and Croydon about 20%. Across all of London, the ONS put the average private rent at £2,351 a month in November 2026, the highest of any region ([ONS](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026)).\n\nNew York's market is also unusually tight. The 2023 Housing and Vacancy Survey found a net rental vacancy rate of 1.41%, the lowest since the survey began in 1965, and 0.98% in rent-stabilized housing ([Rent Guidelines Board, 2026 Income and Affordability Study](https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf)).\n\n### Deposits and tenancy rules compared\n\n| Rule | New York | London (England) |\n|---|---|---|\n| Security deposit | Up to one month's rent; a landlord cannot also take last month's rent | Up to 5 weeks' rent if annual rent is under £50,000; 6 weeks from £50,000 to £100,000 |\n| Holding deposit | No state rule covered here | Up to 1 week's rent |\n| Rent in advance | No state rule covered here | Up to 1 month's rent before the tenancy starts |\n| Where the deposit is held | Trust funds; interest-bearing New York account in buildings with six or more units | Government-approved protection scheme within 30 days |\n| Late fees | $50 or 5% of rent, whichever is less | Interest only once rent is 14 days late, at most 3% above Bank of England base rate |\n| Tenancy type | Fixed or month-to-month leases | Rolling assured periodic tenancies since May 1, 2026 |\n\nSources: [New York Attorney General, Residential Tenants' Rights Guide](https://ag.ny.gov/publications/residential-tenants-rights-guide); [Tenant Fees Act guidance for tenants](https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants); [tenancy deposit protection](https://www.gov.uk/tenancy-deposit-protection); [assured periodic tenancies](https://www.gov.uk/assured-periodic-tenancies-tenants).\n\nAt Westminster's average one-bedroom rent, £30,648 a year, London's five-week cap works out to about £2,947. In New York the one-month cap on a $4,975 apartment is $4,975. Newcomers in both cities run into the same wall, a missing local credit history; our guides to [renting in the UK as a newcomer](/housing/renting-in-the-uk-newcomers/) and [renting in the US with no credit history](/housing/renting-apartment-us-no-credit-history/) cover each side.",
+    "lifestyle": "### New York has the bigger seasons\n\nLondon's winters are milder and its summers cooler. New York gets about twice the precipitation, but London's winter gloom comes from short, dull days rather than from rain.\n\n| Normal, 1991–2020 | New York (Central Park) | London (Heathrow) |\n|---|---|---|\n| January average high | 39.5°F (4.2°C) | 8.4°C (47.2°F) |\n| January average low | 27.9°F (−2.3°C) | 2.7°C (36.8°F) |\n| July average high | 84.9°F (29.4°C) | 23.9°C (75.0°F) |\n| Precipitation a year | 49.52 in (1,258 mm) | 615 mm (24.2 in) |\n\nSources: [National Weather Service, Central Park normals](https://www.weather.gov/media/okx/Climate/CentralPark/nycnormals.pdf); [Met Office, Heathrow averages](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsveqyg). Conversions are ours.\n\nHeathrow averages 54.96 hours of sunshine in the whole of December and about 27 days of air frost a year, so London is rarely icy but often gray. Central Park's January lows sit below freezing. Pack for real cold and summer heat in New York; in London, a waterproof jacket gets far more use than a heavy coat.\n\n### Fare caps on both sides of the Atlantic\n\nBoth transit systems cap what you pay when you tap the same card or phone. In New York, a subway or local bus ride is $3.00 and you won't pay more than $35 for those in any seven-day period ([MTA](https://www.mta.info/fares-tolls/subway-bus)). In London, TfL's 2026 table caps Zones 1–2 pay-as-you-go travel at £8.90 a day and £44.70 Monday to Sunday, and a monthly Zones 1–2 Travelcard is £171.70 ([TfL](https://content.tfl.gov.uk/adult-fares.pdf)). London's weekly cap runs Monday to Sunday; New York's applies to any 7-day period. With caps like these, a household that can do without a car in either city takes a large cost off its budget.\n\n### What we leave out\n\nWe do not compare safety or rank neighborhoods. Neighborhood averages say little about a particular street; check the local police force's published data for any address you are considering. The [New York](/cities/new-york/) and [London](/cities/london/) city guides describe the boroughs and transport lines in more detail, and the [London cost of living page](/cities/london/cost-of-living/) and [New York cost of living page](/cities/new-york/cost-of-living/) hold the full price lists.",
+    "career": "### Jobless rates: 4.4% against 6.2%\n\nThe Bureau of Labor Statistics put unemployment in the New York–Newark–Jersey City metro area at 4.4% in October 2026 (smoothed, seasonally adjusted; [via FRED](https://fred.stlouisfed.org/series/NEWY636UR)). The ONS put London's rate at 6.2% for August to October 2026, the highest of any UK region, and found London had the largest annual fall in payrolled employees, 0.7% ([ONS regional labour market, December 2026](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/regionallabourmarket/december2026)). The two surveys and areas differ, so read the gap as a direction, not a precise margin. For a job seeker it points the same way: London's market was softer at the end of 2026.\n\n### Typical pay and where it comes from\n\nFull-time, year-round workers living in New York City had median earnings of $73,622 in 2025 (Census Bureau ACS). Full-time employees working in London had median gross annual pay of £53,132 in the year to April 2026 (ONS ASHE, provisional), about $67,900 at the December 21 ECB rates. One counts residents and the other counts jobs located in London, so this is a rough comparison only. Medians also say little about senior finance and tech pay, so compare actual offers using our guide to [comparing job offers across countries](/cost-of-living/compare-job-offers-across-countries/).\n\nOn industry mix, the ACS 2024 one-year estimates, read through Census Reporter, an independent site that republishes Census Bureau tables ([table C24050](https://api.censusreporter.org/1.0/data/show/latest?table_ids=C24050&geo_ids=16000US0667000,16000US5363000,16000US3651000)) show that 28.0% of New York City's employed residents work in education, health care and social assistance, 16.8% in professional, scientific, management and administrative services, and 8.8% in finance, insurance and real estate. London is overwhelmingly a services economy: the ONS reports that 92.8% of its workforce jobs are service-based, the highest share of any UK region (September 2026).\n\nAt the bottom of the scale, New York City's minimum wage is $17.00 an hour and stays there on January 1, 2027 (New York State Department of Labor). The UK National Living Wage for workers aged 21 and over is £12.71 and rises to £13.21 in April 2027 (GOV.UK).\n\n### Work authorization in each direction\n\nMost Americans moving to London for work need a visa such as the Skilled Worker visa, which requires a job offer from a Home Office-approved employer, a certificate of sponsorship, an eligible occupation and a minimum salary ([GOV.UK](https://www.gov.uk/skilled-worker-visa)); our articles on the [Skilled Worker salary threshold](/career/uk-skilled-worker-salary-threshold/) and [moving from the US to the UK](/relocation/moving-us-to-uk/) go further. In the other direction, most US temporary work visas start with the employer filing a petition with USCIS ([USAGov](https://www.usa.gov/temporary-work-visa)); see [moving from the UK to the USA](/relocation/moving-uk-to-usa/). Visa and work-permit rules change often: check the official government site before making plans."
+  },
+  "sources": [
+    {
+      "title": "IRS releases tax inflation adjustments for tax year 2026",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Topic no. 751, Social Security and Medicare withholding rates",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/taxtopics/tc751",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026 Form IT-201-I, Instructions for Form IT-201 (NYS and NYC tax rate schedules)",
+      "publisher": "New York State Department of Taxation and Finance",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "New York Paid Family Leave Updates for 2026",
+      "publisher": "New York State Paid Family Leave",
+      "url": "https://paidfamilyleave.ny.gov/2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "New York Paid Family Leave Updates for 2027",
+      "publisher": "New York State Paid Family Leave",
+      "url": "https://paidfamilyleave.ny.gov/2027",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Income Tax rates and Personal Allowances",
+      "publisher": "GOV.UK (HMRC)",
+      "url": "https://www.gov.uk/income-tax-rates",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Rates and thresholds for employers 2026 to 2027",
+      "publisher": "GOV.UK (HMRC)",
+      "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "National Insurance rates and categories",
+      "publisher": "GOV.UK (HMRC)",
+      "url": "https://www.gov.uk/national-insurance-rates-letters",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Free Childcare for Working Parents",
+      "publisher": "GOV.UK (Department for Education)",
+      "url": "https://www.gov.uk/30-hours-free-childcare",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Pay for UK healthcare as part of your immigration application: how much you have to pay",
+      "publisher": "GOV.UK (UK Visas and Immigration)",
+      "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "How Council Tax works",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/council-tax",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "U.S. citizens and resident aliens abroad",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026 Employer Health Benefits Survey",
+      "publisher": "KFF",
+      "url": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Euro foreign exchange reference rates, last 90 days (December 21, 2026 rates)",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Median Asking Rent, 1 bedroom (monthly, by borough)",
+      "publisher": "StreetEasy Data Dashboard",
+      "url": "https://cdn-charts.streeteasy.com/rentals/OneBd/medianAskingRent_OneBd.zip",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Price Index of Private Rents, UK: monthly price statistics (16 December 2026 edition)",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Private rent and house prices, UK: December 2026",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026 Income and Affordability Study",
+      "publisher": "New York City Rent Guidelines Board",
+      "url": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Residential Tenants' Rights Guide",
+      "publisher": "New York State Attorney General",
+      "url": "https://ag.ny.gov/publications/residential-tenants-rights-guide",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Tenant Fees Act 2019: guidance for tenants",
+      "publisher": "GOV.UK (MHCLG)",
+      "url": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Tenancy deposit protection",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/tenancy-deposit-protection",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Assured periodic tenancies: a guide for tenants",
+      "publisher": "GOV.UK (MHCLG)",
+      "url": "https://www.gov.uk/assured-periodic-tenancies-tenants",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Normals and Extremes, Central Park, NY (1991–2020 averages)",
+      "publisher": "National Weather Service, New York",
+      "url": "https://www.weather.gov/media/okx/Climate/CentralPark/nycnormals.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Heathrow location-specific long-term averages (1991–2020)",
+      "publisher": "Met Office",
+      "url": "https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsveqyg",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Subway and bus fares",
+      "publisher": "Metropolitan Transportation Authority",
+      "url": "https://www.mta.info/fares-tolls/subway-bus",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Adult rate prices 2026 (caps and Travelcards)",
+      "publisher": "Transport for London",
+      "url": "https://content.tfl.gov.uk/adult-fares.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Unemployment Rate in New York-Newark-Jersey City, NY-NJ-PA (MSA), NEWY636UR (BLS LAUS)",
+      "publisher": "Federal Reserve Bank of St. Louis (FRED), data from U.S. Bureau of Labor Statistics",
+      "url": "https://fred.stlouisfed.org/series/NEWY636UR",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Labour market in the regions of the UK: December 2026",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/regionallabourmarket/december2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "ACS 2025 1-year, Table S2001 Earnings in the Past 12 Months, New York city",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://data.census.gov/table/ACSST1Y2025.S2001?g=160XX00US3651000",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-21"
+    },
+    {
+      "title": "ASHE Table 7.7a Annual pay, Gross, work geography, 2026 provisional",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/placeofworkbylocalauthorityashetable7/2026provisional/ashetable72026provisional.zip",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "ACS 2024 1-year, Table C24050 Industry by Occupation (San Francisco, Seattle, New York)",
+      "publisher": "Census Reporter (U.S. Census Bureau ACS data)",
+      "url": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=C24050&geo_ids=16000US0667000,16000US5363000,16000US3651000",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Minimum Wage",
+      "publisher": "New York State Department of Labor",
+      "url": "https://dol.ny.gov/minimum-wage-0",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "National Minimum Wage and National Living Wage rates",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/national-minimum-wage-rates",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Skilled Worker visa",
+      "publisher": "GOV.UK (UK Visas and Immigration)",
+      "url": "https://www.gov.uk/skilled-worker-visa",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Temporary visa to work in the U.S.",
+      "publisher": "USAGov",
+      "url": "https://www.usa.gov/temporary-work-visa",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    }
+  ],
+  "factCheckNotes": "Checked 2026-12-22 (independent fact-check). ECB reference rates for December 21, 2026 confirmed in the ECB 90-day history file (USD 1.0707, GBP 0.83743 per EUR; same as src/content/costs/_ecb-snapshot.xml): $1 = £0.782133; $150,000 = £117,320. NYC tax year 2026, single, no pre-tax deductions: federal taxable $133,900, tax $1,240 + $4,560 + $12,166 + $6,768 = $24,734; FICA 7.65% = $11,475. NYS taxable $142,000: $4,191 + 5.9% x $61,350 = $7,810.65; worksheet 7 recapture ($8,378 - $7,810.65) x 0.8470 = $480.55; state $8,291.20. NYC $1,813 + 3.876% x $92,000 = $5,378.92, less NYC school tax credits (fixed $63; rate reduction $21 + 0.228% x $130,000 = $317.40) = $4,998.52 (the writer's draft omitted these credits; corrected). PFL 2026 cap $411.91 (2027: $451.81). NY disability (DBL) employee contribution, at most a few dollars a month, left out. Take-home $100,089.37 (66.7%), $8,340.78/month. London 2026/27: PA £12,570 - £8,660 = £3,910; tax 20% x £37,700 + 40% x £75,710 = £37,824; NI 8% x £37,700 + 2% x £67,050 = £4,357; take-home £75,139 (64.0%), £6,262/month = $96,069. Rent shares: $4,975/$8,341 = 59.6%; $2,814/$8,341 = 33.7%; £2,554/£6,262 = 40.8%; £1,278/£6,262 = 20.4%. StreetEasy (asking rents on listings, third-party) and ONS PIPR (all tenancies) measure different things; flagged in verdict and Housing. Five-week deposit £2,554 x 12 / 52 x 5 = £2,946.92. ASHE £53,132.2 / 0.782133 = $67,932. StreetEasy CSV, ONS PIPR xlsx and ASHE 7.7a re-read directly; NYC ACS S2001 earnings from the cost-file PASS entry (data.census.gov is JavaScript-only). Verdict no longer contrasts 'statutory caps on deposits' (New York caps deposits too). Next updates: ONS PIPR (mid-January 2027), StreetEasy monthly, ONS regional labour market (January 2027), BLS LAUS Nov 2026 (Dec 30, 2026), IRS/NYS 2027 rates, UK 2027/28 rates from April 6, 2027, National Living Wage £13.21 from April 2027.",
+  "factCheck": {
+    "checkedOn": "2026-12-22",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

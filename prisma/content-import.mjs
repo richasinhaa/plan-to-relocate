@@ -304,3 +304,35 @@ export async function importUpdates(prisma) {
   }
   return counts;
 }
+
+/**
+ * City-vs-city comparisons from src/content/comparisons/*.json. Only independently checked files (factCheck PASS)
+ * are loaded, always as drafts. A comparison saved in the admin is never touched; an unsaved draft takes the
+ * file's latest text.
+ */
+export async function importComparisons(prisma) {
+  const counts = { created: 0, updated: 0 };
+  const edited = new Set((await prisma.auditLog.findMany({ where: { action: "comparison.save" }, select: { entityId: true } })).map((r) => r.entityId));
+  for (const f of listJson("comparisons/")) {
+    const c = readJson(`comparisons/${f}`);
+    if (!isVerified(c)) continue;
+    const [a, b] = await Promise.all([prisma.city.findUnique({ where: { slug: c.cityA } }), prisma.city.findUnique({ where: { slug: c.cityB } })]);
+    if (!a || !b) continue;
+    const existing = await prisma.comparison.findUnique({ where: { slug: c.slug } });
+    if (existing && (existing.status !== "DRAFT" || edited.has(existing.id))) continue;
+    const data = { verdict: c.verdict, sections: c.sections, metaTitle: c.metaTitle, metaDescription: c.metaDescription };
+    const same = (x) => JSON.stringify(stable({ v: x.verdict ?? "", s: x.sections ?? null, t: x.metaTitle ?? "", d: x.metaDescription ?? "" }));
+    if (existing && same(existing) === same(data)) continue;
+    const row = existing
+      ? await prisma.comparison.update({ where: { id: existing.id }, data })
+      : await prisma.comparison.create({ data: { ...data, slug: c.slug, cityAId: a.id, cityBId: b.id, status: "DRAFT" } });
+    await prisma.source.deleteMany({ where: { comparisonId: row.id } });
+    await prisma.source.createMany({ data: sourceRows(c.sources, { comparisonId: row.id }) });
+    const kw = (c.primaryKeyword ?? "").toLowerCase();
+    if (kw && !(await prisma.keywordTarget.findUnique({ where: { keyword: kw } })) && !(await prisma.keywordTarget.findUnique({ where: { comparisonId: row.id } }))) {
+      await prisma.keywordTarget.create({ data: { keyword: kw, market: c.market ?? "GLOBAL", intent: "commercial-investigation", comparisonId: row.id, secondary: c.secondaryKeywords ?? [] } });
+    }
+    existing ? counts.updated++ : counts.created++;
+  }
+  return counts;
+}

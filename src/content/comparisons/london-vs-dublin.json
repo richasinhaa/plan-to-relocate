@@ -1,0 +1,276 @@
+{
+  "slug": "london-vs-dublin",
+  "cityA": "london",
+  "cityB": "dublin",
+  "market": "GB",
+  "primaryKeyword": "london vs dublin cost of living",
+  "secondaryKeywords": [
+    "is dublin cheaper than london",
+    "moving from london to dublin",
+    "take-home pay in dublin vs london",
+    "rent in dublin vs london one bed",
+    "can a uk citizen work in dublin without a visa"
+  ],
+  "metaTitle": "Is Dublin cheaper than London? Tax, rent and pay in 2026",
+  "metaDescription": "London vs Dublin cost of living for UK movers: take-home pay on £60,000, RTB and ONS rents, deposits, Common Travel Area rights and the job market in 2026.",
+  "verdict": "A British citizen can take a job in Dublin without a visa or work permit: under the Common Travel Area, British and Irish citizens can live and work in either country without permission ([GOV.UK](https://www.gov.uk/government/publications/common-travel-area-guidance/common-travel-area-guidance)). That makes the London vs Dublin cost of living comparison a fairly clean one about tax and rent. On the same gross of £60,000 (€71,648 at the ECB rate for December 21, 2026), a single employee keeps about €50,910 in Dublin under Ireland's 2026 bands and the PRSI rate in force since October, against £45,357 (about €54,160) in London for 2026–27. Rent narrows that gap. A one-bed apartment in an existing Dublin tenancy averaged €1,705 a month in Q2 2026 (RTB), below London's one-bed average of £1,774 in November 2026 (ONS), but new Dublin tenancies of all sizes averaged €2,449.\n\n**Dublin suits** renters who can secure a tenancy and then benefit from Ireland's annual cap on increases (2% or CPI inflation, whichever is lower), and people whose employer's EU hub is there. **London suits** higher earners, since Ireland's 40% rate starts at €44,000, and families who rely on free NHS GP consultations and funded childcare hours.",
+  "sections": {
+    "cost": "### Same salary, three Irish deductions instead of two\n\nIreland takes Income Tax, the Universal Social Charge (USC) and PRSI, and applies them from a lower point than the UK does. For a single person in 2026, Revenue lists a 20% rate on the first €44,000 and 40% on the balance, with a €2,000 personal credit and a €2,000 employee credit ([Revenue](https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx)). USC is 0.5% on the first €12,012, 2% on the next €16,688, 3% on the next €41,344 and 8% on the rest ([Revenue](https://www.revenue.ie/en/jobs-and-pensions/usc/standard-rates-thresholds.aspx)). Employee PRSI rose from 4.2% to 4.35% on October 1, 2026, under the [Social Welfare (Miscellaneous Provisions) Act 2024](https://www.irishstatutebook.ie/eli/2024/act/24/section/3/enacted/en/html). The table applies 4.35% to the whole year, which suits anyone starting work now; for calendar 2026 the blended charge on this salary would be about €3,036.\n\nIllustration, single employee, no pension contributions, £60,000 converted at the ECB rate of £0.83743 per euro (December 21, 2026):\n\n| | London, 2026–27 | Dublin, 2026 |\n|---|---|---|\n| Gross | £60,000 | €71,648 |\n| Income Tax | £11,432 | €15,859 (after €4,000 of credits) |\n| National Insurance / USC + PRSI | £3,211 | €1,762 USC + €3,117 PRSI |\n| Take-home | £45,357 (≈ €54,163) | €50,910 |\n| Share of gross deducted | 24.4% | 28.9% |\n\nUK figures use GOV.UK's [Income Tax](https://www.gov.uk/income-tax-rates) and [National Insurance](https://www.gov.uk/national-insurance/how-much-you-pay) rates. Up to £100,000, where the UK starts withdrawing the Personal Allowance, the gap widens as pay rises: Ireland's higher rate starts at €44,000 against £50,270 in the UK, and USC climbs to 8%. Budget 2027, presented on October 6, 2026, set out tax proposals for 2027 ([Revenue](https://www.revenue.ie/en/corporate/press-office/budget-information/current-year/index.aspx)), so rerun the sums in January. Renters may also claim Ireland's Rent Tax Credit, worth up to €1,000 for a single person in 2026 if they qualify. This is general information, not tax advice.\n\n### Where the rent saving lands\n\nTake one-bed apartments in existing tenancies: €1,705 a month in Dublin (RTB, Q2 2026) is €20,460 a year, while London's £1,774 (ONS, November 2026) is £21,288, or about €25,420. Subtract each from the take-home above and Dublin leaves about €30,450 against roughly €28,740 in London, a €1,700 edge to Dublin. That edge disappears if you sign a new Dublin lease near the €2,449 new-tenancy average. Commuting helps Dublin: a TFI Leap monthly ticket for Zone 1 is €96, against £171.70 for a TfL Zones 1–2 Travelcard. Our guides to the [salary you need in Dublin](/cost-of-living/salary-to-live-comfortably-dublin/) and in [London](/cost-of-living/salary-to-live-comfortably-london/) work through fuller budgets.\n\n### The health and household costs outside the table\n\nIn England, anyone can register and consult with a GP without charge ([GOV.UK](https://www.gov.uk/guidance/nhs-entitlements-migrant-health-guide)). In Dublin, unless you hold a medical card or GP visit card from the [HSE](https://www2.hse.ie/services/schemes-allowances/gp-visit-cards/), you pay per visit: a private consultation cost €70 in December 2026 at Ballyowen Medical in Lucan, according to the fee list of its operator, Centric Health. The Health Insurance Authority's average adult inpatient premium was €1,950 a year at June 30, 2026. London adds council tax, which averaged £2,068 at Band D across London in 2026–27 ([MHCLG](https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027)), and working parents in England can claim 30 funded childcare hours a week for 38 weeks for children aged 9 months to 4 years ([GOV.UK](https://www.gov.uk/30-hours-free-childcare)). For family budgets, see [a family budget in London](/cost-of-living/family-budget-london/).",
+    "housing": "### Sitting tenants pay €2,008; newcomers pay €2,449\n\nThe most useful Dublin number for anyone moving from London is the gap inside the RTB Rent Index. In Q2 2026, the standardized average rent for new tenancies in Dublin was €2,449 a month, while existing tenancies renewed in the quarter averaged €2,008 ([RTB Rent Index Q2 2026, ESRI](https://www.esri.ie/system/files/publications/RIQ22026.pdf)). As a newcomer, you land on the higher side of that split.\n\nRent control, in force since March 1, 2026, protects people already inside the system. The [Residential Tenancies Board](https://rtb.ie/renting/setting-and-reviewing-private-rents/) says rent in a private tenancy can now rise only once a year, by 2% or the rate of CPI inflation, whichever is lower; newly built apartments from June 10, 2025 can rise by CPI even above 2%. Landlords can reset to market rent only in specific cases, such as the end of a six-year tenancy cycle or a new tenancy, but not where the previous tenancy in the last two years ended through a \"no-fault\" termination. So once you are in, increases are slow; getting in is the expensive part.\n\nLondon's protections work differently and center on the tenancy itself: since May 1, 2026, assured tenancies in England are rolling with no end date ([GOV.UK](https://www.gov.uk/assured-periodic-tenancies-tenants)), and the Renters' Rights Act provides for a ban on accepting offers above the advertised rent, though GOV.UK's [guide to the Act](https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act) gives no start date for that rule. The ONS one-bed average of £1,774 and two-bed average of £2,253 for November 2026 cover new and existing tenancies together, so a fresh London let typically costs more too.\n\n### Upfront money: two months in Dublin, about nine weeks in London\n\nSection 19B of Ireland's [Residential Tenancies Act 2004](https://revisedacts.lawreform.ie/eli/2004/act/27/revised/en/html) limits what a landlord can ask to secure a tenancy to a deposit of no more than one month's rent plus no more than one month's rent in advance. At the €2,449 new-tenancy average, that is a ceiling of €4,898. The RTB advises paying only once you are happy with the property and terms, avoiding cash and always getting a receipt ([RTB](https://rtb.ie/renting/rights-responsibilities/security-deposits/)).\n\nIn London the deposit cap is five weeks' rent where annual rent is under £50,000, plus a holding deposit of up to one week ([Tenant Fees Act guidance](https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants)), and the deposit must be protected in an approved scheme within 30 days ([GOV.UK](https://www.gov.uk/tenancy-deposit-protection)). On a £1,774 one-bed, five weeks plus the first month comes to about £3,820, or €4,560.\n\nBefore you send money for a Dublin apartment you have only seen online, read our guides to [renting in Dublin](/housing/renting-in-dublin-guide/) and [rental scams](/housing/rental-scams-moving-abroad/). Our [Dublin cost of living page](/cities/dublin/cost-of-living/) and [London cost of living page](/cities/london/cost-of-living/) show the full rent data.",
+    "lifestyle": "### 137 rain days in Dublin against 112 at Heathrow\n\nMoving from London to Dublin means swapping one mild, damp climate for a cooler and wetter one. Met Éireann's 1991–2020 averages for Dublin Airport show a July daily maximum of 19.5°C, a January maximum of 8.0°C, 772.5 mm of rain a year and 137 days with at least 1 mm of rain ([Met Éireann](https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_dublin_9120.htm)). The Met Office's figures for Heathrow over the same period are 23.9°C in July, 8.4°C in January, 615 mm of rain and about 112 rain days ([Met Office](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsveqyg)). Winters feel similar. Summers are where you notice it: Dublin Airport's highest temperature across the whole 1991–2020 record was 27.2°C, and Dublin averages 4.0 hours of sunshine a day against about 4.6 at Heathrow (1,675 hours a year).\n\n### Buses, Luas and DART on one €2 fare\n\nDublin's public transport runs on buses (Dublin Bus and Go-Ahead Ireland), the Luas tram lines and DART and commuter rail, and with a Leap card the TFI 90 Minute Fare of €2.00 covers transfers within 90 minutes in Zone 1 ([Transport for Ireland](https://www.transportforireland.ie/fares/bus-fares/)). London caps pay-as-you-go fares by zone instead. In Dublin, how close you live to a Luas or DART stop shapes your commute, so check it before you take a viewing. Our [Dublin guide](/cities/dublin/) and [London guide](/cities/london/) describe neighborhoods and transport links.\n\n### One time zone and Common Travel Area rights\n\nLondon and Dublin share a time zone, so remote meetings and family calls need no adjusting. More important, the Common Travel Area gives British citizens in Ireland the right to work, study, vote in certain elections, use health services and claim social security benefits on the same basis as Irish citizens. You pay into only one country's social security system at a time ([GOV.UK](https://www.gov.uk/government/publications/common-travel-area-guidance/common-travel-area-guidance)). One limit is easy to miss: family members who are neither British nor Irish are not covered by these arrangements.\n\nThe adjustments are mostly practical: a new tax system, euro bank accounts, and a housing market where getting a viewing can be the hard part.",
+    "career": "### Why the two median salaries can't be compared directly\n\nThe headline figures measure different things. The ONS puts the median gross annual pay of full-time jobs based in London at £53,132 in April 2026, a provisional figure from the Annual Survey of Hours and Earnings. The CSO puts the median annual earnings of employments held by Dublin residents at €50,474 in 2025, 9.0% above the Irish national median of €46,305 ([CSO, Distribution of Earnings by Gender and County 2025](https://www.cso.ie/en/releasesandpublications/ep/p-dea/distributionofearningsbygenderandcounty2025/keyfindings/)). The Irish figure counts where people live rather than where they work, and it includes part-time jobs, which pulls it down. So you can't simply set €50,474 against £53,132. Compare the specific job offers instead, using [our guide to comparing offers across countries](/cost-of-living/compare-job-offers-across-countries/).\n\nThe CSO data also shows how concentrated high pay is: 54.9% of employments earning in the top 1% nationally were held by Dublin residents. Across the Irish economy, average weekly earnings were €1,032.46 in Q3 2026 (preliminary), up 3.7% on a year earlier. Information and communication had the highest hourly labor costs of any sector, at €60.69, with financial, insurance and real estate activities at €49.59 ([CSO Earnings and Labour Costs](https://www.cso.ie/en/releasesandpublications/ep/p-elcq/earningsandlabourcostsq22026finalq32026preliminaryestimates/)).\n\n### Unemployment: 6.2% in London, 4.7% in Ireland\n\nLondon's unemployment rate was 6.2% in August to October 2026, the highest of any UK region. London also saw the largest annual fall in payrolled employees, 0.7% ([ONS](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/regionallabourmarket/december2026)). Ireland's seasonally adjusted rate was 4.7% in November 2026, unchanged on October, and the CSO notes the October and November estimates are forecasts that may be revised ([CSO](https://www.cso.ie/en/releasesandpublications/ep/p-mue/monthlyunemploymentnovember2026/)). That is a national rate; the CSO's monthly series has no Dublin breakdown.\n\n### Who needs a permit\n\nBritish and Irish citizens can work in either country, including self-employed, without permission (GOV.UK, above). Other UK residents moving to Dublin are treated by nationality. Ireland's Department of Enterprise says a non-EEA national needs a valid employment permit unless exempt, and that applications must be made at least 12 weeks before the start date ([DETE](https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/)). Our guide to [moving from the UK to Ireland](/relocation/moving-uk-to-ireland/) sets out the steps.\n\nVisa and work-permit rules change often: check the official government site before making plans."
+  },
+  "sources": [
+    {
+      "title": "Common Travel Area guidance",
+      "publisher": "GOV.UK (Cabinet Office / Home Office)",
+      "url": "https://www.gov.uk/government/publications/common-travel-area-guidance/common-travel-area-guidance",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Tax rates, bands and reliefs",
+      "publisher": "Revenue (Irish Tax and Customs)",
+      "url": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Standard rates and thresholds of USC",
+      "publisher": "Revenue (Irish Tax and Customs)",
+      "url": "https://www.revenue.ie/en/jobs-and-pensions/usc/standard-rates-thresholds.aspx",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Social Welfare (Miscellaneous Provisions) Act 2024, section 3 (employee PRSI rates from October 1, 2024 to 2028)",
+      "publisher": "Irish Statute Book (Office of the Attorney General)",
+      "url": "https://www.irishstatutebook.ie/eli/2024/act/24/section/3/enacted/en/html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Budget information: current year (Budget 2027)",
+      "publisher": "Revenue (Irish Tax and Customs)",
+      "url": "https://www.revenue.ie/en/corporate/press-office/budget-information/current-year/index.aspx",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Income Tax rates and Personal Allowances (2026 to 2027)",
+      "publisher": "GOV.UK (HMRC)",
+      "url": "https://www.gov.uk/income-tax-rates",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "National Insurance: how much you pay (2026 to 2027)",
+      "publisher": "GOV.UK (HMRC)",
+      "url": "https://www.gov.uk/national-insurance/how-much-you-pay",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Euro foreign exchange reference rates, December 21, 2026",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "RTB Rent Index Q2 2026 (full report)",
+      "publisher": "Residential Tenancies Board / ESRI",
+      "url": "https://www.esri.ie/system/files/publications/RIQ22026.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "RTB Rent Index Q2 2026, Figure 13 data (existing tenancies by bedrooms)",
+      "publisher": "Residential Tenancies Board",
+      "url": "https://rtb.ie/wp-content/uploads/2026/12/RTBRIQ226-Figure-13.xlsx",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Setting and reviewing private rents from 1 March 2026",
+      "publisher": "Residential Tenancies Board",
+      "url": "https://rtb.ie/renting/setting-and-reviewing-private-rents/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Security deposits",
+      "publisher": "Residential Tenancies Board",
+      "url": "https://rtb.ie/renting/rights-responsibilities/security-deposits/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Residential Tenancies Act 2004 (revised), section 19B",
+      "publisher": "Law Reform Commission (Revised Acts)",
+      "url": "https://revisedacts.lawreform.ie/eli/2004/act/27/revised/en/html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Price Index of Private Rents, UK: monthly price statistics (16 December 2026 edition)",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Assured periodic tenancies: a guide for tenants",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/assured-periodic-tenancies-tenants",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Guide to the Renters' Rights Act",
+      "publisher": "GOV.UK (MHCLG)",
+      "url": "https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Tenant Fees Act 2019: guidance for tenants",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Tenancy deposit protection",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/tenancy-deposit-protection",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Council Tax levels set by local authorities in England 2026 to 2027",
+      "publisher": "Ministry of Housing, Communities and Local Government (GOV.UK)",
+      "url": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "NHS entitlements: migrant health guide",
+      "publisher": "GOV.UK (Department of Health and Social Care)",
+      "url": "https://www.gov.uk/guidance/nhs-entitlements-migrant-health-guide",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "GP visit cards",
+      "publisher": "Health Service Executive (HSE)",
+      "url": "https://www2.hse.ie/services/schemes-allowances/gp-visit-cards/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Ballyowen Medical: patient info and fees",
+      "publisher": "Centric Health",
+      "url": "https://centrichealth.ie/locations/ballyowen-medical/patient-info/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Quarterly Report on Health Insurance, Q2 2026",
+      "publisher": "Health Insurance Authority",
+      "url": "https://www.hia.ie/sites/default/files/2026-12/Updated%202026%20Q2%20Bulletin%20%281%29.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Free Childcare for Working Parents",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/30-hours-free-childcare",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "New Fare Zones: Leap tickets and monthly zonal tickets",
+      "publisher": "Transport for Ireland (National Transport Authority)",
+      "url": "https://www.transportforireland.ie/fares/new-fare-zones/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Bus fares: Dublin fares",
+      "publisher": "Transport for Ireland (National Transport Authority)",
+      "url": "https://www.transportforireland.ie/fares/bus-fares/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Adult caps and Travelcard prices 2026",
+      "publisher": "Transport for London",
+      "url": "https://content.tfl.gov.uk/adult-fares.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Dublin Airport 1991–2020 averages",
+      "publisher": "Met Éireann",
+      "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_dublin_9120.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Heathrow location-specific long-term averages, 1991-2020",
+      "publisher": "Met Office",
+      "url": "https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsveqyg",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "ASHE Table 7.7a: annual pay, work geography, 2026 provisional",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/placeofworkbylocalauthorityashetable7/2026provisional/ashetable72026provisional.zip",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Distribution of Earnings by Gender and County 2025: key findings",
+      "publisher": "Central Statistics Office",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-dea/distributionofearningsbygenderandcounty2025/keyfindings/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Earnings and Labour Costs Q2 2026 (Final) Q3 2026 (Preliminary Estimates)",
+      "publisher": "Central Statistics Office",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-elcq/earningsandlabourcostsq22026finalq32026preliminaryestimates/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Labour market in the regions of the UK: December 2026",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/regionallabourmarket/december2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Monthly Unemployment November 2026",
+      "publisher": "Central Statistics Office",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-mue/monthlyunemploymentnovember2026/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Employment permits",
+      "publisher": "Department of Enterprise, Tourism and Employment (Ireland)",
+      "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    }
+  ],
+  "factCheckNotes": "Independent fact-check 2026-12-22: all 35 sources reopened (all HTTP 200). Arithmetic recomputed: £60,000 / 0.83743 (ECB 2026-12-21, confirmed in ECB eurofxref-hist-90d.xml; the live ECB page now shows 22 Dec: USD 1.0690, GBP 0.83609) = €71,647.78 ≈ €71,648. Ireland 2026 single PAYE (Revenue bands/credits, USC page): IT 8,800 + 11,059.20 - 4,000 = €15,859.20; USC 60.06 + 333.76 + 1,240.32 + 128.32 = €1,762.46; PRSI 4.35% x 71,648 = €3,116.69 (whole-year simplification, stated in text); take-home €50,909.65, 28.9% deducted. Calendar-2026 blended PRSI (4.2% Jan-Sep, 4.35% Oct-Dec) = 71,648 x 0.042375 = €3,036.08. PRSI rates CONFIRMED OFFICIAL: Social Welfare (Misc. Provisions) Act 2024 s.3 Table (eISB): 4.1% from 1 Oct 2024, 4.2% from 1 Oct 2025, 4.35% from 1 Oct 2026, 4.5% from 1 Oct 2027, 4.7% from 1 Oct 2028; Revised Social Welfare Consolidation Act 2005 s.13(2)(db) (revisedacts.lawreform.ie, updated to 1 Oct 2026) shows 4.35% commenced 1.10.2026. Law Society guide replaced by the eISB source. UK 2026-27: IT £11,432 + NI £3,210.60 = £14,642.60 (24.4%); net £45,357.40 = €54,162.62. Rent illustration: €1,705 x 12 = €20,460 (RTB Fig. 13 xlsx: 1705.3059); £1,774 x 12 = £21,288 = €25,420.63 (ONS PIPR xlsx, London E12000007, Nov 2026); residuals €30,449.65 vs €28,741.99, gap €1,707.66. Upfront: 2 x €2,449 = €4,898; London £2,046.92 + £1,774 = £3,820.92 = €4,562.72. RTB Q2 2026 report: Dublin new €2,449 (2,449.33), existing €2,008 (2,008.39). Climate: Met Éireann Dublin Airport 1991-2020 (Jul max 19.5, Jan 8.0, 772.5 mm, 137.1 days >=1mm, abs max 27.2, 4.0 h/day sun); Met Office Heathrow 1991-2020 (23.89, 8.42, 614.98 mm, 111.66 days, 1,674.81 h = 4.59 h/day). CSO unemployment 4.7% Nov 2026 is NATIONAL (text says so; Oct/Nov are forecasts). CSO median €50,474 is by county of residence and includes part-time employments (cost file method); ONS £53,132 is full-time, workplace-based: text says not comparable. Corrections made: PRSI now OFFICIAL with whole-year simplification stated; rent cap wording now '2% or CPI, whichever lower' plus new-build exception; 'free GP visits' now sourced to GOV.UK migrant health guide (NHS GP-registration page only says registration is free; replaced); Renters' Rights Act rental-bidding ban described as provided for, with no start date (GOV.UK guide gives none); removed unsourced claims (Dublin 'no metro'/London network density, 'English working language', Dublin as EU tech/finance base, 'normal immigration rules'); Centric Health GP fee labelled as one practice's own fee list (THIRD_PARTY); 'gap widens' limited to incomes up to £100,000; Q3 2026 CSO earnings marked preliminary. Not covered: gov.ie and citizensinformation.ie return 403 (Irish childcare costs omitted). Next data: RTB Rent Index Q3 2026; CSO monthly unemployment (early January 2027); ONS PIPR and regional labour market (January 2027); Irish 2027 bands/USC from Budget 2027 apply from January 1, 2027 (PRSI rises to 4.5% on October 1, 2027); UK 2027-28 rates from April 6, 2027.",
+  "factCheck": {
+    "checkedOn": "2026-12-22",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

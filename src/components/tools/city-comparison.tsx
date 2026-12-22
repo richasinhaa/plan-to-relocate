@@ -14,12 +14,15 @@ export type CityOption = { slug: string; name: string; currency: string; figures
 export function CityComparison({
   cities,
   upcoming = [],
+  guides = [],
   rates,
   initialA,
   initialB,
 }: {
   cities: CityOption[];
   upcoming?: string[];
+  /** Slugs of published written comparisons, e.g. "new-york-vs-toronto". */
+  guides?: string[];
   rates: Rate[];
   initialA?: string;
   initialB?: string;
@@ -36,6 +39,7 @@ export function CityComparison({
   const both = allRows.filter((r) => r.a !== null && r.b !== null);
   const oneSided = allRows.length - both.length;
   const rows = showAll ? allRows : both;
+  const guide = guides.find((g) => g === `${a}-vs-${b}` || g === `${b}-vs-${a}`);
   const fig = (c: CityOption | undefined, key: string) => c?.figures.find((f) => f.key === key);
   const cell = (v: number | null, f: Figure | undefined) =>
     v === null ? <span className="text-slate-400">n/a</span> : `${f && f.currency !== currency ? "≈ " : ""}${formatMoney(v, currency)}`;
@@ -76,6 +80,13 @@ export function CityComparison({
         {select(b, (v) => choose("b", v), "Second city")}
         <CurrencySelect value={currency} onChange={setCurrency} label="Show prices in" />
       </div>
+
+      {ca && cb && guide && (
+        <a href={`/compare/${guide}/`} className="flex items-center justify-between gap-3 rounded-2xl border border-orange-200 bg-orange-50 px-4 py-3 text-sm font-semibold text-navy-900 hover:border-orange-300">
+          <span>Read our in-depth {ca.name} vs {cb.name} comparison: housing, taxes, lifestyle and work</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      )}
 
       {ca && cb && (
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-mist-200 bg-mist-50 px-4 py-3 text-sm">
