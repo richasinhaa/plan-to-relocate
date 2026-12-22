@@ -110,5 +110,282 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "rent_1bed_centre_monthly",
+    "value": 2554,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Price Index of Private Rents, UK: monthly price statistics (16 December 2026 edition), Table 1",
+    "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "City of Westminster local authority (E09000033), chosen as an example of 'city centre' (it covers the West End and most of central London; the City of London has no separate PIPR figure). ONS Price Index of Private Rents (PIPR) average monthly private rent for one-bedroom homes, November 2026. Covers all private tenancies, new and existing (whole stock, not just new lets); all property types; not seasonally adjusted; rounded to the nearest £1; official statistics in development. Kensington and Chelsea, the other prime central borough, is £2,687.",
+    "evidence": "2026-11 | E09000033 | Westminster | London | Rental price one bed 2554",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS publishes PIPR monthly (about six weeks after the reference month); rents in the whole private stock move gradually.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Value confirmed in ONS PIPR Table 1 (Nov 2026). Method reworded to say Westminster was chosen as an example borough."
+  },
+  {
+    "key": "rent_1bed_outside_monthly",
+    "value": 1278,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Price Index of Private Rents, UK: monthly price statistics (16 December 2026 edition), Table 1",
+    "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "London Borough of Croydon (E09000008), an outer London borough in south London, used as an example of 'outside the centre' (PIPR has no Inner/Outer London split). ONS PIPR average monthly private rent for one-bedroom homes, November 2026; all private tenancies, new and existing; all property types; not seasonally adjusted; rounded to the nearest £1; official statistics in development. Outer London boroughs in the same table range from £1,224 (Havering) to £1,762 (Richmond upon Thames) for one bed; Croydon is towards the cheaper end.",
+    "evidence": "2026-11 | E09000008 | Croydon | London | Rental price one bed 1278",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS publishes PIPR monthly (about six weeks after the reference month); rents in the whole private stock move gradually.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_3bed_centre_monthly",
+    "value": 3913,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Price Index of Private Rents, UK: monthly price statistics (16 December 2026 edition), Table 1",
+    "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "City of Westminster local authority (E09000033), chosen as an example of 'city centre'. ONS PIPR average monthly private rent for three-bedroom homes (all property types, flats and houses), November 2026; all private tenancies, new and existing; not seasonally adjusted; rounded to the nearest £1; official statistics in development. Kensington and Chelsea is £4,157.",
+    "evidence": "2026-11 | E09000033 | Westminster | London | Rental price three bed 3913",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS publishes PIPR monthly (about six weeks after the reference month); rents in the whole private stock move gradually.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Value confirmed in ONS PIPR Table 1 (Nov 2026). Method reworded to say Westminster was chosen as an example borough."
+  },
+  {
+    "key": "rent_3bed_outside_monthly",
+    "value": 1884,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Price Index of Private Rents, UK: monthly price statistics (16 December 2026 edition), Table 1",
+    "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "London Borough of Croydon (E09000008), outer London, used as an example of 'outside the centre'. ONS PIPR average monthly private rent for three-bedroom homes (all property types, flats and houses), November 2026; all private tenancies, new and existing; not seasonally adjusted; rounded to the nearest £1; official statistics in development. Outer London boroughs range from £1,865 (Havering) to £2,738 (Richmond upon Thames) for three bed.",
+    "evidence": "2026-11 | E09000008 | Croydon | London | Rental price three bed 1884",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS publishes PIPR monthly (about six weeks after the reference month); rents in the whole private stock move gradually.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "utilities_basic_85m2_monthly",
+    "value": 179.31,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Ofgem – Energy price cap levels: 1 January to 31 March 2027 (Benchmark Maximum Charges for Charge Restriction Period 17b, PDF)",
+    "sourceUrl": "https://www.ofgem.gov.uk/sites/default/files/2026-11/energy-price-cap-levels-1-January-to-31-March-2027.pdf",
+    "referencePeriod": "2027-01 to 2027-03 (cap period from 2027-01-01)",
+    "retrievedOn": "2026-12-22",
+    "method": "ENERGY ONLY (electricity + gas; excludes water, council tax and waste). Ofgem price-cap maximum annual charge for the London region, 'Other Payment Method' (= Direct Debit), at Ofgem's typical medium consumption (electricity 2,500 kWh single-rate, gas 9,500 kWh), for the cap period 1 Jan-31 Mar 2027. Ofgem figures exclude VAT; VAT added per Ofgem: 5% on gas, 0% on electricity (1 Oct 2026-30 Jun 2027). Gas £1,112.60 x 1.05 = £1,168.23; + electricity £983.47 = £2,151.70 a year; / 12 = £179.31 a month. Not floor-area based (Ofgem uses typical consumption, not an 85 m2 home). For comparison, the GB average Direct Debit cap is £2,166 a year from 1 Jan 2027.",
+    "evidence": "'All values are exclusive of VAT' … Gas, Other Payment Method, London: Nil kWh £104.93, m (9,500 kWh) £1,112.60 … Electricity, Other Payment Method, London: Single-Rate Metering Arrangement m (2,500kWh) £983.47. Ofgem consumer page: 'There is no VAT on electricity from 1 October 2026 to 30 June 2027' and 'VAT (5%) on gas 1 October 2026 to 31 March 2027'.",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-04-01",
+    "why": "Ofgem resets the price cap every 3 months (1 Jan, 1 Apr, 1 Jul, 1 Oct), announcing it about 5 weeks before; the next cap starts 1 April 2027.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "London cap figures (gas £1,112.60, electricity £983.47, Other Payment Method, ex VAT), VAT rule and arithmetic confirmed. Removed two claims not found on the Ofgem pages (announcement date; £1,723 Oct-Dec 2026 cap)."
+  },
+  {
+    "key": "internet_home_monthly",
+    "value": 35.64,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Virgin Media – Broadband deals (M125 Fibre Broadband)",
+    "sourceUrl": "https://www.virginmedia.com/broadband",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Virgin Media (one of the two largest UK home broadband providers; cable network covers much of London) broadband-only M125 (average download 132 Mbps, unlimited usage): standard (non-promotional) monthly price £35.64, as stated in the offer terms on the page ('£22.99 a month for 24 months, then £35.64 a month thereafter'). The £22.99 new-customer price is a Winter Sale offer ending 3 Feb 2027 and is not used here. Prices for new customers in a Virgin Fibre area; availability depends on postcode. Virgin Media raises prices each April.",
+    "evidence": "M125 Fibre Broadband: New customers only … M125 Fibre Broadband (average download speed 132Mbps). 24 month minimum term product: £22.99* a month for 24 months, then £35.64* a month thereafter. 'Winter Sale - Lowest ever price on M125 Fibre Broadband: Offer ends 3rd February 2027'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-04-06",
+    "why": "Virgin Media raises its prices each April.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Changed from £22.99 (time-limited Winter Sale price ending 3 Feb 2027, not allowed) to £35.64, the standard M125 broadband-only monthly price shown in the page's offer terms. nextCheck moved to after the April 2027 price rise."
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 10,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "giffgaff – SIM only deals (Monthly rolling plans)",
+    "sourceUrl": "https://www.giffgaff.com/sim-only-plans",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "giffgaff (large UK SIM-only provider on the O2 network, ~4 million members) monthly rolling SIM-only plan, no contract: 20 GB for £10 a month (currently boosted to 60 GB at no extra cost - '40 GB extra free'). Same price nationwide. The price is not a discount; only the extra data is a promotion. giffgaff's 18-month contract 25 GB plan is also £10. Mid-to-budget option; the big networks (EE, Vodafone, O2) charge more.",
+    "evidence": "Monthly rolling Pick a plan and have it renew each month … Was 20 GB 60 GB, Data boost 40 GB extra free, £10 /mo",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "SIM-only prices and data allowances change with market promotions; giffgaff says it does not raise prices mid-contract.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "milk_1l",
+    "value": 1.02,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Shopping prices comparison tool (average prices, data file avgprice.csv)",
+    "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/shoppingpricescomparisontool/latest",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "ONS average price of item 'Milk - cow's (semi-skimmed, fresh)', pack size 1136 ml (2 pints), November 2026 (published 16 Dec 2026). UK national average (no London figure is published; ONS grocery averages combine supermarket scanner data and local price collection). Converted to 1 litre: £1.16 / 1.136 = £1.021, rounded to £1.02. Data from the tool's 'download all data' file (ONS GitHub repository ONSdigital/cpi-items-actions, avgprice.csv, updated 2026-12-22).",
+    "evidence": "Milk - cow's (semi-skimmed, fresh) | CP0114201 | 1136 ml | 2026-09: 1.14, 2026-10: 1.14, 2026-11: 1.16",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS publishes a new month of average prices with each CPI release (next: 20 January 2027 for December 2026); supermarket prices move monthly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "bread_500g",
+    "value": 0.84,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Shopping prices comparison tool (average prices, data file avgprice.csv)",
+    "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/shoppingpricescomparisontool/latest",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "ONS average price of item 'Bread - sliced white', 800 g loaf, November 2026. UK national average (no London figure is published; ONS grocery averages combine supermarket scanner data and local price collection). ONS prices an 800 g loaf; converted to 500 g: £1.34 x 500 / 800 = £0.8375, rounded to £0.84. Data from avgprice.csv (ONSdigital/cpi-items-actions), the tool's data file.",
+    "evidence": "Bread - sliced white | CP0111301 | 800 g | 2026-09: 1.33, 2026-10: 1.35, 2026-11: 1.34",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS publishes a new month of average prices with each CPI release (next: 20 January 2027 for December 2026); supermarket prices move monthly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "eggs_12",
+    "value": 3.99,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Shopping prices comparison tool (average prices, data file avgprice.csv)",
+    "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/shoppingpricescomparisontool/latest",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "ONS average price of item 'Eggs - free-range', 12 pack, November 2026. UK national average (no London figure is published; ONS grocery averages combine supermarket scanner data and local price collection). ONS lists only free-range eggs (no caged/barn item). No conversion. Data from avgprice.csv (ONSdigital/cpi-items-actions), the tool's data file.",
+    "evidence": "Eggs - free-range | CP0114801 | 12 pack | 2026-09: 3.95, 2026-10: 3.96, 2026-11: 3.99",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS publishes a new month of average prices with each CPI release (next: 20 January 2027 for December 2026); supermarket prices move monthly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "chicken_breast_1kg",
+    "value": 9.15,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Shopping prices comparison tool (average prices, data file avgprice.csv)",
+    "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/shoppingpricescomparisontool/latest",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "ONS average price of item 'Chicken - fillet or steak' (fresh, chilled or frozen chicken meat), per 1000 g, November 2026: the ONS item closest to chicken breast (ONS does not name breast separately). UK national average (no London figure is published; ONS grocery averages combine supermarket scanner data and local price collection). No conversion. Data from avgprice.csv (ONSdigital/cpi-items-actions), the tool's data file.",
+    "evidence": "Chicken - fillet or steak | CP0112204 | 1000 g | 2026-09: 9.04, 2026-10: 9.13, 2026-11: 9.15",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS publishes a new month of average prices with each CPI release (next: 20 January 2027 for December 2026); supermarket prices move monthly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gym_monthly",
+    "value": 41.99,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "PureGym – London Holborn gym membership",
+    "sourceUrl": "https://www.puregym.com/gyms/london-holborn/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "PureGym (UK's largest gym chain, budget/mid-market) London Holborn (WC1X, central London) Core membership: £41.99 a month, no contract, plus a one-off £24.99 joining fee. Plus membership is £52.99 a month (first month £41.99). Prices vary by gym: PureGym London Camden High Street Core is £39.99 with no join fee.",
+    "evidence": "London Holborn Gym … Core … £41.99 per month + £24.99 join fee … Plus … £52.99 £41.99 per month for your first month … No contract - Cancel any time",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "PureGym sets prices per gym and changes them with demand and promotions.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 41400,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Southbank International School – School Fees for Academic year 2026/27",
+    "sourceUrl": "https://www.southbank.org/admissions/fees",
+    "referencePeriod": "2026-27 school year",
+    "retrievedOn": "2026-12-22",
+    "method": "Southbank International School (IB World School, central London campuses), Grades 3-5 (PYP, ages 8-11): £13,800 per term including 20% VAT (£11,500 + £2,300 VAT), three terms a year: £13,800 x 3 = £41,400 a year. Excludes one-off set-up fees (application £300, refundable deposit £2,000, capital development fee £3,300 for new joiners), PTA fee, bus and lunch. Kindergarten-Grade 2 (ages 5-8) is £13,355 a term = £40,065 a year. Private school fees in the UK carry 20% VAT since January 2025.",
+    "evidence": "'Our tuition fees are listed per term, and there are three terms per academic year.' School Fees for Academic year 2026/27 … Grades 3 - 5 (PYP) (8 - 11 years old) | £11,500 | £2,300 | £13,800. 'Tuition fees for the 2026/27 academic year will be held at the same level for the following two academic years … no increase in tuition fees until September 2029'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-06",
+    "why": "Fees are frozen at 2026/27 levels until September 2029; check at the start of each school year that the freeze holds.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
   }
 ]
