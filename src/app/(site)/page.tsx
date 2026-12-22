@@ -130,8 +130,17 @@ export default async function HomePage() {
             <div className="bg-grid-light absolute inset-0" />
             <div className="absolute -right-40 -top-40 h-[44rem] w-[44rem] bg-[radial-gradient(closest-side,rgb(251_146_60/0.28),transparent)]" />
             <div className="absolute -left-40 top-20 h-[40rem] w-[40rem] bg-[radial-gradient(closest-side,rgb(56_189_248/0.2),transparent)]" />
-            <div className="absolute right-[6%] top-1/2 hidden h-[26rem] w-[26rem] -translate-y-1/2 rounded-full bg-linear-to-br from-sky-100 to-white shadow-[0_0_120px_-10px_rgb(245_145_35/0.45)] lg:block">
-              <Image src="/brand/plantorelocate-emblem.svg" alt="" width={420} height={350} priority className="absolute left-1/2 top-1/2 w-[64%] -translate-x-1/2 -translate-y-1/2" />
+            {/* Emblem in a glowing orb, with a slowly turning orbit ring and floating feature cards. */}
+            <div className="absolute right-[3%] top-[46%] hidden h-[23rem] w-[23rem] -translate-y-1/2 xl:block 2xl:right-[7%] 2xl:h-[29rem] 2xl:w-[29rem]">
+              <div className="animate-orbit absolute inset-0 rounded-full border-2 border-dashed border-navy-900/15" />
+              <div className="absolute inset-8 rounded-full border border-navy-900/10 bg-white/40" />
+              <div className="absolute inset-16 rounded-full bg-linear-to-br from-sky-100 to-white shadow-[0_0_120px_-10px_rgb(245_145_35/0.5)]" />
+              <div className="animate-float absolute inset-16 [animation-duration:8s]">
+                <Image src="/brand/plantorelocate-emblem.svg" alt="" width={420} height={350} priority className="absolute left-1/2 top-1/2 w-[66%] -translate-x-1/2 -translate-y-1/2" />
+              </div>
+              <FloatChip className="-left-10 top-6" icon={Calculator} title="Salary check" text="Will your pay cover it?" />
+              <FloatChip className="-right-6 top-[66%] [animation-delay:1.5s]" icon={ArrowRightLeft} title="City vs city" text="Side-by-side costs" />
+              <FloatChip className="-bottom-6 -left-2 [animation-delay:3s]" icon={BadgeCheck} title="Sourced data" text="Dated and referenced" />
             </div>
           </div>
         )}
@@ -375,6 +384,20 @@ function Photo({ image, label, icon: Icon, className, sizes }: { image: CardImag
           )}
         </div>
       )}
+    </div>
+  );
+}
+
+function FloatChip({ className, icon: Icon, title, text }: { className: string; icon: LucideIcon; title: string; text: string }) {
+  return (
+    <div className={`animate-float absolute flex items-center gap-3 rounded-2xl border border-slate-200/80 bg-white/95 py-2.5 pl-2.5 pr-4 shadow-[0_18px_40px_-18px_rgb(2_30_57/0.45)] backdrop-blur ${className}`}>
+      <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-orange-500 to-amber-400">
+        <Icon className="h-4 w-4 text-white" />
+      </div>
+      <div>
+        <div className="text-sm font-semibold text-navy-950">{title}</div>
+        <div className="text-xs text-slate-500">{text}</div>
+      </div>
     </div>
   );
 }
