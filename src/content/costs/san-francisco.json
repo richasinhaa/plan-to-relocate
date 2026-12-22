@@ -62,5 +62,257 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "rent_1bed_official_monthly",
+    "value": 2398,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Census Bureau – American Community Survey 2025 1-year estimates, Table B25031 Median Gross Rent by Bedrooms",
+    "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B25031?g=160XX00US0667000",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median monthly GROSS rent (contract rent plus estimated utilities and fuels paid by the renter) for renter-occupied 1-bedroom homes paying cash rent in San Francisco city (Census place 0667000, same area as the City and County), ACS 2025 1-year estimate, margin of error ±$104. Covers all sitting tenants, including long-standing rent-controlled tenancies, so it is well below current asking rents; includes utilities, unlike the asking-rent keys.",
+    "evidence": "B25031_003E 'Median gross rent -- Total: 1 bedroom' = 2398 (MOE 104), San Francisco city, California, ACSDT1Y2025.B25031",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-20",
+    "why": "ACS 1-year estimates are released once a year (2026 data due September 2027).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_2bed_official_monthly",
+    "value": 3294,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Census Bureau – American Community Survey 2025 1-year estimates, Table B25031 Median Gross Rent by Bedrooms",
+    "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B25031?g=160XX00US0667000",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median monthly GROSS rent (contract rent plus estimated utilities and fuels paid by the renter) for renter-occupied 2-bedroom homes paying cash rent in San Francisco city (Census place 0667000), ACS 2025 1-year estimate, margin of error ±$145. Covers all sitting tenants, including rent-controlled tenancies, so it is below current asking rents; includes utilities.",
+    "evidence": "B25031_004E 'Median gross rent -- Total: 2 bedrooms' = 3294 (MOE 145), San Francisco city, California, ACSDT1Y2025.B25031",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-20",
+    "why": "ACS 1-year estimates are released once a year (2026 data due September 2027).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "median_gross_salary_annual",
+    "value": 117501,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Census Bureau – American Community Survey 2025 1-year estimates, Table S2001 Earnings in the Past 12 Months",
+    "sourceUrl": "https://data.census.gov/table/ACSST1Y2025.S2001?g=160XX00US0667000",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median earnings (gross, in 2025 inflation-adjusted dollars) of full-time, year-round workers with earnings who live in San Francisco city, ACS 2025 1-year estimate, margin of error ±$7,000. By residence, not workplace; includes self-employed earnings. (Median for all workers with earnings, incl. part-time: $90,369.)",
+    "evidence": "S2001_C01_013E 'Median earnings (dollars) for full-time, year-round workers with earnings' = 117501 (MOE 7000), San Francisco city, California",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-20",
+    "why": "ACS 1-year estimates are released once a year (2026 data due September 2027).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "milk_1l",
+    "value": 1.2,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Bureau of Labor Statistics (CPI Average Price Data, series APU0400709112) via FRED, Federal Reserve Bank of St. Louis – Average Price: Milk, Fresh, Whole, Fortified (Cost per Gallon/3.8 Liters) in the West Census Region - Urban",
+    "sourceUrl": "https://fred.stlouisfed.org/series/APU0400709112",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "REGIONAL figure: BLS average retail price of fresh whole fortified milk per gallon in urban areas of the West Census Region (BLS does not publish average prices for San Francisco itself), October 2026, the latest month in the series. Converted: US$ 4.546 per gallon ÷ 3.785411784 litres = US$ 1.2009 per litre (rounded). San Francisco prices are likely above the regional average. BLS's own site/API could not be used (access blocked / API daily limit), so the identical BLS series was read from FRED.",
+    "evidence": "fredgraph.csv APU0400709112: '2026-10-01,4.546' (title: Average Price: Milk, Fresh, Whole, Fortified (Cost per Gallon/3.8 Liters) in the West Census Region - Urban)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-15",
+    "why": "BLS publishes average prices monthly with the CPI (December 2026 data due mid-January 2027).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "bread_500g",
+    "value": 2.45,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Bureau of Labor Statistics (CPI Average Price Data, series APU0400702111) via FRED, Federal Reserve Bank of St. Louis – Average Price: Bread, White, Pan (Cost per Pound/453.6 Grams) in the West Census Region - Urban",
+    "sourceUrl": "https://fred.stlouisfed.org/series/APU0400702111",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "REGIONAL figure: BLS average retail price of white pan bread per pound in urban areas of the West Census Region (no San Francisco series), November 2026. Converted: US$ 2.225 per lb × 500 ÷ 453.59237 g = US$ 2.4526 per 500 g (rounded). Read from FRED because the BLS site/API was blocked or over its daily limit.",
+    "evidence": "fredgraph.csv APU0400702111: '2026-11-01,2.225' (title: Average Price: Bread, White, Pan (Cost per Pound/453.6 Grams) in the West Census Region - Urban)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-15",
+    "why": "BLS publishes average prices monthly with the CPI (December 2026 data due mid-January 2027).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "chicken_breast_1kg",
+    "value": 9.74,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Bureau of Labor Statistics (CPI Average Price Data, series APU0400FF1101) via FRED, Federal Reserve Bank of St. Louis – Average Price: Chicken Breast, Boneless (Cost per Pound/453.6 Grams) in the West Census Region - Urban",
+    "sourceUrl": "https://fred.stlouisfed.org/series/APU0400FF1101",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "REGIONAL figure: BLS average retail price of boneless chicken breast per pound in urban areas of the West Census Region (no San Francisco series), November 2026. Converted: US$ 4.416 per lb ÷ 0.45359237 kg = US$ 9.7356 per kg (rounded). Read from FRED because the BLS site/API was blocked or over its daily limit.",
+    "evidence": "fredgraph.csv APU0400FF1101: '2026-11-01,4.416' (title: Average Price: Chicken Breast, Boneless (Cost per Pound/453.6 Grams) in the West Census Region - Urban)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-15",
+    "why": "BLS publishes average prices monthly with the CPI (December 2026 data due mid-January 2027).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 55,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "T-Mobile – Cell phone plans (T-Mix Saver, Broadband Facts label)",
+    "sourceUrl": "https://www.t-mobile.com/cell-phone-plans",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "T-Mobile T-Mix Saver, 1 line, bring-your-own phone: unlimited talk, text and data with 50GB premium data (meets >=10 GB). National price, applies in San Francisco. Monthly price per the plan's Broadband Facts label, which excludes the AutoPay discount, taxes, and T-Mobile's $5.49/month Regulatory Programs & Telco Recovery Fee per voice line. T-Mobile's lowest-priced unlimited postpaid plan (not a promotion).",
+    "evidence": "Broadband Facts: 'T-Mobile Plan T-Mix Saver Monthly Price 1 line $55 ... This monthly price is not an introductory rate and does not require a yearly contract. Does not include AutoPay or other discounts.' 'Regulatory programs / Telco recovery fee $5.49/line'",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Carrier changes plan prices without a fixed schedule.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "health_insurance_individual_monthly",
+    "value": 471,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "KFF State Health Facts – Average Monthly Marketplace Premiums by Metal Tier (2027)",
+    "sourceUrl": "https://www.kff.org/affordable-care-act/state-indicator/average-marketplace-premiums-by-metal-tier/",
+    "referencePeriod": "2027",
+    "retrievedOn": "2026-12-22",
+    "method": "STATE-LEVEL figure: average monthly premium of the lowest-cost bronze marketplace (Covered California) plan in California for plan year 2027, for a 40-year-old, county premiums weighted by plan selections (KFF method). Not San Francisco-specific (KFF publishes no county values; Bay Area premiums can differ). Full premium before any premium tax credit. Same KFF measure used for New York.",
+    "evidence": "'California | 471 | 568 | 633 | 608' under 2027 columns 'Average Lowest-Cost Bronze Premium | Average Lowest-Cost Silver Premium | Average Benchmark Premium | Average Lowest-Cost Gold Premium'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-11-01",
+    "why": "Marketplace premiums are reset once a year for the next plan year (2028 rates published around October 2027).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gp_visit_private",
+    "value": 225,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Carbon Health – Insurance & Pricing (self-pay prices, Bay Area region)",
+    "sourceUrl": "https://carbonhealth.com/pricing",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Carbon Health (a large primary and urgent care chain with several San Francisco clinics) published self-pay price for an in-person Primary Care Sick Visit, region 'Bay Area', for patients without insurance. Visit fee only; tests, X-rays and medications are extra ('+ visit price'). Mid-market walk-in clinic price, not a concierge practice.",
+    "evidence": "'Choose your region Region Bay Area ... Primary Care Sick Visit $225 ... Urgent Care Visit $225 ... Virtual Primary Care $165'",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Clinic sets its self-pay price list without a fixed schedule.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "childcare_fulltime_monthly",
+    "value": 2194.88,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "California Department of Social Services – Reimbursement Ceilings for Subsidized Child Care (Regional Market Rate ceilings, effective January 1, 2022), Child Care Centers for San Francisco County",
+    "sourceUrl": "https://rcscc.adm.dss.ca.gov/",
+    "referencePeriod": "2022-01 (ceilings still in force 2026-12)",
+    "retrievedOn": "2026-12-22",
+    "method": "California's maximum state reimbursement for full-time (monthly) care of a child from birth to 24 months at a licensed child care CENTER in San Francisco County. Set at the 75th percentile of providers' private-pay prices in the 2018 Regional Market Rate survey (or the earlier ceiling, if higher) and still the ceiling shown for selection 'January 1, 2022' on 22 Dec 2026. It is a subsidy cap based on 2018 prices, not a current average price, so it very likely understates what parents pay in 2026. Selected Effective 'January 1, 2022', County 'San Francisco' on the CDSS form.",
+    "evidence": "'Effective January 1, 2022 Child Care Centers for San Francisco County Maximum Reimbursement | Age Group | Full-time Daily | Full-time Weekly | Full-time Monthly ... Birth to 24 Months | 131.91 | 514.46 | 2,194.88'",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Changes only when the state adopts new rate ceilings (California is moving to a single cost-based rate structure).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 46300,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Chinese American International School (CAIS) – Tuition and Adjusted Tuition",
+    "sourceUrl": "https://www.cais.org/admission/tuition",
+    "referencePeriod": "2026-27",
+    "retrievedOn": "2026-12-22",
+    "method": "Full-year 2026-27 tuition for Kindergarten to Grade 8 at Chinese American International School, a long-established San Francisco international (English–Mandarin immersion) school. Tuition before needs-based 'Adjusted Tuition'. Other SF international schools (French American, Lycée Français, German International) block automated access, so could not be compared.",
+    "evidence": "'Tuition for the 2026-2027 school year is $46,300 for K-8th grade and $42,900 for Preschool.'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-01",
+    "why": "Tuition is set once a year for the next school year (2027-28 usually announced in early 2027).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gym_monthly",
+    "value": 91,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "YMCA of San Francisco – Membership (Membership Types)",
+    "sourceUrl": "https://www.ymcasf.org/membership",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "YMCA of San Francisco Adult membership (ages 26-66), monthly fee; access to its 9 Bay Area facilities, pools and group classes. A mainstream mid-market full-facility gym. Excludes one-time $149 join fee. Young Adult (19-25) is $75/month.",
+    "evidence": "'Adult Individuals ages 26-66 Monthly Fee $91 join fee $149'",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Membership fees change at the YMCA's discretion, usually once a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
   }
 ]
