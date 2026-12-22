@@ -1,7 +1,7 @@
 [
   {
     "key": "transit_monthly_pass",
-    "value": 108.0,
+    "value": 108,
     "currency": "USD",
     "sourceType": "OFFICIAL",
     "sourceName": "King County Metro – Fares and payment: Prices (Monthly PugetPass)",
@@ -17,7 +17,7 @@
   },
   {
     "key": "transit_single_ticket",
-    "value": 3.0,
+    "value": 3,
     "currency": "USD",
     "sourceType": "OFFICIAL",
     "sourceName": "King County Metro – Fares and payment: Prices",
@@ -60,6 +60,259 @@
     "evidence": "Seattle | 12/14/26 | 4.423",
     "factCheck": {
       "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_official_monthly",
+    "value": 1961,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Census Bureau – American Community Survey 2025 1-year estimates, Table B25031 Median Gross Rent by Bedrooms",
+    "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B25031?g=160XX00US5363000",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median monthly GROSS rent (contract rent plus estimated utilities and fuels paid by the renter) for renter-occupied 1-bedroom homes paying cash rent in Seattle city (Census place 5363000), ACS 2025 1-year estimate, margin of error ±$70. Covers all sitting tenants, not just new leases, so it is typically below current asking rents; includes utilities, unlike the asking-rent keys.",
+    "evidence": "B25031_003E 'Median gross rent -- Total: 1 bedroom' = 1961 (MOE 70), Seattle city, Washington, ACSDT1Y2025.B25031",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-20",
+    "why": "Census publishes the next ACS 1-year estimates (2026 data) each September.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_2bed_official_monthly",
+    "value": 2597,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Census Bureau – American Community Survey 2025 1-year estimates, Table B25031 Median Gross Rent by Bedrooms",
+    "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B25031?g=160XX00US5363000",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median monthly GROSS rent (contract rent plus estimated utilities and fuels paid by the renter) for renter-occupied 2-bedroom homes paying cash rent in Seattle city (Census place 5363000), ACS 2025 1-year estimate, margin of error ±$110. Covers all sitting tenants, not just new leases; includes utilities.",
+    "evidence": "B25031_004E 'Median gross rent -- Total: 2 bedrooms' = 2597 (MOE 110), Seattle city, Washington, ACSDT1Y2025.B25031",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-20",
+    "why": "Census publishes the next ACS 1-year estimates (2026 data) each September.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "median_gross_salary_annual",
+    "value": 102737,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Census Bureau – American Community Survey 2025 1-year estimates, Table S2001 Earnings in the Past 12 Months",
+    "sourceUrl": "https://data.census.gov/table/ACSST1Y2025.S2001?g=160XX00US5363000",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median earnings (gross, in 2025 inflation-adjusted dollars) of full-time, year-round workers with earnings who live in Seattle city (Census place 5363000), ACS 2025 1-year estimate, margin of error ±$3,188. By residence, not workplace; includes self-employed earnings. (Median for all workers with earnings, incl. part-time: $81,264.)",
+    "evidence": "S2001_C01_013E 'Median earnings (dollars) for full-time, year-round workers with earnings' = 102737 (MOE 3188), Seattle city, Washington",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-20",
+    "why": "Census publishes the next ACS 1-year estimates (2026 data) each September.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "health_insurance_individual_monthly",
+    "value": 468,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "KFF State Health Facts – Average Monthly Marketplace Premiums by Metal Tier (2027)",
+    "sourceUrl": "https://www.kff.org/affordable-care-act/state-indicator/average-marketplace-premiums-by-metal-tier/",
+    "referencePeriod": "2027",
+    "retrievedOn": "2026-12-22",
+    "method": "STATE-LEVEL figure: average monthly premium of the lowest-cost bronze marketplace (Washington Healthplanfinder) plan in Washington State for plan year 2027, for a 40-year-old, county premiums weighted by county plan selections (KFF method). Not Seattle/King County-specific (KFF does not publish county values; the Washington Insurance Commissioner's site returned 403 to automated access). Full premium before any premium tax credit. Same table: lowest-cost silver $733, benchmark silver $768, lowest-cost gold $600.",
+    "evidence": "'Washington | 468 | 733 | 768 | 600' under 2027 columns 'Average Lowest-Cost Bronze Premium | Average Lowest-Cost Silver Premium | Average Benchmark Premium | Average Lowest-Cost Gold Premium'; note: 'Premiums were analyzed using the lowest-cost premium for each metal tier ... for a 40-year-old in each county and weighted by county plan selections.'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-11-15",
+    "why": "Premiums are set once a year (the Insurance Commissioner approves rates in late summer; KFF publishes the next plan year around November).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "childcare_fulltime_monthly",
+    "value": 2400,
+    "valueLow": 2100,
+    "valueHigh": 3000,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Washington State Department of Children, Youth, and Families – 2026 Washington State Cost of Quality Child Care and Market Rate Study (report to the Legislature, 17 June 2026), Table 53",
+    "sourceUrl": "https://app.leg.wa.gov/ReportsToTheLegislature/Home/GetPDF?fileName=CostChildCare-MarketRateStudy-2026+%281%29_9d55d94f-bfeb-4250-a66c-464e277b6ef3.pdf",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median (50th percentile) private-pay monthly rate for FULL-TIME INFANT care at licensed child care centers in DCYF Region 4 (= King County, which contains Seattle), from DCYF's 2026 market rate survey of providers (data collected 1 Oct – 12 Dec 2025), weighted by full-time enrollment. Price before any subsidy. valueLow = 25th percentile ($2,100), valueHigh = 75th percentile ($3,000). Covers all of King County, not Seattle city only.",
+    "evidence": "Table 53: Weighted Monthly Rate Percentiles by Region: Licensed Child Care Centers: Full-Time Infant ... Region 4: 25 $2,100.00 ... 50 $2,400.00 ... 75 $3,000.00; 'Region 4: King County'; 'Data collection occurred from Oct. 1 through Dec. 12, 2025.'",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "DCYF runs its market rate survey every two years; the next study is expected in 2028.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "internet_home_monthly",
+    "value": 55,
+    "valueLow": 50,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Quantum Fiber – Fiber internet in Seattle, WA: plans & pricing",
+    "sourceUrl": "https://www.quantumfiber.com/local/wa/seattle",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Quantum Fiber (Lumen) 'Up to 500 Mbps' fiber plan, its entry plan on the Seattle page: symmetrical 500 Mbps, unlimited data, no annual contract. Page price $50/mo is after a $5/mo AutoPay & paperless-bill discount; value = $55 without that discount, valueLow = $50 with it. Taxes and fees extra. No new-customer promotional discount applies to this tier (Quantum Fiber's new-customer discounts are disclosed only for its 1, 2 and 3 Gig plans), so $55 is the standard monthly rate; the Wi-Fi 7 router is included at no monthly charge only for an initial period. Availability limited to select Seattle addresses (Comcast Xfinity is the other main wired provider).",
+    "evidence": "'Up to 500 Mbps $50 /mo. Price after $5/mo discount w/ elig AutoPay & Paperless bill. Taxes & fees extra. Ltd. avail/areas.' ... 'Up to 500 Mbps upload/download ✓ No annual contract ... ✓ Unlimited data'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ISP list prices and promotions change several times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed $50 shown after $5 AutoPay discount with no promo/strike-through on the 500 Mbps tier (promo terms on quantumfiber.com/internet.html cover only 1G/2G/3G); added to method that $55 is the standard rate and that the router is free only for an initial period."
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 55,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "T-Mobile – Cell phone plans (T-Mix Saver, Broadband Facts label)",
+    "sourceUrl": "https://www.t-mobile.com/cell-phone-plans",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "T-Mobile T-Mix Saver, 1 line, bring-your-own phone: unlimited talk, text and data with 50GB premium data (meets >=10 GB). National price, applies in Seattle. Monthly price per the plan's Broadband Facts label, which excludes the AutoPay discount, taxes, and T-Mobile's $5.49/month Regulatory Programs & Telco Recovery Fee per voice line. T-Mobile's lowest-priced unlimited postpaid plan (not a promotion).",
+    "evidence": "Broadband Facts: 'T-Mobile Plan T-Mix Saver Monthly Price 1 line $55 ... This monthly price is not an introductory rate and does not require a yearly contract. Does not include AutoPay or other discounts.' Plan highlights: '50GB of premium data on the Best Mobile Network'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Carrier plan line-ups and prices change irregularly, usually a few times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gp_visit_private",
+    "value": 330,
+    "valueLow": 260,
+    "valueHigh": 400,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "ZoomCare – Healthcare pricing (uninsured self-pay prices)",
+    "sourceUrl": "https://www.zoomcare.com/healthcare-pricing",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "ZoomCare (clinic chain with Seattle clinics) published self-pay price range for a Primary Care Office Visit, uninsured patient: $260–$400 'average office visit cost for most visits'; labs, imaging, procedures, supplies and medication extra. ZoomCare publishes only a range, so value = midpoint ($260 + $400) ÷ 2 = $330; valueLow/valueHigh = the published range. Page says actual costs can be $170–$530 depending on care.",
+    "evidence": "'$260 - $400 / Primary Care Office Visit. This range represents the average office visit cost for most visits. Depending on the care provided, actual costs could be between $170 - $530.'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Clinic self-pay prices are revised irregularly, typically yearly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 38650,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "French American School of Puget Sound – Tuition & Financial Aid (2026-2027 Tuition & fees)",
+    "sourceUrl": "https://www.fasps.org/tuition-financial-aid",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-22",
+    "method": "2026-27 annual tuition for Preschool/Elementary School (to Grade 5) at the French American School of Puget Sound, a bilingual international school accredited by the French Ministry of National Education, with campuses on Mercer Island (Preschool–Grade 8) and Seattle Capitol Hill (preschool only); so elementary grades are on Mercer Island, in the Seattle area. Tuition only: excludes $110 application fee, $3,950 New Family Fee, and food, supplies and before/after-school care.",
+    "evidence": "'2026-2027 Tuition & fees ... Preschool / Elementary School $38,650 · Middle School $43,850 · Application Fee $110 · New Family Fee $3,950'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-01",
+    "why": "Schools set tuition once a year, usually published in the winter/spring before the September start.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "cinema_ticket",
+    "value": 18,
+    "valueLow": 15,
+    "valueHigh": 20,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "SIFF – Cinema Box Office (ticket prices)",
+    "sourceUrl": "https://www.siff.net/cinema/box-office",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Adult regular (evening, 5pm or later) ticket at SIFF Cinema Uptown and SIFF Film Center, Seattle (SIFF is a non-profit operating three Seattle cinemas). All-in price including fees. valueLow = $15 adult matinee (before 5pm) at those venues; valueHigh = $20 regular at SIFF Cinema Downtown. Non-member price ($12 for SIFF members). Multiplex chains (AMC, Regal) load prices by script and could not be read.",
+    "evidence": "'Note: SIFF Cinemas use all-in pricing; the ticket prices listed include fees.' 'Uptown & Film Center Regular $18.00 ($12.00 SIFF Member)' ... 'Matinee ... Regular $15.00' ... 'Downtown Regular $20.00 ($16.00 SIFF Member)'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Cinema ticket prices change irregularly, typically once a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gym_monthly",
+    "value": 96,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "YMCA of Greater Seattle – Membership Rates",
+    "sourceUrl": "https://www.seattleymca.org/membership",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "YMCA of Greater Seattle individual adult (18+) membership, monthly dues; one rate across its branches, including Seattle branches (e.g. University Family YMCA, West Seattle & Fauntleroy YMCA). A mainstream mid-priced gym/pool option. Excludes the adult join fee of $79 (sometimes waived by promotion).",
+    "evidence": "'Individual – Choose from three individual membership levels: adult ($96/month), teen ($71/month) or youth ($60/month).' Disclaimers: 'Individual membership join fees: adult $79, teen $0, youth $0.'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Gym membership prices change irregularly, usually once a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "meal_inexpensive",
+    "value": 6.45,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Dick's Drive-In Restaurants – Menu",
+    "sourceUrl": "https://www.ddir.com/menu/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "One Dick's Deluxe burger (two 1/8-lb patties, cheese) at Dick's Drive-In, a long-established Seattle fast-food chain; main item only, no fries or drink. Menu price as published; the page does not say whether sales tax is included. Counter-service fast food, so it sits at the low end of an 'inexpensive restaurant' meal.",
+    "evidence": "'Deluxe $6.45 · Two 1/8-lb patties, melted cheese, lettuce, chopped pickle, mayonnaise.'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Restaurant menu prices change irregularly, usually once or twice a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
       "result": "PASS"
     }
   }
