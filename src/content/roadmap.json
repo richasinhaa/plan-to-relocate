@@ -2255,5 +2255,572 @@
       "/cities/amsterdam/",
       "/countries/netherlands/"
     ]
+  },
+  {
+    "n": 108,
+    "wave": 5,
+    "pillar": "RELOCATION",
+    "title": "How to move from the UK to the USA: visa route, credit score, costs and first weeks",
+    "slug": "moving-uk-to-usa",
+    "keyword": "moving from uk to usa",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "British readers: which visa families exist (link to official State Department/USCIS pages, no advice), why UK credit history does not transfer, the first-month setup in order, and a dated one-off cost budget.",
+    "sources": [
+      "US Department of State; USCIS; Social Security Administration; IRS"
+    ],
+    "links": [
+      "/relocation/moving-to-usa-checklist/",
+      "/money/build-credit-after-moving-to-us/",
+      "/tools/relocation-budget-planner/",
+      "/services/united-states/"
+    ],
+    "secondary": [
+      "moving to the us as a uk citizen",
+      "checklist for moving from uk to usa",
+      "moving from uk to us credit score",
+      "how much does it cost to move to america from uk"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 109,
+    "wave": 5,
+    "pillar": "RELOCATION",
+    "title": "Moving to the USA checklist: what to do before you fly and in your first 90 days",
+    "slug": "moving-to-usa-checklist",
+    "keyword": "moving to usa checklist",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Dated checklist from visa approval to day 90: documents, SSN, bank, phone, lease, driver license, health cover, tax ID. Each step links to the cluster guide that covers it. Not the global #25 checklist.",
+    "sources": [
+      "USCIS; Social Security Administration; IRS; state DMV sites"
+    ],
+    "links": [
+      "/relocation/social-security-number-newcomer/",
+      "/money/open-us-bank-account-without-ssn/",
+      "/relocation-planner/"
+    ],
+    "secondary": [
+      "how to move to the us from another country",
+      "first 90 days in the us"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 110,
+    "wave": 5,
+    "pillar": "MONEY",
+    "title": "How to open a bank account in the US without an SSN as a newcomer or from abroad",
+    "slug": "open-us-bank-account-without-ssn",
+    "keyword": "how to open a bank account in the us without ssn",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "What US banks must collect under the Customer Identification Program, which IDs work instead of an SSN (ITIN, passport), proof-of-address problems, and checking FDIC insurance on the official BankFind tool.",
+    "sources": [
+      "FDIC; Federal Reserve/FFIEC CIP rule; IRS (ITIN)"
+    ],
+    "links": [
+      "/relocation/social-security-number-newcomer/",
+      "/money/build-credit-after-moving-to-us/",
+      "/services/united-states/"
+    ],
+    "secondary": [
+      "can i open a bank account in the us from abroad",
+      "what do i need to open a bank account in america",
+      "can i open a bank account in the us without living there"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 111,
+    "wave": 5,
+    "pillar": "MONEY",
+    "title": "How to build credit after moving to the US when your credit history stays behind",
+    "slug": "build-credit-after-moving-to-us",
+    "keyword": "how to build credit after moving to the us",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "How US credit files start, secured cards and credit-builder loans explained neutrally, what the CFPB says about timelines, and why lenders may accept an ITIN. No product recommendations.",
+    "sources": [
+      "Consumer Financial Protection Bureau; FTC; IRS (ITIN)"
+    ],
+    "links": [
+      "/housing/renting-apartment-us-no-credit-history/",
+      "/money/open-us-bank-account-without-ssn/"
+    ],
+    "secondary": [
+      "how to build credit in the us as a foreigner",
+      "how to build credit history in us without ssn",
+      "how long does it take to build credit in the us",
+      "how to build credit score for new immigrants us"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 112,
+    "wave": 5,
+    "pillar": "LIFESTYLE",
+    "title": "Getting a US driver's license as a foreigner in New York, California, Texas and Washington",
+    "slug": "us-drivers-license-foreigner",
+    "keyword": "how to get a us driver's license as a foreigner",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Licensing is state law: compare the four states we cover from each DMV site (documents, tests, how long a foreign license is accepted, fees dated).",
+    "sources": [
+      "NY DMV; California DMV; Texas DPS; Washington DOL"
+    ],
+    "links": [
+      "/relocation/moving-to-usa-checklist/"
+    ],
+    "secondary": [
+      "can foreigners get a us driver license",
+      "how to get a us driver's license with an international one",
+      "how long does it take to get a us driver's license"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 113,
+    "wave": 5,
+    "pillar": "MONEY",
+    "title": "First-year green card holder tax return: dual-status years and what changes when you become a US resident",
+    "slug": "first-year-green-card-tax-return",
+    "keyword": "first year green card holder tax return",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "IRS residency tests (green card test, substantial presence), dual-status year basics, first-year choice, and where foreign income fits. General information only, IRS sources.",
+    "sources": [
+      "IRS Publication 519; IRS dual-status pages"
+    ],
+    "links": [
+      "/money/us-taxes-americans-abroad/",
+      "/relocation/moving-to-usa-checklist/"
+    ],
+    "secondary": [
+      "first time green card holder",
+      "dual status tax return first year"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 114,
+    "wave": 5,
+    "pillar": "COST_OF_LIVING",
+    "title": "Cost of living in New York for Indian students per month, in dollars and rupees",
+    "slug": "cost-of-living-new-york-indian-students",
+    "keyword": "cost of living in new york for indian students per month",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Student budget built from university cost-of-attendance figures and official transit/rent data, converted to INR at a dated rate, with the F-1 work limits from official sources.",
+    "sources": [
+      "University cost-of-attendance pages; MTA; NYC Rent Guidelines Board; US Department of State/ICE (F-1)"
+    ],
+    "links": [
+      "/cost-of-living/salary-to-live-comfortably-new-york/",
+      "/tools/salary-living-expense-calculator/"
+    ],
+    "secondary": [
+      "cost of living in new york in inr",
+      "cost of living in new york for indian",
+      "average cost of living in new york for international students"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 115,
+    "wave": 5,
+    "pillar": "COST_OF_LIVING",
+    "title": "Cost of living in Seattle per month for an Indian family on an H-1B salary",
+    "slug": "cost-of-living-seattle-for-indians",
+    "keyword": "cost of living in seattle per month for indian",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Monthly budget for single, couple and family, Washington has no state income tax on wages, H-4 spouse work rules from USCIS, figures converted to INR.",
+    "sources": [
+      "King County Metro; Washington Department of Revenue; USCIS (H-4 EAD); BLS/HUD where reachable"
+    ],
+    "links": [
+      "/cost-of-living/salary-to-live-comfortably-seattle/",
+      "/tools/city-comparison/"
+    ],
+    "secondary": [
+      "cost of living in seattle for international students",
+      "cost of living in seattle for family of 4"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 116,
+    "wave": 5,
+    "pillar": "RELOCATION",
+    "title": "Moving to Seattle for a job: what the move costs and how to set up in your first month",
+    "slug": "moving-to-seattle-for-a-job",
+    "keyword": "moving to seattle for a job",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "For people relocating to Seattle for work (domestic and international): relocation package items, first-month costs, transit (ORCA), renting rules in Seattle (move-in fee caps from the city).",
+    "sources": [
+      "City of Seattle (renting rules); King County Metro; Washington DOL"
+    ],
+    "links": [
+      "/cost-of-living/salary-to-live-comfortably-seattle/",
+      "/career/negotiate-relocation-package/"
+    ],
+    "secondary": [
+      "how much does it cost to move to seattle",
+      "moving to seattle for work"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 117,
+    "wave": 5,
+    "pillar": "COST_OF_LIVING",
+    "title": "Salary needed to live comfortably in Seattle, WA: single, couple and family budgets",
+    "slug": "salary-to-live-comfortably-seattle",
+    "keyword": "salary needed to live comfortably in seattle",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Same method as the city series: defined comfortable budgets from dated sources, take-home pay after federal tax (no WA income tax), payroll deductions.",
+    "sources": [
+      "IRS; Washington State (minimum wage, tax); King County Metro; City of Seattle"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/seattle/"
+    ],
+    "secondary": [
+      "salary to live comfortably in seattle wa",
+      "what is a good salary in seattle",
+      "hourly wage to live comfortably in seattle"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 118,
+    "wave": 6,
+    "pillar": "COST_OF_LIVING",
+    "title": "Salary needed to live comfortably in San Francisco, and is $100k enough?",
+    "slug": "salary-to-live-comfortably-san-francisco",
+    "keyword": "salary needed to live comfortably in san francisco",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "City-series method with federal and California tax, SF minimum wage, BART/Muni costs, defined comfortable budgets.",
+    "sources": [
+      "IRS; California FTB; City of San Francisco OLSE; SFMTA"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/san-francisco/"
+    ],
+    "secondary": [
+      "is 100k a good salary in san francisco",
+      "what is a good salary in san francisco",
+      "what is a livable wage in san francisco"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 119,
+    "wave": 6,
+    "pillar": "COST_OF_LIVING",
+    "title": "Salary needed to live comfortably in Austin, TX on a newcomer budget",
+    "slug": "salary-to-live-comfortably-austin",
+    "keyword": "salary needed to live comfortably in austin tx",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "City-series method: no Texas income tax, property-tax effect on rents, CapMetro costs, defined budgets.",
+    "sources": [
+      "IRS; Texas Comptroller; CapMetro; City of Austin"
+    ],
+    "links": [
+      "/tools/salary-living-expense-calculator/",
+      "/cities/austin/"
+    ],
+    "secondary": [
+      "what is a living wage in austin tx",
+      "salary to live comfortably in austin texas"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 120,
+    "wave": 6,
+    "pillar": "COST_OF_LIVING",
+    "title": "Cost of living in New York for a family of 4: rent, childcare, schools and transit",
+    "slug": "family-budget-new-york",
+    "keyword": "cost of living in new york for a family of 4",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Family budget: 2-3 bed rent sources, childcare (NYC 3-K/Pre-K free places), MTA fares, health cover; mirrors the London family budget method.",
+    "sources": [
+      "NYC Department of Education; MTA; NYC Rent Guidelines Board"
+    ],
+    "links": [
+      "/cost-of-living/salary-to-live-comfortably-new-york/"
+    ],
+    "secondary": [
+      "cost of living in new york for a family",
+      "cost of living in new york for family of 3"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 121,
+    "wave": 6,
+    "pillar": "RELOCATION",
+    "title": "Moving abroad from the USA checklist: taxes, mail, banking, voting and health cover",
+    "slug": "moving-abroad-from-usa-checklist",
+    "keyword": "moving abroad from usa checklist",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "US-specific leaving checklist: IRS filing continues, FBAR, absentee voting (FVAP), Social Security abroad, state tax residency, Medicare abroad, mail and phone numbers.",
+    "sources": [
+      "IRS; FinCEN (FBAR); FVAP; Social Security Administration; Medicare.gov"
+    ],
+    "links": [
+      "/money/us-taxes-americans-abroad/",
+      "/money/keep-us-bank-account-abroad/"
+    ],
+    "secondary": [
+      "steps to moving abroad from usa",
+      "how to move abroad from the us",
+      "checklist for moving abroad from usa"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 122,
+    "wave": 6,
+    "pillar": "MONEY",
+    "title": "Can you keep your US bank account if you move abroad, and why some banks close them",
+    "slug": "keep-us-bank-account-abroad",
+    "keyword": "can i keep my us bank account if i move abroad",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Why banks may restrict accounts for non-US addresses, US persons and FATCA, address and IP rules, what to ask your bank. No product advice.",
+    "sources": [
+      "IRS (FATCA); FinCEN; FDIC"
+    ],
+    "links": [
+      "/relocation/moving-abroad-from-usa-checklist/"
+    ],
+    "secondary": [
+      "us bank account while living abroad"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 123,
+    "wave": 6,
+    "pillar": "WHERE_TO_LIVE",
+    "title": "Easiest countries for an American to move to, judged by visa routes that exist today",
+    "slug": "easiest-countries-for-americans",
+    "keyword": "easiest countries for an american to move to",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Criteria-based, not a ranking from opinion: official visa routes (DAFT, D7, digital nomad, CUSMA work permits), income thresholds dated, language and tax treaty notes. Links to country guides.",
+    "sources": [
+      "Official immigration sites of each country; IRS tax treaties"
+    ],
+    "links": [
+      "/relocation/moving-us-to-portugal/",
+      "/relocation/moving-us-to-netherlands/",
+      "/relocation/moving-us-to-canada/"
+    ],
+    "secondary": [
+      "what country is easiest to move to from usa",
+      "best countries for americans to move to and work",
+      "best european countries for americans to move to"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 124,
+    "wave": 6,
+    "pillar": "RELOCATION",
+    "title": "How much does it cost to move to Europe from America? A dated one-off budget",
+    "slug": "cost-to-move-to-europe-from-usa",
+    "keyword": "how much does it cost to move to europe from america",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "One-off costs: visa fees (official), document apostilles, shipping options, deposits by city (Lisbon, Amsterdam, Dublin, Berlin), first-month costs.",
+    "sources": [
+      "Official consulate fee pages; US Department of State (apostilles); city rent sources"
+    ],
+    "links": [
+      "/tools/relocation-budget-planner/",
+      "/relocation/cost-to-move-abroad/"
+    ],
+    "secondary": [
+      "moving to europe from usa cost",
+      "moving to europe from usa shipping"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 125,
+    "wave": 6,
+    "pillar": "RELOCATION",
+    "title": "Moving to Germany from the USA checklist: visa, Anmeldung, insurance and bank account",
+    "slug": "moving-to-germany-from-usa",
+    "keyword": "moving to germany from usa checklist",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "US-specific: residence permit routes (official Make it in Germany), Anmeldung, health insurance requirement, Schufa, bank account; links to Germany services page.",
+    "sources": [
+      "Make it in Germany; German Federal Foreign Office; Federal Ministry of Health"
+    ],
+    "links": [
+      "/services/germany/",
+      "/relocation/moving-abroad-from-usa-checklist/"
+    ],
+    "secondary": [
+      "moving to germany from usa with family",
+      "moving to germany from usa with pets"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 126,
+    "wave": 7,
+    "pillar": "RELOCATION",
+    "title": "Moving to Canada from India: documents, costs and the first month, with a checklist",
+    "slug": "moving-to-canada-from-india",
+    "keyword": "moving to canada from india",
+    "market": "CA",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "For Indian movers: official IRCC programs listed (no advice), proof-of-funds figures dated, documents to bring, SIN/OHIP/MSP setup, INR conversion of first-month costs.",
+    "sources": [
+      "IRCC; Service Canada; provincial health ministries"
+    ],
+    "links": [
+      "/relocation/first-week-in-canada-checklist/",
+      "/money/build-credit-canada-newcomer/",
+      "/services/canada/"
+    ],
+    "secondary": [
+      "moving to canada from india checklist",
+      "cost of moving to canada from india",
+      "moving to canada from india with family"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 127,
+    "wave": 7,
+    "pillar": "MONEY",
+    "title": "How to build a credit score in Canada as a newcomer, and how long it takes",
+    "slug": "build-credit-canada-newcomer",
+    "keyword": "how to build credit score in canada as a newcomer",
+    "market": "CA",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "How Canadian credit bureaus work (FCAC), secured cards, newcomer programs explained neutrally, checking your report for free.",
+    "sources": [
+      "Financial Consumer Agency of Canada; Equifax/TransUnion consumer pages"
+    ],
+    "links": [
+      "/money/newcomer-bank-account-canada/",
+      "/housing/renting-in-toronto-newcomer/"
+    ],
+    "secondary": [
+      "how long does it take to build credit in canada",
+      "how to build credit in canada as an american",
+      "how to start building credit in canada"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 128,
+    "wave": 7,
+    "pillar": "MONEY",
+    "title": "Best bank account for newcomers to Canada: what to compare in each newcomer package",
+    "slug": "newcomer-bank-account-canada",
+    "keyword": "best bank account for newcomers to canada",
+    "market": "CA",
+    "intent": "commercial-investigation",
+    "immigration": false,
+    "angle": "Compare the big banks newcomer packages on dated, official bank pages (fee waiver length, ID needed, credit card without history), plus FCAC rights to a basic account. Label affiliate links if any.",
+    "sources": [
+      "FCAC; bank official newcomer pages"
+    ],
+    "links": [
+      "/money/build-credit-canada-newcomer/",
+      "/services/canada/"
+    ],
+    "secondary": [
+      "bank for newcomers in canada",
+      "best bank account for new immigrants to canada"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 129,
+    "wave": 7,
+    "pillar": "COST_OF_LIVING",
+    "title": "Cost of living in Toronto for international students per month, in CAD and INR",
+    "slug": "cost-of-living-toronto-international-students",
+    "keyword": "cost of living in toronto for international students per month",
+    "market": "CA",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Student budget from university cost pages, IRCC study-permit proof-of-funds (dated), TTC student fares, off-campus work rules from IRCC.",
+    "sources": [
+      "IRCC; University of Toronto/TMU cost pages; TTC"
+    ],
+    "links": [
+      "/cost-of-living/salary-to-live-comfortably-toronto/",
+      "/housing/renting-in-toronto-newcomer/"
+    ],
+    "secondary": [
+      "cost of living in toronto for a student",
+      "average cost of living in toronto for a student"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 130,
+    "wave": 8,
+    "pillar": "RELOCATION",
+    "title": "Moving to Dubai from India with family: visas, school fees, rent and costs",
+    "slug": "moving-to-dubai-from-india",
+    "keyword": "moving to dubai from india with family",
+    "market": "AE",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "Family sponsorship basics from official UAE sources, KHDA school-fee frameworks, Ejari rents, Emirates ID steps, AED-INR budgets.",
+    "sources": [
+      "u.ae; ICP; KHDA; Dubai Land Department"
+    ],
+    "links": [
+      "/relocation/uae-residence-visa-emirates-id-steps/",
+      "/cost-of-living/family-budget-dubai/"
+    ],
+    "secondary": [
+      "how to move to dubai from india for work",
+      "moving to dubai from india"
+    ],
+    "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
   }
 ]

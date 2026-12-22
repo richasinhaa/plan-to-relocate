@@ -30,6 +30,7 @@ import { UpdatesForm } from "@/components/leads";
 import { GuideTabs, type GuideItem } from "@/components/home/guide-tabs";
 import { prisma } from "@/lib/db";
 import { latestArticles, liveSections } from "@/lib/data";
+import { liveClusters } from "@/lib/clusters";
 import { COUNTRY_PRIORITY, COUNTRY_SHORT, HOME_SERVICE_CATEGORIES, homeImages } from "@/lib/home-images";
 import { pageMetadata } from "@/lib/seo";
 import { SERVICE_CATEGORIES } from "@/lib/services";
@@ -54,7 +55,7 @@ const shortDate = (d: Date | null) => (d ? new Intl.DateTimeFormat("en-US", { mo
 const plural = (n: number, word: string) => `${n.toLocaleString("en-US")} ${word}${n === 1 ? "" : "s"}`;
 
 export default async function HomePage() {
-  const [countriesRaw, articles, sections, images, providerGroups, counts] = await Promise.all([
+  const [countriesRaw, articles, sections, images, providerGroups, counts, series] = await Promise.all([
     prisma.country.findMany({
       where: { status: "PUBLISHED" },
       select: { slug: true, name: true, cities: { where: { status: "PUBLISHED" }, select: { name: true }, orderBy: { name: "asc" } } },
@@ -69,6 +70,7 @@ export default async function HomePage() {
       prisma.serviceProvider.count({ where: { published: true } }),
       prisma.costItem.count({ where: { status: "VERIFIED" } }),
     ]),
+    liveClusters(),
   ]);
   const [guideCount, cityCount, providerCount, figureCount] = counts;
 
@@ -190,6 +192,24 @@ export default async function HomePage() {
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden />
                   </span>
                 </div>
+              </Link>
+            ))}
+          </div>
+        </Container>
+      )}
+
+      {/* GUIDE SERIES: topic hubs, read in order */}
+      {series.length > 0 && (
+        <Container className="pt-14 sm:pt-20">
+          <Heading title="Start here: step-by-step guide series" href="/guides/" link="All guide series" />
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {series.slice(0, 8).map((c) => (
+              <Link key={c.slug} href={`/guides/${c.slug}/`} className="group flex items-center justify-between gap-3 rounded-2xl border border-slate-200/80 bg-white p-4 transition hover:border-orange-200 hover:shadow-[0_14px_34px_-18px_rgb(2_30_57/0.3)]">
+                <div>
+                  <div className="font-display font-semibold leading-snug text-navy-900 group-hover:text-orange-700">{c.name}</div>
+                  <div className="mt-0.5 text-xs text-slate-500">{c.count} guides, in order</div>
+                </div>
+                <ArrowRight className="h-4 w-4 shrink-0 text-orange-600 transition group-hover:translate-x-0.5" aria-hidden />
               </Link>
             ))}
           </div>

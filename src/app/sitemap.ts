@@ -5,6 +5,7 @@ import { absoluteUrl, isIndexable, pillarInfo, PILLARS } from "@/lib/site";
 import { STATIC_PAGES } from "@/content/pages";
 import { TOOLS } from "@/lib/tools/registry";
 import { liveServiceCountries } from "@/lib/services";
+import { liveClusters } from "@/lib/clusters";
 
 export const dynamic = "force-dynamic";
 
@@ -21,11 +22,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     prisma.comparison.findMany({ where: { status: "PUBLISHED" }, select: { slug: true, lastSubstantiveAt: true, updatedAt: true } }),
     prisma.author.findMany({ select: { slug: true } }),
   ]);
-  const services = await liveServiceCountries();
+  const [services, clusters] = await Promise.all([liveServiceCountries(), liveClusters()]);
   const u = (path: string, lastModified?: Date | null) => ({ url: absoluteUrl(path), ...(lastModified ? { lastModified } : {}) });
   return [
     u("/"),
     ...PILLARS.filter((p) => hubs.some((h) => h.pillar === p.pillar) && articles.some((a) => a.pillar === p.pillar)).map((p) => u(`/${p.slug}/`)),
+    ...(clusters.length ? [u("/guides/"), ...clusters.map((c) => u(`/guides/${c.slug}/`))] : []),
     ...articles.map((a) => u(`/${pillarInfo(a.pillar).slug}/${a.slug}/`, a.lastSubstantiveAt ?? a.publishedAt)),
     ...(countries.length ? [u("/countries/")] : []),
     ...(cities.length ? [u("/cities/")] : []),

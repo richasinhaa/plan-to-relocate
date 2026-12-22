@@ -1,0 +1,28 @@
+// Checks the content plan: one keyword → one URL across the roadmap and the guide-series hubs,
+// and every article a series lists exists in the roadmap. Run: node scripts/check-clusters.mjs
+import { readFileSync } from "node:fs";
+const road = JSON.parse(readFileSync("src/content/roadmap.json", "utf8"));
+const { clusters } = JSON.parse(readFileSync("src/content/clusters.json", "utf8"));
+const P = { RELOCATION: "relocation", COST_OF_LIVING: "cost-of-living", HOUSING: "housing", MONEY: "money", LIFESTYLE: "lifestyle", CAREER: "career", EDUCATION: "education", WHERE_TO_LIVE: "where-to-live" };
+const errors = [];
+const owner = new Map();
+const claim = (kw, url) => {
+  const k = kw.trim().toLowerCase();
+  if (owner.has(k) && owner.get(k) !== url) errors.push(`"${k}" is targeted by ${owner.get(k)} and ${url}`);
+  owner.set(k, url);
+};
+const refs = new Set();
+for (const r of road) {
+  const url = `/${P[r.pillar]}/${r.slug}/`;
+  if (refs.has(url)) errors.push(`duplicate article ${url}`);
+  refs.add(url);
+  claim(r.keyword, url);
+}
+for (const r of road) for (const s of r.secondary ?? []) if (owner.has(s.toLowerCase()) && owner.get(s.toLowerCase()) !== `/${P[r.pillar]}/${r.slug}/`) errors.push(`secondary "${s}" of ${r.slug} is another page's main keyword`);
+for (const c of clusters) {
+  claim(c.keyword, `/guides/${c.slug}/`);
+  for (const s of c.stages) for (const a of s.articles) if (!refs.has(`/${a}/`)) errors.push(`${c.slug} lists ${a}, which is not in the roadmap`);
+}
+console.log(`${road.length} articles, ${clusters.length} series, ${owner.size} keywords`);
+if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
+console.log("OK: every keyword has one URL");

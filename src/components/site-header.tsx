@@ -2,6 +2,7 @@ import { prisma } from "@/lib/db";
 import { liveServiceCountries } from "@/lib/services";
 import { PILLARS, REGION_LABELS } from "@/lib/site";
 import { TOOLS } from "@/lib/tools/registry";
+import { liveClusters } from "@/lib/clusters";
 import { HeaderNav } from "./header-nav";
 import type { NavMenu } from "./nav-types";
 
@@ -22,12 +23,17 @@ export async function SiteHeader() {
     }),
     prisma.comparison.count({ where: { status: "PUBLISHED" } }),
   ]);
+  const clusters = await liveClusters();
+  const seriesColumn = clusters.length
+    ? [{ heading: "Start here: guide series", links: [...clusters.map((c) => ({ label: c.name, href: `/guides/${c.slug}/` })), { label: "All guide series →", href: "/guides/" }] }]
+    : [];
   const published = new Set(hubs.map((h) => h.pillar));
 
   const menus: NavMenu[] = [];
   const live = PILLARS.filter((p) => published.has(p.pillar) && articles.some((a) => a.pillar === p.pillar));
   // Up to 4 sections get their own menu; with more, they share one "Guides" menu so the bar never overflows.
   if (live.length <= 4) {
+    if (seriesColumn.length) menus.push({ label: "Series", href: "/guides/", columns: seriesColumn });
     for (const p of live) {
       const latest = articles.filter((a) => a.pillar === p.pillar).slice(0, 6);
       menus.push({
@@ -43,13 +49,13 @@ export async function SiteHeader() {
       label: "Guides",
       href: `/${live[0].slug}/`,
       wide: true,
-      columns: live.map((p) => ({
+      columns: [...seriesColumn, ...live.map((p) => ({
         heading: p.title,
         links: [
           ...articles.filter((a) => a.pillar === p.pillar).slice(0, 3).map((a) => ({ label: a.title, href: `/${p.slug}/${a.slug}/` })),
           { label: `All ${p.short.toLowerCase()} guides →`, href: `/${p.slug}/` },
         ],
-      })),
+      }))],
     });
   }
 

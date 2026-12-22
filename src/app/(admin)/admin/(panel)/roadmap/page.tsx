@@ -4,6 +4,7 @@ import { prisma } from "@/lib/db";
 import { can, currentUser } from "@/lib/auth";
 import { articlePath, ROADMAP, WAVES } from "@/lib/roadmap";
 import { pillarInfo } from "@/lib/site";
+import { CLUSTERS, clusterRefs } from "@/lib/clusters";
 import { createWaveDrafts } from "./actions";
 
 export default async function RoadmapPage({ searchParams }: { searchParams: Promise<{ ok?: string }> }) {
@@ -15,10 +16,12 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
   });
   const find = (pillar: string, slug: string) => articles.find((a) => a.pillar === pillar && a.slug === slug);
   const published = articles.filter((a) => a.status === "PUBLISHED").length;
+  const seriesOf = (pillar: string, slug: string) =>
+    CLUSTERS.filter((c) => clusterRefs(c).includes(`${pillarInfo(pillar as never).slug}/${slug}`)).map((c) => c.name).join(", ") || "None yet";
   return (
     <AdminPage
       title="Content roadmap"
-      intro={`The first 100 articles, in three waves. ${articles.length} of 100 started, ${published} published. Search demand for each keyword still needs checking in Google Keyword Planner before writing.`}
+      intro={`${ROADMAP.length} planned articles, grouped into guide series. ${articles.length} started, ${published} published. Each has one primary keyword (no two pages share one); search volume still needs checking in Google Keyword Planner.`}
     >
       <Flash message={ok} />
       <div className="space-y-10">
@@ -39,7 +42,7 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
                   </form>
                 )}
               </div>
-              <Table head={["#", "Article", "Section", "Primary keyword", "Market", "Status"]}>
+              <Table head={["#", "Article", "Section", "Primary keyword", "Series", "Market", "Status"]}>
                 {items.map((i) => {
                   const a = find(i.pillar, i.slug);
                   return (
@@ -51,6 +54,7 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
                       </td>
                       <td className="px-4 py-3 text-slate-600">{pillarInfo(i.pillar).short}</td>
                       <td className="px-4 py-3 text-slate-600">{i.keyword}</td>
+                      <td className="px-4 py-3 text-slate-600">{seriesOf(i.pillar, i.slug)}</td>
                       <td className="px-4 py-3 text-slate-600">{i.market}</td>
                       <td className="px-4 py-3">{a ? <StatusPill status={a.status} /> : <span className="text-xs text-slate-400">not started</span>}</td>
                     </tr>

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { LeadCta } from "@/components/lead-cta";
 import { CalculatorCta } from "@/components/calculator-cta";
+import { SeriesBadge, SeriesNav } from "@/components/article/series-nav";
 import { ArticleCard, Container, Disclaimer, LinkCard } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { JsonLd } from "@/components/json-ld";
@@ -109,6 +110,8 @@ export default async function ArticlePage({ params }: Props) {
             <a href="#share" className="hover:text-navy-900">Share</a>
           </div>
 
+          <SeriesBadge pillar={pillar} slug={slug} />
+
           {a.featuredImage && (
             <figure className="mt-8">
               <Image
@@ -141,6 +144,7 @@ export default async function ArticlePage({ params }: Props) {
             </>
           )}
 
+          <SeriesNav pillar={pillar} slug={slug} className="mt-10" />
           <CalculatorCta pillar={a.pillar} className="mt-10" />
           <Faqs faqs={faqs} />
           <SourcesList sources={a.sources} />
