@@ -62,5 +62,239 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "internet_home_monthly",
+    "value": 99.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Aussie Broadband – nbn plans page (Fast Fibre 500/50)",
+    "sourceUrl": "https://www.aussiebroadband.com.au/nbn-plans/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Aussie Broadband (large Australian ISP, no lock-in contracts) Fast Fibre nbn 500/50, unlimited data, its lowest-priced unlimited plan above 60 Mbps (the next plan down, Value 50/20, has typical evening speed 47 Mbps). On FTTN/FTTB/FTTC connections the equivalent entry plan is Fast 100/20 (typical evening speed 94 Mbps), also $99/month standard, so $99 is the entry price on every fixed-line connection type. Standard monthly price $99; a promo code gives $89 for the first 6 months, not used. National price; 500 Mbps tier needs an nbn fibre (FTTP) or HFC connection, availability by address.",
+    "evidence": "Fast Fibre 500/50 · Popular · $89 /month first 6 months* · Save $10/month with code SAVE10* · $99/month after promo period. Typical evening speed 7pm–11pm 500 Mbps 44 Mbps · No lock-in contract · Unlimited Data",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ISP sets its own prices; nbn wholesale price changes usually pass through around July.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed $99 standard (not the $89 6-month promo, ends 10/01/2027). Checked for a cheaper unlimited plan of 60 Mbps or more: Fast 100/20 exists (listed in the page's plan data for FTTN/FTTB/FTTC) at the same $99, so no cheaper entry plan; method updated to say so. Availability is by address."
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 30.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Aussie Broadband – nbn plans page (mobile plans: Saver 20gb)",
+    "sourceUrl": "https://www.aussiebroadband.com.au/nbn-plans/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Aussie Broadband Saver 20GB SIM-only postpaid mobile plan (Optus network, 5G), unlimited standard calls and texts, no lock-in contract: $30 a month when not bundled with internet ($25 bundled). National price, applies in Melbourne. For comparison, Vodafone's Small SIM Only plan (65GB) is $58/month at standard price.",
+    "evidence": "Saver 20gb · $25 /month when bundled with internet † · $30 /month if not bundled with internet. 5G access with speeds up to 150Mbps · Unlimited std. calls and text · eSIM or physical SIM available · No lock-in contract",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Carrier sets its own prices; plan prices change a few times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "milk_1l",
+    "value": 1.7,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "ALDI Australia – FARMDALE Full Cream Milk 2L product page",
+    "sourceUrl": "https://www.aldi.com.au/product/farmdale-full-cream-milk-2l-000000000000398689",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "ALDI own-brand Farmdale full cream milk, 2 litre bottle $3.39; ALDI's own unit price $1.70 per litre ($3.39 / 2 = $1.695, rounded). ALDI's product pages show the price with no store selected and state 'Product prices may vary by store. Product prices displayed are based on location details', so this is ALDI's default online price, not confirmed for a specific Melbourne store. ALDI is Australia's third-largest supermarket chain; Coles and Woolworths blocked automated access, so ALDI was used.",
+    "evidence": "FARMDALE Full Cream Milk 2L · 2 l ($1.70 per 1 L) · $3.39",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf price; changes with dairy farm-gate prices and retailer pricing.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "bread_500g",
+    "value": 1.84,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "ALDI Australia – BAKERS LIFE White Sandwich Sliced Bread 650g product page",
+    "sourceUrl": "https://www.aldi.com.au/product/bakers-life-white-sandwich-sliced-bread-650g-000000000000398871",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "ALDI own-brand Bakers Life white sandwich sliced bread, 650 g loaf $2.39. Converted to 500 g: $2.39 × 500 / 650 = $1.838, rounded to $1.84 (ALDI's own unit price is $0.37 per 100 g). ALDI's product pages show the price with no store selected and state 'Product prices may vary by store. Product prices displayed are based on location details', so this is ALDI's default online price, not confirmed for a specific Melbourne store. ALDI is Australia's third-largest supermarket chain; Coles and Woolworths blocked automated access, so ALDI was used.",
+    "evidence": "BAKERS LIFE White Sandwich Sliced Bread 650g · 650 g ($0.37 per 100 g) · $2.39",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf price; changes with retailer pricing.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "eggs_12",
+    "value": 4.93,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "ALDI Australia – LODGE FARMS Barn Laid Eggs 18 Pack 900g product page",
+    "sourceUrl": "https://www.aldi.com.au/product/lodge-farms-barn-laid-eggs-18-pack-900g-000000000000403353",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "ALDI Lodge Farms barn-laid eggs, 18-pack (900 g) $7.39. Converted to 12 eggs: $7.39 × 12 / 18 = $4.927, rounded to $4.93. The pack's eggs are smaller than a standard Australian dozen: 900 g / 18 = 50 g per egg, against 700 g / 12 = about 58 g per egg in a standard 700 g dozen, so this price is per 12 smaller eggs. The 18-pack is used because it is the only ALDI egg pack whose page states the egg count (the 700 g cartons show weight only). ALDI's product pages show the price with no store selected and state 'Product prices may vary by store. Product prices displayed are based on location details', so this is ALDI's default online price, not confirmed for a specific Melbourne store. ALDI is Australia's third-largest supermarket chain; Coles and Woolworths blocked automated access, so ALDI was used.",
+    "evidence": "LODGE FARMS Barn Laid Eggs 18 Pack 900g · 900 g ($0.82 per 100 g) · $7.39",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf price; egg prices move with supply (e.g. bird-flu outbreaks).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Page title states 18 Pack 900g and price $7.39; arithmetic confirmed. Added to method that the eggs are smaller (about 50 g each) than a standard 700 g dozen."
+  },
+  {
+    "key": "chicken_breast_1kg",
+    "value": 11.99,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "ALDI Australia – BROAD OAK FARMS RSPCA Approved Chicken Breast Fillets per kg product page",
+    "sourceUrl": "https://www.aldi.com.au/product/broad-oak-farms-rspca-approved-chicken-breast-fillets-per-kg-000000000000401713",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "ALDI Broad Oak Farms RSPCA-approved fresh skinless chicken breast fillets, sold by weight: $11.99 per kg (pack of about 0.6 kg shown at $7.19). ALDI's product pages show the price with no store selected and state 'Product prices may vary by store. Product prices displayed are based on location details', so this is ALDI's default online price, not confirmed for a specific Melbourne store. ALDI is Australia's third-largest supermarket chain; Coles and Woolworths blocked automated access, so ALDI was used.",
+    "evidence": "BROAD OAK FARMS RSPCA Approved Chicken Breast Fillets per kg · approx. 0.6 kg per package ($11.99 per 1 kg) · $7.19",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf price; changes with retailer pricing.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gp_visit_private",
+    "value": 93.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "SIA Medical Centre Footscray – Fees (July 2026 fee schedule, PDF linked from the clinic's Footscray page)",
+    "sourceUrl": "https://irp.cdn-website.com/adee6d47/files/uploaded/2026_7_Fees+Footscray.pdf",
+    "referencePeriod": "2026-07",
+    "retrievedOn": "2026-12-22",
+    "method": "Standard GP consultation (Medicare item 23), Monday–Friday 8am–8pm, private (non-bulk-billed) fee at SIA Medical Centre Footscray (inner-west Melbourne, about 5 km from the CBD; SIA Medical runs 9 Melbourne clinics). Full fee before the Medicare rebate of $45.05 (out-of-pocket for a Medicare card holder: $47.95); patients without Medicare pay the full fee. Saturday before 1pm $104, after hours/Sunday $123.",
+    "evidence": "Monday-Friday 8am-8pm · Standard Fee · Rebate · Standard Consultation $93.00 $45.05 · Long Consultation $137.00 $87.10",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Clinic sets its own fees, usually reviewed each July when Medicare rebates are indexed.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gym_monthly",
+    "value": 97.28,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Carlton Baths (City of Melbourne facility run by YMCA) – Prices",
+    "sourceUrl": "https://carltonbaths.ymca.org.au/visit/prices",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Club membership at Carlton Baths, a City of Melbourne community recreation centre in Carlton operated by YMCA: gym, pool and group fitness classes at that site, direct debit $22.45 per week. Monthly: $22.45 × 52 / 12 = $97.28. Excludes the one-off $50.50 joining fee. The Active Melbourne membership (all City of Melbourne centres incl. Melbourne City Baths) is $32.10 a week ($139.10 a month).",
+    "evidence": "Membership prices · Direct debit options · Joining fee · Price per week · Active Melbourne Membership $50.50 $32.10 · Club membership $50.50 $22.45",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Council-set fees, usually reviewed each financial year (July).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "cinema_ticket",
+    "value": 26.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Cinema Nova (Carlton) – FAQ: How much do tickets cost?",
+    "sourceUrl": "https://cinemanova.com.au/faq",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Adult full-price ticket at Cinema Nova, 380 Lygon Street, Carlton (one of Melbourne's largest independent cinemas). Excludes the $1.80 online booking fee per ticket; discount Mondays $8 before 4pm / $11 after 4pm. Hoyts and Village do not publish a fixed price list online.",
+    "evidence": "How much do tickets cost? Adult - $26.00 · Concession ... - $19.50 · Discount Monday tickets are $8 before 4pm and $11 after 4pm · Online Booking fee - $1.80 per ticket",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Cinema sets its own prices; changes irregularly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "meal_inexpensive",
+    "value": 16.9,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Roll'd Vietnamese – Menu (Pho: Sliced Rare Beef Pho)",
+    "sourceUrl": "https://rolld.com.au/menu/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "One main course at Roll'd, a Melbourne-founded Vietnamese fast-casual chain with many Melbourne outlets: Sliced Rare Beef Pho (regular bowl, the only size listed), menu price incl. GST, excluding drinks. All pho, rice (com) and noodle-salad (bun) mains on the menu are $16.90. The menu page does not say whether prices differ by store.",
+    "evidence": "Pho · Sliced Rare Beef Pho · $16.90 (also Shredded Chicken Pho $16.90, Lemongrass Beef Vietnamese Rice (Com) $16.90)",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Chain sets its own menu prices; changes irregularly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "cappuccino",
+    "value": 5.7,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AUD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Brunetti Oro – Myer (Bourke Street, Melbourne CBD) à la carte menu",
+    "sourceUrl": "https://brunettioro.com.au/store-location/myer-a-la-carte-menu/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Regular cappuccino at Brunetti Oro (well-known Melbourne Italian café/pasticceria chain), Myer Melbourne store, CBD. Menu price incl. GST; large adds $2.30.",
+    "evidence": "CAFFETTERIA (Hot Beverage) · CAFFÉ LATTE/CAPPUCCINO/ FLAT WHITE/MINI CAFFÉ LATTE 5.7 · STRONG add 1.6 | LARGE add 2.3",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Café sets its own prices; coffee prices rise with bean and milk costs.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed $5.70 on the Myer menu. Removed the unchecked claim about the Brunswick menu."
   }
 ]
