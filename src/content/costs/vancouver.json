@@ -110,5 +110,283 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "rent_1bed_centre_monthly",
+    "value": 2055,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "CMHC – Rental Market Survey 2026, Vancouver data tables, Table 1.1.2 Private Apartment Average Rents ($), by Zone and Bedroom Type",
+    "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Average (mean) monthly rent, 1-bedroom units in privately initiated purpose-built apartment structures of 3+ units, 'West End/Downtown (Zones 1-3)' = Zone 1 West End/Stanley Park, Zone 2 English Bay and Zone 3 Downtown, i.e. downtown Vancouver peninsula; quality grade a (Excellent), October 2026 survey. Excludes condominium rentals and secondary-market units; rent as reported by CMHC (unfurnished; CMHC asks for rent excluding any separately paid utilities). No conversion.",
+    "evidence": "Table 1.1.2, row 'West End/Downtown (Zones 1-3)', 1 Bedroom, Oct-26: 2,055 (a)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-12-20",
+    "why": "CMHC surveys rents each October and publishes the city tables in December; next update with the October 2027 survey.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_outside_monthly",
+    "value": 1659,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "CMHC – Rental Market Survey 2026, Vancouver data tables, Table 1.1.2 Private Apartment Average Rents ($), by Zone and Bedroom Type",
+    "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Average (mean) monthly rent, 1-bedroom units in privately initiated purpose-built apartment structures of 3+ units, October 2026 survey. Example area chosen: Burnaby, a neighbouring city in Metro Vancouver (not the City of Vancouver), using CMHC's 'Burnaby (Zones 12-14)' = Central Park/Metrotown, Southeast Burnaby and North Burnaby; it borders Vancouver to the east, on the SkyTrain Expo/Millennium lines, ~20-30 min from downtown; quality grade a (Excellent). CMHC publishes no aggregate for the City of Vancouver outside downtown. City of Vancouver alternatives from the same table: City of Vancouver (Zones 1-10) 1,931 (a); Zone 10 Southeast Vancouver 1,700 (b). Excludes condominium rentals and secondary-market units; rent as reported by CMHC (unfurnished; CMHC asks for rent excluding any separately paid utilities). No conversion.",
+    "evidence": "Table 1.1.2, row 'Burnaby (Zones 12-14)', 1 Bedroom, Oct-26: 1,659 (a)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-12-20",
+    "why": "CMHC surveys rents each October and publishes the city tables in December; next update with the October 2027 survey.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Value 1,659 (a) and the City of Vancouver figures (1,931 a; Zone 10 1,700 b) confirmed in Table 1.1.2. Reworded method to state plainly that Burnaby, a neighbouring Metro Vancouver city, was chosen as the example, with the City of Vancouver alternatives."
+  },
+  {
+    "key": "rent_3bed_centre_monthly",
+    "value": 4523,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "CMHC – Rental Market Survey 2026, Vancouver data tables, Table 1.1.2 Private Apartment Average Rents ($), by Zone and Bedroom Type",
+    "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Average (mean) monthly rent, 3-bedroom-plus units in privately initiated purpose-built apartment structures of 3+ units, 'West End/Downtown (Zones 1-3)' (downtown Vancouver peninsula); CMHC column is '3 Bedroom +' (3 or more bedrooms); quality grade b (Very Good), October 2026 survey. Excludes condominium rentals and secondary-market units; rent as reported by CMHC (unfurnished; CMHC asks for rent excluding any separately paid utilities). No conversion.",
+    "evidence": "Table 1.1.2, row 'West End/Downtown (Zones 1-3)', 3 Bedroom +, Oct-26: 4,523 (b)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-12-20",
+    "why": "CMHC surveys rents each October and publishes the city tables in December; next update with the October 2027 survey.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_3bed_outside_monthly",
+    "value": 2736,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "CMHC – Rental Market Survey 2026, Vancouver data tables, Table 1.1.2 Private Apartment Average Rents ($), by Zone and Bedroom Type",
+    "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Average (mean) monthly rent, 3-bedroom-plus units (CMHC column '3 Bedroom +') in privately initiated purpose-built apartment structures of 3+ units, October 2026 survey. Example area chosen: Burnaby, a neighbouring city in Metro Vancouver (not the City of Vancouver), using CMHC's 'Burnaby (Zones 12-14)' (Central Park/Metrotown, Southeast Burnaby, North Burnaby; borders Vancouver to the east); quality grade b (Very Good). Same area as rent_1bed_outside_monthly. CMHC publishes no aggregate for the City of Vancouver outside downtown. City of Vancouver alternatives from the same table: City of Vancouver (Zones 1-10) 3,222 (b); Zone 10 Southeast Vancouver 2,828 (c). Excludes condominium rentals and secondary-market units; rent as reported by CMHC (unfurnished; CMHC asks for rent excluding any separately paid utilities). No conversion.",
+    "evidence": "Table 1.1.2, row 'Burnaby (Zones 12-14)', 3 Bedroom +, Oct-26: 2,736 (b)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-12-20",
+    "why": "CMHC surveys rents each October and publishes the city tables in December; next update with the October 2027 survey.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Value 2,736 (b) confirmed in Table 1.1.2. Reworded method to state plainly that Burnaby, a neighbouring Metro Vancouver city, was chosen as the example, and added the City of Vancouver alternatives from the same table (Zones 1-10: 3,222 b; Zone 10: 2,828 c)."
+  },
+  {
+    "key": "milk_1l",
+    "value": 3.2,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Canada – Table 18-10-0245-01 Monthly average retail prices for selected products",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Statistics Canada monthly average retail price, Milk, 1 litre, British Columbia (the table has no Vancouver-level figure; British Columbia is the closest geography), October 2026 (released 2026-12-02). Read via the StatCan Web Data Service for table 18-10-0245-01, coordinate British Columbia x product. Fat content not specified by StatCan.",
+    "evidence": "British Columbia | Milk, 1 litre | October 2026: 3.20",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket prices move monthly; StatCan publishes a new month roughly 5 weeks after the reference month.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "bread_500g",
+    "value": 2.93,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Canada – Table 18-10-0245-01 Monthly average retail prices for selected products",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Statistics Canada monthly average retail price, White bread, 675 grams, British Columbia (the table has no Vancouver-level figure; British Columbia is the closest geography), October 2026 (released 2026-12-02). Read via the StatCan Web Data Service for table 18-10-0245-01, coordinate British Columbia x product. StatCan prices a 675 g loaf; converted to 500 g: 3.95 x 500 / 675 = 2.926, rounded to 2.93.",
+    "evidence": "British Columbia | White bread, 675 grams | October 2026: 3.95",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket prices move monthly; StatCan publishes a new month roughly 5 weeks after the reference month.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "eggs_12",
+    "value": 5.78,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Canada – Table 18-10-0245-01 Monthly average retail prices for selected products",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Statistics Canada monthly average retail price, Eggs, 1 dozen, British Columbia (the table has no Vancouver-level figure; British Columbia is the closest geography), October 2026 (released 2026-12-02). Read via the StatCan Web Data Service for table 18-10-0245-01, coordinate British Columbia x product.",
+    "evidence": "British Columbia | Eggs, 1 dozen | October 2026: 5.78",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket prices move monthly; StatCan publishes a new month roughly 5 weeks after the reference month.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "chicken_breast_1kg",
+    "value": 17.41,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Canada – Table 18-10-0245-01 Monthly average retail prices for selected products",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Statistics Canada monthly average retail price, Chicken breasts, per kilogram, British Columbia (the table has no Vancouver-level figure; British Columbia is the closest geography), October 2026 (released 2026-12-02). Read via the StatCan Web Data Service for table 18-10-0245-01, coordinate British Columbia x product.",
+    "evidence": "British Columbia | Chicken breasts, per kilogram | October 2026: 17.41",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket prices move monthly; StatCan publishes a new month roughly 5 weeks after the reference month.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 45,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Freedom Mobile – Cell phone plans (Total Freedom plans)",
+    "sourceUrl": "https://www.freedommobile.ca/en-CA/plans",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Freedom Mobile (Canada's fourth national carrier, mid-market) postpaid Bring-Your-Own-Phone plan 'Total Freedom 125GB + Roam Beyond 5GB', regular price $45/month after Freedom's Digital Discount, taxes extra. Page viewed with the site's region selector set to British Columbia (page data showed initialRegion BC); BC shows the same plans and prices as Ontario. Not the 3rd-line promo price ($30). The plan grid itself loads by script; the price comes from the plan's published offer and disclaimer text in the page. A smaller 'Total Freedom 10GB' plan is mentioned but its price was not visible, so this may not be the cheapest plan with 10 GB+. The Digital Discount ($5/month) is available to any Prepaid or Postpaid customer on an in-market plan who signs up for Auto Pay and redeems the 'Digital Discount' promo code (Freedom support page freedommobile.ca/en-CA/support/digital-discount, viewed with the BC region selected; the terms have no provincial restriction); without it the plan is $50/month.",
+    "evidence": "'$30/mo. (Reg. $45/mo.) with 125GB + 5GB Roam Beyond' and 'The $30/month price is based on the $45/month after Digital Discount Total Freedom 125GB + Roam Beyond 5GB plan, and less a $15/mo. ongoing 3rd+ line offer credit.' (BC region)",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Carrier plan prices and data allowances change with promotions several times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed with the site's BC region selected (page data initialRegion BC): '(Reg. $45/mo.) with 125GB + 5GB Roam Beyond' and the $45-after-Digital-Discount disclaimer. Digital Discount terms on Freedom's support page (BC region) are the same national terms (Prepaid/Postpaid, Auto Pay, promo code), with no provincial restriction. Updated method to cite this directly instead of the Toronto check."
+  },
+  {
+    "key": "internet_home_monthly",
+    "value": 50,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Novus – Internet plans",
+    "sourceUrl": "https://www.novusnow.ca/internet",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Novus (Vancouver-based fibre ISP serving multi-unit residential buildings in Metro Vancouver) entry plan 'Everyday Plus – Internet 100': up to 100 Mbps download and upload, unlimited data, free router rental and installation, no set-up fees. Price per month as published ('Guaranteed 2-Year Pricing'), taxes extra; the page shows no separate promotional/regular price. Per Novus's Internet terms of use, all residential plans are month-to-month (no contract); 'Guaranteed Pricing' only means Novus will not raise the price for the stated period (2 years) from activation, so $50 is the listed price any new customer in a Novus-wired building pays. Caveat: Novus is available only in buildings wired for it; TELUS (the incumbent) shows only 1.5 Gbps+ plans from $85/month on its BC page, under 2-year promotional terms.",
+    "evidence": "'Guaranteed 2-Year Pricing $ 50 /mth Applicable taxes apply' – 'Everyday Plus Internet 100 Up to 100 Download & Upload Unlimited Data Usage'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ISP list prices and promotions change several times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed '$ 50 /mth', 'Guaranteed 2-Year Pricing', 'Everyday Plus Internet 100' on the internet page. Checked novusnow.ca/terms-of-use-novus-internet: 'All Novus Internet plans for residential customers are month-to-month' and Guaranteed Pricing is a price freeze, not a promotion. Added the no-contract terms to method; method already says availability is limited to buildings wired for Novus. The TELUS comparison in method was not re-checked."
+  },
+  {
+    "key": "childcare_fulltime_monthly",
+    "value": 1785,
+    "valueLow": null,
+    "valueHigh": 1848,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Government of British Columbia – Child Care Fee Reduction Initiative (CCFRI) Funding Guidelines 2026/27, Appendix D Table 14 Median Parent Fees for Group Child Care Providers (monthly)",
+    "sourceUrl": "https://www2.gov.bc.ca/assets/gov/family-and-social-supports/child-care/childcarebc-programs/ccfri/ccfri_funding_guidelines_26_27.pdf",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-22",
+    "method": "Metro Vancouver region median: median monthly full-time parent fee charged by licensed group child care providers in the CCFRI 'Metro' region (includes SD39 Vancouver plus Burnaby, Richmond, Surrey, North/West Vancouver etc.; no City-of-Vancouver-only figure is published), 18-36 months age group, for the 2026/27 CCFRI year (1 Apr 2026 – 31 Mar 2027), based on data from more than 90% of facilities province-wide. This is the provider's fee before the CCFRI reduction (the guidelines define 'Parent Fee' as 'the fee that the provider charges a parent', and CCFRI funding is paid 'to reduce parent fees'; Table 4's fee-increase limits are 3% of these medians, e.g. Metro 18-36 months $54): at participating providers the province reduces infant/toddler group fees by up to $900/month (so roughly $885/month out of pocket at the median), and the guidelines set a floor of $200/month on out-of-pocket full-time fees; the Affordable Child Care Benefit is a further income-tested subsidy. valueHigh = $1,848, the Metro median for 0-18 months.",
+    "evidence": "Table 14, Metro: 0-18 Months $1,848 | 18-36 Months $1,785 | 3 Years to Kindergarten $1,260. 'Median parent fees for each region have been updated for 2026-27 based on data from more than 90% of child care facilities throughout the province (Appendix D).'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-04-05",
+    "why": "BC updates regional median fees in the CCFRI guidelines once a year for the program year starting 1 April.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed Table 14 Metro: 0-18 $1,848, 18-36 $1,785, and that the Metro region includes SD39 Vancouver. The document establishes these are provider fees before the reduction: glossary 'Parent Fee: The fee that the provider charges a parent...' and Section 3 'Providers ... receive funding to reduce parent fees by up to ... $900' (infant/toddler group), with 'out-of-pocket parent fees' as the post-reduction amount. Method reworded to say Metro Vancouver region median and to cite this; replaced the unsourced '$10 a Day sites charge about $200/month' with the document's $200/month out-of-pocket floor."
+  },
+  {
+    "key": "cinema_ticket",
+    "value": 17.85,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "VIFF – Box Office / Ticket info",
+    "sourceUrl": "https://viff.org/ticket-info/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Adult regular ticket at VIFF Cinema (Vancouver International Film Festival's year-round non-profit cinema, 1181 Seymour St, downtown), non-member price. Listed price $17 excludes GST; value includes 5% GST: 17 x 1.05 = 17.85. Lochmaddy Studio Theatre adult is $15 before GST. Multiplex chain (Cineplex) prices load by script and could not be read.",
+    "evidence": "VIFF Cinema | Adult | $17 ; Lochmaddy Studio Theatre | Adult | $15 ; '*Prices above do not include GST.'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Cinema ticket prices change irregularly, typically once a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 19600,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Cousteau School – Tuition & Fees (Main Campus, North Vancouver)",
+    "sourceUrl": "https://cousteauschool.org/en/admissions/tuition-and-fees/",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-22",
+    "method": "Annual tuition 2026-2027, Pre-K to Grade 9, Cousteau School main campus, 3657 Fromme Road, North Vancouver (not-for-profit bilingual French-English international school). Resident fee; 'Tuition fees for international/non-resident students are increased by 35%' (19,600 x 1.35 = 26,460). Excludes one-time new-student fees (application $150, admission $1,600) and a refundable $5,000 bond. Note: this is a lower-cost bilingual school; IB international schools in the area (e.g. Mulgrave, West Vancouver) charge more but their fee pages blocked automated access.",
+    "evidence": "'Annual Tuition Fee 2026-2027 | Pre-K to G.9 $19,600'; 'Non-refundable Admission Fee: $1,600'; 'Bond: $5,000'; 'Tuition fees for international/non-resident students are increased by 35%.'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-22",
+    "why": "Private schools set tuition once a year, typically published in winter/spring for the next school year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
   }
 ]
