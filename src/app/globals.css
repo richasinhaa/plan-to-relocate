@@ -73,8 +73,15 @@ h1, h2, h3, .font-display {
 .animate-float { animation: ptr-float 6s ease-in-out infinite; }
 @keyframes ptr-spin { to { transform: rotate(360deg); } }
 .animate-orbit { animation: ptr-spin 40s linear infinite; }
+.animate-orbit-rev { animation: ptr-spin 40s linear infinite reverse; }
+.animate-orbit-slow { animation: ptr-spin 60s linear infinite; }
+.animate-orbit-fast { animation: ptr-spin 18s linear infinite; }
+@keyframes ptr-pulse { 0%, 100% { transform: scale(1); opacity: 0.55; } 50% { transform: scale(1.08); opacity: 0.9; } }
+.animate-glow { animation: ptr-pulse 7s ease-in-out infinite; }
+@keyframes ptr-rise { from { opacity: 0; transform: translateY(14px) scale(0.96); } to { opacity: 1; transform: none; } }
+.animate-rise { animation: ptr-rise 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 @media (prefers-reduced-motion: reduce) {
-  .animate-float, .animate-orbit { animation: none; }
+  .animate-float, .animate-orbit, .animate-orbit-rev, .animate-orbit-slow, .animate-orbit-fast, .animate-glow, .animate-rise { animation: none; }
 }
 
 /* Long-form article text (Markdown output). */

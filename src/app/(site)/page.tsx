@@ -14,6 +14,7 @@ import {
   HeartPulse,
   Home as HomeIcon,
   LifeBuoy,
+  MapPin,
   PawPrint,
   PiggyBank,
   Plane,
@@ -130,17 +131,44 @@ export default async function HomePage() {
             <div className="bg-grid-light absolute inset-0" />
             <div className="absolute -right-40 -top-40 h-[44rem] w-[44rem] bg-[radial-gradient(closest-side,rgb(251_146_60/0.28),transparent)]" />
             <div className="absolute -left-40 top-20 h-[40rem] w-[40rem] bg-[radial-gradient(closest-side,rgb(56_189_248/0.2),transparent)]" />
-            {/* Emblem in a glowing orb, with a slowly turning orbit ring and floating feature cards. */}
-            <div className="absolute right-[3%] top-[46%] hidden h-[23rem] w-[23rem] -translate-y-1/2 xl:block 2xl:right-[7%] 2xl:h-[29rem] 2xl:w-[29rem]">
-              <div className="animate-orbit absolute inset-0 rounded-full border-2 border-dashed border-navy-900/15" />
-              <div className="absolute inset-8 rounded-full border border-navy-900/10 bg-white/40" />
-              <div className="absolute inset-16 rounded-full bg-linear-to-br from-sky-100 to-white shadow-[0_0_120px_-10px_rgb(245_145_35/0.5)]" />
-              <div className="animate-float absolute inset-16 [animation-duration:8s]">
-                <Image src="/brand/plantorelocate-emblem.svg" alt="" width={420} height={350} priority className="absolute left-1/2 top-1/2 w-[66%] -translate-x-1/2 -translate-y-1/2" />
+            {/* Emblem in a glowing orb: a turning conic halo, orbit rings with destination pins and a plane, floating cards. */}
+            <div className="absolute right-[4%] top-[50%] hidden h-[24rem] w-[24rem] -translate-y-1/2 xl:block 2xl:right-[7%] 2xl:top-[54%] 2xl:h-[27rem] 2xl:w-[27rem]">
+              {/* Halo */}
+              <div className="animate-glow absolute -inset-10 rounded-full bg-[radial-gradient(closest-side,rgb(251_146_60/0.35),rgb(56_189_248/0.12)_60%,transparent)]" />
+              <div className="animate-orbit-slow absolute inset-2 rounded-full bg-[conic-gradient(from_0deg,rgb(249_115_22/0.0),rgb(249_115_22/0.35),rgb(56_189_248/0.3),rgb(249_115_22/0.0)_70%)] blur-xl" />
+
+              {/* Outer dashed orbit with a plane */}
+              <div className="animate-orbit absolute inset-0 rounded-full border-2 border-dashed border-navy-900/15">
+                <div className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 rotate-90 rounded-full bg-white p-1.5 shadow-md ring-1 ring-slate-200">
+                  <Plane className="h-4 w-4 text-orange-600" />
+                </div>
               </div>
-              <FloatChip className="-left-10 top-6" icon={Calculator} title="Salary check" text="Will your pay cover it?" />
-              <FloatChip className="-right-6 top-[66%] [animation-delay:1.5s]" icon={ArrowRightLeft} title="City vs city" text="Side-by-side costs" />
-              <FloatChip className="-bottom-6 -left-2 [animation-delay:3s]" icon={BadgeCheck} title="Sourced data" text="Dated and referenced" />
+
+              {/* Inner ring with destination pins that stay upright as they circle */}
+              <div className="animate-orbit-rev absolute inset-7 rounded-full border border-navy-900/10 bg-white/35 backdrop-blur-[2px]">
+                {ORBIT_PINS.map((pin, k) => (
+                  <div key={pin} className="absolute inset-0" style={{ transform: `rotate(${k * 90 + 45}deg)` }}>
+                    <div className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2">
+                      <div style={{ transform: `rotate(${-(k * 90 + 45)}deg)` }}>
+                        <div className="animate-orbit flex items-center gap-1 whitespace-nowrap rounded-full bg-navy-900 px-2.5 py-1 text-[11px] font-semibold text-white shadow-lg">
+                          <MapPin className="h-3 w-3 text-orange-400" aria-hidden />
+                          {pin}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              {/* Orb and emblem */}
+              <div className="absolute inset-16 rounded-full bg-linear-to-br from-sky-100 via-white to-orange-50 shadow-[0_0_100px_-10px_rgb(245_145_35/0.55),inset_0_-12px_30px_-10px_rgb(2_30_57/0.12)] ring-1 ring-white" />
+              <div className="animate-float absolute inset-16 [animation-duration:8s]">
+                <Image src="/brand/plantorelocate-emblem.svg" alt="" width={420} height={350} priority className="absolute left-1/2 top-1/2 w-[72%] -translate-x-1/2 -translate-y-1/2 drop-shadow-[0_12px_18px_rgb(2_30_57/0.18)]" />
+              </div>
+
+              <FloatChip className="-left-12 -top-14" delay={0.2} icon={Calculator} title="Salary check" text="Will your pay cover it?" />
+              <FloatChip className="-bottom-12 -right-6" delay={0.5} icon={ArrowRightLeft} title="City vs city" text="Side-by-side costs" />
+              <FloatChip className="-right-10 -top-10" delay={0.8} icon={BadgeCheck} title="Sourced data" text="Dated and referenced" />
             </div>
           </div>
         )}
@@ -388,16 +416,21 @@ function Photo({ image, label, icon: Icon, className, sizes }: { image: CardImag
   );
 }
 
-function FloatChip({ className, icon: Icon, title, text }: { className: string; icon: LucideIcon; title: string; text: string }) {
+function FloatChip({ className, delay, icon: Icon, title, text }: { className: string; delay: number; icon: LucideIcon; title: string; text: string }) {
   return (
-    <div className={`animate-float absolute flex items-center gap-3 rounded-2xl border border-slate-200/80 bg-white/95 py-2.5 pl-2.5 pr-4 shadow-[0_18px_40px_-18px_rgb(2_30_57/0.45)] backdrop-blur ${className}`}>
-      <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-orange-500 to-amber-400">
-        <Icon className="h-4 w-4 text-white" />
-      </div>
-      <div>
-        <div className="text-sm font-semibold text-navy-950">{title}</div>
-        <div className="text-xs text-slate-500">{text}</div>
+    <div className={`animate-rise absolute ${className}`} style={{ animationDelay: `${delay}s` }}>
+      <div className="animate-float flex items-center gap-3 rounded-2xl border border-white/80 bg-white/90 py-2.5 pl-2.5 pr-4 shadow-[0_20px_45px_-18px_rgb(2_30_57/0.5)] backdrop-blur-md" style={{ animationDelay: `${delay * 3}s` }}>
+        <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-orange-500 to-amber-400 shadow-[0_6px_14px_-4px_rgb(249_115_22/0.7)]">
+          <Icon className="h-4 w-4 text-white" />
+        </div>
+        <div>
+          <div className="text-sm font-semibold text-navy-950">{title}</div>
+          <div className="text-xs text-slate-500">{text}</div>
+        </div>
       </div>
     </div>
   );
 }
+
+/** Destinations shown circling the hero emblem (the site's main markets). */
+const ORBIT_PINS = ["New York", "Toronto", "London", "Dubai"];
