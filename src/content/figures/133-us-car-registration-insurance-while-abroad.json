@@ -1,0 +1,135 @@
+{
+  "article": "133-us-car-registration-insurance-while-abroad",
+  "figures": [
+    {
+      "label": "CA PNO fee",
+      "quote": "The filing fee is $28 under Vehicle Code §4604",
+      "value": "$28",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dmv.ca.gov/portal/vehicle-registration/registration-fees/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Agency can change its process or fee"
+    },
+    {
+      "label": "CA PNO filing window",
+      "quote": "accepts filings up to 60 days before the registration expires, or up to 90 days after",
+      "value": "60 days before / 90 days after",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dmv.ca.gov/portal/vehicle-registration/vehicle-registration-renewal/file-for-planned-non-operation/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "DMV policy under VC §4604"
+    },
+    {
+      "label": "CA minimum liability",
+      "quote": "sets minimum liability at $30,000 for injury or death to one person, $60,000 for more than one person and $15,000",
+      "value": "$30k/$60k/$15k",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Statutory; last raised January 1, 2025"
+    },
+    {
+      "label": "CA address change deadline",
+      "quote": "Report your new address within 10 days",
+      "value": "10 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dmv.ca.gov/portal/vehicle-registration/vehicle-registration-renewal/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Vehicle Code rule"
+    },
+    {
+      "label": "NY minimum liability",
+      "quote": "Minimums are $25,000 for bodily injury and $50,000 for death for one person",
+      "value": "$25k/$50k; $50k/$100k; $10k",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/insurance/insurance-requirements",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by state law"
+    },
+    {
+      "label": "NY license suspension termination fee",
+      "quote": "with a $50 fee to end the suspension",
+      "value": "$50",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/insurance/insurance-lapses",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Agency can change its process or fee"
+    },
+    {
+      "label": "NY online renewal after expiry",
+      "quote": "allows online renewal before or up to one year after expiry",
+      "value": "1 year",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/registration/renew-a-registration",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "DMV policy"
+    },
+    {
+      "label": "TX emissions counties",
+      "quote": "That inspection applies in 18 counties",
+      "value": "18 counties",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.txdmv.gov/faqs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Agency can change its process or fee"
+    },
+    {
+      "label": "TX inspection after return",
+      "quote": "Once back, you have three days to get the inspection done",
+      "value": "3 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.txdmv.gov/faqs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Agency can change its process or fee"
+    },
+    {
+      "label": "TX minimum liability",
+      "quote": "sets minimum liability at 30/60/25",
+      "value": "$30k/$60k/$25k",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.tdi.texas.gov/pubs/consumer/cb020.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Statutory minimums"
+    },
+    {
+      "label": "TX unearned premium refund",
+      "quote": "must refund unearned premium within 15 days",
+      "value": "15 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.tdi.texas.gov/pubs/consumer/cb020.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Insurance rule"
+    },
+    {
+      "label": "FL PIP and PDL minimums",
+      "quote": "at least $10,000 of Personal Injury Protection (PIP) and $10,000 of Property Damage Liability (PDL)",
+      "value": "$10k PIP + $10k PDL",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.flhsmv.gov/insurance/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Statutory; PIP reform proposals recur"
+    },
+    {
+      "label": "FL insurance suspension and reinstatement",
+      "quote": "suspended for up to three years, with a reinstatement fee of up to $500",
+      "value": "3 years; up to $500",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.flhsmv.gov/insurance/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Agency can change its process or fee"
+    }
+  ]
+}

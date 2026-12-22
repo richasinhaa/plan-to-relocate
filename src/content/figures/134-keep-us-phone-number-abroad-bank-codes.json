@@ -1,0 +1,125 @@
+{
+  "article": "134-keep-us-phone-number-abroad-bank-codes",
+  "figures": [
+    {
+      "label": "Wells Fargo code short codes",
+      "quote": "its access-code texts come from 93557 and 93733",
+      "value": "93557, 93733",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.wellsfargo.com/privacy-security/advanced-access/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Company page; can change without notice"
+    },
+    {
+      "label": "Capital One carrier list headings",
+      "quote": "lists carriers under two headings only",
+      "value": "US States & Territories; Canada",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.capitalone.com/help-center/contact-us/supported-mobile-carriers/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Company list, updated at the company's discretion"
+    },
+    {
+      "label": "Capital One list includes Google Voice",
+      "quote": "includes Google Voice among its US carriers",
+      "value": "Google Voice listed",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.capitalone.com/help-center/contact-us/supported-mobile-carriers/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Company list"
+    },
+    {
+      "label": "NIST PSTN restricted authenticator",
+      "quote": "(revision 4, web version dated August 2025)",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-22",
+      "why": "NIST may change restricted status in a future revision"
+    },
+    {
+      "label": "FBI IC3 SIM swap PSA date",
+      "quote": "warned on February 8, 2022",
+      "value": "2022-02-08",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ic3.gov/PSA/2022/PSA220208",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Dated alert; check for a newer PSA"
+    },
+    {
+      "label": "Login.gov ID verification phone rules",
+      "quote": "does not accept international numbers, Google Voice or similar VoIP numbers",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://login.gov/help/verify-your-identity/phone-number/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Agency help page; policy can change"
+    },
+    {
+      "label": "Google Voice port-in fee",
+      "quote": "It charges a $20 fee to port in",
+      "value": "$20",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://support.google.com/voice/answer/1065667?hl=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Company fee"
+    },
+    {
+      "label": "Google Voice port timing",
+      "quote": "Numbers can take up to 48 hours to port, and texts up to 3 business days",
+      "value": "48 hours; 3 business days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://support.google.com/voice/answer/1065667?hl=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Company estimate"
+    },
+    {
+      "label": "Google Voice inactivity reclaim",
+      "quote": "for 3 months",
+      "value": "3 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://support.google.com/voice/answer/9230450?hl=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Company policy"
+    },
+    {
+      "label": "Verizon lost/stolen suspension limit",
+      "quote": "up to 30 days, once every 12 months",
+      "value": "30 days; once per 12 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.verizon.com/support/voluntary-suspension-policy/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Carrier policy"
+    },
+    {
+      "label": "FCC 23-95 adoption date",
+      "quote": "FCC 23-95, adopted November 15, 2023",
+      "value": "2023-11-15",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://docs.fcc.gov/public/attachments/FCC-23-95A1.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Rules may be amended by later FCC orders"
+    },
+    {
+      "label": "Port details required",
+      "quote": "your phone number, your current account number, your five-digit ZIP code and any passcode you set",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://docs.fcc.gov/public/attachments/FCC-23-95A1.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Industry porting process described by FCC"
+    }
+  ]
+}

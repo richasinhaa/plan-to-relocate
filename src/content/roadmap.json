@@ -2822,5 +2822,159 @@
       "moving to dubai from india"
     ],
     "research": "Google autocomplete (US), 2026-12-22: phrasing confirmed, no volume data."
+  },
+  {
+    "n": 131,
+    "wave": 9,
+    "pillar": "LIFESTYLE",
+    "title": "How to renew a US driver's license while living abroad, even with no US address left",
+    "slug": "renew-us-drivers-license-abroad",
+    "keyword": "how to renew us driver's license while living abroad",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "State-by-state rules for renewing by mail or online from abroad (CA, NY, TX, FL, WA), address requirements, out-of-country extensions, what happens when it lapses, and getting a license again on return.",
+    "sources": [
+      "State DMV renewal pages (CA DMV, NY DMV, Texas DPS, Florida FLHSMV, Washington DOL); USAGov DMV directory"
+    ],
+    "links": [
+      "/relocation/moving-abroad-from-usa-checklist/",
+      "/money/keep-us-bank-account-abroad/"
+    ],
+    "secondary": [
+      "renew drivers license with no us address",
+      "can i keep my us driver's license if i move abroad",
+      "renew driver's license out of country",
+      "get a us driver's license again after living abroad"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-22); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://expatriates.stackexchange.com/questions/172 (126,009 views)",
+      "https://expatriates.stackexchange.com/questions/2840 (81,582 views)",
+      "https://expatriates.stackexchange.com/questions/2573 (5,805 views)",
+      "https://expatriates.stackexchange.com/questions/6267 (4,276 views)"
+    ]
+  },
+  {
+    "n": 132,
+    "wave": 9,
+    "pillar": "LIFESTYLE",
+    "title": "Can you drive on your US license after moving abroad? Germany, the Netherlands, Portugal, Ireland and the UK compared",
+    "slug": "us-drivers-license-after-moving-abroad",
+    "keyword": "can i use my us driver's license after moving abroad",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "For US license holders becoming residents in Europe: how long the US license stays valid in each country, which US states have exchange agreements, when you must take a test, and whether the license is surrendered.",
+    "sources": [
+      "GOV.UK driving on a non-GB licence; NDLS Ireland; RDW Netherlands; IMT Portugal; German Fahrerlaubnis-Verordnung / official city service pages"
+    ],
+    "links": [
+      "/relocation/moving-us-to-netherlands/",
+      "/relocation/moving-us-to-portugal/",
+      "/relocation/moving-to-germany-from-usa/",
+      "/relocation/moving-us-to-uk/"
+    ],
+    "secondary": [
+      "how long can i drive on a us license in germany",
+      "exchange us driver's license netherlands",
+      "do i have to surrender my us driver's license abroad",
+      "us license expired abroad"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-22); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://expatriates.stackexchange.com/questions/27300 (9,673 views, 2024)",
+      "https://expatriates.stackexchange.com/questions/27046 (962 views, 2024)"
+    ]
+  },
+  {
+    "n": 133,
+    "wave": 9,
+    "pillar": "LIFESTYLE",
+    "title": "Renewing your US car registration and insurance while you're out of the country, or storing the car instead",
+    "slug": "us-car-registration-insurance-while-abroad",
+    "keyword": "renew car registration while out of the country",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "The car you leave behind: renewing registration from abroad, California Planned Non-Operation and similar options, insurance minimums and storage cover, selling vs keeping.",
+    "sources": [
+      "State DMV registration pages (CA DMV PNO, NY DMV, Texas DMV); state insurance department pages"
+    ],
+    "links": [
+      "/relocation/moving-abroad-from-usa-checklist/",
+      "/relocation/ship-car-abroad-or-buy/"
+    ],
+    "secondary": [
+      "renew vehicle registration while living abroad",
+      "can i keep my car registered in the us while abroad",
+      "cancel car insurance moving abroad",
+      "store car while living abroad"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-22); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://expatriates.stackexchange.com/questions/860 (12,037 views)"
+    ]
+  },
+  {
+    "n": 134,
+    "wave": 9,
+    "pillar": "MONEY",
+    "title": "Keeping a US phone number abroad so your bank's security codes still reach you",
+    "slug": "keep-us-phone-number-abroad-bank-codes",
+    "keyword": "keep us phone number abroad for bank 2fa",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Why banks block foreign numbers and some VoIP numbers for one-time codes, number porting rights (FCC), cheap ways to keep a US number, authenticator apps and passkeys, what to set up before leaving.",
+    "sources": [
+      "FCC number porting guide; CISA/FTC MFA guidance; banks' own help pages (dated)"
+    ],
+    "links": [
+      "/money/keep-us-bank-account-abroad/",
+      "/relocation/moving-abroad-from-usa-checklist/"
+    ],
+    "secondary": [
+      "bank won't send verification code to foreign number",
+      "port us number to voip",
+      "bank us phone number requirement abroad",
+      "getting bank security codes without a us phone number"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-22); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://expatriates.stackexchange.com/questions/20256 (19,342 views)",
+      "https://expatriates.stackexchange.com/questions/26799 (4,411 views, 2023)",
+      "https://expatriates.stackexchange.com/questions/5752 (3,923 views)",
+      "https://expatriates.stackexchange.com/questions/27443 (473 views, 2024)"
+    ]
+  },
+  {
+    "n": 135,
+    "wave": 9,
+    "pillar": "MONEY",
+    "title": "Can you keep a US credit card with a foreign billing address after you move?",
+    "slug": "us-credit-card-foreign-billing-address",
+    "keyword": "us credit card with foreign billing address",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Issuer address policies, what the law says about account changes and closures (Regulation Z, CFPB), keeping your US credit history alive, foreign transaction fees, and what to do before changing your address.",
+    "sources": [
+      "CFPB Ask CFPB credit card pages; Regulation Z (12 CFR 1026); issuers' cardholder agreements (dated)"
+    ],
+    "links": [
+      "/money/keep-us-bank-account-abroad/",
+      "/money/us-taxes-americans-abroad/"
+    ],
+    "secondary": [
+      "keep us credit card when moving abroad",
+      "credit card closed because of foreign address",
+      "use us credit card while living abroad",
+      "foreign transaction fees living abroad"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-22); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://money.stackexchange.com/questions/7655 (26,455 views)"
+    ]
   }
 ]

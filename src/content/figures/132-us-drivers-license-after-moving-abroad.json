@@ -1,0 +1,205 @@
+{
+  "article": "132-us-drivers-license-after-moving-abroad",
+  "figures": [
+    {
+      "label": "Germany: driving period after taking up residence",
+      "quote": "the right to drive on it lasts another six months",
+      "value": "6 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/fev_2010/__29.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "German federal ordinance (FeV); amended by ordinance at no fixed time"
+    },
+    {
+      "label": "Germany: extension only for short stays",
+      "quote": "only if you show you will live in Germany for no more than 12 months",
+      "value": "up to 6 months; stay of 12 months or less",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/fev_2010/__29.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "German federal ordinance (FeV)"
+    },
+    {
+      "label": "Germany: Annex 11 US entries",
+      "quote": "the US entries are 37 states plus the District of Columbia and Puerto Rico (our count)",
+      "value": "39 entries",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/fev_2010/anlage_11.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Annex 11 is amended when Germany agrees reciprocity with new states; recount on change"
+    },
+    {
+      "label": "Germany: exchange fee for non-EU licenses (one Rhineland-Palatinate office listing)",
+      "quote": "Its fee for a non-EU license is EUR 42.60",
+      "value": "EUR 42.60",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99108047050002/herausgeber/RP-8939276/region/072110000000",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Fee under GebOSt as listed for one office (listing updated Aug 7, 2025); other offices may differ"
+    },
+    {
+      "label": "Germany: surrendered license destroyed after",
+      "quote": "may destroy it after three years",
+      "value": "3 years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/fev_2010/__31.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "FeV section 31(4)"
+    },
+    {
+      "label": "Netherlands: driving period for non-EU licenses",
+      "quote": "says a valid non-EU license works for the first 185 days after you relocate to the Netherlands",
+      "value": "185 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rdw.nl/en/driving-licence/foreign-driving-licence/driving-with-a-foreign-driving-licence",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Dutch licensing rule published by RDW"
+    },
+    {
+      "label": "Netherlands: residence in issuing country requirement",
+      "quote": "you lived for 185 days in the country that issued the license in the year you obtained it",
+      "value": "185 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rdw.nl/en/driving-licence/foreign-driving-licence/exchanging-a-foreign-driving-licence",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "RDW exchange condition"
+    },
+    {
+      "label": "Netherlands: RDW processing time",
+      "quote": "RDW needs at least 15 working days",
+      "value": "15 working days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rdw.nl/en/driving-licence/foreign-driving-licence/exchanging-a-foreign-driving-licence",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "RDW service standard"
+    },
+    {
+      "label": "Portugal: OECD/CPLP exemption start date",
+      "quote": "from August 1, 2022 holders of licenses from OECD and Portuguese-speaking (CPLP) countries",
+      "value": "August 1, 2022",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gov.pt/noticias/cartas-de-conducao-de-paises-da-ocde-e-cplp-validas-em-portugal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Portuguese road code rule; could be amended"
+    },
+    {
+      "label": "Portugal: exemption age limit",
+      "quote": "you are under 60",
+      "value": "under 60",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gov.pt/noticias/cartas-de-conducao-de-paises-da-ocde-e-cplp-validas-em-portugal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Portuguese road code rule"
+    },
+    {
+      "label": "Portugal: license age limit since issue or renewal",
+      "quote": "no more than 15 years have passed since it was issued or last renewed",
+      "value": "15 years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gov.pt/noticias/cartas-de-conducao-de-paises-da-ocde-e-cplp-validas-em-portugal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Portuguese road code rule"
+    },
+    {
+      "label": "Portugal: 185-day exchange deadline in gov.pt guide (conflicting)",
+      "quote": "says non-EU licenses must be exchanged within 185 days of residence",
+      "value": "185 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gov.pt/guias/tirar-a-carta-de-conducao-em-portugal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Conflicting official guidance; recheck whether gov.pt updates the guide"
+    },
+    {
+      "label": "Portugal: 2-year exchange window (service page and IMT Madeira, conflicting)",
+      "quote": "must exchange within 2 years",
+      "value": "2 years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gov.pt/en/servicos/trocar-carta-de-conducao-estrangeira-por-portuguesa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Conflicting official guidance; recheck whether gov.pt/IMT align their pages"
+    },
+    {
+      "label": "Portugal: 90 days of driving after residence (IMT Madeira, conflicting)",
+      "quote": "90 days of driving after residence",
+      "value": "90 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://imt.madeira.gov.pt/images/Documentos%20Condutor/Troca%20de%20carta%20estrangeira%20para%20portuguesa.v4_19_03_2025%20002_alt.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Regional IMT document v4 dated March 19, 2025"
+    },
+    {
+      "label": "Portugal: exchange fee (IMT Madeira)",
+      "quote": "the Madeira document charges EUR 30 (that office's fee)",
+      "value": "EUR 30",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://imt.madeira.gov.pt/images/Documentos%20Condutor/Troca%20de%20carta%20estrangeira%20para%20portuguesa.v4_19_03_2025%20002_alt.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "IMT fee; regional document dated March 19, 2025"
+    },
+    {
+      "label": "Ireland: Moldova order in operation",
+      "quote": "Moldova's, for example, took effect on April 27, 2026",
+      "value": "April 27, 2026",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irishstatutebook.ie/2026/en/si/0172.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "New section 23A orders are added at no fixed time; check for any US state"
+    },
+    {
+      "label": "UK: driving period for residents with non-designated licenses",
+      "quote": "you can drive on a full and valid license for 12 months from when you became resident",
+      "value": "12 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gov.uk/driving-nongb-licence/y/a-resident-of-great-britain/full-car-and-motorcycle/any-other-country",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "DVLA rule published on GOV.UK"
+    },
+    {
+      "label": "UK: number of designated countries",
+      "quote": "not among the 23 \"designated countries or territories\"",
+      "value": "23",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gov.uk/driving-nongb-licence/y/a-resident-of-great-britain/full-car-and-motorcycle",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Designated list changes when new exchange agreements are made"
+    },
+    {
+      "label": "Germany: US states absent from Annex 11",
+      "quote": "13 are absent (our count)",
+      "value": "13",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/fev_2010/anlage_11.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Own count, 50 states minus 37 listed; changes if Annex 11 is amended"
+    },
+    {
+      "label": "Ireland: revised Act currency date",
+      "quote": "updated to November 1, 2026",
+      "value": "November 1, 2026",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://revisedacts.lawreform.ie/eli/1961/act/24/revised/en/html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Recheck s.23A notes for any new order covering a US state"
+    }
+  ]
+}

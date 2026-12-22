@@ -1,0 +1,135 @@
+{
+  "article": "135-us-credit-card-foreign-billing-address",
+  "figures": [
+    {
+      "label": "Issuers may close at any time (CFPB)",
+      "quote": "last reviewed August 28, 2020",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/i-received-a-notice-from-my-card-issuer-telling-me-that-they-were-closing-my-account-and-that-i-cannot-use-my-credit-card-any-more-can-they-do-that-en-83/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "CFPB guidance page; check review date"
+    },
+    {
+      "label": "Close without notice (CFPB)",
+      "quote": "last reviewed September 23, 2024",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/i-just-learned-that-my-card-issuer-has-closed-my-account-without-giving-me-any-notice-can-they-do-en-75/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "CFPB guidance page"
+    },
+    {
+      "label": "Citi close for any reason",
+      "quote": "\"for any reason, or for no reason\"",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.citi.com/CRD/PDF/CMA/cardAgreement/CMA_GenericADA-10.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Issuer agreement; can be revised; PDF itself is undated, so re-download and compare"
+    },
+    {
+      "label": "Reg B adverse action notice timing",
+      "quote": "within 30 days after the adverse action on an existing account",
+      "value": "30 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1002/9/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Regulation; changes only by rulemaking"
+    },
+    {
+      "label": "Reg B reasons request window",
+      "quote": "if you ask within 60 days of the notice",
+      "value": "60 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1002/9/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Regulation"
+    },
+    {
+      "label": "Reg B move from service area example",
+      "quote": "moved out of the issuer's service area",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1002/2/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Official interpretation"
+    },
+    {
+      "label": "Reg Z 45-day change-in-terms notice",
+      "quote": "at least 45 days before a significant change in account terms",
+      "value": "45 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/9/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Regulation"
+    },
+    {
+      "label": "Reg Z limit decrease over-limit fee notice",
+      "quote": "at least 45 days beforehand",
+      "value": "45 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/9/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Regulation"
+    },
+    {
+      "label": "FX fee disclosure rule",
+      "quote": "purchases in a foreign currency, that take place outside the United States or with a foreign merchant",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/60/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Official interpretation"
+    },
+    {
+      "label": "Citi generic FX fee",
+      "quote": "a fee of 3% of the amount of a purchase made in a currency other than US dollars",
+      "value": "3%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.citi.com/CRD/PDF/CMA/cardAgreement/CMA_GenericADA-10.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Issuer pricing; can change; PDF itself is undated, so re-download and compare"
+    },
+    {
+      "label": "Negative info reporting period",
+      "quote": "Most negative information can generally be reported for seven years",
+      "value": "7 years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-information-stay-on-my-credit-report-en-323/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by FCRA"
+    },
+    {
+      "label": "Free weekly credit reports",
+      "quote": "once a week at AnnualCreditReport.com (last reviewed October 15, 2026)",
+      "value": "weekly",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Weekly free reports are a bureau program; could change"
+    },
+    {
+      "label": "Freeze placed within one business day",
+      "quote": "within one business day of an online or phone request",
+      "value": "1 business day",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-freeze-or-security-freeze-on-my-credit-report-en-1341/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by federal law"
+    }
+  ]
+}

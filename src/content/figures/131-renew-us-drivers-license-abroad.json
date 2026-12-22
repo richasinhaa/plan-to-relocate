@@ -1,0 +1,115 @@
+{
+  "article": "131-renew-us-drivers-license-abroad",
+  "figures": [
+    {
+      "label": "CA online renewal window",
+      "quote": "within 90 days before or 12 months after expiration",
+      "value": "90 days before / 12 months after",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/renew-your-driver-license/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Agency can change its process or fee"
+    },
+    {
+      "label": "CA one-year extension",
+      "quote": "describes a one-year extension for people who are out of state",
+      "value": "1 year",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/changing-replacing-and-renewing-your-drivers-license/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Agency can change its process or fee"
+    },
+    {
+      "label": "NY Class D renewal fee",
+      "quote": "the renewal fee is $64.50, or $80.50",
+      "value": "$64.50 / $80.50",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/driver-license/renew-a-driver-license",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "DMV fee chart; changes with state law"
+    },
+    {
+      "label": "NY vision results validity",
+      "quote": "results expire 12 months after the test",
+      "value": "12 months (6 if an optometrist/ophthalmologist decides)",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/driver-license/vision-requirements-and-restrictions",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Agency can change its process or fee"
+    },
+    {
+      "label": "NY late renewal limit",
+      "quote": "New York also lets you renew up to two years after expiration",
+      "value": "2 years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/driver-license/renew-a-driver-license",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in DMV rules; rarely changes"
+    },
+    {
+      "label": "TX Class C renewal fee",
+      "quote": "DL-16P lists $32.00 for an eight-year Class C non-commercial license",
+      "value": "$32.00",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dps.texas.gov/internetforms/Forms/DL-16p.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Agency can change its process or fee"
+    },
+    {
+      "label": "TX out-of-state age limit",
+      "quote": "DL-16P says people aged 79 or older can't use the out-of-state process",
+      "value": "79+",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dps.texas.gov/internetforms/Forms/DL-16p.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Agency can change its process or fee"
+    },
+    {
+      "label": "FL early renewal",
+      "quote": "can be renewed up to 18 months before expiry",
+      "value": "18 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/renew-or-replace-your-florida-driver-license-or-id-card/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by FLHSMV policy"
+    },
+    {
+      "label": "FL Class E renewal fee",
+      "quote": "The FAQ lists the Class E renewal fee as $48",
+      "value": "$48",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.flhsmv.gov/driver-licenses-id-cards/what-to-bring/frequently-asked-questions/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Agency can change its process or fee"
+    },
+    {
+      "label": "WA license fee per year",
+      "quote": "sets the fee at $10 for each year of issue, renewal or extension, rising by $1 on July 1, 2028",
+      "value": "$10/yr; +$1 on 2028-07-01 and every 3 years after",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.181",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-06-01",
+      "why": "Statutory increase on July 1, 2028"
+    },
+    {
+      "label": "WA late penalty",
+      "quote": "The statute charges a $10 penalty for renewing more than 60 days after expiry",
+      "value": "$10 after 60 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.181",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Statute; changes only by legislation"
+    }
+  ]
+}

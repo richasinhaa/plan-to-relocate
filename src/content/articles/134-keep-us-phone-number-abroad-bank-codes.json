@@ -1,0 +1,163 @@
+{
+  "n": 134,
+  "pillar": "MONEY",
+  "slug": "keep-us-phone-number-abroad-bank-codes",
+  "title": "Keeping your US phone number abroad for bank 2FA: what works when codes won't reach a foreign SIM",
+  "primaryKeyword": "keep us phone number abroad for bank 2fa",
+  "secondaryKeywords": [
+    "bank won't send verification code to foreign number",
+    "port us number to voip",
+    "bank us phone number requirement abroad",
+    "getting bank security codes without a us phone number",
+    "google voice bank verification codes abroad"
+  ],
+  "metaTitle": "Bank 2FA codes abroad: keep, port or replace your US number",
+  "metaDescription": "How to keep a US phone number abroad for bank 2FA: why codes fail on foreign SIMs, porting to Google Voice, suspension limits and app-based options.",
+  "summary": "- Some banks text codes from US short codes (Wells Fargo) or only to carriers on a published list (Capital One), so a foreign SIM may not get them.\n- Authenticator apps, passkeys and security keys work from any country; set them up before you leave, while the US number still works.\n- Porting to Google Voice costs $20, and US-based users must request it from the US with an active US mobile number (Google, checked December 22, 2026).\n- Login.gov identity verification needs a US-based number and rejects VoIP and most prepaid numbers.\n- Verizon's suspension options are tied to set reasons such as a lost device, and a suspended line can't make or receive calls, so it can't be counted on for codes.",
+  "body": "Some US banks text one-time codes only from US short codes or only to carriers on their own list, so the cheapest way to keep a US phone number abroad for bank 2FA is usually to stop depending on texts at all. Before you fly, add an authenticator app, a passkey or a security key wherever your bank offers one, and keep the US number alive only for the accounts that still insist on SMS. That second step is where the real choices are: keep your carrier plan, port the number to a VoIP service, or let it go.\n\nThis page is for US citizens and green card holders moving abroad who still bank, invest or deal with federal agencies in the United States. It covers why codes fail, the options for keeping a number, how porting works and what to set up in your last weeks at home. We checked every rule and company page below on December 22, 2026. It doesn't recommend a bank, carrier or phone app, and company policies change without notice, so confirm each one yourself. The wider question of whether your bank will keep your account at all is in our guide to [keeping a US bank account abroad](/money/keep-us-bank-account-abroad/).\n\n## Why a bank won't send a verification code to your foreign number\n\nThree separate things get in the way, and only one of them is the bank being difficult.\n\n**Short codes.** Some banks send codes from five- or six-digit \"short code\" numbers rather than a normal phone number. Wells Fargo's [Advanced Access page](https://www.wellsfargo.com/privacy-security/advanced-access/) says its access-code texts come from 93557 and 93733. In our reading, that is why a code can fail to reach a foreign SIM even when ordinary texts from friends in the US arrive fine: a short code is a US messaging route, not a phone number your foreign carrier necessarily handles.\n\n**Carrier lists.** Some banks publish the carriers they will text. Capital One's [supported mobile carriers page](https://www.capitalone.com/help-center/contact-us/supported-mobile-carriers/) lists carriers under two headings only, \"US States & Territories\" and \"Canada\". If your new number is on a carrier in Portugal or Japan, it isn't on that list.\n\n**Security standards.** Codes sent by text or phone call are the one method federal guidance singles out. The federal digital identity guidelines, [NIST SP 800-63B](https://pages.nist.gov/800-63-4/sp800-63b.html) (revision 4, web version dated August 2025), call out-of-band authentication over the public telephone network a \"restricted\" authenticator, tell services to offer at least one alternative that isn't restricted, and say they should consider risk signals such as a SIM change or number porting before sending a code that way. NIST writes for federal systems, not banks, but in our reading it helps explain why a bank treats a brand-new number, a ported number or an internet-based number with suspicion. The FBI's [Internet Crime Complaint Center](https://www.ic3.gov/PSA/2022/PSA220208) warned on February 8, 2022 that criminals use SIM swapping to intercept text-message codes, and recommended stronger methods such as biometrics, physical security tokens or standalone authentication apps.\n\n## Can a VoIP or Google Voice number receive bank codes?\n\nSometimes, and you only find out by trying. Here is what the providers themselves say.\n\n- **Some banks accept it.** Capital One's carrier list, as published on December 22, 2026, includes Google Voice among its US carriers.\n- **Some government services don't.** Login.gov, the sign-in used by many federal agencies, says on its [phone verification page](https://login.gov/help/verify-your-identity/phone-number/) that the number used to verify your identity must be based in the United States, and it does not accept international numbers, Google Voice or similar VoIP numbers, or most prepaid numbers.\n- **Google itself flags the gap.** Its [help page on texting](https://support.google.com/voice/answer/115116?hl=en) says you can get texts on a Google Voice number from anywhere in the world, but that some websites, such as banks or subscription services, won't send texts to Google Voice numbers. It also says you can't send texts to five- or six-digit short code numbers, and says nothing about receiving them, so test with each bank before you rely on it.\n\nOur view: a VoIP number is a reasonable backup for an account that already accepts it, and a poor only option for anything you can't afford to be locked out of.\n\n## Four ways to keep a US phone number abroad for bank 2FA\n\n| Option | What keeps working | Catch |\n|---|---|---|\n| Keep your current mobile plan | Texts to the same SIM, if your plan works where you live | Ongoing monthly cost; check how your carrier treats long stays abroad and test that short-code texts arrive while roaming |\n| Port the number to Google Voice | Calls and texts over Wi-Fi or data, on the app | $20 port fee; must be done from the US; some services reject VoIP numbers |\n| Suspend the line | Nothing; the number is only held | At Verizon, for example, suspension is tied to set reasons such as a lost device or military deployment |\n| Let the number go | Nothing | Every account must already use another method |\n\nThe cost of keeping a plan varies too much by carrier, plan and country for us to quote one figure. Put your carrier's real monthly price into the [relocation budget planner](/tools/relocation-budget-planner/) next to everything else you're paying on both sides.\n\nSuspension sounds like the cheap middle path, but read the terms. Verizon's [voluntary suspension policy](https://www.verizon.com/support/voluntary-suspension-policy/) lists four suspension types: a lost or stolen device (up to 30 days, once every 12 months), two military deployment options, and home internet. The policy says a suspended line can't make or receive calls on Verizon's network, so in our reading it can't be counted on for codes either. Under the lost-or-stolen option, if you don't reconnect by the 30th day, the line is disconnected and you lose the number. Other carriers set their own rules; ask yours before you count on holding a number this way.\n\n## Porting a US number to VoIP before your flight\n\nNumber porting lets you keep your phone number when you switch providers, as the FCC's [order on SIM swap and port-out fraud](https://docs.fcc.gov/public/attachments/FCC-23-95A1.pdf) (FCC 23-95, adopted November 15, 2023) explains. It also describes how a port between wireless providers starts: you give the new provider your phone number, your current account number, your five-digit ZIP code and any passcode you set. The new provider sends the request, your old carrier checks those details, and the two coordinate the transfer.\n\nThe same order adopted rules requiring wireless providers to offer customers, at no cost, the option to lock their accounts against SIM changes and number ports, and to notify customers immediately when a port-out or SIM change is requested. The order ties compliance to dates set after its adoption, and we haven't confirmed when each rule took effect, so ask your carrier whether a lock is available. In our reading, a lock is worth having on any number you keep. If you plan to port, lift the lock first, or the port will stall.\n\nGoogle's [porting help page](https://support.google.com/voice/answer/1065667?hl=en) sets out its own conditions for moving a mobile number into a personal Google Voice account, as of December 22, 2026:\n\n1. It charges a $20 fee to port in. If a port gets stuck or delayed you may be able to cancel it, and then the fee is refunded.\n2. Not all mobile numbers can be ported. US-based users must port an active US mobile number and must make the port request while in the US.\n3. You need your carrier account number and PIN, and Google verifies the port by sending a code to the number by text or call.\n4. Don't cancel your phone plan until Google Voice says the port is complete; after that, your carrier cancels your phone service.\n5. Numbers can take up to 48 hours to port, and texts up to 3 business days to start arriving.\n\nThe point to remember is the timing: this has to happen before you leave, with your US SIM still active. Its [acceptable use policy](https://support.google.com/voice/answer/9230450?hl=en) also says Google may reclaim a number if you don't appear to use it, for example placing calls or sending texts, for 3 months. Set a reminder to send a text now and then.\n\n## Getting bank security codes without a US phone number\n\nThe more accounts you move off SMS, the less any of the above matters. What each bank offers differs, so here is what three large banks' own pages described on December 22, 2026, without ranking them:\n\n- **Chase.** Its [security page](https://www.chase.com/digital/resources/privacy-security/security/how-you-can-protect) describes passkeys (sign-in with face, fingerprint or device PIN), a setting to \"Receive one-time codes by email\" as an option alongside 2-step verification on chase.com, and an app sign-in step that uses your phone's own passcode.\n- **Wells Fargo.** Advanced Access codes can come by email, text, phone call or push notification in its app \"if available\", and holders of an RSA SecurID device can use a code from it.\n- **Capital One.** Beyond the carrier list, its help center explains how to [call collect from outside the US](https://www.capitalone.com/support-center/credit-cards/call-us-outside-US/) through an international operator at no charge.\n\nAn authenticator app or passkey doesn't care which country your SIM is from. Our suggestion: set each one up while you still have the US number, because a bank may ask you to confirm a security change with a code sent to the number already on file.\n\n## Federal accounts: Login.gov and international numbers\n\nLogin.gov treats two-factor sign-in and identity verification differently. For sign-in, its [international phone number page](https://login.gov/help/trouble-signing-in/international-phone-number-support/) keeps a list of countries where it can send codes by text or voice, warns that the list can change and that a number may stop being supported, and encourages more than one authentication method. Its [authentication methods page](https://login.gov/help/create-account/authentication-methods/) lists face or fingerprint sign-in, authentication apps, security keys, phone/SMS, backup codes and government PIV/CAC cards, and warns that if you lose access to all your methods it can't let you back in: you'd have to delete the account and start again.\n\nIdentity verification is stricter, as covered above: a US-based number, no international numbers, no VoIP. If you'll need to verify with an agency through Login.gov after you move, our suggestion is to do it before you leave, while your US number still works. The rest of the paperwork that follows you abroad, from the IRS to absentee ballots, is on our [moving abroad from USA checklist](/relocation/moving-abroad-from-usa-checklist/).\n\n## Two weeks before you leave: a phone-and-codes checklist\n\n1. List every account that texts you a code: banks, cards, brokerages, the IRS, Social Security, Login.gov, your email.\n2. In each, add an authenticator app, passkey or security key where offered, plus an email option if the bank allows it. Save backup codes offline.\n3. Decide which number survives: carrier plan, VoIP port or none. If porting, do it now from the US and test a code from each bank on the new service.\n4. Ask your carrier for a port-out or number lock on any line you keep.\n5. Update the phone number and foreign address with each bank, and note its collect-call or overseas number.\n6. Keep one phone with your banking apps installed and biometric sign-in turned on, and carry your security key separately from it.\n\nOur country guides for [Americans moving abroad](/guides/americans-moving-abroad/) cover getting a local number and bank account on the other side. Once you have a local account, the reporting rules in our guide to [US taxes for Americans living abroad](/money/us-taxes-americans-abroad/) start to apply.",
+  "faqs": [
+    {
+      "q": "Does my bank legally require a US phone number if I live abroad?",
+      "a": "We found no federal rule requiring a US phone number for a bank account. The requirement comes from each bank's own security setup: which carriers it texts, whether it sends codes from short codes, and which other methods it offers. Ask your bank which methods work for customers living abroad, and get the answer before your US line ends."
+    },
+    {
+      "q": "Can I keep my US number on a cheap plan and use it only for codes?",
+      "a": "Possibly, if your carrier's terms allow a line to be used mostly abroad and texts reach you where you live. Check how your plan treats long stays outside the US and whether it delivers short-code texts while roaming. Compare its real monthly cost with porting the number to a VoIP service or moving each account to an authenticator app."
+    },
+    {
+      "q": "What happens if I lose access to my US number after I've moved?",
+      "a": "You'll usually need the bank's phone support to verify you another way, and that can take several calls. Capital One, for example, publishes a way to call it collect from outside the US. For Login.gov, losing every sign-in method means deleting the account and creating a new one, so add a second method now."
+    },
+    {
+      "q": "Is it safe to keep bank codes on a VoIP number?",
+      "a": "It depends on the account. Federal guidance (NIST SP 800-63B) treats codes sent over the phone network as a restricted method, and Google says some banks won't text Google Voice numbers at all. A VoIP number can be a useful backup where a bank accepts it, but in our reading an authenticator app, passkey or security key is the stronger choice wherever offered."
+    },
+    {
+      "q": "Should I tell my bank my new foreign phone number?",
+      "a": "Yes, keep your contact details current, since banks use them to reach you about fraud. Citi's generic card agreement (an undated document posted on citi.com), for example, says it may suspend or close an account if your information changes and you don't tell it. Adding a foreign number doesn't mean the bank will text codes to it, so keep a working sign-in method as well."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Advanced Access",
+      "publisher": "Wells Fargo",
+      "url": "https://www.wellsfargo.com/privacy-security/advanced-access/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Supported mobile carriers",
+      "publisher": "Capital One",
+      "url": "https://www.capitalone.com/help-center/contact-us/supported-mobile-carriers/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Collect call support",
+      "publisher": "Capital One",
+      "url": "https://www.capitalone.com/support-center/credit-cards/call-us-outside-US/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "NIST Special Publication 800-63B, Digital Identity Guidelines: Authentication and Authenticator Management (revision 4)",
+      "publisher": "National Institute of Standards and Technology",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Criminals Increasing SIM Swap Schemes to Steal Millions of Dollars from US Public (I-020822-PSA)",
+      "publisher": "FBI Internet Crime Complaint Center",
+      "url": "https://www.ic3.gov/PSA/2022/PSA220208",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Verify my phone number",
+      "publisher": "Login.gov (GSA)",
+      "url": "https://login.gov/help/verify-your-identity/phone-number/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "International phone number support",
+      "publisher": "Login.gov (GSA)",
+      "url": "https://login.gov/help/trouble-signing-in/international-phone-number-support/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Authentication methods",
+      "publisher": "Login.gov (GSA)",
+      "url": "https://login.gov/help/create-account/authentication-methods/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Protecting Consumers from SIM Swap and Port-Out Fraud, Report and Order (FCC 23-95)",
+      "publisher": "Federal Communications Commission",
+      "url": "https://docs.fcc.gov/public/attachments/FCC-23-95A1.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Send & get text messages",
+      "publisher": "Google Voice Help",
+      "url": "https://support.google.com/voice/answer/115116?hl=en",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Port your Google Voice number",
+      "publisher": "Google Voice Help",
+      "url": "https://support.google.com/voice/answer/1065667?hl=en",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Voice Acceptable Use Policy",
+      "publisher": "Google Voice Help",
+      "url": "https://support.google.com/voice/answer/9230450?hl=en",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Verizon Voluntary Suspension Policy",
+      "publisher": "Verizon",
+      "url": "https://www.verizon.com/support/voluntary-suspension-policy/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "How you can protect yourself",
+      "publisher": "Chase",
+      "url": "https://www.chase.com/digital/resources/privacy-security/security/how-you-can-protect",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Card Agreement (generic card member agreement)",
+      "publisher": "Citi",
+      "url": "https://www.citi.com/CRD/PDF/CMA/cardAgreement/CMA_GenericADA-10.pdf",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Independent check December 22, 2026: every source re-opened. Company pages (Wells Fargo short codes 93557/93733 and code channels; Capital One carrier list with Google Voice and only 'US States & Territories' and 'Canada' headings; Capital One collect-call page; Chase passkeys, email one-time codes, app passcode step; Google Voice $20 port-in fee, refund only if a stuck port can be cancelled, US-based users must port an active US mobile number from the US, 48 hours/3 business days, 3-month inactivity reclaim, can't send to short codes, some banks won't text Google Voice numbers; Verizon four suspension types, lost/stolen up to 30 days once every 12 months) match the pages as read that day. They change without notice; re-check every six months.",
+    "Bank of America's international contact page returned 403 (Access Denied) on December 22, 2026, so the security-key and collect-call statements about Bank of America were removed with the source.",
+    "Verizon: 'lose the number' applies to the lost/stolen option (and standard military option); the short-term military option reconnects automatically, so the article only states the lost/stolen consequence.",
+    "Short codes as a US messaging route foreign carriers may not deliver is our reading (labeled); no official page opened states it.",
+    "FCC 23-95 (adopted November 15, 2023; released November 16, 2023): port details from para. 6; no-cost account locks and immediate port-out/SIM-change notices from the adopted rule text. Compliance was set at six months after the effective date subject to OMB review; we did not confirm the actual compliance dates, so none is stated. FCC consumer pages returned 403; eCFR blocked.",
+    "NIST SP 800-63B rev. 4 web page header dated August 26, 2025: PSTN out-of-band is the one restricted authenticator (sec. 3.2.9); CSPs SHALL offer a non-restricted alternative; verifiers SHOULD consider risk indicators such as SIM change and number porting (sec. 3.1.3.3).",
+    "Login.gov: identity verification number must be US-based; international numbers, some US territory numbers, Google Voice/VoIP, premium rate and most prepaid numbers not accepted. International SMS country list failed to load ('Error loading data'), so no country is named.",
+    "FBI IC3 PSA I-020822-PSA dated February 8, 2022. Citi generic agreement PDF carries no date. 'We found no federal rule requiring a US phone number' (FAQ 1) is our own finding, not a cited rule. No carrier plan price is given."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-22",
+    "result": "PASS",
+    "unresolved": []
+  }
+}
