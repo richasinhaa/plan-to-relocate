@@ -292,7 +292,7 @@ Questions: use our [contact form](/contact/).
   {
     slug: "terms",
     title: "Terms of use",
-    description: "The terms that apply when you use plantorelocate.com.",
+    description: "The terms that apply when you use plantorelocate.com, its guides, calculators, services directory and relocation planner.",
     updated: "2026-12-21",
     ads: false,
     body: `

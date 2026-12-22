@@ -391,17 +391,16 @@ function Heading({ title, href, link }: { title: string; href: string; link: str
 /** A photo chosen in admin, or a branded panel until one is added. */
 function Photo({ image, label, icon: Icon, className, sizes }: { image: CardImage; label?: string; icon?: LucideIcon; className: string; sizes: string }) {
   return (
-    <div className={`relative overflow-hidden bg-navy-900 ${className}`}>
+    <div className={`relative overflow-hidden bg-sky-50 ${className}`}>
       {image ? (
         <Image src={image.url} alt={image.alt} fill sizes={sizes} className="object-cover transition duration-500 group-hover:scale-[1.04]" />
       ) : (
-        <div aria-hidden className="absolute inset-0 bg-linear-to-br from-navy-900 via-navy-700 to-sky-900">
-          <div className="bg-grid absolute inset-0 opacity-50" />
-          <div className="absolute -right-16 -top-16 h-48 w-48 bg-[radial-gradient(closest-side,rgb(234_88_12/0.45),transparent)]" />
+        <div aria-hidden className="absolute inset-0 bg-linear-to-br from-sky-100 via-white to-orange-100">
+          <div className="bg-grid absolute inset-0 opacity-40" />
           {Icon ? (
-            <Icon className="absolute left-1/2 top-1/2 h-10 w-10 -translate-x-1/2 -translate-y-1/2 text-white/80" strokeWidth={1.5} />
+            <Icon className="absolute left-1/2 top-1/2 h-10 w-10 -translate-x-1/2 -translate-y-1/2 text-orange-600/80" strokeWidth={1.5} />
           ) : (
-            <span className="font-display absolute inset-x-0 bottom-2 truncate px-3 text-2xl font-bold leading-none text-white/15">{label}</span>
+            <span className="font-display absolute inset-x-0 top-1/2 -translate-y-1/2 truncate px-3 text-center text-2xl font-bold leading-none text-navy-900/15">{label}</span>
           )}
         </div>
       )}

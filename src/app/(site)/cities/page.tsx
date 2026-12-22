@@ -15,7 +15,7 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   // Filtered views are noindex and canonicalise to the unfiltered index.
   return pageMetadata({
     title: "City guides and cost of living",
-    description: "Guides and sourced cost-of-living data for cities around the world.",
+    description: "City guides for newcomers: rent, salaries and sourced cost-of-living data for New York, Toronto, London, Dubai and more.",
     path: "/cities/",
     noindex: Boolean(region),
   });

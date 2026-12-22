@@ -11,7 +11,9 @@ export type GuideItem = { id: string; href: string; title: string; pillar: strin
 /** Latest guides with topic tabs; the tabs only filter what is already on the page. */
 export function GuideTabs({ guides, tabs }: { guides: GuideItem[]; tabs: { pillar: string; label: string }[] }) {
   const [tab, setTab] = useState("ALL");
-  const shown = (tab === "ALL" ? guides : guides.filter((g) => g.pillar === tab)).slice(0, 8);
+  // Guides with a photo first, so the grid never opens with empty boxes; phones show four.
+  const list = tab === "ALL" ? guides : guides.filter((g) => g.pillar === tab);
+  const shown = [...list.filter((g) => g.image), ...list.filter((g) => !g.image)].slice(0, 8);
   const btn = (key: string, label: string) => (
     <button
       key={key}
@@ -30,20 +32,19 @@ export function GuideTabs({ guides, tabs }: { guides: GuideItem[]; tabs: { pilla
         {tabs.map((t) => btn(t.pillar, t.label))}
       </div>
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {shown.map((g) => (
+        {shown.map((g, i) => (
           <Link
             key={g.id}
             href={g.href}
-            className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.3)]"
+            className={`${i >= 4 ? "max-sm:hidden " : ""}group flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.3)]`}
           >
-            <div className="relative aspect-[16/10] overflow-hidden bg-navy-950">
+            <div className="relative aspect-[16/10] overflow-hidden bg-linear-to-br from-sky-100 via-white to-orange-100">
               {g.image ? (
                 <Image src={g.image.url} alt={g.image.alt} fill sizes="(min-width: 1024px) 290px, (min-width: 640px) 50vw, 100vw" className="object-cover transition duration-500 group-hover:scale-[1.03]" />
               ) : (
                 <div aria-hidden className="absolute inset-0">
-                  <div className="bg-grid absolute inset-0 opacity-60" />
-                  <div className="absolute -right-20 -top-20 h-60 w-60 bg-[radial-gradient(closest-side,rgb(234_88_12/0.45),transparent)]" />
-                  <Image src="/brand/plantorelocate-emblem.svg" alt="" width={70} height={58} className="absolute left-1/2 top-1/2 w-16 -translate-x-1/2 -translate-y-1/2 opacity-90" />
+                  <div className="bg-grid absolute inset-0 opacity-40" />
+                  <Image src="/brand/plantorelocate-emblem.svg" alt="" width={70} height={58} className="absolute left-1/2 top-1/2 w-16 -translate-x-1/2 -translate-y-1/2 opacity-80" />
                 </div>
               )}
               <span className="absolute bottom-3 left-3 rounded-md bg-orange-600 px-2 py-0.5 text-xs font-semibold text-white">{g.pillarLabel}</span>
