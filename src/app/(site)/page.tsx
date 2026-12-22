@@ -33,6 +33,7 @@ import { GuideTabs, type GuideItem } from "@/components/home/guide-tabs";
 import { prisma } from "@/lib/db";
 import { latestArticles, liveSections } from "@/lib/data";
 import { liveJourneys } from "@/lib/clusters";
+import { JourneyPicker } from "@/components/home/journey-picker";
 import { COUNTRY_PRIORITY, COUNTRY_SHORT, HOME_SERVICE_CATEGORIES, homeImages } from "@/lib/home-images";
 import { pageMetadata } from "@/lib/seo";
 import { SERVICE_CATEGORIES } from "@/lib/services";
@@ -215,38 +216,8 @@ export default async function HomePage() {
       {/* JOURNEYS: each guide series as numbered steps, with one obvious place to start */}
       {series.length > 0 && (
         <Container className="pt-14 sm:pt-20">
-          <div className="mb-6 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
-            <div>
-              <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Start here</div>
-              <h2 className="mt-1 text-2xl font-bold text-navy-950 sm:text-3xl">Pick your journey and follow it step by step</h2>
-              <p className="mt-2 max-w-2xl text-slate-600">Each journey puts our guides in the order you need them. Start at step 1, and every guide has a Next button to the one after it.</p>
-            </div>
-            <Link href="/guides/" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-700 hover:text-orange-700">
-              All journeys <ArrowRight className="h-4 w-4" aria-hidden />
-            </Link>
-          </div>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {series.slice(0, 6).map((j) => (
-              <div key={j.slug} className="flex flex-col rounded-3xl border border-slate-200/80 bg-white p-5 transition hover:shadow-[0_18px_40px_-20px_rgb(2_30_57/0.35)] sm:p-6">
-                <Link href={`/guides/${j.slug}/`} className="font-display text-lg font-bold leading-snug text-navy-950 hover:text-orange-700">{j.name}</Link>
-                <div className="mt-0.5 text-xs text-slate-500">{j.stages.length} steps · {j.total} guides</div>
-                <ol className="mt-4 flex-1 space-y-2">
-                  {j.stages.map((st, k) => (
-                    <li key={st.name}>
-                      <Link href={st.firstHref} className="group flex items-center gap-3 rounded-xl px-1 py-1 hover:bg-slate-50">
-                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-navy-900 text-xs font-bold text-white group-hover:bg-orange-600">{k + 1}</span>
-                        <span className="min-w-0 flex-1 text-sm font-medium text-navy-900 group-hover:text-orange-700">{st.name}</span>
-                        <span className="shrink-0 text-xs text-slate-400">{st.count}</span>
-                      </Link>
-                    </li>
-                  ))}
-                </ol>
-                <Link href={j.firstHref} className="mt-5 inline-flex items-center justify-center gap-1.5 rounded-xl bg-orange-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-700">
-                  Start with step 1 <ArrowRight className="h-4 w-4" aria-hidden />
-                </Link>
-              </div>
-            ))}
-          </div>
+          <Heading title="Follow a journey, step by step" href="/guides/" link="All journeys" />
+          <JourneyPicker journeys={series} />
         </Container>
       )}
 
