@@ -14,5 +14,263 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "transit_single_ticket",
+    "value": 2.5,
+    "valueLow": 2,
+    "valueHigh": 5,
+    "currency": "AED",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Abu Dhabi Mobility (Integrated Transport Centre) – Public Transport Fare (Standard Service)",
+    "sourceUrl": "https://admobility.gov.ae/en/pb-bus-service/hafilat-public-buses-fees",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Abu Dhabi public buses charge by distance, not by a flat single ticket: AED 2 boarding fee + 5 fils (AED 0.05) per km, capped at AED 5 per journey (trips over 60 km), paid by Hafilat card (tap on and off). Value shown is the fare for an illustrative 10 km city journey: 2 + 10 × 0.05 = AED 2.50. Range AED 2 (boarding fee, shortest trip) to AED 5 (maximum fare). Transfers within 60 minutes (max 2 transfers) do not pay a second boarding fee. Standard Service = trips within the city and suburbs of Abu Dhabi, Al Ain and Al Dhafra; intercity services excluded. Children aged 10 and under ride free.",
+    "evidence": "\"Standard Service\" Fare · 2 AED (Boarding Fee) + 5 Fils (Per Km) · 5 AED Maximum fare per journey (For more than 60 km trips)",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Bus fares are set by Abu Dhabi Mobility (Integrated Transport Centre) and change only by government decision.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 3.16,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "ADNOC Distribution – Consumer Fuel page (fuel prices)",
+    "sourceUrl": "https://www.adnocdistribution.ae/en/consumer-fuel",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Pump price per litre of Special 95 petrol, used as the regular unleaded grade (Super 98 is premium, E-Plus 91 the cheapest), VAT included, as listed on ADNOC Distribution's consumer fuel page on 22 Dec 2026. ADNOC Distribution is the main fuel retailer in Abu Dhabi. Retail fuel prices in the UAE are set monthly and nationwide by the UAE Fuel Price Committee; the December 2026 prices were announced by the committee on 30 Nov 2026; Khaleej Times ('UAE petrol and diesel prices for December 2026 announced') and Gulf News ('UAE petrol, diesel prices for December 2026 announced'), both read on 22 Dec 2026, give Special 95 at AED 3.16 per litre from 1 Dec 2026 (and Super 98 3.28, E-Plus 91 3.09, Diesel 4.24), matching the ADNOC page. The ADNOC page itself does not state the month. Other grades: Super 98 AED 3.28, E-Plus 91 AED 3.09, Diesel AED 4.24.",
+    "evidence": "Fuel 3.28 Super 98 | Fuel 3.16 Special 95 | Fuel 3.09 E-Plus 91 | Fuel 4.24 Diesel | *Prices in AED per litre or per kW (including of VAT)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-05",
+    "why": "The UAE Fuel Price Committee resets retail fuel prices at the end of each month for the following month.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed AED 3.16 on ADNOC page and in Khaleej Times and Gulf News December 2026 reports (read 22 Dec 2026). Method reworded to cite those two reports directly instead of the Dubai entry's check."
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 189.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Virgin Mobile UAE – Moving to the UAE (plans)",
+    "sourceUrl": "https://www.virginmobile.ae/moving-to-uae/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "SIM-only plan from Virgin Mobile UAE (du's digital brand; same national price in Abu Dhabi): 14 GB data, 50 local min/SMS, 500 international min, paid as 12 months upfront (Virgin's standard yearly price, shown as 'Save 50%' against the monthly rate). AED 2,160 / 12 = AED 180/month excl. VAT; plus 5% VAT = AED 189.00. 14 GB is the smallest plan of at least 10 GB on the page. The page shows prices excluding VAT by default (toggle 'View prices with 5% VAT'). The yearly upfront price is open to any new customer signing up online (passport is enough); it is not a time-limited promo.",
+    "evidence": "Data 14GB · Local 50 min/SMS · Intl. 500 min/SMS · AED 4,320.00 Save 50% AED 2,160.00 12 months upfront · View prices with 5% VAT",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Carriers change plan prices and promotions several times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_centre_monthly",
+    "value": 8666.67,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "Bayut – Abu Dhabi Rental Market Report H1 2026 (MyBayut, updated 5 Nov 2026)",
+    "sourceUrl": "https://www.bayut.com/mybayut/abu-dhabi-rental-market-report-h1-2026/",
+    "referencePeriod": "2026-06",
+    "retrievedOn": "2026-12-22",
+    "method": "1-bedroom apartment in the Corniche Area (central Abu Dhabi island, the traditional city centre): AED 104,000 per year ÷ 12 = AED 8,666.67 per month. Other central-island areas in the same report: Al Khalidiyah 1-bed AED 84,000/yr, Hamdan Street 1-bed AED 74,000/yr, Al Reem Island 1-bed AED 94,000/yr. Bayut's figures are average advertised (asking) annual rents from agency listings on Bayut.com in H1 2026, after removing outliers; they are not transaction rents, and the report does not say whether listings are furnished or unfurnished or whether rents exclude utilities (Abu Dhabi rents normally exclude ADDC/TAQA utilities and district cooling). Abu Dhabi rents are quoted per year; monthly = annual ÷ 12. One area = one data point. Note: on 3 June 2026 ADREC froze rent increases (cap 0%) for renewals and new leases on registered units, per the same report.",
+    "evidence": "Popular Areas to Rent Luxury Apartments · Corniche Area · Avg. Rent 132,000 · 1-Bed 104,000 · 2-Bed 132,000 · 3-Bed 145,000 · All prices in this report are quoted in AED, and rents are stated on an annual basis.",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Asking rents move with the market; Bayut publishes this report twice a year (H1 and full year). ADREC's June 2026 rent freeze limits increases on registered units.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_3bed_centre_monthly",
+    "value": 12083.33,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "Bayut – Abu Dhabi Rental Market Report H1 2026 (MyBayut, updated 5 Nov 2026)",
+    "sourceUrl": "https://www.bayut.com/mybayut/abu-dhabi-rental-market-report-h1-2026/",
+    "referencePeriod": "2026-06",
+    "retrievedOn": "2026-12-22",
+    "method": "3-bedroom apartment in the Corniche Area (central Abu Dhabi island): AED 145,000 per year ÷ 12 = AED 12,083.33 per month. The report's mid-tier central areas (Al Reem Island, Hamdan Street, Al Khalidiyah) list only studio to 2-bed. Bayut's figures are average advertised (asking) annual rents from agency listings on Bayut.com in H1 2026, after removing outliers; they are not transaction rents, and the report does not say whether listings are furnished or unfurnished or whether rents exclude utilities (Abu Dhabi rents normally exclude ADDC/TAQA utilities and district cooling). Abu Dhabi rents are quoted per year; monthly = annual ÷ 12. One area = one data point. Note: on 3 June 2026 ADREC froze rent increases (cap 0%) for renewals and new leases on registered units, per the same report.",
+    "evidence": "Popular Areas to Rent Luxury Apartments · Corniche Area · Avg. Rent 132,000 · 1-Bed 104,000 · 2-Bed 132,000 · 3-Bed 145,000 · All prices in this report are quoted in AED, and rents are stated on an annual basis.",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Asking rents move with the market; Bayut publishes this report twice a year (H1 and full year). ADREC's June 2026 rent freeze limits increases on registered units.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_outside_monthly",
+    "value": 4916.67,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "Bayut – Abu Dhabi Rental Market Report H1 2026 (MyBayut, updated 5 Nov 2026)",
+    "sourceUrl": "https://www.bayut.com/mybayut/abu-dhabi-rental-market-report-h1-2026/",
+    "referencePeriod": "2026-06",
+    "retrievedOn": "2026-12-22",
+    "method": "1-bedroom apartment in Khalifa City, the first-listed affordable area in the report (a mainland suburb off Abu Dhabi island): AED 59,000 per year ÷ 12 = AED 4,916.67 per month. Other affordable suburbs in the same report: Al Shamkha 1-bed AED 63,000/yr, Al Nahyan (on the island) 1-bed AED 66,000/yr. Bayut's figures are average advertised (asking) annual rents from agency listings on Bayut.com in H1 2026, after removing outliers; they are not transaction rents, and the report does not say whether listings are furnished or unfurnished or whether rents exclude utilities (Abu Dhabi rents normally exclude ADDC/TAQA utilities and district cooling). Abu Dhabi rents are quoted per year; monthly = annual ÷ 12. One area = one data point. Note: on 3 June 2026 ADREC froze rent increases (cap 0%) for renewals and new leases on registered units, per the same report.",
+    "evidence": "Popular Areas to Rent Affordable Apartments · Khalifa City · Avg. Rent 57,000 · Studio 39,000 · 1-Bed 59,000 · 2-Bed 104,000",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Asking rents move with the market; Bayut publishes this report twice a year (H1 and full year). ADREC's June 2026 rent freeze limits increases on registered units.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "milk_1l",
+    "value": 7.15,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Union Coop – online store product page: Al Rawabi Full Fat Fresh Milk - 1 L",
+    "sourceUrl": "https://www.unioncoop.ae/al-rawabi-milk-full-fat-1ltr-5300775.html",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Shelf price of a 1-litre bottle of Al Rawabi full-fat fresh milk (a mainstream UAE dairy brand, not organic or premium) at Union Coop's online store, in stock on 22 Dec 2026. Union Coop is a Dubai-based cooperative; its online store's home page is titled 'Online Grocery Shopping & Delivery in Dubai, Abu Dhabi', and the online price is the same wherever it delivers. Prices include VAT. (Lulu, headquartered in Abu Dhabi, blocks automated access, so it could not be used.)",
+    "evidence": "Al Rawabi Full Fat Fresh Milk - 1 L · In stock · AED 7.15",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices and promotions change week to week.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Price, pack size and stock status confirmed. Delivery-to-Abu-Dhabi wording replaced: the quoted phrase 'home delivery in Dubai, Abu Dhabi, Sharjah and across the UAE' was not found; the home page title 'Online Grocery Shopping & Delivery in Dubai, Abu Dhabi' is quoted instead."
+  },
+  {
+    "key": "bread_500g",
+    "value": 4.38,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Union Coop – online store product page: Lusine White Sliced Bread - 600g",
+    "sourceUrl": "https://www.unioncoop.ae/english/soft-white-sliced-bread-600g-4935556.html",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Mainstream packaged white sliced loaf (Almarai's L'usine brand, 600 g) at Union Coop's online store. Scaled to 500 g: AED 5.25 × 500/600 = AED 4.375, rounded to AED 4.38. The product was marked 'Back Soon' (temporarily out of stock) on 22 Dec 2026; the price shown is the store's listed price. Union Coop is a Dubai-based cooperative; its online store's home page is titled 'Online Grocery Shopping & Delivery in Dubai, Abu Dhabi', and the online price is the same wherever it delivers. Prices include VAT.",
+    "evidence": "Lusine White Sliced Bread - 600g · Back Soon · AED 5.25",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices and promotions change week to week.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Price, pack size and stock status confirmed. Delivery-to-Abu-Dhabi wording replaced: the quoted phrase 'home delivery in Dubai, Abu Dhabi, Sharjah and across the UAE' was not found; the home page title 'Online Grocery Shopping & Delivery in Dubai, Abu Dhabi' is quoted instead."
+  },
+  {
+    "key": "eggs_12",
+    "value": 9.4,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Union Coop – online store product page: Al Ain Farms White Large Eggs 30's",
+    "sourceUrl": "https://www.unioncoop.ae/english/eggs-large-trayx30-2382757.html",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Tray of 30 large white eggs from Al Ain Farms (a mainstream UAE brand) at Union Coop's online store, in stock on 22 Dec 2026. Sold in trays of 30, not 12, so scaled to 12: AED 23.50 × 12/30 = AED 9.40. Union Coop is a Dubai-based cooperative; its online store's home page is titled 'Online Grocery Shopping & Delivery in Dubai, Abu Dhabi', and the online price is the same wherever it delivers. Prices include VAT.",
+    "evidence": "Al Ain Farms White Large Eggs 30's · In stock · AED 23.50 · With 30 eggs per pack",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices and promotions change week to week.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Price, pack size and stock status confirmed. Delivery-to-Abu-Dhabi wording replaced: the quoted phrase 'home delivery in Dubai, Abu Dhabi, Sharjah and across the UAE' was not found; the home page title 'Online Grocery Shopping & Delivery in Dubai, Abu Dhabi' is quoted instead."
+  },
+  {
+    "key": "chicken_breast_1kg",
+    "value": 25.25,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Union Coop – online store product page: Americana Tender Chicken Breast 1 Kg",
+    "sourceUrl": "https://www.unioncoop.ae/chicken-tender-breast-1000gm-2397309.html",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "1 kg pack of boneless chicken breast (Americana, a mainstream regional brand) at Union Coop's online store, in stock on 22 Dec 2026. Union Coop is a Dubai-based cooperative; its online store's home page is titled 'Online Grocery Shopping & Delivery in Dubai, Abu Dhabi', and the online price is the same wherever it delivers. Prices include VAT.",
+    "evidence": "Americana Tender Chicken Breast 1 Kg · In stock · AED 25.25",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices and promotions change week to week.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Price, pack size and stock status confirmed. Delivery-to-Abu-Dhabi wording replaced: the quoted phrase 'home delivery in Dubai, Abu Dhabi, Sharjah and across the UAE' was not found; the home page title 'Online Grocery Shopping & Delivery in Dubai, Abu Dhabi' is quoted instead."
+  },
+  {
+    "key": "cappuccino",
+    "value": 21,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Jones the Grocer UAE – Drinks menu (PDF)",
+    "sourceUrl": "https://www.jonesthegrocer.com/downloads/67e5169e07ebe391Drinks_Menu_Alcohol_COCO_2025.pdf",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Small (regular) cappuccino at Jones the Grocer, a café chain with branches in Abu Dhabi and Dubai (its website has an Abu Dhabi locations page); large is AED 27. Prices in AED including 5% VAT, as printed on the café drinks menu linked from the chain's Cafe menu page (one UAE menu; the PDF does not name individual branches). One café = one data point.",
+    "evidence": "cappuccino sml | lge 21|27 · All prices are in AED and inclusive of 5% VAT.",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Café menu prices change irregularly, typically once or twice a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 51180,
+    "valueLow": 49740,
+    "valueHigh": 51180,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Yasmina British Academy (Aldar Academies) – Fee Policy AY 2026/2027",
+    "sourceUrl": "https://www.yasminabritishacademy.ae/wp-content/uploads/sites/16/2026/05/7.Fee-Policy_YBA.docx",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-22",
+    "method": "Annual tuition for 2026/27, Years 2–6, at Yasmina British Academy, a British-curriculum school in Abu Dhabi run by Aldar Academies (Abu Dhabi's largest school operator); Year 1 is AED 49,740 (range given). ADEK-approved fees; excludes uniform, food, transport, exams and after-school activities; the 5% registration fee is deductible from the student's final tuition fees for the year. The file has a .docx name but is a PDF. One school = one data point.",
+    "evidence": "Fee Policy AY 2026/2027 – Yasmina British Academy · Y1 49,740 · Y2 51,180 · Y3 51,180 · Y4 51,180 · Y5 51,180 · Y6 51,180 · * The above tuition fee for Academic Year 2026/2027 is approved by ADEK",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-05-01",
+    "why": "Fees are set per academic year and change only with ADEK approval, usually announced in spring for September.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Fees Y1 49,740 and Y2–Y6 51,180, ADEK approval and exclusions confirmed in the fee policy PDF. Reworded the registration-fee clause to match the policy, and removed the unsourced claim about other Aldar schools' fees (not in this document)."
   }
 ]
