@@ -4,13 +4,23 @@ import { AdminPage, Panel, StatusPill } from "@/components/admin/ui";
 import { prisma } from "@/lib/db";
 import { adsenseReadiness } from "@/lib/readiness";
 import { formatDate } from "@/lib/format";
+import { dueDate, isOverdue } from "@/lib/freshness";
 
 export default async function Dashboard() {
   const now = new Date();
+  const soon = new Date(now.getTime() + 30 * 86400_000);
   const [checks, inReview, overdue, zero, counts] = await Promise.all([
     adsenseReadiness(),
     prisma.article.findMany({ where: { status: { in: ["IN_REVIEW", "FACT_CHECKED", "NEEDS_REVIEW"] } }, orderBy: { updatedAt: "desc" }, take: 20 }),
-    prisma.article.findMany({ where: { status: "PUBLISHED", reviewBy: { lt: now } }, orderBy: { reviewBy: "asc" }, take: 20 }),
+    // Published articles past (or within 30 days of) their review date or a figure's next check.
+    prisma.article.findMany({
+      where: { status: "PUBLISHED", OR: [{ reviewBy: { lt: soon } }, { figures: { some: { nextCheck: { lt: soon } } } }] },
+      select: {
+        id: true, title: true, reviewBy: true,
+        figures: { where: { nextCheck: { lt: soon } }, select: { label: true, nextCheck: true, why: true }, orderBy: { nextCheck: "asc" } },
+      },
+      take: 100,
+    }),
     prisma.searchLog.groupBy({ by: ["query"], where: { results: 0 }, _count: { query: true }, orderBy: { _count: { query: "desc" } }, take: 10 }),
     Promise.all([
       prisma.article.count({ where: { status: "PUBLISHED" } }),
@@ -23,6 +33,9 @@ export default async function Dashboard() {
     ]),
   ]);
   const [pub, drafts, cities, verified, unverified, newLeads, subscribers] = counts;
+  const due = overdue
+    .map((a) => ({ ...a, due: dueDate(a.reviewBy, a.figures) }))
+    .sort((x, y) => (x.due?.getTime() ?? 0) - (y.due?.getTime() ?? 0));
   const passed = checks.filter((c) => c.status === "pass").length;
   return (
     <AdminPage title="Dashboard">
@@ -94,15 +107,25 @@ export default async function Dashboard() {
             </ul>
           )}
         </Panel>
-        <Panel title="Overdue reviews">
-          {overdue.length === 0 ? (
-            <p className="text-sm text-slate-500">No published pages are past their review date.</p>
+        <Panel title={`Figures to re-check (${due.filter((a) => isOverdue(a.due, now)).length} overdue, ${due.filter((a) => !isOverdue(a.due, now)).length} due within 30 days)`}>
+          {due.length === 0 ? (
+            <p className="text-sm text-slate-500">Nothing is due in the next 30 days.</p>
           ) : (
-            <ul className="space-y-2 text-sm">
-              {overdue.map((a) => (
-                <li key={a.id} className="flex justify-between gap-3">
-                  <Link href={`/admin/articles/${a.id}/`} className="hover:underline">{a.title}</Link>
-                  <span className="text-red-700">due {formatDate(a.reviewBy)}</span>
+            <ul className="space-y-3 text-sm">
+              {due.slice(0, 25).map((a) => (
+                <li key={a.id}>
+                  <div className="flex justify-between gap-3">
+                    <Link href={`/admin/articles/${a.id}/#figures`} className="font-medium hover:underline">{a.title}</Link>
+                    <span className={`shrink-0 ${isOverdue(a.due, now) ? "text-red-700" : "text-amber-700"}`}>
+                      {isOverdue(a.due, now) ? "overdue since" : "due"} {formatDate(a.due)}
+                    </span>
+                  </div>
+                  {a.figures.length > 0 && (
+                    <div className="mt-0.5 text-xs text-slate-500">
+                      {a.figures.slice(0, 4).map((f) => f.label).join(" · ")}
+                      {a.figures.length > 4 ? ` · +${a.figures.length - 4} more` : ""}
+                    </div>
+                  )}
                 </li>
               ))}
             </ul>

@@ -1,0 +1,165 @@
+{
+  "article": "24-furnished-vs-unfurnished-relocation",
+  "figures": [
+    {
+      "label": "Ireland minimum appliances in rented homes",
+      "quote": "a four-ring hob with oven and grill, a cooker hood or extractor fan, a fridge and freezer or fridge-freezer, a microwave, and a washing machine",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irishstatutebook.ie/eli/2019/si/137/made/en/pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Statutory instrument from 2019; changes only by new regulations"
+    },
+    {
+      "label": "Ireland deposit cap",
+      "quote": "caps the deposit](https://rtb.ie/renting/rights-responsibilities/security-deposits/) at one month's rent",
+      "value": "1 month's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rtb.ie/renting/rights-responsibilities/security-deposits/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by Irish rental legislation, amended at no fixed time"
+    },
+    {
+      "label": "England landlord register records furnished/unfurnished",
+      "quote": "asks whether each property is furnished or unfurnished",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/register-your-rental-property",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "New service under the Renters' Rights reforms, still being rolled out"
+    },
+    {
+      "label": "England fire-safe furniture duty",
+      "quote": "make sure the furniture and furnishings they supply are fire safe",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/private-renting/your-landlords-safety-responsibilities",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Furniture fire safety regulations have been under government review"
+    },
+    {
+      "label": "England deposit cap (5/6 weeks)",
+      "quote": "up to five weeks' rent where annual rent is below £50,000, and six weeks' between £50,000 and £100,000",
+      "value": "5 weeks / 6 weeks; £50,000 threshold",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed by the Tenant Fees Act 2019"
+    },
+    {
+      "label": "England: no charge for inventory",
+      "quote": "a landlord cannot make you pay for an inventory service",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed by the Tenant Fees Act 2019"
+    },
+    {
+      "label": "Netherlands service-cost categories from 2027",
+      "quote": "for contracts signed from 1 January 2027 landlords may pass on at most eight types of service cost",
+      "value": "8 types",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-huren/waarom-betaal-ik-servicekosten-en-kosten-voor-gas-water-en-elektriciteit",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "New Dutch rule taking effect 1 January 2027; confirm it started as announced"
+    },
+    {
+      "label": "Netherlands tenant agreement threshold for new service costs",
+      "quote": "at least 70% of tenants",
+      "value": "70%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-huren/waarom-betaal-ik-servicekosten-en-kosten-voor-gas-water-en-elektriciteit",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by Dutch tenancy law"
+    },
+    {
+      "label": "Netherlands deposit cap",
+      "quote": "[two months' basic rent](https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom) for contracts since 1 July 2023",
+      "value": "2 months' basic rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by Dutch tenancy law (Wet goed verhuurderschap)"
+    },
+    {
+      "label": "Netherlands temporary contracts limited",
+      "quote": "temporary contracts of up to two years are allowed only in listed situations",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/huurwoning-zoeken/wanneer-kan-ik-tijdelijk-huren",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Dutch government has proposed further changes to temporary contracts"
+    },
+    {
+      "label": "NSW condition report return deadline",
+      "quote": "return a copy within seven days of getting the keys",
+      "value": "7 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing NSW tenancy rule"
+    },
+    {
+      "label": "NSW bond cap",
+      "quote": "The bond is capped at four weeks' rent and held by NSW Fair Trading",
+      "value": "4 weeks' rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/rental-bonds-online-for-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing limit in the Residential Tenancies Act 2010"
+    },
+    {
+      "label": "England tenant notice on periodic tenancy",
+      "quote": "the most notice a landlord can require from you is two months",
+      "value": "2 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by the Renters' Rights Act; secondary rules still being issued"
+    },
+    {
+      "label": "UK transfer of residence relief conditions",
+      "quote": "if you have lived outside the UK for at least 12 consecutive months, import the goods within 12 months of arriving, and have had them for at least six months before moving",
+      "value": "12 months / 12 months / 6 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "HMRC customs relief conditions; changed by HMRC at no fixed time"
+    },
+    {
+      "label": "UK duty and VAT on non-relieved belongings",
+      "quote": "[you may owe Customs Duty](https://www.gov.uk/moving-to-uk/bringing-personal-belongings), plus VAT",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/moving-to-uk/bringing-personal-belongings",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "HMRC customs rules"
+    },
+    {
+      "label": "ONS average private rent, London",
+      "quote": "£2,351 a month",
+      "value": "£2,351",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS publishes Private rent and house prices monthly"
+    }
+  ]
+}

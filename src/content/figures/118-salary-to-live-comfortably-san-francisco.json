@@ -1,0 +1,225 @@
+{
+  "article": "118-salary-to-live-comfortably-san-francisco",
+  "figures": [
+    {
+      "label": "San Francisco median gross rent, one- and two-bedroom (ACS 2024)",
+      "quote": "A one-bedroom was $2,431 and a two-bedroom $3,126",
+      "value": "$2,431 / $3,126",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25064,B25031&geo_ids=16000US0667000",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Census rent data; the ACS is re-released each year and market rents move faster"
+    },
+    {
+      "label": "San Francisco median rent, households moved in 2023 or later",
+      "quote": "the ACS 2024 median gross rent was **$3,001**",
+      "value": "$3,001",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US0667000",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Census rent data; the ACS is re-released each year and market rents move faster"
+    },
+    {
+      "label": "San Francisco median household income (all / renters)",
+      "quote": "the ACS 2024 median was $139,801 for all households and $111,044 for renters",
+      "value": "$139,801 / $111,044",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US0667000",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Census income data; re-released each year with the ACS"
+    },
+    {
+      "label": "Muni M monthly pass",
+      "quote": "$86 today and **$90 from January 4, 2027**",
+      "value": "$90 from 4 Jan 2027",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.sfmta.com/notices/muni-fare-changes-effective-jan-4-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "SFMTA fare change takes effect January 4, 2027; confirm it applied"
+    },
+    {
+      "label": "Muni A monthly pass (with BART in SF)",
+      "quote": "$104 now and **$108 from January 4, 2027**",
+      "value": "$108 from 4 Jan 2027",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.sfmta.com/notices/muni-fare-changes-effective-jan-4-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "SFMTA fare change takes effect January 4, 2027; confirm it applied"
+    },
+    {
+      "label": "Free Muni for youth",
+      "quote": "Youth aged 18 and under ride regular Muni free",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.sfmta.com/getting-around/muni/fares",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "SFMTA fare policy; set in the agency budget"
+    },
+    {
+      "label": "BART minimum Clipper balance to enter",
+      "quote": "you need at least $2.55 on an adult Clipper card to enter a station",
+      "value": "$2.55",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.bart.gov/tickets",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "BART fares are changed by board decision"
+    },
+    {
+      "label": "USDA moderate-cost food plan, one adult",
+      "quote": "plus its 20% one-person adjustment ($443.40 a month)",
+      "value": "$443.40 a month",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "USDA updates food plan costs monthly"
+    },
+    {
+      "label": "Average worker contribution to employer health cover",
+      "quote": "$1,672 a year for single cover and $7,471 for family cover",
+      "value": "$1,672 / $7,471",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "KFF publishes its Employer Health Benefits Survey each autumn"
+    },
+    {
+      "label": "Average single deductible",
+      "quote": "KFF found an average single deductible of $1,955 in 2026",
+      "value": "$1,955",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "KFF publishes its Employer Health Benefits Survey each autumn"
+    },
+    {
+      "label": "Federal standard deduction, tax year 2027",
+      "quote": "The IRS set the standard deduction at $16,600 for single filers and $33,200 for married couples filing jointly",
+      "value": "$16,600 / $33,200",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-06",
+      "why": "IRS sets next year's amounts in its late-October/November inflation release"
+    },
+    {
+      "label": "Federal single brackets, tax year 2027",
+      "quote": "Single rates are 10% up to $12,800 of taxable income, then 12%, 22% above $52,025 and 24% above $109,125",
+      "value": "$12,800 / $52,025 / $109,125",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-06",
+      "why": "IRS sets next year's amounts in its late-October/November inflation release"
+    },
+    {
+      "label": "Child tax credit",
+      "quote": "The child tax credit is up to $2,300 per child",
+      "value": "$2,300",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-06",
+      "why": "IRS sets next year's amounts in its late-October/November inflation release"
+    },
+    {
+      "label": "Social Security and Medicare rates and 2027 wage base",
+      "quote": "Employees pay 6.2% and 1.45%, with Social Security stopping at $192,300 of 2027 wages",
+      "value": "6.2% / 1.45% / $192,300",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/taxtopics/tc751",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "SSA announces next year's wage base in mid-October"
+    },
+    {
+      "label": "California 2026 income tax brackets, single",
+      "quote": "1% up to $11,456 of taxable income, rising in steps to 8% above $59,498 and 9.3% from $75,197 to $384,109",
+      "value": "1% to 9.3%; $11,456 / $59,498 / $75,197 / $384,109",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2026/2026-540-tax-rate-schedules.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "FTB publishes next year's indexed amounts with the new Form 540-ES, usually in January"
+    },
+    {
+      "label": "California standard deduction",
+      "quote": "still give the standard deduction as $5,706 single and $11,412 joint",
+      "value": "$5,706 / $11,412",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "FTB publishes next year's indexed amounts with the new Form 540-ES, usually in January"
+    },
+    {
+      "label": "California personal exemption credit",
+      "quote": "a personal exemption credit of $153 per adult and $475 per dependent",
+      "value": "$153 / $475",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2025/2025-540.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "FTB publishes next year's indexed amounts with the new Form 540-ES, usually in January"
+    },
+    {
+      "label": "California SDI withholding rate, 2027",
+      "quote": "sets the 2027 SDI withholding rate at **1.4%**",
+      "value": "1.4%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "EDD sets each year's SDI rate in the autumn before"
+    },
+    {
+      "label": "SDI has no wage ceiling",
+      "quote": "there has been no wage ceiling",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by Senate Bill 951 since 2024"
+    },
+    {
+      "label": "San Francisco minimum wage",
+      "quote": "**$19.61 an hour from July 1, 2026**",
+      "value": "$19.61",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.sf.gov/information--minimum-wage-ordinance",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-02",
+      "why": "Adjusted for inflation each July 1"
+    },
+    {
+      "label": "MIT living wage, San Francisco County",
+      "quote": "gives **$32.44 an hour** for one adult with no children",
+      "value": "$32.44 / $22.06",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://livingwage.mit.edu/counties/06075",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Third-party estimate, updated roughly yearly (last 15 February 2026)"
+    },
+    {
+      "label": "San Francisco regular gasoline price",
+      "quote": "regular gasoline averaged $5.090 a gallon in San Francisco",
+      "value": "$5.090",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "EIA publishes weekly; prices move constantly"
+    }
+  ]
+}

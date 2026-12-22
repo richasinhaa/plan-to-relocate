@@ -1,0 +1,85 @@
+{
+  "article": "9-purchasing-power-parity-explained",
+  "figures": [
+    {
+      "label": "Switzerland price level index, household consumption 2025",
+      "quote": "| Switzerland | 174.8 |",
+      "value": "174.8",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Eurostat publishes price level indices annually; its next update is planned for June 2027"
+    },
+    {
+      "label": "Ireland price level index, household consumption 2025",
+      "quote": "| Ireland | 137.9 |",
+      "value": "137.9",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Eurostat publishes price level indices annually; its next update is planned for June 2027"
+    },
+    {
+      "label": "United Kingdom price level index, household consumption 2025",
+      "quote": "| United Kingdom | 125.4 |",
+      "value": "125.4",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Eurostat publishes price level indices annually; its next update is planned for June 2027"
+    },
+    {
+      "label": "Netherlands price level index, household consumption 2025",
+      "quote": "| Netherlands | 116.2 |",
+      "value": "116.2",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Eurostat publishes price level indices annually; its next update is planned for June 2027"
+    },
+    {
+      "label": "Portugal price level index, household consumption 2025",
+      "quote": "| Portugal | 85.9 |",
+      "value": "85.9",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Eurostat publishes price level indices annually; its next update is planned for June 2027"
+    },
+    {
+      "label": "Bulgaria price level index, household consumption 2025",
+      "quote": "| Bulgaria | 63.2 |",
+      "value": "63.2",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Eurostat publishes price level indices annually; its next update is planned for June 2027"
+    },
+    {
+      "label": "Average private rent, England and Wales",
+      "quote": "average private rents of £1,476 a month in England but £849 in Wales",
+      "value": "£1,476 / £849",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS publishes private rent figures monthly"
+    },
+    {
+      "label": "UAE personal income tax",
+      "quote": "does not levy income tax on individuals",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing UAE policy; would change only by federal decision"
+    }
+  ]
+}

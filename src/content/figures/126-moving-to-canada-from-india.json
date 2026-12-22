@@ -1,0 +1,305 @@
+{
+  "article": "126-moving-to-canada-from-india",
+  "figures": [
+    {
+      "label": "CAD to INR cross rate (ECB)",
+      "quote": "One Canadian dollar was worth INR 64.10 on December 21, 2026",
+      "value": "INR 64.10",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Exchange rates move daily"
+    },
+    {
+      "label": "CMHC Toronto one-bedroom condo average rent",
+      "quote": "a one-bedroom condo rented in the City of Toronto at the October 2026 average of CAD 2,306 a month",
+      "value": "CAD 2,306",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC publishes its Rental Market Report each December"
+    },
+    {
+      "label": "Study permit fee",
+      "quote": "| Study permit, per person | CAD 150 |",
+      "value": "CAD 150",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC fee list; fees change by regulation (right of PR fee indexed every two years)"
+    },
+    {
+      "label": "Work permit fee",
+      "quote": "| Work permit, per person | CAD 155 |",
+      "value": "CAD 155",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC fee list; fees change by regulation (right of PR fee indexed every two years)"
+    },
+    {
+      "label": "Open work permit holder fee",
+      "quote": "| Open work permit holder fee | CAD 100 |",
+      "value": "CAD 100",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC fee list; fees change by regulation (right of PR fee indexed every two years)"
+    },
+    {
+      "label": "Economic immigration fee, main applicant / spouse",
+      "quote": "| Economic immigration incl. Express Entry, main applicant (with right of permanent residence fee) | CAD 1,590 |",
+      "value": "CAD 1,590",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC fee list; fees change by regulation (right of PR fee indexed every two years)"
+    },
+    {
+      "label": "Economic immigration fee, dependent child",
+      "quote": "| Dependent child on that application | CAD 270 |",
+      "value": "CAD 270",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC fee list; fees change by regulation (right of PR fee indexed every two years)"
+    },
+    {
+      "label": "Biometrics fee",
+      "quote": "| Biometrics, per person / per family of two or more | CAD 85 / CAD 170 |",
+      "value": "CAD 85 / CAD 170",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC fee list; fees change by regulation (right of PR fee indexed every two years)"
+    },
+    {
+      "label": "Spousal sponsorship fee",
+      "quote": "Spousal sponsorship is CAD 1,260, plus CAD 180 per dependent child",
+      "value": "CAD 1,260 / CAD 180",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC fee list; fees change by regulation (right of PR fee indexed every two years)"
+    },
+    {
+      "label": "Study permit proof of funds (living expenses)",
+      "quote": "raised the minimum living-expenses requirement to CAD 23,448 per person, effective September 1, 2026",
+      "value": "CAD 23,448",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.torontomu.ca/content/ryerson/international/student-support/immigration/study-permit/faq-study-permit-requirements.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC revises the amount by announcement; confirm on Canada.ca"
+    },
+    {
+      "label": "EduCanada rounded living-cost minimum",
+      "quote": "gives a rounded \"minimum of $23,000 per year\"",
+      "value": "CAD 23,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.educanada.ca/programs-programmes/education_cost-cout_education.aspx?lang=eng",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Follows IRCC's proof-of-funds figure"
+    },
+    {
+      "label": "Express Entry settlement funds (not quoted)",
+      "quote": "IRCC publishes a settlement-funds table by family size on Canada.ca",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/results-by-topic.asp?top=29",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC updates the table at no fixed time; figures not yet confirmed"
+    },
+    {
+      "label": "Cash reporting threshold at the border",
+      "quote": "cash or monetary instruments of CAD 10,000 or more (about INR 6.41 lakh) must be reported",
+      "value": "CAD 10,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in federal law"
+    },
+    {
+      "label": "Apostille Convention in force for Canada",
+      "quote": "entering into force for Canada on January 11, 2024",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Treaty status; changes only by denunciation"
+    },
+    {
+      "label": "MEA apostille process",
+      "quote": "documents are first pre-authenticated by a state authority or Regional Authentication Centre",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.mea.gov.in/apostille-menu",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "MEA procedure changes at no fixed time"
+    },
+    {
+      "label": "PR card address deadline",
+      "quote": "you have 180 days to send it through IRCC's online tool",
+      "value": "180 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/questions-answers-by-topic.asp?top=10",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC procedure, changed at no fixed time"
+    },
+    {
+      "label": "Dependants arrive with or after principal applicant",
+      "quote": "Family members processed as your dependents can arrive with you or after you, never before you",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/questions-answers-by-topic.asp?top=10",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC rule, changed at no fixed time"
+    },
+    {
+      "label": "Settlers' effects: B4 and 12-month resale rule",
+      "quote": "Sell them within 12 months of import and duty becomes payable",
+      "value": "12 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in customs regulations"
+    },
+    {
+      "label": "SIN: free, same-day in person; temporary SIN starts with 9",
+      "quote": "there is no fee for a first SIN, and that temporary residents get a SIN starting with 9",
+      "value": "free",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://settlement.org/ontario/employment/social-insurance-number/your-social-insurance-number-sin/how-do-i-get-a-social-insurance-number-sin/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Service Canada procedure, changed at no fixed time"
+    },
+    {
+      "label": "OHIP: no waiting period",
+      "quote": "There is [no waiting period for OHIP]",
+      "value": "no wait",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Provincial health policy, changed at no fixed time"
+    },
+    {
+      "label": "OHIP physical presence rule",
+      "quote": "be physically present for at least 153 of your first 183 days",
+      "value": "153 of 183 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing OHIP regulation"
+    },
+    {
+      "label": "OHIP work permit holder eligibility",
+      "quote": "A work permit holder qualifies when working full time in Ontario for an Ontario employer for at least six months",
+      "value": "6 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Provincial health policy, changed at no fixed time"
+    },
+    {
+      "label": "BC MSP waiting period",
+      "quote": "coverage starts only after the rest of your arrival month plus two months",
+      "value": "rest of month + 2 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Provincial health policy, changed at no fixed time"
+    },
+    {
+      "label": "Ontario maximum rent deposit",
+      "quote": "(one month's rent, applied to your last month)",
+      "value": "1 month's rent",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/06r17",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in RTA s.106"
+    },
+    {
+      "label": "TTC adult fare",
+      "quote": "TTC, 47 fares × CAD 3.30",
+      "value": "CAD 3.30",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "TTC fares usually change in early January"
+    },
+    {
+      "label": "Prepaid SIM card price",
+      "quote": "a SIM card at CAD 10 (WelcomeBC says most cost that or less)",
+      "value": "CAD 10",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.welcomebc.ca/start-your-life-in-b-c/first-few-days",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Carrier pricing"
+    },
+    {
+      "label": "Spouse work permit rule",
+      "quote": "the spouse of a worker or student usually needs their own work permit",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/questions-answers-by-topic.asp?top=17",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC spousal open work permit rules change at no fixed time"
+    },
+    {
+      "label": "Ontario compulsory school ages",
+      "quote": "requires children aged 6 to 18 to attend school",
+      "value": "6 to 18",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://settlement.org/ontario/education/elementary-and-secondary-school/enrol-your-child-in-school/how-do-i-enrol-my-child-in-school/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in the Education Act"
+    },
+    {
+      "label": "NRO redesignation on leaving India",
+      "quote": "existing resident accounts should be redesignated as NRO accounts",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=52",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing FEMA rule"
+    },
+    {
+      "label": "Liberalised Remittance Scheme limit",
+      "quote": "allows up to USD 250,000 per financial year for permitted purposes",
+      "value": "USD 250,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=115",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "RBI revises the limit by circular at no fixed time"
+    }
+  ]
+}

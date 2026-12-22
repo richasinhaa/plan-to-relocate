@@ -1,0 +1,205 @@
+{
+  "article": "4-salary-to-live-comfortably-sydney",
+  "figures": [
+    {
+      "label": "Greater Sydney median rent, all dwellings",
+      "quote": "| All dwellings | AUD 790 | +5.3% |",
+      "value": "AUD 790",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "NSW DCJ publishes new rent tables each quarter, about three months after the quarter ends"
+    },
+    {
+      "label": "Greater Sydney median rent, one bedroom",
+      "quote": "| One bedroom | AUD 700 | +4.6% |",
+      "value": "AUD 700",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "NSW DCJ publishes new rent tables each quarter, about three months after the quarter ends"
+    },
+    {
+      "label": "Greater Sydney median rent, two bedrooms",
+      "quote": "| Two bedrooms | AUD 790 | +5.3% |",
+      "value": "AUD 790",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "NSW DCJ publishes new rent tables each quarter, about three months after the quarter ends"
+    },
+    {
+      "label": "Greater Sydney median rent, three bedrooms",
+      "quote": "| Three bedrooms | AUD 840 | +6.3% |",
+      "value": "AUD 840",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "NSW DCJ publishes new rent tables each quarter, about three months after the quarter ends"
+    },
+    {
+      "label": "Greater Sydney median rent, four or more bedrooms",
+      "quote": "| Four or more bedrooms | AUD 950 | +5.6% |",
+      "value": "AUD 950",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "NSW DCJ publishes new rent tables each quarter, about three months after the quarter ends"
+    },
+    {
+      "label": "Two-bedroom median rent by ring (inner, middle, outer)",
+      "quote": "median two-bedroom rent at AUD 1,000 a week in the inner ring, AUD 750 in the middle ring and AUD 600 in the outer ring",
+      "value": "AUD 1,000 / AUD 750 / AUD 600",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "NSW DCJ publishes new rent tables each quarter, about three months after the quarter ends"
+    },
+    {
+      "label": "Two-bedroom median rent, City of Sydney and Penrith",
+      "quote": "In the City of Sydney council area it was AUD 1,100; in Penrith, AUD 530.",
+      "value": "AUD 1,100 / AUD 530",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "NSW DCJ publishes new rent tables each quarter, about three months after the quarter ends"
+    },
+    {
+      "label": "National rent inflation (CPI, 12 months)",
+      "quote": "showed rents nationally up 3.5% in the 12 months to October 2026",
+      "value": "3.5%",
+      "asOf": "2026-11-25",
+      "sourceUrl": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-25",
+      "why": "ABS publishes the monthly CPI near the end of each month"
+    },
+    {
+      "label": "Electricity price rise (CPI, 12 months)",
+      "quote": "electricity prices rose 25.2% in the 12 months to October 2026",
+      "value": "25.2%",
+      "asOf": "2026-11-25",
+      "sourceUrl": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-25",
+      "why": "ABS publishes the monthly CPI near the end of each month"
+    },
+    {
+      "label": "Resident tax-free threshold",
+      "quote": "sets a tax-free threshold of AUD 18,200",
+      "value": "AUD 18,200",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-02",
+      "why": "Resident rates apply per income year starting 1 July; check the compiled Act each July"
+    },
+    {
+      "label": "Resident tax rate, AUD 18,201–45,000",
+      "quote": "| AUD 18,201 to AUD 45,000 | 15% |",
+      "value": "15%",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-02",
+      "why": "Legislated to fall to 14% from 1 July 2027"
+    },
+    {
+      "label": "Resident tax rate, AUD 45,001–135,000",
+      "quote": "| AUD 45,001 to AUD 135,000 | 30% |",
+      "value": "30%",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-02",
+      "why": "Rates can change from 1 July each income year"
+    },
+    {
+      "label": "Resident tax rate, AUD 135,001–190,000",
+      "quote": "| AUD 135,001 to AUD 190,000 | 37% |",
+      "value": "37%",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-02",
+      "why": "Rates can change from 1 July each income year"
+    },
+    {
+      "label": "Resident tax rate, over AUD 190,000",
+      "quote": "| Over AUD 190,000 | 45% |",
+      "value": "45%",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-02",
+      "why": "Rates can change from 1 July each income year"
+    },
+    {
+      "label": "Scheduled 14% rate from 2027–28",
+      "quote": "it schedules 14% from 2027–28",
+      "value": "14%",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-02",
+      "why": "Takes effect 1 July 2027 unless Parliament amends the Act first"
+    },
+    {
+      "label": "Medicare levy rate",
+      "quote": "sets the levy at 2% of taxable income",
+      "value": "2%",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03351/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-07-01",
+      "why": "Long-standing rate set by the Medicare Levy Act; changes need new legislation"
+    },
+    {
+      "label": "NSW average weekly ordinary-time earnings, full-time adults",
+      "quote": "full-time adults in NSW at AUD 2,108.80 a week",
+      "value": "AUD 2,108.80",
+      "asOf": "2026-05-31",
+      "sourceUrl": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/average-weekly-earnings-australia/may-2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-05",
+      "why": "ABS publishes Average Weekly Earnings twice a year (May and November reference periods)"
+    },
+    {
+      "label": "National average weekly ordinary-time earnings and annual growth",
+      "quote": "The national figure was AUD 2,083.70, up 3.7% on a year earlier.",
+      "value": "AUD 2,083.70 / 3.7%",
+      "asOf": "2026-05-31",
+      "sourceUrl": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/average-weekly-earnings-australia/may-2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-05",
+      "why": "ABS publishes Average Weekly Earnings twice a year (May and November reference periods)"
+    },
+    {
+      "label": "Sydney median weekly earnings, main job",
+      "quote": "median weekly earnings in the main job of AUD 1,500 for employees in Sydney in August 2025",
+      "value": "AUD 1,500",
+      "asOf": "2025-08-31",
+      "sourceUrl": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/employee-earnings/latest-release",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-05",
+      "why": "ABS publishes Employee Earnings for August once a year; the August 2026 release may already be due"
+    },
+    {
+      "label": "Adult Opal weekly travel cap",
+      "quote": "adult Opal weekly cap of AUD 50",
+      "value": "AUD 50",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by the NSW Government / IPART fare decisions, not on a fixed date"
+    }
+  ]
+}

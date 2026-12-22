@@ -1,5 +1,5 @@
 // Validates src/content/articles/*.json against docs/content/writing-spec.md.
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 const root = new URL("../", import.meta.url);
 const roadmap = JSON.parse(readFileSync(new URL("src/content/roadmap.json", root)));
 const SEC = { WHERE_TO_LIVE: "where-to-live", COST_OF_LIVING: "cost-of-living", RELOCATION: "relocation", HOUSING: "housing", CAREER: "career", MONEY: "money", EDUCATION: "education", LIFESTYLE: "lifestyle" };
@@ -60,6 +60,8 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith(".json")).sort((a, b) 
     if (!/^\d{4}-\d{2}-\d{2}$/.test(s.accessedOn ?? "")) p.push(`source ${i + 1} accessedOn`);
   });
   if ((a.sources ?? []).filter((s) => s.sourceType === "OFFICIAL").length < 2) p.push("need at least 2 OFFICIAL sources");
+  // Every article needs its figure register (see docs/content/writing-spec.md, "Keeping figures current").
+  if (!existsSync(new URL(`../src/content/figures/${f}`, import.meta.url))) p.push(`no figure register: add src/content/figures/${f} (node scripts/check-figures.mjs ${a.n})`);
   if (a.factCheck) {
     const fc = a.factCheck;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(fc.checkedOn ?? "")) p.push("factCheck.checkedOn");

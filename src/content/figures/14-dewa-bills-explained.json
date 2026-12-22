@@ -1,0 +1,185 @@
+{
+  "article": "14-dewa-bills-explained",
+  "figures": [
+    {
+      "label": "DEWA electricity slab 0-2,000 kWh",
+      "quote": "| 0 to 2,000 kWh | AED 0.23 |",
+      "value": "AED 0.23/kWh",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.propertyfinder.ae/blog/dewa-calculator/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DEWA revises slab tariffs by government decision at no fixed time"
+    },
+    {
+      "label": "DEWA electricity slab 2,001-4,000 kWh",
+      "quote": "| 2,001 to 4,000 kWh | AED 0.28 |",
+      "value": "AED 0.28/kWh",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.propertyfinder.ae/blog/dewa-calculator/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DEWA revises slab tariffs by government decision at no fixed time"
+    },
+    {
+      "label": "DEWA electricity slab 4,001-6,000 kWh",
+      "quote": "| 4,001 to 6,000 kWh | AED 0.32 |",
+      "value": "AED 0.32/kWh",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.propertyfinder.ae/blog/dewa-calculator/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DEWA revises slab tariffs by government decision at no fixed time"
+    },
+    {
+      "label": "DEWA electricity slab over 6,000 kWh",
+      "quote": "| Over 6,000 kWh | AED 0.38 |",
+      "value": "AED 0.38/kWh",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.propertyfinder.ae/blog/dewa-calculator/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DEWA revises slab tariffs by government decision at no fixed time"
+    },
+    {
+      "label": "DEWA water slab 0-27 m³",
+      "quote": "| 0 to 27 m³ | AED 7.70 |",
+      "value": "AED 7.70/m³",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.propertyfinder.ae/blog/dewa-calculator/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DEWA revises slab tariffs by government decision at no fixed time"
+    },
+    {
+      "label": "DEWA water slab 27-54 m³",
+      "quote": "| Over 27 to 54 m³ | AED 8.80 |",
+      "value": "AED 8.80/m³",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.propertyfinder.ae/blog/dewa-calculator/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DEWA revises slab tariffs by government decision at no fixed time"
+    },
+    {
+      "label": "DEWA water slab over 54 m³",
+      "quote": "| Over 54 m³ | AED 10.12 |",
+      "value": "AED 10.12/m³",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.propertyfinder.ae/blog/dewa-calculator/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DEWA revises slab tariffs by government decision at no fixed time"
+    },
+    {
+      "label": "DEWA meter service charges",
+      "quote": "meter service charges of AED 5 to AED 35 a month for electricity, depending on meter type, and AED 5 to AED 7 for water",
+      "value": "AED 5–35 / AED 5–7",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.propertyfinder.ae/blog/dewa-calculator/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DEWA revises slab tariffs by government decision at no fixed time"
+    },
+    {
+      "label": "DEWA fuel surcharge",
+      "quote": "EGSH reports AED 0.06 (6 fils) per kWh and AED 1.10 per m³ for October 2026",
+      "value": "AED 0.06/kWh; AED 1.10/m³",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://egsh.ae/insights/dewa-bill-explained",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Set monthly; the surcharge on each new month's bill can differ"
+    },
+    {
+      "label": "VAT on DEWA charges",
+      "quote": "5% VAT on DEWA's share",
+      "value": "5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://egsh.ae/insights/dewa-bill-explained",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Federal VAT rate; check annually"
+    },
+    {
+      "label": "Dubai Municipality fees exempt from VAT",
+      "quote": "DEWA's VAT guidance excludes the Dubai Municipality fees",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://egsh.ae/insights/dewa-bill-explained",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing VAT treatment; confirm annually"
+    },
+    {
+      "label": "Dubai housing fee",
+      "quote": "tenants in Dubai pay Dubai Municipality a housing fee of 5% of the yearly rent",
+      "value": "5% of annual rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by Dubai Municipality; changes only by government decision"
+    },
+    {
+      "label": "Dubai sewerage tariff 2026",
+      "quote": "2 fils in 2026",
+      "value": "2 fils per gallon",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://focus.hidubai.com/dubai-municipality-announces-three-year-plan-for-updated-sewerage-tariffs",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Announced step increase takes effect at the start of 2027"
+    },
+    {
+      "label": "Dubai sewerage tariff 2027",
+      "quote": "2.8 fils in 2027",
+      "value": "2.8 fils per gallon",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://focus.hidubai.com/dubai-municipality-announces-three-year-plan-for-updated-sewerage-tariffs",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Confirm the announced 2027 step was applied in January 2027"
+    },
+    {
+      "label": "DEWA security deposit",
+      "quote": "refundable deposit as AED 2,000 for an apartment and AED 4,000 for a villa",
+      "value": "AED 2,000 / AED 4,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://egsh.ae/insights/dewa-bill-explained",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by DEWA at no fixed time; unconfirmed on DEWA's own site"
+    },
+    {
+      "label": "DEWA account set up via Ejari",
+      "quote": "once your Ejari is issued, DEWA emails a new account number, security deposit details and a payment link",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/housing/public-utilities",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Government process that can be redesigned at any time"
+    },
+    {
+      "label": "Emicool security deposit",
+      "quote": "refundable security deposit of eight months' capacity charge",
+      "value": "8 months' capacity charge",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.emicool.com/en/faq",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Provider's own terms; can change at any time"
+    },
+    {
+      "label": "Emicool activation fee",
+      "quote": "one-off AED 200 activation fee",
+      "value": "AED 200",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.emicool.com/en/faq",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Provider's own terms; can change at any time"
+    }
+  ]
+}

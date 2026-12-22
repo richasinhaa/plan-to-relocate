@@ -1,0 +1,215 @@
+{
+  "article": "25-international-relocation-checklist",
+  "figures": [
+    {
+      "label": "UAE passport validity on entry",
+      "quote": "your passport must expire [at least six months after you arrive]",
+      "value": "6 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Entry rules are set by the destination and can change without notice"
+    },
+    {
+      "label": "UK adult passport fee",
+      "quote": "A UK adult passport costs [£102 online or £115.50 on a paper form]",
+      "value": "£102 / £115.50",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/passport-fees",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Home Office changes passport fees by regulation, recently most years"
+    },
+    {
+      "label": "UK child passport fee",
+      "quote": "a child's costs £66.50 online",
+      "value": "£66.50",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/passport-fees",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Home Office changes passport fees by regulation"
+    },
+    {
+      "label": "GRO certificate fee",
+      "quote": "the General Register Office charges [£12.50 per certificate]",
+      "value": "£12.50",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/order-copy-birth-death-marriage-certificate",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "GRO fees are set by regulation at no fixed time"
+    },
+    {
+      "label": "GRO priority certificate fee",
+      "quote": "or £38.50 for next-working-day priority",
+      "value": "£38.50",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/order-copy-birth-death-marriage-certificate",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "GRO fees are set by regulation at no fixed time"
+    },
+    {
+      "label": "Apostille Convention Contracting Parties",
+      "quote": "the Hague Conference lists [130 Contracting Parties]",
+      "value": "130",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Countries join the Convention at no fixed time"
+    },
+    {
+      "label": "FCDO standard paper apostille fee and time",
+      "quote": "| Standard paper apostille | £45, plus courier or postage | Up to 25 working days, plus delivery |",
+      "value": "£45; up to 25 working days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/get-document-legalised",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "FCDO fees and service times change at no fixed time"
+    },
+    {
+      "label": "FCDO e-Apostille fee and time",
+      "quote": "| e-Apostille | £35 | Up to 2 working days |",
+      "value": "£35; up to 2 working days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/get-document-legalised",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "FCDO fees and service times change at no fixed time"
+    },
+    {
+      "label": "FCDO courier return fees",
+      "quote": "Courier return costs £42 per 1.5kg outside Europe and £32 to most European countries.",
+      "value": "£42 / £32",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/get-document-legalised",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "FCDO fees change at no fixed time"
+    },
+    {
+      "label": "Documents excluded from e-Apostille",
+      "quote": "birth, marriage and other General Register Office certificates, ACRO police certificates and DBS certificates cannot have an e-Apostille",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/get-document-legalised",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "FCDO may widen e-Apostille eligibility"
+    },
+    {
+      "label": "Pet rabies vaccination wait before travel",
+      "quote": "travel can only happen at least 21 full days after the first vaccination",
+      "value": "21 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/taking-your-pet-abroad",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Pet travel rules depend on UK–EU arrangements and can change"
+    },
+    {
+      "label": "Animal health certificate validity",
+      "quote": "which is valid for entry for only 10 days after issue",
+      "value": "10 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/taking-your-pet-abroad",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Pet travel rules depend on UK–EU arrangements and can change"
+    },
+    {
+      "label": "HMRC must be told when leaving the UK",
+      "quote": "HMRC says you [must tell it]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tax-right-retire-abroad-return-to-uk",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing HMRC requirement"
+    },
+    {
+      "label": "P85 must be posted if not yet left",
+      "quote": "you must [print and post the P85]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/income-tax-leaving-the-uk-getting-your-tax-right-p85",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "HMRC can change its online service rules at any time"
+    },
+    {
+      "label": "Child Benefit abroad limit",
+      "quote": "Child Benefit normally carries on for only [up to eight weeks abroad]",
+      "value": "8 weeks / 12 weeks",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/child-benefit-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing benefit rule"
+    },
+    {
+      "label": "Overseas voter registration renewal",
+      "quote": "must renew the registration every three years",
+      "value": "3 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/register-to-vote",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Elections Act; changes only by legislation"
+    },
+    {
+      "label": "UAE prior approval for controlled medicines",
+      "quote": "for medicines it classes as controlled, normally processed within five working days",
+      "value": "rule; 5 working days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "UAE Ministry of Health rules change at no fixed time"
+    },
+    {
+      "label": "DVLA will not record a foreign address",
+      "quote": "DVLA will not put a foreign address on a British licence",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/change-address-driving-licence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing DVLA rule"
+    },
+    {
+      "label": "No IDP for people moving abroad",
+      "quote": "GOV.UK says [not to apply for one if you are moving abroad]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/driving-abroad/getting-an-international-driving-permit",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing guidance"
+    },
+    {
+      "label": "NHS entitlement ends on moving abroad",
+      "quote": "you are [no longer automatically entitled to NHS treatment]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nhs.uk/using-the-nhs/healthcare-abroad/moving-abroad/planning-your-healthcare/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "NHS is residence-based by long-standing law"
+    },
+    {
+      "label": "Transfer of residence relief conditions",
+      "quote": "if you lived outside the UK for at least 12 months, owned the goods for at least six months and import them within 12 months",
+      "value": "12 months / 6 months / 12 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing customs relief"
+    }
+  ]
+}

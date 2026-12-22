@@ -1,0 +1,235 @@
+{
+  "article": "17-renting-in-toronto-newcomer",
+  "figures": [
+    {
+      "label": "Ontario rent increase guideline 2026 and 2027",
+      "quote": "the rent increase guideline is **2.1% for 2026** and **1.9% for 2027**",
+      "value": "2.1% / 1.9%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/residential-rent-increases",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-01",
+      "why": "Ontario announces the next year's guideline by the end of August"
+    },
+    {
+      "label": "Rent increase guideline cap",
+      "quote": "It is based on the Ontario Consumer Price Index and capped at 2.5%",
+      "value": "2.5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/residential-rent-increases",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in law; changes only by legislation"
+    },
+    {
+      "label": "Rent increase frequency and notice",
+      "quote": "A landlord can raise the rent once every 12 months, with at least 90 days' written notice",
+      "value": "12 months / 90 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/residential-rent-increases",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Residential Tenancies Act"
+    },
+    {
+      "label": "New-unit exemption from rent control",
+      "quote": "first occupied for residential use after 15 November 2018",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/residential-rent-increases",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Policy set by the province; can change with legislation"
+    },
+    {
+      "label": "Maximum rent deposit",
+      "quote": "It cannot be more than one month's rent (or one rent period, if shorter)",
+      "value": "one month's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/06r17",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in RTA s.106"
+    },
+    {
+      "label": "Interest on rent deposit",
+      "quote": "interest on it each year at the rent increase guideline rate in force at the time",
+      "value": "guideline rate",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/06r17",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in RTA s.106"
+    },
+    {
+      "label": "Refundable key deposit only",
+      "quote": "allows a refundable deposit for keys, fobs or entry cards, capped at the expected direct cost",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/laws/regulation/060516",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in O. Reg. 516/06"
+    },
+    {
+      "label": "Damage and pet deposits banned",
+      "quote": "Damage deposits, pet deposits and other security deposits are not permitted (RTA s.105)",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/06r17",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Residential Tenancies Act"
+    },
+    {
+      "label": "Landlord tenant-selection rules",
+      "quote": "They may ask about income, but only alongside credit or rental history",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/laws/regulation/980290",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in O. Reg. 290/98"
+    },
+    {
+      "label": "OHRC: no rent-to-income cut-offs",
+      "quote": "rent-to-income cut-offs such as a 30% rule are not allowed for private market units",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ohrc.on.ca/en/policy-human-rights-and-rental-housing",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "OHRC policy; long-standing"
+    },
+    {
+      "label": "Room-sharing exemption from the RTA",
+      "quote": "The Act does not cover a home where you share a kitchen or bathroom with the owner",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/06r17",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in RTA s.5"
+    },
+    {
+      "label": "Ontario Standard Lease requirement",
+      "quote": "Most residential leases signed on or after 30 April 2018 must use the [Ontario Standard Lease]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/guide-ontarios-standard-lease",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing regulation"
+    },
+    {
+      "label": "Standard lease 21-day delivery and withholding rule",
+      "quote": "you may withhold one month's rent](https://www.ontario.ca/page/renting-ontario-your-rights), and keep it if you have no lease 30 days later",
+      "value": "21 days / 30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/renting-ontario-your-rights",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing regulation"
+    },
+    {
+      "label": "CMHC Toronto studio rents",
+      "quote": "| Studio | CAD 1,476 | CAD 2,004 |",
+      "value": "CAD 1,476 / 2,004",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC publishes its Rental Market Report each December"
+    },
+    {
+      "label": "CMHC Toronto one-bedroom rents",
+      "quote": "| One bedroom | CAD 1,750 | CAD 2,306 |",
+      "value": "CAD 1,750 / 2,306",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC publishes its Rental Market Report each December"
+    },
+    {
+      "label": "CMHC Toronto two-bedroom rents",
+      "quote": "| Two bedrooms | CAD 2,063 | CAD 2,880 |",
+      "value": "CAD 2,063 / 2,880",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC publishes its Rental Market Report each December"
+    },
+    {
+      "label": "GTA two-bedroom turnover rent",
+      "quote": "two-bedroom **turnover rent**, the rent on units that changed tenants, at CAD 2,446 against an average of CAD 2,034",
+      "value": "CAD 2,446",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC publishes its Rental Market Report each December"
+    },
+    {
+      "label": "GTA vacancy rates and turnover-rent change",
+      "quote": "The GTA purpose-built vacancy rate rose to 3.5%, two-bedroom turnover rents fell 4% on a year earlier",
+      "value": "3.5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC publishes its Rental Market Report each December"
+    },
+    {
+      "label": "GTA condo vacancy rate",
+      "quote": "with a GTA condo vacancy rate of 1.1%",
+      "value": "1.1%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC publishes its Rental Market Report each December"
+    },
+    {
+      "label": "N4 non-payment notice period",
+      "quote": "fell from 14 days to 7 days for notices given on or after that date",
+      "value": "7 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://tribunalsontario.ca/2026/09/21/ltb-operational-update-legislative-changes-at-the-landlord-and-tenant-board-effective-september-21-2026/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Recently changed by legislation; further changes possible"
+    },
+    {
+      "label": "N12 own-use notice and compensation",
+      "quote": "a landlord who gives at least 120 days' notice to move in themselves or house family (form N12) no longer has to pay one month's compensation",
+      "value": "120 days, no compensation",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://tribunalsontario.ca/2026/09/21/ltb-operational-update-legislative-changes-at-the-landlord-and-tenant-board-effective-september-21-2026/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Recently changed by legislation; further changes possible"
+    },
+    {
+      "label": "Half-arrears rule to raise issues at hearing",
+      "quote": "a tenant must first pay the landlord half of the arrears claimed",
+      "value": "half of arrears",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://tribunalsontario.ca/2026/09/21/ltb-operational-update-legislative-changes-at-the-landlord-and-tenant-board-effective-september-21-2026/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Recently changed by legislation; further changes possible"
+    },
+    {
+      "label": "LTB phone line and hours",
+      "quote": "its telephone line is 1-888-332-3234, Monday to Friday, 8:30am to 5pm",
+      "value": "1-888-332-3234",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://tribunalsontario.ca/ltb/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Contact details change at the tribunal's discretion"
+    }
+  ]
+}

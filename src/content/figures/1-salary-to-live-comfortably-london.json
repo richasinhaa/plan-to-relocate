@@ -1,0 +1,185 @@
+{
+  "article": "1-salary-to-live-comfortably-london",
+  "figures": [
+    {
+      "label": "ONS average private rent, London",
+      "quote": "average private rent in London at £2,351 a month in November 2026",
+      "value": "£2,351",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "ONS publishes a new monthly private rent figure in its Private rent and house prices bulletin"
+    },
+    {
+      "label": "ONS average private rent, UK",
+      "quote": "The UK average was £1,415, a provisional estimate 3.6% higher than a year earlier.",
+      "value": "£1,415",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "ONS updates average rents monthly"
+    },
+    {
+      "label": "UK annual rent growth",
+      "quote": "UK average rents rose 3.6% in the year to November 2026",
+      "value": "3.6%",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "ONS updates annual rent inflation monthly"
+    },
+    {
+      "label": "Kensington and Chelsea average rent",
+      "quote": "Kensington and Chelsea was the most expensive local area in the UK, at £3,759 a month in November 2026",
+      "value": "£3,759",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "ONS updates local-authority rents monthly"
+    },
+    {
+      "label": "Income Tax bands and rates 2026/27 (England)",
+      "quote": "| Basic rate | £12,571 to £50,270 | 20% |",
+      "value": "£12,570 allowance; 20% to £50,270; 40% to £125,140; 45% above",
+      "asOf": "2026-04-06",
+      "sourceUrl": "https://www.gov.uk/income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "Rates and bands apply per UK tax year starting 6 April; set at the Budget"
+    },
+    {
+      "label": "Personal Allowance taper above £100,000",
+      "quote": "The Personal Allowance shrinks once income passes £100,000.",
+      "value": "£100,000",
+      "asOf": "2026-04-06",
+      "sourceUrl": "https://www.gov.uk/income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "Long-standing threshold, but confirm each new tax year from 6 April"
+    },
+    {
+      "label": "Threshold freeze until 5 April 2031",
+      "quote": "Personal Allowance and basic rate limit [stay frozen until 5 April 2031]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/maintaining-income-tax-and-equivalent-national-insurance-contributions-thresholds-until-5-april-2031/income-tax-maintaining-the-personal-allowance-and-the-basic-rate-limit-for-income-tax-and-equivalent-national-insurance-contributions-thresholds-unt",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Government policy that a Budget could change at any time"
+    },
+    {
+      "label": "Employee Class 1 National Insurance rates 2026/27",
+      "quote": "employees paying 8% on earnings between £12,570 and £50,270 a year in 2026/27, and 2% above that",
+      "value": "8% / 2%",
+      "asOf": "2026-04-06",
+      "sourceUrl": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "HMRC publishes rates and thresholds for each tax year starting 6 April"
+    },
+    {
+      "label": "London average Band D Council Tax 2026/27",
+      "quote": "average area Band D Council Tax across London at £2,068 for 2026/27",
+      "value": "£2,068",
+      "asOf": "2026-04-01",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "Councils set new Council Tax each April; government statistics follow in spring"
+    },
+    {
+      "label": "Wandsworth average Band D Council Tax 2026/27",
+      "quote": "Wandsworth's area average, the lowest in England, was £1,028",
+      "value": "£1,028",
+      "asOf": "2026-04-01",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "Councils set new Council Tax each April"
+    },
+    {
+      "label": "Single person Council Tax discount",
+      "quote": "If you are the only adult in the home, councils such as [Islington](https://www.islington.gov.uk/council-tax/get-money-off-your-bill/living-alone-discount) take 25% off.",
+      "value": "25%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.islington.gov.uk/council-tax/get-money-off-your-bill/living-alone-discount",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing statutory discount; changes only by legislation"
+    },
+    {
+      "label": "Ofgem energy price cap, typical dual fuel (Jan–Mar 2027)",
+      "quote": "puts a typical dual-fuel household paying by Direct Debit at £2,166 a year",
+      "value": "£2,166",
+      "asOf": "2026-11-25",
+      "sourceUrl": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Ofgem resets the cap every quarter and announces the April level in late February"
+    },
+    {
+      "label": "TfL Zones 1–2 monthly Travelcard",
+      "quote": "Zones 1–2 monthly Travelcard at £171.70",
+      "value": "£171.70",
+      "asOf": "2026-03-01",
+      "sourceUrl": "https://content.tfl.gov.uk/adult-fares.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-08",
+      "why": "TfL and national rail fares usually change once a year in early March"
+    },
+    {
+      "label": "TfL Zones 1–2 weekly pay-as-you-go cap",
+      "quote": "weekly pay-as-you-go cap of £44.70",
+      "value": "£44.70",
+      "asOf": "2026-03-01",
+      "sourceUrl": "https://content.tfl.gov.uk/adult-fares.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-08",
+      "why": "TfL fares usually change once a year in early March"
+    },
+    {
+      "label": "ONS ASHE median full-time weekly earnings",
+      "quote": "median weekly earnings for full-time UK employees of £811.20 in April 2026",
+      "value": "£811.20",
+      "asOf": "2026-10-22",
+      "sourceUrl": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "ONS publishes ASHE once a year in late October; provisional figures are revised the next year"
+    },
+    {
+      "label": "ASHE earnings growth (UK and London)",
+      "quote": "up 5.8% on a year earlier, with London showing the fastest growth of any region at 8.2%",
+      "value": "5.8% / 8.2%",
+      "asOf": "2026-10-22",
+      "sourceUrl": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "ONS publishes ASHE once a year in late October"
+    },
+    {
+      "label": "London Living Wage 2026–27",
+      "quote": "put the London Living Wage at £15.45 an hour for 2026–27",
+      "value": "£15.45",
+      "asOf": "2026-10-15",
+      "sourceUrl": "https://www.livingwage.org.uk/what-real-living-wage",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "Living Wage Foundation announces new rates each October in Living Wage Week"
+    },
+    {
+      "label": "UK Living Wage outside London 2026–27",
+      "quote": "against £14.10 elsewhere in the UK",
+      "value": "£14.10",
+      "asOf": "2026-10-15",
+      "sourceUrl": "https://www.livingwage.org.uk/what-real-living-wage",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "Living Wage Foundation announces new rates each October"
+    }
+  ]
+}

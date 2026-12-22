@@ -119,3 +119,33 @@ Google judges relocation, money and immigration pages by E-E-A-T. Every article 
 - **Authority.** Cite primary sources in the text itself, not only in the source list: name the agency, the document and its date next to the figure. Prefer the law or the agency over summaries of it.
 - **Trust.** Say who the article is for and what it does not cover, state limitations and assumptions plainly, give the date each figure applies to and when it is due to change, and keep the required disclaimers. Commercial links never change what the article recommends; the article recommends no specific provider.
 - **People.** Bylines and reviewer names are set by the owner in admin. Writers never add a person's name, title or credentials to an article.
+
+## Keeping figures current (owner rule, December 22, 2026)
+
+Costs, fees and rules change within months, so numbers are used sparingly and every one is tracked.
+
+**Fewer, better numbers**
+- Use a number only where the reader needs it to decide or act (a fee they pay, a threshold they must meet, a
+  budget line). Do not add numbers for colour.
+- Every number says when it applies ("as of January 2027", "for the 2027 tax year") and comes from a listed source.
+- Everyday prices (rent, groceries, utilities, transport) are given as a dated range from an official or named
+  source, not a single precise figure, unless the source gives one fixed price (a fare, a fee).
+- Never hard-code exchange rates: give amounts in the local currency and link to a live converter or the
+  site's calculators. A conversion, where needed, states the rate and its date.
+- Where an official calculator or fee finder exists (USCIS fee calculator, IRS tools, IRCC fee list), link to it
+  next to the figure.
+- Do not repeat the same figure in several places in one article; say it once and refer back.
+
+**The figure register (required for every new article)**
+Each article in `src/content/articles/` has a matching `src/content/figures/<same file name>.json` listing every
+figure that can go out of date: exact quote, value, as-of date, source, how it changes
+(SCHEDULED / IRREGULAR / MARKET / STABLE) and its next check date. The format and rules are in
+`scripts/check-figures.mjs`; run `node scripts/check-figures.mjs <n>` before committing. The site uses the soonest
+next check as the article's review date, lists due articles on the admin dashboard, and shows readers a
+"Some figures may have changed" notice once an article is past due.
+
+**Monthly refresh**
+Once a month every published article with a figure due (or overdue) is re-checked against its sources with the same
+independent verification pass as new drafts. Changed figures are corrected in the article (via the admin for
+published articles), the register's asOf and nextCheck are moved on, and "Last updated" changes only when a
+figure or rule actually changed.

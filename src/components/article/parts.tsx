@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BadgeCheck } from "lucide-react";
+import { AlertTriangle, BadgeCheck } from "lucide-react";
 import type { Author, Source } from "@prisma/client";
 import { Badge } from "@/components/ui";
 import { formatDate } from "@/lib/format";
@@ -104,7 +104,7 @@ export function CheckedPanel({ sources, checkedAt, reviewBy, updated }: { source
         </li>
         {checkedAt && <li>Every figure, date and rule was re-checked against its source on {formatDate(checkedAt)}, separately from the writing.</li>}
         {updated && <li>Last substantive update: {formatDate(updated)}.</li>}
-        {reviewBy && <li>Due for review by {formatDate(reviewBy)}, or sooner if a source changes.</li>}
+        {reviewBy && <li>Next check due by {formatDate(reviewBy)}: the date the first figure here is expected to change, or sooner if a source changes.</li>}
       </ul>
       <p className="mt-3 text-sm text-slate-600">
         <Link href="/fact-checking-policy/" className="font-medium text-navy-800 underline">Our fact-checking policy</Link> ·{" "}
@@ -112,5 +112,22 @@ export function CheckedPanel({ sources, checkedAt, reviewBy, updated }: { source
         <Link href="/contact/" className="font-medium text-navy-800 underline">Report an error</Link>
       </p>
     </section>
+  );
+}
+
+/**
+ * Shown when an article has passed its check date and has not been re-checked yet: honest about possible changes,
+ * and points readers to the dated official sources.
+ */
+export function StaleNotice({ checkedAt }: { checkedAt: Date | null }) {
+  return (
+    <div role="note" className="mt-5 flex gap-3 rounded-2xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-950">
+      <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-amber-600" aria-hidden />
+      <p>
+        <strong>Some figures may have changed.</strong> {checkedAt ? `We last checked this guide on ${formatDate(checkedAt)}, and ` : ""}
+        at least one fee, price or rule in it was due a re-check, which we have not finished yet. Before you act on a number,
+        open its official source in the <a href="#sources" className="font-medium underline">source list</a>.
+      </p>
+    </div>
   );
 }

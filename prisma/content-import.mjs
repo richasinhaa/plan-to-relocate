@@ -233,3 +233,29 @@ export async function importCosts(prisma) {
   }
   return counts;
 }
+
+/**
+ * The figure register (src/content/figures/*.json): which numbers in each article can go out of date and when to
+ * check them. The files are the source of truth, so each article's register is replaced on every start.
+ */
+export async function importFigures(prisma) {
+  const counts = { articles: 0, figures: 0, missingArticle: 0 };
+  for (const f of listJson("figures/")) {
+    const r = readJson(`figures/${f}`);
+    if (!existsSync(new URL(`articles/${f}`, root))) { counts.missingArticle++; continue; }
+    const a = readJson(`articles/${f}`);
+    const article = await prisma.article.findFirst({ where: { pillar: a.pillar, slug: a.slug }, select: { id: true } });
+    if (!article) { counts.missingArticle++; continue; }
+    const rows = (r.figures ?? []).map((x) => ({
+      articleId: article.id, label: x.label, quote: x.quote, value: String(x.value), asOf: new Date(x.asOf),
+      sourceUrl: x.sourceUrl || null, cadence: x.cadence, nextCheck: new Date(x.nextCheck), why: x.why,
+    }));
+    await prisma.$transaction([
+      prisma.trackedFigure.deleteMany({ where: { articleId: article.id } }),
+      prisma.trackedFigure.createMany({ data: rows }),
+    ]);
+    counts.articles++;
+    counts.figures += rows.length;
+  }
+  return counts;
+}

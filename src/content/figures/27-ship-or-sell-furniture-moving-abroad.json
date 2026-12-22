@@ -1,0 +1,155 @@
+{
+  "article": "27-ship-or-sell-furniture-moving-abroad",
+  "figures": [
+    {
+      "label": "UK transfer of residence relief conditions",
+      "quote": "Lived outside the UK for 12 consecutive months; owned the goods for at least 6 months; import within 12 months of moving",
+      "value": "12 / 6 / 12 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "UK ToR1 approval needed before shipping",
+      "quote": "apply on form ToR1 before shipping",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/application-for-transfer-of-residence-relief-tor1",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "UK customs procedure code for relief",
+      "quote": "customs procedure code 40 00 C01",
+      "value": "40 00 C01",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "UK 12-month bar on transferring relieved goods",
+      "quote": "you cannot lend, hire out, use as security or transfer them for 12 months after moving",
+      "value": "12 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "Ireland transfer of residence relief conditions",
+      "quote": "Lived outside the EU for 12 months; possessed and used the goods for 6 months; import from 6 months before to 12 months after moving",
+      "value": "12 / 6 months; −6 to +12 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.revenue.ie/en/customs/individuals/transfer-residence/rules.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "Netherlands household effects exemption conditions",
+      "quote": "Lived outside the EU for 12 months; owned and used the goods for 6 months; import within 12 months",
+      "value": "12 / 6 / 12 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.douane.nl/en/private-individuals/moving-to-the-netherlands",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "Netherlands exemption claimed only by removal company",
+      "quote": "cannot file the declaration yourself",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.douane.nl/en/private-individuals/moving-to-the-netherlands",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "Canada settlers' effects tariff item",
+      "quote": "Settlers' effects, tariff item 9807.00.00",
+      "value": "9807.00.00",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "Canada 36-month employment exclusion from settler status",
+      "quote": "employment of 36 months or less is not a \"settler\" under the memorandum",
+      "value": "36 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "Canada goods to follow listed on Form B4",
+      "quote": "list \"goods to follow\" on Form B4 when you first arrive",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "Canada sufferance warehouse holding period",
+      "quote": "held in a sufferance warehouse for 40 days",
+      "value": "40 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "Australia UPE concession ownership period",
+      "quote": "only if you have owned and used them for 12 months before leaving for Australia",
+      "value": "12 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.abf.gov.au/entering-and-leaving-australia/moving-to-australia/upe",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "Australia shipment must be arranged before arrival",
+      "quote": "You must arrange the shipment before you arrive",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.abf.gov.au/entering-and-leaving-australia/moving-to-australia/upe",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Customs relief conditions are set by the customs authority and can be revised at no fixed time"
+    },
+    {
+      "label": "Dubai customs tariff",
+      "quote": "is 5% of the CIF (cost, insurance and freight) value for most goods",
+      "value": "5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/clearing-the-customs-and-paying-customs-duty",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "GCC common customs tariff; changes by government decision"
+    },
+    {
+      "label": "Great Britain mains supply standard",
+      "quote": "230 volts at 50 hertz",
+      "value": "230 V / 50 Hz",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2002/2665/regulation/27",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the 2002 regulations; long-standing"
+    }
+  ]
+}

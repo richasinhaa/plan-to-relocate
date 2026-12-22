@@ -1,0 +1,205 @@
+{
+  "article": "5-salary-to-live-comfortably-singapore",
+  "figures": [
+    {
+      "label": "HDB median rent, Woodlands",
+      "quote": "| Woodlands | S$2,600 | S$3,100 |",
+      "value": "S$2,600 / S$3,100",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB publishes new town medians each quarter"
+    },
+    {
+      "label": "HDB median rent, Tampines",
+      "quote": "| Tampines | S$2,900 | S$3,500 |",
+      "value": "S$2,900 / S$3,500",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB publishes new town medians each quarter; drives all salary thresholds"
+    },
+    {
+      "label": "HDB median rent, Toa Payoh",
+      "quote": "| Toa Payoh | S$3,000 | S$3,850 |",
+      "value": "S$3,000 / S$3,850",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB publishes new town medians each quarter"
+    },
+    {
+      "label": "HDB median rent, Queenstown",
+      "quote": "| Queenstown | S$3,100 | S$4,300 |",
+      "value": "S$3,100 / S$4,300",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB publishes new town medians each quarter"
+    },
+    {
+      "label": "HDB median rent, Central Area",
+      "quote": "| Central Area | S$3,300 | S$4,800 |",
+      "value": "S$3,300 / S$4,800",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB publishes new town medians each quarter"
+    },
+    {
+      "label": "HDB 4-room median rent, Bukit Panjang",
+      "quote": "Bukit Panjang had the lowest four-room median in the table, at S$3,000",
+      "value": "S$3,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB publishes new town medians each quarter"
+    },
+    {
+      "label": "URA private rental index",
+      "quote": "stood at 164.6 in the third quarter of 2026 against 161.7 a year earlier, a rise of about 1.8%",
+      "value": "164.6 (+1.8% y/y)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M212311",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "URA updates the index every quarter"
+    },
+    {
+      "label": "Tax residency 183-day test",
+      "quote": "they stayed or worked in Singapore for at least 183 days in the previous calendar year",
+      "value": "183 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing IRAS residency rule"
+    },
+    {
+      "label": "IRAS resident income tax rates",
+      "quote": "| Chargeable income | Rate on this slice |",
+      "value": "0%–24% bands",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Rate changes are announced in the Singapore Budget each February"
+    },
+    {
+      "label": "Non-resident employment income tax rate",
+      "quote": "Non-residents pay tax on employment income at a flat 15% or at the resident rates",
+      "value": "15%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Rate changes are announced in the Singapore Budget each February"
+    },
+    {
+      "label": "Personal Income Tax Rebate (none assumed)",
+      "quote": "That page lists a Personal Income Tax Rebate for YA 2024 and YA 2025 only, so we assume no rebate",
+      "value": "no rebate after YA 2025",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Rebates are announced in the Budget each February"
+    },
+    {
+      "label": "Earned Income Relief",
+      "quote": "of up to S$1,000 automatically to taxpayers below 55",
+      "value": "S$1,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Relief amounts change only via the February Budget"
+    },
+    {
+      "label": "Foreigners excluded from CPF",
+      "quote": "since 2003 foreigners working in Singapore have not been allowed to contribute to CPF",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2021/0726-written-answer-to-oral-pq-on-cpf-con-for-ep-holders",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing MOM policy"
+    },
+    {
+      "label": "CPF employee contribution rate",
+      "quote": "uses a 20% employee contribution rate in its worked examples for employees aged 35 and 40",
+      "value": "20%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund(cpf)-relief-for-employees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "CPF rate changes take effect on 1 January"
+    },
+    {
+      "label": "CPF monthly salary ceiling",
+      "quote": "shows the monthly salary ceiling for contributions rising to S$8,000 from 1 January 2026",
+      "value": "S$8,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund(cpf)-relief-for-employees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "CPF ceiling changes take effect on 1 January"
+    },
+    {
+      "label": "Median gross monthly income, full-time residents",
+      "quote": "puts the median for full-time employed residents at S$6,021 a month in 2026 (mid-year)",
+      "value": "S$6,021",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M182981",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "MOM's Labour Force advance release comes out each late November"
+    },
+    {
+      "label": "Real median income growth",
+      "quote": "real median income rose 2.2% in 2026, slower than the 4.1% recorded in 2025",
+      "value": "2.2%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.mom.gov.sg/newsroom/press-releases/2026/1127-labour-force-in-singapore-advance-release-2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "MOM's Labour Force advance release comes out each late November"
+    },
+    {
+      "label": "SP Group regulated electricity tariff",
+      "quote": "for 1 October to 31 December 2026 is 31.16 cents per kWh including GST",
+      "value": "31.16 cents/kWh",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "SP Group revises the tariff every quarter; Q1 2027 rate starts 1 January"
+    },
+    {
+      "label": "CPI annual inflation",
+      "quote": "show all-items prices 1.9% higher in October 2026 than a year earlier",
+      "value": "1.9%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213781",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "SingStat publishes CPI monthly"
+    },
+    {
+      "label": "Average household monthly spending",
+      "quote": "resident households spent an average of S$5,931 a month in 2023, the latest survey year",
+      "value": "S$5,931",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.singstat.gov.sg/find-data/explore-data-themes/households/household-expenditure/latest-news-data",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Household Expenditure Survey runs about every five years"
+    }
+  ]
+}

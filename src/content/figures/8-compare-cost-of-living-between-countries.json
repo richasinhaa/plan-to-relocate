@@ -1,0 +1,135 @@
+{
+  "article": "8-compare-cost-of-living-between-countries",
+  "figures": [
+    {
+      "label": "Price levels: total household consumption",
+      "quote": "the price level was 137.9 in Ireland, 125.4 in the United Kingdom, 116.2 in the Netherlands and 85.9 in Portugal",
+      "value": "137.9 / 125.4 / 116.2 / 85.9",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Eurostat publishes the next annual price level release in June 2027"
+    },
+    {
+      "label": "Price levels: food (NL vs PT)",
+      "quote": "| Food and non-alcoholic beverages | 99.0 | 101.9 |",
+      "value": "99.0 / 101.9",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Eurostat publishes the next annual price level release in June 2027"
+    },
+    {
+      "label": "Price levels: energy (NL vs PT)",
+      "quote": "| Energy (electricity, gas, other fuels) | 118.9 | 96.3 |",
+      "value": "118.9 / 96.3",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Eurostat publishes the next annual price level release in June 2027"
+    },
+    {
+      "label": "Price levels: transport services (NL vs PT)",
+      "quote": "| Transport services | 141.4 | 85.7 |",
+      "value": "141.4 / 85.7",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Eurostat publishes the next annual price level release in June 2027"
+    },
+    {
+      "label": "Price levels: restaurants and hotels (NL vs PT)",
+      "quote": "| Restaurants and hotels | 120.2 | 74.0 |",
+      "value": "120.2 / 74.0",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Eurostat publishes the next annual price level release in June 2027"
+    },
+    {
+      "label": "Average spending shares (food, restaurants)",
+      "quote": "food and non-alcoholic beverages accounted for 18% of household spending and restaurants and hotels for 10%",
+      "value": "18% / 10%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Eurostat publishes the next annual price level release in June 2027"
+    },
+    {
+      "label": "Next Eurostat price level update",
+      "quote": "Eurostat's next update of its price level data is planned for June 2027",
+      "value": "June 2027",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Planned release date; confirm it happened as planned"
+    },
+    {
+      "label": "UK CPI annual inflation",
+      "quote": "CPI rose by 3.6% in the 12 months to November 2026",
+      "value": "3.6%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS publishes a new CPI figure every month"
+    },
+    {
+      "label": "UK average private rents",
+      "quote": "average UK private rent was £1,415 a month in November 2026",
+      "value": "£1,415 (England £1,476, Scotland £1,017, Wales £849)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS monthly private rent bulletin"
+    },
+    {
+      "label": "UK Personal Allowance",
+      "quote": "a Personal Allowance of £12,570",
+      "value": "£12,570",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "UK tax year starts 6 April; Budget may change thresholds"
+    },
+    {
+      "label": "UK income tax bands (rUK)",
+      "quote": "20% basic rate up to £50,270, 40% higher rate up to £125,140 and 45% above that",
+      "value": "20% / 40% / 45%; £50,270 / £125,140",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "UK tax year starts 6 April; Budget may change bands"
+    },
+    {
+      "label": "No UAE personal income tax",
+      "quote": "does not levy income tax on individuals",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing federal policy; confirm annually"
+    },
+    {
+      "label": "UAE VAT rate",
+      "quote": "VAT at 5%",
+      "value": "5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Federal VAT rate unchanged since 2018; check annually"
+    }
+  ]
+}

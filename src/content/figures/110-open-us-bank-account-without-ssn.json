@@ -1,0 +1,155 @@
+{
+  "article": "110-open-us-bank-account-without-ssn",
+  "figures": [
+    {
+      "label": "CIP: non-US persons may use passport, ITIN or other government ID number",
+      "quote": "Federal rules let a bank accept a passport number and country of issue, an Individual Taxpayer Identification Number (ITIN) or another government ID number from a non-US person.",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-31/section-1020.220",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in 31 CFR 1020.220 since 2003; changes only by rulemaking"
+    },
+    {
+      "label": "CIP: four items a bank must collect",
+      "quote": "Before opening an account for an individual, the bank must obtain at least four things",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-31/section-1020.220",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in 31 CFR 1020.220"
+    },
+    {
+      "label": "CIP: street address requirement and alternatives",
+      "quote": "If you don't have one, it allows an Army or Fleet Post Office box, or the street address of next of kin or another contact person.",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-31/section-1020.220",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in 31 CFR 1020.220"
+    },
+    {
+      "label": "CIP: account can open after applying for a TIN",
+      "quote": "The CIP rule lets a bank open the account if it confirms you have applied for a TIN, and then collect the number within a reasonable period.",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-31/section-1020.220",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in 31 CFR 1020.220"
+    },
+    {
+      "label": "SSN or ITIN needed for interest-bearing accounts",
+      "quote": "you need an SSN or an ITIN to open an account that pays interest",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://files.consumerfinance.gov/f/documents/cfpb_adult-fin-ed_checklist-for-opening-an-account.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Follows from long-standing IRS information-reporting rules"
+    },
+    {
+      "label": "Recent arrivals under six months exempt from TIN for banking",
+      "quote": "noncitizens who have been in the US for less than six months are exempt from giving a TIN for banking",
+      "value": "rule; 6 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110211615",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing SSA/IRS rule"
+    },
+    {
+      "label": "SSA: banking is not a valid reason for an SSN",
+      "quote": "lists banking as a reason that does not qualify for an SSN on its own",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110211615",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "SSA can revise its operations manual at any time"
+    },
+    {
+      "label": "ITIN application needs W-7 with a tax return",
+      "quote": "asks for Form W-7 together with a federal tax return (some exceptions apply)",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/individuals/how-do-i-apply-for-an-itin",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "IRS ITIN procedures change at no fixed time"
+    },
+    {
+      "label": "ITIN processing time",
+      "quote": "says to allow 7 weeks for a decision, or 9 to 11 weeks during tax season (January 15 to April 30) or if you applied from overseas",
+      "value": "7 weeks / 9–11 weeks",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/individuals/how-do-i-apply-for-an-itin",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "IRS processing times vary with workload"
+    },
+    {
+      "label": "FDIC deposit insurance limit",
+      "quote": "[$250,000 per depositor, per FDIC-insured bank, for each account ownership category]",
+      "value": "$250,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by law since 2010; changes only by Congress"
+    },
+    {
+      "label": "Nonbank apps not FDIC-insured",
+      "quote": "nonbank companies themselves are never FDIC-insured",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fdic.gov/consumer-resource-center/2024-06/banking-third-party-apps",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing FDIC rule"
+    },
+    {
+      "label": "NCUA share insurance limit",
+      "quote": "[individual accounts at federally insured credit unions up to $250,000]",
+      "value": "$250,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://ncua.gov/consumers/share-insurance-coverage",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by law; changes only by Congress"
+    },
+    {
+      "label": "FDIC phone line",
+      "quote": "1-877-ASK-FDIC (1-877-275-3342)",
+      "value": "1-877-275-3342",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing contact number"
+    },
+    {
+      "label": "Adverse action notice for report-based denials",
+      "quote": "it must give you an \"adverse action\" notice naming the reporting company",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/why-was-i-denied-a-checking-account-en-1113/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Required by the Fair Credit Reporting Act"
+    },
+    {
+      "label": "Typical opening deposit",
+      "quote": "CFPB's checklist says $25 to $100 is usual for a checking or savings account (2021 guide)",
+      "value": "$25–$100",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://files.consumerfinance.gov/f/documents/cfpb_adult-fin-ed_checklist-for-opening-an-account.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Banks set their own minimum deposits; the CFPB figure dates from 2021"
+    }
+  ]
+}

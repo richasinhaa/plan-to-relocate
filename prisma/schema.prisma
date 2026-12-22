@@ -121,6 +121,7 @@ model Article {
   updatedAt          DateTime       @updatedAt
   keyword            KeywordTarget?
   sources            Source[]
+  figures            TrackedFigure[]
   cities             City[]
   countries          Country[]
   tags               Tag[]
@@ -154,6 +155,32 @@ model Source {
   country      Country?     @relation(fields: [countryId], references: [id], onDelete: Cascade)
   comparisonId String?
   comparison   Comparison?  @relation(fields: [comparisonId], references: [id], onDelete: Cascade)
+}
+
+// The figure register: each number in an article that can go out of date, and when to check it again.
+// Loaded from src/content/figures/*.json on every start (the repository is the source of truth).
+model TrackedFigure {
+  id        String         @id @default(cuid())
+  articleId String
+  article   Article        @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  label     String
+  quote     String // exact text in the article that holds the figure
+  value     String
+  asOf      DateTime
+  sourceUrl String?
+  cadence   FigureCadence
+  nextCheck DateTime
+  why       String
+
+  @@index([nextCheck])
+  @@index([articleId])
+}
+
+enum FigureCadence {
+  SCHEDULED // changes on a known date (tax year, annual fares)
+  IRREGULAR // changes when a government decides
+  MARKET // moves with the market (rent, prices, offers)
+  STABLE // long-standing rule, checked yearly
 }
 
 enum SourceType {

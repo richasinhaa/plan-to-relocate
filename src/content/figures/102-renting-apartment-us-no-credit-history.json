@@ -1,0 +1,255 @@
+{
+  "article": "102-renting-apartment-us-no-credit-history",
+  "figures": [
+    {
+      "label": "FCRA free report after denial",
+      "quote": "a free copy of the report if you ask within 60 days of being denied",
+      "value": "60 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-tenant-screening-report-en-2102/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by federal law (FCRA)"
+    },
+    {
+      "label": "Adverse action notice requirement",
+      "quote": "the landlord must give you an adverse action notice naming the screening company",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-tenant-screening-report-en-2102/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by federal law (FCRA)"
+    },
+    {
+      "label": "California copy of credit report",
+      "quote": "must give you a copy within seven days of receiving it",
+      "value": "7 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.dre.ca.gov/publications/ResourceGuidebook/2026_Landlord_Tenant_Guide.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in California law"
+    },
+    {
+      "label": "California ID without SSN",
+      "quote": "an applicant who cannot give an SSN or driver's license number may provide government-issued photo ID",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.dre.ca.gov/publications/ResourceGuidebook/2026_Landlord_Tenant_Guide.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "California guidance; revised with each annual DRE edition"
+    },
+    {
+      "label": "New York deposit cap",
+      "quote": "a deposit of no more than one month's rent, and that the cap means a landlord cannot ask for last month's rent as well",
+      "value": "1 month's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ag.ny.gov/publications/residential-tenants-rights-guide",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by New York's 2019 tenant protection law"
+    },
+    {
+      "label": "New York deposit return",
+      "quote": "| 14 days (units not rent-regulated) |",
+      "value": "14 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ag.ny.gov/publications/residential-tenants-rights-guide",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in New York law"
+    },
+    {
+      "label": "New York screening fee cap",
+      "quote": "allows a fee for background and credit checks of no more than the actual cost or $20, whichever is less",
+      "value": "$20",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/RPP/238-A",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Real Property Law §238-a"
+    },
+    {
+      "label": "New York 30-day prior check waiver",
+      "quote": "The landlord must waive it if you bring a check done in the past 30 days",
+      "value": "30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/RPP/238-A",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Real Property Law §238-a"
+    },
+    {
+      "label": "California deposit cap",
+      "quote": "from July 1, 2024, deposits are capped at one month's rent, furnished or not",
+      "value": "1 month's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.dre.ca.gov/publications/ResourceGuidebook/2026_Landlord_Tenant_Guide.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by AB 12 (2023)"
+    },
+    {
+      "label": "California small-landlord deposit cap",
+      "quote": "Small landlords, meaning individuals or LLCs owned by individuals with no more than two properties and four rental units, can ask for up to two months",
+      "value": "2 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.dre.ca.gov/publications/ResourceGuidebook/2026_Landlord_Tenant_Guide.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by AB 12 (2023)"
+    },
+    {
+      "label": "California deposit return deadline",
+      "quote": "gives landlords 21 days after move-out to return the deposit",
+      "value": "21 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://selfhelp.courts.ca.gov/guide-security-deposits",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in California Civil Code"
+    },
+    {
+      "label": "California screening fee cap",
+      "quote": "it could not exceed $62.02 as of December 2023, with the cap adjusted each year in line with the Consumer Price Index",
+      "value": "$62.02",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.dre.ca.gov/publications/ResourceGuidebook/2026_Landlord_Tenant_Guide.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "CPI-adjusted yearly, but the official guide has not published a newer figure"
+    },
+    {
+      "label": "Massachusetts permitted upfront charges",
+      "quote": "first month's rent, last month's rent, a security deposit equal to the first month's rent, and the purchase and installation cost of a lock and key",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186/Section15B",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in M.G.L. ch. 186 §15B"
+    },
+    {
+      "label": "Massachusetts deposit return",
+      "quote": "be returned within 30 days of the tenancy ending",
+      "value": "30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186/Section15B",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in M.G.L. ch. 186 §15B"
+    },
+    {
+      "label": "Washington deposit preconditions",
+      "quote": "no deposit may be collected unless the lease is in writing and the landlord gives you a signed, dated checklist",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.260",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in RCW 59.18.260"
+    },
+    {
+      "label": "Washington installment right",
+      "quote": "over three consecutive monthly payments on a lease of three months or longer",
+      "value": "3 installments",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.610",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in RCW 59.18.610"
+    },
+    {
+      "label": "Washington 25% thresholds",
+      "quote": "A holding fee cannot exceed 25% of the first month's rent",
+      "value": "25%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.610",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in RCW 59.18.610"
+    },
+    {
+      "label": "Washington deposit return",
+      "quote": "gives the landlord 30 days to refund the deposit",
+      "value": "30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.280",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in RCW 59.18.280"
+    },
+    {
+      "label": "Texas: no deposit cap",
+      "quote": "mentions a maximum amount",
+      "value": "no cap",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://guides.sll.texas.gov/landlord-tenant-law/security-deposits",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Texas Property Code; changes only by legislation"
+    },
+    {
+      "label": "Texas deposit return",
+      "quote": "within 30 days, but only once you have given a forwarding address in writing",
+      "value": "30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://guides.sll.texas.gov/landlord-tenant-law/security-deposits",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Texas Property Code"
+    },
+    {
+      "label": "Texas fee-in-lieu-of-deposit option",
+      "quote": "Texas law also lets landlords offer a monthly fee in place of a deposit",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/renters-rights",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Texas law"
+    },
+    {
+      "label": "HUD enforcement priority",
+      "quote": "its enforcement office will prioritize cases with strong evidence of intentional discrimination",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hud.gov/helping-americans/fair-housing-act-overview",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Federal enforcement policy can change at any time"
+    },
+    {
+      "label": "California rent reporting duty",
+      "quote": "from 2025 most landlords must offer to report on-time rent to at least one nationwide credit bureau",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.dre.ca.gov/publications/ResourceGuidebook/2026_Landlord_Tenant_Guide.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by California law (AB 2747)"
+    },
+    {
+      "label": "CFPB credit utilisation guidance",
+      "quote": "many experts recommend using less than 30% of your total credit limit",
+      "value": "30%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "General guidance, rarely revised"
+    },
+    {
+      "label": "Banks need an SSN or ITIN",
+      "quote": "Financial institutions generally need a taxpayer identification number, either an SSN or an IRS-issued ITIN",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110211615",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing federal identification rules"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "article": "3-salary-to-live-comfortably-toronto",
+  "figures": [
+    {
+      "label": "GTA studio average rent (purpose-built / condo)",
+      "quote": "| Studio | CAD 1,464 | CAD 2,054 |",
+      "value": "CAD 1,464 / CAD 2,054",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Moves with the rental market; CMHC refreshes it in its annual Rental Market Report, new leases move faster"
+    },
+    {
+      "label": "GTA one-bedroom average rent (purpose-built / condo)",
+      "quote": "| One bedroom | CAD 1,745 | CAD 2,285 |",
+      "value": "CAD 1,745 / CAD 2,285",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Moves with the rental market; CMHC refreshes it in its annual Rental Market Report, new leases move faster"
+    },
+    {
+      "label": "GTA two-bedroom average rent (purpose-built / condo)",
+      "quote": "| Two bedrooms | CAD 2,034 | CAD 2,829 |",
+      "value": "CAD 2,034 / CAD 2,829",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Moves with the rental market; CMHC refreshes it in its annual Rental Market Report, new leases move faster"
+    },
+    {
+      "label": "GTA three-bedroom-plus average rent (purpose-built / condo)",
+      "quote": "| Three bedrooms or more | CAD 2,309 | CAD 3,191 |",
+      "value": "CAD 2,309 / CAD 3,191",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Moves with the rental market; CMHC refreshes it in its annual Rental Market Report, new leases move faster"
+    },
+    {
+      "label": "GTA two-bedroom turnover rent",
+      "quote": "which CMHC put at CAD 2,446 for a GTA two-bedroom in 2026, down 4% on a year earlier",
+      "value": "CAD 2,446",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Moves with the rental market; CMHC refreshes it in its annual Rental Market Report, new leases move faster"
+    },
+    {
+      "label": "New vs existing tenant rent gap, two-bedroom",
+      "quote": "New tenants still paid about 23% more than existing ones for a two-bedroom",
+      "value": "23%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Moves with the rental market; CMHC refreshes it in its annual Rental Market Report, new leases move faster"
+    },
+    {
+      "label": "GTA purpose-built vacancy rate",
+      "quote": "The GTA purpose-built vacancy rate rose to 3.5% in 2026",
+      "value": "3.5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Moves with the rental market; CMHC refreshes it in its annual Rental Market Report, new leases move faster"
+    },
+    {
+      "label": "GTA condo rental vacancy rate",
+      "quote": "Condo rentals were tighter, at 1.1% vacancy",
+      "value": "1.1%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Moves with the rental market; CMHC refreshes it in its annual Rental Market Report, new leases move faster"
+    },
+    {
+      "label": "Two-bedroom purpose-built rent by zone (central Toronto / central Scarborough)",
+      "quote": "CAD 2,710 in central Toronto (zone 1) and CAD 1,752 in central Scarborough (zone 10)",
+      "value": "CAD 2,710 / CAD 1,752",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Moves with the rental market; CMHC refreshes it in its annual Rental Market Report, new leases move faster"
+    },
+    {
+      "label": "Share of Toronto purpose-built stock affordable to lowest-income renters",
+      "quote": "only 5.7% of the purpose-built rental stock was affordable",
+      "value": "5.7%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Moves with the rental market; CMHC refreshes it in its annual Rental Market Report, new leases move faster"
+    },
+    {
+      "label": "CMHC affordability threshold",
+      "quote": "counts rent as affordable at up to 30% of monthly income",
+      "value": "30%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing CMHC definition of housing affordability"
+    },
+    {
+      "label": "TTC adult PRESTO fare",
+      "quote": "with a PRESTO card at the adult fare of CAD 3.30",
+      "value": "CAD 3.30",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "TTC fares are set in the City budget and usually change in early January"
+    },
+    {
+      "label": "TTC monthly fare cap",
+      "quote": "the monthly cap of 47 fares",
+      "value": "47 fares",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Fare-cap rules are reviewed with the annual TTC fare changes in early January"
+    },
+    {
+      "label": "Ontario 2026 income tax brackets and rates",
+      "quote": "| Up to CAD 53,891 | 5.05% |",
+      "value": "CAD 53,891 / 5.05% (and higher brackets)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://data.ontario.ca/dataset/personal-income-tax-rates-and-credits",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Ontario indexes its brackets each tax year from 1 January"
+    },
+    {
+      "label": "Ontario basic personal amount",
+      "quote": "The Ontario basic personal amount for 2026 is CAD 12,989",
+      "value": "CAD 12,989",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://data.ontario.ca/dataset/personal-income-tax-rates-and-credits",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Indexed each tax year from 1 January"
+    },
+    {
+      "label": "Ontario surtax thresholds",
+      "quote": "a surtax adds 20% to basic Ontario tax above CAD 5,818, rising to 56% on basic tax above CAD 7,446",
+      "value": "CAD 5,818 / CAD 7,446",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://data.ontario.ca/dataset/personal-income-tax-rates-and-credits",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Surtax thresholds are indexed each tax year from 1 January"
+    },
+    {
+      "label": "Ontario Health Premium thresholds and maximum",
+      "quote": "nothing on taxable income of CAD 20,000 or less, rising to CAD 900 a year above CAD 200,600",
+      "value": "CAD 20,000 / CAD 900 / CAD 200,600",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/health-premium",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Ontario law and not indexed; changes only with a provincial budget"
+    },
+    {
+      "label": "Canada average hourly wage",
+      "quote": "average hourly wages for employees across Canada of CAD 37.88, up 2.4% on a year earlier",
+      "value": "CAD 37.88",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Statistics Canada updates it in the monthly Labour Force Survey"
+    },
+    {
+      "label": "Ontario unemployment rate",
+      "quote": "put Ontario's unemployment rate at 7.2%",
+      "value": "7.2%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Statistics Canada updates it in the monthly Labour Force Survey"
+    },
+    {
+      "label": "Canada CPI annual inflation",
+      "quote": "rose 2.4% year over year, down from 3.1% in October",
+      "value": "2.4%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Statistics Canada publishes CPI monthly"
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "article": "15-renting-in-the-uk-newcomers",
+  "figures": [
+    {
+      "label": "Right to Rent checks required in England",
+      "quote": "must check that every adult who will live in the property has the [right to rent]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/prove-right-to-rent",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office immigration rule; can change at any time by government decision"
+    },
+    {
+      "label": "Biometric residence permits not accepted for Right to Rent",
+      "quote": "cannot accept biometric residence permits or cards",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/check-tenant-right-to-rent-documents",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office immigration rule; can change at any time by government decision"
+    },
+    {
+      "label": "Home Office Right to Rent check response time",
+      "quote": "the answer comes within two working days",
+      "value": "two working days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/prove-right-to-rent",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office service standard; can change at any time"
+    },
+    {
+      "label": "Right to Rent check timing and repeat check",
+      "quote": "the landlord must check within the 28 days before the tenancy starts and again later, at the later of 12 months or the end of your permission",
+      "value": "28 days / 12 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/check-tenant-right-to-rent-documents",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office immigration rule; can change at any time by government decision"
+    },
+    {
+      "label": "Right to Rent civil penalty",
+      "quote": "fines of up to £20,000 per tenant",
+      "value": "£20,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/check-tenant-right-to-rent-documents",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office immigration rule; can change at any time by government decision"
+    },
+    {
+      "label": "Referencing and credit-check fees banned",
+      "quote": "You cannot be charged for referencing or credit checks",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/tenant-fees-act-2019-guidance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in legislation (Tenant Fees Act 2019 / Housing Act); changes only with new law"
+    },
+    {
+      "label": "Rent in advance limit, England",
+      "quote": "after signing can ask for no more than one month (or 28 days if you pay weekly) before you move in",
+      "value": "one month / 28 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Renters' Rights Act 2025; changes only with new legislation"
+    },
+    {
+      "label": "ONS London average private rent",
+      "quote": "£2,253 a month in November 2026",
+      "value": "£2,253",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS publishes private rent figures monthly"
+    },
+    {
+      "label": "ONS UK average private rent",
+      "quote": "At the UK average rent of £1,415 a month",
+      "value": "£1,415",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS publishes private rent figures monthly"
+    },
+    {
+      "label": "ONS Scotland average private rent",
+      "quote": "The ONS average Scottish rent was £1,017 in November 2026",
+      "value": "£1,017",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS publishes private rent figures monthly"
+    },
+    {
+      "label": "ONS Wales average private rent",
+      "quote": "The ONS average Welsh rent was £849",
+      "value": "£849",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS publishes private rent figures monthly"
+    },
+    {
+      "label": "Holding deposit cap and return deadlines",
+      "quote": "Held for 15 days unless you agree otherwise in writing. Returned within 7 days",
+      "value": "1 week's rent / 15 days / 7 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/tenant-fees-act-2019-guidance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in legislation (Tenant Fees Act 2019 / Housing Act); changes only with new law"
+    },
+    {
+      "label": "Tenancy deposit cap",
+      "quote": "5 weeks' rent (annual rent under £50,000); 6 weeks' (£50,000 to £100,000)",
+      "value": "5 weeks / 6 weeks / £50,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/tenant-fees-act-2019-guidance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in legislation (Tenant Fees Act 2019 / Housing Act); changes only with new law"
+    },
+    {
+      "label": "Deposit protection deadline, England and Wales",
+      "quote": "Must be protected in a government-approved scheme within 30 days of receipt.",
+      "value": "30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Housing Act 2004; long-standing"
+    },
+    {
+      "label": "Deposit return after agreement",
+      "quote": "return the deposit within 10 days of you both agreeing the amount",
+      "value": "10 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing deposit protection rule"
+    },
+    {
+      "label": "Penalty for unprotected deposit",
+      "quote": "pay you up to three times the deposit",
+      "value": "up to 3x deposit",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Housing Act 2004"
+    },
+    {
+      "label": "County court fee for deposit claim",
+      "quote": "The court fee is £387",
+      "value": "£387",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "HM Courts & Tribunals Service fees are revised by government order, usually with little notice"
+    },
+    {
+      "label": "Tenancy change fee cap",
+      "quote": "capped at £50 unless higher costs are reasonably incurred",
+      "value": "£50",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/tenant-fees-act-2019-guidance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in legislation (Tenant Fees Act 2019 / Housing Act); changes only with new law"
+    },
+    {
+      "label": "Late rent default fee rule",
+      "quote": "only once rent is at least 14 days late, at no more than 3% above the Bank of England base rate",
+      "value": "14 days / 3% above base rate",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/tenant-fees-act-2019-guidance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in legislation (Tenant Fees Act 2019 / Housing Act); changes only with new law"
+    },
+    {
+      "label": "Tenant notice to leave an assured periodic tenancy",
+      "quote": "You can leave with two months' notice",
+      "value": "two months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Renters' Rights Act 2025; changes only with new legislation"
+    },
+    {
+      "label": "Section 8 notice period",
+      "quote": "usually with at least two and up to four months' notice depending on the ground",
+      "value": "2 to 4 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Renters' Rights Act 2025; changes only with new legislation"
+    },
+    {
+      "label": "Rent increase limits under an APT",
+      "quote": "Rent can rise once a year at most.",
+      "value": "once a year / two months' notice",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Renters' Rights Act 2025; changes only with new legislation"
+    },
+    {
+      "label": "Rental bidding fine",
+      "quote": "Councils can fine them up to £7,000",
+      "value": "£7,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Renters' Rights Act 2025; changes only with new legislation"
+    },
+    {
+      "label": "Pet request reply deadline",
+      "quote": "the landlord has 28 days to reply",
+      "value": "28 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Renters' Rights Act 2025; changes only with new legislation"
+    },
+    {
+      "label": "Landlord database registration fee and London window",
+      "quote": "London landlords must register between 15 July and 14 October 2027, at £65 per property",
+      "value": "£65 / 15 July–14 October 2027",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/register-your-rental-property",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Being phased in region by region; fee and dates set by government and may be revised"
+    },
+    {
+      "label": "Landlord ombudsman start",
+      "quote": "with landlords expected to join the ombudsman in 2028",
+      "value": "2028",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Implementation roadmap dates are set and revised by government"
+    },
+    {
+      "label": "Scotland deposit cap, protection and rent in advance",
+      "quote": "Deposits are capped at two months' rent",
+      "value": "two months / 30 working days / six months in advance",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.mygov.scot/tenant-new-tenancy",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Scottish legislation; long-standing"
+    },
+    {
+      "label": "Northern Ireland deposit cap and rent increase rules",
+      "quote": "A deposit cannot exceed one month's rent",
+      "value": "one month / 28 days / once in 12 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nidirect.gov.uk/articles/private-rent-and-tenancies",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Northern Ireland legislation; changes only with new law"
+    }
+  ]
+}

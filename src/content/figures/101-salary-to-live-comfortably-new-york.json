@@ -1,0 +1,235 @@
+{
+  "article": "101-salary-to-live-comfortably-new-york",
+  "figures": [
+    {
+      "label": "NYC median gross rent, recent movers (2023 or later)",
+      "quote": "**$2,538 for 2023 or later**",
+      "value": "$2,538",
+      "asOf": "2024-12-31",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Rent Guidelines Board publishes its Income and Affordability Study each spring with the latest ACS year"
+    },
+    {
+      "label": "NYC median gross rent, all renters",
+      "quote": "the median gross rent in New York City was **$1,811** a month in 2024",
+      "value": "$1,811",
+      "asOf": "2024-12-31",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Rent Guidelines Board publishes its Income and Affordability Study each spring with the latest ACS year"
+    },
+    {
+      "label": "NYC median gross rent by move-in period",
+      "quote": "$1,158 for those who arrived before 1990, $2,233 for 2020 to 2022",
+      "value": "$1,158 / $2,233",
+      "asOf": "2024-12-31",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Rent Guidelines Board publishes its Income and Affordability Study each spring with the latest ACS year"
+    },
+    {
+      "label": "NY metro CPI rent increase",
+      "quote": "the Consumer Price Index for rent in the New York metro area rose 4.7% in 2025",
+      "value": "4.7%",
+      "asOf": "2025-12-31",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Rent Guidelines Board publishes its Income and Affordability Study each spring with the latest ACS year"
+    },
+    {
+      "label": "Share of rent-burdened renter households",
+      "quote": "51.6% of renter households paid 30% or more of their income in rent, and 28.8% paid half or more",
+      "value": "51.6% / 28.8%",
+      "asOf": "2024-12-31",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Rent Guidelines Board publishes its Income and Affordability Study each spring with the latest ACS year"
+    },
+    {
+      "label": "NYC median household income, all and renters",
+      "quote": "The median household income across New York City was $81,228 in 2024, and $64,866 for renter households.",
+      "value": "$81,228 / $64,866",
+      "asOf": "2024-12-31",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Rent Guidelines Board publishes its Income and Affordability Study each spring with the latest ACS year"
+    },
+    {
+      "label": "Borough median gross rents",
+      "quote": "| Bronx | $1,456 |",
+      "value": "$1,456–$2,212",
+      "asOf": "2024-12-31",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Rent Guidelines Board publishes its Income and Affordability Study each spring with the latest ACS year"
+    },
+    {
+      "label": "Federal standard deduction 2027",
+      "quote": "set the standard deduction at $16,600 for single filers and $33,200 for married couples filing jointly",
+      "value": "$16,600 / $33,200",
+      "asOf": "2026-11-05",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-10",
+      "why": "IRS announces next year's inflation adjustments around late October to early November"
+    },
+    {
+      "label": "Federal single-filer brackets 2027",
+      "quote": "the 10% rate applies up to $12,800 of taxable income, 12% above that, 22% above $52,025 and 24% above $109,125",
+      "value": "$12,800 / $52,025 / $109,125",
+      "asOf": "2026-11-05",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-10",
+      "why": "IRS announces next year's inflation adjustments around late October to early November"
+    },
+    {
+      "label": "Social Security and Medicare employee rates",
+      "quote": "Employees pay 6.2% Social Security tax and 1.45% Medicare tax.",
+      "value": "6.2% / 1.45%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/taxtopics/tc751",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Statutory rates; need Congress to change"
+    },
+    {
+      "label": "Social Security wage base 2027",
+      "quote": "puts the 2027 Social Security wage base at $192,300",
+      "value": "$192,300",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.irs.gov/taxtopics/tc751",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-20",
+      "why": "SSA announces next year's wage base each October"
+    },
+    {
+      "label": "Additional Medicare tax threshold",
+      "quote": "an extra 0.9% Medicare tax is withheld on wages over $200,000",
+      "value": "0.9% / $200,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/taxtopics/tc751",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Statutory threshold, not indexed"
+    },
+    {
+      "label": "NY State single standard deduction and rates",
+      "quote": "give a single filer's standard deduction of $8,000 and rates from 3.9% to 5.4% on taxable income up to $80,650, then 5.9% up to $215,400",
+      "value": "$8,000 / 3.9%–5.9%",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "2027 NY schedules not yet published when checked; set by state budget legislation"
+    },
+    {
+      "label": "NYC resident income tax rates",
+      "quote": "set city rates from 3.078% to 3.876%",
+      "value": "3.078%–3.876%",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "Set by state/city legislation; 2027 schedules not yet published when checked"
+    },
+    {
+      "label": "NY 2027 tax schedules not yet published",
+      "quote": "listed schedules up to 2026 only",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.tax.ny.gov/pit/file/tax-tables/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Re-check when NY posts 2027 rate schedules and update the take-home table"
+    },
+    {
+      "label": "NY Paid Family Leave employee contribution 2027",
+      "quote": "sets the 2027 employee contribution at 0.452% of gross wages, capped at $451.81 a year",
+      "value": "0.452% / $451.81",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://paidfamilyleave.ny.gov/2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "NY sets the next year's PFL contribution rate each autumn, effective 1 January"
+    },
+    {
+      "label": "NYC minimum wage 2027",
+      "quote": "the New York City minimum wage stays at **$17.00 an hour from January 1, 2027**",
+      "value": "$17.00",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://dol.ny.gov/minimum-wage-0",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-01-02",
+      "why": "Indexed rate changes on 1 January each year"
+    },
+    {
+      "label": "MTA weekly fare cap",
+      "quote": "$35 weekly fare cap",
+      "value": "$35",
+      "asOf": "2026-01-04",
+      "sourceUrl": "https://www.mta.info/fares-tolls/2025-changes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "MTA board sets fare increases at no fixed date"
+    },
+    {
+      "label": "USDA moderate-cost food plan, man 19–50",
+      "quote": "$400.20 a month, plus the 20% USDA suggests for a one-person household",
+      "value": "$400.20",
+      "asOf": "2026-11-30",
+      "sourceUrl": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-28",
+      "why": "USDA publishes updated food plan costs monthly"
+    },
+    {
+      "label": "Average worker contribution, single employer coverage",
+      "quote": "the average worker contribution for single employer coverage in 2026, $1,672 a year",
+      "value": "$1,672",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "KFF survey published annually in autumn; premiums move with the market"
+    },
+    {
+      "label": "Average deductible, single coverage",
+      "quote": "average deductible of $1,955 for single coverage in 2026",
+      "value": "$1,955",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "KFF survey published annually in autumn; premiums move with the market"
+    },
+    {
+      "label": "NY security deposit cap",
+      "quote": "New York State law caps the security deposit at one month's rent",
+      "value": "one month's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ag.ny.gov/publications/residential-tenants-rights-guide",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Housing Stability and Tenant Protection Act 2019"
+    },
+    {
+      "label": "NY late fee cap",
+      "quote": "Late fees are capped at $50 or 5% of the monthly rent, whichever is less.",
+      "value": "$50 or 5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ag.ny.gov/publications/residential-tenants-rights-guide",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Housing Stability and Tenant Protection Act 2019"
+    }
+  ]
+}

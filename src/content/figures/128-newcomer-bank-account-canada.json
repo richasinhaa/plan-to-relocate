@@ -1,0 +1,275 @@
+{
+  "article": "128-newcomer-bank-account-canada",
+  "figures": [
+    {
+      "label": "Big-bank newcomer fee waiver length",
+      "quote": "waives the monthly fee for up to 24 months",
+      "value": "up to 24 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rbcroyalbank.com/new-to-canada/bank-offers-for-permanent-resident-and-foreign-worker-newcomers/index.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-03",
+      "why": "Bank promotional terms change often; several current offers end in early March 2027"
+    },
+    {
+      "label": "RBC Advantage Banking fee after waiver",
+      "quote": "| Monthly fee after | $12.95 |",
+      "value": "$12.95",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rbcroyalbank.com/new-to-canada/bank-offers-for-permanent-resident-and-foreign-worker-newcomers/index.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Banks reprice account fees at no fixed time"
+    },
+    {
+      "label": "TD Unlimited Chequing fee and waiver balance",
+      "quote": "$17.95, or $0 with $4,000 at the end of each day",
+      "value": "$17.95 / $4,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/bank-accounts/chequing-accounts/unlimited-chequing-account",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Banks reprice account fees at no fixed time"
+    },
+    {
+      "label": "Scotiabank Preferred Package fee and waiver balance",
+      "quote": "$16.95, or $0 with a $4,000 minimum daily closing balance",
+      "value": "$16.95 / $4,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://startright.scotiabank.com/ca/en/newcomers-to-canada-offer.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Banks reprice account fees at no fixed time"
+    },
+    {
+      "label": "CIBC Smart Account fee rising 1 January 2027",
+      "quote": "$16.95 now, $17.95 from January 1, 2027, or $0 with $4,000 at end of each day",
+      "value": "$17.95 from 2027-01-01",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cibc.com/en/personal-banking/bank-accounts/chequing-accounts/smart-account/tiered-banking.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-05",
+      "why": "Fee rise takes effect 1 January 2027; confirm it happened"
+    },
+    {
+      "label": "TD second-year waiver conditions",
+      "quote": "12 months; months 13–24 only with a qualifying direct deposit set up within 12 months of opening",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/banking-offers-for-newcomers",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Promotional terms change at the bank's discretion"
+    },
+    {
+      "label": "Scotiabank months 14–24 waiver conditions",
+      "quote": "Months 1–13 automatically; months 14–24 only in months after an eligible recurring direct deposit arrives",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://startright.scotiabank.com/ca/en/newcomers-to-canada-offer.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-04",
+      "why": "StartRight terms change with each promotion; current offer ends 4 March 2027"
+    },
+    {
+      "label": "RBC newcomer eligibility window",
+      "quote": "Permanent residents who arrived within 12 months; temporary resident workers within 48 months",
+      "value": "12 / 48 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rbcroyalbank.com/new-to-canada/bank-offers-for-permanent-resident-and-foreign-worker-newcomers/index.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Bank eligibility terms change at the bank's discretion"
+    },
+    {
+      "label": "TD/Scotiabank/CIBC five-year newcomer window",
+      "quote": "five years at TD, Scotiabank and CIBC",
+      "value": "5 years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/banking-offers-for-newcomers",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Bank eligibility terms change at the bank's discretion"
+    },
+    {
+      "label": "Newcomer credit card limit",
+      "quote": "each mentions limits of up to $15,000",
+      "value": "up to $15,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rbcroyalbank.com/new-to-canada/bank-offers-for-permanent-resident-and-foreign-worker-newcomers/index.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Bank credit card offers change at no fixed time"
+    },
+    {
+      "label": "TD newcomer cash bonus",
+      "quote": "| $700, open by March 3, 2027 |",
+      "value": "$700",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/banking-offers-for-newcomers",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-03",
+      "why": "Promotion ends 3 March 2027"
+    },
+    {
+      "label": "Scotiabank newcomer bonus bundle",
+      "quote": "Up to $1,000 bundle, October 30, 2026 to March 4, 2027",
+      "value": "up to $1,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://startright.scotiabank.com/ca/en/newcomers-to-canada-offer.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-04",
+      "why": "Promotion ends 4 March 2027"
+    },
+    {
+      "label": "CIBC newcomer cash bonus",
+      "quote": "$600, December 15, 2026 to March 3, 2027, age 25 and over",
+      "value": "$600",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cibc.com/en/journeys/banking-offers-for-newcomers.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-03",
+      "why": "Promotion ends 3 March 2027"
+    },
+    {
+      "label": "Bonus direct deposit conditions",
+      "quote": "TD wants at least $500 in a 30-day period plus a bill payment or pre-authorized debit",
+      "value": "$500",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/banking-offers-for-newcomers",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-03",
+      "why": "Conditions change with each promotion; current offers end in early March 2027"
+    },
+    {
+      "label": "International transfer fee offers",
+      "quote": "RBC advertises $0 transfer fees on international money transfers",
+      "value": "$0",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rbcroyalbank.com/new-to-canada/bank-offers-for-permanent-resident-and-foreign-worker-newcomers/index.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Bank transfer promotions change at no fixed time"
+    },
+    {
+      "label": "TD pre-arrival account verification deadline",
+      "quote": "requires a branch visit within 365 days to verify your identity",
+      "value": "365 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/banking-offers-for-newcomers",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Bank policy that can change at any time"
+    },
+    {
+      "label": "Bank Act right to a retail deposit account",
+      "quote": "requires a bank to open a retail deposit account for a person who asks in person at a branch and shows two documents from a reliable source",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.parl.ca/DocumentViewer/en/42-1/bill/C-86/royal-assent",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in the Bank Act; changes only by legislation"
+    },
+    {
+      "label": "No minimum deposit for the basic account",
+      "quote": "the bank can't require an opening deposit or a minimum balance for this account",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.parl.ca/DocumentViewer/en/42-1/bill/C-86/royal-assent",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Bank Act s. 627.17(4)"
+    },
+    {
+      "label": "Limited grounds to refuse an account",
+      "quote": "within the past seven years",
+      "value": "7 years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.parl.ca/DocumentViewer/en/42-1/bill/C-86/royal-assent",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Bank Act s. 627.18"
+    },
+    {
+      "label": "Cancellation period for new deposit account",
+      "quote": "You can cancel a new retail deposit account within 14 business days",
+      "value": "14 business days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://gazette.gc.ca/rp-pr/p2/2021/2021-08-18/html/sor-dors181-eng.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in the Financial Consumer Protection Framework Regulations"
+    },
+    {
+      "label": "Cheque hold limits",
+      "quote": "for a cheque of up to $1,500 (the amount set in section 9), the money must be available no later than four business days after an in-branch deposit",
+      "value": "$1,500; 4–5 business days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://gazette.gc.ca/rp-pr/p2/2021/2021-08-18/html/sor-dors181-eng.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in Bank Act and regulations"
+    },
+    {
+      "label": "Immediate access to first $100 of cheque",
+      "quote": "The first $100 of a cheque deposit must be available immediately",
+      "value": "$100",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.parl.ca/DocumentViewer/en/42-1/bill/C-86/royal-assent",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Bank Act s. 627.22"
+    },
+    {
+      "label": "SIN needed only for interest-bearing accounts",
+      "quote": "the Income Tax Act requires a Social Insurance Number only for interest-bearing accounts",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://cba.ca/article/opening-a-bank-account",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing Income Tax Act rule"
+    },
+    {
+      "label": "Low-cost account commitment",
+      "quote": "at least 18 debit transactions a month for no more than $4 a month",
+      "value": "$4 / 18 transactions",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://cba.ca/article/opening-a-bank-account",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Voluntary commitment revised by government and banks at no fixed time"
+    },
+    {
+      "label": "No-cost first year for newcomers under the commitment",
+      "quote": "extends **no-cost accounts to permanent residents, refugees and temporary residents for their first year in Canada**",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://cba.ca/article/opening-a-bank-account",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Voluntary commitment revised at no fixed time"
+    },
+    {
+      "label": "CDIC deposit insurance limit",
+      "quote": "up to $100,000 per category of deposit, per member institution",
+      "value": "$100,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Budget 2026 proposes raising it; changes when Parliament passes the law"
+    },
+    {
+      "label": "Proposed CDIC limit increase",
+      "quote": "to raise the limit to $250,000 for non-registered categories",
+      "value": "$250,000 (proposed)",
+      "asOf": "2026-11-25",
+      "sourceUrl": "https://www.cdic.ca/cdic-news/proposed-changes-to-strengthen-deposit-protection/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-02-25",
+      "why": "Proposal awaits Parliament; check progress of budget legislation"
+    }
+  ]
+}

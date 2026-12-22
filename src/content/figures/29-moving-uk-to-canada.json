@@ -1,0 +1,255 @@
+{
+  "article": "29-moving-uk-to-canada",
+  "figures": [
+    {
+      "label": "No UK–Canada reciprocal healthcare",
+      "quote": "Canada has no reciprocal healthcare agreement with the UK",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/living-in-canada",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing; would need a new treaty"
+    },
+    {
+      "label": "UK State Pension frozen in Canada",
+      "quote": "you still [cannot get yearly increases]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/state-pensions-annual-increases-if-you-live-abroad/countries-where-we-pay-an-annual-increase-in-the-state-pension",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing DWP policy"
+    },
+    {
+      "label": "Express Entry language test requirement",
+      "quote": "IRCC lists Express Entry among the economic programmes that [require a language test]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/answer.asp?qnum=638&top=6",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC changes programme rules at no fixed time"
+    },
+    {
+      "label": "Accepted English tests",
+      "quote": "the accepted tests are CELPIP-General, IELTS General Training and PTE Core",
+      "value": "CELPIP / IELTS GT / PTE Core",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/answer.asp?qnum=638&top=6",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC designates tests at no fixed time"
+    },
+    {
+      "label": "Language test validity",
+      "quote": "results must be less than two years old when you apply",
+      "value": "2 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/answer.asp?qnum=638&top=6",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC rule; can change at no fixed time"
+    },
+    {
+      "label": "OINP: only Ontario Workforce Priority stream open",
+      "quote": "now runs a single route, the Ontario Workforce Priority stream, and says all its other streams are closed",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/ontario-immigrant-nominee-program-oinp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Ontario opens and closes nominee streams at no fixed time"
+    },
+    {
+      "label": "Ontario Workforce Priority job offer requirement",
+      "quote": "require a qualifying job offer (self-employed physicians are the exception)",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/ontario-workforce-priority-stream",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Provincial nominee rules change at no fixed time"
+    },
+    {
+      "label": "Ontario Workforce Priority experience rule",
+      "quote": "at least two years of paid, full-time work in the same occupation within the past five years",
+      "value": "2 of past 5 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/ontario-workforce-priority-stream",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Provincial nominee rules change at no fixed time"
+    },
+    {
+      "label": "BC PNP Skilled Worker requirements",
+      "quote": "plus at least two years of full-time-equivalent experience and Canadian Language Benchmark level 4",
+      "value": "2 years, CLB 4",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.welcomebc.ca/immigrate-to-b-c/skills-immigration",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Provincial nominee rules change at no fixed time"
+    },
+    {
+      "label": "BC PNP application fee",
+      "quote": "the application fee is CAD 1,750 (page updated 28 May 2026)",
+      "value": "CAD 1,750",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.welcomebc.ca/immigrate-to-b-c/skills-immigration",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Provincial fee schedule, changed at no fixed time"
+    },
+    {
+      "label": "IEC age range",
+      "quote": "[between 18 and 35 years old might be eligible]",
+      "value": "18–35",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/answer.asp?qnum=161&top=17",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IEC terms are set each season by IRCC"
+    },
+    {
+      "label": "Work permit document requirements",
+      "quote": "most work permit applications need one or more of: a Labour Market Impact Assessment (LMIA) number",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/answer.asp?qnum=161&top=17",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC rules change at no fixed time"
+    },
+    {
+      "label": "Visa-free visits for British citizens and eTA",
+      "quote": "British citizens do not need a visa for visits of normally up to six months but may need an Electronic Travel Authorization",
+      "value": "up to 6 months; eTA",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/canada/entry-requirements",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Entry rules change at no fixed time"
+    },
+    {
+      "label": "OHIP: no waiting period",
+      "quote": "[no longer a waiting period for OHIP]",
+      "value": "no wait",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Provincial health policy, changed at no fixed time"
+    },
+    {
+      "label": "OHIP physical presence rule",
+      "quote": "be physically there for at least 153 of your first 183 days",
+      "value": "153 of 183 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing OHIP regulation"
+    },
+    {
+      "label": "OHIP work permit holder eligibility",
+      "quote": "work permit holders qualify if they are working full time in Ontario for an Ontario employer for at least six months",
+      "value": "6 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Provincial health policy, changed at no fixed time"
+    },
+    {
+      "label": "BC MSP waiting period",
+      "quote": "coverage starts only after a wait made up of the rest of the month you arrive in, plus two months",
+      "value": "rest of month + 2 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Provincial health policy, changed at no fixed time"
+    },
+    {
+      "label": "Postpaid phone credit check",
+      "quote": "Postpaid contracts involve a Canadian credit check",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.welcomebc.ca/start-your-life-in-b-c/daily-life/money-and-banking",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Carrier practice"
+    },
+    {
+      "label": "HMRC repayments only within the UK",
+      "quote": "[only sends repayment cheques within the UK]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tax-right-retire-abroad-return-to-uk",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing HMRC practice"
+    },
+    {
+      "label": "Tell HMRC: P85 / SA109",
+      "quote": "If you do not normally file Self Assessment, use form P85; if you do, use the SA109 residence pages",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tax-right-retire-abroad-return-to-uk",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing HMRC process"
+    },
+    {
+      "label": "Voluntary Class 2 NI abolished for time abroad",
+      "quote": "you [cannot pay voluntary Class 2]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/voluntary-national-insurance-contributions/print",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "NI rules change from the 6 April tax year"
+    },
+    {
+      "label": "Class 3 NI eligibility abroad",
+      "quote": "Class 3 is open only if you previously lived in the UK for 10 years in a row or have 10 years of qualifying contributions",
+      "value": "10 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/voluntary-national-insurance-contributions/print",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "NI rules change from the 6 April tax year"
+    },
+    {
+      "label": "State Pension conversion charge",
+      "quote": "with a 0.39% conversion charge",
+      "value": "0.39%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/state-pension-if-you-retire-abroad/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DWP payment charge, changed at no fixed time"
+    },
+    {
+      "label": "Non-QROPS pension transfer tax",
+      "quote": "you pay at least 40% tax on the transfer",
+      "value": "at least 40%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/transferring-your-pension/print",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "Pension tax rules change at the Budget, effective from April"
+    },
+    {
+      "label": "Overseas transfer charge",
+      "quote": "even a QROPS transfer can carry a 25% charge unless an exemption applies",
+      "value": "25%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/transferring-your-pension/print",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "Pension tax rules change at the Budget, effective from April"
+    }
+  ]
+}

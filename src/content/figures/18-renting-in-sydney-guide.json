@@ -1,0 +1,245 @@
+{
+  "article": "18-renting-in-sydney-guide",
+  "figures": [
+    {
+      "label": "Greater Sydney median weekly rent, all dwellings",
+      "quote": "| All dwellings | AUD 790 | +5.3% |",
+      "value": "AUD 790",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "DCJ Rent and Sales Report is published quarterly from new bond lodgements"
+    },
+    {
+      "label": "Greater Sydney median, one-bedroom flat",
+      "quote": "| One-bedroom flat or unit | AUD 700 | +2.9% |",
+      "value": "AUD 700",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "DCJ Rent and Sales Report is published quarterly from new bond lodgements"
+    },
+    {
+      "label": "Greater Sydney median, two-bedroom flat",
+      "quote": "| Two-bedroom flat or unit | AUD 820 | +4.5% |",
+      "value": "AUD 820",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "DCJ Rent and Sales Report is published quarterly from new bond lodgements"
+    },
+    {
+      "label": "Greater Sydney median, three-bedroom house",
+      "quote": "| Three-bedroom house | AUD 750 | +7.1% |",
+      "value": "AUD 750",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "DCJ Rent and Sales Report is published quarterly from new bond lodgements"
+    },
+    {
+      "label": "Two-bedroom median by LGA (City of Sydney, Parramatta, Penrith)",
+      "quote": "AUD 1,100 a week in the City of Sydney local government area, AUD 760 in Parramatta and AUD 550 in Penrith",
+      "value": "AUD 1,100 / 760 / 550",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dcj.nsw.gov.au/about-us/families-and-communities-statistics/housing-rent-and-sales/rent-and-sales-report.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "DCJ Rent and Sales Report is published quarterly from new bond lodgements"
+    },
+    {
+      "label": "Holding fee cap",
+      "quote": "A holding fee is no more than 1 week's rent",
+      "value": "1 week's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW tenancy law is amended by Parliament at no fixed time; further reforms are expected in 2027"
+    },
+    {
+      "label": "Holding fee exclusivity period",
+      "quote": "the landlord cannot sign a lease with anyone else for 7 days",
+      "value": "7 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW tenancy law is amended by Parliament at no fixed time; further reforms are expected in 2027"
+    },
+    {
+      "label": "Bond cap",
+      "quote": "The bond is capped at 4 weeks' rent and rent in advance at 2 weeks",
+      "value": "4 weeks' rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing limit in the Residential Tenancies Act 2010"
+    },
+    {
+      "label": "Rent in advance cap",
+      "quote": "Rent in advance stops at two weeks.",
+      "value": "2 weeks",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing limit in the Residential Tenancies Act 2010"
+    },
+    {
+      "label": "Lease registration fee threshold",
+      "quote": "A lease registration fee applies only to fixed terms of more than 3 years",
+      "value": "more than 3 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing rule"
+    },
+    {
+      "label": "Ban on charging for background/credit checks",
+      "quote": "Charging you for a background or credit check breaches the Act.",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/rental-forms-surveys-and-data/resources/fair-trading-commissioners-guidance/when-a-prospective-tenant-applies-for-a-property",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW tenancy law is amended by Parliament at no fixed time; further reforms are expected in 2027"
+    },
+    {
+      "label": "Rent bidding ban",
+      "quote": "**Rent bidding** is banned",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/rental-forms-surveys-and-data/resources/fair-trading-commissioners-guidance/when-a-prospective-tenant-applies-for-a-property",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW tenancy law is amended by Parliament at no fixed time; further reforms are expected in 2027"
+    },
+    {
+      "label": "Applicant information rules (sight ID, savings statements accepted)",
+      "quote": "agents should collect only what is reasonably needed to confirm your identity",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/rental-forms-surveys-and-data/resources/fair-trading-commissioners-guidance/when-a-prospective-tenant-applies-for-a-property",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Reforms passed in September 2026 bring a standard application form and tighter information limits, expected in 2027"
+    },
+    {
+      "label": "Rental Bonds Online must be offered first",
+      "quote": "Agents and self-managing landlords must offer [Rental Bonds Online]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/rental-bonds-online-for-tenants",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW tenancy law is amended by Parliament at no fixed time; further reforms are expected in 2027"
+    },
+    {
+      "label": "Smart Rental Bonds transfer fee",
+      "quote": "transfer your existing bond to the new home for a AUD 25 fee",
+      "value": "AUD 25",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/smart-rental-bonds",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Fee set by NSW Fair Trading; scheme new since August 2026"
+    },
+    {
+      "label": "Smart Rental Bonds move-out window",
+      "quote": "you must leave the old home within 4 weeks of moving into the new one",
+      "value": "4 weeks",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/smart-rental-bonds",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Scheme rules set by NSW Fair Trading"
+    },
+    {
+      "label": "Condition report return deadline",
+      "quote": "return a copy within 7 days of getting the keys",
+      "value": "7 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing tenancy rule"
+    },
+    {
+      "label": "One rent rise per 12 months and 60 days' notice",
+      "quote": "at least 60 days' written notice of the new rent",
+      "value": "12 months / 60 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/rules/when-and-how-rent-can-be-increased",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW tenancy law is amended by Parliament at no fixed time; further reforms are expected in 2027"
+    },
+    {
+      "label": "No no-grounds evictions",
+      "quote": "a landlord needs a valid reason to end any lease",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/rules/landlord-ending-a-tenancy",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW tenancy law is amended by Parliament at no fixed time; further reforms are expected in 2027"
+    },
+    {
+      "label": "Pets can stay while consent considered",
+      "quote": "If you ask for consent within 7 days of starting the tenancy, your pet can stay",
+      "value": "7 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/departments-and-agencies/fair-trading/news/changes-to-rental-laws",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW tenancy law is amended by Parliament at no fixed time; further reforms are expected in 2027"
+    },
+    {
+      "label": "NCAT challenge window for excessive rent rise",
+      "quote": "at the NSW Civil and Administrative Tribunal (NCAT) within 30 days of the notice",
+      "value": "30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/rent-increases",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW tenancy law is amended by Parliament at no fixed time; further reforms are expected in 2027"
+    },
+    {
+      "label": "Landlord notice periods (sale/owner moving in)",
+      "quote": "at least 60 days' notice on a fixed term of 6 months or less, and 90 days on longer fixed terms and periodic leases",
+      "value": "60 / 90 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/rules/minimum-notice-periods-for-ending-a-residential-tenancy",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW tenancy law is amended by Parliament at no fixed time; further reforms are expected in 2027"
+    },
+    {
+      "label": "Tenant notice on periodic lease",
+      "quote": "A tenant on a periodic lease can leave with 21 days' notice.",
+      "value": "21 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/rules/minimum-notice-periods-for-ending-a-residential-tenancy",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW tenancy law is amended by Parliament at no fixed time; further reforms are expected in 2027"
+    },
+    {
+      "label": "Bond claim acceptance window",
+      "quote": "The landlord or agent has up to 14 days to accept",
+      "value": "14 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/getting-your-bond-back",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Rental Bonds Online process set by NSW Fair Trading"
+    }
+  ]
+}

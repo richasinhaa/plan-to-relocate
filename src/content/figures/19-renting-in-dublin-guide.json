@@ -1,0 +1,235 @@
+{
+  "article": "19-renting-in-dublin-guide",
+  "figures": [
+    {
+      "label": "RTB Rent Index: Dublin county new-tenancy average rent",
+      "quote": "new Dublin tenancies averaged EUR 2,449 a month",
+      "value": "€2,449",
+      "asOf": "2026-12-03",
+      "sourceUrl": "https://www.esri.ie/system/files/publications/RIQ22026.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-03",
+      "why": "RTB/ESRI publish a new Rent Index each quarter"
+    },
+    {
+      "label": "Average rent of existing Dublin tenancies",
+      "quote": "against €2,008 for tenancies already running",
+      "value": "€2,008",
+      "asOf": "2026-12-03",
+      "sourceUrl": "https://www.esri.ie/publications/the-rtb-rent-index-q2-2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-03",
+      "why": "RTB/ESRI publish a new Rent Index each quarter"
+    },
+    {
+      "label": "Dublin county annual rent change",
+      "quote": "| Dublin (county) | €2,449 | +10.4% |",
+      "value": "+10.4%",
+      "asOf": "2026-12-03",
+      "sourceUrl": "https://www.esri.ie/system/files/publications/RIQ22026.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-03",
+      "why": "Quarterly Rent Index"
+    },
+    {
+      "label": "Dún Laoghaire-Rathdown new-tenancy rent",
+      "quote": "| Dún Laoghaire-Rathdown | €2,811 | +11.4% |",
+      "value": "€2,811",
+      "asOf": "2026-12-03",
+      "sourceUrl": "https://www.esri.ie/system/files/publications/RIQ22026.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-03",
+      "why": "Quarterly Rent Index"
+    },
+    {
+      "label": "Fingal new-tenancy rent",
+      "quote": "| Fingal | €2,464 | +17.4% |",
+      "value": "€2,464",
+      "asOf": "2026-12-03",
+      "sourceUrl": "https://www.esri.ie/system/files/publications/RIQ22026.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-03",
+      "why": "Quarterly Rent Index"
+    },
+    {
+      "label": "Dublin City new-tenancy rent",
+      "quote": "| Dublin City | €2,384 | +9.8% |",
+      "value": "€2,384",
+      "asOf": "2026-12-03",
+      "sourceUrl": "https://www.esri.ie/system/files/publications/RIQ22026.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-03",
+      "why": "Quarterly Rent Index"
+    },
+    {
+      "label": "South Dublin new-tenancy rent",
+      "quote": "| South Dublin | €2,358 | +9.1% |",
+      "value": "€2,358",
+      "asOf": "2026-12-03",
+      "sourceUrl": "https://www.esri.ie/system/files/publications/RIQ22026.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-03",
+      "why": "Quarterly Rent Index"
+    },
+    {
+      "label": "Repeat Rent Index: change on new vs continuing tenancy",
+      "quote": "rents rose 24.5% where the tenancy changed hands and 1.0% where the same tenant stayed",
+      "value": "24.5% / 1.0%",
+      "asOf": "2026-12-03",
+      "sourceUrl": "https://www.esri.ie/system/files/publications/RIQ22026.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-03",
+      "why": "Quarterly Rent Index"
+    },
+    {
+      "label": "National rent cap: 2% or CPI, whichever is lower",
+      "quote": "can rise by no more than 2% or the rate of inflation measured by the Consumer Price Index (CPI), whichever is lower",
+      "value": "2%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rtb.ie/renting/setting-and-reviewing-private-rents/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by the 2026 rental law; government can amend it"
+    },
+    {
+      "label": "Rent review once every 12 months",
+      "quote": "rent can be reviewed once every 12 months",
+      "value": "12 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rtb.ie/renting/setting-and-reviewing-private-rents/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by rental law; government can amend it"
+    },
+    {
+      "label": "CSO CPI annual inflation",
+      "quote": "CPI inflation of 4.2% in the 12 months to November 2026",
+      "value": "4.2%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "CSO publishes CPI monthly; if it falls below 2% it becomes the binding rent cap"
+    },
+    {
+      "label": "Market rent reset rules for new tenancies",
+      "quote": "For tenancies created from 1 March 2026, a landlord may set the rent at market level when a new tenancy begins",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rtb.ie/renting/rental-law-changes-from-1-march/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "New 2026 regime; government can amend it"
+    },
+    {
+      "label": "RTB dispute damages cap",
+      "quote": "award damages of up to €20,000",
+      "value": "€20,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rtb.ie/renting/rental-law-changes-from-1-march/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set in rental law; can be amended"
+    },
+    {
+      "label": "New apartments exempt from 2% cap",
+      "quote": "where construction started from 10 June 2025, increases follow CPI with no 2% cap",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rtb.ie/renting/setting-and-reviewing-private-rents/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Policy exemption that government can change"
+    },
+    {
+      "label": "Rent increase notice period",
+      "quote": "at least 90 days' notice of an increase",
+      "value": "90 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rtb.ie/renting/rights-responsibilities/tenant-rights-responsibilities/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set in rental law; can be amended"
+    },
+    {
+      "label": "Rent review notice to RTB deadline",
+      "quote": "must send a copy of the rent review notice to the RTB within 7 days",
+      "value": "7 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rtb.ie/renting/rights-responsibilities/tenant-rights-responsibilities/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set in rental law; can be amended"
+    },
+    {
+      "label": "Upfront payment limit (section 19B)",
+      "quote": "a landlord can ask for no more than a deposit of up to one month's rent and an advance payment of rent of up to one month",
+      "value": "1 month + 1 month",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://revisedacts.lawreform.ie/eli/2004/act/27/revised/en/html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Residential Tenancies Act; changes only by legislation"
+    },
+    {
+      "label": "Tenancy registration deadline",
+      "quote": "the landlord must register within one month of the tenancy starting and again every year on the anniversary",
+      "value": "1 month",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rtb.ie/register-tenancies/register-a-tenancy/when-to-register/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "RTB rules can change with legislation"
+    },
+    {
+      "label": "RTB registration fee",
+      "quote": "is €40 a year, paid by the landlord, with a late fee of €10 for each month it is late",
+      "value": "€40 / €10",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rtb.ie/register-tenancies/register-a-tenancy/registration-fees/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "RTB fees are set by regulation at no fixed time"
+    },
+    {
+      "label": "Rent Tax Credit amount",
+      "quote": "worth up to €1,000 a year for a single person or €2,000 for a jointly assessed couple for 2024 to 2028",
+      "value": "€1,000 / €2,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-credit/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-20",
+      "why": "Irish Budget in October can change the credit for the following year"
+    },
+    {
+      "label": "Rent Tax Credit requires RTB registration",
+      "quote": "where a tenancy must be registered with the RTB and is not, you cannot claim",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-credit/qualifying-conditions.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-20",
+      "why": "Revenue conditions can change with the October Budget/Finance Act"
+    },
+    {
+      "label": "Security of tenure after six months",
+      "quote": "You gain security of tenure after six continuous months in the home without a valid Notice of Termination.",
+      "value": "6 months / 6 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rtb.ie/renting/rental-law-changes-from-1-march/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "New 2026 regime; government can amend it"
+    },
+    {
+      "label": "HAP requires social housing eligibility",
+      "quote": "To qualify you must first be [eligible for social housing support]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hap.ie/whatishap/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Social housing eligibility rules set by government"
+    }
+  ]
+}

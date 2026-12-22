@@ -1,0 +1,155 @@
+{
+  "article": "12-compare-job-offers-across-countries",
+  "figures": [
+    {
+      "label": "UK income tax allowance and bands 2026/27",
+      "quote": "a £12,570 Personal Allowance, 20% up to £50,270, 40% up to £125,140 and 45% above that",
+      "value": "£12,570 / £50,270 / £125,140",
+      "asOf": "2026-04-06",
+      "sourceUrl": "https://www.gov.uk/income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "UK tax year starts 6 April; rates for the new year are confirmed in the Budget"
+    },
+    {
+      "label": "UAE: no personal income tax",
+      "quote": "does not levy income tax on individuals",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing UAE policy; would change only by federal decision"
+    },
+    {
+      "label": "OECD tax wedge table, average wage (2025)",
+      "quote": "| United Kingdom | 23.1% | 13.7% |",
+      "value": "23.1% / 13.7% (UK row; table covers 8 countries + OECD average)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_WAGES_COMP@DF_TW_COMP,/all?startPeriod=2025&format=csvfilewithlabels",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "OECD publishes Taxing Wages once a year (spring), adding the next year's data"
+    },
+    {
+      "label": "Netherlands 30% facility maximum duration",
+      "quote": "a decision lasts up to 5 years",
+      "value": "5 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Dutch government has repeatedly amended the Expat Scheme rules"
+    },
+    {
+      "label": "UK auto-enrolment employer minimum and total",
+      "quote": "at least [3% of qualifying earnings into an automatic-enrolment pension](https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay), with a total minimum of 8%",
+      "value": "3% employer / 8% total",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by Parliament; changes are rare and announced in advance"
+    },
+    {
+      "label": "UK auto-enrolment qualifying earnings band",
+      "quote": "contributions are based on earnings between £6,240 and £50,270 a year",
+      "value": "£6,240–£50,270",
+      "asOf": "2026-04-06",
+      "sourceUrl": "https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "Government reviews the earnings thresholds each year for the tax year starting 6 April"
+    },
+    {
+      "label": "Netherlands: mandatory standard health insurance",
+      "quote": "Everyone who lives or works in the Netherlands must take out [standard health insurance]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.government.nl/topics/health-insurance/standard-health-insurance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Basis of Dutch health insurance law; long-standing"
+    },
+    {
+      "label": "Dutch average health insurance premium",
+      "quote": "[average premium at €1,884 for 2026](https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering) (about €157 a month) and €2,038 for 2027",
+      "value": "€1,884 (2026), €2,038 (2027)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Insurers publish next year's premiums each November; 2027 figure should be confirmed in January"
+    },
+    {
+      "label": "Dutch compulsory health insurance excess",
+      "quote": "with a compulsory annual excess of €385",
+      "value": "€385",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-22",
+      "why": "Set yearly by the government, announced on Prinsjesdag (September) for the next calendar year"
+    },
+    {
+      "label": "UAE: sponsors must insure resident dependants",
+      "quote": "sponsors must insure their resident dependants",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Emirate-level health insurance rules change by government decision"
+    },
+    {
+      "label": "PPP conversion factors, UK and Netherlands (2025)",
+      "quote": "are 0.70 pounds per international dollar for the UK and 0.77 euros for the Netherlands",
+      "value": "0.70 GBP / 0.77 EUR",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://api.worldbank.org/v2/country/GBR;ARE;CAN;AUS;NLD;PRT;IRL;SGP/indicator/PA.NUS.PRVT.PP?format=json&mrv=3&per_page=100",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "World Bank revises PPP factors and adds a new year periodically"
+    },
+    {
+      "label": "Average market exchange rates 2025",
+      "quote": "of 0.76 pounds and 0.88 euros per US dollar",
+      "value": "0.76 GBP / 0.88 EUR per USD",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://api.worldbank.org/v2/country/GBR;ARE;CAN;AUS;NLD;PRT;IRL;SGP/indicator/PA.NUS.FCRF?format=json&mrv=3&per_page=100",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Exchange rates move daily; World Bank adds annual averages each year"
+    },
+    {
+      "label": "UAE dirham peg to US dollar",
+      "quote": "AED 3.6725 per US dollar",
+      "value": "AED 3.6725",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://api.worldbank.org/v2/country/GBR;ARE;CAN;AUS;NLD;PRT;IRL;SGP/indicator/PA.NUS.FCRF?format=json&mrv=3&per_page=100",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing official peg"
+    },
+    {
+      "label": "OECD average wage, UK and Netherlands (2025)",
+      "quote": "| Gross pay (local currency) | £55,983 | €69,029 |",
+      "value": "£55,983 / €69,029",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_WAGES_COMP@DF_TW_COMP,/all?startPeriod=2025&format=csvfilewithlabels",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "OECD publishes Taxing Wages once a year (spring), adding the next year's data"
+    },
+    {
+      "label": "OECD net pay at average wage, UK and Netherlands (2025)",
+      "quote": "| Net pay after tax and employee contributions | £43,027 | €49,794 |",
+      "value": "£43,027 / €49,794",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_WAGES_COMP@DF_TW_COMP,/all?startPeriod=2025&format=csvfilewithlabels",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "OECD publishes Taxing Wages once a year (spring), adding the next year's data"
+    }
+  ]
+}

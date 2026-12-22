@@ -1,0 +1,345 @@
+{
+  "article": "120-family-budget-new-york",
+  "figures": [
+    {
+      "label": "HUD Fair Market Rent, NYC two-bedroom",
+      "quote": "reports the city's Fair Market Rent for a two-bedroom apartment as **$2,910 a month in FY 2026**",
+      "value": "$2,910",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "HUD publishes each fiscal year's FMRs before 1 October; FY2027 is already out and not yet used"
+    },
+    {
+      "label": "Fair Market Rent definition (40th percentile, utilities included)",
+      "quote": "is set at the 40th percentile of rents paid by recent movers in standard-quality homes",
+      "value": "40th percentile",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-24/section-888.113",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in federal regulation"
+    },
+    {
+      "label": "NYC median gross rent, recent movers",
+      "quote": "who moved in during 2023 or later at $2,538, across all sizes",
+      "value": "$2,538",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Rent Guidelines Board publishes its Income and Affordability Study each spring"
+    },
+    {
+      "label": "Free Pre-K seat for every four-year-old",
+      "quote": "the city says there is a seat for every four-year-old",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/pre-k",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "City education policy, changed at no fixed time"
+    },
+    {
+      "label": "Free 3-K subject to availability",
+      "quote": "it is also free, but places depend on seat availability",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/3k",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "City education policy, changed at no fixed time"
+    },
+    {
+      "label": "Fall 2027 3-K/Pre-K application window",
+      "quote": "applications for both run from January 13 to February 26, 2027",
+      "value": "Jan 13 – Feb 26, 2027",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/pre-k",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-27",
+      "why": "Window closes 26 February; the next cycle's dates replace it"
+    },
+    {
+      "label": "3-K/Pre-K offer dates",
+      "quote": "with offers on May 11 (Pre-K) and May 18 (3-K)",
+      "value": "May 11 / May 18",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/pre-k",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-19",
+      "why": "Offer dates pass in May; next cycle's dates replace them"
+    },
+    {
+      "label": "School Day seat length",
+      "quote": "A **School Day** seat runs 6 hours and 20 minutes a day",
+      "value": "6 h 20 min",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/pre-k",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing programme structure"
+    },
+    {
+      "label": "Extended Day and Year eligibility",
+      "quote": "they are free or low cost only for families who meet income and need rules",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/pre-k",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Eligibility rules set by the city at no fixed time"
+    },
+    {
+      "label": "Kindergarten application deadline",
+      "quote": "the kindergarten application for fall 2027 closes on January 22, 2027",
+      "value": "January 22, 2027",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/kindergarten",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-23",
+      "why": "Deadline passes 22 January; next cycle's date replaces it"
+    },
+    {
+      "label": "Family Welcome Center hours and phone",
+      "quote": "Monday to Thursday from 8 a.m. to 5 p.m. and Friday from 8 a.m. to 3 p.m.; if no slot suits, call 718-935-2828",
+      "value": "hours; 718-935-2828",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schools.nyc.gov/enrollment/enrollment-help/family-welcome-centers",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Office hours set by NYC Public Schools at no fixed time"
+    },
+    {
+      "label": "Free school meals for all students",
+      "quote": "serves [free breakfast, lunch and after-school meals](https://www.schools.nyc.gov/school-life/school-meals) to all its students",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schools.nyc.gov/school-life/school-meals",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Universal free meals in place since 2017"
+    },
+    {
+      "label": "School bus / OMNY eligibility distance",
+      "quote": "Students in kindergarten to second grade who live half a mile or more from school",
+      "value": "half a mile",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schools.nyc.gov/school-life/transportation/bus-eligibility",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing transportation rule"
+    },
+    {
+      "label": "COMPASS after-school programmes",
+      "quote": "more than 900 of them, are free",
+      "value": "900+ free",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schools.nyc.gov/school-life/school-environment/after-school",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Funding and programme counts change with city budgets"
+    },
+    {
+      "label": "Summer Rising 2026 schedule",
+      "quote": "in 2026 the K–5 program ran July 1 to August 14, 8 a.m. to 6 p.m. Details for 2027 are due in early February",
+      "value": "July 1 – Aug 14; 2027 due Feb",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schools.nyc.gov/enrollment/summer-rising",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-15",
+      "why": "2027 programme details announced in early February"
+    },
+    {
+      "label": "USDA moderate-cost food plan (family members)",
+      "quote": "man aged 19 to 50: $400.20 a month",
+      "value": "$400.20 / $338.80 / $224.20 / $307.60",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "USDA publishes food plan costs monthly"
+    },
+    {
+      "label": "USDA moderate plan, toddler",
+      "quote": "a toddler's USDA plan is $209.30",
+      "value": "$209.30",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "USDA publishes food plan costs monthly"
+    },
+    {
+      "label": "MTA fare and seven-day cap",
+      "quote": "charges $3 a ride on subways and local buses, and nobody tapping the same card or phone pays more than $35 in seven days",
+      "value": "$3 / $35",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.mta.info/fares-tolls/subway-bus",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "MTA board votes fare changes at no fixed date"
+    },
+    {
+      "label": "Children under 44 inches ride free",
+      "quote": "Up to three children under 44 inches tall ride free with a fare-paying adult",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.mta.info/fares-tolls/subway-bus",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing MTA policy"
+    },
+    {
+      "label": "KFF worker contribution to family coverage",
+      "quote": "covered workers paid an average of **$7,471 a year** toward family coverage",
+      "value": "$7,471",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "KFF publishes its Employer Health Benefits Survey each October"
+    },
+    {
+      "label": "KFF total family premium",
+      "quote": "while the total family premium averaged $28,303",
+      "value": "$28,303",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "KFF publishes its Employer Health Benefits Survey each October"
+    },
+    {
+      "label": "KFF Northeast and small-firm figures",
+      "quote": "KFF finds family premiums higher in the Northeast ($31,378), though workers there pay a lower share (24%)",
+      "value": "$31,378 / 24% / $9,687",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "KFF publishes its Employer Health Benefits Survey each October"
+    },
+    {
+      "label": "MIT Brooklyn internet/mobile and other necessities",
+      "quote": "it budgets $2,169 a year for internet and mobile ($180.75 a month) and $10,204 for \"other\" necessities",
+      "value": "$2,169 / $10,204",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://livingwage.mit.edu/counties/36047",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "MIT updates the Living Wage Calculator annually, around February"
+    },
+    {
+      "label": "MIT Brooklyn family living wage",
+      "quote": "needs **$149,458 a year before tax**, including $32,026 of childcare",
+      "value": "$149,458",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://livingwage.mit.edu/counties/36047",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "MIT updates the Living Wage Calculator annually, around February"
+    },
+    {
+      "label": "MIT Brooklyn one-child childcare",
+      "quote": "MIT's Brooklyn childcare estimate for one child, $16,551 a year",
+      "value": "$16,551",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://livingwage.mit.edu/counties/36047",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "MIT updates the Living Wage Calculator annually, around February"
+    },
+    {
+      "label": "MIT one-child other necessities",
+      "quote": "MIT's one-child \"other\" figure of $799.83",
+      "value": "$799.83",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://livingwage.mit.edu/counties/36047",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "MIT updates the Living Wage Calculator annually, around February"
+    },
+    {
+      "label": "2027 federal standard deduction and Child Tax Credit",
+      "quote": "$33,200 standard deduction, a $2,300 Child Tax Credit per child",
+      "value": "$33,200 / $2,300",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "IRS announces next year's inflation amounts in late October"
+    },
+    {
+      "label": "2026 NY State and NYC tax schedules",
+      "quote": "**2026 New York State and City schedules**",
+      "value": "2026 schedules",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "2027 state schedules not yet published; recheck for the new instructions"
+    },
+    {
+      "label": "Social Security and Medicare rates",
+      "quote": "Payroll taxes are 6.2% Social Security and 1.45% Medicare",
+      "value": "6.2% / 1.45%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/taxtopics/tc751",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by federal law"
+    },
+    {
+      "label": "NY Paid Family Leave contribution rate",
+      "quote": "at 0.452% of wages in 2027",
+      "value": "0.452%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://paidfamilyleave.ny.gov/2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "NY sets the next year's PFL rate each autumn"
+    },
+    {
+      "label": "Empire State child credit amounts",
+      "quote": "rose in 2026 to $500 for each child aged 4 to 16; it is $1,000 for each child under 4",
+      "value": "$500 / $1,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it213i-2026.htm",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set by the state budget at no fixed time"
+    },
+    {
+      "label": "Empire State child credit phase-out",
+      "quote": "reduced by $16.50 for every $1,000 of federal adjusted gross income above $110,000 for joint filers",
+      "value": "$16.50 per $1,000 over $110,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it213i-2026.htm",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set by the state budget at no fixed time"
+    },
+    {
+      "label": "Child Tax Credit SSN requirement",
+      "quote": "must have a Social Security number valid for employment, issued before the return's due date",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Federal tax rule changed by legislation at no fixed time"
+    },
+    {
+      "label": "USDA 5% adjustment for three-person households",
+      "quote": "the 5% USDA suggests for three-person households",
+      "value": "5%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing USDA methodology"
+    }
+  ]
+}

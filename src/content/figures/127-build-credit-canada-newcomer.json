@@ -1,0 +1,185 @@
+{
+  "article": "127-build-credit-canada-newcomer",
+  "figures": [
+    {
+      "label": "Time to become scoreable (Equifax)",
+      "quote": "most people become \"scoreable\" after about three months of using credit that is reported to it",
+      "value": "about 3 months (4–5 in total)",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/what-is-unscoreable-on-credit-report/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Equifax's own guidance; can change at any time without notice"
+    },
+    {
+      "label": "Equifax score factor weights",
+      "quote": "about 35% for payment history, about 15% for how long your payments have been reported, and roughly 15% for credit mix",
+      "value": "35% / 15% / 15%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/what-is-unscoreable-on-credit-report/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Scoring model weights rarely change"
+    },
+    {
+      "label": "Credit score range and Equifax bands",
+      "quote": "660 to 724 as good, 725 to 759 as very good and 760 and up as excellent",
+      "value": "300–900; 660/725/760",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-score/articles/-/learn/what-is-a-good-credit-score/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing score range"
+    },
+    {
+      "label": "Postpaid phone contract needs Canadian credit check",
+      "quote": "a postpaid contract requires a Canadian credit check",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.welcomebc.ca/start-your-life-in-b-c/first-few-days",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Provincial settlement guidance; carrier policies vary"
+    },
+    {
+      "label": "Example secured card deposit",
+      "quote": "Equifax's example is CAD 300",
+      "value": "CAD 300",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.equifax.ca/personal/education/life-stages/articles/-/learn/how-to-build-credit/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Issuer minimum deposits vary and change"
+    },
+    {
+      "label": "Utilization rule of thumb",
+      "quote": "stay below 35% of your limit",
+      "value": "35%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.equifax.ca/personal/education/life-stages/articles/-/learn/how-to-build-credit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Equifax's own guidance; can change at any time without notice"
+    },
+    {
+      "label": "Hard inquiry retention",
+      "quote": "a hard inquiry stays on your Equifax file for three years",
+      "value": "3 years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-long-does-information-stay-on-my-credit-report/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Equifax's own guidance; can change at any time without notice"
+    },
+    {
+      "label": "Ontario credit repairer: no payment before improvement; 10-day cancellation",
+      "quote": "section 51 lets you cancel within 10 days of receiving the written agreement",
+      "value": "rule; 10 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/02c30",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Ontario consumer reporting law, amended at no fixed time"
+    },
+    {
+      "label": "Negative items retention",
+      "quote": "most negative items, such as late payments and collections, remain for about six years",
+      "value": "about 6 years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-long-does-information-stay-on-my-credit-report/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Equifax's own guidance; can change at any time without notice"
+    },
+    {
+      "label": "Ontario bankruptcy reporting limit",
+      "quote": "bars reporting a bankruptcy more than seven years after the discharge",
+      "value": "7 years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/90c33",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Statutory limit, long-standing"
+    },
+    {
+      "label": "Ontario free credit report entitlements",
+      "quote": "| Your report and score from Equifax or TransUnion, online | Once a month |",
+      "value": "monthly online; twice a year by phone/mail",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Ontario consumer reporting law, amended at no fixed time"
+    },
+    {
+      "label": "Ontario fee for extra report requests",
+      "quote": "| More frequent requests | Up to CAD 5 each |",
+      "value": "up to CAD 5",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Ontario consumer reporting law, amended at no fixed time"
+    },
+    {
+      "label": "BC: free report by mail; online may cost",
+      "quote": "both bureaus provide a free report by mail on request with proof of identity",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerprotectionbc.ca/consumers/credit-reporting/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "BC consumer reporting rules and bureau policies"
+    },
+    {
+      "label": "Ontario free security freeze",
+      "quote": "place a security freeze on your file free of charge in Ontario",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Ontario consumer reporting law, amended at no fixed time"
+    },
+    {
+      "label": "Equifax ID requirements for report requests",
+      "quote": "a mailed request needs photocopies of two valid Canadian government-issued IDs",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Equifax's own guidance; can change at any time without notice"
+    },
+    {
+      "label": "Equifax in-person proof of address age",
+      "quote": "proof of address less than 90 days old",
+      "value": "90 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/how-to-get-a-free-credit-report/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Equifax's own guidance; can change at any time without notice"
+    },
+    {
+      "label": "Ontario consumer statement and refusal-notice window",
+      "quote": "add a free explanatory statement of up to 200 words",
+      "value": "200 words; 60 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Ontario consumer reporting law, amended at no fixed time"
+    },
+    {
+      "label": "Ontario: lack of credit history not to count against rental applicants",
+      "quote": "a lack of rental or credit history should not be viewed negatively",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ohrc.on.ca/en/policy-human-rights-and-rental-housing",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing OHRC policy"
+    }
+  ]
+}

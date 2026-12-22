@@ -1,0 +1,275 @@
+{
+  "article": "107-moving-us-to-netherlands",
+  "figures": [
+    {
+      "label": "US citizens exempt from MVV",
+      "quote": "US citizens are on the IND's short list of nationalities that [do not need an MVV]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ind.nl/en/provisional-residence-permit-mvv",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Dutch immigration rule; changes by government decision"
+    },
+    {
+      "label": "Highly skilled migrant income requirement, 30 and over",
+      "quote": "| Aged 30 or over | €5,942 |",
+      "value": "€5,942",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://ind.nl/en/required-amounts-income-requirements",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND updates these amounts every year on 1 January; 2027 figures were not yet published when checked"
+    },
+    {
+      "label": "Highly skilled migrant income requirement, under 30",
+      "quote": "| Under 30 | €4,357 |",
+      "value": "€4,357",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://ind.nl/en/required-amounts-income-requirements",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND updates these amounts every year on 1 January; 2027 figures were not yet published when checked"
+    },
+    {
+      "label": "Highly skilled migrant reduced criterion",
+      "quote": "| Reduced criterion (recent graduates, within 3 years) | €3,122 |",
+      "value": "€3,122",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://ind.nl/en/required-amounts-income-requirements",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND updates these amounts every year on 1 January; 2027 figures were not yet published when checked"
+    },
+    {
+      "label": "IND application fee (highly skilled migrant and DAFT)",
+      "quote": "The fee listed on the page is €423",
+      "value": "€423",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND fees are adjusted each year on 1 January"
+    },
+    {
+      "label": "IND decision period",
+      "quote": "the IND has a 90-day decision period",
+      "value": "90 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Dutch immigration rule; changes by government decision"
+    },
+    {
+      "label": "Employer must apply within 3 months of arrival",
+      "quote": "your employer must apply within 3 months of your arrival",
+      "value": "3 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Dutch immigration rule; changes by government decision"
+    },
+    {
+      "label": "DAFT minimum capital investment",
+      "quote": "For most business forms the IND requires at least €4,500.",
+      "value": "€4,500",
+      "asOf": "2026-10-13",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "Dutch immigration rule; changes by government decision"
+    },
+    {
+      "label": "DAFT deadline to register with KvK and invest",
+      "quote": "first-time treaty applicants have 6 months from the decision letter to register with the Chamber of Commerce (KvK) and make the investment",
+      "value": "6 months",
+      "asOf": "2026-10-13",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "Dutch immigration rule; changes by government decision"
+    },
+    {
+      "label": "BRP registration deadline",
+      "quote": "must register in the Personal Records Database (BRP) at their home address within 5 days of arrival",
+      "value": "5 days / 4 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.government.nl/themes/government-and-democracy/personal-data/question-and-answer/when-should-i-register-with-the-personal-records-database-as-a-resident",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Personal Records Database Act"
+    },
+    {
+      "label": "Dutch health insurance deadline",
+      "quote": "you have 4 months to do it",
+      "value": "4 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.government.nl/themes/family-health-and-care/health-insurance/question-and-answer/health-insurance/when-do-i-need-to-take-out-health-insurance-if-i-come-to-live-in-the-netherlands",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Health Insurance Act"
+    },
+    {
+      "label": "No Dutch insurance while permit decision pending",
+      "quote": "you cannot take out Dutch insurance while a decision on your permit application is pending",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.government.nl/themes/family-health-and-care/health-insurance/health-insurance-and-residence-permit",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Government policy; can change"
+    },
+    {
+      "label": "Children under 18 covered free",
+      "quote": "Children under 18 are covered free.",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.government.nl/themes/family-health-and-care/health-insurance/standard-health-insurance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing Health Insurance Act rule"
+    },
+    {
+      "label": "Mandatory health insurance excess",
+      "quote": "€385 for 2026 and €400 from 2027",
+      "value": "€385 / €400",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/eigen-risico-zorgverzekering",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "Government sets next year's excess in its September budget"
+    },
+    {
+      "label": "Amsterdam average rent, expensive segment",
+      "quote": "at €1,787 in 2025",
+      "value": "€1,787",
+      "asOf": "2025-12-31",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-05",
+      "why": "Survey figure; rents move with the market"
+    },
+    {
+      "label": "Amsterdam average rent, recent movers",
+      "quote": "Households that had recently moved paid €1,213 on average across all rentals.",
+      "value": "€1,213",
+      "asOf": "2025-12-31",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-05",
+      "why": "Survey figure; rents move with the market"
+    },
+    {
+      "label": "Amsterdam expensive-segment threshold",
+      "quote": "expensive segment (€1,185 a month and up)",
+      "value": "€1,185",
+      "asOf": "2025-12-31",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-05",
+      "why": "Survey segment boundary; may be redefined"
+    },
+    {
+      "label": "Netherlands deposit cap",
+      "quote": "deposit of at most two months' basic rent",
+      "value": "two months' basic rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Good Landlordship Act, since 1 July 2023"
+    },
+    {
+      "label": "Deposit repayment deadline",
+      "quote": "must repay it within 14 days of the tenancy ending",
+      "value": "14 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Good Landlordship Act"
+    },
+    {
+      "label": "30% facility salary thresholds",
+      "quote": "a salary above €48,013 in 2026 (or €36,497 if you are under 30 with a master's degree)",
+      "value": "€48,013 / €36,497",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Indexed each year on 1 January"
+    },
+    {
+      "label": "30% facility salary cap and maximum tax-free amount",
+      "quote": "in 2026 the allowance applies to salary up to €262,000, for a maximum tax-free amount of €78,600",
+      "value": "€262,000 / €78,600",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Cap follows the public-sector top-income standard, updated each 1 January"
+    },
+    {
+      "label": "30% facility distance and duration rules",
+      "quote": "more than 150 kilometers from the Dutch border for more than 16 of the 24 months",
+      "value": "150 km / 16 of 24 months / 5 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Dutch payroll tax law"
+    },
+    {
+      "label": "Expat scheme cut to 27% from 2027",
+      "quote": "[falls from 30% to 27% from 2027]",
+      "value": "27%",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Legislated change taking effect 1 January 2027; confirm it applied"
+    },
+    {
+      "label": "Foreign earned income exclusion 2026",
+      "quote": "is $132,900 per person",
+      "value": "$132,900",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-10",
+      "why": "IRS announces next year's amount in its October/November inflation release"
+    },
+    {
+      "label": "Automatic extension for US citizens abroad",
+      "quote": "Living abroad on April 15 gives an automatic 2-month extension to June 15",
+      "value": "June 15",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing IRS rule"
+    },
+    {
+      "label": "FBAR threshold",
+      "quote": "once their combined value passes $10,000 at any point in the year",
+      "value": "$10,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Statutory, not indexed"
+    },
+    {
+      "label": "Form 8938 thresholds abroad, single",
+      "quote": "[$200,000 at year end or $300,000 at any time]",
+      "value": "$200,000 / $300,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by regulation, not indexed"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "article": "10-monthly-budget-single-person-dubai",
+  "figures": [
+    {
+      "label": "DLD average residential rent per sq m (2025)",
+      "quote": "residential freehold unit rents averaged **AED 1,141 per square metre per year in 2025**",
+      "value": "AED 1,141",
+      "asOf": "2025-12-31",
+      "sourceUrl": "https://dubailand.gov.ae/media/gpzjz0se/dubai-real-estate-market-annual-data-review-2025-english.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-05",
+      "why": "Market rent average; DLD's annual review for 2026 will replace it"
+    },
+    {
+      "label": "Annual rent change 2024–2025",
+      "quote": "up 13.5% on 2024",
+      "value": "13.5%",
+      "asOf": "2025-12-31",
+      "sourceUrl": "https://dubailand.gov.ae/media/gpzjz0se/dubai-real-estate-market-annual-data-review-2025-english.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-05",
+      "why": "Market rent change; replaced by the next DLD annual review"
+    },
+    {
+      "label": "Dubai consumer price index 2025",
+      "quote": "Dubai's consumer price index rose from 103.2 in 2021 to 116.8 in 2025",
+      "value": "116.8",
+      "asOf": "2025-12-31",
+      "sourceUrl": "https://dubailand.gov.ae/media/gpzjz0se/dubai-real-estate-market-annual-data-review-2025-english.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-05",
+      "why": "Price index; a 2026 figure will replace it"
+    },
+    {
+      "label": "Decree 43 maximum renewal increases",
+      "quote": "| Less than 10% below | No increase |",
+      "value": "0%–20% bands",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/media/z2dn3gtr/rental-increase-decree-43-in-dubai.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed by Decree No. 43 of 2013; would need a new decree to change"
+    },
+    {
+      "label": "Smart Rental Index coverage and annual update",
+      "quote": "the index covers all residential areas, including free zones, except the Dubai International Financial Centre, and is updated annually",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/media/thwlcxn4/smart_rental_index_en.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DLD policy; the index values themselves are refreshed annually"
+    },
+    {
+      "label": "Dubai housing fee",
+      "quote": "Tenants pay Dubai Municipality a **housing fee** of 5% of the yearly rent",
+      "value": "5%",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-27",
+      "why": "Set by Dubai Municipality; changes by government decision"
+    },
+    {
+      "label": "Ejari registration needed to connect utilities",
+      "quote": "registration is compulsory to connect utilities",
+      "value": "rule",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-27",
+      "why": "Government procedure that can change by decision"
+    },
+    {
+      "label": "Broker commission cap",
+      "quote": "some brokers charge **commission** of up to 5% of the total rent",
+      "value": "up to 5%",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-27",
+      "why": "Market practice reported by u.ae; can change"
+    },
+    {
+      "label": "nol Silver single trip, 1 zone",
+      "quote": "| Single trip within 1 zone | AED 3 |",
+      "value": "AED 3",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by the RTA at no fixed date"
+    },
+    {
+      "label": "nol Silver single trip, 2 zones",
+      "quote": "| Single trip across 2 adjacent zones | AED 5 |",
+      "value": "AED 5",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by the RTA at no fixed date"
+    },
+    {
+      "label": "nol Silver single trip, more than 2 zones",
+      "quote": "| Single trip across more than 2 zones | AED 7.50 |",
+      "value": "AED 7.50",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by the RTA at no fixed date"
+    },
+    {
+      "label": "nol 30-day pass, 1 zone",
+      "quote": "| 30-day pass, 1 zone | AED 140 |",
+      "value": "AED 140",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by the RTA at no fixed date"
+    },
+    {
+      "label": "nol 30-day pass, 2 zones",
+      "quote": "| 30-day pass, 2 zones | AED 230 |",
+      "value": "AED 230",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by the RTA at no fixed date"
+    },
+    {
+      "label": "nol 30-day pass, all zones",
+      "quote": "| 30-day pass, all zones | AED 350 |",
+      "value": "AED 350",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by the RTA at no fixed date"
+    },
+    {
+      "label": "nol 365-day pass, all zones",
+      "quote": "| 365-day pass, all zones | AED 2,670 |",
+      "value": "AED 2,670",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by the RTA at no fixed date"
+    },
+    {
+      "label": "Registered card needed for longer passes",
+      "quote": "The 30-, 90- and 365-day passes need a registered card.",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by the RTA at no fixed date"
+    },
+    {
+      "label": "UAE VAT rate",
+      "quote": "Most purchases carry [VAT at 5%]",
+      "value": "5%",
+      "asOf": "2026-10-28",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+      "cadence": "STABLE",
+      "nextCheck": "2027-10-28",
+      "why": "Federal VAT rate unchanged since 2018; needs a federal law change"
+    },
+    {
+      "label": "Employer-provided health insurance in Dubai",
+      "quote": "employers in Dubai must provide health insurance for their employees",
+      "value": "rule",
+      "asOf": "2026-12-17",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-17",
+      "why": "Dubai Health Authority rule; can change by decision"
+    },
+    {
+      "label": "No personal income tax in the UAE",
+      "quote": "does not levy income tax on individuals",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing federal policy"
+    }
+  ]
+}

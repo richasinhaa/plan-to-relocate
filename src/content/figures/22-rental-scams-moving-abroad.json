@@ -1,0 +1,195 @@
+{
+  "article": "22-rental-scams-moving-abroad",
+  "figures": [
+    {
+      "label": "NSW holding fee cap",
+      "quote": "a [holding fee](https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/finding-and-applying-for-a-rental-property) can be no more than one week's rent",
+      "value": "one week's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/finding-and-applying-for-a-rental-property",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "NSW tenancy law; changes need legislation"
+    },
+    {
+      "label": "England holding deposit cap",
+      "quote": "a holding deposit is capped at one week's rent",
+      "value": "one week's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Tenant Fees Act 2019"
+    },
+    {
+      "label": "England deposit protection deadline",
+      "quote": "within 30 days of receiving it",
+      "value": "30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Housing Act 2004 deposit rules"
+    },
+    {
+      "label": "England tenancy deposit cap",
+      "quote": "The tenancy deposit itself is capped at five weeks' rent where annual rent is below £50,000.",
+      "value": "five weeks' rent / £50,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Tenant Fees Act 2019"
+    },
+    {
+      "label": "England landlord register: London registration window",
+      "quote": "London landlords have from 15 July to 14 October 2027 to register",
+      "value": "15 Jul–14 Oct 2027",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/register-your-rental-property",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "New scheme rolling out by region; GOV.UK may revise dates or add a tenant search"
+    },
+    {
+      "label": "Ireland deposit cap",
+      "quote": "cannot ask for a deposit of more than one month's rent",
+      "value": "one month's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rtb.ie/renting/rights-responsibilities/security-deposits/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Irish tenancy law; changes need legislation"
+    },
+    {
+      "label": "NSW bond cap",
+      "quote": "the bond cannot be more than four weeks' rent",
+      "value": "four weeks' rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/rental-bonds-online-for-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "NSW tenancy law; changes need legislation"
+    },
+    {
+      "label": "NSW bond must be offered via Rental Bonds Online first",
+      "quote": "must be registered with Rental Bonds Online and offer it as the first option",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/rental-bonds-online-for-tenants",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW Fair Trading procedure"
+    },
+    {
+      "label": "Netherlands deposit cap",
+      "quote": "capped at two months' basic rent",
+      "value": "two months' basic rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Dutch Good Landlordship Act, in force since 1 July 2023"
+    },
+    {
+      "label": "Netherlands: no national rental register",
+      "quote": "No national rental register (December 2025)",
+      "value": "rule",
+      "asOf": "2025-12-01",
+      "sourceUrl": "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-549.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "A national register was being studied; may be introduced"
+    },
+    {
+      "label": "Dubai Madmoun QR code on adverts",
+      "quote": "real estate companies in Dubai have been expected to put a [Madmoun QR code]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://mediaoffice.ae/en/news/2023/April/18-04/Dubai-Land-department-barcode-check",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "DLD requirement since 24 April 2023"
+    },
+    {
+      "label": "Dubai Ejari trustee-centre landlord identity rule",
+      "quote": "require the landlord to be the owner or a representative with an official power of attorney",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/en/eservices/register-renew-tenancy-contract",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DLD service terms; can change by decision"
+    },
+    {
+      "label": "Singapore agents may not charge to view",
+      "quote": "property agents are not permitted to demand payment to view or rent a property",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.police.gov.sg/media-hub/news/2024/11/20241121_police_advisory_on_rental_scams_involving_the_impersonation_of_property_agents",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Estate agency rules in Singapore"
+    },
+    {
+      "label": "UK Report Fraud contact",
+      "quote": "reportfraud.police.uk or 0300 123 2040",
+      "value": "0300 123 2040",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/news/report-fraud-new-service-from-city-of-london-police",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "New service since December 2025; contact details may change"
+    },
+    {
+      "label": "Scotland fraud reporting number",
+      "quote": "| Police Scotland | 101",
+      "value": "101",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/fraud-strategy",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Police Scotland non-emergency number"
+    },
+    {
+      "label": "NSW Fair Trading phone",
+      "quote": "NSW Fair Trading (13 32 20)",
+      "value": "13 32 20",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.service.nsw.gov.au/transaction/report-scam-or-cybercrime",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing NSW Fair Trading number"
+    },
+    {
+      "label": "Queensland Policelink number",
+      "quote": "Policelink on 131 444",
+      "value": "131 444",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rta.qld.gov.au/before-renting/choosing-a-rental-property/rental-scams",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing Queensland Police number"
+    },
+    {
+      "label": "Canadian Anti-Fraud Centre toll-free line status",
+      "quote": "said its toll-free line was unavailable and asked people to report online",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Temporary service status; line may be restored"
+    },
+    {
+      "label": "Singapore police and ScamShield hotlines",
+      "quote": "Police Hotline 1800-255-0000 or iWitness online; ScamShield Helpline 1799",
+      "value": "1800-255-0000 / 1799",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.police.gov.sg/media-hub/news/2024/11/20241121_police_advisory_on_rental_scams_involving_the_impersonation_of_property_agents",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing Singapore hotlines"
+    }
+  ]
+}

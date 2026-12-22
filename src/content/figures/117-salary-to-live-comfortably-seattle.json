@@ -1,0 +1,215 @@
+{
+  "article": "117-salary-to-live-comfortably-seattle",
+  "figures": [
+    {
+      "label": "Seattle median gross rent by bedrooms",
+      "quote": "$1,917 for a one-bedroom, $2,435 for a two-bedroom and $2,951 for a three-bedroom",
+      "value": "$1,917 / $2,435 / $2,951",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25064,B25031&geo_ids=16000US5363000",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-20",
+      "why": "Census releases the next ACS 1-year estimates (2025 data) in September"
+    },
+    {
+      "label": "Seattle recent-mover median rent",
+      "quote": "median gross rent was **$2,126**, against $2,007 for all tenants",
+      "value": "$2,126 / $2,007",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US5363000",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-20",
+      "why": "Census releases the next ACS 1-year estimates (2025 data) in September"
+    },
+    {
+      "label": "Seattle median household income",
+      "quote": "median household income at $118,745 in 2024",
+      "value": "$118,745",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/opcd/population-and-demographics",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-20",
+      "why": "Census releases the next ACS 1-year estimates (2025 data) in September"
+    },
+    {
+      "label": "Seattle renter household median income",
+      "quote": "the median for renter households was $87,642",
+      "value": "$87,642",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US5363000",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-20",
+      "why": "Census releases the next ACS 1-year estimates (2025 data) in September"
+    },
+    {
+      "label": "PugetPass monthly price",
+      "quote": "A monthly PugetPass with a $3.00 trip value, $108 per adult",
+      "value": "$108",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://kingcounty.gov/en/dept/metro/fares-and-payment/prices",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "King County Metro/Sound Transit change fares by board decision"
+    },
+    {
+      "label": "Free transit for under-19s",
+      "quote": "Riders 18 and under travel free",
+      "value": "free",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://kingcounty.gov/en/dept/metro/fares-and-payment/prices",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Policy funded by state law; can change by decision"
+    },
+    {
+      "label": "USDA moderate-cost food plan",
+      "quote": "USDA [moderate-cost food plan]",
+      "value": "USDA monthly plan (Nov 2026)",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "USDA publishes new food plan costs every month"
+    },
+    {
+      "label": "Average worker health premium contribution",
+      "quote": "$1,672 a year for single cover and $7,471 for family cover",
+      "value": "$1,672 / $7,471",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-25",
+      "why": "KFF publishes its annual Employer Health Benefits Survey each October"
+    },
+    {
+      "label": "Average single deductible",
+      "quote": "average deductible of $1,955 for single cover in 2026",
+      "value": "$1,955",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-25",
+      "why": "KFF publishes its annual Employer Health Benefits Survey each October"
+    },
+    {
+      "label": "Washington ban on personal income tax",
+      "quote": "neither the state nor any city may tax an individual's personal income",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=1.90.100",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Legislature has already carved out a 2028 exception; watch for changes"
+    },
+    {
+      "label": "Washington 9.90% income tax from 2028",
+      "quote": "a 9.90% tax on Washington taxable income that starts on January 1, 2028",
+      "value": "9.90% above $1 million",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=82A.04.030",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "New law not yet in force; may face legal challenge or amendment"
+    },
+    {
+      "label": "2027 standard deduction",
+      "quote": "set the standard deduction at $16,600 for single filers and $33,200 for married couples filing jointly",
+      "value": "$16,600 / $33,200",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-10",
+      "why": "IRS publishes next year's inflation-adjusted amounts in late October/early November"
+    },
+    {
+      "label": "2027 federal tax brackets (single)",
+      "quote": "Single rates are 10% up to $12,800 of taxable income, 12% above that, 22% above $52,025 and 24% above $109,125",
+      "value": "$12,800 / $52,025 / $109,125",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-10",
+      "why": "IRS publishes next year's inflation-adjusted amounts in late October/early November"
+    },
+    {
+      "label": "2027 federal tax brackets (joint)",
+      "quote": "the joint thresholds are $25,600, $104,050 and $218,250",
+      "value": "$25,600 / $104,050 / $218,250",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-10",
+      "why": "IRS publishes next year's inflation-adjusted amounts in late October/early November"
+    },
+    {
+      "label": "2027 child tax credit",
+      "quote": "The child tax credit is up to $2,300 per child for 2027",
+      "value": "$2,300",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-10",
+      "why": "IRS publishes next year's inflation-adjusted amounts in late October/early November"
+    },
+    {
+      "label": "Social Security and Medicare employee rates",
+      "quote": "Employees pay 6.2% and 1.45%",
+      "value": "6.2% / 1.45%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/taxtopics/tc751",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Statutory rates unchanged for decades"
+    },
+    {
+      "label": "2027 Social Security wage base",
+      "quote": "the Social Security part stops at $192,300 of 2027 earnings",
+      "value": "$192,300",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/taxtopics/tc751",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-20",
+      "why": "SSA announces next year's wage base in mid-October"
+    },
+    {
+      "label": "WA Cares premium rate",
+      "quote": "Washington's long-term care premium started at 0.58% of wages",
+      "value": "0.58% (ceiling)",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=50B.04.080",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "2027 rate unconfirmed; state may set a lower rate"
+    },
+    {
+      "label": "Paid Family and Medical Leave premium 2027",
+      "quote": "For 2027 it is that full 1.2% of gross wages, with employees paying 70.7% and employers 29.3%",
+      "value": "1.2%; 70.7% / 29.3%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://content.govdelivery.com/accounts/WAESD/bulletins/433525e",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "ESD sets next year's premium rate and split each autumn"
+    },
+    {
+      "label": "Seattle minimum wage",
+      "quote": "$21.30 an hour in 2026 and **$22.14 from January 1, 2027**",
+      "value": "$22.14 (2027)",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/laborstandards/ordinances/minimum-wage",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-05",
+      "why": "Rises each 1 January; next year's rate is announced in the autumn"
+    },
+    {
+      "label": "Washington state minimum wage",
+      "quote": "Washington's statewide rate for 2027 is $17.73",
+      "value": "$17.73 (2027)",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://lni.wa.gov/workers-rights/wages/minimum-wage/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-05",
+      "why": "L&I announces next year's rate by 30 September"
+    }
+  ]
+}

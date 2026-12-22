@@ -1,0 +1,265 @@
+{
+  "article": "125-moving-to-germany-from-usa",
+  "figures": [
+    {
+      "label": "US citizens may enter visa-free and apply in Germany",
+      "quote": "lets nationals of eight countries, the United States among them, enter and stay without a visa",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthv/__41.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "German residence law; can be amended by ordinance or statute at no fixed time"
+    },
+    {
+      "label": "Residence permit application deadline after entry",
+      "quote": "the application must be made within 90 days of entry",
+      "value": "90 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthv/__41.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "German residence law; can be amended by ordinance or statute at no fixed time"
+    },
+    {
+      "label": "Work only with a residence title that permits it",
+      "quote": "a foreign national may be employed only with a residence title that permits it",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthg_2004/__4a.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Core rule of the Residence Act"
+    },
+    {
+      "label": "EU Blue Card minimum salary 2026",
+      "quote": "sets the 2026 minimum gross salary at €50,700 a year",
+      "value": "€50,700",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "New amounts apply from 1 January each year via a Federal Gazette notice"
+    },
+    {
+      "label": "EU Blue Card lower salary floor 2026",
+      "quote": "A lower floor of €45,934.20 applies",
+      "value": "€45,934.20",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "New amounts apply from 1 January each year via a Federal Gazette notice"
+    },
+    {
+      "label": "Spouse German-language waiver for US citizens",
+      "quote": "waives that requirement when the person already in Germany may enter visa-free for long stays because of their nationality",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthg_2004/__30.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "German residence law; can be amended by ordinance or statute at no fixed time"
+    },
+    {
+      "label": "Anmeldung deadline",
+      "quote": "must register with the registration office within two weeks of moving in",
+      "value": "14 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/bmg/__17.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by the Federal Registration Act"
+    },
+    {
+      "label": "Landlord move-in confirmation required",
+      "quote": "obliges the landlord to confirm your move-in in writing within the same deadline",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/bmg/__19.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by the Federal Registration Act"
+    },
+    {
+      "label": "Health insurance needed for residence permit",
+      "quote": "defines a secured livelihood as one that includes adequate health insurance without public funds",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthg_2004/__2.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "German residence law; can be amended by ordinance or statute at no fixed time"
+    },
+    {
+      "label": "Tax ID: ask if not received within three months",
+      "quote": "if nothing arrives within three months you can ask for it",
+      "value": "3 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.bzst.de/EN/Private_individuals/Tax_identification_number/FAQ/faq_tin_node.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "BZSt procedure"
+    },
+    {
+      "label": "Broadcasting fee (Rundfunkbeitrag)",
+      "quote": "the fee is €18.36 a month per household",
+      "value": "€18.36",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rundfunkbeitrag.de/welcome/englisch/index_ger.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set by interstate treaty after a KEF recommendation, at no fixed date"
+    },
+    {
+      "label": "Statutory health insurance general contribution rate",
+      "quote": "| General contribution rate | 14.6% of earnings |",
+      "value": "14.6%",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/beitraege",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Set by federal ordinance each autumn for the next calendar year, effective 1 January"
+    },
+    {
+      "label": "Average additional health contribution rate",
+      "quote": "| Average additional rate (each fund sets its own) | 2.9% |",
+      "value": "2.9%",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/beitraege",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Set by federal ordinance each autumn for the next calendar year, effective 1 January"
+    },
+    {
+      "label": "Health insurance contribution ceiling",
+      "quote": "| Earnings counted up to | €5,812.50 a month / €69,750 a year |",
+      "value": "€5,812.50 / €69,750",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/beitraege",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Set by federal ordinance each autumn for the next calendar year, effective 1 January"
+    },
+    {
+      "label": "Compulsory health insurance earnings limit",
+      "quote": "| Compulsory insurance earnings limit | €77,400 a year |",
+      "value": "€77,400",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/beitraege",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Set by federal ordinance each autumn for the next calendar year, effective 1 January"
+    },
+    {
+      "label": "Basic payment account review deadline",
+      "quote": "It has ten business days from a completed application to review it and offer the account",
+      "value": "10 business days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.bafin.de/EN/verbraucherinnen-verbraucher/themen-finanzprodukte/konten-zahlungen/konten/basiskonto/basiskonto_en.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by the Payment Accounts Act"
+    },
+    {
+      "label": "Fiktionsbescheinigung not accepted as bank ID",
+      "quote": "a provisional residence document (Fiktionsbescheinigung) does not count as ID for this",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.bafin.de/EN/verbraucherinnen-verbraucher/themen-finanzprodukte/konten-zahlungen/konten/basiskonto/basiskonto_en.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "BaFin interpretation; can change"
+    },
+    {
+      "label": "SCHUFA Credit Check price",
+      "quote": "sells a \"SCHUFA Credit Check\" PDF for a one-time €29.95",
+      "value": "€29.95",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.schufa.de/en/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Commercial product price"
+    },
+    {
+      "label": "Rabies vaccination waiting period for pets",
+      "quote": "then a wait of at least 21 days",
+      "value": "21 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-germany",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by EU pet-movement regulation"
+    },
+    {
+      "label": "Nobivac NXT not accepted for EU entry",
+      "quote": "the Nobivac NXT Rabies vaccine does not meet EU entry requirements",
+      "value": "rule",
+      "asOf": "2026-09-02",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-germany",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "APHIS/EU pet-entry rule; can change by regulation at no fixed time"
+    },
+    {
+      "label": "EU health certificate validity and endorsement window",
+      "quote": "is valid for 30 days after the vet issues it, and needs USDA endorsement within 10 days of arrival in the EU",
+      "value": "30 days / 10 days",
+      "asOf": "2026-10-01",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-germany",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-01",
+      "why": "New certificate since 1 October 2026; APHIS/EU pet-entry rule; can change by regulation at no fixed time"
+    },
+    {
+      "label": "Non-commercial pet limit",
+      "quote": "five or fewer pets traveling on the same flight as the owner",
+      "value": "5 pets / 5 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-germany",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by EU pet-movement regulation"
+    },
+    {
+      "label": "Banned dog breeds",
+      "quote": "bans bringing Pit Bull Terriers, American Staffordshire Terriers, Staffordshire Bull Terriers, Bull Terriers and their crosses into Germany",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/hundverbreinfg/__2.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Federal statute; states can add breeds"
+    },
+    {
+      "label": "Driving on a US licence after taking up residence",
+      "quote": "lets you drive on a foreign license for six months after you take up normal residence",
+      "value": "6 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/fev_2010/__29.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by the Driving License Ordinance"
+    },
+    {
+      "label": "US states on the FeV Annex 11 exchange list",
+      "quote": "The annex lists car licenses from 37 states plus the District of Columbia and Puerto Rico.",
+      "value": "37 states + DC + PR",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/fev_2010/anlage_11.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Annex is amended by ordinance at no fixed time as reciprocity changes"
+    },
+    {
+      "label": "Licence exchange fee (Rhineland-Palatinate example)",
+      "quote": "charges €42.60 for a non-EU license",
+      "value": "€42.60",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99108047050002/herausgeber/RP-8939276/region/072110000000",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Local fee schedule; changes at no fixed time"
+    }
+  ]
+}

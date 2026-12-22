@@ -48,6 +48,8 @@ export const articleInclude = {
   cities: { select: { slug: true, name: true } },
   countries: { select: { slug: true, name: true } },
   featuredImage: { select: { id: true, url: true, width: true, height: true, alt: true, credit: true } },
+  // Only the soonest check is needed on the page: it sets the review date and the overdue notice.
+  figures: { select: { nextCheck: true }, orderBy: { nextCheck: "asc" }, take: 1 },
 } as const;
 
 export async function latestArticles(take = 6, where: { pillar?: Pillar; citySlug?: string; countrySlug?: string } = {}) {

@@ -1,0 +1,175 @@
+{
+  "article": "32-moving-us-to-portugal",
+  "figures": [
+    {
+      "label": "AIMA online services only in Portugal",
+      "quote": "[accessible only in Portugal](https://www.gov.uk/guidance/living-in-portugal)",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/living-in-portugal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Portuguese immigration rules change by government decision at no fixed time"
+    },
+    {
+      "label": "Residence visa before arrival (no expression of interest)",
+      "quote": "ended the \"expression of interest\" scheme on June 3, 2024",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://portugal.gov.pt/en/gc25/communication/news/ine-data-confirm-drop-in-immigration-rise",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Portuguese immigration rules change by government decision at no fixed time"
+    },
+    {
+      "label": "Residence visa validity",
+      "quote": "a residence visa is valid for 4 months",
+      "value": "4 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/travel-to-portugal-for-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Portuguese immigration rules change by government decision at no fixed time"
+    },
+    {
+      "label": "Remote-worker permit income test",
+      "quote": "earn at least four times the Portuguese minimum wage",
+      "value": "4× minimum wage",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/travel-to-portugal-for-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Minimum wage rises each January and permit rules change by decision; source page dated 2024"
+    },
+    {
+      "label": "Remote-worker permit processing and validity",
+      "quote": "the permit can take up to 90 days and is valid for up to 2 years",
+      "value": "90 days / 2 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/travel-to-portugal-for-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Portuguese immigration rules change by government decision at no fixed time"
+    },
+    {
+      "label": "Residence card renewal periods",
+      "quote": "temporary residence cards are renewed every 2 to 3 years and permanent residence documents every 5 years",
+      "value": "2–3 / 5 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/living-in-portugal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Portuguese immigration rules change by government decision at no fixed time"
+    },
+    {
+      "label": "Remote-worker travel insurance minimum",
+      "quote": "\"travel health insurance of up to 30,000 euros\"",
+      "value": "€30,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/travel-to-portugal-for-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Portuguese immigration rules change by government decision at no fixed time"
+    },
+    {
+      "label": "Portuguese tax residence tests",
+      "quote": "living there more than 183 days in a year",
+      "value": "183 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.pt/servicos/pedir-o-numero-de-identificacao-fiscal-para-pessoa-singular",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Portuguese tax law"
+    },
+    {
+      "label": "Deadline to report Portuguese address",
+      "quote": "you have 60 days to report your Portuguese address",
+      "value": "60 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Atribuicao_de_NIF_a_cidadaos_estrangeiros_nao_residentes.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Tax authority procedural rule"
+    },
+    {
+      "label": "Fiscal representative deadline",
+      "quote": "you have 15 days to appoint a fiscal representative or sign up for electronic notifications",
+      "value": "15 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Atribuicao_de_NIF_a_cidadaos_estrangeiros_nao_residentes.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Tax authority procedural rule"
+    },
+    {
+      "label": "NISS can be requested online or by employer",
+      "quote": "foreigners can request it online, and an employer that is hiring you can request it for you",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.pt/servicos/pedir-o-numero-de-identificacao-da-seguranca-social-niss-",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Service process that can be redesigned at any time"
+    },
+    {
+      "label": "Foreign earned income exclusion",
+      "quote": "maximum foreign earned income exclusion](https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion) is $132,900 per person",
+      "value": "$132,900 (2026)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "IRS sets next year's amount in its late-October inflation release"
+    },
+    {
+      "label": "Physical presence test",
+      "quote": "physical presence test](https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion) of 330 full days",
+      "value": "330 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the tax code"
+    },
+    {
+      "label": "Automatic 2-month extension for filers abroad",
+      "quote": "[automatic 2-month extension](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-automatic-2-month-extension-of-time-to-file) to June 15",
+      "value": "June 15",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-automatic-2-month-extension-of-time-to-file",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing IRS rule"
+    },
+    {
+      "label": "FBAR threshold and deadline",
+      "quote": "exceeded $10,000 at any point in the year",
+      "value": "$10,000; April 15 / Oct 15",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed in statute, not indexed"
+    },
+    {
+      "label": "Form 8938 thresholds abroad",
+      "quote": "more than $200,000 in specified foreign assets on the last day of the year or $300,000 at any time ($400,000 and $600,000 for joint filers)",
+      "value": "$200,000 / $300,000 ($400,000 / $600,000 joint)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in regulations, not indexed"
+    },
+    {
+      "label": "US-Portugal tax treaty",
+      "quote": "Portugal appears on the IRS list of [countries with a US income tax treaty]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Treaties change rarely"
+    }
+  ]
+}

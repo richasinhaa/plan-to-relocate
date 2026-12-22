@@ -1,0 +1,205 @@
+{
+  "article": "115-cost-of-living-seattle-for-indians",
+  "figures": [
+    {
+      "label": "Seattle median household income (ACS 2024)",
+      "quote": "a median household income of **$118,745** from the 2024 American Community Survey",
+      "value": "$118,745",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/opcd/population-and-demographics",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Census Bureau releases ACS 1-year estimates each September; the 2025 estimates should already be out, so update now"
+    },
+    {
+      "label": "Washington: no personal income tax (millionaires' tax from 2028)",
+      "quote": "from January 1, 2028, a 9.9% tax on Washington taxable income, calculated after a $1 million standard deduction",
+      "value": "9.9% above $1 million; none below",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/Senate/6346-S.E%20SBR%20FBR%2026.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "New law may be challenged in court or amended before it starts in 2028"
+    },
+    {
+      "label": "WA Paid Family and Medical Leave premium 2027",
+      "quote": "the premium rises to **1.2% of gross wages** on January 1, 2027, with employees paying 70.7% and employers 29.3%",
+      "value": "1.2% (employee 70.7%)",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://content.govdelivery.com/accounts/WAESD/bulletins/433525e",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "ESD sets the next year's premium rate each autumn, effective 1 January"
+    },
+    {
+      "label": "WA Cares Fund premium",
+      "quote": "lets the state set a rate no higher than 0.58%",
+      "value": "up to 0.58%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://app.leg.wa.gov/rcw/default.aspx?cite=50B.04.080",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Rate can be set below 0.58% by the state from 2026"
+    },
+    {
+      "label": "Social Security wage base and payroll tax rates 2027",
+      "quote": "employees pay 6.2% Social Security tax on wages up to $192,300 in 2027 and 1.45% Medicare tax, with an extra 0.9% withheld above $200,000",
+      "value": "6.2% to $192,300; 1.45%; +0.9% over $200,000",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.irs.gov/taxtopics/tc751",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-20",
+      "why": "SSA announces next year's wage base each October with the COLA"
+    },
+    {
+      "label": "IRS 2027 standard deduction",
+      "quote": "set the standard deduction at $16,600 for single filers and $33,200 for married couples filing jointly",
+      "value": "$16,600 / $33,200",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "IRS announces next year's inflation-adjusted amounts each October/November"
+    },
+    {
+      "label": "Federal income tax brackets 2027",
+      "quote": "Applying the 2027 brackets, with no 401(k) or pre-tax health premiums",
+      "value": "rule (2027 brackets)",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "IRS announces next year's inflation-adjusted amounts each October/November"
+    },
+    {
+      "label": "Child tax credit 2027 and SSN requirement",
+      "quote": "sets the 2027 child tax credit at up to $2,300 per child",
+      "value": "$2,300",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "IRS announces next year's inflation-adjusted amounts each October/November"
+    },
+    {
+      "label": "Seattle median gross rent, one- and two-bedroom (ACS 2024)",
+      "quote": "was **$1,917** for a one-bedroom and **$2,435** for a two-bedroom",
+      "value": "$1,917 / $2,435",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://censusreporter.org/data/table/?table=B25031&geo_ids=16000US5363000",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Census Bureau releases ACS 1-year estimates each September; the 2025 estimates should already be out, so update now"
+    },
+    {
+      "label": "Seattle median gross rent, all sizes",
+      "quote": "Across all apartment sizes the city median was $2,007.",
+      "value": "$2,007",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://censusreporter.org/data/table/?table=B25031&geo_ids=16000US5363000",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Census Bureau releases ACS 1-year estimates each September; the 2025 estimates should already be out, so update now"
+    },
+    {
+      "label": "Median rent for recent movers",
+      "quote": "paid a median of $2,126 across all sizes",
+      "value": "$2,126",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://censusreporter.org/data/table/?table=B25113&geo_ids=16000US5363000",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Census Bureau releases ACS 1-year estimates each September; the 2025 estimates should already be out, so update now"
+    },
+    {
+      "label": "Rupee exchange rate (ECB cross rate)",
+      "quote": "Rupee figures use **₹92.38 per US dollar**",
+      "value": "₹92.38",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Exchange rates move daily"
+    },
+    {
+      "label": "Seattle deposit and move-in fee limits from July 2027",
+      "quote": "limits the security deposit plus move-in fees to one month's rent, caps move-in fees at 10% of one month's rent and late fees at $10 a month",
+      "value": "1 month; 10%; $10",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "New ordinance takes effect 1 July 2027; rules could be amended before then"
+    },
+    {
+      "label": "Washington rent increase cap",
+      "quote": "caps increases at 7% plus inflation, up to 10%",
+      "value": "7% + CPI, max 10%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State law; the annual cap figure is recalculated with inflation"
+    },
+    {
+      "label": "Seattle notice for housing cost increases",
+      "quote": "Seattle requires 180 days' notice",
+      "value": "180 days (state 90)",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "City ordinance, amended at no fixed time"
+    },
+    {
+      "label": "King County Metro adult ORCA fare and PugetPass",
+      "quote": "A monthly PugetPass with a $3.00 trip value costs **$108**, and youth aged 18 and under ride free",
+      "value": "$3.00 fare; $108 pass",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://kingcounty.gov/en/dept/metro/fares-and-payment/prices",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Fares last changed September 2025; changes set by King County Council at no fixed time"
+    },
+    {
+      "label": "USDA moderate-cost food plan (Nov 2026)",
+      "quote": "prices a moderate-cost diet at $400.20 a month for a man aged 19 to 50, $338.80 for a woman of that age",
+      "value": "$400.20 / $338.80 / $307.60 / $353.90",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "USDA updates food plan costs monthly"
+    },
+    {
+      "label": "H-4 work authorization conditions",
+      "quote": "H-4 status does not by itself allow employment",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "H-4 EAD rule is subject to litigation and possible rulemaking"
+    },
+    {
+      "label": "Seattle minimum wage 2027",
+      "quote": "Seattle's minimum wage rises to $22.14 an hour on January 1, 2027",
+      "value": "$22.14",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.seattle.gov/laborstandards/ordinances/minimum-wage",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "Seattle announces the next year's inflation-adjusted rate each autumn, effective 1 January"
+    },
+    {
+      "label": "UW 2026–27 non-resident graduate cost of attendance",
+      "quote": "totals **$61,668**: $33,555 tuition and fees (graduate tier 1)",
+      "value": "$61,668",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.washington.edu/financialaid/getting-started/cost-of-attendance/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "UW publishes next academic year's cost of attendance before autumn term"
+    }
+  ]
+}

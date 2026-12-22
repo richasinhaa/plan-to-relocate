@@ -1,0 +1,185 @@
+{
+  "article": "103-social-security-number-newcomer",
+  "figures": [
+    {
+      "label": "Who can be assigned an SSN (work authorization or valid nonwork reason)",
+      "quote": "noncitizens lawfully admitted for permanent residence, or under another authority that lets them work in the US",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ecfr.gov/current/title-20/section-422.104",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Federal regulation; amended by rulemaking"
+    },
+    {
+      "label": "Visa classes work-authorized without EAD (H-1B, L-1, J-1; E/L spouses)",
+      "quote": "including H-1B, L-1 and J-1",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110211420",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "DHS employment-authorization rules change by rulemaking or court decision"
+    },
+    {
+      "label": "H-4 spouses need EAD (category C-26)",
+      "quote": "for an H-4 spouse of an H-1B worker, the EAD shows category C-26",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110211420",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "H-4 EAD rule has been subject to litigation and proposed changes"
+    },
+    {
+      "label": "Invalid nonwork reasons (tax, ID, banking)",
+      "quote": "includes federal and state tax, a driver's license or state ID, and banking",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110211615",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "SSA revises its POMS instructions and immigration-linked processes at no fixed time"
+    },
+    {
+      "label": "Enumeration at Entry via DS-260",
+      "quote": "You ask for a number or a replacement card when completing the immigrant visa application (Form DS-260).",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110205600",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "SSA revises its POMS instructions and immigration-linked processes at no fixed time"
+    },
+    {
+      "label": "Immigrant visa card follow-up window",
+      "quote": "has not arrived within three weeks of arriving in the US",
+      "value": "3 weeks",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110205600",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "SSA revises its POMS instructions and immigration-linked processes at no fixed time"
+    },
+    {
+      "label": "Enumeration Beyond Entry card timing",
+      "quote": "about 14 days after they receive their DHS document",
+      "value": "about 14 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110205700",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "SSA revises its POMS instructions and immigration-linked processes at no fixed time"
+    },
+    {
+      "label": "Online SSN application: age and document deadline",
+      "quote": "within 45 calendar days, or start again",
+      "value": "18+; 45 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110205635",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "SSA revises its POMS instructions and immigration-linked processes at no fixed time"
+    },
+    {
+      "label": "In-person interview age for original SSN",
+      "quote": "Anyone aged 12 or older applying for an original number must have an in-person interview",
+      "value": "12",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110205635",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "SSA revises its POMS instructions and immigration-linked processes at no fixed time"
+    },
+    {
+      "label": "SSA phone numbers",
+      "quote": "by phone on 800-772-1213 (TTY 800-325-0778)",
+      "value": "800-772-1213",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/publications/p15",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing SSA national number"
+    },
+    {
+      "label": "Evidence requirements (age, identity, status)",
+      "quote": "Under [20 CFR 422.107](https://www.ecfr.gov/current/title-20/section-422.107) you need convincing evidence of three things",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ecfr.gov/current/title-20/section-422.107",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Federal regulation; amended by rulemaking"
+    },
+    {
+      "label": "F-1 student SSN documents",
+      "quote": "F-1 students need more: their I-20 and a letter from the designated school official",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ecfr.gov/current/title-20/section-422.107",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "SSA revises its POMS instructions and immigration-linked processes at no fixed time"
+    },
+    {
+      "label": "SSN card processing time",
+      "quote": "the card should arrive by mail within two weeks of the office submitting a complete application",
+      "value": "2 weeks",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110205100",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Processing times vary with SSA staffing; manual page dates from 2009"
+    },
+    {
+      "label": "No fee for original Social Security card",
+      "quote": "did not list a charge for an original card",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/publications/p15",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "SSN cards have long been free"
+    },
+    {
+      "label": "Payroll 'Applied For' on Form W-2",
+      "quote": "they enter \"Applied For\" on a paper form (or zeros when filing electronically)",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/publications/p15",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "IRS reissues Publication 15 every year for the new tax year"
+    },
+    {
+      "label": "ITIN not needed by work-visa nonresidents",
+      "quote": "a nonresident with a US work visa does not need one, because they qualify for an SSN",
+      "value": "rule",
+      "asOf": "2026-10-28",
+      "sourceUrl": "https://www.irs.gov/individuals/individual-taxpayer-identification-number",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-28",
+      "why": "IRS ITIN policy updated at no fixed time"
+    },
+    {
+      "label": "Bank TIN requirement and under-6-month W-8 exemption",
+      "quote": "financial institutions generally need a taxpayer identification number (an SSN or an ITIN) for accounts and loans",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110211615",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Federal customer-identification rules; bank policies vary"
+    },
+    {
+      "label": "California: passport accepted instead of SSN on rental applications",
+      "quote": "applicants can offer a passport instead",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.dre.ca.gov/publications/ResourceGuidebook/2026_Landlord_Tenant_Guide.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-22",
+      "why": "California DRE publishes a new tenant guide edition yearly"
+    }
+  ]
+}

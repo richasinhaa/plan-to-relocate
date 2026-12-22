@@ -1,0 +1,235 @@
+{
+  "article": "129-cost-of-living-toronto-international-students",
+  "figures": [
+    {
+      "label": "TMU off-campus rent estimate",
+      "quote": "puts off-campus rent at CAD 15,000 to 21,000+ for 12 months",
+      "value": "CAD 15,000–21,000+ / year",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.torontomu.ca/international/admissions/paying-for-your-education/tuition-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Universities publish next academic year's costs in spring; 2027–28 figures replace these"
+    },
+    {
+      "label": "TMU food and personal estimates",
+      "quote": "Its food figure of CAD 5,565 to 7,571 and personal expenses of CAD 3,200 to 5,600 cover the academic year",
+      "value": "CAD 5,565–7,571 / CAD 3,200–5,600",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.torontomu.ca/international/admissions/paying-for-your-education/tuition-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Universities publish next academic year's costs in spring; 2027–28 figures replace these"
+    },
+    {
+      "label": "TMU international tuition",
+      "quote": "runs from CAD 38,693 to CAD 44,675 a year",
+      "value": "CAD 38,693–44,675",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.torontomu.ca/international/admissions/paying-for-your-education/tuition-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Universities publish next academic year's costs in spring; 2027–28 figures replace these"
+    },
+    {
+      "label": "TMU all-in annual estimate",
+      "quote": "comes to CAD 62,435 to CAD 88,029",
+      "value": "CAD 62,435–88,029",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.torontomu.ca/international/admissions/paying-for-your-education/tuition-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Universities publish next academic year's costs in spring; 2027–28 figures replace these"
+    },
+    {
+      "label": "TMU books estimate",
+      "quote": "Books alone range from CAD 1,500 to 6,700 by program at TMU",
+      "value": "CAD 1,500–6,700",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.torontomu.ca/international/admissions/paying-for-your-education/tuition-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Universities publish next academic year's costs in spring; 2027–28 figures replace these"
+    },
+    {
+      "label": "U of T books suggestion",
+      "quote": "suggests budgeting CAD 1,000 to 2,000 a year",
+      "value": "CAD 1,000–2,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://future.utoronto.ca/other-costs-university",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Universities publish next academic year's costs in spring; 2027–28 figures replace these"
+    },
+    {
+      "label": "U of T residence fee range (St. George)",
+      "quote": "from CAD 13,645 at Innis College",
+      "value": "CAD 13,645 to CAD 24,335–29,700",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://future.utoronto.ca/housing",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Universities publish next academic year's costs in spring; 2027–28 figures replace these"
+    },
+    {
+      "label": "CampusOne 12-month lease",
+      "quote": "charges CAD 30,380 to 37,848 on a 12-month lease",
+      "value": "CAD 30,380–37,848",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://future.utoronto.ca/housing",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Private affiliated building; prices move with the rental market"
+    },
+    {
+      "label": "U of T first-year residence guarantee deadlines",
+      "quote": "apply on the residence portal by March 31 and accept their offer by June 2",
+      "value": "March 31 / June 2",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://future.utoronto.ca/housing",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Deadlines are reset each admissions cycle"
+    },
+    {
+      "label": "UC residence: Whitney Hall double",
+      "quote": "A double room in Whitney Hall with the standard meal plan costs CAD 16,548",
+      "value": "CAD 16,548",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.uc.utoronto.ca/students-current-students-residence-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Universities publish next academic year's costs in spring; 2027–28 figures replace these"
+    },
+    {
+      "label": "UC residence: Morrison Hall single",
+      "quote": "a single in Morrison Hall with the large plan costs CAD 21,236",
+      "value": "CAD 21,236",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.uc.utoronto.ca/students-current-students-residence-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Universities publish next academic year's costs in spring; 2027–28 figures replace these"
+    },
+    {
+      "label": "UC meal plan balances",
+      "quote": "CAD 6,110 to spend on the standard plan, CAD 6,923 on the large",
+      "value": "CAD 6,110 / CAD 6,923",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.uc.utoronto.ca/students-current-students-residence-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Universities publish next academic year's costs in spring; 2027–28 figures replace these"
+    },
+    {
+      "label": "UC residence deposits",
+      "quote": "two CAD 1,000 residence deposits",
+      "value": "2 × CAD 1,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.uc.utoronto.ca/students-current-students-residence-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Universities publish next academic year's costs in spring; 2027–28 figures replace these"
+    },
+    {
+      "label": "CAD/INR exchange rate",
+      "quote": "We converted at **₹64.10 per CAD**",
+      "value": "₹64.10",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Exchange rates move daily"
+    },
+    {
+      "label": "TTC adult fare (PRESTO/bank card)",
+      "quote": "an adult fare is CAD 3.30",
+      "value": "CAD 3.30",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes/Fares-types-and-discounts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "TTC fare changes usually take effect in early January"
+    },
+    {
+      "label": "TTC fare cap",
+      "quote": "after 47 fares in a calendar month the rest are free",
+      "value": "47 fares",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "TTC fare changes usually take effect in early January"
+    },
+    {
+      "label": "TTC post-secondary monthly pass",
+      "quote": "**Post-Secondary Student Monthly Pass at CAD 128.15**",
+      "value": "CAD 128.15",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "TTC fare changes usually take effect in early January"
+    },
+    {
+      "label": "UHIP annual premium",
+      "quote": "at **CAD 948**, including 8% tax",
+      "value": "CAD 948",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://uhip.ca/get-started/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-08-01",
+      "why": "UHIP sets new rates for each September–August plan year"
+    },
+    {
+      "label": "UHIP part-year and dependant premiums",
+      "quote": "it is CAD 632 for a January 2027 start and CAD 316 for May 2027",
+      "value": "CAD 632 / CAD 316 / CAD 1,896",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://uhip.ca/get-started/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-08-01",
+      "why": "UHIP sets new rates for each September–August plan year"
+    },
+    {
+      "label": "IRCC study permit funds minimum",
+      "quote": "**CAD 23,448 per person, effective September 1, 2026**",
+      "value": "CAD 23,448",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.torontomu.ca/content/ryerson/international/student-support/immigration/study-permit/faq-study-permit-requirements.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC revises the requirement by announcement; not confirmed on canada.ca"
+    },
+    {
+      "label": "Off-campus work limit in session",
+      "quote": "can work up to 24 hours per week while classes are in session",
+      "value": "24 hours/week",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/questions-answers-by-topic.asp?top=15",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC policy changes at no fixed time"
+    },
+    {
+      "label": "Unlimited break work limits",
+      "quote": "unlimited off-campus work during breaks is capped at 180 days a calendar year",
+      "value": "7-day breaks; 180 days/year",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/questions-answers-by-topic.asp?top=15",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC policy changes at no fixed time"
+    },
+    {
+      "label": "Ontario minimum wage",
+      "quote": "CAD 17.95 an hour from October 1, 2026 to September 30, 2027",
+      "value": "CAD 17.95",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-05",
+      "why": "Ontario announces the October rate by 1 April each year"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "article": "20-renting-in-amsterdam-guide",
+  "figures": [
+    {
+      "label": "2026 rent segment limits",
+      "quote": "| 2026 | up to €932.93 (up to 143 points) | €932.93 to €1,228.07 (144 to 186 points) | over €1,228.07 and 187+ points |",
+      "value": "€932.93 / €1,228.07",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/huurwoning-zoeken/wat-is-het-verschil-tussen-een-sociale-huurwoning-een-middenhuurwoning-en-een-huurwoning-in-de-vrije-sector",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Limits are indexed each 1 January; from 2027 the article's 2026 lead figures are superseded"
+    },
+    {
+      "label": "2027 rent segment limits",
+      "quote": "| 2027 | up to €959.71 | €959.71 to €1,263.32 | over €1,263.32 and 187+ points |",
+      "value": "€959.71 / €1,263.32",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/huurwoning-zoeken/wat-is-het-verschil-tussen-een-sociale-huurwoning-een-middenhuurwoning-en-een-huurwoning-in-de-vrije-sector",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Apply from 1 January 2027; confirm they took effect as published"
+    },
+    {
+      "label": "Points thresholds for mid-rent",
+      "quote": "extended this to mid-rent homes (144 to 186 points) for contracts signed on or after 1 July 2024",
+      "value": "144–186 points",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.volkshuisvestingnederland.nl/wat-betekent-de-wet-betaalbare-huur-voor-mij/info/veelgestelde-vragen",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by the Affordable Rent Act; changes only by legislation"
+    },
+    {
+      "label": "Social housing income limits",
+      "quote": "households earning up to €51,537 (one person) or €56,910 (more than one person)",
+      "value": "€51,537 / €56,910",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.government.nl/themes/building-and-housing/housing/rented-housing",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Income limits are indexed each 1 January"
+    },
+    {
+      "label": "Social housing allocation share",
+      "quote": "let 92.5% of vacant social homes",
+      "value": "92.5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.government.nl/themes/building-and-housing/housing/rented-housing",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by government rules at no fixed time"
+    },
+    {
+      "label": "Huurcommissie fee",
+      "quote": "most proceedings cost €25 for a private person and €500 for a company or organisation",
+      "value": "€25 / €500",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.government.nl/themes/building-and-housing/housing/rented-housing",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Fees set by government decision"
+    },
+    {
+      "label": "Deadline to challenge free-sector starting rent",
+      "quote": "only within six months of the tenancy starting",
+      "value": "6 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.government.nl/themes/building-and-housing/housing/rented-housing/step-by-step-plan-for-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Statutory deadline; changes only by legislation"
+    },
+    {
+      "label": "Deposit cap",
+      "quote": "**deposit is capped at two months' basic rent**",
+      "value": "2 months' basic rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Statutory rule since July 2023"
+    },
+    {
+      "label": "Deposit return deadlines",
+      "quote": "return it within 14 days of the tenancy ending, or within 30 days",
+      "value": "14 / 30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Statutory rule since July 2023"
+    },
+    {
+      "label": "No agency fee when agent acts for landlord",
+      "quote": "if the agent works for the landlord, you pay no agency fee",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/welke-extra-kosten-mag-verhuurder-bij-een-huurcontract-vragen",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing rule; changes only by legislation"
+    },
+    {
+      "label": "Permanent contracts by default",
+      "quote": "new tenants get a permanent (indefinite) contract in almost all cases",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/huurwoning-zoeken/wanneer-kan-ik-tijdelijk-huren",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Cabinet proposed changes in December 2026; consultation planned early 2027"
+    },
+    {
+      "label": "Temporary contract maximum",
+      "quote": "Temporary contracts last at most two years",
+      "value": "2 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/huurwoning-zoeken/wanneer-kan-ik-tijdelijk-huren",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Cabinet proposed changes in December 2026; consultation planned early 2027"
+    },
+    {
+      "label": "Proposed short-stay limit",
+      "quote": "limiting the short-stay exception",
+      "value": "30 nights (proposal)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/meer-ruimte-voor-tijdelijke-verhuur-waar-het-knelt-vast-huurcontract-blijft-norm",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Proposal only; watch for the early-2027 consultation and bill"
+    },
+    {
+      "label": "Max rent increase 2027: free sector",
+      "quote": "| Free sector | 4.1% (cap applies until 1 May 2029) | 1 January 2027 | 4.4% |",
+      "value": "4.1%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/maximale-huurverhoging-2027-vrije-sector-41-middenhuur-52-en-sociale-sector-37",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "Government announces next year's maximum in December"
+    },
+    {
+      "label": "Max rent increase 2027: mid-rent",
+      "quote": "| Mid-rent | 5.2% | 1 January 2027 | 6.1% |",
+      "value": "5.2%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/maximale-huurverhoging-2027-vrije-sector-41-middenhuur-52-en-sociale-sector-37",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "Government announces next year's maximum in December"
+    },
+    {
+      "label": "Max rent increase 2027: social rent",
+      "quote": "| Social rent | 3.7% in most cases, still to be formally published in the Staatscourant | 1 July 2027 | 4.1% |",
+      "value": "3.7%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/maximale-huurverhoging-2027-vrije-sector-41-middenhuur-52-en-sociale-sector-37",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Awaiting formal publication in the Staatscourant"
+    },
+    {
+      "label": "Amsterdam average rents by segment",
+      "quote": "| Social rent (up to €900) | 46% | €620 |",
+      "value": "€620 / €1,039 / €1,787",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Municipal housing survey results; replace when a newer survey is published"
+    },
+    {
+      "label": "Amsterdam recent movers' average rent",
+      "quote": "households that had recently moved paid an average basic rent of €1,213",
+      "value": "€1,213",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Municipal housing survey results; replace when a newer survey is published"
+    },
+    {
+      "label": "Recent movers' rent share of income",
+      "quote": "Recent movers spent 32% of household income on rent",
+      "value": "32%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Municipal housing survey results; replace when a newer survey is published"
+    },
+    {
+      "label": "Annual rent rise (CBS)",
+      "quote": "rents in July 2026 were 4.4% higher than a year earlier nationally, 4.5% higher in the free sector and 4.3% higher in the municipality of Amsterdam",
+      "value": "4.4% / 4.5% / 4.3%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cbs.nl/nl-nl/nieuws/2026/36/woninghuur-stijgt-gemiddeld-met-4-4-procent",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-15",
+      "why": "CBS publishes the annual July rent increase each September"
+    },
+    {
+      "label": "BRP registration deadline",
+      "quote": "must register in the BRP within five days of arriving",
+      "value": "4 months / 5 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.government.nl/themes/government-and-democracy/personal-data/question-and-answer/when-should-i-register-with-the-personal-records-database-as-a-resident",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing statutory rule"
+    }
+  ]
+}

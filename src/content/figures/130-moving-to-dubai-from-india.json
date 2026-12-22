@@ -1,0 +1,245 @@
+{
+  "article": "130-moving-to-dubai-from-india",
+  "figures": [
+    {
+      "label": "Minimum salary to sponsor family",
+      "quote": "a minimum salary of AED 4,000 (UAE dirhams) a month, or AED 3,000 plus accommodation",
+      "value": "AED 4,000 / AED 3,000 + accommodation",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-family-members",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "UAE immigration rule set by ICP/GDRFA; can change at any time"
+    },
+    {
+      "label": "Family members a resident can sponsor",
+      "quote": "may sponsor a spouse, unmarried daughters, sons under 25 and children with special needs",
+      "value": "rule (sons under 25)",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-family-members",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "UAE immigration rule set by ICP/GDRFA; can change at any time"
+    },
+    {
+      "label": "Medical fitness test age",
+      "quote": "Everyone in the family who has turned 18 must pass a medical fitness test",
+      "value": "18",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-family-members",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "UAE immigration rule set by ICP/GDRFA; can change at any time"
+    },
+    {
+      "label": "Grace period after sponsor's visa is cancelled",
+      "quote": "with a six-month grace period to obtain a new permit",
+      "value": "six months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-family-members",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "UAE immigration rule set by ICP/GDRFA; can change at any time"
+    },
+    {
+      "label": "Employment contract registration deadline",
+      "quote": "the offer is registered as your employment contract, within 14 days",
+      "value": "14 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Job-offers-and-the-employment-process",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "MoHRE rule; changed by ministerial decision"
+    },
+    {
+      "label": "MoHRE work permit validity",
+      "quote": "A permit to recruit a worker from outside the UAE is valid for two years",
+      "value": "two years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "MoHRE rule; changed by ministerial decision"
+    },
+    {
+      "label": "MoHRE work permit fee range",
+      "quote": "costs between AED 250 and AED 3,450",
+      "value": "AED 250 to AED 3,450",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "MoHRE fee schedule; changed by ministerial decision"
+    },
+    {
+      "label": "Work Bundle processing time",
+      "quote": "cut processing from 30 working days to 5",
+      "value": "5 working days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Government processing time; can change at any time"
+    },
+    {
+      "label": "Indian Emigration Clearance for ECR passports",
+      "quote": "need Emigration Clearance to go abroad for work to 19 designated countries",
+      "value": "rule (19 countries incl. UAE)",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.mea.gov.in/images/pdf/01-Overview-of-work-of-Overseas-Employment-21-04-2026.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Indian government emigration rule; can change at any time"
+    },
+    {
+      "label": "UAE not party to Apostille Convention",
+      "quote": "the UAE did not appear on it",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Changes only if the UAE accedes to the Convention"
+    },
+    {
+      "label": "MEA attestation service provider charges",
+      "quote": "The providers charge INR 84 per document plus INR 3 per scanned page; the e-Sanad route costs INR 56 a document for Speed Post",
+      "value": "INR 84 / INR 3 / INR 56",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.mea.gov.in/apostille-menu",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "MEA and outsourced provider fees; changed at no fixed time"
+    },
+    {
+      "label": "MEA normal attestation fee",
+      "quote": "The MEA charges nothing for normal attestation",
+      "value": "nil",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.mea.gov.in/apostille-menu",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "MEA fee policy; changed at no fixed time"
+    },
+    {
+      "label": "UAE MoFA courier collection time",
+      "quote": "a MoFA-approved courier collects the original within 24 hours",
+      "value": "24 hours",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.mofa.gov.ae/en/Missions/New-Delhi/Services/Services-for-Individuals/Attestation-Information",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Service standard; can change at any time"
+    },
+    {
+      "label": "Dubai Health medical fitness centres and premium turnaround",
+      "quote": "runs 25 Medical Fitness Centers; its premium service returns results in 6 to 24 hours",
+      "value": "25 centres / 6 to 24 hours",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dubaihealth.ae/medical-fitness-centers",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Service network and timing set by Dubai Health"
+    },
+    {
+      "label": "Sponsors must insure dependents in Dubai",
+      "quote": "sponsors must insure their resident dependents",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Dubai health insurance law; changed by government decision"
+    },
+    {
+      "label": "Dubai Education Cost Index 2025-26",
+      "quote": "KHDA set at 2.35% for for-profit schools in 2025-26",
+      "value": "2.35%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/school-fees",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "KHDA sets the fee framework for each academic year at no fixed date"
+    },
+    {
+      "label": "Dubai private school fee freeze 2026-27",
+      "quote": "no fee increase for private schools in the emirate for the 2026-27 academic year",
+      "value": "0% (frozen)",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://mediaoffice.ae/en/news/2026/may/22-05/under-hamdan-bin-mohammeds-directives-khda-confirms-no-fee-increase",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "KHDA announces the 2027-28 fee decision at no fixed date"
+    },
+    {
+      "label": "Ejari registration fee",
+      "quote": "AED 177.75 through the Dubai REST app or website and AED 220 at a Real Estate Trustee Center",
+      "value": "AED 177.75 / AED 220",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dubailand.gov.ae/en/eservices/register-renew-tenancy-contract",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "DLD fee; changed by government decision"
+    },
+    {
+      "label": "Broker commission cap",
+      "quote": "brokers may charge up to 5% of the total rent",
+      "value": "5%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Market practice and regulation; can change"
+    },
+    {
+      "label": "Dubai Municipality housing fee",
+      "quote": "Dubai Municipality's housing fee, 5% of the yearly rent",
+      "value": "5%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing municipal fee"
+    },
+    {
+      "label": "Dubai rent increase caps at renewal",
+      "quote": "no increase if it is less than 10% below, rising in steps to a maximum 20% if it is more than 40% below",
+      "value": "0% to 20%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dubailand.gov.ae/media/z2dn3gtr/rental-increase-decree-43-in-dubai.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by Decree No. 43 of 2013; long-standing"
+    },
+    {
+      "label": "Average two-bedroom rent, Dubai Sports City and JVC",
+      "quote": "AED 82,185 in Dubai Sports City and AED 98,051 in Jumeirah Village Circle (JVC)",
+      "value": "AED 82,185 / AED 98,051",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.engelvoelkers.com/ae/en/resources/what-is-the-average-apartment-rental-in-dubai",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Third-party rent estimate; moves with the market"
+    },
+    {
+      "label": "AED-USD peg",
+      "quote": "pegged to the US dollar at AED 3.6725",
+      "value": "AED 3.6725",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.imf.org/-/media/files/publications/cr/2025/english/1areea2025001-source-pdf.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Fixed peg held since 1997"
+    },
+    {
+      "label": "ECB reference rates, USD and INR per euro",
+      "quote": "were USD 1.0707 and INR 98.9060 per euro",
+      "value": "USD 1.0707 / INR 98.9060",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-inr.en.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Exchange rates move daily"
+    }
+  ]
+}

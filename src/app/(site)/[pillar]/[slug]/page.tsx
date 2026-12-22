@@ -8,7 +8,8 @@ import { ArticleCard, Container, Disclaimer, LinkCard } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { JsonLd } from "@/components/json-ld";
 import { AdSlot } from "@/components/ads";
-import { AuthorBox, Byline, CheckedPanel, Faqs, SourcesList } from "@/components/article/parts";
+import { AuthorBox, Byline, CheckedPanel, Faqs, SourcesList, StaleNotice } from "@/components/article/parts";
+import { dueDate, isOverdue } from "@/lib/freshness";
 import { CommentForm, LikeButton, ShareButtons } from "@/components/article/engage";
 import { CommercialDisclosure } from "@/components/services";
 import { partnerSlugs } from "@/components/prose";
@@ -70,6 +71,7 @@ export default async function ArticlePage({ params }: Props) {
   const [first, second] = splitBody(a.body);
   const faqs = (Array.isArray(a.faqs) ? a.faqs : []) as { q: string; a: string }[];
   const updated = a.lastSubstantiveAt ?? a.publishedAt;
+  const due = dueDate(a.reviewBy, a.figures);
 
   const linkedPartners = [...partnerSlugs(a.body), ...[...a.body.matchAll(/\]\(\/go\/([a-z0-9-]+)\/?\)/g)].map((m) => m[1])];
   const [likeCount, comments, commercial] = await Promise.all([
@@ -110,6 +112,7 @@ export default async function ArticlePage({ params }: Props) {
             <a href="#share" className="hover:text-navy-900">Share</a>
           </div>
 
+          {isOverdue(due) && <StaleNotice checkedAt={a.factCheckedAt ?? updated} />}
           <SeriesBadge pillar={pillar} slug={slug} />
 
           {a.featuredImage && (
@@ -147,7 +150,7 @@ export default async function ArticlePage({ params }: Props) {
           <SeriesNav pillar={pillar} slug={slug} className="mt-10" />
           <CalculatorCta pillar={a.pillar} className="mt-10" />
           <Faqs faqs={faqs} />
-          <CheckedPanel sources={a.sources} checkedAt={a.factCheckedAt} reviewBy={a.reviewBy} updated={updated} />
+          <CheckedPanel sources={a.sources} checkedAt={a.factCheckedAt} reviewBy={due} updated={updated} />
           <SourcesList sources={a.sources} />
           {a.author && <AuthorBox author={a.author} />}
           <Disclaimer>

@@ -1,0 +1,235 @@
+{
+  "article": "114-cost-of-living-new-york-indian-students",
+  "figures": [
+    {
+      "label": "INR per USD cross rate (ECB)",
+      "quote": "We converted at **₹92.38 per US dollar**",
+      "value": "₹92.38",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Exchange rates move daily"
+    },
+    {
+      "label": "NYC median gross rent, recent movers",
+      "quote": "tenants who moved in during 2023 or later paid a median of **$2,538**",
+      "value": "$2,538",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Rent Guidelines Board publishes its Income and Affordability Study each spring"
+    },
+    {
+      "label": "NYC median gross rent, all tenants",
+      "quote": "the median gross rent was $1,811 a month",
+      "value": "$1,811",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Rent Guidelines Board publishes its Income and Affordability Study each spring"
+    },
+    {
+      "label": "Median contract rent, Manhattan and Bronx",
+      "quote": "highest in Manhattan ($2,096) and lowest in the Bronx ($1,291)",
+      "value": "$2,096 / $1,291",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Rent Guidelines Board publishes its Income and Affordability Study each spring"
+    },
+    {
+      "label": "CUNY SPH 2026–27 housing and meals budget",
+      "quote": "lists housing at $20,124, meals at $4,550, medical at $2,334",
+      "value": "$20,124 / $4,550 / $2,334",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://sph.cuny.edu/student-services/financial-aid/cost-of-attendance",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Colleges set a new cost of attendance for each academic year"
+    },
+    {
+      "label": "CUNY SPH 2026–27 other allowances",
+      "quote": "personal costs at $2,884, transportation at $1,190, and books and supplies at $1,500",
+      "value": "$2,884 / $1,190 / $1,500",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://sph.cuny.edu/student-services/financial-aid/cost-of-attendance",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Colleges set a new cost of attendance for each academic year"
+    },
+    {
+      "label": "Teachers College 2026–27 housing and food",
+      "quote": "It puts housing and food at $29,140 (about $3,238 a month)",
+      "value": "$29,140",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.tc.columbia.edu/admission/financial-aid/cost-of-attendance--tuition/your-cost-of-attendance/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Colleges set a new cost of attendance for each academic year"
+    },
+    {
+      "label": "Teachers College 2026–27 transport, personal, books",
+      "quote": "transportation at $1,989 ($221 a month), personal expenses at $9,857 ($1,095 a month) and books at $1,266",
+      "value": "$1,989 / $9,857 / $1,266",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.tc.columbia.edu/admission/financial-aid/cost-of-attendance--tuition/your-cost-of-attendance/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Colleges set a new cost of attendance for each academic year"
+    },
+    {
+      "label": "Columbia health insurance and health fee",
+      "quote": "Columbia health insurance is $7,248 for the year",
+      "value": "$7,248 + $1,518 fee",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.tc.columbia.edu/admission/financial-aid/cost-of-attendance--tuition/your-cost-of-attendance/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Insurance and fees are reset for each academic year"
+    },
+    {
+      "label": "Teachers College I-20 proof of funds",
+      "quote": "$41,368 for tuition and fees plus $51,474 for living expenses, a total of $92,842 for 2026–27",
+      "value": "$92,842",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.tc.columbia.edu/international/new-students/visa-basics",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "College resets the I-20 funding figure each academic year"
+    },
+    {
+      "label": "MTA subway and bus fare",
+      "quote": "puts the standard fare at **$3** on subways and local, limited and Select Bus Service buses",
+      "value": "$3",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.mta.info/fares-tolls/subway-bus",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "MTA board votes fare changes at no fixed date"
+    },
+    {
+      "label": "OMNY seven-day fare cap",
+      "quote": "you never pay more than **$35 in any seven-day period**",
+      "value": "$35",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.mta.info/fares-tolls/subway-bus",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "MTA board votes fare changes at no fixed date"
+    },
+    {
+      "label": "MetroCard sales ended",
+      "quote": "Since January 1, 2026, MetroCards can no longer be bought or refilled",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.mta.info/fares-tolls/subway-bus",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Completed phase-out"
+    },
+    {
+      "label": "USDA low-cost food plan, adults 19–50",
+      "quote": "prices a low-cost diet for a man aged 19 to 50 at $319.30 a month, and $277.90 for a woman",
+      "value": "$319.30 / $277.90",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "USDA publishes food plan costs monthly"
+    },
+    {
+      "label": "USDA single-person adjustment",
+      "quote": "USDA suggests adding 20% for someone living alone",
+      "value": "20%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing USDA methodology"
+    },
+    {
+      "label": "City College non-resident tuition per credit",
+      "quote": "**$855 per credit** for graduate degree study and $620 per credit for undergraduates",
+      "value": "$855 / $620",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ccny.cuny.edu/bursar/tuition-listing-fall-2026-spring-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "CUNY sets tuition for each academic year"
+    },
+    {
+      "label": "Teachers College tuition per credit",
+      "quote": "Teachers College estimates **$2,216 per credit** for 2026–27",
+      "value": "$2,216",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.tc.columbia.edu/admission/financial-aid/cost-of-attendance--tuition/your-cost-of-attendance/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "College sets tuition for each academic year"
+    },
+    {
+      "label": "F-1 on-campus work limit",
+      "quote": "limit on-campus employment to **20 hours a week while school is in session**",
+      "value": "20 hours a week",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Federal immigration regulation, changed at no fixed time"
+    },
+    {
+      "label": "F-1 on-campus start limit",
+      "quote": "a new student may not start an on-campus job more than 30 days before classes begin",
+      "value": "30 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Federal immigration regulation, changed at no fixed time"
+    },
+    {
+      "label": "F-1 off-campus work eligibility",
+      "quote": "which the rules tie to at least one full academic year in F-1 status",
+      "value": "1 academic year",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Federal immigration regulation, changed at no fixed time"
+    },
+    {
+      "label": "New York City minimum wage",
+      "quote": "New York City's minimum wage is $17.00 an hour",
+      "value": "$17.00",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dol.ny.gov/minimum-wage-0",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "Indexed rate for 1 January 2028 is announced in the autumn"
+    },
+    {
+      "label": "F-1 FICA exemption",
+      "quote": "are exempt from Social Security and Medicare tax on on-campus work of up to 20 hours a week (40 during summer vacation)",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-student-liability-for-social-security-and-medicare-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in the Internal Revenue Code"
+    },
+    {
+      "label": "Nonresident alien five-calendar-year rule",
+      "quote": "generally those in the US for fewer than five calendar years",
+      "value": "5 calendar years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-student-liability-for-social-security-and-medicare-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in the Internal Revenue Code"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "article": "26-cost-to-move-abroad",
+  "figures": [
+    {
+      "label": "UK Skilled Worker visa fee (≤3 years)",
+      "quote": "£819 per person where the certificate of sponsorship covers three years or less",
+      "value": "£819",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office changes immigration fees by statutory instrument at no fixed time"
+    },
+    {
+      "label": "UK Skilled Worker visa fee (>3 years)",
+      "quote": "or £1,618 for longer",
+      "value": "£1,618",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office changes immigration fees by statutory instrument at no fixed time"
+    },
+    {
+      "label": "Immigration Health Surcharge",
+      "quote": "£1,035 a year for most applicants and £776 a year for children under 18",
+      "value": "£1,035 / £776 a year",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Set by government decision at no fixed time"
+    },
+    {
+      "label": "UK priority visa services",
+      "quote": "The priority visa service adds £500, super priority £1,000",
+      "value": "£500 / £1,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office changes immigration fees by statutory instrument at no fixed time"
+    },
+    {
+      "label": "Skilled Worker maintenance funds",
+      "quote": "[at least £1,270 in the bank](https://www.gov.uk/skilled-worker-visa/how-much-it-costs), held for 28 days in a row",
+      "value": "£1,270 for 28 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Set in the Immigration Rules; changes with rule updates"
+    },
+    {
+      "label": "Canada economic PR fee",
+      "quote": "costs CAD 1,590 for the principal applicant and the same for a spouse or partner",
+      "value": "CAD 1,590",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC revises fees at no fixed time; some are indexed (check fee list)"
+    },
+    {
+      "label": "Canada PR dependent child fee",
+      "quote": "plus CAD 270 per dependent child",
+      "value": "CAD 270",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC revises fees at no fixed time; some are indexed (check fee list)"
+    },
+    {
+      "label": "Canada work permit fee",
+      "quote": "A work permit is CAD 155 per person",
+      "value": "CAD 155",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC revises fees at no fixed time; some are indexed (check fee list)"
+    },
+    {
+      "label": "Canada biometrics fee",
+      "quote": "Biometrics cost CAD 85 per person, or CAD 170 at most for a family",
+      "value": "CAD 85 / CAD 170",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC revises fees at no fixed time; some are indexed (check fee list)"
+    },
+    {
+      "label": "UK adult passport renewal",
+      "quote": "an adult passport renewal is [£102 online](https://www.gov.uk/passport-fees) (£66.50 for a child)",
+      "value": "£102 / £66.50",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/passport-fees",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Home Office passport fees change by regulation, often in April"
+    },
+    {
+      "label": "GRO certificate fee",
+      "quote": "[£12.50](https://www.gov.uk/order-copy-birth-death-marriage-certificate), or £38.50 for next-day priority",
+      "value": "£12.50 / £38.50",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/order-copy-birth-death-marriage-certificate",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by government fee order at no fixed time"
+    },
+    {
+      "label": "FCDO apostille fee",
+      "quote": "[£45 per paper document or £35 as an e-Apostille]",
+      "value": "£45 / £35",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/get-document-legalised",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "FCDO revises legalisation fees at no fixed time"
+    },
+    {
+      "label": "FCDO apostille courier return",
+      "quote": "£42 per 1.5kg to anywhere outside Europe (£32 to most European countries)",
+      "value": "£42 / £32",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/get-document-legalised",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "FCDO revises courier charges at no fixed time"
+    },
+    {
+      "label": "Transfer of residence relief conditions",
+      "quote": "lived abroad for at least 12 months, owned the goods for six months and applied on form ToR1",
+      "value": "12 months / 6 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing HMRC relief rules"
+    },
+    {
+      "label": "England tenancy deposit cap",
+      "quote": "caps a tenancy deposit at five weeks' rent where annual rent is under £50,000, six weeks between £50,000 and £100,000",
+      "value": "5 / 6 weeks' rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/fees-you-can-charge-as-part-of-a-tenancy",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Tenant Fees Act 2019"
+    },
+    {
+      "label": "England holding deposit cap",
+      "quote": "a holding deposit at one week's rent",
+      "value": "1 week's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/fees-you-can-charge-as-part-of-a-tenancy",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Tenant Fees Act 2019"
+    },
+    {
+      "label": "England rent in advance limit",
+      "quote": "can then ask for at most one month in advance",
+      "value": "1 month",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/fees-you-can-charge-as-part-of-a-tenancy",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "New rule from May 2026 under renters' reform; guidance may be updated"
+    },
+    {
+      "label": "DEWA deposit after Ejari",
+      "quote": "[emails security deposit details](https://u.ae/en/information-and-services/housing/public-utilities)",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/housing/public-utilities",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Government process that can change at any time"
+    },
+    {
+      "label": "UK average private rent",
+      "quote": "[average UK private rent at £1,415 a month in November 2026]",
+      "value": "£1,415",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS monthly private rent bulletin"
+    },
+    {
+      "label": "UK average one-bedroom rent",
+      "quote": "£1,147 for a one-bedroom home",
+      "value": "£1,147",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS monthly private rent bulletin"
+    },
+    {
+      "label": "GB pet entry rules",
+      "quote": "rabies vaccination](https://www.gov.uk/bring-pet-to-great-britain) at least 21 days before travel",
+      "value": "21 days; tapeworm 24h–5 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/bring-pet-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing animal health rules"
+    }
+  ]
+}

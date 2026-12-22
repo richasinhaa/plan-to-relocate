@@ -1,0 +1,215 @@
+{
+  "article": "121-moving-abroad-from-usa-checklist",
+  "figures": [
+    {
+      "label": "US citizens abroad taxed on worldwide income; must file",
+      "quote": "you are taxed on worldwide income",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Citizenship-based taxation is long-standing law"
+    },
+    {
+      "label": "Automatic 2-month filing extension abroad",
+      "quote": "April 15 becomes June 15 for calendar-year filers",
+      "value": "June 15",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-automatic-2-month-extension-of-time-to-file",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing IRS rule"
+    },
+    {
+      "label": "Form 8822 for change of address",
+      "quote": "is the IRS form for changing your home mailing address",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/forms-pubs/about-form-8822",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing IRS form"
+    },
+    {
+      "label": "FBAR threshold",
+      "quote": "if the combined value exceeded $10,000 at any time in the calendar year",
+      "value": "$10,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Fixed by Bank Secrecy Act regulations, not indexed"
+    },
+    {
+      "label": "FBAR due date",
+      "quote": "gives the due date as generally April 15",
+      "value": "April 15",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Fixed by statute, with automatic extension to October 15"
+    },
+    {
+      "label": "FinCEN regulatory helpline",
+      "quote": "(703-905-3975)",
+      "value": "703-905-3975",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fincen.gov/how-do-i-file-fbar",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Contact numbers change at no fixed time"
+    },
+    {
+      "label": "California residency test",
+      "quote": "domiciled in California and outside it only for a temporary or transitory purpose",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ftb.ca.gov/file/personal/residency-status/index.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing California law"
+    },
+    {
+      "label": "New York statutory residency (184 days)",
+      "quote": "spend 184 days or more in the state",
+      "value": "184 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.tax.ny.gov/pit/file/nonresident-faqs.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing New York tax law"
+    },
+    {
+      "label": "FPCA: one-step overseas registration and ballot request",
+      "quote": "can register and request a ballot in one step with the Federal Post Card Application",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.usa.gov/absentee-voting",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by UOCAVA federal law"
+    },
+    {
+      "label": "States requiring full SSN on FPCA",
+      "quote": "New Mexico, Tennessee and Virginia ask for a full Social Security number on the form",
+      "value": "NM, TN, VA",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fvap.gov/uploads/FVAP/Forms/fpca.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "FPCA form instructions are revised periodically (latest August 2026)"
+    },
+    {
+      "label": "Social Security six-month rule does not apply to citizens",
+      "quote": "states that it does not apply to US citizens",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0302610001",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by the Social Security Act"
+    },
+    {
+      "label": "Countries where US benefits are not paid (Cuba, North Korea, some former Soviet republics)",
+      "quote": "Treasury rules bar delivery of US government checks to Cuba and North Korea",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0302650001",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Treasury and SSA restriction lists change with foreign policy"
+    },
+    {
+      "label": "Electronic payment requirement abroad",
+      "quote": "the agency must pay beneficiaries in foreign countries electronically",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0202402205",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "SSA/Treasury payment rules"
+    },
+    {
+      "label": "Foreign Work Test (45 hours a month)",
+      "quote": "done for more than 45 hours in a month before full retirement age",
+      "value": "45 hours",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0302605001",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by the Social Security Act"
+    },
+    {
+      "label": "Medicare does not cover care abroad",
+      "quote": "in most cases you pay all the costs of care you get outside the US",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.medicare.gov/coverage/travel-outside-the-u.s.",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing Medicare law"
+    },
+    {
+      "label": "Medigap foreign travel emergency cover",
+      "quote": "with a $50,000 lifetime limit, paying 80% after a $250 deductible, for care that begins in the first 60 days of a trip",
+      "value": "$50,000; 80%; $250; 60 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.medicare.gov/publications/11037-medicare-coverage-outside-the-united-states.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Standardized Medigap benefits set by federal law"
+    },
+    {
+      "label": "Part B late enrollment penalty",
+      "quote": "the Part B late enrollment penalty is 10% for each full 12-month period",
+      "value": "10% per year",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by federal law"
+    },
+    {
+      "label": "Standard Medicare Part B premium",
+      "quote": "The standard Part B premium is $202.90 a month in 2026 and $209.40 in 2027",
+      "value": "$202.90 (2026), $209.40 (2027)",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "CMS announces the next year's Part B premium each autumn (usually October/November)"
+    },
+    {
+      "label": "Passport six-month validity warning",
+      "quote": "refuse entry if a US passport expires in less than six months",
+      "value": "6 months",
+      "asOf": "2026-03-23",
+      "sourceUrl": "https://www.usa.gov/renew-adult-passport",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "Set by destination countries and airlines"
+    },
+    {
+      "label": "Passport renewal by mail conditions (DS-82)",
+      "quote": "if your passport was issued in the last 15 years, when you were 16 or older",
+      "value": "15 years; age 16+",
+      "asOf": "2026-03-23",
+      "sourceUrl": "https://www.usa.gov/renew-adult-passport",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "State Department renewal rules, including online renewal, change at no fixed time"
+    },
+    {
+      "label": "USPS: in-person change of address for international moves",
+      "quote": "you must go to a Post Office before you leave to verify your identity and submit the change of address in person",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.usps.com/manage/forward.htm",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "USPS policy"
+    }
+  ]
+}

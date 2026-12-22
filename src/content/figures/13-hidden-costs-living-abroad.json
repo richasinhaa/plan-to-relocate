@@ -1,0 +1,255 @@
+{
+  "article": "13-hidden-costs-living-abroad",
+  "figures": [
+    {
+      "label": "Skilled Worker visa fee from outside UK",
+      "quote": "lists a Skilled Worker application from outside the UK at £819 per person where the certificate of sponsorship covers three years or less",
+      "value": "£819 / £1,618",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office revises its fees table by statutory instrument, often several times a year"
+    },
+    {
+      "label": "Immigration Health Surcharge",
+      "quote": "£1,035 a year for most applicants, and £776 a year for students",
+      "value": "£1,035 / £776",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Set by government order at no fixed time"
+    },
+    {
+      "label": "Skilled Worker extension fee inside UK",
+      "quote": "Extending a Skilled Worker visa from inside the UK costs £943 (three years or less) or £1,865 (more than three years)",
+      "value": "£943 / £1,865",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office revises its fees table at no fixed time"
+    },
+    {
+      "label": "Indefinite leave to remain fee",
+      "quote": "Settlement through indefinite leave to remain is £3,226 per person.",
+      "value": "£3,226",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office revises its fees table at no fixed time"
+    },
+    {
+      "label": "Priority visa service outside UK",
+      "quote": "The priority visa service outside the UK adds £500 if you want it.",
+      "value": "£500",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office revises its fees table at no fixed time"
+    },
+    {
+      "label": "ONS London average private rent",
+      "quote": "£2,351 a month in November 2026",
+      "value": "£2,351",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "ONS publishes average rents monthly"
+    },
+    {
+      "label": "Dutch mandatory health insurance",
+      "quote": "everyone who lives or works there must take out [standard health insurance]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.government.nl/topics/health-insurance/standard-health-insurance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing law under the Health Insurance Act"
+    },
+    {
+      "label": "Dutch average health premium 2026/2027",
+      "quote": "average premium at €1,884 a year in 2026](https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering), rising to €2,038 in 2027",
+      "value": "€1,884 / €2,038",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-20",
+      "why": "Insurers set next year's premiums by mid-November; government updates the average after"
+    },
+    {
+      "label": "Dutch compulsory excess (eigen risico)",
+      "quote": "with a compulsory excess (*eigen risico*) of €385 a year",
+      "value": "€385",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Set per calendar year; the amount changes each 1 January"
+    },
+    {
+      "label": "Dutch children insured free",
+      "quote": "Children under 18 are insured free for the standard package.",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing rule of the Dutch health insurance system"
+    },
+    {
+      "label": "UAE sponsors must insure dependants",
+      "quote": "employers must insure their employees, while sponsors must insure their resident dependants",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Emirate health insurance rules are changed by government decision"
+    },
+    {
+      "label": "England tenancy deposit cap",
+      "quote": "caps a tenancy deposit at five weeks' rent where annual rent is under £50,000",
+      "value": "5 weeks / 6 weeks",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/tenant-fees-act-2019-guidance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Tenant Fees Act 2019; changes only by legislation"
+    },
+    {
+      "label": "England holding deposit cap",
+      "quote": "a holding deposit at one week's rent",
+      "value": "1 week",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/tenant-fees-act-2019-guidance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Tenant Fees Act 2019"
+    },
+    {
+      "label": "England deposit protection requirement",
+      "quote": "The landlord must protect the deposit in a [government-approved scheme]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing law"
+    },
+    {
+      "label": "Netherlands deposit cap",
+      "quote": "at most two months' basic rent",
+      "value": "2 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/vraag-en-antwoord/woning-huren/welke-extra-kosten-mag-verhuurder-bij-een-huurcontract-vragen",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by law since 1 July 2023"
+    },
+    {
+      "label": "Netherlands deposit return deadline",
+      "quote": "must be returned within 14 days of the tenancy ending",
+      "value": "14 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/vraag-en-antwoord/woning-huren/welke-extra-kosten-mag-verhuurder-bij-een-huurcontract-vragen",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by law since 1 July 2023"
+    },
+    {
+      "label": "Netherlands ban on double agency fees",
+      "quote": "an agent hired by the landlord cannot also charge the tenant",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/wet-goed-verhuurderschap/landelijke-regels-van-goed-verhuurderschap",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing rule, now in the Good Landlordship Act"
+    },
+    {
+      "label": "Remittance cost of sending USD 200, by country",
+      "quote": "| United Kingdom | 4.6% |",
+      "value": "4.0%–5.5%",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://api.worldbank.org/v2/country/WLD;GBR;ARE;CAN;AUS;NLD;PRT;IRL;SGP;USA;IND;PAK;PHL;NGA/indicator/SI.RMT.COST.OB.ZS?format=json&mrv=2&per_page=100",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-16",
+      "why": "World Bank updates Remittance Prices Worldwide data in the WDI at no fixed date"
+    },
+    {
+      "label": "Singapore non-ASEAN international school fees 2026",
+      "quote": "in 2026 a non-ASEAN international student pays SGD 1,035 a month at a government primary school and SGD 2,190 at secondary",
+      "value": "SGD 1,035 / SGD 2,190",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.moe.gov.sg/news/press-releases/20231018-revised-school-fees-for-non-citizens-in-government-and-government-aided-schools-for-2024-to-2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "MOE's published schedule ends in 2026; fees for 2027 onward replace it in January"
+    },
+    {
+      "label": "DVLA licence exchange fee",
+      "quote": "£43 to exchange a licence",
+      "value": "£43",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/driving-licence-fees",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DVLA fees change by government decision at no fixed time"
+    },
+    {
+      "label": "US taxes citizens on worldwide income",
+      "quote": "[taxed on worldwide income wherever they live]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing US tax law"
+    },
+    {
+      "label": "Foreign earned income exclusion limit",
+      "quote": "capped at USD 130,000 for 2025 and USD 132,900 for 2026",
+      "value": "USD 132,900",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "IRS announces next year's inflation-adjusted amount in late October"
+    },
+    {
+      "label": "UK Foreign Tax Credit Relief",
+      "quote": "you can usually claim [Foreign Tax Credit Relief](https://www.gov.uk/tax-foreign-income/taxed-twice) where income is taxed abroad",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tax-foreign-income/taxed-twice",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing UK tax rule"
+    },
+    {
+      "label": "GB pet entry requirements",
+      "quote": "you need a [microchip, a rabies vaccination](https://www.gov.uk/bring-pet-to-great-britain) given at least 21 days before travel",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/bring-pet-to-great-britain",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Pet import rules are changed by government decision"
+    },
+    {
+      "label": "GB pet quarantine period",
+      "quote": "your pet can be quarantined for up to four months",
+      "value": "up to 4 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/bring-pet-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing rule"
+    }
+  ]
+}

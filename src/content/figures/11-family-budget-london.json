@@ -1,0 +1,245 @@
+{
+  "article": "11-family-budget-london",
+  "figures": [
+    {
+      "label": "ONS average private rent, London (all sizes)",
+      "quote": "average private rent in London of £2,351 a month in November 2026",
+      "value": "£2,351",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS publishes private rents monthly"
+    },
+    {
+      "label": "ONS London rent, 2-bed and 3-bed",
+      "quote": "**£2,253 for a two-bedroom home and £2,666 for three bedrooms**",
+      "value": "£2,253 / £2,666",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS publishes private rents monthly"
+    },
+    {
+      "label": "ONS 2-bed rent, Ealing / Lewisham / Croydon",
+      "quote": "a two-bedroom home averaged £2,052 in Ealing, £1,808 in Lewisham and £1,592 in Croydon",
+      "value": "£2,052 / £1,808 / £1,592",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS publishes private rents monthly"
+    },
+    {
+      "label": "ONS average rent, Kensington and Chelsea",
+      "quote": "Kensington and Chelsea, the most expensive local area in the UK, averaged £3,759 across all sizes",
+      "value": "£3,759",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "ONS publishes private rents monthly"
+    },
+    {
+      "label": "London average Band D Council Tax",
+      "quote": "average area Band D Council Tax across London at £2,068 for 2026-27",
+      "value": "£2,068",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "Council Tax resets each April; 2027-28 levels published in late March"
+    },
+    {
+      "label": "Ofgem price cap typical dual-fuel bill",
+      "quote": "puts a typical dual-fuel household paying by Direct Debit at £2,166 a year, up 26% from £1,723",
+      "value": "£2,166 a year",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Ofgem announces the April–June 2027 cap in late February"
+    },
+    {
+      "label": "Water UK average water and sewerage bill",
+      "quote": "[£639 for April 2026 to March 2027]",
+      "value": "£639",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.discoverwater.co.uk/annual-bill",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "New bills apply each April; Water UK publishes the average in February"
+    },
+    {
+      "label": "TV Licence fee",
+      "quote": "costs £180 a year, or £15 a month",
+      "value": "£180",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tv-licence",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "The licence fee is uprated each 1 April"
+    },
+    {
+      "label": "TfL Zones 1–3 monthly Travelcard",
+      "quote": "list a Zones 1–3 monthly Travelcard at £201.60",
+      "value": "£201.60",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://content.tfl.gov.uk/adult-fares.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-07",
+      "why": "TfL fares normally change in early March"
+    },
+    {
+      "label": "TfL Zones 1–2 and 1–4 monthly Travelcards",
+      "quote": "Zones 1–2 is £171.70 and Zones 1–4 is £246.60",
+      "value": "£171.70 / £246.60",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://content.tfl.gov.uk/adult-fares.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-07",
+      "why": "TfL fares normally change in early March"
+    },
+    {
+      "label": "Funded childcare for working parents",
+      "quote": "up to [30 hours of free childcare a week]",
+      "value": "30 hours a week",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/free-childcare-if-working",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Entitlement set by government policy at no fixed time"
+    },
+    {
+      "label": "Funded childcare age range",
+      "quote": "working parents of children aged 9 months to 4 years",
+      "value": "9 months to 4 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/free-childcare-if-working",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Entitlement set by government policy at no fixed time"
+    },
+    {
+      "label": "Funded hours over 38 weeks",
+      "quote": "usually taken over 38 weeks of the year",
+      "value": "38 weeks",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/free-childcare-if-working",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing basis for funded entitlements"
+    },
+    {
+      "label": "NI number needed and apply from 23 weeks",
+      "quote": "You need a National Insurance number to apply, and you can apply from when your child is 23 weeks old",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/free-childcare-if-working",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Application rules set by DfE/HMRC at no fixed time"
+    },
+    {
+      "label": "Mean hourly nursery fee, two-year-olds, London",
+      "quote": "**mean hourly fee for two-year-olds in London was £8.92 in 2025**",
+      "value": "£8.92",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://explore-education-statistics.service.gov.uk/find-statistics/childcare-and-early-years-provider-survey",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "DfE publishes the provider survey each December"
+    },
+    {
+      "label": "Tax-Free Childcare top-up and cap",
+      "quote": "adds £2 for every £8 you pay into a childcare account, up to £2,000 a year per child",
+      "value": "£2 per £8, max £2,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tax-free-childcare",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Unchanged since the scheme began; changes only by government decision"
+    },
+    {
+      "label": "Free state school place ages 5–16",
+      "quote": "All children in England aged 5 to 16 are [entitled to a free place at a state school]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/types-of-school",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing law"
+    },
+    {
+      "label": "Universal infant free school meals",
+      "quote": "children in reception, Year 1 and Year 2 at a government-funded school also get [free school meals]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/apply-free-school-meals",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing policy"
+    },
+    {
+      "label": "ONS family spending, food",
+      "quote": "| Food and non-alcoholic drinks | £98.30 | £425.97 |",
+      "value": "£98.30 a week",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/expenditure/bulletins/familyspendingintheuk/latest",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-15",
+      "why": "ONS Family spending is published annually, around June"
+    },
+    {
+      "label": "ONS family spending, flexible total",
+      "quote": "| **Flexible total** | **£437.50** | **£1,895.84** |",
+      "value": "£437.50 a week",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/expenditure/bulletins/familyspendingintheuk/latest",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-15",
+      "why": "ONS Family spending is published annually, around June"
+    },
+    {
+      "label": "Child Benefit weekly rates",
+      "quote": "is £27.05 a week for the eldest child and £17.90 for each other child",
+      "value": "£27.05 / £17.90",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/child-benefit/what-youll-get",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "Benefits are uprated each April"
+    },
+    {
+      "label": "High Income Child Benefit Charge thresholds",
+      "quote": "If either parent's adjusted net income is over £60,000",
+      "value": "£60,000–£80,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/child-benefit-tax-charge",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "Thresholds can change at the Budget, effective from April"
+    },
+    {
+      "label": "Income Tax and National Insurance rates 2026/27",
+      "quote": "On 2026/27 [Income Tax](https://www.gov.uk/income-tax-rates) and [National Insurance]",
+      "value": "2026/27 rates",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-07",
+      "why": "New rates apply from the 6 April tax year"
+    },
+    {
+      "label": "Child Benefit eligibility for new arrivals",
+      "quote": "Whether a newly arrived family can claim Child Benefit depends on residence and immigration status",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/child-benefit/eligibility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Immigration-linked eligibility rules change by government decision"
+    }
+  ]
+}

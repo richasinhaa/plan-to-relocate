@@ -1,0 +1,265 @@
+{
+  "article": "97-moving-us-to-canada",
+  "figures": [
+    {
+      "label": "CUSMA professionals: no labour test or numerical cap",
+      "quote": "Canada may not require \"labor certification tests\" for this category or impose a numerical limit",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/16.aspx?lang=eng",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Treaty terms; CUSMA is under joint review and IRCC can change how it applies them"
+    },
+    {
+      "label": "CUSMA intra-company transferee employment requirement",
+      "quote": "at least one year of continuous employment with the company within the previous three years",
+      "value": "1 year in previous 3",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/16.aspx?lang=eng",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Treaty terms; IRCC can change how it applies them"
+    },
+    {
+      "label": "No work permit applications at port of entry",
+      "quote": "most foreign nationals can no longer apply for a work permit at a port of entry",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/answer.asp?qnum=171&top=17",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Immigration rule set by IRCC/government; can change at any time"
+    },
+    {
+      "label": "Express Entry language test validity",
+      "quote": "with results less than two years old when you apply",
+      "value": "two years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/answer.asp?qnum=638&top=6",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Immigration rule set by IRCC/government; can change at any time"
+    },
+    {
+      "label": "Work permit fee",
+      "quote": "| Work permit, including extensions, per person | CAD 155 |",
+      "value": "CAD 155",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC fee list; changed by government decision (some fees are inflation-adjusted)"
+    },
+    {
+      "label": "Open work permit holder fee",
+      "quote": "| Open work permit holder fee | CAD 100 |",
+      "value": "CAD 100",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC fee list; changed by government decision (some fees are inflation-adjusted)"
+    },
+    {
+      "label": "Economic immigration fee, main applicant (with RPRF)",
+      "quote": "| Economic immigration, including Express Entry, main applicant (with right of permanent residence fee) | CAD 1,590 |",
+      "value": "CAD 1,590",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC fee list; changed by government decision (some fees are inflation-adjusted)"
+    },
+    {
+      "label": "Economic immigration fee, included spouse or partner",
+      "quote": "| Spouse or partner included on an economic application | CAD 1,590 |",
+      "value": "CAD 1,590",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC fee list; changed by government decision (some fees are inflation-adjusted)"
+    },
+    {
+      "label": "Economic immigration fee, dependent child",
+      "quote": "| Dependent child on an economic application | CAD 270 |",
+      "value": "CAD 270",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC fee list; changed by government decision (some fees are inflation-adjusted)"
+    },
+    {
+      "label": "Spousal sponsorship fee (with RPRF)",
+      "quote": "| Sponsoring a spouse or partner (with right of permanent residence fee) | CAD 1,260 |",
+      "value": "CAD 1,260",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "IRCC fee list; changed by government decision (some fees are inflation-adjusted)"
+    },
+    {
+      "label": "OHIP waiting period and presence rule",
+      "quote": "be physically present for at least 153 of your first 183 days",
+      "value": "no wait; 153 of 183 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Provincial health policy; changes by government decision"
+    },
+    {
+      "label": "OHIP eligibility for work permit holders",
+      "quote": "work full time in Ontario for an Ontario employer for at least six months",
+      "value": "six months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Provincial health policy; changes by government decision"
+    },
+    {
+      "label": "B.C. MSP waiting period",
+      "quote": "cover starts only after the rest of your arrival month plus two months",
+      "value": "rest of month + 2 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Provincial health policy; changes by government decision"
+    },
+    {
+      "label": "Alberta AHCIP application window",
+      "quote": "provided they apply within three months",
+      "value": "three months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.alberta.ca/ahcip-moving-to-alberta",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Provincial health policy; changes by government decision"
+    },
+    {
+      "label": "Settler definition (residence and work period)",
+      "quote": "establish a residence for at least 12 months for the first time; someone coming to work for more than 36 months also counts",
+      "value": "12 months / 36 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "CBSA memorandum; revised at no fixed time"
+    },
+    {
+      "label": "Settlers' effects alcohol allowance",
+      "quote": "alcohol is limited to 1.5 liters of wine or 1.14 liters of other alcoholic drinks",
+      "value": "1.5 L / 1.14 L",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "CBSA memorandum; revised at no fixed time"
+    },
+    {
+      "label": "Leased and company vehicles excluded from settlers' effects",
+      "quote": "excludes company-owned and leased vehicles from settlers' effects",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "CBSA memorandum; revised at no fixed time"
+    },
+    {
+      "label": "Ontario driving on out-of-province licence",
+      "quote": "Ontario lets you drive on a valid license from another state or country for [60 days]",
+      "value": "60 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/exchange-out-province-drivers-licence",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Ontario licensing rule; changes by government decision"
+    },
+    {
+      "label": "RRSP exempt from Form 3520",
+      "quote": "do not need to be reported on Form 3520",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by Revenue Procedure 2014-55; long-standing"
+    },
+    {
+      "label": "US citizens taxed on worldwide income",
+      "quote": "you stay taxable on [worldwide income]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing US tax law"
+    },
+    {
+      "label": "US filing extensions for taxpayers abroad",
+      "quote": "Living abroad on April 15 gives you an automatic extension to June 15, and Form 4868 can push filing to October 15",
+      "value": "June 15 / October 15",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing IRS rule"
+    },
+    {
+      "label": "Foreign earned income exclusion cap, 2026",
+      "quote": "[$132,900 for tax year 2026]",
+      "value": "$132,900",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "IRS sets next year's amount in its late-October inflation release"
+    },
+    {
+      "label": "FEIE physical presence test",
+      "quote": "[330 full days abroad]",
+      "value": "330 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Internal Revenue Code; long-standing"
+    },
+    {
+      "label": "FBAR threshold",
+      "quote": "exceed $10,000 at any time in the year",
+      "value": "$10,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed in law and not indexed"
+    },
+    {
+      "label": "Form 8938 thresholds, single filer abroad",
+      "quote": "[$200,000 at year end or $300,000 at any point]",
+      "value": "$200,000 / $300,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed in regulations and not indexed"
+    },
+    {
+      "label": "Tax treaties generally do not reduce US tax for citizens",
+      "quote": "[do not reduce US tax for US citizens]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/tax-treaties",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Saving clause in US treaties; long-standing"
+    }
+  ]
+}

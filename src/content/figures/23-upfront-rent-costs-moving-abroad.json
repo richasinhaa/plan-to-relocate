@@ -1,0 +1,255 @@
+{
+  "article": "23-upfront-rent-costs-moving-abroad",
+  "figures": [
+    {
+      "label": "England tenancy deposit cap",
+      "quote": "The tenancy deposit is capped at 5 weeks' rent if the annual rent is under £50,000 (GBP)",
+      "value": "5 weeks' rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants/rent-in-advance-and-deposits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by legislation; England's renting rules were overhauled in 2026"
+    },
+    {
+      "label": "England 6-week deposit cap band",
+      "quote": "puts the 6-week cap on annual rents between £50,000 and £100,000",
+      "value": "6 weeks (£50,000–£100,000)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/fees-you-can-charge-as-part-of-a-tenancy",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by legislation; changes by government decision"
+    },
+    {
+      "label": "England rent in advance after signing",
+      "quote": "they can usually ask for up to one month's rent (28 days' rent if you pay weekly)",
+      "value": "1 month",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants/rent-in-advance-and-deposits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Introduced by the 2026 renting reforms; guidance may be revised"
+    },
+    {
+      "label": "England no rent before signing",
+      "quote": "must not ask for or accept rent before the tenancy agreement is signed",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants/rent-in-advance-and-deposits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Introduced by the 2026 renting reforms; guidance may be revised"
+    },
+    {
+      "label": "England holding deposit cap",
+      "quote": "A holding deposit, to reserve the property while checks are done, is capped at one week's rent",
+      "value": "1 week's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Tenant Fees Act 2019"
+    },
+    {
+      "label": "England holding deposit return",
+      "quote": "must be returned within 7 days unless you give false information",
+      "value": "7 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Tenant Fees Act 2019"
+    },
+    {
+      "label": "England deposit protection deadlines",
+      "quote": "within 30 days and return it within 10 days of you both agreeing",
+      "value": "30 days / 10 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing deposit protection law"
+    },
+    {
+      "label": "Dubai deposit: no amount set in law",
+      "quote": "lets a landlord take a security deposit and requires it to be refunded at the end of the lease, but sets no amount",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/media/051bem5a/tenancyguideen.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Law No. 26 of 2007"
+    },
+    {
+      "label": "Dubai post-dated cheque practice",
+      "quote": "rent can be paid in one payment or several, as agreed, and tenants provide post-dated cheques",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Government guidance; payment practice can change"
+    },
+    {
+      "label": "Dubai broker commission",
+      "quote": "Some brokers also charge commission of up to 5% of the total rent",
+      "value": "up to 5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Market practice; varies by broker"
+    },
+    {
+      "label": "Ejari registration fee",
+      "quote": "as AED 177.75 online or AED 220 at a trustee centre",
+      "value": "AED 177.75 / AED 220",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/en/eservices/register-renew-tenancy-contract",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Government fee schedule, changed at no fixed time"
+    },
+    {
+      "label": "Dubai 5% housing fee",
+      "quote": "The 5% housing fee on yearly rent is added to your monthly utility bills",
+      "value": "5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Government fee, changed at no fixed time"
+    },
+    {
+      "label": "Ontario maximum rent deposit",
+      "quote": "It cannot be more than one month's rent, or one rent period if that is shorter",
+      "value": "1 month's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/06r17",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Residential Tenancies Act s.106"
+    },
+    {
+      "label": "Ontario rent increase guideline 2027 (deposit interest)",
+      "quote": "[Ontario set at 1.9% for 2027]",
+      "value": "1.9%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/page/residential-rent-increases",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-01",
+      "why": "Ontario announces the next year's guideline by the end of August"
+    },
+    {
+      "label": "Ontario key deposit cap",
+      "quote": "capped at the expected replacement cost under [Ontario Regulation 516/06]",
+      "value": "replacement cost",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ontario.ca/laws/regulation/060516",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in O. Reg. 516/06"
+    },
+    {
+      "label": "NSW bond and rent-in-advance limits",
+      "quote": "limits the bond to four weeks' rent and rent in advance to two weeks",
+      "value": "4 weeks / 2 weeks",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in NSW tenancy law"
+    },
+    {
+      "label": "NSW holding fee",
+      "quote": "A holding fee of up to one week's rent can only be taken once your application is approved",
+      "value": "1 week's rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/finding-and-applying-for-a-rental-property",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in NSW tenancy law"
+    },
+    {
+      "label": "NSW ban on other upfront charges",
+      "quote": "Landlords cannot charge for a pet bond, the first set of keys, or anything else",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "NSW has been reforming rental law; check for changes"
+    },
+    {
+      "label": "Ireland deposit and advance rent caps",
+      "quote": "rent in advance of no more than one month and a deposit of no more than one month's rent",
+      "value": "1 month / 1 month",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://revisedacts.lawreform.ie/eli/2004/act/27/revised/en/html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Residential Tenancies Act 2004 s.19B"
+    },
+    {
+      "label": "Netherlands deposit cap",
+      "quote": "the [deposit can be no more than two months' basic rent]",
+      "value": "2 months' basic rent",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Dutch law from 1 July 2023"
+    },
+    {
+      "label": "Netherlands deposit return deadlines",
+      "quote": "It must come back within 14 days of the end of the tenancy, or within 30 days",
+      "value": "14 / 30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in Dutch law from 1 July 2023"
+    },
+    {
+      "label": "Netherlands no agency fee / key money",
+      "quote": "you pay no agency fee when the agent works for the landlord, and that landlords may not ask for key money",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/welke-extra-kosten-mag-verhuurder-bij-een-huurcontract-vragen",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing Dutch rule"
+    },
+    {
+      "label": "Singapore lease stamp duty rate",
+      "quote": "[0.4% of the total rent](https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property) on leases of up to four years",
+      "value": "0.4%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Stamp duty rates change mainly at the February Budget"
+    },
+    {
+      "label": "Singapore stamp duty payment deadline",
+      "quote": "within 14 days of signing in Singapore",
+      "value": "14 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/docs/default-source/stamp-duty/educational-poster---for-tenants.pdf?sfvrsn=41e262e0_11",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing IRAS rule"
+    },
+    {
+      "label": "HDB Tampines 4-room median rent",
+      "quote": "4-room HDB flat in Tampines at the Q3 2026 median rent of S$3,500 (SGD) a month",
+      "value": "S$3,500",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB publishes new town medians each quarter"
+    }
+  ]
+}

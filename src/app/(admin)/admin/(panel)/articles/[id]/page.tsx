@@ -21,7 +21,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
   const isNew = id === "new";
   const a = isNew
     ? null
-    : await prisma.article.findUnique({ where: { id }, include: { sources: true, keyword: true, cities: true, countries: true } });
+    : await prisma.article.findUnique({ where: { id }, include: { sources: true, keyword: true, cities: true, countries: true, figures: { orderBy: { nextCheck: "asc" } } } });
   if (!isNew && !a) notFound();
   const [authors, cities, countries, media] = await Promise.all([
     prisma.author.findMany({ orderBy: { name: "asc" } }),
@@ -120,6 +120,37 @@ export default async function EditArticle({ params, searchParams }: Props) {
             at least 3 internal links (currently {links}) and at least {MIN_ARTICLE_WORDS} words (currently {words}). If no author or reviewer is chosen, the
             byline is &ldquo;PlanToRelocate Editorial Team&rdquo;. A section goes live by itself once it has enough published articles.
           </details>
+        </Panel>
+      )}
+
+      {a && a.figures.length > 0 && (
+        <Panel className="mb-6" title={`Figures to keep current (${a.figures.length})`}>
+          <div id="figures" className="scroll-mt-24 overflow-x-auto">
+            <p className="mb-3 text-xs text-slate-500">
+              From the figure register. When a figure is due, check it against its source, update the article, then the register is moved on in
+              the next monthly refresh. Red: overdue. &ldquo;Text changed&rdquo;: the sentence holding the figure was edited here, so check it by eye.
+            </p>
+            <table className="w-full min-w-[44rem] text-left text-sm">
+              <thead className="text-xs uppercase tracking-wide text-slate-500">
+                <tr><th className="py-1.5 pr-3">Figure</th><th className="pr-3">Value</th><th className="pr-3">As of</th><th className="pr-3">Changes</th><th className="pr-3">Next check</th></tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {a.figures.map((f) => (
+                  <tr key={f.id} className="align-top">
+                    <td className="py-2 pr-3">
+                      {f.sourceUrl ? <a href={f.sourceUrl} target="_blank" rel="noopener noreferrer" className="font-medium hover:underline">{f.label}</a> : <span className="font-medium">{f.label}</span>}
+                      <div className="text-xs text-slate-500">{f.why}</div>
+                      {!a.body.includes(f.quote) && <div className="text-xs font-medium text-amber-700">Text changed</div>}
+                    </td>
+                    <td className="pr-3">{f.value}</td>
+                    <td className="whitespace-nowrap pr-3">{formatDate(f.asOf)}</td>
+                    <td className="pr-3 text-xs">{{ SCHEDULED: "On a known date", IRREGULAR: "When government decides", MARKET: "With the market", STABLE: "Rarely" }[f.cadence]}</td>
+                    <td className={`whitespace-nowrap pr-3 ${f.nextCheck < new Date() ? "font-semibold text-red-700" : ""}`}>{formatDate(f.nextCheck)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </Panel>
       )}
 

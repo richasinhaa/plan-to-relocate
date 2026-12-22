@@ -1,0 +1,165 @@
+{
+  "article": "2-salary-to-live-comfortably-dubai",
+  "figures": [
+    {
+      "label": "No UAE personal income tax",
+      "quote": "the UAE does not levy income tax on individuals",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing federal policy; confirm on u.ae once a year"
+    },
+    {
+      "label": "Dubai housing fee",
+      "quote": "housing fee of 5% of the yearly rent",
+      "value": "5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by Dubai Municipality; changes only by government decision"
+    },
+    {
+      "label": "UAE VAT rate",
+      "quote": "lists value added tax at 5%",
+      "value": "5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://tax.gov.ae/en/taxes/vat.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Federal VAT rate unchanged since 2018; check annually"
+    },
+    {
+      "label": "Broker commission cap",
+      "quote": "commission of up to 5% of the total rent",
+      "value": "up to 5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Market practice described by u.ae; can change with RERA rules"
+    },
+    {
+      "label": "Rent increases tied to Rental Index",
+      "quote": "that comparison is the basis for rent increases under Dubai Law No. 43 of 2013",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by Dubai law; changes only if the decree is amended"
+    },
+    {
+      "label": "Rents: Dubai Sports City",
+      "quote": "| Dubai Sports City | AED 40,234 | AED 58,010 | AED 82,185 |",
+      "value": "AED 40,234 / 58,010 / 82,185",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.engelvoelkers.com/ae/en/resources/what-is-the-average-apartment-rental-in-dubai",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Property Monitor monthly rent estimates move with the market; re-check the Engel & Völkers page"
+    },
+    {
+      "label": "Rents: JVC",
+      "quote": "| Jumeirah Village Circle (JVC) | AED 46,853 | AED 67,398 | AED 98,051 |",
+      "value": "AED 46,853 / 67,398 / 98,051",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.engelvoelkers.com/ae/en/resources/what-is-the-average-apartment-rental-in-dubai",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Property Monitor monthly rent estimates move with the market; re-check the Engel & Völkers page"
+    },
+    {
+      "label": "Rents: JLT",
+      "quote": "| Jumeirah Lakes Towers (JLT) | AED 56,621 | AED 81,429 | AED 123,160 |",
+      "value": "AED 56,621 / 81,429 / 123,160",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.engelvoelkers.com/ae/en/resources/what-is-the-average-apartment-rental-in-dubai",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Property Monitor monthly rent estimates move with the market; re-check the Engel & Völkers page"
+    },
+    {
+      "label": "Rents: Business Bay",
+      "quote": "| Business Bay | AED 60,789 | AED 87,364 | AED 130,013 |",
+      "value": "AED 60,789 / 87,364 / 130,013",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.engelvoelkers.com/ae/en/resources/what-is-the-average-apartment-rental-in-dubai",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Property Monitor monthly rent estimates move with the market; re-check the Engel & Völkers page"
+    },
+    {
+      "label": "Rents: Dubai Marina",
+      "quote": "| Dubai Marina | AED 60,604 | AED 89,661 | AED 139,716 |",
+      "value": "AED 60,604 / 89,661 / 139,716",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.engelvoelkers.com/ae/en/resources/what-is-the-average-apartment-rental-in-dubai",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Property Monitor monthly rent estimates move with the market; re-check the Engel & Völkers page"
+    },
+    {
+      "label": "Rents: Dubai Hills Estate",
+      "quote": "| Dubai Hills Estate | AED 65,558 | AED 90,339 | AED 141,122 |",
+      "value": "AED 65,558 / 90,339 / 141,122",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.engelvoelkers.com/ae/en/resources/what-is-the-average-apartment-rental-in-dubai",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Property Monitor monthly rent estimates move with the market; re-check the Engel & Völkers page"
+    },
+    {
+      "label": "Q1 2026 rental contracts",
+      "quote": "reported 118,385 new rental contracts and 135,607 renewals in the first quarter of 2026",
+      "value": "118,385 / 135,607",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.mediaoffice.ae/en/news/2026/april/19-04/dubai-rental-market-shows-stability-amid-strong-regulation-and-confidence",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Newer quarterly DLD figures supersede it; refresh with the latest quarter"
+    },
+    {
+      "label": "nol Silver 30-day pass, all zones",
+      "quote": "30-day all-zone pass at AED 350",
+      "value": "AED 350",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "RTA revises fares by decision at no fixed time"
+    },
+    {
+      "label": "nol Silver 30-day pass, two zones",
+      "quote": "a two-zone 30-day pass costs AED 230",
+      "value": "AED 230",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "RTA revises fares by decision at no fixed time"
+    },
+    {
+      "label": "nol Silver 30-day pass, one zone",
+      "quote": "AED 140 for one zone",
+      "value": "AED 140",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "RTA revises fares by decision at no fixed time"
+    },
+    {
+      "label": "nol Silver single fares",
+      "quote": "Single Silver-card journeys cost AED 3 within one zone and AED 7.50 across more than two",
+      "value": "AED 3 / AED 7.50",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "RTA revises fares by decision at no fixed time"
+    }
+  ]
+}

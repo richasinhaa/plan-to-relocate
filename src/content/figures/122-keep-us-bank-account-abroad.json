@@ -1,0 +1,155 @@
+{
+  "article": "122-keep-us-bank-account-abroad",
+  "figures": [
+    {
+      "label": "No federal rule requires closing accounts of people abroad",
+      "quote": "no federal rule tells a bank to close an account because its owner moves abroad",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-31/section-1020.210",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Our reading of federal BSA rules; changes only by rulemaking"
+    },
+    {
+      "label": "Banks can close accounts without permission",
+      "quote": "the CFPB confirms banks can close accounts without your permission",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/the-bankcredit-union-closed-my-checking-account-even-though-i-did-not-want-them-to-can-the-bankcredit-union-do-that-en-959/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing; bank account terms govern closures"
+    },
+    {
+      "label": "CIP: data a bank must collect, including street address",
+      "quote": "it had to get your name, date of birth, an identification number",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-31/section-1020.220",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in 31 CFR 1020.220"
+    },
+    {
+      "label": "CIP: next-of-kin address fallback",
+      "quote": "\"the residential or business street address of next of kin or of another contact individual.\"",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-31/section-1020.220",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in 31 CFR 1020.220"
+    },
+    {
+      "label": "CIP record retention",
+      "quote": "The bank must also keep the identifying information for five years after the account closes.",
+      "value": "5 years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-31/section-1020.220",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in 31 CFR 1020.220"
+    },
+    {
+      "label": "Ongoing customer due diligence",
+      "quote": "requires risk-based procedures for ongoing customer due diligence",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-31/section-1020.210",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in 31 CFR 1020.210 (2016 CDD rule)"
+    },
+    {
+      "label": "OFAC sanctions apply to US persons wherever they are",
+      "quote": "all US persons must comply with OFAC sanctions, including US citizens and permanent residents wherever they are",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://ofac.treasury.gov/faqs/topic/1501",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing principle of US sanctions law"
+    },
+    {
+      "label": "Treasury ban on US government checks to Cuba and North Korea",
+      "quote": "Treasury rules bar delivery of US government checks to beneficiaries in Cuba and North Korea",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0302650001",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Country list can change with sanctions policy"
+    },
+    {
+      "label": "FATCA withholding on non-participating foreign institutions",
+      "quote": "puts the withholding at 30% on certain US-source payments",
+      "value": "30%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/information-for-foreign-financial-institutions",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in the Internal Revenue Code"
+    },
+    {
+      "label": "California residency factors include bank location",
+      "quote": "lists \"location of the banks where you maintain accounts\"",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "FTB reissues Publication 1031 for each tax year, usually early in the year"
+    },
+    {
+      "label": "Free checking account report every 12 months",
+      "quote": "you can request a free copy of your checking account report every 12 months",
+      "value": "12 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-copy-of-my-checking-account-consumer-report-en-2035/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by the Fair Credit Reporting Act"
+    },
+    {
+      "label": "FDIC insurance regardless of residence",
+      "quote": "a person does not have to be a US citizen or resident to have deposits insured",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing FDIC rule"
+    },
+    {
+      "label": "FDIC deposit insurance limit",
+      "quote": "is $250,000 per depositor, per FDIC-insured bank, for each account ownership category",
+      "value": "$250,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by law since 2010"
+    },
+    {
+      "label": "Remittance rule minimum transfer",
+      "quote": "transfers of more than $15 sent by consumers in the United States",
+      "value": "$15",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-remittance-transfer-and-what-are-my-rights-en-1161/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in Regulation E; changes only by rulemaking"
+    },
+    {
+      "label": "Remittance provider safe harbor",
+      "quote": "A bank that sent 500 or fewer remittance transfers in the prior calendar year",
+      "value": "500 transfers",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/if-i-want-to-use-my-bank-or-credit-union-to-send-money-to-someone-in-another-country-do-i-have-any-federal-protection-en-1733/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "CFPB has raised this threshold before by rulemaking"
+    }
+  ]
+}

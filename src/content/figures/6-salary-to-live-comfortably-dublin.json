@@ -1,0 +1,165 @@
+{
+  "article": "6-salary-to-live-comfortably-dublin",
+  "figures": [
+    {
+      "label": "Dublin average rent, new tenancies (RTB Q2 2026)",
+      "quote": "the average new Dublin letting was €2,449 a month",
+      "value": "€2,449",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.esri.ie/publications/the-rtb-rent-index-q2-2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "RTB Rent Index is published quarterly; the next quarter's figures replace this"
+    },
+    {
+      "label": "Dublin average rent, new tenancy houses",
+      "quote": "| New tenancies, houses | €2,792 | +11.5% |",
+      "value": "€2,792",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.esri.ie/publications/the-rtb-rent-index-q2-2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Updated with each quarterly RTB Rent Index"
+    },
+    {
+      "label": "Dublin average rent, new tenancy apartments",
+      "quote": "| New tenancies, apartments | €2,398 | +10.0% |",
+      "value": "€2,398",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.esri.ie/publications/the-rtb-rent-index-q2-2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Updated with each quarterly RTB Rent Index"
+    },
+    {
+      "label": "Dublin average rent, existing tenancies",
+      "quote": "| Existing tenancies, all property types | €2,008 | +3.8% |",
+      "value": "€2,008",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.esri.ie/publications/the-rtb-rent-index-q2-2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Updated with each quarterly RTB Rent Index"
+    },
+    {
+      "label": "National rent rise where tenancy changed",
+      "quote": "rents rose by 24.5% on average in properties where the tenancy changed",
+      "value": "24.5%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.esri.ie/publications/the-rtb-rent-index-q2-2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Updated with each quarterly RTB Rent Index"
+    },
+    {
+      "label": "Dublin City new-tenancy average rent",
+      "quote": "Dublin City recorded the highest new-tenancy average of any city in the report, at €2,384",
+      "value": "€2,384",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.esri.ie/publications/the-rtb-rent-index-q2-2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Updated with each quarterly RTB Rent Index"
+    },
+    {
+      "label": "Irish standard rate band, single person",
+      "quote": "standard rate band of €44,000 at 20%, with the balance at 40%",
+      "value": "€44,000 at 20%, 40% above",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Irish tax bands and credits are set in the October Budget and apply from 1 January; Budget 2027 changes apply from January 2027"
+    },
+    {
+      "label": "Personal and PAYE tax credits",
+      "quote": "Personal Tax Credit of €2,000 and an Employee (PAYE) Tax Credit of €2,000",
+      "value": "€2,000 each",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Irish tax bands and credits are set in the October Budget and apply from 1 January; Budget 2027 changes apply from January 2027"
+    },
+    {
+      "label": "Married two-income standard rate band",
+      "quote": "a band of €53,000 plus an increase of up to €35,000",
+      "value": "€53,000 + up to €35,000",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Irish tax bands and credits are set in the October Budget and apply from 1 January; Budget 2027 changes apply from January 2027"
+    },
+    {
+      "label": "USC bands and rates",
+      "quote": "0.5% on the first €12,012, 2% on the next €16,688, 3% on the next €41,344 and 8% on the balance",
+      "value": "0.5%/2%/3%/8%",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/usc/standard-rates-thresholds.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "USC bands are set in the October Budget and apply from 1 January"
+    },
+    {
+      "label": "Employee PRSI rate",
+      "quote": "lists the employee rate at 4.2%, rising to 4.35% from 1 October 2026",
+      "value": "4.35%",
+      "asOf": "2026-10-01",
+      "sourceUrl": "https://lawsociety.ie/taxation/universal-social-charge-and-prsi",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "PRSI rate rises are announced in the Budget; further scheduled increases are due each October"
+    },
+    {
+      "label": "PRSI weekly exemption threshold",
+      "quote": "employees earning €352 or less a week exempt",
+      "value": "€352 a week",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://lawsociety.ie/taxation/universal-social-charge-and-prsi",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Changed by the Department of Social Protection, usually via the Budget"
+    },
+    {
+      "label": "Rent Tax Credit",
+      "quote": "Rent Tax Credit of up to €1,000 for a single person in 2026 and up to €2,000 for a jointly assessed couple",
+      "value": "up to €1,000 / €2,000",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Irish tax bands and credits are set in the October Budget and apply from 1 January; Budget 2027 changes apply from January 2027"
+    },
+    {
+      "label": "Irish average weekly earnings (CSO Q3 2026)",
+      "quote": "put average weekly earnings at €1,032.46 in Q3 2026 (preliminary), up 3.7% on a year earlier",
+      "value": "€1,032.46",
+      "asOf": "2026-12-07",
+      "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-elcq/earningsandlabourcostsq22026finalq32026preliminaryestimates/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-07",
+      "why": "CSO publishes Earnings and Labour Costs quarterly"
+    },
+    {
+      "label": "Irish CPI annual inflation",
+      "quote": "rose 4.2% in the year to November 2026",
+      "value": "4.2%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "CSO publishes the Consumer Price Index monthly"
+    },
+    {
+      "label": "Housing, energy and fuels inflation",
+      "quote": "the housing, water, electricity, gas and other fuels division rose 10.2%",
+      "value": "10.2%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "CSO publishes the Consumer Price Index monthly"
+    }
+  ]
+}

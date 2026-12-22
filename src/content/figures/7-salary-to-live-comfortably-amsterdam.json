@@ -1,0 +1,175 @@
+{
+  "article": "7-salary-to-live-comfortably-amsterdam",
+  "figures": [
+    {
+      "label": "Amsterdam expensive-segment average basic rent",
+      "quote": "where the average basic rent was €1,787 a month",
+      "value": "€1,787",
+      "asOf": "2026-06-01",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-07-01",
+      "why": "From the municipality's two-yearly WiMRA housing survey; the next edition is due around mid-2028"
+    },
+    {
+      "label": "Amsterdam mid-rent average basic rent",
+      "quote": "| Mid-rent | €900 to €1,185 | €1,039 |",
+      "value": "€1,039",
+      "asOf": "2026-06-01",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-07-01",
+      "why": "Two-yearly WiMRA housing survey"
+    },
+    {
+      "label": "Amsterdam social rent average basic rent",
+      "quote": "| Social rent | up to €900 | €620 |",
+      "value": "€620",
+      "asOf": "2026-06-01",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-07-01",
+      "why": "Two-yearly WiMRA housing survey"
+    },
+    {
+      "label": "Amsterdam average basic rent, all rented homes",
+      "quote": "| All rented homes | – | €935 |",
+      "value": "€935",
+      "asOf": "2026-06-01",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-07-01",
+      "why": "Two-yearly WiMRA housing survey"
+    },
+    {
+      "label": "Amsterdam recent movers' average basic rent",
+      "quote": "| Households that moved recently | – | €1,213 |",
+      "value": "€1,213",
+      "asOf": "2026-06-01",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-07-01",
+      "why": "Two-yearly WiMRA housing survey"
+    },
+    {
+      "label": "Share of income spent on rent in Amsterdam",
+      "quote": "tenants in the city spend 28% of household income on rent on average, and recent movers 32%",
+      "value": "28% / 32%",
+      "asOf": "2026-06-01",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-07-01",
+      "why": "Two-yearly WiMRA housing survey"
+    },
+    {
+      "label": "CBS free-sector rent increase",
+      "quote": "free-sector rents rose by an average of 4.5% in the year to July 2026",
+      "value": "4.5%",
+      "asOf": "2026-09-01",
+      "sourceUrl": "https://www.cbs.nl/nl-nl/nieuws/2026/36/woninghuur-stijgt-gemiddeld-met-4-4-procent",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-10",
+      "why": "CBS reports the annual July rent increase each year in late summer"
+    },
+    {
+      "label": "CBS rent increase, Amsterdam municipality",
+      "quote": "rents in the municipality of Amsterdam as a whole rose 4.3%",
+      "value": "4.3%",
+      "asOf": "2026-09-01",
+      "sourceUrl": "https://www.cbs.nl/nl-nl/nieuws/2026/36/woninghuur-stijgt-gemiddeld-met-4-4-procent",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-10",
+      "why": "CBS reports the annual July rent increase each year in late summer"
+    },
+    {
+      "label": "Box 1 income tax rates 2027 (below AOW age)",
+      "quote": "| Up to €39,337 | 35.84% |",
+      "value": "35.84% to €39,337; 38.02% to €80,819; 49.50% above",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Taken from the 2027 provisional-assessment page; confirm final 2027 rates in January, then rates change each 1 January"
+    },
+    {
+      "label": "General tax credit (algemene heffingskorting) 2027",
+      "quote": "The general tax credit (algemene heffingskorting) is €3,164 for income up to €30,910 and tapers to nothing at €80,819.",
+      "value": "€3,164",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Tax credits are set per calendar year from 1 January; confirm final 2027 amounts"
+    },
+    {
+      "label": "Labour tax credit (arbeidskorting) 2027",
+      "quote": "The labour tax credit (arbeidskorting) peaks at €5,791 for work income of €47,784 and falls to zero at €136,740.",
+      "value": "€5,791",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Tax credits are set per calendar year from 1 January; confirm final 2027 amounts"
+    },
+    {
+      "label": "Expat ruling maximum from 2027",
+      "quote": "falls to a maximum of 27% from 2027",
+      "value": "27%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by legislation; the government has changed the ruling several times"
+    },
+    {
+      "label": "Expat ruling salary threshold",
+      "quote": "The 2026 threshold was €48,013.",
+      "value": "€48,013",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Threshold is indexed every 1 January and rises further in 2027"
+    },
+    {
+      "label": "Mandatory basic health insurance",
+      "quote": "anyone who lives or works in the Netherlands must take out a basic health insurance policy; children under 18 pay no premium",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/ben-ik-verplicht-een-zorgverzekering-af-te-sluiten",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing law under the Health Insurance Act"
+    },
+    {
+      "label": "Average basic health insurance premium 2027",
+      "quote": "puts the average premium at €173 a month in 2027",
+      "value": "€173",
+      "asOf": "2026-12-15",
+      "sourceUrl": "https://www.tweedekamer.nl/downloads/document?id=2026D66920",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-20",
+      "why": "Insurers announce next year's premiums by mid-November; NZa summarises them in December"
+    },
+    {
+      "label": "Compulsory health insurance excess 2027",
+      "quote": "the compulsory excess rises from €385 to €400",
+      "value": "€400",
+      "asOf": "2026-12-15",
+      "sourceUrl": "https://www.tweedekamer.nl/downloads/document?id=2026D66920",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-25",
+      "why": "Government sets next year's excess in the Budget Day plans each September"
+    },
+    {
+      "label": "CBS average full-time annual wage 2025",
+      "quote": "full-time jobs paid an average of €69,380 a year in 2025",
+      "value": "€69,380",
+      "asOf": "2026-10-08",
+      "sourceUrl": "https://www.cbs.nl/nl-nl/cijfers/detail/81431NED",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-08",
+      "why": "CBS revises and extends this StatLine table; release timing not fixed"
+    }
+  ]
+}

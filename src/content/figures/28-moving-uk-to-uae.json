@@ -1,0 +1,255 @@
+{
+  "article": "28-moving-uk-to-uae",
+  "figures": [
+    {
+      "label": "Contract registration deadline after arrival",
+      "quote": "It must be submitted within 14 days of your arrival.",
+      "value": "14 days",
+      "asOf": "2026-10-14",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Job-offers-and-the-employment-process",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "UAE immigration/labour rule; changes by government decision at no fixed time"
+    },
+    {
+      "label": "Work permit validity",
+      "quote": "a permit to recruit a worker from outside the UAE is valid for two years",
+      "value": "two years",
+      "asOf": "2026-10-19",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "UAE immigration/labour rule; changes by government decision at no fixed time"
+    },
+    {
+      "label": "Work permit issue/renewal fee range",
+      "quote": "costs between AED 250 and AED 3,450 depending on how MoHRE classifies the company",
+      "value": "AED 250–3,450",
+      "asOf": "2026-10-19",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "MoHRE fee schedule; changes by decision"
+    },
+    {
+      "label": "Work Bundle processing time",
+      "quote": "it has cut processing from 30 working days to 5",
+      "value": "5 working days",
+      "asOf": "2026-10-19",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "UAE immigration/labour rule; changes by government decision at no fixed time"
+    },
+    {
+      "label": "Attested certificates needed for certain jobs",
+      "quote": "certain jobs need attested academic certificates",
+      "value": "rule",
+      "asOf": "2026-09-24",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/preparing-to-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "UAE immigration/labour rule; changes by government decision at no fixed time"
+    },
+    {
+      "label": "FCDO standard legalisation fee and time",
+      "quote": "The fee is £45 per document for the standard paper service, plus courier costs, and it usually takes up to 25 working days plus postage.",
+      "value": "£45 / 25 working days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/get-document-legalised",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "FCDO fee and service standard; changes by government decision"
+    },
+    {
+      "label": "FCDO e-Apostille fee and time",
+      "quote": "An e-Apostille costs £35 and takes up to 2 working days",
+      "value": "£35 / 2 working days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/get-document-legalised",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "FCDO fee and service standard; changes by government decision"
+    },
+    {
+      "label": "UAE Embassy digital attestation time",
+      "quote": "typically ready within 2 to 3 working days",
+      "value": "2–3 working days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.mofa.gov.ae/en/Missions/London/Services/Services-for-Individuals/Attestation-Information",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Embassy service standard; can change"
+    },
+    {
+      "label": "Passport validity for entry",
+      "quote": "your passport must be valid for at least 6 months from the date you arrive",
+      "value": "6 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "FCDO travel advice reflecting UAE entry rules"
+    },
+    {
+      "label": "Visit visa on arrival for British citizens",
+      "quote": "British citizens get a free visit visa on arrival, valid for up to 90 days in a 180-day period",
+      "value": "free / 90 days in 180",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "UAE immigration/labour rule; changes by government decision at no fixed time"
+    },
+    {
+      "label": "Entry permit validity and residence deadline",
+      "quote": "an entry permit is valid for two months from issue, and within one month of entering you must complete the procedures for a residence visa, which is valid for two years",
+      "value": "2 months / 1 month / 2 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "UAE immigration/labour rule; changes by government decision at no fixed time"
+    },
+    {
+      "label": "Medical fitness test age",
+      "quote": "Applicants aged 18 and over must pass a medical fitness test.",
+      "value": "18+",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "UAE immigration/labour rule; changes by government decision at no fixed time"
+    },
+    {
+      "label": "Residence visa cancelled after 180 days abroad",
+      "quote": "a residence visa is normally cancelled automatically if you stay outside the UAE for more than 180 days in a row",
+      "value": "180 days",
+      "asOf": "2026-09-28",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "UAE immigration/labour rule; changes by government decision at no fixed time"
+    },
+    {
+      "label": "Emirates ID required for every resident",
+      "quote": "Every resident must have one and carry it.",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing federal requirement"
+    },
+    {
+      "label": "Employer must buy health insurance before residence permit",
+      "quote": "private-sector employers must buy a health insurance policy before applying for or renewing an employee's residence permit",
+      "value": "rule",
+      "asOf": "2026-12-17",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-17",
+      "why": "Rollout extending to other emirates; can change by decision"
+    },
+    {
+      "label": "Dubai sponsors insure dependants",
+      "quote": "sponsors must insure their own resident dependants",
+      "value": "rule",
+      "asOf": "2026-12-17",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-17",
+      "why": "Dubai Health Authority rule; can change"
+    },
+    {
+      "label": "Certified lease needed to sponsor dependants",
+      "quote": "The portal lists a certified housing lease contract, or proof that you own a home, among the documents for sponsoring dependants.",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "UAE immigration/labour rule; changes by government decision at no fixed time"
+    },
+    {
+      "label": "Ejari fee, online and trustee centre",
+      "quote": "Registration costs AED 177.75 through the Dubai REST app or website and AED 220 at a trustee centre",
+      "value": "AED 177.75 / AED 220",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/en/eservices/register-renew-tenancy-contract",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DLD fee schedule; changes by decision"
+    },
+    {
+      "label": "Bank account documents",
+      "quote": "Emirates ID, a valid residence visa, a passport and a salary certificate or employment letter",
+      "value": "rule",
+      "asOf": "2026-10-28",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/banking-in-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-28",
+      "why": "Bank and regulator requirements; can change"
+    },
+    {
+      "label": "UK licence valid until residence permit issued",
+      "quote": "you can drive on a UK photocard licence while your residence is being processed",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/safety-and-security",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "UAE traffic rule reported by FCDO; can change"
+    },
+    {
+      "label": "Controlled-medicine approval processing time",
+      "quote": "applications are normally processed within 5 working days",
+      "value": "5 working days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/safety-and-security",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "UAE Ministry of Health service standard; can change"
+    },
+    {
+      "label": "No UK–UAE reciprocal health agreement",
+      "quote": "the UAE has no reciprocal health agreement with the UK",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/living-in-the-united-arab-emirates",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Would need a new bilateral agreement"
+    },
+    {
+      "label": "UAE does not tax salaries",
+      "quote": "the UAE does not tax salaries or wages",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/living-in-the-united-arab-emirates",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing federal policy"
+    },
+    {
+      "label": "Tell HMRC via P85 when leaving for a full tax year",
+      "quote": "you must tell HMRC if you are going to work abroad full time for at least one full tax year",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tax-right-retire-abroad-return-to-uk",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing HMRC procedure"
+    },
+    {
+      "label": "Statutory Residence Test full-time work abroad thresholds",
+      "quote": "averaging at least 35 hours a week, and spend fewer than 91 days in the UK in the tax year, of which no more than 30 are working days",
+      "value": "35 hours / 91 days / 30 working days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tax-foreign-income/residence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Finance Act 2013 Statutory Residence Test"
+    }
+  ]
+}

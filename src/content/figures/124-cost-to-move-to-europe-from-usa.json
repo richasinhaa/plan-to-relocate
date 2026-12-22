@@ -1,0 +1,235 @@
+{
+  "article": "124-cost-to-move-to-europe-from-usa",
+  "figures": [
+    {
+      "label": "ECB euro-dollar reference rate",
+      "quote": "€1 = $1.0707",
+      "value": "$1.0707",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Exchange rate moves daily"
+    },
+    {
+      "label": "Netherlands IND first permit fee (DAFT / highly skilled migrant)",
+      "quote": "| Netherlands, DAFT or highly skilled migrant | €423 |",
+      "value": "€423",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND reviews its fees each January"
+    },
+    {
+      "label": "Netherlands: no MVV entry visa for Americans",
+      "quote": "Americans do not need the MVV entry visa",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Immigration fee/rule set by government; can change at any time"
+    },
+    {
+      "label": "Germany first residence permit fee",
+      "quote": "| Germany, first residence permit | €100 |",
+      "value": "€100",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthv/__45.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Set in the Residence Ordinance (AufenthV); amended by government at no fixed time"
+    },
+    {
+      "label": "Germany national D visa fee",
+      "quote": "| Germany, national D visa (optional for Americans) | €75 |",
+      "value": "€75",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthv/__46.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Set in the Residence Ordinance (AufenthV); amended by government at no fixed time"
+    },
+    {
+      "label": "Germany: US citizens may apply for permit after visa-free entry",
+      "quote": "US citizens can enter without a visa and apply for a residence permit in Germany within 90 days",
+      "value": "90 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthv/__41.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Immigration fee/rule set by government; can change at any time"
+    },
+    {
+      "label": "Ireland Critical Skills Employment Permit fee and refund",
+      "quote": "costs €1,000, and 90% is refunded if refused",
+      "value": "€1,000 / 90% refund",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Immigration fee/rule set by government; can change at any time"
+    },
+    {
+      "label": "Spain non-lucrative visa fees (Washington consulate)",
+      "quote": "| Spain, non-lucrative visa | $140 visa + $13 permit | $153 |",
+      "value": "$140 + $13",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Washington consulate revises its dollar fees quarterly with exchange rates; next revision from 1 January 2027"
+    },
+    {
+      "label": "Spain telework visa fee (Washington consulate)",
+      "quote": "| Spain, telework visa | $190 | $190 |",
+      "value": "$190",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Washington consulate revises its dollar fees quarterly with exchange rates; next revision from 1 January 2027"
+    },
+    {
+      "label": "New York apostille fee",
+      "quote": "[$10 per document]",
+      "value": "$10",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dos.ny.gov/obtain-apostillecertificate-authentication",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State fee; changed by legislature at no fixed time"
+    },
+    {
+      "label": "New York walk-in apostille limit",
+      "quote": "Walk-in same-day service is limited to 10 documents per customer",
+      "value": "10 documents",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dos.ny.gov/obtain-apostillecertificate-authentication",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Office service rule; can change at any time"
+    },
+    {
+      "label": "California apostille and handling fees",
+      "quote": "[$20 per apostille](https://www.sos.ca.gov/notary/request-apostille), plus a $6 special handling fee",
+      "value": "$20 / $6",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.sos.ca.gov/notary/request-apostille",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State fee; changed by legislature at no fixed time"
+    },
+    {
+      "label": "Spain FBI check age limit",
+      "quote": "requires the FBI check to be less than six months old",
+      "value": "six months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Immigration fee/rule set by government; can change at any time"
+    },
+    {
+      "label": "Portugal deposit and advance rent cap",
+      "quote": "| Portugal | Deposit of up to 2 months' rent; rent paid in advance for up to 2 months, if agreed in writing |",
+      "value": "2 months + 2 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=775A1076&nid=775&tabela=leis&pagina=1&ficha=1&nversao=",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Deposit cap set in national tenancy law; changes only with new legislation"
+    },
+    {
+      "label": "Netherlands deposit cap",
+      "quote": "| Netherlands | Deposit of 2 months' basic rent (contracts from July 1, 2023) |",
+      "value": "2 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Deposit cap set in national tenancy law; changes only with new legislation"
+    },
+    {
+      "label": "Netherlands deposit repayment deadline",
+      "quote": "the deposit must be repaid within 14 days of the tenancy ending, or 30 days if the landlord makes deductions",
+      "value": "14 / 30 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Deposit cap set in national tenancy law; changes only with new legislation"
+    },
+    {
+      "label": "Ireland deposit and advance rent cap",
+      "quote": "| Ireland | Deposit of 1 month's rent plus 1 month's rent in advance |",
+      "value": "1 month + 1 month",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://revisedacts.lawreform.ie/eli/2004/act/27/revised/en/html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Deposit cap set in national tenancy law; changes only with new legislation"
+    },
+    {
+      "label": "Germany deposit cap and instalments",
+      "quote": "| Germany | Deposit of 3 months' rent, excluding operating costs, payable in 3 monthly installments |",
+      "value": "3 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/bgb/__551.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Deposit cap set in national tenancy law; changes only with new legislation"
+    },
+    {
+      "label": "Amsterdam average basic rent, expensive segment",
+      "quote": "[average basic rent of €1,787]",
+      "value": "€1,787",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Rents move with the market; the WiMRA survey is periodic"
+    },
+    {
+      "label": "Dublin average rent for new tenancies",
+      "quote": "put the average rent for new Dublin tenancies at €2,449 a month in the second quarter of 2026",
+      "value": "€2,449",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.esri.ie/system/files/publications/RIQ22026.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "RTB Rent Index is published quarterly"
+    },
+    {
+      "label": "EU duty relief on transfer of residence",
+      "quote": "if you lived outside the EU for at least 12 continuous months and owned and used the goods at your old home for at least six months",
+      "value": "12 / 6 / 12 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009R1186",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in EU Regulation 1186/2009; long-standing"
+    },
+    {
+      "label": "Dutch health insurance deadline",
+      "quote": "within four months, covering you from the day you arrive",
+      "value": "four months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.government.nl/themes/family-health-and-care/health-insurance/question-and-answer/health-insurance/when-do-i-need-to-take-out-health-insurance-if-i-come-to-live-in-the-netherlands",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in the Dutch Health Insurance Act; long-standing"
+    },
+    {
+      "label": "Spain non-lucrative visa health insurance requirement",
+      "quote": "requires a full year of Spanish-authorized health insurance before you apply",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Immigration fee/rule set by government; can change at any time"
+    }
+  ]
+}

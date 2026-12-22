@@ -1,0 +1,225 @@
+{
+  "article": "106-us-taxes-americans-abroad",
+  "figures": [
+    {
+      "label": "Filing threshold, single under 65 (2025)",
+      "quote": "| Single | $15,750 |",
+      "value": "$15,750",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/instructions/i1040gi",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-01",
+      "why": "Filing thresholds follow the standard deduction; the IRS publishes the 2026 chart in the 2026 Form 1040 instructions, usually around January"
+    },
+    {
+      "label": "Filing threshold, married filing jointly under 65 (2025)",
+      "quote": "| Married filing jointly (both under 65) | $31,500 |",
+      "value": "$31,500",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/instructions/i1040gi",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-01",
+      "why": "Filing thresholds follow the standard deduction; the IRS publishes the 2026 chart in the 2026 Form 1040 instructions, usually around January"
+    },
+    {
+      "label": "Filing threshold, head of household under 65 (2025)",
+      "quote": "| Head of household | $23,625 |",
+      "value": "$23,625",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/instructions/i1040gi",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-01",
+      "why": "Filing thresholds follow the standard deduction; the IRS publishes the 2026 chart in the 2026 Form 1040 instructions, usually around January"
+    },
+    {
+      "label": "Filing threshold, married filing separately",
+      "quote": "| Married filing separately (any age) | $5 |",
+      "value": "$5",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/instructions/i1040gi",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Internal Revenue Code or regulations; long-standing"
+    },
+    {
+      "label": "Self-employment filing threshold",
+      "quote": "net earnings from self-employment of $400 or more trigger a return",
+      "value": "$400",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/publications/p54",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed in law and not indexed"
+    },
+    {
+      "label": "Standard deduction, tax year 2026",
+      "quote": "set the standard deduction at $16,100 for single filers, $32,200 for married couples filing jointly and $24,150 for heads of household",
+      "value": "$16,100 / $32,200 / $24,150",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "IRS sets next year's amount in its late-October inflation release"
+    },
+    {
+      "label": "Automatic two-month extension for taxpayers abroad",
+      "quote": "| June 15, 2027 | Automatic extended date for qualifying taxpayers abroad |",
+      "value": "June 15",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-automatic-2-month-extension-of-time-to-file",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Internal Revenue Code or regulations; long-standing"
+    },
+    {
+      "label": "Form 4868 and discretionary extensions",
+      "quote": "| October 15, 2027 | Further four months if you file Form 4868 by June 15 |",
+      "value": "October 15 / December 15",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/publications/p54",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Internal Revenue Code or regulations; long-standing"
+    },
+    {
+      "label": "Foreign earned income exclusion cap",
+      "quote": "$130,000 per qualifying person for tax year 2025 and $132,900 for tax year 2026",
+      "value": "$132,900",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "IRS sets next year's amount in its late-October inflation release"
+    },
+    {
+      "label": "FEIE physical presence test",
+      "quote": "at least 330 full days in a foreign country or countries during any 12 consecutive months",
+      "value": "330 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Internal Revenue Code or regulations; long-standing"
+    },
+    {
+      "label": "Foreign housing cost ceiling",
+      "quote": "The standard ceiling on qualifying housing costs is $39,870 for 2026",
+      "value": "$39,870",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "Tied to the exclusion cap, which the IRS sets in its late-October inflation release"
+    },
+    {
+      "label": "Foreign tax credit not allowed on excluded income",
+      "quote": "You cannot claim a credit for foreign tax on income you excluded",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-tax-credit",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Internal Revenue Code or regulations; long-standing"
+    },
+    {
+      "label": "FBAR filing threshold",
+      "quote": "exceeded $10,000 at any time in the calendar year",
+      "value": "$10,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed in law and not indexed"
+    },
+    {
+      "label": "FBAR due date",
+      "quote": "It is filed electronically through the BSA E-Filing System and is due April 15, with an automatic extension to October 15",
+      "value": "April 15 / October 15",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.fincen.gov/report-foreign-bank-and-financial-accounts",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Internal Revenue Code or regulations; long-standing"
+    },
+    {
+      "label": "Form 8938 thresholds, unmarried abroad",
+      "quote": "| Unmarried, or married filing separately | $200,000 | $300,000 |",
+      "value": "$200,000 / $300,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed in regulations and not indexed"
+    },
+    {
+      "label": "Form 8938 thresholds, married filing jointly abroad",
+      "quote": "| Married filing jointly | $400,000 | $600,000 |",
+      "value": "$400,000 / $600,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed in regulations and not indexed"
+    },
+    {
+      "label": "Form 8938 failure-to-file penalty",
+      "quote": "up to $10,000 for failing to file Form 8938, rising by $10,000 for each 30 days after an IRS notice to a maximum of $60,000",
+      "value": "$10,000 / max $60,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed in law and not indexed"
+    },
+    {
+      "label": "Form 3520 foreign gift threshold",
+      "quote": "gifts or bequests of more than $100,000 from a nonresident alien individual or foreign estate",
+      "value": "$100,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-filing-requirements",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Internal Revenue Code or regulations; long-standing"
+    },
+    {
+      "label": "Form 3520 late-filing penalty",
+      "quote": "the greater of $10,000 or a percentage of the amount involved",
+      "value": "$10,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad-filing-requirements",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Internal Revenue Code or regulations; long-standing"
+    },
+    {
+      "label": "California employment-contract safe harbor",
+      "quote": "an uninterrupted period of at least 546 consecutive days is treated as a nonresident",
+      "value": "546 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in California law; FTB reissues Publication 1031 yearly"
+    },
+    {
+      "label": "California safe harbor intangible income limit",
+      "quote": "intangible income above $200,000",
+      "value": "$200,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in California law; FTB reissues Publication 1031 yearly"
+    },
+    {
+      "label": "California safe harbor return visits",
+      "quote": "Return visits of up to 45 days in a tax year count as temporary",
+      "value": "45 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in California law; FTB reissues Publication 1031 yearly"
+    }
+  ]
+}

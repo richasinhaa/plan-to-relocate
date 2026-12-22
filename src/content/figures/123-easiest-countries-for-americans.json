@@ -1,0 +1,235 @@
+{
+  "article": "123-easiest-countries-for-americans",
+  "figures": [
+    {
+      "label": "Spain non-lucrative visa income bar",
+      "quote": "€28,800 a year for one person, plus €7,200 per dependent (2026)",
+      "value": "€28,800 + €7,200 per dependent",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Tied to Spain's IPREM/minimum wage, updated by government decision (often early in the year)"
+    },
+    {
+      "label": "Spain IPREM 2026",
+      "quote": "IPREM is €600 a month, or €7,200 a year, in 2026",
+      "value": "€600 / month",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Tied to Spain's IPREM/minimum wage, updated by government decision (often early in the year)"
+    },
+    {
+      "label": "Spain visa and permit fees for US citizens",
+      "quote": "$140 visa + $13 permit (US citizens, from January 1, 2026)",
+      "value": "$140 + $13",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Reciprocity fees set by Spain at no fixed time"
+    },
+    {
+      "label": "Spain non-lucrative document validity",
+      "quote": "a medical certificate issued within 90 days, and an FBI background check less than six months old",
+      "value": "90 days / 6 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Consular requirements change at no fixed time"
+    },
+    {
+      "label": "Spain non-lucrative visa: no work allowed",
+      "quote": "The visa forbids work of any kind, including remote work for a US employer",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Consular requirements change at no fixed time"
+    },
+    {
+      "label": "Spain decision period and TIE deadline",
+      "quote": "the legal decision period is three months, and once you arrive you have one month to apply for the TIE",
+      "value": "3 months / 1 month",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Set in regulations that change at no fixed time"
+    },
+    {
+      "label": "Spain telework visa income bar",
+      "quote": "€2,442 a month for one person, plus €916 for the first family member and €306 for each additional one",
+      "value": "€2,442 + €916 + €306",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Tied to Spain's IPREM/minimum wage, updated by government decision (often early in the year)"
+    },
+    {
+      "label": "Spain minimum wage 2026",
+      "quote": "Spain's 2026 minimum wage of €1,221 a month",
+      "value": "€1,221",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Tied to Spain's IPREM/minimum wage, updated by government decision (often early in the year)"
+    },
+    {
+      "label": "Spain telework visa fee",
+      "quote": "| $190 (US citizens, from January 1, 2026) |",
+      "value": "$190",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Reciprocity fees set by Spain at no fixed time"
+    },
+    {
+      "label": "DAFT minimum investment",
+      "quote": "For most business forms the required investment is at least €4,500",
+      "value": "€4,500",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IND/treaty policy can change at no fixed time"
+    },
+    {
+      "label": "DAFT KvK registration and investment deadline",
+      "quote": "make the investment within six months of the decision letter",
+      "value": "6 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IND policy can change at no fixed time"
+    },
+    {
+      "label": "IND permit fee",
+      "quote": "The fee is €423, the IND has 90 days to decide",
+      "value": "€423; 90 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND indexes income requirements and fees every 1 January"
+    },
+    {
+      "label": "Highly skilled migrant salary thresholds",
+      "quote": "€5,942 a month (age 30+) or €4,357 (under 30), 2026",
+      "value": "€5,942 / €4,357",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://ind.nl/en/required-amounts-income-requirements",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND indexes income requirements and fees every 1 January"
+    },
+    {
+      "label": "Americans exempt from Dutch MVV",
+      "quote": "[do not need an MVV]",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://ind.nl/en/provisional-residence-permit-mvv",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Dutch policy can change at no fixed time"
+    },
+    {
+      "label": "Germany visa-free entry and 90-day application",
+      "quote": "The application must be made within 90 days of entry",
+      "value": "90 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthv/__41.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Set in the Residence Ordinance; can be amended"
+    },
+    {
+      "label": "Germany first residence permit fee",
+      "quote": "The fee for a first residence permit is €100",
+      "value": "€100",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthv/__45.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Set in the Residence Ordinance; can be amended"
+    },
+    {
+      "label": "Germany national D visa fee",
+      "quote": "sets that fee at €75",
+      "value": "€75",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthv/__46.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Set in the Residence Ordinance; can be amended"
+    },
+    {
+      "label": "Ireland Critical Skills salary thresholds",
+      "quote": "at €40,904 a year for jobs on its Critical Skills Occupations List with a relevant degree (€36,848 if you qualified in the previous 12 months), or €68,911",
+      "value": "€40,904 / €36,848 / €68,911",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Department revises thresholds at no fixed time"
+    },
+    {
+      "label": "Ireland Critical Skills fee and timing",
+      "quote": "the fee is €1,000, with 90% refunded if refused",
+      "value": "€1,000; apply 12 weeks ahead",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Department revises fees at no fixed time"
+    },
+    {
+      "label": "Ireland 50% EEA staff rule",
+      "quote": "The employer must usually have at least half its staff from the EEA",
+      "value": "50%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "Department policy can change at no fixed time"
+    },
+    {
+      "label": "Canada work permit fee",
+      "quote": "puts a work permit at CAD 155",
+      "value": "CAD 155",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC revises fees at no fixed time"
+    },
+    {
+      "label": "Canada: apply before travel",
+      "quote": "because port-of-entry applications are now limited",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/answer.asp?qnum=171&top=17",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC policy changes at no fixed time"
+    },
+    {
+      "label": "US income tax treaties list",
+      "quote": "appears on the IRS list of [United States income tax treaties]",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Treaties change rarely"
+    }
+  ]
+}

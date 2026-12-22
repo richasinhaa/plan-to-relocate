@@ -5,7 +5,7 @@ import bcrypt from "bcryptjs";
 import { createHash } from "node:crypto";
 import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
-import { importContent, importCosts, importProviders, importRates } from "./content-import.mjs";
+import { importContent, importCosts, importFigures, importProviders, importRates } from "./content-import.mjs";
 
 const prisma = new PrismaClient({ adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL }) });
 
@@ -226,6 +226,7 @@ async function main() {
   console.log(`Service listings: ${JSON.stringify(await importProviders(prisma))}`);
   console.log(`Exchange rates: ${JSON.stringify(await importRates(prisma))}`);
   console.log(`Official cost figures: ${JSON.stringify(await importCosts(prisma))}`);
+  console.log(`Figure register: ${JSON.stringify(await importFigures(prisma))}`);
   await ensureBylines();
   await openSections();
   const spam = await prisma.comment.deleteMany({ where: { status: "SPAM", createdAt: { lt: new Date(Date.now() - 30 * 86400_000) } } });

@@ -1,0 +1,265 @@
+{
+  "article": "30-moving-uk-to-australia",
+  "figures": [
+    {
+      "label": "UK Working Holiday age limit",
+      "quote": "since 1 July 2023 you can apply at 18 to 35 inclusive",
+      "value": "18–35",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/arrangements-uk-passport-holders",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Australian visa rules are changed by Home Affairs at no fixed time, often on 1 July"
+    },
+    {
+      "label": "UK passport holders exempt from specified work",
+      "quote": "applications lodged on or after 1 July 2024 with a UK passport can be granted a second and third visa without the three or six months of specified work",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/arrangements-uk-passport-holders",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Concession under the Australia–UK FTA; Home Affairs can amend program settings"
+    },
+    {
+      "label": "Specified work requirement for other nationalities (second visa)",
+      "quote": "that rises to four months from 1 March 2027",
+      "value": "3 months, 4 from 1 March 2027",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-417",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Announced change starts 1 March 2027; confirm it took effect"
+    },
+    {
+      "label": "Working Holiday length and number of visas",
+      "quote": "each visa is for 12 months",
+      "value": "12 months, up to 3 visas",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/arrangements-uk-passport-holders",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Australian visa rules are changed by Home Affairs at no fixed time, often on 1 July"
+    },
+    {
+      "label": "Working Holiday work and study limits",
+      "quote": "you can usually work for one employer for six months and study for up to four months",
+      "value": "6 months / 4 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/arrangements-uk-passport-holders",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Australian visa rules are changed by Home Affairs at no fixed time, often on 1 July"
+    },
+    {
+      "label": "Working Holiday funds needed",
+      "quote": "usually need about AUD 5,000 for your initial stay plus the fare out",
+      "value": "AUD 5,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Australian visa rules are changed by Home Affairs at no fixed time, often on 1 July"
+    },
+    {
+      "label": "Working Holiday entry deadline after grant",
+      "quote": "You must enter within 12 months of the grant",
+      "value": "12 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Australian visa rules are changed by Home Affairs at no fixed time, often on 1 July"
+    },
+    {
+      "label": "Working Holiday processing time",
+      "quote": "Home Affairs expects average processing of around three months",
+      "value": "about 3 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Affairs updates processing times frequently"
+    },
+    {
+      "label": "482 Core Skills stream conditions (income threshold, 1 year experience)",
+      "quote": "at least the Core Skills Income Threshold, at least 1 year of relevant experience",
+      "value": "CSIT; 1 year",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-02",
+      "why": "The Core Skills Income Threshold is indexed each 1 July"
+    },
+    {
+      "label": "Permanent skilled visa travel facility",
+      "quote": "travel in and out for five years",
+      "value": "5 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Australian visa rules are changed by Home Affairs at no fixed time, often on 1 July"
+    },
+    {
+      "label": "Medicare enrolment timing for newcomers",
+      "quote": "seven to 10 days after you arrive",
+      "value": "7–10 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/health-and-wellbeing",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Home Affairs settlement guidance, updated occasionally"
+    },
+    {
+      "label": "Medicare Levy Surcharge age threshold",
+      "quote": "for people aged 31 or over without private health insurance",
+      "value": "31",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/health-and-wellbeing",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing ATO rule linked to Lifetime Health Cover"
+    },
+    {
+      "label": "Superannuation Guarantee rate",
+      "quote": "puts the \"charge percentage\" at 12% of an employee's qualifying earnings",
+      "value": "12%",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A04402/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-07-01",
+      "why": "Legislated rate reached its final 12% step on 1 July 2025; no further rise scheduled"
+    },
+    {
+      "label": "UK State Pension frozen in Australia",
+      "quote": "you will not get the yearly increases while you live there",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/state-pensions-annual-increases-if-you-live-abroad/countries-where-we-pay-an-annual-increase-in-the-state-pension",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing DWP policy; only changes with a new reciprocal agreement"
+    },
+    {
+      "label": "State Pension conversion charge",
+      "quote": "with a 0.39% conversion charge",
+      "value": "0.39%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/state-pension-if-you-retire-abroad/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by DWP's payment provider; can change at any time"
+    },
+    {
+      "label": "No voluntary Class 2 NI abroad from 2026/27",
+      "quote": "From the 2026/27 tax year you [cannot pay voluntary Class 2 contributions]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/voluntary-national-insurance-contributions/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Changed in the 2025 Budget; HMRC guidance may be revised"
+    },
+    {
+      "label": "Class 3 NI eligibility abroad",
+      "quote": "Class 3 is available only if you lived in the UK for 10 years in a row or paid 10 years of qualifying contributions",
+      "value": "10 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/voluntary-national-insurance-contributions/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "New residence condition; HMRC may revise guidance"
+    },
+    {
+      "label": "Non-QROPS transfer tax",
+      "quote": "or you pay at least 40% tax on it",
+      "value": "40%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/transferring-your-pension/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Unauthorised payment charge, long-standing"
+    },
+    {
+      "label": "Overseas transfer charge",
+      "quote": "A 25% overseas transfer charge can also apply",
+      "value": "25%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/transferring-your-pension/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by UK pension tax rules, changed in Budgets"
+    },
+    {
+      "label": "Overseas transfer allowance",
+      "quote": "usually £1,073,100",
+      "value": "£1,073,100",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/transferring-your-pension/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Fixed in UK pension tax rules; could change at a UK Budget"
+    },
+    {
+      "label": "Australian Age Pension residence requirement",
+      "quote": "available to people who have lived in Australia for 10 years",
+      "value": "10 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/employment",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing Social Security Act requirement"
+    },
+    {
+      "label": "Newly arrived resident's waiting period for payments",
+      "quote": "up to four years as a permanent resident",
+      "value": "up to 4 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/employment",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Waiting periods changed by government decision"
+    },
+    {
+      "label": "Bank account ID concession window",
+      "quote": "Open a bank account within six weeks of arriving.",
+      "value": "6 weeks",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/managing-your-finances",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing banking identification rule"
+    },
+    {
+      "label": "Australian tax return deadline",
+      "quote": "returns are due by 31 October each year unless you use a registered tax agent",
+      "value": "31 October",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/managing-your-finances",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing ATO deadline"
+    },
+    {
+      "label": "Telling HMRC with form P85",
+      "quote": "[tell HMRC](https://www.gov.uk/tax-right-retire-abroad-return-to-uk) with form P85",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tax-right-retire-abroad-return-to-uk",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing HMRC process"
+    },
+    {
+      "label": "Reciprocal healthcare eligibility (visa plus GHIC/EHIC)",
+      "quote": "you need a UK passport with a valid Australian visa and a GHIC or UK-issued EHIC",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/guidance/uk-reciprocal-healthcare-agreements-with-non-eu-countries",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Reciprocal agreement terms can be amended by either government"
+    }
+  ]
+}

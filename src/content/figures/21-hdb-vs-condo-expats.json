@@ -1,0 +1,235 @@
+{
+  "article": "21-hdb-vs-condo-expats",
+  "figures": [
+    {
+      "label": "Work passes allowed to rent a whole HDB flat",
+      "quote": "Employment Pass, EntrePass and Personalised Employment Pass holders",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/housing/various-types-of-housing",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "MOM work-pass housing rules; can change by government decision"
+    },
+    {
+      "label": "HDB occupancy cap, 4-room or bigger",
+      "quote": "6, raised to 8 from 22 January 2024 to 31 December 2028",
+      "value": "6 (8 until 31 Dec 2028)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/housing/various-types-of-housing",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Temporary cap set by government; may be extended or ended early"
+    },
+    {
+      "label": "Private home occupancy cap",
+      "quote": "the cap there is 6 unrelated people per property, raised to 8 for homes of 90 square metres or more",
+      "value": "6 / 8 (90 m² or more)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/housing/various-types-of-housing",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Temporary URA relaxation until end 2028; set by government"
+    },
+    {
+      "label": "HDB non-citizen block and neighbourhood quota",
+      "quote": "subject to a block quota of 11% and a neighbourhood quota of 8%",
+      "value": "11% / 8%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-na-15591",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "HDB policy set by government; reviewed at no fixed time"
+    },
+    {
+      "label": "Maximum HDB rental period for non-Malaysian non-citizens",
+      "quote": "[capped at two years]",
+      "value": "two years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-na-19537",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "HDB policy set by government"
+    },
+    {
+      "label": "Minimum Occupation Period before letting whole flat",
+      "quote": "Singapore Citizen households may rent out the whole flat only after the Minimum Occupation Period",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-11812",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing HDB rule"
+    },
+    {
+      "label": "Anti-harbouring penalty",
+      "quote": "up to two years in prison and a fine of up to S$6,000",
+      "value": "2 years / S$6,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ica.gov.sg/about-ica/news-and-publications/public-advisories/anti-harbouring",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Immigration Act; changes only with new law"
+    },
+    {
+      "label": "HDB median rents by town, Q3 2026 (Woodlands)",
+      "quote": "| Woodlands | S$2,600 | S$3,100 | S$3,400 |",
+      "value": "S$2,600 / S$3,100 / S$3,400",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB rents move with the market; HDB publishes new quarterly rental data after each quarter"
+    },
+    {
+      "label": "HDB median rents by town, Q3 2026 (Punggol)",
+      "quote": "| Punggol | S$2,900 | S$3,250 | S$3,300 |",
+      "value": "S$2,900 / S$3,250 / S$3,300",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB rents move with the market; HDB publishes new quarterly rental data after each quarter"
+    },
+    {
+      "label": "HDB median rents by town, Q3 2026 (Tampines)",
+      "quote": "| Tampines | S$2,900 | S$3,500 | S$3,800 |",
+      "value": "S$2,900 / S$3,500 / S$3,800",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB rents move with the market; HDB publishes new quarterly rental data after each quarter"
+    },
+    {
+      "label": "HDB median rents by town, Q3 2026 (Bukit Merah)",
+      "quote": "| Bukit Merah | S$3,000 | S$4,000 | S$4,500 |",
+      "value": "S$3,000 / S$4,000 / S$4,500",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB rents move with the market; HDB publishes new quarterly rental data after each quarter"
+    },
+    {
+      "label": "HDB median rents by town, Q3 2026 (Clementi)",
+      "quote": "| Clementi | S$3,100 | S$4,100 | S$4,200 |",
+      "value": "S$3,100 / S$4,100 / S$4,200",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB rents move with the market; HDB publishes new quarterly rental data after each quarter"
+    },
+    {
+      "label": "HDB median rents by town, Q3 2026 (Queenstown)",
+      "quote": "| Queenstown | S$3,100 | S$4,300 | S$4,500 |",
+      "value": "S$3,100 / S$4,300 / S$4,500",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB rents move with the market; HDB publishes new quarterly rental data after each quarter"
+    },
+    {
+      "label": "HDB median rents by town, Q3 2026 (Central Area)",
+      "quote": "| Central Area | S$3,300 | S$4,800 | not shown |",
+      "value": "S$3,300 / S$4,800",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB rents move with the market; HDB publishes new quarterly rental data after each quarter"
+    },
+    {
+      "label": "Island-wide HDB median rents, Q3 2026",
+      "quote": "the median was S$2,900 for a 3-room flat (2,955 approvals), S$3,400 for a 4-room flat (3,247) and S$3,500 for a 5-room flat (1,939)",
+      "value": "S$2,900 / S$3,400 / S$3,500",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://data.gov.sg/datasets/d_c9f57187485a850908655db0e8cfe651/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB rents move with the market; HDB publishes new quarterly rental data after each quarter"
+    },
+    {
+      "label": "Large HDB flat median rents (5-room and executive)",
+      "quote": "medians of S$3,500 to S$3,900 in Q3 2026",
+      "value": "S$3,500 to S$3,900",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://data.gov.sg/datasets/d_c9f57187485a850908655db0e8cfe651/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "HDB rents move with the market; HDB publishes new quarterly rental data after each quarter"
+    },
+    {
+      "label": "URA private rental index, non-landed",
+      "quote": "was 164.5 in Q3 2026 against 161.5 a year earlier, up about 1.9%",
+      "value": "164.5",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://data.gov.sg/datasets/d_8e4c50283fb7052a391dfb746a05c853/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "URA updates the rental index every quarter"
+    },
+    {
+      "label": "SP Group average household electricity consumption",
+      "quote": "376 kWh for an HDB 4-room flat, 445 kWh for a 5-room flat and 566 kWh for a private apartment",
+      "value": "376 / 445 / 566 kWh",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "SP Group updates average consumption monthly"
+    },
+    {
+      "label": "Regulated electricity tariff",
+      "quote": "the regulated tariff of 31.16 cents per kWh including GST for October to December 2026",
+      "value": "31.16 cents per kWh",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "SP Group resets the regulated tariff every quarter; next from 1 January 2027"
+    },
+    {
+      "label": "Lease stamp duty rates",
+      "quote": "0.4% of the total rent for leases of four years or less",
+      "value": "0.4% (nil at S$1,000 or less)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "IRAS rate in the Stamp Duties Act; changes only with a Budget"
+    },
+    {
+      "label": "Stamp duty deadline",
+      "quote": "within 14 days of signing if you sign in Singapore, or within 30 days of receiving it in Singapore if you sign abroad",
+      "value": "14 days / 30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/docs/default-source/stamp-duty/educational-poster---for-tenants.pdf?sfvrsn=41e262e0_11",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Stamp Duties Act"
+    },
+    {
+      "label": "Who pays lease stamp duty",
+      "quote": "the tenant pays the duty unless the agreement says otherwise",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/docs/default-source/stamp-duty/educational-poster---for-tenants.pdf?sfvrsn=41e262e0_11",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing IRAS rule"
+    },
+    {
+      "label": "Stamp duty refund deadline on terminated lease",
+      "quote": "you apply within six months of the termination",
+      "value": "six months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/appeals-refunds-reliefs-and-remissions/common-stamp-duty-remissions-and-reliefs-for-property/terminated-leases",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing IRAS remission rule"
+    }
+  ]
+}

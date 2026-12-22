@@ -1,0 +1,115 @@
+{
+  "article": "111-build-credit-after-moving-to-us",
+  "figures": [
+    {
+      "label": "Card issuers may ask for SSN",
+      "quote": "a card issuer [may ask for your Social Security number]",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/can-the-card-issuer-request-information-about-my-income-my-age-and-my-social-security-number-when-i-apply-for-a-credit-card-en-14/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing CFPB guidance"
+    },
+    {
+      "label": "Banks may identify non-US persons by ITIN or passport",
+      "quote": "lets a bank identify a non-US person by a taxpayer identification number, which includes an ITIN, or by a passport number",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-31/section-1020.220",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Federal regulation; changes only by rulemaking"
+    },
+    {
+      "label": "ITIN purpose",
+      "quote": "[issues it for federal tax purposes]",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/individuals/individual-taxpayer-identification-number",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Long-standing IRS rule"
+    },
+    {
+      "label": "Lenders may consider immigration status",
+      "quote": "[may consider an applicant's immigration status]",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-12/section-1002.6",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Federal fair-lending policy shifted in 2026; can change by agency action"
+    },
+    {
+      "label": "2023 joint statement withdrawn",
+      "quote": "[withdrew a 2023 joint statement]",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/about-us/newsroom/consumer-financial-protection-bureau-and-the-department-of-justice-withdraw-joint-statement-on-fair-lending-and-credit-opportunities-for-noncitizen-borrowers/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Agency policy can be reissued or changed at any time"
+    },
+    {
+      "label": "Secured card deposit sizes",
+      "quote": "| Sizes the CFPB mentions | Deposit from $50 to $300 (2016 handout); $500 as an example (2024 answer) | Often $300 to $1,000 |",
+      "value": "$50–$300 / $500; loans $300–$1,000",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://files.consumerfinance.gov/f/documents/201612_cfpb_credit_invisible_checklist.PDF",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Lender product terms move with the market"
+    },
+    {
+      "label": "Credit-builder loan term",
+      "quote": "| Term | Open-ended | Usually 6 to 24 months |",
+      "value": "6–24 months",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Lender product terms move with the market"
+    },
+    {
+      "label": "Under-21 card rule",
+      "quote": "Regulation Z requires a card issuer to see your own ability to pay or a cosigner aged 21 or over",
+      "value": "age 21",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.ecfr.gov/current/title-12/section-1026.51",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in the CARD Act and Regulation Z"
+    },
+    {
+      "label": "Free weekly credit reports",
+      "quote": "you can see your report from each company once a week for free at AnnualCreditReport.com",
+      "value": "weekly, free",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Weekly free access is a bureau programme that could be changed"
+    },
+    {
+      "label": "Credit utilisation guidance",
+      "quote": "using less than 30% of your total limit; people with the highest scores often use less than 10%",
+      "value": "30% / 10%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "General scoring guidance; changes rarely"
+    },
+    {
+      "label": "California rent-reporting rule",
+      "quote": "covers California's rent-reporting rule",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": null,
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State law that can be amended; covered in linked guide"
+    }
+  ]
+}

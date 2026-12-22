@@ -1,0 +1,175 @@
+{
+  "article": "16-renting-in-dubai-guide",
+  "figures": [
+    {
+      "label": "Ejari total fee, online",
+      "quote": "AED 2.75 VAT | AED 177.75 |",
+      "value": "AED 177.75",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/en/eservices/register-renew-tenancy-contract",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DLD fee schedule; changes by government decision at no fixed date"
+    },
+    {
+      "label": "Ejari total fee, trustee centre",
+      "quote": "AED 95 service partner fee and VAT | AED 220 |",
+      "value": "AED 220",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/en/eservices/register-renew-tenancy-contract",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DLD fee schedule; changes by government decision at no fixed date"
+    },
+    {
+      "label": "Ejari registration fee component",
+      "quote": "AED 100 registration + AED 10 knowledge fee + AED 10 innovation fee + AED 55 service partner fee",
+      "value": "AED 100 + AED 10 + AED 10 + AED 55",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/en/eservices/register-renew-tenancy-contract",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DLD fee schedule; changes by government decision at no fixed date"
+    },
+    {
+      "label": "Ejari needed to open a DEWA account",
+      "quote": "Registration is compulsory to connect water and electricity.",
+      "value": "rule",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-27",
+      "why": "Government procedure; can change by decision"
+    },
+    {
+      "label": "Broker commission up to 5%",
+      "quote": "u.ae says some brokers charge commission of up to 5% of the total rent.",
+      "value": "up to 5%",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-27",
+      "why": "Reported by u.ae; market practice and rules can change"
+    },
+    {
+      "label": "Dubai housing fee",
+      "quote": "Add the 5% housing fee, utilities and one-off costs to the rent",
+      "value": "5%",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-27",
+      "why": "Dubai Municipality fee; changes by government decision"
+    },
+    {
+      "label": "Flexi Rent monthly/quarterly payment pilot",
+      "quote": "a pilot in which participating landlords and managers offer monthly, quarterly or semi-annual payment plans on eligible units",
+      "value": "rule",
+      "asOf": "2026-06-23",
+      "sourceUrl": "https://dubailand.gov.ae/en/news-media/dubai-land-department-launches-flexi-rent-initiative-and-strengthens-strategic-partnerships-to-advance-rental-market-accessibility/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "Pilot scheme; scope and partners may change or end"
+    },
+    {
+      "label": "Decree 43 renewal increase bands (0–20%)",
+      "quote": "| Up to 10% below | None |",
+      "value": "0%–20%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/media/z2dn3gtr/rental-increase-decree-43-in-dubai.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed by Decree No. 43 of 2013; needs a new decree to change"
+    },
+    {
+      "label": "90-day notice to change terms on renewal",
+      "quote": "must give notice at least 90 days before the contract expires",
+      "value": "90 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/media/1omljeok/legislation_en.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by Law No. 26 of 2007 as amended"
+    },
+    {
+      "label": "12 months' eviction notice at lease end",
+      "quote": "the landlord must give 12 months' notice through a notary public or registered post",
+      "value": "12 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/media/1omljeok/legislation_en.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by Law No. 26 of 2007 as amended"
+    },
+    {
+      "label": "Eviction for unpaid rent after 30 days' notice",
+      "quote": "rent unpaid 30 days after notice",
+      "value": "30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/media/1omljeok/legislation_en.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by Article 25 of Law No. 26 of 2007 as amended"
+    },
+    {
+      "label": "Security deposit amount not fixed by law",
+      "quote": "sets no amount; it is whatever your contract says",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/media/1omljeok/legislation_en.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Article 20 of Law No. 26 of 2007"
+    },
+    {
+      "label": "Smart Rental Index coverage and annual update",
+      "quote": "It rates individual buildings by construction quality, location, services and other features, and is updated annually.",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/media/thwlcxn4/smart_rental_index_en.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "DLD policy; index values refreshed annually"
+    },
+    {
+      "label": "Shared-housing permit requirement (Law No. 4 of 2026)",
+      "quote": "requires a permit for any unit used for shared housing",
+      "value": "rule",
+      "asOf": "2026-03-11",
+      "sourceUrl": "https://mediaoffice.ae/en/news/2026/march/11-03/mohammed-bin-rashid-issues-law-regulating-the-management",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "New law with phased start: in force 180 days after Gazette publication, then one year for existing operators to comply"
+    },
+    {
+      "label": "RDC first-instance decision deadline",
+      "quote": "first-instance tribunals must decide within 30 days of receiving the file",
+      "value": "30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/media/1omljeok/legislation_en.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by Decree No. 26 of 2013"
+    },
+    {
+      "label": "RDC appeal deadline and final-judgment threshold",
+      "quote": "appeals must be filed within 15 days, and judgments in rent claims under AED 100,000 are generally final",
+      "value": "15 days / AED 100,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://dubailand.gov.ae/media/1omljeok/legislation_en.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by Decree No. 26 of 2013"
+    },
+    {
+      "label": "RDC filing fee and caps",
+      "quote": "puts the filing fee at 3.5% of annual rent, capped at AED 15,000 for financial claims and AED 20,000 for eviction or renewal claims",
+      "value": "3.5% / AED 15,000 / AED 20,000",
+      "asOf": "2017-01-01",
+      "sourceUrl": "https://dubailand.gov.ae/media/wlzmuycr/know_your_rights.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "From a 2017 guide, unconfirmed against the RDC's own site; fee schedules change by decision"
+    }
+  ]
+}

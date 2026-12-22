@@ -1,0 +1,235 @@
+{
+  "article": "116-moving-to-seattle-for-a-job",
+  "figures": [
+    {
+      "label": "Seattle median gross rent (ACS 2024)",
+      "quote": "put Seattle's median gross rent at **$2,007 a month in 2024**",
+      "value": "$2,007",
+      "asOf": "2025-09-11",
+      "sourceUrl": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25064,B25031&geo_ids=16000US5363000",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Census releases ACS 1-year data each September; the 2025 release is already due, so update now"
+    },
+    {
+      "label": "Seattle recent-mover median gross rent (ACS 2024)",
+      "quote": "Households that moved in during 2023 or later paid a median of **$2,126**",
+      "value": "$2,126",
+      "asOf": "2025-09-11",
+      "sourceUrl": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US5363000",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Census releases ACS 1-year data each September; the 2025 release is already due"
+    },
+    {
+      "label": "Seattle median rent by bedrooms (ACS 2024)",
+      "quote": "$1,646 for a studio, $1,917 for one bedroom and $2,435 for two",
+      "value": "$1,646 / $1,917 / $2,435",
+      "asOf": "2025-09-11",
+      "sourceUrl": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25064,B25031&geo_ids=16000US5363000",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Census releases ACS 1-year data each September; the 2025 release is already due"
+    },
+    {
+      "label": "Seattle cap on non-refundable move-in fees",
+      "quote": "together may not exceed 10% of one month's rent",
+      "value": "10%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle/renters/moving-in/move-in-costs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set by Seattle ordinance; City Council can amend"
+    },
+    {
+      "label": "Seattle cap on deposit plus fees",
+      "quote": "**The security deposit plus those fees** may not exceed one month's rent",
+      "value": "1 month's rent",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle/renters/moving-in/move-in-costs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set by Seattle ordinance"
+    },
+    {
+      "label": "Seattle pet deposit cap",
+      "quote": "A pet deposit** of up to 25% of a month's rent may be added on top",
+      "value": "25%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle/renters/moving-in/move-in-costs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set by Seattle ordinance"
+    },
+    {
+      "label": "Customary Seattle screening fee",
+      "quote": "the customary charge in Seattle is $25 to $45 per adult",
+      "value": "$25–$45",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle/renters/are-you-ready-to-rent/application-readiness",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "Reflects actual screening costs, which move with the market"
+    },
+    {
+      "label": "Seattle holding deposit cap",
+      "quote": "it can be up to 25% of one month's rent and needs a written receipt",
+      "value": "25%",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle/renters/are-you-ready-to-rent/holding-deposits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set by Seattle ordinance"
+    },
+    {
+      "label": "Seattle total-cost advertising rule from July 2027",
+      "quote": "From that date, ads and applications must show total monthly costs, including fees and estimated utilities",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle/renters/are-you-ready-to-rent/application-readiness",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "New ordinance starting 1 July 2027; confirm before it takes effect"
+    },
+    {
+      "label": "Seattle late-fee cap from July 2027",
+      "quote": "late fees are capped at $10 a month",
+      "value": "$10",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle/renters/are-you-ready-to-rent/application-readiness",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "New ordinance starting 1 July 2027"
+    },
+    {
+      "label": "Seattle installment rights for move-in costs",
+      "quote": "the security and pet deposits can be split into six equal monthly payments and the fees into three",
+      "value": "6 / 3 installments",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle/renters/moving-in/installment-payments",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set by Seattle ordinance"
+    },
+    {
+      "label": "Seattle first-in-time 48-hour acceptance",
+      "quote": "you get 48 hours to accept an offer",
+      "value": "48 hours",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle/renters/are-you-ready-to-rent/first-in-time",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set by Seattle ordinance"
+    },
+    {
+      "label": "ORCA card and Metro bus fare",
+      "quote": "An adult [ORCA card](https://kingcounty.gov/en/dept/metro/fares-and-payment/prices) costs $3.00, and an adult ride on a King County Metro bus is $3.00",
+      "value": "$3.00 / $3.00",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://kingcounty.gov/en/dept/metro/fares-and-payment/prices",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "King County Council changes fares at no fixed time"
+    },
+    {
+      "label": "Sound Transit light rail adult fare",
+      "quote": "charges adults the same $3.00 for a one-way trip on its 1 Line or 2 Line light rail",
+      "value": "$3.00",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.soundtransit.org/ride-with-us/how-to-pay/fares",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Sound Transit board changes fares at no fixed time"
+    },
+    {
+      "label": "ORCA regional day pass",
+      "quote": "| ORCA regional day pass (fares up to $3.00) | $6.00 |",
+      "value": "$6.00",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://kingcounty.gov/en/dept/metro/fares-and-payment/prices",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Regional fare changes at no fixed time"
+    },
+    {
+      "label": "Monthly PugetPass ($3.00)",
+      "quote": "| Monthly PugetPass, $3.00 trip value | $108.00 |",
+      "value": "$108.00",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://kingcounty.gov/en/dept/metro/fares-and-payment/prices",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Regional fare changes at no fixed time"
+    },
+    {
+      "label": "Sounder train fares",
+      "quote": "| Sounder train, by distance | $3.25 to $5.75 |",
+      "value": "$3.25–$5.75",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.soundtransit.org/ride-with-us/how-to-pay/fares",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Sound Transit board changes fares at no fixed time"
+    },
+    {
+      "label": "USDA moderate-cost food plan",
+      "quote": "averaging the plans for a man and a woman aged 19 to 50 ($369.50)",
+      "value": "$369.50",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-22",
+      "why": "USDA publishes updated food plan costs monthly"
+    },
+    {
+      "label": "Washington licence deadline for new residents",
+      "quote": "new residents must get a Washington driver's license within 30 days of becoming resident",
+      "value": "30 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.021",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in state law"
+    },
+    {
+      "label": "Seattle regular gasoline price",
+      "quote": "regular gasoline averaged $4.423 a gallon in Seattle in the week of December 14, 2026",
+      "value": "$4.423",
+      "asOf": "2026-12-14",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-14",
+      "why": "EIA publishes retail fuel prices weekly"
+    },
+    {
+      "label": "Tenants cannot hold SPU water/sewer/garbage accounts",
+      "quote": "tenants cannot open water, sewer or garbage accounts with Seattle Public Utilities in their own name",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle/renters/moving-in/utilities",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "City policy since 2011"
+    },
+    {
+      "label": "Moving expense reimbursements taxable",
+      "quote": "the exclusion for qualified moving expense reimbursements is permanently gone for most employees",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.irs.gov/publications/p15b",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Made permanent by the 2025 tax law"
+    },
+    {
+      "label": "Renting in Seattle helpline",
+      "quote": "call its helpline at (206) 684-5700",
+      "value": "(206) 684-5700",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.seattle.gov/rentinginseattle/renters/moving-in/move-in-costs",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "City contact number; rarely changes"
+    }
+  ]
+}

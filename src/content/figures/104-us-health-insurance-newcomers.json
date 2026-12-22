@@ -1,0 +1,235 @@
+{
+  "article": "104-us-health-insurance-newcomers",
+  "figures": [
+    {
+      "label": "Marketplace savings limited to three immigrant groups from 2027",
+      "quote": "starting January 1, 2027 only these statuses can qualify for savings",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/immigrants/lawfully-present-immigrants/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Set by federal law and CMS rules; immigrant eligibility rules are changing"
+    },
+    {
+      "label": "Work and student visa holders can enroll without savings",
+      "quote": "Other statuses on HealthCare.gov's [list of eligible statuses](https://www.healthcare.gov/immigrants/immigration-status/) may still be able to enroll, but without savings",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/immigrants/immigration-status/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "CMS eligibility rules can change"
+    },
+    {
+      "label": "DACA recipients not eligible for Marketplace",
+      "quote": "DACA recipients are not eligible for Marketplace coverage at all",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/immigrants/immigration-status/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "DACA eligibility for Marketplace has changed repeatedly by rule"
+    },
+    {
+      "label": "J-1 minimum insurance requirements",
+      "quote": "The minimum is $100,000 of medical benefits per accident or illness, $25,000 for repatriation of remains, $50,000 for medical evacuation",
+      "value": "$100,000 / $25,000 / $50,000 / $500",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/CFR-2025-title22-vol1/pdf/CFR-2025-title22-vol1-sec62-14.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in 22 CFR 62.14; changes only by rulemaking"
+    },
+    {
+      "label": "Maximum employer plan waiting period",
+      "quote": "bar a group health plan from making an otherwise eligible worker wait more than 90 days",
+      "value": "90 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec147-116.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in federal regulation"
+    },
+    {
+      "label": "KFF average annual premiums",
+      "quote": "put the average annual premium at $9,804 for single coverage and $28,303 for family coverage",
+      "value": "$9,804 / $28,303",
+      "asOf": "2026-10-22",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "KFF publishes its Employer Health Benefits Survey each October"
+    },
+    {
+      "label": "KFF average worker contribution",
+      "quote": "workers paid $1,672 a year of the single premium and $7,471 of the family premium",
+      "value": "$1,672 / $7,471",
+      "asOf": "2026-10-22",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "KFF publishes its Employer Health Benefits Survey each October"
+    },
+    {
+      "label": "KFF average single deductible",
+      "quote": "The average deductible for single coverage was $1,955",
+      "value": "$1,955",
+      "asOf": "2026-10-22",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "KFF publishes its Employer Health Benefits Survey each October"
+    },
+    {
+      "label": "KFF family contribution by firm size",
+      "quote": "family contributions were much higher at smaller firms ($9,687 against $6,840)",
+      "value": "$9,687 / $6,840",
+      "asOf": "2026-10-22",
+      "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "KFF publishes its Employer Health Benefits Survey each October"
+    },
+    {
+      "label": "Employer coverage affordability threshold 2027",
+      "quote": "**10.22% of household income in 2027**",
+      "value": "10.22%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/glossary/affordable-coverage/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-15",
+      "why": "IRS sets the next year's percentage in an annual revenue procedure, usually in summer"
+    },
+    {
+      "label": "Premium tax credit income range",
+      "quote": "income between 100% and 400% of the federal poverty level can qualify for the premium tax credit",
+      "value": "100%–400% FPL",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/immigrants/lawfully-present-immigrants/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "Set by federal law; Congress has changed the upper limit before"
+    },
+    {
+      "label": "Federal poverty guidelines 2026",
+      "quote": "$15,960 for one person and $33,000 for a family of four in 2026",
+      "value": "$15,960 / $33,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/glossary/federal-poverty-level-fpl/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-01",
+      "why": "HHS publishes new poverty guidelines each January"
+    },
+    {
+      "label": "Special Enrollment Period window",
+      "quote": "you usually have 60 days before or 60 days after the event to enroll",
+      "value": "60 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/glossary/special-enrollment-period/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing federal rule"
+    },
+    {
+      "label": "Job-based plan enrollment window after life event",
+      "quote": "job-based plans must give at least 30 days to enroll after a qualifying event",
+      "value": "30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing federal rule"
+    },
+    {
+      "label": "Open Enrollment dates for 2027 coverage",
+      "quote": "its Special Enrollment Period page gave November 1 to January 31 (extended from January 15)",
+      "value": "Nov 1 – Jan 31 (or Jan 15)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/quick-guide/dates-and-deadlines/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-05",
+      "why": "HealthCare.gov pages conflict; confirm the actual close before it passes in January"
+    },
+    {
+      "label": "Marketplace out-of-pocket maximum 2027",
+      "quote": "**$12,000 for an individual and $24,000 for a family in 2027**",
+      "value": "$12,000 / $24,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-21",
+      "why": "HHS sets each year's limit in rulemaking; timing varies"
+    },
+    {
+      "label": "Metal level actuarial values",
+      "quote": "the plan pays about 60% of costs on Bronze, 70% on Silver, 80% on Gold and 90% on Platinum",
+      "value": "60/70/80/90%",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/choose-a-plan/plans-categories/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set by the Affordable Care Act"
+    },
+    {
+      "label": "Medicaid/CHIP five-year wait",
+      "quote": "most \"qualified non-citizens\" must wait five years after getting that status before full Medicaid or CHIP",
+      "value": "5 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/immigrants/lawfully-present-immigrants/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in 1996 welfare law"
+    },
+    {
+      "label": "Medicaid/CHIP limited to three statuses",
+      "quote": "HealthCare.gov now lists the same three statuses for full Medicaid and CHIP",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/immigrants/lawfully-present-immigrants/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Immigrant eligibility rules recently changed by law"
+    },
+    {
+      "label": "Public charge guidance",
+      "quote": "says the Department of Homeland Security has new guidance on how it makes that call",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/immigrants/lawfully-present-immigrants/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "DHS public charge policy changes by rule and guidance"
+    },
+    {
+      "label": "EMTALA emergency screening duty",
+      "quote": "must give a medical screening exam to anyone who asks for examination or treatment of an emergency condition",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cms.gov/medicare/regulations-guidance/legislation/emergency-medical-treatment-labor-act",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing federal law"
+    },
+    {
+      "label": "No Surprises Act dispute threshold",
+      "quote": "may be able to dispute a bill that is at least $400 above it",
+      "value": "$400",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.cms.gov/medical-bill-rights",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in federal regulation"
+    },
+    {
+      "label": "No federal penalty for being uninsured",
+      "quote": "HealthCare.gov confirms the tax fee for not having coverage no longer applies",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.healthcare.gov/fees/fee-for-not-being-covered/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Federal penalty set to $0 since 2019"
+    }
+  ]
+}

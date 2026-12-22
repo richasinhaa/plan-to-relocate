@@ -1,0 +1,245 @@
+{
+  "article": "112-us-drivers-license-foreigner",
+  "figures": [
+    {
+      "label": "New York: new residents' deadline to get a NY license",
+      "quote": "sets 30 days for new residents to get a New York license",
+      "value": "30 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/more-info/moving-to-or-from-new-york-state",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing rule; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "New York: five-hour pre-licensing course required",
+      "quote": "Five-hour pre-licensing course",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/driver-license/complete-pre-licensing-requirements",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing rule; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "New York permit test languages",
+      "quote": "lists 20 languages for the Class D test",
+      "value": "20 languages",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/driver-license/prepare-for-and-take-your-permit-test",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing rule; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "New York road test wait",
+      "quote": "the earliest slot is usually within three to five weeks, and up to ten weeks in summer and school breaks",
+      "value": "3 to 5 weeks (up to 10)",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/driver-license/schedule-and-take-a-road-test",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Booking backlog varies with demand and DMV staffing"
+    },
+    {
+      "label": "New York first Class D permit and license fee",
+      "quote": "$64.25 to $67.50 for applicants aged 21 and over, or $73.25 to $77.50 if you live in the Metropolitan Commuter Transportation District",
+      "value": "$64.25 to $77.50",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/driver-license/fees-refunds",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing fee; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "New York Green Light standard licenses without an SSN",
+      "quote": "New York also issues standard licenses to residents who have never been issued a Social Security number",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/driver-license/driver-licenses-and-the-green-light-law",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing rule; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "New York Enhanced license surcharge",
+      "quote": "New York's Enhanced license, at $30 extra, is for US citizens only",
+      "value": "$30",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/driver-license/enhanced-or-real-id",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing fee; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "New York photo license delivery",
+      "quote": "the photo license arrives in about two weeks",
+      "value": "about two weeks",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://dmv.ny.gov/driver-license/schedule-and-take-a-road-test",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Processing time; varies with DMV workload"
+    },
+    {
+      "label": "California residency test for license",
+      "quote": "stay six months or more in a 12-month period",
+      "value": "six months in 12",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dmv.ca.gov/portal/driver-education-and-safety/special-interest-driver-guides/new-to-california/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing rule; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "California original Class C license and drive retest fee",
+      "quote": "lists $46 for an original Class C license and $9 for a drive retest",
+      "value": "$46 / $9",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/licensing-fees/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "California DMV fees are adjusted by statute and annual indexing at no date we could confirm"
+    },
+    {
+      "label": "California application validity and knowledge test attempts",
+      "quote": "the application stays valid for 12 months",
+      "value": "12 months / 3 attempts",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/licensing-fees/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing rule; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "California AB 60 license for residents without legal presence",
+      "quote": "Residents who cannot prove legal presence can apply for an AB 60 license",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/driver-licenses-dl/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing rule; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "Texas foreign licence driving period and new-resident deadline",
+      "quote": "a valid foreign license can be used for up to one year or until you become a Texas resident, whichever comes first; once you are a resident, you have 90 days to apply",
+      "value": "1 year / 90 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dps.texas.gov/section/driver-license/driving-privilege-reciprocity",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing rule; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "Texas reciprocity countries",
+      "quote": "Texas has reciprocity with France, Germany, South Korea, the United Arab Emirates and Taiwan",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dps.texas.gov/section/driver-license/moving-texas",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Reciprocity agreements are added or ended by DPS at no fixed time"
+    },
+    {
+      "label": "Texas residency proof requirement",
+      "quote": "two printed proofs of Texas residency, one showing at least 30 days in the state",
+      "value": "2 proofs / 30 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dps.texas.gov/section/driver-license/how-apply-texas-driver-license",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing rule; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "Texas Impact Texas Driver and adult driver education requirements",
+      "quote": "a six-hour adult driver education course if you are 18 to 24 and applying for a first Texas license",
+      "value": "90 days / six hours / ages 18 to 24",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dps.texas.gov/section/driver-license/how-apply-texas-driver-license",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing rule; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "Texas new license fee",
+      "quote": "$33 for a new license at ages 18 to 84, valid for eight years",
+      "value": "$33",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dps.texas.gov/section/driver-license/driver-license-fees",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "State licensing fee; changed by legislature or agency at no fixed time"
+    },
+    {
+      "label": "Texas card delivery time",
+      "quote": "Texas mails the card typically within two to three weeks",
+      "value": "2 to 3 weeks",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dps.texas.gov/section/driver-license/how-apply-texas-driver-license",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Processing time; varies with DPS workload"
+    },
+    {
+      "label": "Washington new-resident licensing deadline",
+      "quote": "new residents must get a Washington license within 30 days",
+      "value": "30 days",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.021",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set in Washington statute; can change in any legislative session (usually January to April)"
+    },
+    {
+      "label": "Washington road-test waiver rule",
+      "quote": "waive the driving part of the exam only for a license from your previous home state, or from a foreign jurisdiction DOL has an informal agreement with",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.120",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set in Washington statute; can change in any legislative session (usually January to April)"
+    },
+    {
+      "label": "Washington application fee",
+      "quote": "$50 application fee for a new license from January 1, 2026",
+      "value": "$50",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.120",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set in Washington statute; can change in any legislative session (usually January to April)"
+    },
+    {
+      "label": "Washington issuance fee per year",
+      "quote": "puts at $10 for each year the license is issued",
+      "value": "$10 per year",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.161",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set in statute and scheduled to rise from July 1, 2028; the legislature can change it in any session"
+    },
+    {
+      "label": "Washington license term",
+      "quote": "sets an eight-year term and requires DOL to offer six years too",
+      "value": "8 or 6 years",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.20.181",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set in statute; long-standing"
+    },
+    {
+      "label": "REAL ID needed for domestic flights",
+      "quote": "Since May 7, 2025, a license must be REAL ID compliant",
+      "value": "rule",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://www.dmv.ca.gov/portal/driver-education-and-safety/special-interest-driver-guides/new-to-california/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Federal REAL ID enforcement in force since May 2025"
+    }
+  ]
+}

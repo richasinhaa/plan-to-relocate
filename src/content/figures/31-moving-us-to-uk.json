@@ -1,0 +1,275 @@
+{
+  "article": "31-moving-us-to-uk",
+  "figures": [
+    {
+      "label": "UK ETA fee and length of visit",
+      "quote": "It costs £20 and covers visits of up to six months",
+      "value": "£20",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/eta",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office sets the ETA fee by regulation at no fixed time"
+    },
+    {
+      "label": "Skilled Worker visa application fee (outside UK)",
+      "quote": "| Standard application fee, per person | £819 | £1,618 |",
+      "value": "£819 / £1,618",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office revises visa fees at no fixed time"
+    },
+    {
+      "label": "Skilled Worker minimum salary",
+      "quote": "is £41,700 a year or the \"going rate\" for the occupation, whichever is higher",
+      "value": "£41,700",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-job",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Changed by statements of changes to the Immigration Rules"
+    },
+    {
+      "label": "Skilled Worker decision time from outside UK",
+      "quote": "decisions [usually take three weeks]",
+      "value": "3 weeks",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "UKVI processing times vary with demand"
+    },
+    {
+      "label": "Skilled Worker apply window before start",
+      "quote": "You can apply up to three months before your start date",
+      "value": "3 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Set by Immigration Rules"
+    },
+    {
+      "label": "Skilled Worker ten-year settlement path from 27 Jan 2027",
+      "quote": "from January 27, 2027 Skilled Workers will normally be on a ten-year path to settlement",
+      "value": "rule; 10 years",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Takes effect 27 January 2027; confirm the rules as laid"
+    },
+    {
+      "label": "Salary for five-year settlement exception",
+      "quote": "Five years remains open to those paid at least £50,271 by their sponsor",
+      "value": "£50,271",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Set in HC 791; may be amended"
+    },
+    {
+      "label": "Immigration salary list closing",
+      "quote": "that list closes for certificates of sponsorship issued from January 1, 2027",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Takes effect 1 January 2027 per HC 791"
+    },
+    {
+      "label": "Global Talent endorsement requirement",
+      "quote": "Most applicants need an [endorsement](https://www.gov.uk/global-talent) first",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/global-talent",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Set by Immigration Rules"
+    },
+    {
+      "label": "Partner visa minimum income",
+      "quote": "usually a [combined income of at least £29,000]",
+      "value": "£29,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/uk-family-visa/proof-income-partner",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Government has said it may change the family income requirement"
+    },
+    {
+      "label": "Youth Mobility Scheme excludes US",
+      "quote": "The United States is not on it.",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/youth-mobility/eligibility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "New countries are added by agreement at no fixed time"
+    },
+    {
+      "label": "Immigration Health Surcharge",
+      "quote": "is £1,035 a year for most applicants and £776 a year for students",
+      "value": "£1,035 / £776",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Set by government order at no fixed time"
+    },
+    {
+      "label": "Skilled Worker maintenance funds (main applicant)",
+      "quote": "| Personal savings to show (unless your employer certifies them) | £1,270 | £1,270 |",
+      "value": "£1,270",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Set by Immigration Rules"
+    },
+    {
+      "label": "Maintenance funds for partner",
+      "quote": "£285 for the partner",
+      "value": "£285",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Set by Immigration Rules"
+    },
+    {
+      "label": "28-day savings rule",
+      "quote": "The savings must have sat in your account for 28 days in a row, with day 28 falling within 31 days of the application.",
+      "value": "28 days / 31 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Set by Immigration Rules"
+    },
+    {
+      "label": "Medium-skilled jobs: no dependant partner",
+      "quote": "if your job is classed as \"medium skilled\", a partner applying from abroad usually cannot come as your dependant",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Set by Immigration Rules"
+    },
+    {
+      "label": "Indefinite leave to remain fee",
+      "quote": "costs £3,226 per person at today's fee",
+      "value": "£3,226",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Home Office revises fees at no fixed time"
+    },
+    {
+      "label": "Right to rent check timing",
+      "quote": "that check has to happen in the 28 days before the tenancy starts",
+      "value": "28 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/check-tenant-right-to-rent-documents",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-21",
+      "why": "Right to rent rules are part of immigration policy"
+    },
+    {
+      "label": "Deposit protection deadline",
+      "quote": "must go into a government-approved protection scheme within 30 days",
+      "value": "30 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing law"
+    },
+    {
+      "label": "US licence valid 12 months for GB residents",
+      "quote": "you can drive on a full, valid license for 12 months from becoming resident",
+      "value": "12 months",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.gov.uk/driving-nongb-licence/y/a-resident-of-great-britain/full-car-and-motorcycle/any-other-country",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing DVLA rule; US is not a designated country"
+    },
+    {
+      "label": "US worldwide taxation",
+      "quote": "US citizens and green card holders are taxed on [worldwide income]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing US tax law"
+    },
+    {
+      "label": "Automatic filing extension abroad",
+      "quote": "you get an automatic two-month extension to file, from April 15 to June 15",
+      "value": "June 15",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Long-standing IRS rule"
+    },
+    {
+      "label": "Foreign earned income exclusion cap",
+      "quote": "[$130,000 for tax year 2025 and $132,900 for tax year 2026]",
+      "value": "$132,900",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "IRS announces next year's amount in its late-October inflation release"
+    },
+    {
+      "label": "FEIE physical presence test",
+      "quote": "physical presence abroad for 330 full days in any 12-month period",
+      "value": "330 days",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Set in the Internal Revenue Code"
+    },
+    {
+      "label": "FBAR threshold and deadline",
+      "quote": "If the combined value of your foreign accounts goes above $10,000 at any point in a year",
+      "value": "$10,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed by regulation, not indexed"
+    },
+    {
+      "label": "Form 8938 threshold (single filer abroad)",
+      "quote": "[$200,000 at year end or $300,000 at any time]",
+      "value": "$200,000 / $300,000",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Fixed by regulation, not indexed"
+    },
+    {
+      "label": "Treaties do not reduce tax for US citizens",
+      "quote": "[do not reduce US tax for US citizens]",
+      "value": "rule",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/tax-treaties",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-21",
+      "why": "Saving clause in US tax treaties"
+    }
+  ]
+}
