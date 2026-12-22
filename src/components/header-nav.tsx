@@ -3,7 +3,7 @@
 import { Logo } from "./logo";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { ChevronDown, Menu, Search, X } from "lucide-react";
 import clsx from "clsx";
 import type { NavMenu } from "./nav-types";
@@ -44,6 +44,22 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
     document.body.style.overflow = drawer ? "hidden" : "";
   }, [drawer]);
 
+  // Keep the open dropdown inside the window: measure it and slide it left or right if it would be cut off.
+  const panelRef = useRef<HTMLDivElement>(null);
+  const [shift, setShift] = useState(0);
+  useLayoutEffect(() => {
+    const el = panelRef.current;
+    if (!el) return;
+    el.style.transform = "";
+    const r = el.getBoundingClientRect();
+    const margin = 12;
+    const vw = document.documentElement.clientWidth;
+    let dx = 0;
+    if (r.right > vw - margin) dx = vw - margin - r.right;
+    if (r.left + dx < margin) dx = margin - r.left;
+    setShift(dx);
+  }, [open]);
+
   return (
     <header className="sticky top-0 z-40 px-3 pt-3 sm:px-4">
       <div className="mx-auto flex h-14 max-w-7xl items-center gap-2 rounded-full border border-slate-200/70 bg-white/[0.97] pl-3 pr-1.5 shadow-[0_8px_30px_-12px_rgb(2_30_57/0.25)] sm:h-16 sm:gap-4 sm:pl-5 sm:pr-2">
@@ -53,7 +69,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
 
         <nav ref={navRef} aria-label="Main" className="ml-2 hidden min-w-0 flex-1 xl:block">
           <ul className="flex items-center">
-            {menus.map((m, i) => (
+            {menus.map((m) => (
               <li key={m.label} className="relative" onMouseEnter={() => setOpen(m.label)} onMouseLeave={() => setOpen(null)}>
                 <button
                   type="button"
@@ -69,7 +85,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
                 </button>
                 {/* Always rendered (hidden when closed) so the links are in the page for search engines. */}
                 {(
-                  <div className={clsx("absolute top-full pt-3", i >= menus.length - 3 ? "right-0" : "left-0", open !== m.label && "hidden")}>
+                  <div ref={open === m.label ? panelRef : undefined} style={open === m.label ? { transform: `translateX(${shift}px)` } : undefined} className={clsx("absolute left-0 top-full pt-3", open !== m.label && "hidden")}>
                     <div
                       className={clsx(
                         "rounded-3xl border border-slate-200/80 bg-white p-6 shadow-[0_24px_60px_-20px_rgb(2_30_57/0.35)]",

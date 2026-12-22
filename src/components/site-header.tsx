@@ -3,6 +3,7 @@ import { liveServiceCountries } from "@/lib/services";
 import { PILLARS, REGION_LABELS } from "@/lib/site";
 import { TOOLS } from "@/lib/tools/registry";
 import { liveClusters } from "@/lib/clusters";
+import { COUNTRY_PRIORITY } from "@/lib/home-images";
 import { HeaderNav } from "./header-nav";
 import type { NavMenu } from "./nav-types";
 
@@ -19,7 +20,7 @@ export async function SiteHeader() {
     prisma.city.findMany({
       where: { status: "PUBLISHED" },
       orderBy: { name: "asc" },
-      select: { slug: true, name: true, country: { select: { region: true } } },
+      select: { slug: true, name: true, country: { select: { region: true, slug: true } } },
     }),
     prisma.comparison.count({ where: { status: "PUBLISHED" } }),
   ]);
@@ -61,7 +62,13 @@ export async function SiteHeader() {
   }
 
   if (countries.length || cities.length) {
-    const byRegion = (items: { region: string }[]) => [...new Set(items.map((i) => i.region))];
+    // Owner's market priority: USA first, then Canada, Europe, the Middle East, then the rest.
+    const regionOrder = ["NORTH_AMERICA", "EUROPE", "MIDDLE_EAST", "ASIA_PACIFIC", "OTHER"];
+    const rank = (slug: string) => (COUNTRY_PRIORITY.indexOf(slug) + 1 || 99);
+    countries.sort((x, y) => rank(x.slug) - rank(y.slug) || x.name.localeCompare(y.name));
+    cities.sort((x, y) => rank(x.country.slug) - rank(y.country.slug) || x.name.localeCompare(y.name));
+    const byRegion = (items: { region: string }[]) =>
+      [...new Set(items.map((i) => i.region))].sort((x, y) => (regionOrder.indexOf(x) + 1 || 99) - (regionOrder.indexOf(y) + 1 || 99));
     const cityLinks = cities.map((c) => ({ label: c.name, href: `/cities/${c.slug}/`, region: c.country.region }));
     menus.push({
       label: "Destinations",
