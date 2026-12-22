@@ -62,5 +62,304 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "transit_monthly_pass",
+    "value": 96.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Transport for Ireland (National Transport Authority) – New Fare Zones: Leap Tickets, Monthly Zonal Tickets",
+    "sourceUrl": "https://www.transportforireland.ie/fares/new-fare-zones/",
+    "referencePeriod": "2026 (in force on 2026-12-22)",
+    "retrievedOn": "2026-12-22",
+    "method": "Adult TFI Leap monthly zonal ticket for Zone 1 (TFI Dublin), bought via the Leap website or TFI Leap Top-up App: unlimited travel on TFI bus (Dublin Bus, Go-Ahead Ireland), Luas, DART and commuter rail within Zone 1. Same €96.00 price in both the multimodal and commuter-bus monthly tables. For comparison, the Zone 1 Leap weekly cap is €24.00.",
+    "evidence": "Monthly Zonal Tickets | Zone | Adult … | Zone 1 | €96.00 | €48.00 | €31.70 … All zonal ticket types allow unlimited travel on TFI bus, train and Luas services within Zone 1.",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "NTA sets fares by fare determination, usually once a year and not on a fixed date.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 1.96,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Central Statistics Office (CSO) – PxStat table CPM12: Average price of selected consumer items (national average price)",
+    "sourceUrl": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CPM12/CSV/1.0/en",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "Ireland national average (no Dublin figure published) pump price of unleaded petrol per litre, November 2026, CSO average price survey (incl. VAT and excise). Already per litre: no conversion. Previous months: Sep 2026 €1.959, Oct 2026 €2.022.",
+    "evidence": "CPM12, 2026 November, 30190 Petrol - unleaded per litre, Euro, 1.96",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "CSO publishes a new month of average prices with each monthly CPI release; shop prices move monthly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "milk_1l",
+    "value": 1.19,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Central Statistics Office (CSO) – PxStat table CPM12: Average price of selected consumer items (national average price)",
+    "sourceUrl": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CPM12/CSV/1.0/en",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "Ireland national average (no Dublin figure published) price of full fat milk, 2 litre, November 2026. Converted to 1 litre: €2.374 / 2 = €1.187, rounded to €1.19. (CSO's low fat milk per 1 litre item is €1.358.)",
+    "evidence": "CPM12, 2026 November, 10630 Full fat milk per 2 litre, Euro, 2.374",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "CSO publishes a new month of average prices with each monthly CPI release; shop prices move monthly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "bread_500g",
+    "value": 1.06,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Central Statistics Office (CSO) – PxStat table CPM12: Average price of selected consumer items (national average price)",
+    "sourceUrl": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CPM12/CSV/1.0/en",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "Ireland national average (no Dublin figure published) price of a large white sliced pan (800 g), November 2026. Converted to 500 g: €1.689 x 500 / 800 = €1.0556, rounded to €1.06.",
+    "evidence": "CPM12, 2026 November, 10040 Bread, white sliced pan, large (800g), Euro, 1.689",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "CSO publishes a new month of average prices with each monthly CPI release; shop prices move monthly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "eggs_12",
+    "value": 4.93,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Central Statistics Office (CSO) – PxStat table CPM12: Average price of selected consumer items (national average price)",
+    "sourceUrl": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CPM12/CSV/1.0/en",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "Ireland national average (no Dublin figure published) price of large eggs per half dozen, November 2026. CSO prices only half-dozen packs; doubled for 12: €2.467 x 2 = €4.934, rounded to €4.93 (a 12-pack may cost less than two 6-packs). Medium eggs per half dozen: €1.997.",
+    "evidence": "CPM12, 2026 November, 10730 Large eggs per half dozen, Euro, 2.467",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "CSO publishes a new month of average prices with each monthly CPI release; shop prices move monthly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "chicken_breast_1kg",
+    "value": 11.78,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "SuperValu – online shop, SuperValu Churchtown (Dublin 14) store, search 'chicken breast'",
+    "sourceUrl": "https://shop.supervalu.ie/sm/delivery/rsid/321/results?q=chicken%20breast",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "SuperValu own-brand 'Fresh Irish Chicken Fillets' (skinless chicken breast fillets, standard not free-range) 500 g pack at €5.89, as listed for the SuperValu Churchtown store; shelf unit price €11.78/kg. No promotion or loyalty price shown on this item. CSO does not price chicken breast (only whole chickens). SuperValu is one of Ireland's largest grocers; its stores are independently owned, so prices can differ by store. Other packs at the same store: 750 g €7.82 (€10.43/kg); free-range breast fillets 440 g €8.29 (€18.84/kg).",
+    "evidence": "SuperValu Fresh Irish Chicken Fillets (500 g) | €5.89 | €11.78/kg | Add to Trolley",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf price; changes with costs and promotions.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "internet_home_monthly",
+    "value": 34.99,
+    "valueLow": 34.99,
+    "valueHigh": 75.99,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "eir – Broadband deals page",
+    "sourceUrl": "https://www.eir.ie/broadband/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "eir (Ireland's largest broadband provider) entry fibre plan, 500Mb broadband, unlimited (fair use), landline included, 24-month contract, direct debit: €34.99 a month for the 24-month contract term (the contracted price), rising to €75.99 a month after the contract (valueHigh). Activation/installation fees may apply. Availability depends on address.",
+    "evidence": "500Mb broadband: €34.99 a month, €75.99 thereafter. 24 month Contract.",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Providers change introductory broadband prices frequently and raise list prices once a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed €34.99 / €75.99 thereafter / 24-month contract on eir's page. Removed the unverified Virgin Media comparison from the method."
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 29.99,
+    "valueLow": 14.99,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "eir mobile – SIM only plans page",
+    "sourceUrl": "https://www.eir.ie/mobile/simonly/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "eir mobile Connect 30-day SIM-only plan (calls, texts and unlimited 5G data, fair use) for a new customer without eir broadband: standard price €29.99 a month (value). An introductory price of €14.99 a month applies for the first 12 months (valueLow); this is a time-limited promotion, so the standard price is used. One-off €9.99 SIM activation fee. eir broadband customers pay €9.99 for 12 months then €19.99 (not used).",
+    "evidence": "eir mobile Connect - 30 Day plan €9.99 p/m for 12 months, €19.99 p/m thereafter for eir broadband Customers. €14.99 p/m for 12 months, €29.99 p/m thereafter without eir broadband.",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Carriers change SIM-only prices and introductory offers frequently.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Value changed from the 12-month introductory price €14.99 to the standard price €29.99 (page confirms both); valueLow set to 14.99, valueHigh cleared; method reworded."
+  },
+  {
+    "key": "gp_visit_private",
+    "value": 70.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Centric Health – Ballyowen Medical (Lucan, Co. Dublin): Patient info / fees",
+    "sourceUrl": "https://centrichealth.ie/locations/ballyowen-medical/patient-info/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Standard private GP consultation (weekdays 09:00-18:00) at Centric Health Ballyowen Medical, Lucan, Co. Dublin, from the practice's own fee table. Centric Health is one of Ireland's largest GP groups. Out-of-hours €75, extended consultation €100. GP fees are not regulated and vary by practice; medical card and GP visit card holders are covered by the HSE.",
+    "evidence": "Private Consultation (Weekdays 09.00-18.00) | €70 … Out of hours (Weekdays 18.00-20.00+ Weekends) | €75",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Each GP practice sets its own private fee, usually reviewed once a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed fixed €70 standard private consultation fee on the practice's own page. Lightly reworded the method (dropped unverified address detail)."
+  },
+  {
+    "key": "health_insurance_individual_monthly",
+    "value": 162.5,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Health Insurance Authority (HIA) – Quarterly Report on Health Insurance, Q2 2026 (as at 30 June 2026), updated December 2026",
+    "sourceUrl": "https://www.hia.ie/sites/default/files/2026-12/Updated%202026%20Q2%20Bulletin%20%281%29.pdf",
+    "referencePeriod": "2026-06-30",
+    "retrievedOn": "2026-12-22",
+    "method": "Ireland national average: HIA weighted average ADULT premium for inpatient private health insurance (weighted by members on each plan), as at 30 June 2026: €1,950 a year / 12 = €162.50 a month. Per HIA, this figure is net of tax relief at source. Ireland has community rating, so the price does not depend on location. HIA reports the weighted average premium rose 2.7% in 2026 up to 30 June; later price changes are not included.",
+    "evidence": "PRICES Average adult premium (weighted) €1,950 … Average price change so far in 2026^ 2.7%. HIA Market Report 2025: 'This figure is net of tax relief at source.'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-15",
+    "why": "HIA publishes the weighted average premium quarterly; insurers change plan prices several times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed €1,950 on the HIA Q2 2026 bulletin; 'net of tax relief at source' confirmed in HIA Market Report 2025. Removed the unsupported claim that Vhi and Laya raised prices 2.7% from 1 Oct 2026 (the 2.7% is HIA's change so far in 2026 to 30 June) and the unverified loadings/discounts assumptions."
+  },
+  {
+    "key": "gym_monthly",
+    "value": 36.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "BD Gyms (Ben Dunne Gyms) – Memberships (home page)",
+    "sourceUrl": "https://www.bendunnegyms.com/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "BD Gyms (Ben Dunne Gyms, mid-market Irish chain with Dublin clubs in Blanchardstown, Carlisle/Kimmage, Cherrywood and Northwood/Santry) monthly rolling membership: €36 a month, no contract, no joining fee, full gym access and classes. Alternatives: 6 months €199 or 12 months €299 one-off.",
+    "evidence": "€36 | MONTHLY | Rolling Membership | No contract … No joining fee. No contract on monthly.",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Gym chains review membership prices about once a year and run promotions.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "cinema_ticket",
+    "value": 11.22,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Central Statistics Office (CSO) – PxStat table CPM12: Average price of selected consumer items (national average price)",
+    "sourceUrl": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CPM12/CSV/1.0/en",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "Ireland national average (no Dublin figure published) adult cinema admission fee, November 2026, CSO average price survey. Previous months: Sep 2026 €11.203, Oct 2026 €11.292. Rounded to €11.22.",
+    "evidence": "CPM12, 2026 November, 30400 Cinema fee, Euro, 11.22",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "CSO publishes a new month of average prices with each monthly CPI release; shop prices move monthly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 8175.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "St. Kilian's Deutsche Schule (German School Dublin) – Admissions: School Fees 2026/2027",
+    "sourceUrl": "https://www.kilians.com/admissions/",
+    "referencePeriod": "2026/2027 school year",
+    "retrievedOn": "2026-12-22",
+    "method": "Annual tuition fee for the Primary School at St. Kilian's Deutsche Schule, Clonskeagh, Dublin 14 (German-English bilingual international school, Kindergarten to Leaving Certificate), 2026/2027. Excludes the €100 waiting-list administration fee and after-school care; sibling rebates of 10-15% apply. One of the lower-cost international options in Dublin: the International School of Dublin and Nord Anglia International School Dublin charge more (their fee pages could not be fetched).",
+    "evidence": "School Fees | 2026/2027 | Kindergarten | Primary School | Secondary School | Transition Year | €7,685 | €8,175 | €7,870 | €795 (supplement)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-06-01",
+    "why": "School sets fees once a year for the next school year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "median_gross_salary_annual",
+    "value": 50474.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Central Statistics Office (CSO) – Distribution of Earnings by Gender and County 2025 (Key Findings), released 11 November 2026",
+    "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-dea/distributionofearningsbygenderandcounty2025/keyfindings/",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median gross annual earnings of employments held by people RESIDENT in Dublin (by county of residence, not place of work), 2025, from Revenue PAYE data (CSO EAADS). Includes part-time employments: hours are not recorded, so full-time and part-time cannot be separated. Covers employments active for at least 50 weeks of the year, restricted to employments active in October; gross before tax, PRSI and superannuation, incl. bonuses and benefit in kind. State median: €46,305.",
+    "evidence": "Dublin had the highest median annual earnings in 2025 at €50,474, which was 9.0% higher than those of the State at €46,305.",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-11-15",
+    "why": "CSO publishes county earnings for the previous year once a year (about November).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed €50,474 and State €46,305 on CSO key findings; definitions confirmed in background notes. Method reworded to state explicitly that part-time employments are included."
   }
 ]
