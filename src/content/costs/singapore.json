@@ -30,5 +30,284 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "rent_1bed_centre_monthly",
+    "value": 2650,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Housing & Development Board (via data.gov.sg) – Median Rent By Town And Flat Type",
+    "sourceUrl": "https://data.gov.sg/datasets/d_23000a00c52996c55106084ed0339566/view",
+    "referencePeriod": "2026-Q3",
+    "retrievedOn": "2026-12-22",
+    "method": "Median monthly rent of a whole HDB 2-room flat (HDB 2-room flats have one bedroom) in Bukit Merah, July–September 2026. Bukit Merah (Tiong Bahru, Redhill, Telok Blangah) borders the Central Area/CBD and is used as 'city centre' because the Central Area itself has too few 2-room rentals for HDB to publish a median ('-'). HDB publishes medians of rental applications for whole flats approved in the quarter; it does not say whether flats are furnished, and the figure covers public (HDB) flats only, not private condominiums, which usually rent for more. A town/flat type is shown as '-' when there are too few cases. Most expats rent private condominiums, which cost more, so treat this as a floor rather than a typical expat rent.",
+    "evidence": "quarter 2026-Q3, town BUKIT MERAH, flat_type 2-RM, median_rent 2650",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "HDB updates median rents quarterly; rents move with the rental market.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Value confirmed in the data.gov.sg dataset (2026-Q3). Added to method that most expats rent private condos, which cost more."
+  },
+  {
+    "key": "rent_1bed_outside_monthly",
+    "value": 2280,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Housing & Development Board (via data.gov.sg) – Median Rent By Town And Flat Type",
+    "sourceUrl": "https://data.gov.sg/datasets/d_23000a00c52996c55106084ed0339566/view",
+    "referencePeriod": "2026-Q3",
+    "retrievedOn": "2026-12-22",
+    "method": "Median monthly rent of a whole HDB 2-room flat (one bedroom) in Sengkang, an outlying new town in north-east Singapore, July–September 2026, used as 'outside the centre'. Other outlying towns were similar (Yishun 2,300; Punggol and Sembawang 2,350). HDB publishes medians of rental applications for whole flats approved in the quarter; it does not say whether flats are furnished, and the figure covers public (HDB) flats only, not private condominiums, which usually rent for more. A town/flat type is shown as '-' when there are too few cases. Most expats rent private condominiums, which cost more, so treat this as a floor rather than a typical expat rent.",
+    "evidence": "quarter 2026-Q3, town SENGKANG, flat_type 2-RM, median_rent 2280",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "HDB updates median rents quarterly; rents move with the rental market.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Value confirmed in the data.gov.sg dataset (2026-Q3). Added to method that most expats rent private condos, which cost more."
+  },
+  {
+    "key": "rent_3bed_centre_monthly",
+    "value": 4800,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Housing & Development Board (via data.gov.sg) – Median Rent By Town And Flat Type",
+    "sourceUrl": "https://data.gov.sg/datasets/d_23000a00c52996c55106084ed0339566/view",
+    "referencePeriod": "2026-Q3",
+    "retrievedOn": "2026-12-22",
+    "method": "Median monthly rent of a whole HDB 4-room flat (HDB 4-room flats have three bedrooms) in the HDB town 'Central' (Central Area), July–September 2026. HDB publishes medians of rental applications for whole flats approved in the quarter; it does not say whether flats are furnished, and the figure covers public (HDB) flats only, not private condominiums, which usually rent for more. A town/flat type is shown as '-' when there are too few cases. Most expats rent private condominiums, which cost more, so treat this as a floor rather than a typical expat rent.",
+    "evidence": "quarter 2026-Q3, town CENTRAL, flat_type 4-RM, median_rent 4800",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "HDB updates median rents quarterly; rents move with the rental market.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Value confirmed in the data.gov.sg dataset (2026-Q3). Added to method that most expats rent private condos, which cost more."
+  },
+  {
+    "key": "rent_3bed_outside_monthly",
+    "value": 3200,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Housing & Development Board (via data.gov.sg) – Median Rent By Town And Flat Type",
+    "sourceUrl": "https://data.gov.sg/datasets/d_23000a00c52996c55106084ed0339566/view",
+    "referencePeriod": "2026-Q3",
+    "retrievedOn": "2026-12-22",
+    "method": "Median monthly rent of a whole HDB 4-room flat (three bedrooms) in Sengkang, an outlying new town in north-east Singapore, July–September 2026, used as 'outside the centre' (same town as the 1-bedroom figure). HDB publishes medians of rental applications for whole flats approved in the quarter; it does not say whether flats are furnished, and the figure covers public (HDB) flats only, not private condominiums, which usually rent for more. A town/flat type is shown as '-' when there are too few cases. Most expats rent private condominiums, which cost more, so treat this as a floor rather than a typical expat rent.",
+    "evidence": "quarter 2026-Q3, town SENGKANG, flat_type 4-RM, median_rent 3200",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "HDB updates median rents quarterly; rents move with the rental market.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Value confirmed in the data.gov.sg dataset (2026-Q3). Added to method that most expats rent private condos, which cost more."
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 35.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Singtel – SIM Only plans (5G+ Enhanced Lite)",
+    "sourceUrl": "https://www.singtel.com/personal/products-services/mobile/sim-only-plans",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Usual price (U.P.) of Singtel's entry SIM-only plan '5G+ Enhanced Lite': 300GB local data, 400 mins talktime and 400 SMS, 10GB Malaysia roaming, 12-month contract, per month, GST included. Singtel is Singapore's largest mobile operator. A port-in promotion ($19.25/mth, ending 23 Dec 2026) is not used. Digital/MVNO brands (e.g. GOMO, SIMBA) sell SIM-only plans with 300GB+ for about S$10–20 a month.",
+    "evidence": "5G+ Enhanced Lite – 12-mths contract – $19.25/mth – $35.00/mth – 300GB local data – $19.25/mth (U.P. $35) when you port-in",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Carrier plan prices change irregularly with competition.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 3.1,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Singapore Department of Statistics (SingStat) – Average Retail Prices Of Selected Consumer Items, Monthly (table M213761)",
+    "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Average retail price of RON 95 petrol per litre in Singapore, October 2026 (pump price incl. duty and GST, before card/loyalty discounts). 95 is the standard grade; RON 92 was 3.11 and RON 98 3.63 in the same month. Already per litre, no conversion.",
+    "evidence": "Petrol, 95 Octane (Per Litre) – 2026 Oct – 3.1",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Pump prices follow oil prices and are surveyed monthly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "milk_1l",
+    "value": 3.76,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Singapore Department of Statistics (SingStat) – Average Retail Prices Of Selected Consumer Items, Monthly (table M213761)",
+    "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Average retail price of fresh milk, per litre, Singapore, October 2026 (CPI price survey across outlets and brands, GST included).",
+    "evidence": "Fresh Milk (Per Litre) – 2026 Oct – 3.76",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Surveyed monthly for the CPI; moves with dairy import prices.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "eggs_12",
+    "value": 3.97,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Singapore Department of Statistics (SingStat) – Average Retail Prices Of Selected Consumer Items, Monthly (table M213761)",
+    "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Average retail price of hen eggs, October 2026: S$3.31 per 10 eggs (the pack size SingStat surveys), scaled to 12: 3.31 × 12/10 = 3.972, rounded to 3.97.",
+    "evidence": "Hen Eggs (Per 10) – 2026 Oct – 3.31",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Surveyed monthly for the CPI; egg prices follow import supply.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "meal_inexpensive",
+    "value": 4.25,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Singapore Department of Statistics (SingStat) – Average Retail Prices Of Selected Consumer Items, Monthly (table M213761)",
+    "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Average price of one plate of chicken rice (a standard main dish) at hawker centres/coffee shops/food courts surveyed for the CPI, October 2026, no drink. Other hawker mains in the same table: char kway teow 4.83, laksa 4.85, chicken nasi briyani 7.14. Restaurant meals cost more.",
+    "evidence": "Chicken Rice (Per Plate) – 2026 Oct – 4.25",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Surveyed monthly for the CPI; hawker prices rise slowly with costs.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "childcare_fulltime_monthly",
+    "value": 2330.42,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "PCF Sparkletots – Enrolment & Fees (Infant Care)",
+    "sourceUrl": "https://www.pcf.org.sg/sparkletots/fees",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-22",
+    "method": "Full-day infant care (ages 2–18 months) monthly fee before subsidies, including 9% GST, for FOREIGNER children at PCF Sparkletots, Singapore's largest preschool operator and an ECDA Anchor Operator (fees follow ECDA's Anchor Operator fee cap); applicable from 1 January 2026. Singapore Citizen rate is S$1,346.15 and PR rate S$1,863.90; government subsidies apply only to citizens. Full-day childcare (the next level, 18 months and above) is S$1,277.48 for foreigners. Excludes registration fee (S$87.20). Private, non-anchor centres often charge more.",
+    "evidence": "Infant Care – Monthly Fees before subsidies^ (with GST): SINGAPORE CITIZEN $1,346.15 – SINGAPORE PERMANENT RESIDENTS $1,863.90 – FOREIGNERS $2,330.42 … The fees will be applicable from 1 January 2026.",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-05",
+    "why": "Anchor Operator fee caps are reviewed by ECDA, usually with changes from January.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Values confirmed on PCF's fee page. In the method, changed '(playgroup)' to the page's own label 'childcare'."
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 42600,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Nexus International School (Singapore) – Fee Schedule for Academic Year 2026-2027 (PDF)",
+    "sourceUrl": "https://www.nexus.edu.sg/wp-content/uploads/2026/03/Nexus-Fee-Schedule-2026-2027-.pdf",
+    "referencePeriod": "2026-27",
+    "retrievedOn": "2026-12-22",
+    "method": "Annual course fee for Years 2 to 3 (primary, ages about 6–8) at Nexus International School, a mid-priced IB/IGCSE international school in central Singapore (Aljunied), academic year 2026-27, including 9% GST. Primary range: Year 1 S$40,400 to Year 6 S$44,800. Excludes the non-refundable application fee (S$1,090), enrolment fee (S$5,123) and the annual development levy (S$2,000), plus bus, uniform and optional trips.",
+    "evidence": "COURSE FEES – Years 2 to 3 – Annual Course Fee (S$) 42,600 – Semester Fees (S$) 21,300 – All Fees inclusive of applicable GST.",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-15",
+    "why": "Schools publish new fees each year, usually in spring for the August school year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gym_monthly",
+    "value": 30,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Sport Singapore (ActiveSG) – Individual Rates: ActiveGYM / MyActiveGYM",
+    "sourceUrl": "https://www.activesgcircle.gov.sg/facilities/individual-rates",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "MyActiveGYM 1-month PEAK pass (unlimited use at all opening hours of all public ActiveGYM gyms islandwide), adult 18–54, run by Sport Singapore; requires a free ActiveSG account. Price GST included, page last updated 3 Dec 2026. Off-peak (Mon–Fri till 4pm) is $15. Private gym chains charge considerably more.",
+    "evidence": "MyActiveGYM™ – PEAK · all opening hours – 1 (month) – Adult (18–54 years) $30 – Student/Senior $18",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Public gym rates are set by Sport Singapore and change rarely.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "median_gross_salary_annual",
+    "value": 60000,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "SGD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Ministry of Manpower (via data.gov.sg) – Median Gross Monthly Income From Employment of Full-Time Employed Residents (Total), Comprehensive Labour Force Survey",
+    "sourceUrl": "https://data.gov.sg/datasets/d_9cd9c40f22a4e45cac8f8b9d895fd5ce/view",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "MOM's median gross monthly income from employment EXCLUDING employer CPF contributions, full-time employed residents (Singapore citizens and PRs, excluding full-time National Servicemen), June 2025, S$5,000 × 12 = S$60,000 a year. Covers wages before employee CPF and income tax, including overtime, commissions, allowances and one-twelfth of annual bonuses. 2025 is the latest year published without employer CPF; SingStat's 2026 headline median (S$6,021 a month) includes employer CPF contributions, so it overstates gross pay. Foreign workers are not covered.",
+    "evidence": "year 2025, median_income_incl_emp_cpf 5775, median_income_excl_emp_cpf 5000 (dataset managed by Ministry of Manpower, last updated 27 Mar 2026)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-31",
+    "why": "MOM publishes the excluding-employer-CPF median once a year in its Labour Force in Singapore data; the dataset was last updated in late March.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Changed from SingStat M182981 2026 median including employer CPF (6,021/month → 72,252) to MOM's published median excluding employer CPF, 2025 (5,000/month → 60,000). The 2026 excluding-CPF figure is not yet in the dataset, and stats.mom.gov.sg returned 403."
   }
 ]
