@@ -111,8 +111,8 @@ export default async function HomePage() {
   const stats = [
     { icon: ClipboardCheck, value: guideCount, label: "Relocation guides" },
     { icon: Building2, value: countries.length, label: `Countries, with ${plural(cityCount, "city guide")}` },
-    { icon: BadgeCheck, value: providerCount, label: "Service providers checked" },
-    { icon: Calculator, value: figureCount, label: "Official cost figures" },
+    { icon: BadgeCheck, value: providerCount, label: "Relocation services checked" },
+    { icon: Calculator, value: figureCount, label: "City costs checked, each linked to its source" },
   ].filter((s) => s.value > 0);
 
   const hero = images.hero;
