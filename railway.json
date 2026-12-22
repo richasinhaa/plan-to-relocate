@@ -8,6 +8,8 @@
     "startCommand": "npm start",
     "healthcheckPath": "/api/health/",
     "healthcheckTimeout": 300,
-    "restartPolicyType": "ALWAYS"
+    "restartPolicyType": "ALWAYS",
+    "overlapSeconds": "30",
+    "drainingSeconds": "20"
   }
 }
