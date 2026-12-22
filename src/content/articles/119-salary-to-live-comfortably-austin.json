@@ -1,0 +1,169 @@
+{
+  "n": 119,
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-austin",
+  "title": "Austin, TX without a state income tax: the salary needed to live comfortably as a newcomer in 2027",
+  "primaryKeyword": "salary needed to live comfortably in austin tx",
+  "secondaryKeywords": [
+    "what is a living wage in austin tx",
+    "salary to live comfortably in austin texas",
+    "Austin take-home pay 2027",
+    "CapMetro monthly fare cap 2027",
+    "hourly wage to live comfortably in Austin"
+  ],
+  "metaTitle": "Austin TX living wage vs comfortable salary: $52,600",
+  "metaDescription": "The salary needed to live comfortably in Austin, TX: about $52,600 alone, $36,600 sharing, $96,700 for a family. Living wage and 2027 tax shown.",
+  "summary": "- On our test (rent, groceries, transit and health premiums at no more than 60% of take-home pay), one adult in a median Austin one-bedroom ($1,593, ACS 2024) needs about $52,600 a year, or $25.29 an hour.\n- Sharing a two-bedroom needs about $36,600; the recent-mover rent of $1,816 pushes the single line to about $58,100, and a family of four in a three-bedroom needs about $96,700.\n- The Texas Constitution (Art. 8, Sec. 24-a) bars a state income tax on individuals, so only federal income tax, Social Security and Medicare come out: about 10% to 16% of pay at these salaries.\n- The Texas minimum wage is the federal $7.25; MIT's third-party living wage for one adult in Travis County is $23.69 an hour.\n- CapMetro's local monthly fare cap rises from $41.25 to $49.50 on January 10, 2027.",
+  "body": "About **$52,600 a year**, or roughly $25 an hour, is the salary needed to live comfortably in Austin, TX for one adult renting a median one-bedroom, on the test we apply to every US city in this series. Sharing a two-bedroom brings it down to about $36,600, a newcomer paying recent-mover rent needs about $58,100, and a family of four in a three-bedroom about $96,700 on one income. Texas takes no state income tax from wages, so most of the gap between gross and take-home pay is federal.\n\nThese budgets are for people relocating to Austin for a job: single renters, couples, and a family as a rough guide. They price rent, groceries, transit and health premiums. Childcare, car payments and insurance, and debt are left out and noted where they matter. Try your own rent in our [salary and living expense calculator](/tools/salary-living-expense-calculator/).\n\n## How we decide what counts as comfortable in Austin\n\n\"Comfortable\" has no official definition, so we use one fixed line for all our US city guides: **rent, groceries, transit and health insurance premiums together may take no more than 60% of take-home pay.** The rest of take-home is left for costs no official dataset prices well, such as a phone plan, clothes and meals out, plus saving. It is our own assumption, set out on our [methodology page](/methodology/), and it keeps Austin comparable with San Francisco and Seattle.\n\nThe monthly inputs:\n\n- **Rent.** Median gross rent in the City of Austin in 2024, utilities paid by the tenant included, from the Census Bureau's American Community Survey: $1,593 for a one-bedroom, $1,899 for a two-bedroom and $2,217 for a three-bedroom ([ACS tables B25031 and B25064](https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25064,B25031&geo_ids=16000US4805000), read through Census Reporter, a third-party tool, because census.gov blocks automated access).\n- **Transit.** CapMetro's local monthly fare cap, which rises from $41.25 to **$49.50 on January 10, 2027** ([CapMetro](https://www.capmetro.org/fare/general-fares-overview/fare-increase)). Kids 18 and under ride free.\n- **Groceries.** The USDA [moderate-cost food plan](https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf) for November 2026, a national average for food cooked at home, with USDA's household-size adjustments.\n- **Health insurance.** The average worker contribution for employer coverage in 2026: $1,672 a year for single cover and $7,471 for family cover ([KFF Employer Health Benefits Survey](https://www.kff.org/health-costs/2026-employer-health-benefits-survey/), a third-party estimate).\n\n## Why a Texas paycheck has only federal deductions\n\nArticle 8, Section 24-a of the [Texas Constitution](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm), added on November 5, 2019, says the legislature may not impose a tax on the net incomes of individuals. The Texas Comptroller's [Field Guide to the Taxes of Texas](https://comptroller.texas.gov/transparency/revenue/docs/96-1774.pdf) (December 2025) puts it plainly: Texans pay federal income taxes but not state or local income taxes. This is general information, not tax advice.\n\nWhat does come out:\n\n- **Federal income tax for 2027.** The [IRS](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts) set the standard deduction at $16,600 for single filers and $33,200 for joint filers (IR-2026-133, November 5, 2026). A single filer pays 10% on taxable income up to $12,800, 12% above that, 22% above $52,025 and 24% above $109,125. The child tax credit is up to $2,300 per child.\n- **Social Security at 6.2% and Medicare at 1.45%,** with Social Security charged only on the first $192,300 of 2027 wages ([IRS Topic 751](https://www.irs.gov/taxtopics/tc751)).\n\nThe money Texas doesn't raise from income it raises elsewhere. The state imposes a 6.25% sales and use tax, and property taxes are levied locally by counties, cities, school districts and special districts, according to the same Comptroller guide. Renters don't receive a property tax bill, but the landlord does, and it is one of the costs behind the rent.\n\n## Five Austin budgets and the salary each needs to live comfortably\n\nEach line divides priced costs by 0.6 to find the take-home pay needed, then adds back federal tax and payroll taxes to reach a gross salary. No 401(k) contributions are assumed, and health premiums are treated as paid from take-home pay.\n\n| Who and where | Priced costs a month | Take-home needed a month | Gross salary needed | Hourly, 2,080 hours |\n|---|---|---|---|---|\n| One adult, half of a two-bedroom ($949.50) | $1,582 | $2,636 | about $36,600 | about $17.60 |\n| One adult, one-bedroom ($1,593) | $2,225 | $3,709 | about $52,600 | about $25.29 |\n| One adult at the recent-mover rent ($1,816) | $2,448 | $4,080 | about $58,100 | about $27.93 |\n| Couple, both working, two-bedroom ($1,899) | $3,090 | $5,149 | about $71,300 combined | about $17.14 each |\n| Two adults, children aged 6–8 and 9–11, three-bedroom ($2,217) | $4,339 | $7,232 | about $96,700 | about $46.49 (one earner) |\n\nFood is $443.40 a month for one adult (USDA's average of its male and female plans for ages 19 to 50 plus a 20% one-person adjustment), $812.90 for a couple and $1,400.50 for the family. The family pays two adult fare caps and the family health contribution of $622.58 a month. It files jointly and claims the $2,300 credit for both children; without that credit the line is about $102,400. Childcare is not included.\n\nFederal tax and payroll taxes take between about 10% and 16% of gross pay at these salaries, on our arithmetic. In San Francisco, where state income tax and disability insurance are added, deductions reach 27% for a single recent mover.\n\n## The recent-mover rent and Austin's official rent benchmarks\n\nMedian rents describe every tenant, including people who signed years ago. For Austin households that moved in during 2023 or later, the 2024 median gross rent was **$1,816**, against $1,770 for all renters ([ACS table B25113](https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US4805000), via Census Reporter). The gap is far narrower than in San Francisco, where recent movers paid $553 more than the all-renter median. The ACS does not split recent movers by bedroom count, so the $58,100 line uses an all-sizes figure.\n\nThe City of Austin publishes a second benchmark on its [income and rent limits page](https://www.austintexas.gov/housing/income-rent-limits), effective June 1, 2026: HUD's Fair Market Rent, shown \"for information only\", is $1,530 for a one-bedroom, $1,817 for a two-bedroom and $2,292 for a three-bedroom. These sit close to the ACS medians, which gives some comfort that our rents are not out of line.\n\nOne practical point for apartment hunting. Austin's Rental Fee Transparency Ordinance (20260528-045) requires landlords to give a written, itemized list of mandatory, optional and estimated variable fees before quoting rent or taking an application. It has applied to landlords with 50 or more units since October 1, 2026, and covers those with 5 to 49 units from January 1, 2027, according to [Austin Equity and Inclusion](https://www.austintexas.gov/equity-inclusion/rental-fee-transparency-ordinance). Ask for that list: trash, pest control or amenity fees all count toward the rent you actually budget.\n\n## What is a living wage in Austin, TX?\n\nThere is no official living wage for Austin. Texas has no state minimum above the federal one: the [US Department of Labor](https://www.dol.gov/agencies/whd/minimum-wage/state) (page updated November 5, 2026) lists the Texas rate as **$7.25 an hour**, the same as the federal minimum. Full time that is $15,080 a year, about $1,161 a month after Social Security and Medicare, well short of even the sharing budget's $2,636.\n\nFor a living wage benchmark, there is MIT's Living Wage Calculator, a third-party estimate. Its [Travis County page](https://livingwage.mit.edu/counties/48453), last updated February 15, 2026, gives **$23.69 an hour** for one adult with no children ($49,279 a year before tax), $15.74 an hour each for two working adults without children, and $51.61 for a single parent of two. MIT counts basic needs only, so its single-adult figure falls just below our one-bedroom line of $25.29.\n\nA third reference point comes from the City's income limits. HUD's fiscal year 2026 median family income for the Austin-Round Rock area is $134,400, and the HOME program's 80% limit for one person is $74,800. Properties with income-restricted units check each applicant against the limit set for that unit. The City has no application process of its own: a single newcomer earning less than $74,800 can use its Affordable Housing Online Search Tool and apply to the apartment community directly before signing at market rent.\n\n## Benchmarks after federal tax: take-home pay in Austin\n\nWhat a single filer keeps each month in 2027, with no 401(k) or pre-tax health deduction:\n\n| Gross salary | Federal income tax | Social Security + Medicare | Take-home a month |\n|---|---|---|---|\n| $49,279 (MIT living wage, one adult) | $3,665 | $3,770 | $3,487 |\n| $52,600 (our one-bedroom line) | $4,064 | $4,024 | $3,709 |\n| $69,916 (renter household median) | $6,271 | $5,349 | $4,858 |\n| $90,430 (all-household median) | $10,784 | $6,918 | $6,061 |\n| $100,000 | $12,890 | $7,650 | $6,622 |\n\nThe two medians are ACS 2024 figures for the City of Austin (table B25119). The renter median of $69,916 clears our single line easily but falls just short of the $71,300 a couple needs for a two-bedroom. Notice how much further each dollar goes than in California: $100,000 leaves about $528 a month more here than in San Francisco under the same federal rules.\n\n## A car changes the Austin budget\n\nOur budgets assume you can get to work on CapMetro, which suits people living and working near a frequent route; outside those corridors a car may be hard to avoid. Regular gasoline averaged $2.886 a gallon across Texas in the week of December 14, 2026 ([US Energy Information Administration](https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm)). **Illustrative example:** at an assumed 1,000 miles a month and 25 miles a gallon, fuel costs about $115. Swap that for the fare cap in the single budget and the comfortable salary rises to about $54,200, before insurance, payments, registration or parking, which we have not priced. If you will drive, read our guide to getting a [US driver's license as a foreigner](/lifestyle/us-drivers-license-foreigner/), which covers Texas.\n\nCapMetro fares rise again in January 2029, when the local monthly cap goes to $66.00, and the monthly cap applies only if you pay with the Umo app or a Reloadable Fare Card; tapping a bank card gets daily capping only.\n\n## Where these Austin figures could mislead you\n\nRents are 2024 survey medians. Groceries and health premiums are national averages, and KFF found an average single deductible of $1,955 in 2026, which sits outside our budget. Pre-tax benefits change take-home pay. And the 60% line is a choice: someone who wants to save 20% of pay on top needs more.\n\nFor comparison, the same 60% test gives about $81,500 for a one-bedroom in our [San Francisco guide](/cost-of-living/salary-to-live-comfortably-san-francisco/) and about $63,200 in our [Seattle guide](/cost-of-living/salary-to-live-comfortably-seattle/). The [salary to live comfortably series](/guides/salary-to-live-comfortably/) lists other cities, the [Austin city guide](/cities/austin/) covers neighborhoods and transit, and the [Austin cost of living page](/cities/austin/cost-of-living/) tracks prices. Arriving from abroad? The [Moving to the USA series](/guides/moving-to-the-usa/) puts the first steps in order, including [renting with no US credit history](/housing/renting-apartment-us-no-credit-history/).",
+  "faqs": [
+    {
+      "q": "What is a living wage in Austin, TX for a single person?",
+      "a": "There is no official one. MIT's Living Wage Calculator, a third-party estimate updated February 15, 2026, puts it at $23.69 an hour for one adult with no children in Travis County, about $49,279 a year before tax. That covers basic needs. Our comfortable line for a median one-bedroom, which leaves 40% of take-home for everything else and saving, is about $25.29 an hour."
+    },
+    {
+      "q": "Is $100,000 a good salary in Austin?",
+      "a": "For one person, comfortably so on our test. A single filer keeps about $6,622 a month in 2027 after federal tax, Social Security and Medicare, while a median one-bedroom budget costs about $2,225. It is above the city's 2024 median household income of $90,430, and slightly above the roughly $96,700 we estimate for a family of four in a three-bedroom, before childcare."
+    },
+    {
+      "q": "Does Austin have a city income tax?",
+      "a": "No. The Texas Comptroller's Field Guide to the Taxes of Texas says Texans pay federal income taxes but not state or local income taxes, and the Texas Constitution, Article 8, Section 24-a, bars the legislature from taxing individuals' net incomes. Your paycheck still shows federal income tax, Social Security at 6.2% and Medicare at 1.45%."
+    },
+    {
+      "q": "How much is a CapMetro monthly pass in 2027?",
+      "a": "CapMetro uses fare caps instead of passes. From January 10, 2027 the local cap is $3.00 a day and $49.50 a calendar month, up from $2.50 and $41.25. You only get the monthly cap by paying with the Umo app or a CapMetro Reloadable Fare Card; tapping a bank card gets daily capping only. Riders 18 and under ride free."
+    },
+    {
+      "q": "Can a newcomer on a modest salary get an income-restricted apartment in Austin?",
+      "a": "Possibly. The City of Austin's income and rent limits, effective June 1, 2026, are based on a HUD median family income of $134,400 for the Austin-Round Rock area. Each income-restricted unit has its own limit, set as a percentage of that median; under the federal HOME program, the 80% limit for one person is $74,800. The property verifies your income, so check the limit for the specific unit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Texas Constitution, Article 8: Taxation and Revenue (Sec. 24-a)",
+      "publisher": "Texas Legislature",
+      "url": "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "A Field Guide to the Taxes of Texas (December 2025)",
+      "publisher": "Texas Comptroller of Public Accounts",
+      "url": "https://comptroller.texas.gov/transparency/revenue/docs/96-1774.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "IRS releases tax inflation adjustments for tax year 2027 (IR-2026-133)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Topic no. 751, Social Security and Medicare withholding rates",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/taxtopics/tc751",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Fare Increase 2027 and 2029",
+      "publisher": "Capital Metropolitan Transportation Authority (CapMetro)",
+      "url": "https://www.capmetro.org/fare/general-fares-overview/fare-increase",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Fares",
+      "publisher": "Capital Metropolitan Transportation Authority (CapMetro)",
+      "url": "https://www.capmetro.org/fares",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Income & Rent Limits",
+      "publisher": "City of Austin, Austin Housing",
+      "url": "https://www.austintexas.gov/housing/income-rent-limits",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Rental Fee Transparency Ordinance",
+      "publisher": "City of Austin, Austin Equity and Inclusion",
+      "url": "https://www.austintexas.gov/equity-inclusion/rental-fee-transparency-ordinance",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "State Minimum Wage Laws",
+      "publisher": "US Department of Labor, Wage and Hour Division",
+      "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "ACS 2024 1-year, Austin city: tables B25064 and B25031",
+      "publisher": "Census Reporter (U.S. Census Bureau American Community Survey data)",
+      "url": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25064,B25031&geo_ids=16000US4805000",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "ACS 2024 1-year, Austin city: tables B25113 and B25119",
+      "publisher": "Census Reporter (U.S. Census Bureau American Community Survey data)",
+      "url": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US4805000",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Official USDA Food Plans: Cost of Food at Home at Three Levels, November 2026",
+      "publisher": "US Department of Agriculture",
+      "url": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026 Employer Health Benefits Survey",
+      "publisher": "KFF",
+      "url": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Weekly Retail Gasoline and Diesel Prices (regular gasoline, dollars per gallon)",
+      "publisher": "US Energy Information Administration",
+      "url": "https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Living Wage Calculation for Travis County, Texas",
+      "publisher": "MIT Living Wage Calculator",
+      "url": "https://livingwage.mit.edu/counties/48453",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Comfort test is our stated assumption, same as articles 117 and 118: priced costs (ACS gross rent incl. utilities + USDA moderate groceries + CapMetro local monthly fare cap + KFF worker health contribution) <= 60% of take-home; take-home needed = costs / 0.6; gross solved by bisection; rounded to nearest $100; hourly = rounded salary / 2,080. Own arithmetic.",
+    "No Texas income tax: Texas Constitution Art. 8, Sec. 24-a (added Nov. 5, 2019): 'The legislature may not impose a tax on the net incomes of individuals...'. The statutes.capitol.texas.gov page renders by JavaScript; the text was read from the Legislature's own content file tcss.legis.texas.gov/resources/CN/htm/CN.8.htm (same official site, not a mirror/cache); the citation links the readable page. Comptroller Field Guide (December 2025): 'Texans pay federal income taxes but not state or local income taxes'; Texas has not levied a state property tax since 1980; property taxes levied by counties, cities, school districts and special purpose districts; 6.25% state sales and use tax.",
+    "Federal 2027 (IR-2026-133, Nov 5, 2026): SD $16,600 single / $33,200 MFJ; single 10% to $12,800, 12%, 22% over $52,025, 24% over $109,125; MFJ $25,600 / $104,050 / $218,250; CTC max $2,300. FICA 6.2% / 1.45%, 2027 SS wage base $192,300 (Topic 751).",
+    "Rents/incomes: ACS 2024 1-year via Census Reporter API (third party). Austin city (16000US4805000): B25031 1-bed $1,593, 2-bed $1,899, 3-bed $2,217; B25064 $1,770; B25113 moved in 2023 or later $1,816; B25119 all households $90,430, renter $69,916. SF comparison: $3,001 - $2,448 = $553 (article 118 data).",
+    "Results (own arithmetic): sharer costs $1,581.73 (949.50 + 443.40 + 49.50 + 139.33) / take-home $2,636.22 / gross ~$36,573 -> $36,600 ($17.60/h); 1-bed $2,225.23 / $3,708.72 / ~$52,591 -> $52,600 ($25.29); recent-mover $2,448.23 / $4,080.39 / ~$58,141 -> $58,100 ($27.93); couple MFJ two equal earners $3,089.57 / $5,149.28 / ~$71,307 -> $71,300 ($17.14 each); family MFJ with $4,600 CTC, 3-bed $4,339.08 / $7,231.81 / ~$96,684 -> $96,700 ($46.49); without CTC ~$102,409 -> $102,400. Deductions 10.2% (family) to 15.8% (recent mover).",
+    "Take-home table (single filer, own arithmetic): $49,279 -> fed $3,665, FICA $3,770, $3,487/mo; $52,600 -> $4,064 / $4,024 / $3,709; $69,916 -> $6,271 / $5,349 / $4,858; $90,430 -> $10,784 / $6,918 / $6,061; $100,000 -> $12,890 / $7,650 / $6,622. $15,080 (min wage) -> fed $0, FICA $1,154, $1,161/mo. $100k Austin vs SF take-home: $6,622 - $6,094 = $528/month.",
+    "CapMetro (fare-increase page and fares page, Dec 22, 2026): local single $1.25 -> $1.50, daily/monthly cap $2.50/$41.25 -> $3.00/$49.50 from January 10, 2027; January 2029: $2.00, $4.00/$66.00; commuter cap $96.25 -> $110; board approved September 28, 2026; monthly cap only with Umo app or Reloadable Fare Card, tap to pay = daily capping only; kids 18 and under ride free.",
+    "City of Austin income & rent limits page (effective June 1, 2026): HUD FY2026 median income $134,400; 80% limit 1 person $74,800; Fair Market Rent (for information only) 1-bed $1,530, 2-bed $1,817, 3-bed $2,292. Rental Fee Transparency Ordinance 20260528-045, approved May 28, 2026; applies to 50+ dwellings from October 1, 2026 and 5-49 dwellings from January 1, 2027.",
+    "Minimum wage: US DOL state minimum wage page (updated November 5, 2026): Texas $7.25, adopts the federal rate by reference. $7.25 x 2,080 = $15,080.",
+    "MIT Living Wage Calculator (third party), Travis County, data updated February 15, 2026: 1 adult 0 children $23.69/h, required income before taxes $49,279; 2 adults both working 0 children $15.74/h each; 1 adult 2 children $51.61/h. MIT tables are county-level (Travis County), not City of Austin.",
+    "Car illustration (own assumptions, labeled): EIA Texas statewide regular gasoline $2.886/gal, week of 12/14/26 (no Austin series); 1,000 miles/month at 25 mpg = 40 gal = $115.44; single budget with fuel instead of fare cap: $2,291.17 / 0.6 = $3,818.62 -> ~$54,232 -> $54,200. Insurance, payments, registration, parking not priced.",
+    "Childcare excluded (no official dated Austin price opened). Texas security deposit rules not covered.",
+    "Independent verification Dec 22, 2026: all 15 sources reopened (Texas Constitution text read on the Legislature's tcss.legis.texas.gov content file; Comptroller PDF downloaded and read). All salary results, take-home table, car illustration ($115.44 fuel -> $54,200) recomputed with a separate script and matched. Next updates: CapMetro January 2029 fare step, HUD FY2027 income limits (City page, usually June), ACS 2025 1-year once on Census Reporter, DOL state page.",
+    "Verifier rewording: removed unsourced 'no state payroll premium' sentence, 'most newcomers will drive' and 'most people quote' MIT; DOL wording now 'same as the federal minimum' (page does not say 'adopted'); income-limit FAQ/body now cite the HOME program's 80% one-person limit and the City's no-application/AHOST process instead of 'many City-supported units'; SF deduction comparison no longer says 'same budgets'."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-22",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

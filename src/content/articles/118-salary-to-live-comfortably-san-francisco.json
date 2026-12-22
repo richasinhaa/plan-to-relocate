@@ -1,0 +1,176 @@
+{
+  "n": 118,
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-san-francisco",
+  "title": "Is $100k enough? The salary needed to live comfortably in San Francisco after California tax in 2027",
+  "primaryKeyword": "salary needed to live comfortably in san francisco",
+  "secondaryKeywords": [
+    "is 100k a good salary in san francisco",
+    "what is a good salary in san francisco",
+    "what is a livable wage in san francisco",
+    "San Francisco take-home pay 2027",
+    "California SDI 1.4% 2027",
+    "hourly wage to live comfortably in San Francisco"
+  ],
+  "metaTitle": "SF salary to live comfortably: $81,500 alone in 2027",
+  "metaDescription": "The salary needed to live comfortably in San Francisco: about $81,500 alone, $100,600 on a new lease. Is $100k enough? 2027 tax math shown.",
+  "summary": "- On our test (rent, groceries, transit and health premiums at no more than 60% of take-home pay), one adult in a median San Francisco one-bedroom ($2,431, ACS 2024) needs about $81,500 a year, or $39.18 an hour.\n- At the $3,001 median rent paid by households that moved in from 2023, the line rises to about $100,600; sharing a two-bedroom brings it down to about $55,500.\n- $100,000 leaves a single filer about $6,094 a month in 2027 after federal tax, Social Security, Medicare, California income tax and the 1.4% SDI: enough for a median one-bedroom, borderline at newcomer rents.\n- San Francisco's minimum wage is $19.61 an hour from July 1, 2026; MIT's third-party living wage for one adult in San Francisco County is $32.44.",
+  "body": "A single adult renting a typical one-bedroom in San Francisco needs a gross salary of about **$81,500 a year** to live comfortably on our test, or roughly $39 an hour full time. Sign a new lease at the rent recent movers paid and the line rises to about $100,600; share a two-bedroom and it falls to about $55,500. So the salary needed to live comfortably in San Francisco sits close to the round $100,000 that so many job offers land on, and whether that is enough depends mostly on the rent you sign for.\n\nThese figures are for people moving to San Francisco for work, mainly single renters and couples, with a family budget as a rough guide. They cover rent, food, transit and health premiums, not childcare, car ownership or student loans. Every input is dated below, and you can swap in your own rent in our [salary and living expense calculator](/tools/salary-living-expense-calculator/).\n\n## The 60% rule behind every San Francisco figure\n\nNobody official defines \"comfortable\", so we fix a line and keep it the same across the US cities in our [salary to live comfortably series](/guides/salary-to-live-comfortably/): **four priced essentials (rent, groceries, transit and health insurance premiums) may take no more than 60% of take-home pay.** That leaves 40% for the unpriced rest of life, from a phone plan and clothes to dinners out and flights home, with savings still to come out of it. The rule is ours, not a government standard, and our [methodology page](/methodology/) explains why we use take-home pay rather than gross.\n\nWhat goes into the 60%, per month:\n\n- **Rent:** median gross rent in San Francisco in 2024, which includes utilities the tenant pays, from the Census Bureau's American Community Survey (ACS). A one-bedroom was $2,431 and a two-bedroom $3,126 ([ACS tables B25031 and B25064](https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25064,B25031&geo_ids=16000US0667000), read through Census Reporter, a third-party tool, because census.gov blocks automated access).\n- **Transit:** an adult Muni \"M\" monthly pass on Clipper, $86 today and **$90 from January 4, 2027**, according to the SFMTA's [fare change notice](https://www.sfmta.com/notices/muni-fare-changes-effective-jan-4-2027). It covers buses, Muni Metro and cable cars.\n- **Groceries:** the USDA [moderate-cost food plan](https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf) for November 2026, with USDA's household-size adjustments. It is a national average for food cooked at home, so a San Francisco basket will cost more.\n- **Health insurance:** the average worker contribution for employer coverage in 2026, $1,672 a year for single cover and $7,471 for family cover, from the [KFF Employer Health Benefits Survey](https://www.kff.org/health-costs/2026-employer-health-benefits-survey/), a third-party estimate.\n\n## Four layers of tax on a California paycheck\n\nOn top of the federal deductions, California takes two lines of its own: income tax and a disability insurance contribution. This is general information, not tax advice; the IRS, the Franchise Tax Board (FTB) and the Employment Development Department (EDD) publish the rules.\n\n1. **Federal income tax, tax year 2027.** The IRS set the standard deduction at $16,600 for single filers and $33,200 for married couples filing jointly. Single rates are 10% up to $12,800 of taxable income, then 12%, 22% above $52,025 and 24% above $109,125 ([IR-2026-133](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts), November 5, 2026). The child tax credit is up to $2,300 per child.\n2. **Social Security and Medicare.** Employees pay 6.2% and 1.45%, with Social Security stopping at $192,300 of 2027 wages ([IRS Topic 751](https://www.irs.gov/taxtopics/tc751)).\n3. **California income tax.** The FTB had not published 2027 figures when we checked on December 22, 2026, so we use its 2026 schedule: for a single filer, 1% up to $11,456 of taxable income, rising in steps to 8% above $59,498 and 9.3% from $75,197 to $384,109 ([2026 California Tax Rate Schedules](https://www.ftb.ca.gov/forms/2026/2026-540-tax-rate-schedules.pdf)). The FTB's [2026 Form 540-ES instructions](https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html) still give the standard deduction as $5,706 single and $11,412 joint, and the 2025 Form 540 sets a personal exemption credit of $153 per adult and $475 per dependent. We use those.\n4. **State Disability Insurance (SDI).** The [EDD](https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/) sets the 2027 SDI withholding rate at **1.4%**, up from 1.3% in 2026, and since January 1, 2024 (Senate Bill 951) there has been no wage ceiling, so it applies to every dollar you earn.\n\nTwo things follow. California's 9.3% bracket starts at a salary of roughly $81,000, so it bites right at our single-person answer. And the uncapped SDI adds $1,400 a year at $100,000, on a line of its own on every California paystub.\n\n## What five San Francisco households need in salary to live comfortably\n\nWe divide each household's priced costs by 0.6 to get the take-home pay needed, then work back through the four layers above to a gross salary. We assume no 401(k) and treat health premiums as paid from take-home pay, which is cautious.\n\n| Household and home | Priced costs a month | Take-home needed a month | Gross salary needed | Hourly, 2,080 hours |\n|---|---|---|---|---|\n| One adult sharing a two-bedroom (half of $3,126) | $2,236 | $3,726 | about $55,500 | about $26.68 |\n| One adult, one-bedroom ($2,431) | $3,104 | $5,173 | about $81,500 | about $39.18 |\n| One adult at the recent-mover rent ($3,001) | $3,674 | $6,123 | about $100,600 | about $48.37 |\n| Couple, both working, two-bedroom ($3,126) | $4,398 | $7,329 | about $108,900 combined | about $26.18 each |\n| Two adults, children aged 6–8 and 9–11, two-bedroom ($3,126) | $5,329 | $8,882 | about $126,800 | about $60.96 (one earner) |\n\nThe single budgets use USDA's average for a man and a woman aged 19 to 50 plus its 20% one-person adjustment ($443.40 a month); the couple's food is $812.90 and the family's $1,400.50. Youth aged 18 and under ride regular Muni free, so the family pays for two adult passes. The family line assumes joint filing and two children who qualify for the $2,300 federal credit; without it, the figure is about $134,500.\n\nWhy a two-bedroom for a family of four? The ACS reports San Francisco's median three-bedroom rent only as \"$3,500 or more\", its top-coded value, so there is no usable median. A family that needs a third bedroom should treat $126,800 as a floor. Childcare is excluded, and for families with younger children it can outweigh rent.\n\nDeductions on these salaries run from about 16% of gross for the family to 27% for the single recent mover, on our arithmetic.\n\n## Rent for a new lease: why $3,001 matters\n\nThe bedroom medians include tenants who have held the same apartment for years. For San Francisco households that moved in during 2023 or later, the ACS 2024 median gross rent was **$3,001**, against $2,448 for all renters and $1,263 for those who moved in before 1990 ([ACS table B25113](https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US0667000), via Census Reporter). That figure covers all apartment sizes, not one-bedrooms only, so we can't say how much of the gap comes from size.\n\nRun a single budget at $3,001 and the comfortable salary becomes about $100,600. If you are signing a lease rather than taking over someone's room, that is the more honest planning figure, and the ACS describes 2024, not the market you will meet in 2027.\n\n## Is 100k a good salary in San Francisco?\n\nFor one person, it clears our test in a median one-bedroom and only just misses it at the recent-mover rent. Here is what $100,000 leaves a single filer in 2027, alongside other benchmarks:\n\n| Gross salary | Federal tax | Social Security + Medicare | California tax | SDI | Take-home a month |\n|---|---|---|---|---|---|\n| $40,789 (full-time minimum wage) | $2,647 | $3,120 | $593 | $571 | $2,822 |\n| $81,500 (our one-bedroom line) | $8,820 | $6,235 | $3,213 | $1,141 | $5,174 |\n| $100,000 | $12,890 | $7,650 | $4,934 | $1,400 | $6,094 |\n| $111,044 (renter household median) | $15,319 | $8,495 | $5,961 | $1,555 | $6,643 |\n| $139,801 (all-household median) | $21,927 | $10,695 | $8,635 | $1,957 | $8,049 |\n\nAt $6,094 a month, the four essentials in a median one-bedroom take 51% of take-home pay, comfortably inside the 60% line. At the $3,001 recent-mover rent they take 60.3%, a hair over. So $100,000 is a good salary for a single renter who finds something near the median, and a tight one for anyone paying newer-lease prices. For a couple on one $100,000 income, or a family, it falls short on our numbers.\n\nIt also sits below what San Francisco households typically earn: the ACS 2024 median was $139,801 for all households and $111,044 for renters (table B25119, via Census Reporter). The same $100,000 in a state without income tax goes further; our guide to the [salary needed to live comfortably in Austin](/cost-of-living/salary-to-live-comfortably-austin/) shows about $6,334 a year more take-home on identical federal rules.\n\nThese are estimates from published rate schedules, rounded to the dollar. The FTB's own tax table, used for taxable income of $100,000 or less, can differ from the schedule by a few dollars, and we ignore small credits such as California's renter's credit.\n\n## A livable wage in San Francisco versus a comfortable one\n\nThe legal floor first. Employees working in San Francisco must be paid at least **$19.61 an hour from July 1, 2026**, under the Minimum Wage Ordinance (Article 1 of the city's Labor and Employment Code), according to its [Office of Labor Standards Enforcement](https://www.sf.gov/information--minimum-wage-ordinance); the rate is adjusted for inflation each July 1. Full time, that is $40,789 a year and about $2,822 a month after tax, while even the sharing budget needs $3,726. On our test, a single full-time minimum wage does not cover a shared apartment in the city.\n\nFor a \"livable wage\" benchmark, there is MIT's Living Wage Calculator, a third-party estimate. Its page for [San Francisco County](https://livingwage.mit.edu/counties/06075), last updated February 15, 2026, gives **$32.44 an hour** for one adult with no children, or $67,469 a year before tax, and $22.06 an hour each for two working adults without children. MIT prices basic needs only, so it lands between our sharing line ($26.68) and our one-bedroom line ($39.18).\n\n## Muni, BART and the cost of crossing the Bay\n\nThe $90 \"M\" pass works if you live and work inside the city on Muni. If your commute uses BART, look at the \"A\" pass instead: $104 now and **$108 from January 4, 2027**, it adds unlimited BART rides between Embarcadero and Balboa Park. Beyond that stretch, [BART](https://www.bart.gov/tickets) charges by distance and sells no weekly or monthly passes (you need at least $2.55 on an adult Clipper card to enter a station).\n\nLiving in Oakland or elsewhere in the East Bay may lower rent, but the daily BART fare comes back into the budget. Driving is expensive too: regular gasoline averaged $5.090 a gallon in San Francisco in the week of December 14, 2026, according to the [US Energy Information Administration](https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm). Our [San Francisco city guide](/cities/san-francisco/) compares neighborhoods and transit lines, and the [San Francisco cost of living page](/cities/san-francisco/cost-of-living/) tracks everyday prices.\n\n## Limits of these San Francisco estimates\n\nThe rents are 2024 survey medians. The California figures mix a 2026 rate schedule with standard deduction and credit amounts from 2025, because 2027 values were not published when we checked on December 22, 2026; expect small changes once the FTB updates them. Health premiums and groceries are national averages, and KFF found an average single deductible of $1,955 in 2026, which our budget leaves out. Pre-tax 401(k) or commuter benefits would change take-home pay.\n\nHow San Francisco compares: our [Seattle guide](/cost-of-living/salary-to-live-comfortably-seattle/) uses the same 60% test and lands at about $63,200 for a one-bedroom, helped by Washington's lack of a wage income tax. The [New York guide](/cost-of-living/salary-to-live-comfortably-new-york/) uses a different yardstick (rent at 30% of gross pay), so compare it with care. If you are new to the US, the [Moving to the USA series](/guides/moving-to-the-usa/) covers the paperwork in order, from a Social Security number to [renting with no US credit history](/housing/renting-apartment-us-no-credit-history/) and choosing [health insurance as a newcomer](/lifestyle/us-health-insurance-newcomers/).",
+  "faqs": [
+    {
+      "q": "Is $100,000 a good salary in San Francisco for one person?",
+      "a": "On our numbers, yes if you find a one-bedroom near the 2024 median of $2,431: rent, food, a Muni pass and a typical health premium take about 51% of the roughly $6,094 a month you keep in 2027. At the $3,001 median that recent movers paid, those costs reach about 60.3% of take-home, just over our limit. It does not stretch to a couple or a family on one income."
+    },
+    {
+      "q": "What is a good salary in San Francisco compared with what locals earn?",
+      "a": "The American Community Survey put San Francisco's median household income at $139,801 in 2024, and $111,044 for renter households. Our comfortable line for a single renter in a median one-bedroom, about $81,500, is below both. A two-earner couple needs about $108,900 combined, which is close to the renter median."
+    },
+    {
+      "q": "What is a livable wage in San Francisco?",
+      "a": "No government body publishes one for the city. MIT's Living Wage Calculator, a third-party estimate last updated February 15, 2026, gives $32.44 an hour for one adult without children in San Francisco County. The legal minimum is lower: $19.61 an hour from July 1, 2026, under the city's Minimum Wage Ordinance. Our own comfortable line for a one-bedroom is about $39.18 an hour."
+    },
+    {
+      "q": "How much does California take from a San Francisco paycheck?",
+      "a": "Two lines: state income tax and State Disability Insurance. SDI is 1.4% of all wages in 2027, with no ceiling, according to the EDD. Income tax follows the FTB schedule; on $100,000 we estimate about $4,934 for a single filer, using the 2026 schedule and 2025 deduction amounts, plus $1,400 of SDI. Federal tax and Social Security and Medicare come on top."
+    },
+    {
+      "q": "Should I budget for a Muni pass or BART?",
+      "a": "If you live and work inside the city, the Muni \"M\" monthly pass ($90 from January 4, 2027) covers buses, light rail and cable cars. If you commute on BART within San Francisco, the \"A\" pass ($108 from the same date) adds BART between Embarcadero and Balboa Park. Trips beyond that are charged by distance, and BART sells no monthly pass."
+    }
+  ],
+  "sources": [
+    {
+      "title": "IRS releases tax inflation adjustments for tax year 2027 (IR-2026-133)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Topic no. 751, Social Security and Medicare withholding rates",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/taxtopics/tc751",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026 California Tax Rate Schedules",
+      "publisher": "California Franchise Tax Board",
+      "url": "https://www.ftb.ca.gov/forms/2026/2026-540-tax-rate-schedules.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026 Instructions for Form 540-ES (estimated tax worksheet)",
+      "publisher": "California Franchise Tax Board",
+      "url": "https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2025 Form 540, California Resident Income Tax Return",
+      "publisher": "California Franchise Tax Board",
+      "url": "https://www.ftb.ca.gov/forms/2025/2025-540.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Contribution Rates, Withholding Schedules, and Meals and Lodging Values",
+      "publisher": "California Employment Development Department",
+      "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Minimum Wage Ordinance",
+      "publisher": "City and County of San Francisco, Office of Labor Standards Enforcement",
+      "url": "https://www.sf.gov/information--minimum-wage-ordinance",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Fares",
+      "publisher": "San Francisco Municipal Transportation Agency",
+      "url": "https://www.sfmta.com/getting-around/muni/fares",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Muni Fare Changes Effective Jan. 4, 2027",
+      "publisher": "San Francisco Municipal Transportation Agency",
+      "url": "https://www.sfmta.com/notices/muni-fare-changes-effective-jan-4-2027",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Paying Your Fare",
+      "publisher": "Bay Area Rapid Transit",
+      "url": "https://www.bart.gov/tickets",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "ACS 2024 1-year, San Francisco city: tables B25064 and B25031",
+      "publisher": "Census Reporter (U.S. Census Bureau American Community Survey data)",
+      "url": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25064,B25031&geo_ids=16000US0667000",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "ACS 2024 1-year, San Francisco city: tables B25113 and B25119",
+      "publisher": "Census Reporter (U.S. Census Bureau American Community Survey data)",
+      "url": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US0667000",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Official USDA Food Plans: Cost of Food at Home at Three Levels, November 2026",
+      "publisher": "US Department of Agriculture",
+      "url": "https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "2026 Employer Health Benefits Survey",
+      "publisher": "KFF",
+      "url": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Weekly Retail Gasoline and Diesel Prices (regular gasoline, dollars per gallon)",
+      "publisher": "US Energy Information Administration",
+      "url": "https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-22"
+    },
+    {
+      "title": "Living Wage Calculation for San Francisco County, California",
+      "publisher": "MIT Living Wage Calculator",
+      "url": "https://livingwage.mit.edu/counties/06075",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2026-12-22"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Comfort test is our stated assumption, the same as article 117 (Seattle): priced costs (ACS gross rent incl. utilities + USDA moderate groceries + Muni M pass + KFF worker health contribution) <= 60% of take-home; take-home needed = costs / 0.6; gross solved by bisection; salaries rounded to nearest $100; hourly = rounded salary / 2,080. All own arithmetic.",
+    "Rents/incomes: ACS 2024 1-year via Census Reporter API (third party; census.gov blocked for earlier writers). San Francisco city (16000US0667000): B25031 1-bed $2,431, 2-bed $3,126, 3-bed and 4-bed shown as 3501 with no margin of error (ACS top-code, i.e. $3,500 or more, so no usable 3-bed median: family priced on a 2-bed and stated as a floor); B25064 $2,448; B25113 moved in 2023 or later $3,001, 1989 or earlier $1,263; B25119 all households $139,801, renter $111,044. Update when ACS 2025 1-year appears on Census Reporter.",
+    "Federal 2027 (IR-2026-133, Nov 5, 2026): SD $16,600 single / $33,200 MFJ; single 10% to $12,800, 12%, 22% over $52,025, 24% over $109,125; MFJ thresholds $25,600 / $104,050 / $218,250; CTC max $2,300. FICA 6.2% / 1.45%, 2027 SS wage base $192,300 (Topic 751).",
+    "California: 2027 figures not yet published (Dec 22, 2026). Used the FTB 2026 Tax Rate Schedules (Schedule X single: 1% to $11,456, 2% to $27,157, 4% to $42,861, 6% to $59,498, 8% to $75,197, 9.3% to $384,109; Schedule Y joint: 1% to $22,912, 2% to $54,314, 4% to $85,722, 6% to $118,996, 8% to $150,394, 9.3% to $768,218). Standard deduction $5,706 single / $11,412 joint from the FTB 2026 Form 540-ES instructions (which reuse the 2025 figures); exemption credit $153 per adult and $475 per dependent from the 2025 Form 540. Rate schedule used for all incomes (FTB says the tax table applies at or below $100,000 taxable income; differences of a few dollars). Renter's credit and other small credits ignored. '9.3% bracket starts at a salary of roughly $81,000' = $75,197 + $5,706 = $80,903 (own arithmetic).",
+    "SDI: EDD page says 2027 SDI withholding rate 1.4% (2026: 1.3%); all wages subject since January 1, 2024 (SB 951). $100,000 x 1.4% = $1,400.",
+    "Results (own arithmetic): sharer costs $2,235.73 (1,563 + 443.40 + 90 + 139.33) / take-home $3,726.22 / gross ~$55,458 -> $55,500 ($26.68/h); 1-bed $3,103.73 / $5,172.89 / ~$81,472 -> $81,500 ($39.18); recent-mover $3,673.73 / $6,122.89 / ~$100,584 -> $100,600 ($48.37); couple MFJ two equal earners $4,397.57 / $7,329.28 / ~$108,889 -> $108,900 ($26.18 each); family MFJ with $4,600 CTC, 2-bed $5,329.08 / $8,881.81 / ~$126,820 -> $126,800 ($60.96); without CTC ~$134,541 -> $134,500. Deductions 16.0% (family) to 27.0% (recent mover).",
+    "Take-home table (single filer, own arithmetic): $40,789 -> fed $2,647, FICA $3,120, CA $593, SDI $571, $2,822/mo; $81,500 -> $8,820 / $6,235 / $3,213 / $1,141 / $5,174; $100,000 -> $12,890 / $7,650 / $4,934 / $1,400 / $6,094; $111,044 -> $15,319 / $8,495 / $5,961 / $1,555 / $6,643; $139,801 -> $21,927 / $10,695 / $8,635 / $1,957 / $8,049. At $100k: 1-bed costs $3,103.73 / $6,093.88 = 50.9%; recent-mover $3,673.73 / $6,093.88 = 60.3%. Same $100k in Texas: $6,621.71/mo, $6,334/yr more (cross-check with article 119).",
+    "Inputs: USDA moderate plan November 2026: M 19-50 $400.20, F 19-50 $338.80, child 6-8 $307.60, 9-11 $353.90; 1-person +20%, 2-person +10%; single $443.40, couple $812.90, family $1,400.50. KFF 2026 (third party): $1,672 single ($139.33/mo), $7,471 family ($622.58/mo), average single deductible $1,955. Muni M pass $86 now, $90 from Jan 4, 2027; A pass $104 -> $108; single ride $2.85 -> $3.00; youth 18 and under ride regular Muni free (SFMTA fares page and Jan 4, 2027 notice). BART: distance-based, no weekly/monthly passes, $2.55 minimum Clipper balance to enter; A Fast Pass covers BART Embarcadero to Balboa Park (bart.gov/tickets).",
+    "Minimum wage: $19.61 from July 1, 2026, adjusted each July 1 by CPI (sf.gov OLSE page). $19.61 x 2,080 = $40,789 (own arithmetic). EIA: San Francisco regular gasoline $5.090/gal, week of 12/14/26.",
+    "MIT Living Wage Calculator (third party), San Francisco County, data updated February 15, 2026: 1 adult 0 children $32.44/h, required income before taxes $67,469; 2 adults both working 0 children $22.06/h each.",
+    "Not covered/could not verify: California security deposit cap (leginfo.legislature.ca.gov returned 403; courts self-help page gives no cap), so deposits are not discussed. Childcare excluded (no official dated SF price opened).",
+    "Independent verification Dec 22, 2026: all 16 sources reopened; all salary results, take-home table, 50.9%/60.3% shares, food ($443.40/$812.90/$1,400.50) and KFF monthly figures recomputed with a separate script and matched. FTB 2026 schedule X/Y and $5,706/$11,412 SD (2026 540-ES instructions) and $153/$475 exemption credits (2025 Form 540) confirmed on ftb.ca.gov; EDD: 2027 SDI 1.4%, all wages subject since Jan 1, 2024 (SB 951). Next updates: FTB 2027 schedules/deduction (expected late 2027 with the 2027 booklet), SF minimum wage July 1, 2027, ACS 2025 1-year once it appears on Census Reporter, USDA monthly food plan.",
+    "Verifier rewording: removed unsourced claims that San Francisco levies no wage income tax, that newcomers 'often don't expect' SDI and that MIT is 'the most quoted' figure; FAQ 1 now says 60.3% is just over the limit; FTB tax-table wording matches the schedule ('$100,000 or less')."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-22",
+    "result": "PASS",
+    "unresolved": []
+  }
+}
