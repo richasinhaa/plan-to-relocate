@@ -92,3 +92,21 @@ describe("city compare", () => {
     expect(rows[0].diff).toBeNull();
   });
 });
+
+import { withEstimates } from "./cost-estimates";
+describe("withEstimates", () => {
+  const defs = [
+    { key: "milk_1l", label: "Milk", category: "GROCERIES", unit: "per litre" },
+    { key: "transit_monthly_pass", label: "Pass", category: "TRANSPORT", unit: "per month" },
+  ];
+  it("keeps verified figures and fills only the gaps, marked as estimates", () => {
+    const verified = [{ key: "transit_monthly_pass", label: "Pass", category: "TRANSPORT", unit: "per month", value: 171.7, currency: "GBP" }];
+    const out = withEstimates("london", verified, defs);
+    expect(out).toHaveLength(2);
+    expect(out[0]).toBe(verified[0]);
+    expect(out[1]).toMatchObject({ key: "milk_1l", currency: "GBP", estimate: true });
+  });
+  it("leaves unknown cities unchanged", () => {
+    expect(withEstimates("nowhere", [], defs)).toEqual([]);
+  });
+});

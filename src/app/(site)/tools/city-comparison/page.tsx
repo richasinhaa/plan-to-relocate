@@ -6,6 +6,7 @@ import { comparisonReady, latestRates } from "@/lib/data";
 import { pageMetadata } from "@/lib/seo";
 import { comparisonCityCount } from "@/lib/tools/ready";
 import { TOOLS } from "@/lib/tools/registry";
+import { withEstimates } from "@/lib/tools/cost-estimates";
 
 const tool = TOOLS.find((t) => t.slug === "city-comparison")!;
 type Props = { searchParams: Promise<{ a?: string; b?: string }> };
@@ -19,7 +20,7 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 
 export default async function Page({ searchParams }: Props) {
   const { a, b } = await searchParams;
-  const [cities, rates] = await Promise.all([
+  const [cities, rates, definitions] = await Promise.all([
     prisma.city.findMany({
       where: { status: "PUBLISHED" },
       include: {
@@ -29,33 +30,40 @@ export default async function Page({ searchParams }: Props) {
       orderBy: { name: "asc" },
     }),
     latestRates(),
+    prisma.costItemDefinition.findMany(),
   ]);
+  // Verified official figures first; gaps are filled with clearly marked approximate estimates.
   const options: CityOption[] = cities
-    .filter((c) => comparisonReady(c.costItems))
     .map((c) => ({
       slug: c.slug,
       name: c.name,
       currency: c.country.currencyCode,
-      figures: c.costItems.map((f) => ({
-        key: f.definition.key,
-        label: f.definition.label,
-        category: f.definition.category,
-        unit: f.definition.unit,
-        value: Number(f.value),
-        currency: f.currencyCode,
-        sourceName: f.sourceName,
-        sourceUrl: f.sourceUrl,
-        referencePeriod: f.referencePeriod,
-        method: f.method,
-      })),
-    }));
+      figures: withEstimates(
+        c.slug,
+        c.costItems.map((f) => ({
+          key: f.definition.key,
+          label: f.definition.label,
+          category: f.definition.category,
+          unit: f.definition.unit,
+          value: Number(f.value),
+          currency: f.currencyCode,
+          sourceName: f.sourceName,
+          sourceUrl: f.sourceUrl,
+          referencePeriod: f.referencePeriod,
+          method: f.method,
+        })),
+        definitions,
+      ),
+    }))
+    .filter((c) => comparisonReady(c.figures.map((f) => ({ definition: { category: f.category } }))));
   return (
     <ToolShell
       tool={tool}
       how={
         <>
           <p>
-            Only verified figures with the same item definition are compared. Each city&apos;s prices are converted to the currency you choose using
+            Figures from official sources are used wherever we have them. Where we don&apos;t yet, the table shows an approximate typical
+            price, marked &quot;est.&quot;, so every item has a number; treat these as a rough guide only. Each city&apos;s prices are converted to the currency you choose using
             the latest exchange rates in our system; converted amounts are marked &quot;≈&quot;.
           </p>
           <p>
