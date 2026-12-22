@@ -220,5 +220,90 @@
       "checkedOn": "2026-12-22",
       "result": "PASS"
     }
+  },
+  {
+    "key": "rent_1bed_centre_monthly",
+    "value": 11083.33,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "Bayut – Dubai Rental Market Report H1 2026 (MyBayut, updated 16 Nov 2026)",
+    "sourceUrl": "https://www.bayut.com/mybayut/dubai-rental-market-report-h1-2026/",
+    "referencePeriod": "2026-06",
+    "retrievedOn": "2026-12-22",
+    "method": "1-bedroom apartment in Downtown Dubai (the city centre, around Burj Khalifa/Dubai Mall): AED 133,000 per year ÷ 12 = AED 11,083.33 per month. Other central areas in the same report: Business Bay 1-bed AED 104,000/yr (8,666.67/mo), Dubai Marina 1-bed AED 103,000/yr (8,583.33/mo). Bayut's figures are average advertised (asking) annual rents from agency listings on Bayut.com in H1 2026, after removing outliers; they are not transaction rents, and the report does not say whether listings are furnished or unfurnished or whether rents exclude utilities (Dubai rents normally exclude DEWA utilities and district cooling). Dubai rents are quoted per year; monthly = annual ÷ 12. One area = one data point.",
+    "evidence": "Popular Areas to Rent Luxury Apartments · Downtown Dubai · AVERAGE PRICE 226,000 · TRANSACTION PRICE 174,829 · 1-BED 133,000 · 2-BED 223,000 · 3-BED 362,000 · All prices in this report are quoted in AED, and rents are stated on an annual basis.",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Asking rents move with the market; Bayut publishes this report twice a year (H1 and full year).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_3bed_centre_monthly",
+    "value": 30166.67,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "Bayut – Dubai Rental Market Report H1 2026 (MyBayut, updated 16 Nov 2026)",
+    "sourceUrl": "https://www.bayut.com/mybayut/dubai-rental-market-report-h1-2026/",
+    "referencePeriod": "2026-06",
+    "retrievedOn": "2026-12-22",
+    "method": "3-bedroom apartment in Downtown Dubai (the city centre): AED 362,000 per year ÷ 12 = AED 30,166.67 per month. Dubai Marina 3-bed in the same report: AED 249,000/yr (20,750/mo). Bayut's figures are average advertised (asking) annual rents from agency listings on Bayut.com in H1 2026, after removing outliers; they are not transaction rents, and the report does not say whether listings are furnished or unfurnished or whether rents exclude utilities (Dubai rents normally exclude DEWA utilities and district cooling). Dubai rents are quoted per year; monthly = annual ÷ 12. One area = one data point.",
+    "evidence": "Popular Areas to Rent Luxury Apartments · Downtown Dubai · 1-BED 133,000 · 2-BED 223,000 · 3-BED 362,000 · rents are stated on an annual basis.",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Asking rents move with the market; Bayut publishes this report twice a year (H1 and full year).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_outside_monthly",
+    "value": 6583.33,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "Bayut – Dubai Rental Market Report H1 2026 (MyBayut, updated 16 Nov 2026)",
+    "sourceUrl": "https://www.bayut.com/mybayut/dubai-rental-market-report-h1-2026/",
+    "referencePeriod": "2026-06",
+    "retrievedOn": "2026-12-22",
+    "method": "1-bedroom apartment in Jumeirah Village Circle (JVC), the most-searched mid-tier rental community, about 20 km from Downtown: AED 79,000 per year ÷ 12 = AED 6,583.33 per month. Cheaper 'affordable' areas in the same report: International City 1-bed AED 61,000/yr (5,083.33/mo), Al Nahda AED 56,000/yr (4,666.67/mo). Bayut's figures are average advertised (asking) annual rents from agency listings on Bayut.com in H1 2026, after removing outliers; they are not transaction rents, and the report does not say whether listings are furnished or unfurnished or whether rents exclude utilities (Dubai rents normally exclude DEWA utilities and district cooling). Dubai rents are quoted per year; monthly = annual ÷ 12. One area = one data point.",
+    "evidence": "Popular Areas to Rent Mid-Tier Apartments · Jumeirah Village Circle (JVC) · AVERAGE PRICE 81,000 · TRANSACTION PRICE 72,318 · STUDIO 54,000 · 1-BED 79,000 · 2-BED 113,000 · rents are stated on an annual basis.",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Asking rents move with the market; Bayut publishes this report twice a year (H1 and full year).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 3.16,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "AED",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "ADNOC Distribution – Consumer Fuel page (fuel prices)",
+    "sourceUrl": "https://www.adnocdistribution.ae/en/consumer-fuel",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Pump price per litre of Special 95 petrol, used as the regular unleaded grade (the everyday grade for most saloon cars; Super 98 is premium, E-Plus 91 the cheapest), VAT included, as listed on ADNOC Distribution's consumer fuel page on 22 Dec 2026. Retail fuel prices in the UAE are set monthly and nationwide by the UAE Fuel Price Committee, so the same per-litre price applies at ADNOC, ENOC/EPPCO and Emarat stations in Dubai. The December 2026 prices were announced by the committee on 30 Nov 2026; Khaleej Times, The National and Gulf News reports of that announcement (all read on 22 Dec 2026) give the same figures, with Special 95 at AED 3.16 per litre from 1 Dec 2026. The ADNOC page itself does not state the month. Other grades: Super 98 AED 3.28, E-Plus 91 AED 3.09, Diesel AED 4.24.",
+    "evidence": "Fuel 3.28 Super 98 | Fuel 3.16 Special 95 | Fuel 3.09 E-Plus 91 | Fuel 4.24 Diesel | *Prices in AED per litre or per kW (including of VAT)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-05",
+    "why": "The UAE Fuel Price Committee resets retail fuel prices at the end of each month for the following month.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Method reworded: the December 2026 month was confirmed by reading the Khaleej Times, The National and Gulf News reports, replacing '(per an earlier check; not re-read for this entry)'."
   }
 ]
