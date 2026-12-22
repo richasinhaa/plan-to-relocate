@@ -3,6 +3,7 @@
 import { createHash } from "node:crypto";
 import { headers } from "next/headers";
 import { prisma } from "@/lib/db";
+import { CAPTCHA_FAILED, captchaOk } from "@/lib/captcha";
 
 const TOPICS = ["General", "Correction", "Privacy request", "Editorial", "Advertising", "Listing request"] as const;
 
@@ -25,6 +26,7 @@ export async function sendContactMessage(_prev: ContactState, fd: FormData): Pro
   if (!name) return { error: "Please add your name." };
   if (!EMAIL_RE.test(email)) return { error: "Please enter a valid email address so we can reply." };
   if (message.length < 10) return { error: "Please write a little more so we can help." };
+  if (!(await captchaOk(fd))) return { error: CAPTCHA_FAILED };
 
   const h = await headers();
   const ip = (h.get("x-forwarded-for") ?? "").split(",")[0].trim() || h.get("x-real-ip") || "";

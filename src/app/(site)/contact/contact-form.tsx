@@ -1,5 +1,6 @@
 "use client";
 
+import { Captcha } from "@/components/captcha";
 import Link from "next/link";
 import { useActionState, useState } from "react";
 import { CheckCircle2, Send } from "lucide-react";
@@ -14,7 +15,7 @@ export function ContactForm({ topic, page }: { topic?: string; page?: string }) 
   const [started] = useState(() => Date.now());
   if (state.ok)
     return (
-      <div className="rounded-3xl border border-emerald-200 bg-emerald-50 p-8 text-emerald-900">
+      <div role="status" className="self-start rounded-3xl border border-emerald-200 bg-emerald-50 p-8 text-emerald-900">
         <CheckCircle2 className="h-8 w-8" />
         <h2 className="mt-3 text-xl font-semibold">Thank you, your message is on its way</h2>
         <p className="mt-2">We read every message and aim to reply within five working days.</p>
@@ -47,6 +48,7 @@ export function ContactForm({ topic, page }: { topic?: string; page?: string }) 
       <label className="text-sm font-medium text-slate-700">Message
         <textarea name="message" required minLength={10} maxLength={5000} rows={7} className={input} />
       </label>
+      <Captcha reset={state} />
       {state.error && <p role="alert" className="rounded-2xl bg-red-50 px-4 py-3 text-sm text-red-800">{state.error}</p>}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <p className="text-xs text-slate-500">We use your details only to reply. See our <Link href="/privacy-policy/" className="underline">privacy policy</Link>.</p>

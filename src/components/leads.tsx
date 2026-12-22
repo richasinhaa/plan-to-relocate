@@ -1,5 +1,6 @@
 "use client";
 
+import { Captcha } from "@/components/captcha";
 import Link from "next/link";
 import { useActionState, useState } from "react";
 import { usePathname } from "next/navigation";
@@ -107,6 +108,7 @@ export function MoveHelpForm({ destinations, to, service, compact }: { destinati
           <span>Email me new guides and checklists for my destination. Unsubscribe any time.</span>
         </label>
       </div>
+      <Captcha reset={state} />
       {state.error && <p role="alert" className="rounded-2xl bg-red-50 px-4 py-3 text-sm text-red-800">{state.error}</p>}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <p className="max-w-md text-xs text-slate-500">Free, with no obligation. We use your details to reply and, only if you tick the box, to put you in touch with providers. See our <Link href="/privacy-policy/" className="underline">privacy policy</Link>.</p>
@@ -138,6 +140,7 @@ export function UpdatesForm({ to, dark, label = "Get new guides and checklists b
           <Mail className="h-4 w-4" /> {pending ? "Adding…" : "Sign up"}
         </button>
       </div>
+      <Captcha reset={state} className="mt-2" />
       {state.error && <p role="alert" className={`mt-2 text-sm ${dark ? "text-red-300" : "text-red-700"}`}>{state.error}</p>}
       <p className={`mt-2 text-xs ${dark ? "text-slate-500" : "text-slate-500"}`}>No spam. Unsubscribe any time. <Link href="/privacy-policy/" className="underline">Privacy policy</Link>.</p>
     </form>

@@ -1,5 +1,6 @@
 "use client";
 
+import { Captcha } from "@/components/captcha";
 import Link from "next/link";
 import { useActionState, useState, useSyncExternalStore, useTransition } from "react";
 import { Check, CheckCircle2, Facebook, Heart, Link as LinkIcon, Linkedin, Mail, MessageCircle, Send, Share2 } from "lucide-react";
@@ -128,6 +129,7 @@ export function CommentForm({ articleId }: { articleId: string }) {
       <label className="text-sm font-medium text-slate-700">Your comment or question
         <textarea name="body" required minLength={10} maxLength={2000} rows={4} className={input} />
       </label>
+      <Captcha reset={state} />
       {state.error && <p role="alert" className="rounded-2xl bg-red-50 px-4 py-3 text-sm text-red-800">{state.error}</p>}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="max-w-md text-xs text-slate-500">

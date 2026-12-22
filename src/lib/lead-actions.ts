@@ -2,6 +2,7 @@
 
 import { prisma } from "@/lib/db";
 import { ipHash } from "@/lib/visitor";
+import { CAPTCHA_FAILED, captchaOk } from "@/lib/captcha";
 import { HOUSEHOLDS, LEAD_SERVICES, MOVE_WINDOWS } from "@/lib/lead-options";
 
 export type LeadState = { ok?: boolean; error?: string };
@@ -10,12 +11,13 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const clean = (s: string, max: number) => s.replace(/\s+/g, " ").trim().slice(0, max);
 const pick = <T extends readonly string[]>(list: T, v: string) => ((list as readonly string[]).includes(v) ? v : null);
 
-/** Shared spam checks: honeypot, minimum time on page, rate limit per hashed IP. */
+/** Shared spam checks: honeypot, minimum time on page, captcha, rate limit per hashed IP. */
 async function screen(fd: FormData, minMs: number): Promise<{ ip: string | null; error?: string; silent?: boolean }> {
   const get = (k: string) => String(fd.get(k) ?? "").trim();
   if (get("website")) return { ip: null, silent: true };
   const started = Number(get("t"));
   if (!started || Date.now() - started < minMs) return { ip: null, error: "Please take a moment and try again." };
+  if (!(await captchaOk(fd))) return { ip: null, error: CAPTCHA_FAILED };
   const ip = await ipHash();
   if (ip) {
     const recent = await prisma.lead.count({ where: { ipHash: ip, createdAt: { gte: new Date(Date.now() - 3600_000) } } });

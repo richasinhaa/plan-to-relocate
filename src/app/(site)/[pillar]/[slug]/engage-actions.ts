@@ -2,6 +2,7 @@
 
 import { prisma } from "@/lib/db";
 import { ensureVisitorHash, ipHash } from "@/lib/visitor";
+import { CAPTCHA_FAILED, captchaOk } from "@/lib/captcha";
 
 export type LikeResult = { liked: boolean; count: number };
 
@@ -37,6 +38,7 @@ export async function postComment(_prev: CommentState, fd: FormData): Promise<Co
   if (body.length < 10) return { error: "Please write a little more." };
   if (/https?:\/\/|www\.|<a\s/i.test(body + name)) return { error: "Please leave out links. Comments with links are not published." };
   if (!(await publishedArticle(articleId))) return { error: "This article is not open for comments." };
+  if (!(await captchaOk(fd))) return { error: CAPTCHA_FAILED };
 
   const ip = await ipHash();
   if (ip) {

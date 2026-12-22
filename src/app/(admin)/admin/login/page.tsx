@@ -3,6 +3,8 @@ import { redirect } from "next/navigation";
 import { AuthError } from "next-auth";
 import type { Metadata } from "next";
 import { signIn, currentUser } from "@/lib/auth";
+import { captchaOk } from "@/lib/captcha";
+import { Captcha } from "@/components/captcha";
 
 export const metadata: Metadata = { title: "Admin sign-in", robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
@@ -12,6 +14,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
   const { error } = await searchParams;
   async function login(fd: FormData) {
     "use server";
+    if (!(await captchaOk(fd))) redirect("/admin/login/?error=captcha");
     try {
       await signIn("credentials", { email: fd.get("email"), password: fd.get("password"), redirectTo: "/admin/" });
     } catch (e) {
@@ -33,6 +36,8 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
           <p className="mt-3 rounded-lg bg-red-50 p-3 text-sm text-red-800">
             Sign-in isn&apos;t set up on the server. Check that AUTH_SECRET is set in Railway, then redeploy.
           </p>
+        ) : error === "captcha" ? (
+          <p className="mt-3 rounded-lg bg-red-50 p-3 text-sm text-red-800">The security check didn&apos;t complete. Please try again.</p>
         ) : error ? (
           <p className="mt-3 rounded-lg bg-red-50 p-3 text-sm text-red-800">Email or password is incorrect.</p>
         ) : null}
@@ -44,6 +49,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
           <span className="text-sm font-medium">Password</span>
           <input name="password" type="password" required autoComplete="current-password" className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2.5" />
         </label>
+        <Captcha className="mt-4" />
         <button type="submit" className="mt-6 w-full rounded-xl bg-orange-600 py-3 font-bold text-white hover:bg-orange-700">Sign in</button>
       </form>
     </div>
