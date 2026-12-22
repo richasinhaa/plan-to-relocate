@@ -30,5 +30,195 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "petrol_litre",
+    "value": 1.86,
+    "valueLow": 1.595,
+    "valueHigh": 2.124,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "DGEG (Direção-Geral de Energia e Geologia) – Preços dos Combustíveis Online: Preço Médio Diário (Continente), Gasolina simples 95",
+    "sourceUrl": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PMD?idsTiposComb=3201&dataIni=2026-12-15&dataFim=2026-12-21&qtdPorPagina=7&pagina=1&orderDesc=1",
+    "referencePeriod": "2026-12-21",
+    "retrievedOn": "2026-12-22",
+    "method": "Mainland Portugal (Continente) daily average pump price of regular unleaded petrol (Gasolina simples 95) per litre on 21 Dec 2026, incl. VAT and fuel tax, from the DGEG daily-average page (https://precoscombustiveis.dgeg.gov.pt/estatistica/preco-medio-diario/; the figures load from the API URL given). DGEG publishes no Lisbon-only average. Used the average WITHOUT discounts ('PrecoMedioSDesc', €1.864, rounded to €1.86), i.e. the posted pump price; DGEG's headline average that includes discounts such as fleet cards is €1.832. Based on 1,731 stations; valueLow/valueHigh are the cheapest and dearest station prices that day. Already per litre: no conversion.",
+    "evidence": "Data 2026-12-21, Gasolina simples 95, litro, NumPostos 1731, PrecoMedio 1,832 €, PrecoMedioSDesc 1,864 €, PrecoMin 1,595 €, PrecoMax 2,124 €",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Pump prices move weekly with oil prices and fuel-tax changes; DGEG publishes a new average every day.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "minimum_wage_hourly",
+    "value": 5.31,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "DGERT (Direção-Geral do Emprego e das Relações de Trabalho) – Retribuição Mínima Mensal Garantida para 2026 (Decreto-Lei n.º 139/2025); Código do Trabalho, art. 271.º",
+    "sourceUrl": "https://www.dgert.gov.pt/retribuicao-minima-mensal-garantida-para-2026",
+    "referencePeriod": "2026-01-01 to 2026-12-31",
+    "retrievedOn": "2026-12-22",
+    "method": "Portugal (mainland, incl. Lisbon) sets the minimum wage per month, not per hour: €920 a month from 1 Jan 2026 (Decreto-Lei n.º 139/2025). Converted with the Labour Code's statutory hourly-pay formula (art. 271.º: (monthly pay × 12) ÷ (52 × normal weekly hours)), for a 40-hour week: 920 × 12 ÷ (52 × 40) = €5.3077, rounded to €5.31. The monthly minimum is paid 14 times a year (holiday and Christmas subsidies), which the legal formula leaves out; on 14 payments it would be 920 × 14 ÷ 2,080 = €6.19 an hour. From 1 Jan 2027: the Council of Ministers approved a decree-law on 16 Dec 2026 setting €970 a month (→ 970 × 12 ÷ 2,080 = €5.60 an hour), not yet published in the Diário da República as of 22 Dec 2026 (communiqué: https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-16-de-dezembro-de-2026).",
+    "evidence": "DGERT: '…fixou o valor da retribuição mínima mensal garantida em €920, com efeitos a partir de 1 de janeiro de 2026' (Decreto-Lei n.º 139/2025). Council of Ministers 16 Dec 2026: 'Aprovou um Decreto-Lei que fixa o Salário Mínimo Nacional (SMN) em 970 euros a partir de 1 de janeiro de 2027'.",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-05",
+    "why": "Set each year by decree-law, normally from 1 January; €970 a month approved for 1 Jan 2027, awaiting publication.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Method wording: 'when retrieved' changed to 'as of 22 Dec 2026' for the unpublished €970 2027 decree-law. €920 (DL 139/2025, from 1 Jan 2026) confirmed on DGERT; 920×12÷2080 = €5.31 confirmed; CM communiqué of 16 Dec 2026 confirmed."
+  },
+  {
+    "key": "milk_1l",
+    "value": 1.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Continente (Modelo Continente, Portugal's largest supermarket chain) – online shop: Leite UHT Meio Gordo Mimosa, emb. 1 lt",
+    "sourceUrl": "https://www.continente.pt/produto/leite-uht-meio-gordo-mimosa-2210946.html",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Mimosa (leading Portuguese milk brand) UHT semi-skimmed milk, 1 litre carton, regular online shelf price at Continente (no PVPR/strike-through or promotion shown on the item), VAT included. Online price shown without a delivery address or store selected; store prices can differ slightly. UHT is the standard milk sold in Portugal.",
+    "evidence": "Leite UHT Meio Gordo Mimosa · emb. 1 lt · Produzido em Portugal · 1,00€",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices change with promotions and food inflation.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "eggs_12",
+    "value": 2.99,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Continente – online shop: Ovos de Solo Classe M Continente, emb. 12 un",
+    "sourceUrl": "https://www.continente.pt/produto/ovos-de-solo-classe-m-continente-7284496.html",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Continente own-brand barn eggs (ovos de solo, Category A, size M), pack of 12, regular online price, no promotion shown, VAT included. Free-range Continente M/L 12-pack: €3.45.",
+    "evidence": "Ovos de Solo Classe M Continente · emb. 12 un · 'Uns deliciosos ovos frescos de galinhas criadas no solo. Categoria A. Classe M.' · 2,99€",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf prices change with promotions and food inflation.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 14.99,
+    "valueLow": null,
+    "valueHigh": 24.99,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "NOS (major Portuguese mobile operator) – Tarifários Pós-pagos: outras fidelizações (Gigas 5G 100GB)",
+    "sourceUrl": "https://www.nos.pt/movel/tarifarios-movel/pos-pagos-outra-fidelizacao",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "NOS 'Gigas 5G 100GB' SIM-only postpaid plan: 100 GB data, 3,500 minutes/SMS, 5G, €14.99 a month on the standard 24-month contract with €0 activation (NOS's entry SIM-only plan shown; the 500 GB 'Oportunidade' Christmas offer at €11.99 was not used). Price includes NOS's €1/month direct-debit + e-invoice discount; the 24-month price is NOS's standard contract price (it includes the €10 discount NOS gives on all 24-month contracts). Without a contract: €24.99 a month plus €60 activation (valueHigh). VAT included. The €50 voucher offer (19–25 Dec) is not counted.",
+    "evidence": "Gigas 5G 100GB · 3500 min/SMS | 24 meses: Mensalidade - €14,99, Custo de Ativação - €0 | 12 meses: €17,49 | 6 meses: €19,99 | Sem fidelização: Mensalidade - €24,99, Custo de Ativação - €60",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Operators revise mobile tariffs about once a year and run frequent campaigns.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "meal_inexpensive",
+    "value": 11.5,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Honorato (Lisbon burger-restaurant chain) – Ementa: menu principal (PDF, updated Nov 2026)",
+    "sourceUrl": "https://www.honorato.pt/_files/ugd/469388_e41710d5cab145838c08b8c1cea81972.pdf",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "'X-Burger' (beef burger, tomato, cheddar, garlic mayonnaise) as a main course at Honorato, a burger-restaurant chain with several Lisbon restaurants (Rio, Belém, Telheiras, Saldanha, Chiado) plus Porto; current Portuguese main menu linked from https://www.honorato.pt/ementa (file last modified 26 Nov 2026). Burger only: fries or salad (€3) and drinks not included. Prices incl. VAT; table service, no service charge stated. The menu does not say whether prices differ between restaurants.",
+    "evidence": "HAMBÚRGUERES … X-BURGER 11,5 (MINI 6,5) hambúrguer de bovino, tomate, cheddar, maionese de alho … ACOMPANHAMENTOS Batatas Fritas ou Salada 3 … Preços em €, incluem IVA à taxa legal em vigor.",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Restaurants reprice menus irregularly, usually once or twice a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "cappuccino",
+    "value": 4.2,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Copenhagen Coffee Lab – CCL Menu // Lisbon (official menu site)",
+    "sourceUrl": "https://sites.google.com/cphcoffeelab.com/lisbon/english",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Regular cappuccino at Copenhagen Coffee Lab, a bakery/coffee chain with several Lisbon cafés (e.g. São Paulo, Santos, Baixa, Alfama, Bacalhoeiros), from its own Lisbon menu page; one size listed; VAT included. This is a specialty-coffee chain: a cappuccino at a traditional Portuguese pastelaria counter is usually cheaper, but those rarely publish prices.",
+    "evidence": "Coffee & Hot Drinks … Cappuccino // 4.2 €",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Café chains reprice menus irregularly, usually once a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gp_visit_private",
+    "value": 104.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "CUF (Portugal's largest private healthcare group) – Preçário Centro de Saúde CUF Campo de Ourique – Lisboa (tabela de preços particulares, published 01.02.2026)",
+    "sourceUrl": "https://www.cuf.pt/media/54392/download?inline",
+    "referencePeriod": "2026 (published 2026-02-01)",
+    "retrievedOn": "2026-12-22",
+    "method": "Self-pay (no insurer or subsystem agreement) general practice consultation ('Medicina geral e Familiar') at Centro de Saúde CUF Campo de Ourique, Rua Ferreira Borges 17C, Lisbon, from the clinic's own private price list linked from its 'Informação útil' page. CUF notes the fee can vary by doctor and between CUF units. Patients registered with the national health service (SNS) can see their SNS family doctor free of charge; insured patients pay their insurer's co-payment instead.",
+    "evidence": "Consultas e Teleconsultas · Especialidade* · Medicina geral e Familiar 104,00€ · * O valor da consulta pode variar em função do médico e da especialidade. … Data de publicação: 01.02.2026",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "Private providers update their price lists about once a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 13980.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Oeiras International School (OIS) – Fees 2026-2027 (PDF)",
+    "sourceUrl": "https://ois.pt/wp-content/uploads/docs/Admission/OIS_School_Fees.pdf",
+    "referencePeriod": "2026/27 school year",
+    "retrievedOn": "2026-12-22",
+    "method": "Annual fee for school years 1–4 (Pre-PYP and PYP 1–3, primary) at OIS, a not-for-profit IB World School in Oeiras, Lisbon metropolitan area (just west of Lisbon city, not in Lisbon municipality). The annual total = registration €1,398 + three terms of €4,194. Excludes the one-time €5,000 capital levy for new students, €250 application fee, €20 insurance, transport and meals. Year 5 (PYP 4): €14,580.",
+    "evidence": "Fees 2026-2027 · School Year 1, 2, 3, 4 (Pre-PYP and PYP 1, 2 & 3) | Registration 1 398€ | Term 4 194€ | Year 13 980€ · Capital Levy One (new) student 5 000€",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-22",
+    "why": "Schools set fees once a year, usually published in the first months of the year for the next school year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
   }
 ]
