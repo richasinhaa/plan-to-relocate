@@ -13,7 +13,10 @@
     "factCheck": {
       "checkedOn": "2026-12-21",
       "result": "PASS"
-    }
+    },
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-12",
+    "why": "CapMetro fares rise on 10 Jan 2027 (single $1.25 to $1.50, monthly cap $41.25 to $49.50): update then."
   },
   {
     "key": "transit_single_ticket",
@@ -29,7 +32,10 @@
     "factCheck": {
       "checkedOn": "2026-12-21",
       "result": "PASS"
-    }
+    },
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-12",
+    "why": "CapMetro fares rise on 10 Jan 2027 (single $1.25 to $1.50, monthly cap $41.25 to $49.50): update then."
   },
   {
     "key": "minimum_wage_hourly",
@@ -60,6 +66,324 @@
     "evidence": "Texas | 12/14/26 | 2.886",
     "factCheck": {
       "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_official_monthly",
+    "value": 1563,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Census Bureau – American Community Survey 2025 1-year estimates, Table B25031 Median Gross Rent by Bedrooms",
+    "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B25031?g=160XX00US4805000",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median monthly GROSS rent (contract rent plus estimated utilities and fuels paid by the renter) for renter-occupied 1-bedroom homes paying cash rent in Austin city, Texas (Census place 4805000), ACS 2025 1-year estimate, margin of error ±$49. Covers all sitting tenants, not just new leases; includes utilities, unlike the asking-rent keys. Read from the Census data API table download (no API key).",
+    "evidence": "B25031_003E 'Median gross rent -- Total: 1 bedroom' = 1563 (MOE 49), Austin city, Texas, ACSDT1Y2025.B25031",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-20",
+    "why": "Census publishes the next ACS 1-year estimates (2026 data) each September.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_2bed_official_monthly",
+    "value": 1897,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Census Bureau – American Community Survey 2025 1-year estimates, Table B25031 Median Gross Rent by Bedrooms",
+    "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B25031?g=160XX00US4805000",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median monthly GROSS rent (contract rent plus estimated utilities and fuels paid by the renter) for renter-occupied 2-bedroom homes paying cash rent in Austin city, Texas (Census place 4805000), ACS 2025 1-year estimate, margin of error ±$42. Covers all sitting tenants, not just new leases; includes utilities.",
+    "evidence": "B25031_004E 'Median gross rent -- Total: 2 bedrooms' = 1897 (MOE 42), Austin city, Texas, ACSDT1Y2025.B25031",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-20",
+    "why": "Census publishes the next ACS 1-year estimates (2026 data) each September.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "median_gross_salary_annual",
+    "value": 75602,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Census Bureau – American Community Survey 2025 1-year estimates, Table S2001 Earnings in the Past 12 Months",
+    "sourceUrl": "https://data.census.gov/table/ACSST1Y2025.S2001?g=160XX00US4805000",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median earnings (gross, in 2025 inflation-adjusted dollars) of full-time, year-round workers with earnings who live in Austin city, Texas, ACS 2025 1-year estimate, margin of error ±$2,745. By residence, not workplace; includes self-employed earnings.",
+    "evidence": "S2001_C01_013E 'Median earnings (dollars) for full-time, year-round workers with earnings' = 75602 (MOE 2745), Austin city, Texas",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-20",
+    "why": "Census publishes the next ACS 1-year estimates (2026 data) each September.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "health_insurance_individual_monthly",
+    "value": 485,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "KFF State Health Facts – Average Monthly Marketplace Premiums by Metal Tier (2027)",
+    "sourceUrl": "https://www.kff.org/affordable-care-act/state-indicator/average-marketplace-premiums-by-metal-tier/",
+    "referencePeriod": "2027",
+    "retrievedOn": "2026-12-22",
+    "method": "STATE-LEVEL figure: average monthly premium of the lowest-cost bronze HealthCare.gov marketplace plan in Texas for plan year 2027, for a 40-year-old, county premiums weighted by county plan selections (KFF method). Not Austin/Travis County-specific: KFF does not publish county values. Full premium before any premium tax credit. For reference the same row gives lowest-cost silver $723, benchmark silver $737, lowest-cost gold $643.",
+    "evidence": "'Texas | 485 | 723 | 737 | 643' under 2027 columns 'Average Lowest-Cost Bronze Premium | Average Lowest-Cost Silver Premium | Average Benchmark Premium | Average Lowest-Cost Gold Premium'; note: 'Premiums were analyzed using the lowest-cost premium for each metal tier ... for a 40-year-old in each county and weighted by county plan selections'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-11-15",
+    "why": "Marketplace premiums are set once a year; KFF publishes the next plan year around November.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "childcare_fulltime_monthly",
+    "value": 1339,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Texas Workforce Commission – 2026 Texas Child Care Market Rate Survey, Supplemental Report: Tables by Area (LWDA 14 Capital Area, Licensed Child Care Centers)",
+    "sourceUrl": "https://txicfw.socialwork.utexas.edu/wp-content/uploads/2026/07/SupplementalReport_2026_Market_Rate_15Jun2026.pdf",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-22",
+    "method": "Median DAILY full-day market rate at licensed child care centers for an infant aged 0-11 months in Local Workforce Development Area 14 'Capital Area' (Travis County, i.e. Austin), from the TWC-commissioned 2026 survey (by UT Austin's Texas Institute for Child & Family Wellbeing and Ray Marshall Center; report dated 15 Jun 2026). Monthly = $61.80 × 5 days × 52 weeks ÷ 12 = $1,339.00. Private-pay market rate before subsidies; mean is $62.20/day, 75th percentile $68.00/day.",
+    "evidence": "LWDA 14 Capital Area, Licensed Child Care Centers (rates from 294 out of 504 facilities in area), Infant 0-11 months, Full-day: Mean $62.20 | 30th $57.00 | 40th $59.40 | Median $61.80 | 60th $64.00 | 70th $66.60 | 75th $68.00",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-07-15",
+    "why": "TWC commissions a new market rate survey every year; the report is published around June-July.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Removed two method claims not stated in the cited supplemental report ('full-day = 6+ hours/day' and the Sept 2025-May 2026 fieldwork dates). Value, column order (Mean, 30th, 40th, Median, 60th, 70th, 75th) and arithmetic confirmed."
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 55,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "T-Mobile – Cell phone plans (T-Mix Saver, Broadband Facts label)",
+    "sourceUrl": "https://www.t-mobile.com/cell-phone-plans",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "T-Mobile T-Mix Saver, 1 line: unlimited talk, text and data with 50GB premium data (meets >=10 GB). National price, applies in Austin. Monthly price per the plan's Broadband Facts label, which excludes the AutoPay discount, taxes, and T-Mobile's $5.49/month Regulatory Programs & Telco Recovery Fee per line. T-Mobile's lowest-priced unlimited plan (not a promotion).",
+    "evidence": "Broadband Facts: 'T-Mobile Plan T-Mix Saver Monthly Price 1 line $55 ... This monthly price is not an introductory rate and does not require a yearly contract. Does not include AutoPay or other discounts.' Plan highlights: '50GB of premium data on the Best Mobile Network'; 'Our lowest price for unlimited talk, text, and data.'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Carrier plan line-ups and prices change irregularly, usually a few times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "internet_home_monthly",
+    "value": 70,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Google Fiber (gFiber) – Austin, TX fiber internet plans",
+    "sourceUrl": "https://fiber.google.com/cities/austin/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "gFiber Core 1 Gig (1,000 Mbps symmetrical), gFiber's entry plan in Austin: unlimited data, Wi-Fi 6E router and installation included, no promotional pricing (page says no extra fees). Availability is limited: gFiber serves only some Austin addresses (network still being built), homes outside its footprint need another ISP.",
+    "evidence": "'1 Gig $70/month'; 'Google Fiber Core 1 Gig is $70/month ... Every product includes free installation, Wi-Fi, unlimited data ... all without extra fees ... gFiber does not have promotional prices or annual rate hikes'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ISP list prices change occasionally; gFiber says its 1 Gig price has been unchanged since 2012.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Method reworded to state plainly that gFiber is only available at some Austin addresses."
+  },
+  {
+    "key": "gym_monthly",
+    "value": 75,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Greater Austin YMCA – Membership (rates) and FAQ",
+    "sourceUrl": "https://www.austinymca.org/membership/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Greater Austin YMCA standard Adult membership (one person aged 27+), monthly dues, valid at all 8 Greater Austin YMCA locations; mid-market option between budget chains and premium clubs. Excludes the one-time joining fee ($49 per the YMCA's FAQ) and the current $1 join / no dues until 1 Jan 2027 promotion; income-based financial assistance available.",
+    "evidence": "'Adult — $75/month'; FAQ: 'Adult rates are $75/month. An Adult Membership is defined as a membership for one person 27 years of age or older.'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Membership dues are reviewed by the YMCA, typically once a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "sourceName corrected to the organisation's own name, Greater Austin YMCA; joining fee and 27+ definition confirmed on its FAQ page (https://www.austinymca.org/faq/)."
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 21840,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Austin International School – Tuition & Financial Support 2026–2027",
+    "sourceUrl": "https://www.austininternationalschool.org/admissions/tuition.cfm",
+    "referencePeriod": "2026-27",
+    "retrievedOn": "2026-12-22",
+    "method": "Annual tuition, Élémentaire (CP–CM2) = US 1st–5th grade, 2026–2027 academic year, first child (no sibling discount), at Austin International School (French-American bilingual school, Austin). Excludes the one-time $1,500 new student registration fee, extended care ($3,000/yr), PTO dues ($90/family) and class trips.",
+    "evidence": "'Élémentaire (CP–CM2) Elementary (1st–5th Grade) Tuition Rate $21,840'; '$1,500 — One-time, non-refundable new student registration fee'; '2027–2028 tuition rates will be available by February 2027.'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-02-15",
+    "why": "The school sets tuition once a year; it says 2027–2028 rates will be published by February 2027.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "cappuccino",
+    "value": 5.5,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Kerbey Lane Cafe – Menu (Coffee Bar)",
+    "sourceUrl": "https://www.kerbeylanecafe.com/menu",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Cappuccino (single standard size, no size options listed) from the coffee bar menu of Kerbey Lane Cafe, a mainstream Austin all-day café chain with several locations. Menu price, excluding Texas sales tax and tip.",
+    "evidence": "COFFEE BAR: 'Cappuccino $ 5.5'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Restaurant menu prices change irregularly, typically once or twice a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "meal_inexpensive",
+    "value": 16.49,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Kerbey Lane Cafe – Menu (Lunch & Dinner: Sandwiches & Burgers)",
+    "sourceUrl": "https://www.kerbeylanecafe.com/menu",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "One main course at a mainstream Austin casual café chain: the Texas Wagyu Smash burger (two 1/4 lb patties, bacon, cheddar) served with french fries, at Kerbey Lane Cafe. Menu price excluding drinks, Texas sales tax and tip. Other sandwiches on the same menu are $14.99–$16.49.",
+    "evidence": "Sandwiches & Burgers, 'Served with french fries ...': 'Texas Wagyu Smash — two smashed 1/4 lb texas wagyu beef patties, bacon, cheddar cheese, lettuce, tomato, onion, smoky aioli, grilled brioche bun — $ 16.49'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Restaurant menu prices change irregularly, typically once or twice a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "milk_1l",
+    "value": 1.04,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Bureau of Labor Statistics – CPI Average Price Data, South Census Region – Urban (series APU0300709112: Milk, fresh, whole, fortified, per gallon), via FRED (St. Louis Fed)",
+    "sourceUrl": "https://fred.stlouisfed.org/series/APU0300709112",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "BLS CPI average retail price of fresh whole fortified milk, per US gallon, South Census Region (urban areas; BLS publishes no Austin series), November 2026. Converted: $3.944 per gallon ÷ 3.785411784 litres per gallon = $1.0419 per litre (rounded to 2 decimals). Read from FRED's copy of the BLS series (BLS's own download site blocks automated access).",
+    "evidence": "'Average Price: Milk, Fresh, Whole, Fortified (Cost per Gallon/3.8 Liters) in the South Census Region - Urban (APU0300709112)' Nov 2026: 3.944",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-15",
+    "why": "BLS publishes a new monthly average price with each CPI release (December 2026 data due mid-January 2027).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "bread_500g",
+    "value": 1.95,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Bureau of Labor Statistics – CPI Average Price Data, South Census Region – Urban (series APU0300702111: Bread, white, pan, per lb), via FRED (St. Louis Fed)",
+    "sourceUrl": "https://fred.stlouisfed.org/series/APU0300702111",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "BLS CPI average retail price of white pan bread per pound (453.59237 g), South Census Region (urban areas; no Austin series), November 2026. Converted: $1.765 per lb × 500 ÷ 453.59237 = $1.9456 per 500 g (rounded to 2 decimals). Read from FRED's copy of the BLS series.",
+    "evidence": "'Average Price: Bread, White, Pan (Cost per Pound/453.6 Grams) in the South Census Region - Urban (APU0300702111)' Nov 2026: 1.765",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-15",
+    "why": "BLS publishes a new monthly average price with each CPI release (December 2026 data due mid-January 2027).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "eggs_12",
+    "value": 2.38,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Bureau of Labor Statistics – CPI Average Price Data, South Census Region – Urban (series APU0300708111: Eggs, grade A, large, per doz.), via FRED (St. Louis Fed)",
+    "sourceUrl": "https://fred.stlouisfed.org/series/APU0300708111",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "BLS CPI average retail price of a dozen grade A large eggs, South Census Region (urban areas; no Austin series), November 2026: $2.383, rounded to $2.38. Read from FRED's copy of the BLS series.",
+    "evidence": "'Average Price: Eggs, Grade A, Large (Cost per Dozen) in the South Census Region - Urban (APU0300708111)' Nov 2026: 2.383",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-15",
+    "why": "BLS publishes a new monthly average price with each CPI release (December 2026 data due mid-January 2027).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "chicken_breast_1kg",
+    "value": 8.64,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Bureau of Labor Statistics – CPI Average Price Data, South Census Region – Urban (series APU0300FF1101: Chicken breast, boneless, per lb), via FRED (St. Louis Fed)",
+    "sourceUrl": "https://fred.stlouisfed.org/series/APU0300FF1101",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "BLS CPI average retail price of boneless chicken breast per pound (453.59237 g), South Census Region (urban areas; no Austin series), November 2026. Converted: $3.919 per lb × 1000 ÷ 453.59237 = $8.6399 per kg (rounded to 2 decimals). Read from FRED's copy of the BLS series.",
+    "evidence": "'Average Price: Chicken Breast, Boneless (Cost per Pound/453.6 Grams) in the South Census Region - Urban (APU0300FF1101)' Nov 2026: 3.919",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-15",
+    "why": "BLS publishes a new monthly average price with each CPI release (December 2026 data due mid-January 2027).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
       "result": "PASS"
     }
   }
