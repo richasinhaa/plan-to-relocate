@@ -94,5 +94,258 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "rent_1bed_outside_monthly",
+    "value": 820,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Price Index of Private Rents, UK: monthly price statistics (16 December 2026 edition), Table 1",
+    "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "Stockport Metropolitan Borough (E08000007), a Greater Manchester borough south-east of the City of Manchester, used as an example of 'outside the centre' (PIPR has no city-centre/suburb split; the City of Manchester figure covers the whole city, centre included). ONS PIPR average monthly private rent for one-bedroom homes, November 2026; all private tenancies, new and existing; not seasonally adjusted; rounded to the nearest £1; official statistics in development. For comparison, other Greater Manchester boroughs range from £549 (Wigan) to £951 (Trafford); Salford £894.",
+    "evidence": "2026-11 | E08000007 | Stockport | North West | Rental price one bed 820",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS publishes PIPR monthly (mid-month, for the previous month); private rents in Greater Manchester are rising about 4-5% a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_3bed_outside_monthly",
+    "value": 1283,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Price Index of Private Rents, UK: monthly price statistics (16 December 2026 edition), Table 1",
+    "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "Stockport Metropolitan Borough (E08000007), a Greater Manchester borough south-east of the City of Manchester, used as an example of 'outside the centre'. ONS PIPR average monthly private rent for three-bedroom homes (all property types, flats and houses), November 2026; all private tenancies, new and existing; not seasonally adjusted; rounded to the nearest £1; official statistics in development. The City of Manchester's own three-bed figure is £1,455.",
+    "evidence": "2026-11 | E08000007 | Stockport | North West | Rental price three bed 1283",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS publishes PIPR monthly (mid-month, for the previous month); private rents in Greater Manchester are rising about 4-5% a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "utilities_basic_85m2_monthly",
+    "value": 177.3,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Ofgem – Energy price cap levels: 1 January to 31 March 2027 (Benchmark Maximum Charges for Charge Restriction Period 17b, PDF)",
+    "sourceUrl": "https://www.ofgem.gov.uk/sites/default/files/2026-11/energy-price-cap-levels-1-January-to-31-March-2027.pdf",
+    "referencePeriod": "2027-01 to 2027-03 (cap period from 2027-01-01)",
+    "retrievedOn": "2026-12-22",
+    "method": "ENERGY ONLY (electricity + gas; excludes water, council tax and waste). Ofgem price-cap maximum annual charge for the North West England region (which covers Manchester), 'Other Payment Method' (= Direct Debit), at Ofgem's typical medium consumption (electricity 2,500 kWh single-rate, gas 9,500 kWh), for the cap period 1 Jan-31 Mar 2027. Ofgem's table excludes VAT; VAT added per Ofgem's regional rates page: 5% on gas, none on electricity (1 Oct 2026-30 Jun 2027). Gas £1,085.55 x 1.05 = £1,139.83; + electricity £987.75 = £2,127.58 a year; / 12 = £177.30 a month. Not floor-area based (Ofgem uses typical consumption, not an 85 m2 home). GB average Direct Debit cap from 1 Jan 2027: £2,166 a year.",
+    "evidence": "'All values are exclusive of VAT which is applied by suppliers to consumers bills.' Gas, Other Payment Method: North Western England Nil kWh £103.52, m (9,500 kWh) £1,085.55. Electricity, Other Payment Method: North Western England Single-Rate Metering Arrangement Nil kWh £166.53, m (2,500kWh) £987.75. Ofgem regional page: 'include 5% VAT on gas. There is no VAT on electricity from 1 October 2026 to 30 June 2027.'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-04-01",
+    "why": "Ofgem resets the price cap every 3 months (1 Jan, 1 Apr, 1 Jul, 1 Oct), announcing it about 5 weeks before; the next cap starts 1 April 2027.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "internet_home_monthly",
+    "value": 24.99,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Virgin Media – Broadband deals (M250 Fibre Broadband)",
+    "sourceUrl": "https://www.virginmedia.com/broadband",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Virgin Media (one of the two largest UK home broadband providers; its cable network covers most of Manchester) broadband-only M250: average download 264 Mbps, unlimited usage, 24-month contract, £24.99 a month for new customers, rising to £28.99 from the April 2027 bill and £32.99 from the April 2028 bill (annual April rises written into the contract); £37.94 a month after the 24-month term. National price; availability by postcode. The cheaper M125 (£22.99) was NOT used because that price is a time-limited 'Winter Sale' offer ending 3 Feb 2027 (its standard price after the term is £35.64).",
+    "evidence": "Home working and streaming … M250 … Average speeds: 264Mbps downloads, 25Mbps uploads. From £24.99 a month; £28.99 from April 2027 bill; £32.99 from April 2028 bill; 24 month contract. Legal: 'M250 Fibre Broadband … 24 month minimum term product: Currently £24.99* a month, then £37.94* a month thereafter.'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Virgin Media changes new-customer prices without notice and raises contract prices each April by a fixed amount.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 10,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "giffgaff – SIM only deals (Monthly rolling plans)",
+    "sourceUrl": "https://www.giffgaff.com/sim-only-plans",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "giffgaff (large UK SIM-only provider on the O2 network) monthly rolling SIM-only plan, no contract: 20 GB for £10 a month (currently boosted to 60 GB at no extra cost - '40 GB extra free'). Same price nationwide, including Manchester. The £10 price is not a discount; only the extra data is a promotion. giffgaff's 18-month plan gives 25 GB for £10.",
+    "evidence": "Monthly rolling … Was 20 GB 60 GB, Data boost 40 GB extra free, £10 /mo; 18 month plans … 25 GB £10 /mo",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "SIM-only prices change with market competition; giffgaff says it has no mid-contract price rises.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "transit_monthly_pass",
+    "value": 80,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Greater Manchester Combined Authority – GMCA Transport Revenue Budget 2026/27 (Budget Paper D, 13 February 2026)",
+    "sourceUrl": "https://democracy.greatermanchester-ca.gov.uk/documents/s42231/Paper%20D%20-%20GMCA%20Transport%20Revenue%20Budget%20202627%20Final.pdf",
+    "referencePeriod": "2026/27 (financial year to 2027-03-31)",
+    "retrievedOn": "2026-12-22",
+    "method": "Adult Bee Network BUS ticket for unlimited travel on all Bee Network buses across Greater Manchester, £80; the budget paper calls it '£80 (monthly)' and elsewhere names the product range as '7-day, 28-day and annual Bee Bus tickets', so the £80 'monthly' ticket is the 28-day Bee Bus ticket (the paper lists no calendar-month product; it does not state the £80 ticket's length in the same sentence). It is a 28-DAY ticket, not a calendar month. BUS ONLY: it does not cover Metrolink trams or trains. Fare funded by GMCA for the financial year to 31 March 2027. TfGM's and the Bee Network's fares pages blocked automated access (HTTP 403), so the figure comes from the combined authority's budget paper.",
+    "evidence": "support GM's current £2 (hopper), £5 (daily), £20 (weekly), £80 (monthly) and £800 (weekly) bus fare structure; '£2/£1 Single 'hopper' tickets and low cost 7-day, 28-day and annual Bee Bus tickets are now in place'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-04-01",
+    "why": "GMCA sets Bee Network bus fares in its annual budget (February) for the financial year starting 1 April.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed in GMCA Paper D (para 4.1.5 and funding section): '£80 (monthly)' and '7-day, 28-day and annual Bee Bus tickets'. Reworded method to say plainly that £80 is a 28-day ticket inferred from the paper's product list. (The paper's '£800 (weekly)' is its own typo for the annual ticket.)"
+  },
+  {
+    "key": "milk_1l",
+    "value": 1.02,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Shopping prices comparison tool (average prices, data file avgprice.csv)",
+    "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/shoppingpricescomparisontool/latest",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "ONS average price of item 'Milk - cow's (semi-skimmed, fresh)', pack size 1136 ml (2 pints), November 2026. UK national average (ONS publishes no Manchester or North West figure; ONS grocery averages combine supermarket scanner data and local price collection). Data from avgprice.csv, the file behind the ONS tool (published 16 Dec 2026 with the November 2026 CPI). Converted to 1 litre: £1.16 / 1.136 = £1.021, rounded to £1.02.",
+    "evidence": "Milk - cow's (semi-skimmed, fresh) | CP0114201 | 1136 ml | 2026-09: 1.14, 2026-10: 1.14, 2026-11: 1.16",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS updates average prices monthly with CPI; supermarket prices move with costs and competition.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "bread_500g",
+    "value": 0.84,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Shopping prices comparison tool (average prices, data file avgprice.csv)",
+    "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/shoppingpricescomparisontool/latest",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "ONS average price of item 'Bread - sliced white', 800 g loaf, November 2026. UK national average (ONS publishes no Manchester or North West figure; ONS grocery averages combine supermarket scanner data and local price collection). Data from avgprice.csv, the file behind the ONS tool (published 16 Dec 2026 with the November 2026 CPI). Converted to 500 g: £1.34 x 500 / 800 = £0.8375, rounded to £0.84.",
+    "evidence": "Bread - sliced white | CP0111301 | 800 g | 2026-09: 1.33, 2026-10: 1.35, 2026-11: 1.34",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS updates average prices monthly with CPI; supermarket prices move with costs and competition.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "eggs_12",
+    "value": 3.99,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Shopping prices comparison tool (average prices, data file avgprice.csv)",
+    "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/shoppingpricescomparisontool/latest",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "ONS average price of item 'Eggs - free-range', 12 pack, November 2026. UK national average (ONS publishes no Manchester or North West figure; ONS grocery averages combine supermarket scanner data and local price collection). Data from avgprice.csv, the file behind the ONS tool (published 16 Dec 2026 with the November 2026 CPI). ONS lists only free-range eggs (no caged/barn item). No conversion.",
+    "evidence": "Eggs - free-range | CP0114801 | 12 pack | 2026-09: 3.95, 2026-10: 3.96, 2026-11: 3.99",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS updates average prices monthly with CPI; supermarket prices move with costs and competition.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "chicken_breast_1kg",
+    "value": 9.15,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Office for National Statistics – Shopping prices comparison tool (average prices, data file avgprice.csv)",
+    "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/shoppingpricescomparisontool/latest",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "ONS average price of item 'Chicken - fillet or steak' (fresh, chilled or frozen chicken meat), per 1000 g, November 2026: the ONS item closest to chicken breast (ONS does not name breast separately). UK national average (ONS publishes no Manchester or North West figure; ONS grocery averages combine supermarket scanner data and local price collection). Data from avgprice.csv, the file behind the ONS tool (published 16 Dec 2026 with the November 2026 CPI).",
+    "evidence": "Chicken - fillet or steak | CP0112204 | 1000 g | 2026-09: 9.04, 2026-10: 9.13, 2026-11: 9.15",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ONS updates average prices monthly with CPI; supermarket prices move with costs and competition.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gym_monthly",
+    "value": 25.99,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "PureGym – Manchester Spinningfields gym membership",
+    "sourceUrl": "https://www.puregym.com/gyms/manchester-spinningfields/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "PureGym (UK's largest gym chain, budget/mid-market) Manchester Spinningfields (3 Hardman Street, M3 3HF, city centre) Core membership: £25.99 a month, no contract, anytime access, plus a one-off £15 joining fee. Off-Peak is £19.99; Plus is £33.99 a month (£25.99 for the first month only, so not used). The council's leisure operator Better (MCRactive centres) shows its full gym membership prices only through a script-loaded centre selector, so no Better price could be read; its Flex pay-per-activity plan (£10 a month, one activity included) is not a full gym membership.",
+    "evidence": "Manchester Spinningfields Gym, 3 Hardman Street, Spinningfields, M3 3HF … Core: Access the gym anytime … £25.99 per month + £15 join fee … No contract - Cancel any time",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "PureGym sets prices per gym and changes them with demand and costs.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "childcare_fulltime_monthly",
+    "value": 1612.26,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "GBP",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "Coram Family and Childcare – Childcare Survey 2026, Table 13 (PDF)",
+    "sourceUrl": "https://www.coramfamilyandchildcare.org.uk/wp-content/uploads/sites/4/2026/03/Childcare-Survey-2026-120326-compressed-final-1.pdf",
+    "referencePeriod": "2025-10 to 2025-12 (survey of local authorities; published March 2026)",
+    "retrievedOn": "2026-12-22",
+    "method": "ENGLAND AVERAGE, not a Manchester or North West figure (Coram does not publish a regional full-time price before subsidies). Average weekly price of a full-time (50 hours a week) nursery place for a child under two WITHOUT the funded working-parent entitlement: £372.06 a week. Converted to monthly: £372.06 x 52 / 12 = £1,612.26. North West part-time prices are below the England average (25 hours, under two, nursery: North West £178.01 vs England £188.75), so the Manchester full-time price is likely somewhat lower. Eligible working parents in England get 30 funded hours a week, which cuts the 50-hour cost to £135.54 a week in the North West (Table 7).",
+    "evidence": "Table 13 - Cost difference for 25 and 50 hours a week in a nursery with and without funded entitlements for working parents … Without funded entitlement for working parents … Full-time (50 hours a week) Under-twos £372.06. Table 3 … North West £178.01 (nursery, 25 hours, under two, not eligible).",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-31",
+    "why": "Coram publishes its childcare survey once a year (around March); nursery fees typically rise each spring.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
   }
 ]
