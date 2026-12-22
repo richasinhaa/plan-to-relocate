@@ -13,6 +13,7 @@ import {
   FileDown,
   HeartPulse,
   Home as HomeIcon,
+  Landmark,
   LifeBuoy,
   ListOrdered,
   MapPin,
@@ -55,7 +56,7 @@ const SERVICE_ICONS: Partial<Record<ServiceCategory, LucideIcon>> = {
 };
 
 const shortDate = (d: Date | null) => (d ? new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }).format(d) : null);
-const plural = (n: number, word: string) => `${n.toLocaleString("en-US")} ${word}${n === 1 ? "" : "s"}`;
+const plural = (n: number, word: string, many = `${word}s`) => `${n.toLocaleString("en-US")} ${n === 1 ? word : many}`;
 
 export default async function HomePage() {
   const [countriesRaw, articles, sections, images, providerGroups, counts, series] = await Promise.all([
@@ -71,11 +72,13 @@ export default async function HomePage() {
       prisma.article.count({ where: { status: "PUBLISHED" } }),
       prisma.city.count({ where: { status: "PUBLISHED" } }),
       prisma.serviceProvider.count({ where: { published: true } }),
-      prisma.costItem.count({ where: { status: "VERIFIED" } }),
+      prisma.source
+        .findMany({ where: { sourceType: "OFFICIAL", article: { status: "PUBLISHED" } }, select: { url: true }, distinct: ["url"] })
+        .then((r) => r.length),
     ]),
     liveJourneys(),
   ]);
-  const [guideCount, cityCount, providerCount, figureCount] = counts;
+  const [guideCount, cityCount, providerCount, officialCount] = counts;
 
   const rank = (slug: string) => (COUNTRY_PRIORITY.indexOf(slug) + 1 || 99);
   const countries = countriesRaw.sort((a, b) => rank(a.slug) - rank(b.slug) || a.name.localeCompare(b.name));
@@ -110,9 +113,9 @@ export default async function HomePage() {
 
   const stats = [
     { icon: ClipboardCheck, value: guideCount, label: "Relocation guides" },
-    { icon: Building2, value: countries.length, label: `Countries, with ${plural(cityCount, "city guide")}` },
-    { icon: BadgeCheck, value: providerCount, label: "Relocation services checked" },
-    { icon: Calculator, value: figureCount, label: "City costs checked, each linked to its source" },
+    { icon: Building2, value: countries.length, label: `Countries and ${plural(cityCount, "city", "cities")} covered` },
+    { icon: BadgeCheck, value: providerCount, label: "Relocation companies listed" },
+    { icon: Landmark, value: officialCount, label: "Government sources cited" },
   ].filter((s) => s.value > 0);
 
   const hero = images.hero;
