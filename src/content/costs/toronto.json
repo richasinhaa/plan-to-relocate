@@ -94,5 +94,258 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "rent_1bed_centre_monthly",
+    "value": 2005,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "CMHC – Rental Market Survey 2026, Toronto data tables, Table 1.1.2 Private Apartment Average Rents ($), by Zone and Bedroom Type",
+    "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Average (mean) monthly rent, 1-bedroom units in privately initiated purpose-built apartment structures of 3+ units, Zone 1 - Toronto (Central) (downtown core of the former City of Toronto), October 2026 survey. Excludes condominium rentals and secondary-market units; rent as reported by CMHC (unfurnished; CMHC average rents may include some utilities where the lease includes them). No conversion.",
+    "evidence": "Table 1.1.2, row 'Zone 1 - Toronto (Central)', 1 Bedroom, Oct-26: 2,005 (a)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-12-20",
+    "why": "CMHC surveys rents each October and publishes the city tables in December; next update with the October 2027 survey.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_outside_monthly",
+    "value": 1633,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "CMHC – Rental Market Survey 2026, Toronto data tables, Table 1.1.2 Private Apartment Average Rents ($), by Zone and Bedroom Type",
+    "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Average (mean) monthly rent, 1-bedroom units in privately initiated purpose-built apartment structures of 3+ units, 'Rest of Toronto (Zones 5-17)' = City of Toronto outside the former City of Toronto (Etobicoke, York, East York, Scarborough, North York), October 2026 survey. Excludes condominium rentals and secondary-market units; rent as reported by CMHC (unfurnished; CMHC average rents may include some utilities where the lease includes them). No conversion.",
+    "evidence": "Table 1.1.2, row 'Rest of Toronto (Zones 5-17)', 1 Bedroom, Oct-26: 1,633 (a)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-12-20",
+    "why": "CMHC surveys rents each October and publishes the city tables in December; next update with the October 2027 survey.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_3bed_centre_monthly",
+    "value": 3556,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "CMHC – Rental Market Survey 2026, Toronto data tables, Table 1.1.2 Private Apartment Average Rents ($), by Zone and Bedroom Type",
+    "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Average (mean) monthly rent, 3-bedroom-plus units in privately initiated purpose-built apartment structures of 3+ units, Zone 1 - Toronto (Central); CMHC column is '3 Bedroom +' (3 or more bedrooms); quality grade c (Good), October 2026 survey. Excludes condominium rentals and secondary-market units; rent as reported by CMHC (unfurnished; CMHC average rents may include some utilities where the lease includes them). No conversion.",
+    "evidence": "Table 1.1.2, row 'Zone 1 - Toronto (Central)', 3 Bedroom +, Oct-26: 3,556 (c)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-12-20",
+    "why": "CMHC surveys rents each October and publishes the city tables in December; next update with the October 2027 survey.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_3bed_outside_monthly",
+    "value": 2207,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "CMHC – Rental Market Survey 2026, Toronto data tables, Table 1.1.2 Private Apartment Average Rents ($), by Zone and Bedroom Type",
+    "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Average (mean) monthly rent, 3-bedroom-plus units in privately initiated purpose-built apartment structures of 3+ units, 'Rest of Toronto (Zones 5-17)' (Etobicoke, York, East York, Scarborough, North York); CMHC column is '3 Bedroom +', October 2026 survey. Excludes condominium rentals and secondary-market units; rent as reported by CMHC (unfurnished; CMHC average rents may include some utilities where the lease includes them). No conversion.",
+    "evidence": "Table 1.1.2, row 'Rest of Toronto (Zones 5-17)', 3 Bedroom +, Oct-26: 2,207 (a)",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-12-20",
+    "why": "CMHC surveys rents each October and publishes the city tables in December; next update with the October 2027 survey.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "transit_monthly_pass",
+    "value": 155.1,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Toronto Transit Commission – Fares and passes (pay-as-you-go fares, monthly fare capping, Monthly and 12-Month passes)",
+    "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "The TTC Adult Monthly Pass was discontinued on 31 Aug 2026 and replaced by monthly fare capping: after 47 eligible adult fares in a calendar month (PRESTO, debit or credit, same card), further TTC trips that month are free. Maximum monthly cost for a standard adult = 47 x $3.30 (adult PRESTO/debit/credit fare) = $155.10. Alternative: Adult 12-Month Pass (12-month PRESTO contract) costs $143.00 per month.",
+    "evidence": "'Most TTC Monthly and 12-Month passes were discontinued on August 31, 2026, when monthly fare capping came into effect.' 'Once you reach 47 eligible TTC fares in a calendar month, the rest of your TTC trips that month are free.' Adult PRESTO card fare $3.30. Table: Adult | Monthly Pass N/A | 12 Month Pass $143.00",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-05",
+    "why": "TTC fares are set in the annual City/TTC budget, usually effective in early January.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "milk_1l",
+    "value": 3.94,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Canada – Table 18-10-0245-01 Monthly average retail prices for selected products",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Statistics Canada monthly average retail price, Milk, 1 litre, Ontario (the table has no Toronto-level figure; Ontario is the closest geography), October 2026 (released 2026-12-02). Read via the StatCan Web Data Service for table 18-10-0245-01, coordinate Ontario x product. Fat content not specified by StatCan.",
+    "evidence": "Ontario | Milk, 1 litre | October 2026: 3.94",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket prices move monthly; StatCan publishes a new month roughly 5 weeks after the reference month.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "bread_500g",
+    "value": 2.43,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Canada – Table 18-10-0245-01 Monthly average retail prices for selected products",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Statistics Canada monthly average retail price, White bread, 675 grams, Ontario (the table has no Toronto-level figure; Ontario is the closest geography), October 2026 (released 2026-12-02). Read via the StatCan Web Data Service for table 18-10-0245-01, coordinate Ontario x product. StatCan prices a 675 g loaf; converted to 500 g: 3.28 x 500 / 675 = 2.43.",
+    "evidence": "Ontario | White bread, 675 grams | October 2026: 3.28",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket prices move monthly; StatCan publishes a new month roughly 5 weeks after the reference month.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "eggs_12",
+    "value": 4.83,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Canada – Table 18-10-0245-01 Monthly average retail prices for selected products",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Statistics Canada monthly average retail price, Eggs, 1 dozen, Ontario (the table has no Toronto-level figure; Ontario is the closest geography), October 2026 (released 2026-12-02). Read via the StatCan Web Data Service for table 18-10-0245-01, coordinate Ontario x product.",
+    "evidence": "Ontario | Eggs, 1 dozen | October 2026: 4.83",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket prices move monthly; StatCan publishes a new month roughly 5 weeks after the reference month.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "chicken_breast_1kg",
+    "value": 12.93,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Statistics Canada – Table 18-10-0245-01 Monthly average retail prices for selected products",
+    "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024501",
+    "referencePeriod": "2026-10",
+    "retrievedOn": "2026-12-22",
+    "method": "Statistics Canada monthly average retail price, Chicken breasts, per kilogram, Ontario (the table has no Toronto-level figure; Ontario is the closest geography), October 2026 (released 2026-12-02). Read via the StatCan Web Data Service for table 18-10-0245-01, coordinate Ontario x product.",
+    "evidence": "Ontario | Chicken breasts, per kilogram | October 2026: 12.93",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket prices move monthly; StatCan publishes a new month roughly 5 weeks after the reference month.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 45,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Freedom Mobile – Cell phone plans (Total Freedom plans)",
+    "sourceUrl": "https://www.freedommobile.ca/en-CA/plans",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Freedom Mobile (Canada's fourth national carrier, mid-market) postpaid Bring-Your-Own-Phone plan 'Total Freedom 125GB + Roam Beyond 5GB', regular price $45/month after Freedom's Digital Discount, taxes extra. Page viewed with Ontario region. Not the 3rd-line promo price ($30). The plan grid itself loads by script; the price comes from the plan's published offer and disclaimer text on the page. A smaller 'Total Freedom 10GB' plan is mentioned but its price was not visible, so this may not be the cheapest plan with 10 GB+. Freedom's Digital Discount is $5/month and any customer on an in-market plan gets it by signing up for Auto Pay (pre-authorized payments) and redeeming the 'Digital Discount' promo code (freedommobile.ca/en-CA/support/digital-discount); without it the plan is $50/month.",
+    "evidence": "'$30/mo. (Reg. $45/mo.) with 125GB + 5GB Roam Beyond' and 'The $30/month price is based on the $45/month after Digital Discount Total Freedom 125GB + Roam Beyond 5GB plan, and less a $15/mo. ongoing 3rd+ line offer credit.'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Carrier plan prices and data allowances change with promotions several times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed '$30/mo. (Reg. $45/mo.) with 125GB + 5GB Roam Beyond' and the $45-after-Digital-Discount disclaimer in the plans page source. Checked the Digital Discount terms on Freedom's support page: open to any Prepaid/Postpaid customer with Auto Pay, so $45 is a price any new customer can get. Added the discount terms and the $50 no-discount price to method."
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 41860,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "TFS – Canada's International School – Tuition and Fees (Toronto Campus)",
+    "sourceUrl": "https://www.tfs.ca/admissions/tuition-and-fees",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-22",
+    "method": "Annual tuition, Grade 1 to Grade 10, TFS Toronto Campus (bilingual IB World School, PYP/MYP/DP). Excludes one-time initial registration fee ($10,000), Introductory French ($4,500 if applicable), lunch, uniforms, textbooks and optional contributions. The page does not state the school year; this is the schedule published on 2026-12-22 (most likely 2026-27). TFS West Campus (Mississauga) Grade 1-7 is $35,520.",
+    "evidence": "Toronto Campus | Grade 1 to Grade 10 (Level III) | $41,860 ; Initial Registration (all grades) | $10,000",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-22",
+    "why": "Private schools set tuition once a year, typically announced in late winter/spring for the next school year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gym_monthly",
+    "value": 51.91,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "CAD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "City of Toronto – Fitness: FitnessTO Memberships",
+    "sourceUrl": "https://www.toronto.ca/explore-enjoy/recreation/fitness/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "City of Toronto 'FitnessTO All Access' adult one-month membership (weight and cardio rooms, lane swim, drop-in fitness and aquatic classes at any City-run location), excluding HST. Municipal option; private gym chains generally charge more. Basic FitnessTO (weights/cardio only) is $35.42/month.",
+    "evidence": "FitnessTO All Access | One Month | Adult $51.91 | Youth and Older Adult $25.96. 'Prices do not include tax.' Page date modified: December 18, 2026",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-05",
+    "why": "City of Toronto user fees are indexed and usually change on 1 January.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
   }
 ]

@@ -5,7 +5,9 @@ import { Prose } from "@/components/prose";
 import { SourcesList } from "@/components/article/parts";
 import { JsonLd } from "@/components/json-ld";
 import { prisma } from "@/lib/db";
-import { notFoundOrRedirect } from "@/lib/data";
+import { latestRates, notFoundOrRedirect } from "@/lib/data";
+import { CompareTable } from "@/components/compare-table";
+import { cityFigures } from "@/lib/tools/city-options";
 import { formatDate } from "@/lib/format";
 import { pageMetadata } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site";
@@ -51,6 +53,9 @@ export default async function ComparisonPage({ params }: Props) {
   }
   const path = `/compare/${c.slug}/`;
   const sections = (c.sections ?? {}) as Record<string, string>;
+  const [figs, rates] = await Promise.all([cityFigures([c.cityA.slug, c.cityB.slug]), latestRates()]);
+  const fa = figs.find((x) => x.slug === c.cityA.slug);
+  const fb = figs.find((x) => x.slug === c.cityB.slug);
   return (
     <Container>
       <Breadcrumbs items={[{ name: "Compare", path: "/compare/" }, { name: `${c.cityA.name} vs ${c.cityB.name}`, path }]} />
@@ -69,6 +74,7 @@ export default async function ComparisonPage({ params }: Props) {
             <Prose markdown={c.verdict} className="mt-2 !text-base" />
           </div>
         )}
+        {fa && fb && <CompareTable a={fa} b={fb} rates={rates} />}
         {SECTIONS.filter((s) => sections[s.key]?.trim()).map((s) => (
           <section key={s.key} className="mb-10">
             <h2 className="mb-3 text-2xl font-bold">{s.title}</h2>
