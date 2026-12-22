@@ -31,8 +31,9 @@ export async function SiteHeader() {
 
   const menus: NavMenu[] = [];
   const live = PILLARS.filter((p) => published.has(p.pillar) && articles.some((a) => a.pillar === p.pillar));
-  // Up to 4 sections get their own menu; with more, they share one "Guides" menu so the bar never overflows.
-  if (live.length <= 4) {
+  // At most 3 guide menus (series + sections) get their own entry; with more, they share one "Guides" menu,
+  // so the bar holds 6 menus at most and fits beside the search and "Compare cities" buttons.
+  if (live.length + (seriesColumn.length ? 1 : 0) <= 3) {
     if (seriesColumn.length) menus.push({ label: "Series", href: "/guides/", columns: seriesColumn });
     for (const p of live) {
       const latest = articles.filter((a) => a.pillar === p.pillar).slice(0, 6);
