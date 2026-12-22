@@ -31,12 +31,16 @@ export function CityComparison({
   const cb = cities.find((c) => c.slug === b);
   const [currency, setCurrency] = useState(ca?.currency ?? "USD");
 
-  const rows = useMemo(() => (ca && cb ? compareCities(ca.figures, cb.figures, currency, rates) : []), [ca, cb, currency, rates]);
+  const allRows = useMemo(() => (ca && cb ? compareCities(ca.figures, cb.figures, currency, rates) : []), [ca, cb, currency, rates]);
+  const [showAll, setShowAll] = useState(false);
+  const both = allRows.filter((r) => r.a !== null && r.b !== null);
+  const oneSided = allRows.length - both.length;
+  const rows = showAll ? allRows : both;
   const fig = (c: CityOption | undefined, key: string) => c?.figures.find((f) => f.key === key);
   const cell = (v: number | null, f: Figure | undefined) =>
     v === null ? <span className="text-slate-400">n/a</span> : `${f && f.currency !== currency ? "≈ " : ""}${formatMoney(v, currency)}`;
   const rateDate = rates.reduce<string | null>((m, r) => (!m || r.asOf > m ? r.asOf : m), null);
-  const missingRate = rows.some((r) => (r.a === null && ca?.figures.some((f) => f.key === r.key)) || (r.b === null && cb?.figures.some((f) => f.key === r.key)));
+  const missingRate = allRows.some((r) => (r.a === null && ca?.figures.some((f) => f.key === r.key)) || (r.b === null && cb?.figures.some((f) => f.key === r.key)));
 
   const choose = (which: "a" | "b", slug: string) => {
     const next = { a, b, [which]: slug };
@@ -72,6 +76,20 @@ export function CityComparison({
         {select(b, (v) => choose("b", v), "Second city")}
         <CurrencySelect value={currency} onChange={setCurrency} label="Show prices in" />
       </div>
+
+      {ca && cb && (
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-mist-200 bg-mist-50 px-4 py-3 text-sm">
+          <p className="text-slate-700">
+            <strong className="text-navy-900">{both.length} items</strong> have a checked price in both cities.
+            {oneSided > 0 && ` ${oneSided} more ${oneSided === 1 ? "has" : "have"} a price in only one city so far.`}
+          </p>
+          {oneSided > 0 && (
+            <button type="button" onClick={() => setShowAll((v) => !v)} className="font-semibold text-navy-700 underline">
+              {showAll ? "Show only items in both cities" : `Show all ${allRows.length} items`}
+            </button>
+          )}
+        </div>
+      )}
 
       {ca && cb && (
         <ul className="tabular space-y-3 sm:hidden">

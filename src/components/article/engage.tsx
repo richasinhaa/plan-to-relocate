@@ -75,18 +75,19 @@ export function ShareButtons({ url, title }: { url: string; title: string }) {
   return (
     <div className="flex flex-wrap gap-2">
       {native && (
-        <button type="button" className={pill} onClick={() => navigator.share({ title, url }).catch(() => {})}>
+        <button type="button" data-track="share" className={pill} onClick={() => navigator.share({ title, url }).catch(() => {})}>
           <Share2 className="h-4 w-4" /> Share
         </button>
       )}
       {links.map((l) => (
-        <a key={l.label} href={l.href} target="_blank" rel="noopener noreferrer nofollow" className={pill} aria-label={`Share on ${l.label}`}>
+        <a key={l.label} data-track="share" href={l.href} target="_blank" rel="noopener noreferrer nofollow" className={pill} aria-label={`Share on ${l.label}`}>
           {l.icon}
           <span className="max-sm:sr-only">{l.label}</span>
         </a>
       ))}
       <button
         type="button"
+        data-track="share"
         className={pill}
         onClick={async () => {
           await navigator.clipboard?.writeText(url).catch(() => {});

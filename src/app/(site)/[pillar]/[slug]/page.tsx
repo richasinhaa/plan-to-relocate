@@ -11,6 +11,9 @@ import { AdSlot } from "@/components/ads";
 import { AuthorBox, Byline, CheckedPanel, Faqs, SourcesList, StaleNotice } from "@/components/article/parts";
 import { dueDate, isOverdue } from "@/lib/freshness";
 import { CommentForm, LikeButton, ShareButtons } from "@/components/article/engage";
+import { ArticleTracker } from "@/components/article/tracker";
+import { AdminArticleStats } from "@/components/article/admin-stats";
+import { currentUser } from "@/lib/auth";
 import { CommercialDisclosure } from "@/components/services";
 import { partnerSlugs } from "@/components/prose";
 import { MessageCircle } from "lucide-react";
@@ -74,12 +77,13 @@ export default async function ArticlePage({ params }: Props) {
   const due = dueDate(a.reviewBy, a.figures);
 
   const linkedPartners = [...partnerSlugs(a.body), ...[...a.body.matchAll(/\]\(\/go\/([a-z0-9-]+)\/?\)/g)].map((m) => m[1])];
-  const [likeCount, comments, commercial] = await Promise.all([
+  const [likeCount, comments, commercial, staff] = await Promise.all([
     prisma.articleLike.count({ where: { articleId: a.id } }),
     prisma.comment.findMany({ where: { articleId: a.id, status: "APPROVED" }, orderBy: { createdAt: "asc" }, select: { id: true, name: true, body: true, createdAt: true, reply: true } }),
     linkedPartners.length
       ? prisma.serviceProvider.count({ where: { slug: { in: linkedPartners }, published: true, OR: [{ affiliateUrl: { not: null } }, { sponsored: true }] } })
       : 0,
+    currentUser().catch(() => null),
   ]);
   const url = absoluteUrl(path);
 
@@ -103,6 +107,7 @@ export default async function ArticlePage({ params }: Props) {
       <Breadcrumbs items={[{ name: d.info.title, path: `/${pillar}/` }, { name: a.title, path }]} />
       <article className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_260px]">
         <div className="min-w-0">
+          {staff ? <AdminArticleStats articleId={a.id} /> : <ArticleTracker articleId={a.id} />}
           <h1 className="text-[2.4rem] font-bold leading-[1.05] tracking-tight sm:text-[3.4rem]">{a.title}</h1>
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500">
             <Byline author={a.author} reviewer={a.reviewer} updated={updated} minutes={readingMinutes(a.body)} checkedAt={a.factCheckedAt} />

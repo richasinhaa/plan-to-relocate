@@ -93,6 +93,7 @@ model Article {
   id                 String         @id @default(cuid())
   comments           Comment[]
   likes              ArticleLike[]
+  dailyStats         ArticleDailyStat[]
   pillar             Pillar
   slug               String // unique within pillar → URL /{pillar}/{slug}/
   title              String
@@ -634,4 +635,17 @@ model Lead {
   @@index([kind, createdAt])
   @@index([email])
   @@index([ipHash, createdAt])
+}
+
+/// Daily totals per article: no visitor identifiers are stored. Bots and signed-in team members are not counted.
+model ArticleDailyStat {
+  articleId String
+  article   Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  day       DateTime @db.Date
+  views     Int      @default(0)
+  reads     Int      @default(0) // reached the end of the guide
+  shares    Int      @default(0) // clicked a share button or copied the link
+
+  @@id([articleId, day])
+  @@index([day])
 }
