@@ -4,6 +4,8 @@ import { asGuide, CITY_GUIDE_SECTIONS } from "@/lib/guide";
 import { STATIC_PAGES } from "@/content/pages";
 import { TOOLS } from "@/lib/tools/registry";
 import { dataPageReady } from "@/lib/data";
+import { ROADMAP, articlePath } from "@/lib/roadmap";
+import { CLUSTERS, liveClusters } from "@/lib/clusters";
 import {
   MIN_ARTICLES_FOR_ADSENSE,
   MIN_ARTICLES_FOR_HUB,
@@ -42,6 +44,10 @@ export async function publicPaths(): Promise<Set<string>> {
   authors.forEach((a) => paths.add(`/authors/${a.slug}/`));
   TOOLS.forEach((t) => paths.add(`/tools/${t.slug}/`));
   STATIC_PAGES.forEach((p) => paths.add(`/${p.slug}/`));
+  // Guide series hubs (/guides/<series>/) that have enough published guides to be live.
+  const series = await liveClusters();
+  if (series.length) paths.add("/guides/");
+  series.forEach((c) => paths.add(`/guides/${c.slug}/`));
   const services = await liveServiceCountries();
   if (services.length) paths.add("/services/");
   services.forEach((c) => paths.add(`/services/${c.slug}/`));
@@ -73,8 +79,29 @@ export async function adsenseReadiness(): Promise<Check[]> {
   const counts = new Map<string, number>();
   articles.forEach((a) => counts.set(a.pillar, (counts.get(a.pillar) ?? 0) + 1));
   const weakHubs = hubs.filter((h) => (counts.get(h.pillar) ?? 0) < MIN_ARTICLES_FOR_HUB).map((h) => `${pillarInfo(h.pillar).title} (${counts.get(h.pillar) ?? 0} articles)`);
+  // A link to a page that isn't live yet is shown to readers as plain text (lib/live-links). It only counts as broken
+  // if nothing is planned at that address: not a roadmap or drafted article, a draft city/country, or a city's data page.
+  const [allArticles, allCities, allCountries] = await Promise.all([
+    prisma.article.findMany({ select: { pillar: true, slug: true } }),
+    prisma.city.findMany({ select: { slug: true } }),
+    prisma.country.findMany({ select: { slug: true } }),
+  ]);
+  const planned = new Set<string>([
+    ...ROADMAP.map(articlePath),
+    ...allArticles.map((a) => `/${pillarInfo(a.pillar).slug}/${a.slug}/`),
+    ...allCities.flatMap((c) => [`/cities/${c.slug}/`, `/cities/${c.slug}/cost-of-living/`]),
+    ...allCountries.map((c) => `/countries/${c.slug}/`),
+    "/guides/",
+    ...CLUSTERS.map((c) => `/guides/${c.slug}/`),
+  ]);
   const broken: string[] = [];
-  for (const a of articles) for (const l of internalLinks(a.body)) if (!paths.has(l)) broken.push(`${a.title} → ${l}`);
+  let upcoming = 0;
+  for (const a of articles)
+    for (const l of internalLinks(a.body)) {
+      if (paths.has(l)) continue;
+      if (planned.has(l)) upcoming++;
+      else broken.push(`${a.title} → ${l}`);
+    }
   const has = (slug: string) => STATIC_PAGES.some((p) => p.slug === slug);
   const navPillars = PILLARS.filter((p) => hubs.some((h) => h.pillar === p.pillar)).length;
 
@@ -109,13 +136,16 @@ export async function adsenseReadiness(): Promise<Check[]> {
     {
       label: "No broken pages or empty categories",
       status: broken.length === 0 && weakHubs.length === 0 ? "pass" : "fail",
-      detail: broken.length ? "Internal links pointing to pages that don't exist:" : "No broken internal links found in published articles.",
+      detail: broken.length
+        ? "Internal links pointing to pages that don't exist and aren't planned:"
+        : `No broken internal links in published articles.${upcoming ? ` ${upcoming} link${upcoming === 1 ? " points" : "s point"} to guides or pages that aren't published yet; readers see plain text until each one goes live, then it becomes a link by itself.` : ""}`,
       items: broken,
     },
     {
       label: "Proper cookie and privacy disclosures",
       status: "manual",
-      detail: "/cookie-policy/ and /privacy-policy/ are live. In AdSense → Privacy & messaging, turn on the GDPR consent message (Google-certified CMP) for UK/EEA visitors.",
+      detail:
+        "/cookie-policy/ and /privacy-policy/ are live, and Google Consent Mode v2 is built in: in the UK, EEA and Switzerland, analytics and ad cookies stay off until the visitor accepts. One step only you can do: in AdSense → Privacy & messaging → European regulations, create and publish the consent message (Google-certified CMP), and the same for UK. Then mark this done by checking the message appears on a visit from the UK or EU.",
     },
     {
       label: "Site open to search engines",
