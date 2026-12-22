@@ -8,8 +8,8 @@ import { formatDate } from "@/lib/format";
 
 const STATUSES: ContentStatus[] = ["DRAFT", "IN_REVIEW", "FACT_CHECKED", "PUBLISHED", "NEEDS_REVIEW", "ARCHIVED"];
 
-export default async function ArticlesPage({ searchParams }: { searchParams: Promise<{ status?: string; pillar?: string; q?: string }> }) {
-  const { status, pillar, q } = await searchParams;
+export default async function ArticlesPage({ searchParams }: { searchParams: Promise<{ status?: string; pillar?: string; q?: string; sort?: string }> }) {
+  const { status, pillar, q, sort } = await searchParams;
   const articles = await prisma.article.findMany({
     where: {
       ...(status && STATUSES.includes(status as ContentStatus) ? { status: status as ContentStatus } : { status: { not: "ARCHIVED" } }),
@@ -20,6 +20,17 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
     orderBy: { updatedAt: "desc" },
     take: 200,
   });
+  // Views come from the daily totals counted on live guides (bots and signed-in team excluded).
+  const ids = articles.map((a) => a.id);
+  const today = new Date(new Date().toISOString().slice(0, 10));
+  const since30 = new Date(today.getTime() - 29 * 86_400_000);
+  const [allTime, last30] = await Promise.all([
+    prisma.articleDailyStat.groupBy({ by: ["articleId"], where: { articleId: { in: ids } }, _sum: { views: true, reads: true } }),
+    prisma.articleDailyStat.groupBy({ by: ["articleId"], where: { articleId: { in: ids }, day: { gte: since30 } }, _sum: { views: true } }),
+  ]);
+  const total = new Map(allTime.map((r) => [r.articleId, { views: r._sum.views ?? 0, reads: r._sum.reads ?? 0 }]));
+  const recent = new Map(last30.map((r) => [r.articleId, r._sum.views ?? 0]));
+  if (sort === "views") articles.sort((x, y) => (recent.get(y.id) ?? 0) - (recent.get(x.id) ?? 0) || (total.get(y.id)?.views ?? 0) - (total.get(x.id)?.views ?? 0));
   return (
     <AdminPage title="Articles" actions={<LinkButton href="/admin/articles/new/">New article</LinkButton>}>
       <form className="mb-4 grid grid-cols-2 gap-2 text-sm sm:flex sm:flex-wrap">
@@ -32,9 +43,13 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
           <option value="">All sections</option>
           {PILLARS.map((p) => <option key={p.pillar} value={p.pillar}>{p.title}</option>)}
         </select>
+        <select name="sort" defaultValue={sort ?? ""} className="min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2.5 sm:py-2">
+          <option value="">Recently updated</option>
+          <option value="views">Most viewed (30 days)</option>
+        </select>
         <button className="col-span-2 rounded-lg border border-slate-300 bg-white px-3 py-2.5 font-medium sm:py-2">Filter</button>
       </form>
-      <Table head={["Title", "Section", "Keyword", "Author", "Status", "Updated"]}>
+      <Table head={["Title", "Section", "Keyword", "Author", "Status", "Views", "Updated"]}>
         {articles.map((a) => (
           <tr key={a.id}>
             <td className="px-4 py-3">
@@ -47,6 +62,20 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
             <td className="px-4 py-3 text-slate-600">{a.keyword?.keyword ?? <span className="text-red-600">none</span>}</td>
             <td className="px-4 py-3 text-slate-600">{a.author?.name ?? "–"}</td>
             <td className="px-4 py-3"><StatusPill status={a.status} /></td>
+            <td className="px-4 py-3 tabular-nums">
+              {a.status === "PUBLISHED" ? (
+                <Link href={`/${pillarInfo(a.pillar).slug}/${a.slug}/`} className="hover:underline" title="Open the live guide to see full statistics">
+                  <span className="font-semibold text-navy-900">{(recent.get(a.id) ?? 0).toLocaleString("en-US")}</span>
+                  <span className="text-slate-500"> in 30 days</span>
+                  <div className="text-xs text-slate-500">
+                    {(total.get(a.id)?.views ?? 0).toLocaleString("en-US")} all time
+                    {total.get(a.id)?.views ? ` · ${Math.round(((total.get(a.id)?.reads ?? 0) / (total.get(a.id)?.views ?? 1)) * 100)}% read to the end` : ""}
+                  </div>
+                </Link>
+              ) : (
+                <span className="text-slate-400">not live</span>
+              )}
+            </td>
             <td className="px-4 py-3 text-slate-500">{formatDate(a.updatedAt)}</td>
           </tr>
         ))}
