@@ -132,7 +132,7 @@ export default async function HomePage() {
             <div className="absolute -right-40 -top-40 h-[44rem] w-[44rem] bg-[radial-gradient(closest-side,rgb(251_146_60/0.28),transparent)]" />
             <div className="absolute -left-40 top-20 h-[40rem] w-[40rem] bg-[radial-gradient(closest-side,rgb(56_189_248/0.2),transparent)]" />
             {/* Emblem in a glowing orb: a turning conic halo, orbit rings with destination pins and a plane, floating cards. */}
-            <div className="absolute right-[4%] top-[50%] hidden h-[24rem] w-[24rem] -translate-y-1/2 xl:block 2xl:right-[7%] 2xl:top-[54%] 2xl:h-[27rem] 2xl:w-[27rem]">
+            <div className="pointer-events-none absolute right-[4%] top-[50%] isolate z-0 hidden h-[24rem] w-[24rem] -translate-y-1/2 xl:block 2xl:right-[7%] 2xl:top-[54%] 2xl:h-[27rem] 2xl:w-[27rem]">
               {/* Halo */}
               <div className="animate-glow absolute -inset-10 rounded-full bg-[radial-gradient(closest-side,rgb(251_146_60/0.35),rgb(56_189_248/0.12)_60%,transparent)]" />
               <div className="animate-orbit-slow absolute inset-2 rounded-full bg-[conic-gradient(from_0deg,rgb(249_115_22/0.0),rgb(249_115_22/0.35),rgb(56_189_248/0.3),rgb(249_115_22/0.0)_70%)] blur-xl" />
@@ -145,7 +145,7 @@ export default async function HomePage() {
               </div>
 
               {/* Inner ring with destination pins that stay upright as they circle */}
-              <div className="animate-orbit-rev absolute inset-7 rounded-full border border-navy-900/10 bg-white/35 backdrop-blur-[2px]">
+              <div className="animate-orbit-rev absolute inset-7 rounded-full border border-navy-900/10 bg-white/45">
                 {ORBIT_PINS.map((pin, k) => (
                   <div key={pin} className="absolute inset-0" style={{ transform: `rotate(${k * 90 + 45}deg)` }}>
                     <div className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2">
@@ -200,7 +200,7 @@ export default async function HomePage() {
             )}
           </div>
 
-          <nav aria-label="Start here" className="mt-10 grid grid-cols-2 gap-2 rounded-2xl border border-white/70 bg-white/90 p-2 shadow-[0_10px_30px_-18px_rgb(2_30_57/0.35)] backdrop-blur sm:grid-cols-3 lg:max-w-4xl lg:grid-cols-5">
+          <nav aria-label="Start here" className="mt-10 grid grid-cols-2 gap-2 rounded-2xl border border-white/70 bg-white/95 p-2 shadow-[0_10px_30px_-18px_rgb(2_30_57/0.35)] sm:grid-cols-3 lg:max-w-4xl lg:grid-cols-5">
             {quick.map(({ href, icon: Icon, label }) => (
               <Link key={href} href={href} className="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold leading-tight text-navy-900 transition hover:bg-orange-50">
                 <Icon className="h-6 w-6 shrink-0 text-navy-700" aria-hidden /> {label}
@@ -419,7 +419,7 @@ function Photo({ image, label, icon: Icon, className, sizes }: { image: CardImag
 function FloatChip({ className, delay, icon: Icon, title, text }: { className: string; delay: number; icon: LucideIcon; title: string; text: string }) {
   return (
     <div className={`animate-rise absolute ${className}`} style={{ animationDelay: `${delay}s` }}>
-      <div className="animate-float flex items-center gap-3 rounded-2xl border border-white/80 bg-white/90 py-2.5 pl-2.5 pr-4 shadow-[0_20px_45px_-18px_rgb(2_30_57/0.5)] backdrop-blur-md" style={{ animationDelay: `${delay * 3}s` }}>
+      <div className="animate-float flex items-center gap-3 rounded-2xl border border-white/80 bg-white/95 py-2.5 pl-2.5 pr-4 shadow-[0_20px_45px_-18px_rgb(2_30_57/0.5)]" style={{ animationDelay: `${delay * 3}s` }}>
         <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-orange-500 to-amber-400 shadow-[0_6px_14px_-4px_rgb(249_115_22/0.7)]">
           <Icon className="h-4 w-4 text-white" />
         </div>
