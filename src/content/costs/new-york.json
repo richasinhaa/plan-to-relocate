@@ -46,5 +46,279 @@
       "checkedOn": "2026-12-21",
       "result": "PASS"
     }
+  },
+  {
+    "key": "rent_1bed_official_monthly",
+    "value": 1804,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Census Bureau – American Community Survey 2025 1-year estimates, Table B25031 Median Gross Rent by Bedrooms",
+    "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B25031?g=160XX00US3651000",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median monthly GROSS rent (contract rent plus estimated utilities and fuels paid by the renter) for renter-occupied 1-bedroom homes paying cash rent in New York city (all five boroughs, Census place 3651000), ACS 2025 1-year estimate, margin of error ±$29. Covers all sitting tenants, including rent-stabilised units, so it is far below current asking rents; includes utilities, unlike the asking-rent keys.",
+    "evidence": "B25031_003E 'Median gross rent -- Total: 1 bedroom' = 1804 (MOE 29), New York city, New York, ACSDT1Y2025.B25031",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-20",
+    "why": "Census publishes the next ACS 1-year estimates (2026 data) each September.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_2bed_official_monthly",
+    "value": 1899,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Census Bureau – American Community Survey 2025 1-year estimates, Table B25031 Median Gross Rent by Bedrooms",
+    "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B25031?g=160XX00US3651000",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median monthly GROSS rent (contract rent plus estimated utilities and fuels paid by the renter) for renter-occupied 2-bedroom homes paying cash rent in New York city (all five boroughs, Census place 3651000), ACS 2025 1-year estimate, margin of error ±$31. Covers all sitting tenants, including rent-stabilised units, so it is far below current asking rents; includes utilities.",
+    "evidence": "B25031_004E 'Median gross rent -- Total: 2 bedrooms' = 1899 (MOE 31), New York city, New York, ACSDT1Y2025.B25031",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-20",
+    "why": "Census publishes the next ACS 1-year estimates (2026 data) each September.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_centre_monthly",
+    "value": 4975,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "StreetEasy Data Dashboard – Median Asking Rent, 1 bedroom (monthly, by borough)",
+    "sourceUrl": "https://cdn-charts.streeteasy.com/rentals/OneBd/medianAskingRent_OneBd.zip",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "Median asking rent of 1-bedroom rental listings on StreetEasy in Manhattan (used as 'city centre') for November 2026, the latest month in the dataset. Listings-based asking rents (new tenancies), not signed leases; utilities generally not included. Monthly series, so it moves month to month (Aug–Nov 2026: 4835, 4948, 4936, 4975).",
+    "evidence": "medianAskingRent_OneBd.csv row 'Manhattan,Manhattan,borough' column 2026-11 = 4975.0",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Market asking rent, updated monthly by StreetEasy.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_1bed_outside_monthly",
+    "value": 2814,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "StreetEasy Data Dashboard – Median Asking Rent, 1 bedroom (monthly, by borough)",
+    "sourceUrl": "https://cdn-charts.streeteasy.com/rentals/OneBd/medianAskingRent_OneBd.zip",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "Median asking rent of 1-bedroom rental listings on StreetEasy in Queens (used as 'outside centre'; our choice of borough) for November 2026. For reference, the same file gives Brooklyn 3500, Bronx 2865 and NYC overall 3825 for Nov 2026. Listings-based asking rents, utilities generally not included.",
+    "evidence": "medianAskingRent_OneBd.csv row 'Queens,Queens,borough' column 2026-11 = 2814.0",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Market asking rent, updated monthly by StreetEasy.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_3bed_centre_monthly",
+    "value": 9300,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "StreetEasy Data Dashboard – Median Asking Rent, 3+ bedrooms (monthly, by borough)",
+    "sourceUrl": "https://cdn-charts.streeteasy.com/rentals/ThreePlusBd/medianAskingRent_ThreePlusBd.zip",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "Median asking rent of rental listings with 3 OR MORE bedrooms on StreetEasy in Manhattan ('city centre') for November 2026. StreetEasy does not publish an exact-3-bedroom series, so 4+ bedroom listings are included, which pushes the median up. Volatile month to month (Aug–Nov 2026: 8175, 8595, 8995, 9300).",
+    "evidence": "medianAskingRent_ThreePlusBd.csv row 'Manhattan,Manhattan,borough' column 2026-11 = 9300.0",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Market asking rent, updated monthly by StreetEasy.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "rent_3bed_outside_monthly",
+    "value": 3850,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "StreetEasy Data Dashboard – Median Asking Rent, 3+ bedrooms (monthly, by borough)",
+    "sourceUrl": "https://cdn-charts.streeteasy.com/rentals/ThreePlusBd/medianAskingRent_ThreePlusBd.zip",
+    "referencePeriod": "2026-11",
+    "retrievedOn": "2026-12-22",
+    "method": "Median asking rent of rental listings with 3 OR MORE bedrooms on StreetEasy in Queens ('outside centre'; our choice of borough) for November 2026. Includes 4+ bedroom listings (no exact-3-bedroom series). For reference: Brooklyn 4700, Bronx 3631 in Nov 2026.",
+    "evidence": "medianAskingRent_ThreePlusBd.csv row 'Queens,Queens,borough' column 2026-11 = 3850.0",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Market asking rent, updated monthly by StreetEasy.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "internet_home_monthly",
+    "value": 40,
+    "valueLow": 30,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Verizon – Fios Home Internet plans",
+    "sourceUrl": "https://www.verizon.com/home/fios/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Verizon Fios Home Internet 300 Mbps, Verizon's entry fiber plan (Fios serves New York City; prices on the page are national, availability by address). Value = price without Auto Pay ($40); $30 with Auto Pay and paper-free billing ($10/mo discount) given as valueLow. Router included, unlimited data; page says all-in pricing, no hidden taxes and fees; $99 setup may apply.",
+    "evidence": "'300 Mbps $30/mo* ... was $40/mo ... Up to 300 Mbps speeds ... 3-year price guarantee'; '*Discounted pricing with Auto Pay' ; 'Auto Pay: $10/mo savings available when you sign up for Auto Pay and paper-free billing.'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "ISP list prices and promotions change several times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "mobile_plan_monthly",
+    "value": 55,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "T-Mobile – Cell phone plans (T-Mix Saver, Broadband Facts label)",
+    "sourceUrl": "https://www.t-mobile.com/cell-phone-plans",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "T-Mobile T-Mix Saver, 1 line, bring-your-own phone: unlimited talk, text and data with 50GB premium data (meets >=10 GB). National price, applies in NYC. Monthly price per the plan's Broadband Facts label, which excludes the AutoPay discount, taxes, and T-Mobile's $5.49/month Regulatory Programs & Telco Recovery Fee per voice line. It is T-Mobile's lowest-priced unlimited postpaid plan (not a promotion).",
+    "evidence": "Broadband Facts: 'T-Mobile Plan T-Mix Saver Monthly Price 1 line $55 ... This monthly price is not an introductory rate and does not require a yearly contract. Does not include AutoPay or other discounts.' Plan highlights: '50GB of premium data'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Carrier plan line-ups and prices change irregularly, usually a few times a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "health_insurance_individual_monthly",
+    "value": 672,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "THIRD_PARTY",
+    "sourceName": "KFF State Health Facts – Average Monthly Marketplace Premiums by Metal Tier (2027)",
+    "sourceUrl": "https://www.kff.org/affordable-care-act/state-indicator/average-marketplace-premiums-by-metal-tier/",
+    "referencePeriod": "2027",
+    "retrievedOn": "2026-12-22",
+    "method": "STATE-LEVEL figure: average monthly premium of the lowest-cost bronze marketplace (NY State of Health) plan in New York State for plan year 2027, for a 40-year-old, county premiums weighted by county plan selections (KFF method). Not NYC-specific: KFF does not publish county values, and the official NY State of Health county table could not be fetched (site blocks automated access). Full premium before any premium tax credit; New York premiums do not vary by age.",
+    "evidence": "'New York | 672 | 880 | 1041 | 1135' under 2027 columns 'Average Lowest-Cost Bronze Premium | Average Lowest-Cost Silver Premium | Average Benchmark Premium | Average Lowest-Cost Gold Premium'; note: 'Premiums were analyzed using the lowest-cost premium for each metal tier ... for a 40-year-old in each county and weighted by county plan selections.'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-11-15",
+    "why": "Premiums are set once a year (DFS approves rates in late summer; KFF publishes the next plan year around November).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "childcare_fulltime_monthly",
+    "value": 2166.67,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "NYC Administration for Children's Services – Form FS-023, Market Rates (effective October 1, 2024), Group 4 counties",
+    "sourceUrl": "https://www.nyc.gov/assets/acs/pdf/earlycare/2024/FS023.pdf",
+    "referencePeriod": "2024-10",
+    "retrievedOn": "2026-12-22",
+    "method": "New York State OCFS child care market rate for a licensed day care center, full-time (weekly, 30+ hours/week), child under 1½ years, Group 4 counties = all five NYC boroughs: $500 per week, effective 1 October 2024. Market rates are the state's maximum subsidy payment rates, set from OCFS's survey of providers' private-pay prices; they are not an average price. Monthly = $500 × 52 ÷ 12 = $2,166.67. This was the latest NYC schedule we could find on 22 Dec 2026; OCFS is running a 2026 market rate survey, so a newer schedule may follow.",
+    "evidence": "'MARKET RATES (EFFECTIVE OCTOBER 1, 2024) GROUP 4 COUNTIES: Bronx, Kings (Brooklyn), New York, Queens, Richmond (Staten Island) ... Day Care Center Under 1 ½ yrs ... Weekly $500'",
+    "cadence": "IRREGULAR",
+    "nextCheck": "2027-03-22",
+    "why": "OCFS revises market rates periodically (typically every two years) after a new market-rate survey.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed $500/week in ACS FS-023 (Rev. 10/24) table 'MARKET RATES (EFFECTIVE OCTOBER 1, 2024)', Group 4. Method reworded to state the effective date and 'latest schedule found'. No newer schedule found (no 2026 FS-023 on nyc.gov; searches return only the Oct 2024 rates), but the OCFS policy listing was unreachable (503) during the check, so absence is not fully confirmed."
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 66700,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "The British International School of New York – Tuition and fees 2026-2027",
+    "sourceUrl": "https://bis-ny.org/admissions/tuition-and-affordability/",
+    "referencePeriod": "2026",
+    "retrievedOn": "2026-12-22",
+    "method": "Full-year 2026-27 tuition for Year 1 to Year 9 (US Kindergarten to Grade 8) at The British International School of New York (Manhattan), a mainstream international (British/IB) school; tuition only. Excludes one-time $2,500 new student enrollment fee and $225 annual student activity fee. NYC international schools cluster around this level.",
+    "evidence": "'Year 1 to Year 9 US Kindergarten to US Grade 8 $66,700' under 'Full year tuition · 2026-2027 Tuition by stage'",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-03-01",
+    "why": "Schools set tuition once a year, usually published in the winter/spring before the August start.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "gym_monthly",
+    "value": 114.75,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Crunch Fitness – Crunch Union Square (NYC) location page",
+    "sourceUrl": "https://www.crunch.com/locations/union-square",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Crunch 'One Crunch' (single-club) monthly membership at Crunch Union Square, Manhattan, a mid-range chain gym (between budget Planet Fitness and luxury Equinox). Excludes enrollment/annual fees if any. Multi-club 'All Crunch' is $127.20; Crunch Chelsea's One Crunch is $119.00.",
+    "evidence": "'Flexible Membership Options All Crunch: $127.20 monthly One Crunch: $114.75 monthly'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Gym chains change membership prices and promotions irregularly.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "median_gross_salary_annual",
+    "value": 73622,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "USD",
+    "sourceType": "OFFICIAL",
+    "sourceName": "U.S. Census Bureau – American Community Survey 2025 1-year estimates, Table S2001 Earnings in the Past 12 Months",
+    "sourceUrl": "https://data.census.gov/table/ACSST1Y2025.S2001?g=160XX00US3651000",
+    "referencePeriod": "2025",
+    "retrievedOn": "2026-12-22",
+    "method": "Median earnings (gross, in 2025 inflation-adjusted dollars) of full-time, year-round workers with earnings who live in New York city (five boroughs), ACS 2025 1-year estimate, margin of error ±$1,373. By residence, not workplace; includes self-employed earnings.",
+    "evidence": "S2001_C01_013E 'Median earnings (dollars) for full-time, year-round workers with earnings' = 73622 (MOE 1373), New York city, New York",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-09-20",
+    "why": "Census publishes the next ACS 1-year estimates (2026 data) each September.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
   }
 ]
