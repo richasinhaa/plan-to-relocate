@@ -11,6 +11,8 @@ export type Figure = {
   sourceUrl?: string;
   referencePeriod?: string;
   method?: string | null;
+  /** Approximate editorial estimate, not an official figure. */
+  estimate?: boolean;
 };
 export type CompareRow = {
   key: string;

@@ -42,7 +42,19 @@ export function CityComparison({
   const guide = guides.find((g) => g === `${a}-vs-${b}` || g === `${b}-vs-${a}`);
   const fig = (c: CityOption | undefined, key: string) => c?.figures.find((f) => f.key === key);
   const cell = (v: number | null, f: Figure | undefined) =>
-    v === null ? <span className="text-slate-400">n/a</span> : `${f && f.currency !== currency ? "≈ " : ""}${formatMoney(v, currency)}`;
+    v === null ? (
+      <span className="text-slate-400">n/a</span>
+    ) : (
+      <>
+        {`${f && (f.estimate || f.currency !== currency) ? "≈ " : ""}${formatMoney(v, currency)}`}
+        {f?.estimate && (
+          <span className="ml-1 rounded bg-slate-100 px-1 py-0.5 align-middle text-[10px] font-medium uppercase text-slate-500" title="Approximate estimate, not an official figure">
+            est.
+          </span>
+        )}
+      </>
+    );
+  const anyEstimate = Boolean(ca?.figures.some((f) => f.estimate) || cb?.figures.some((f) => f.estimate));
   const rateDate = rates.reduce<string | null>((m, r) => (!m || r.asOf > m ? r.asOf : m), null);
   const missingRate = allRows.some((r) => (r.a === null && ca?.figures.some((f) => f.key === r.key)) || (r.b === null && cb?.figures.some((f) => f.key === r.key)));
 
@@ -91,7 +103,7 @@ export function CityComparison({
       {ca && cb && (
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-mist-200 bg-mist-50 px-4 py-3 text-sm">
           <p className="text-slate-700">
-            <strong className="text-navy-900">{both.length} items</strong> have a checked price in both cities.
+            <strong className="text-navy-900">{both.length} items</strong> have a price in both cities{anyEstimate ? " (some are estimates, marked \"est.\")" : ""}.
             {oneSided > 0 && ` ${oneSided} more ${oneSided === 1 ? "has" : "have"} a price in only one city so far.`}
           </p>
           {oneSided > 0 && (
@@ -175,7 +187,9 @@ export function CityComparison({
         </div>
       )}
       <p className="text-xs text-slate-500">
-        Verified figures only; &quot;n/a&quot; means we don&apos;t have a verified figure yet. Difference shows {cb?.name} compared with {ca?.name}.
+        {anyEstimate
+          ? "Prices marked \"est.\" are approximate typical prices (our estimates, December 2026), shown where we don't yet have an official figure: use them as a rough guide only."
+          : "Verified official figures."} Difference shows {cb?.name} compared with {ca?.name}.
         Converted amounts are approximate{rateDate ? `, using exchange rates as of ${formatDate(rateDate)}` : ""}.
         {missingRate && " Some prices can't be converted because an exchange rate is missing."} For costs, red means the second city is
         more expensive; earnings are shown without color.
@@ -184,7 +198,10 @@ export function CityComparison({
       {ca && cb && (
         <section aria-labelledby="cmp-sources" className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
           <h2 id="cmp-sources" className="text-lg font-semibold">Where these figures come from</h2>
-          <p className="mt-1 text-sm text-slate-600">Every figure is from an official source: a government, statistics office, regulator or transit authority.</p>
+          <p className="mt-1 text-sm text-slate-600">
+            Sourced figures come from an official source: a government, statistics office, regulator or transit authority. Items marked
+            &quot;est.&quot; are our approximate estimates and are not listed here.
+          </p>
           <div className="mt-4 grid gap-6 md:grid-cols-2">
             {[ca, cb].map((c) => (
               <div key={c.slug}>
@@ -192,7 +209,7 @@ export function CityComparison({
                 <ul className="mt-2 space-y-2.5 text-sm">
                   {rows
                     .map((r) => fig(c, r.key))
-                    .filter((f): f is Figure => Boolean(f))
+                    .filter((f): f is Figure => Boolean(f) && !f!.estimate)
                     .map((f) => (
                       <li key={f.key} className="break-words">
                         <span className="font-medium">{f.label}:</span>{" "}
