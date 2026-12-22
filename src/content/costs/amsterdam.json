@@ -13,7 +13,10 @@
     "factCheck": {
       "checkedOn": "2026-12-21",
       "result": "PASS"
-    }
+    },
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-05",
+    "why": "GVB tariffs change on 1 Jan 2027 (GVB Vrij to EUR 126 per the approved 2027 tariffs): update then."
   },
   {
     "key": "minimum_wage_hourly",
@@ -29,7 +32,10 @@
     "factCheck": {
       "checkedOn": "2026-12-21",
       "result": "PASS"
-    }
+    },
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-05",
+    "why": "Dutch statutory minimum wage rises to EUR 15.29 an hour on 1 Jan 2027: update then."
   },
   {
     "key": "petrol_litre",
@@ -44,6 +50,261 @@
     "evidence": "Periods 20261214, Euro95 (euro/litre) 2.082",
     "factCheck": {
       "checkedOn": "2026-12-21",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "transit_single_ticket",
+    "value": 3.4,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Vervoerregio Amsterdam – GVB Tariefvoorstel 2027 (GVB letter of 14 October 2026, table 'AVB en Regionaal', approved by the Vervoerregio's Tariefbesluit 2027 of 12 November 2026)",
+    "sourceUrl": "https://vervoerregio.nl/document/96b843c7-0e73-439e-bd60-1ca00a12d675",
+    "referencePeriod": "2026 (in force on 2026-12-22)",
+    "retrievedOn": "2026-12-22",
+    "method": "GVB 1-hour ticket (uurkaart 'GVB 1 uur'), standard adult fare: unlimited travel on GVB tram, bus and metro in Amsterdam for 60 minutes. Current 2026 price (column 'Tarief 2026' = 340 euro cents). From 1 January 2027 it rises to €3.70 (column 'Tarief 2027' = 370), as set by the Vervoerregio Amsterdam's GVB Tariefbesluit 2027 (https://vervoerregio.nl/document/62865653-7904-4900-aee4-7cdfe90cf7f2), which fixes the tariffs 'conform de aan dit besluit gehechte ... bijlage'. Pay-as-you-go check-in fares (€1.16 boarding fare + €0.217/km in 2026) are not used.",
+    "evidence": "Het uurskaartje wordt in 2027 in prijs verhoogd van € 3,40 naar € 3,70. … AVB-UDk Uurskaarten GVB 1 uur 340 | 370",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-01-05",
+    "why": "Set yearly by the Vervoerregio Amsterdam from 1 January; rises to €3.70 on 2027-01-01.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "health_insurance_individual_monthly",
+    "value": 169.83,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OFFICIAL",
+    "sourceName": "Ministerie van VWS – Regeling vaststelling standaardpremie en bestuursrechtelijke premies 2027 (Staatscourant 2026, 41699), explanatory note",
+    "sourceUrl": "https://zoek.officielebekendmakingen.nl/stcrt-2026-41699.html",
+    "referencePeriod": "2027",
+    "retrievedOn": "2026-12-22",
+    "method": "Netherlands national average (not city-specific): average nominal annual premium for the mandatory basic health insurance (basisverzekering) in 2027, calculated by the Dutch Healthcare Authority (NZa) from the actual 2027 premiums weighted by 2026 numbers of insured: €2,038 per year ÷ 12 = €169.83 per month (adult 18+; excludes the compulsory deductible (eigen risico) and supplementary cover). The 2027 premiums apply from 1 January 2027.",
+    "evidence": "De hoogte van de standaardpremie is gelijk aan de geraamde gemiddelde nominale premie die de verzekerden in 2027 voor een zorgverzekering moeten betalen (€ 2.038,–) … De geraamde gemiddelde nominale premie is berekend op basis van de werkelijke nominale premies 2027 gewogen op basis van verzekerdenaantallen 2026. De berekening is verricht door de Nederlandse Zorgautoriteit",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-11-25",
+    "why": "Insurers set premiums yearly in November for the following calendar year; VWS publishes the average in late November.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed €2,038 average nominal premium 2027 in Stcrt. 2026, 41699; 2038/12 = 169.83. Removed the unsupported 'before any collective-contract discount' claim from method (the source does not say this)."
+  },
+  {
+    "key": "milk_1l",
+    "value": 1.39,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Dirk van den Broek (Dirk) – online product page: Melkunie Halfvolle melk 1 liter",
+    "sourceUrl": "https://www.dirk.nl/boodschappen/zuivel-kaas/melk-karnemelk/melkunie%20halfvolle%20melk/6281",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Melkunie semi-skimmed fresh milk (halfvolle melk), 1 litre carton, national brand, regular shelf price at Dirk, an Amsterdam-based supermarket chain with many Amsterdam stores (Albert Heijn's site blocked automated access). Not on promotion when checked. VAT included.",
+    "evidence": "Melkunie Halfvolle melk | 1 liter | 1 39 (product data: \"Price\":1.39, EUR)",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf price; changes with dairy prices and retailer pricing.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "bread_500g",
+    "value": 1.99,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Dirk van den Broek (Dirk) – online product page: Vers afbak Polders wit 500 g",
+    "sourceUrl": "https://www.dirk.nl/boodschappen/brood-beleg-koek/brood/vers%20afbak%20polders%20wit/97760",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "White 'Polders' loaf ('Midden wit tarwebrood bereid met desem en gist', made with white wheat flour), 500 g, baked in store (vers afbak), regular shelf price at Dirk, Amsterdam-based supermarket chain. The product page does not say the loaf is sliced, so it may be sold whole rather than as a sliced loaf. Dirk's standard sliced loaves (Bakker van der Akker, e.g. Casino wit heel €1.48) do not state a weight online, so the loaf with a stated 500 g weight was used. Not on promotion when checked. VAT included.",
+    "evidence": "Vers afbak Polders wit | 500 g | 1 99 (product data: \"Price\":1.99, EUR)",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf price; changes with grain/energy costs and retailer pricing.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed white loaf, 500 g, €1.99 regular price (offerPrice 0). Method now gives Dirk's product description and says the page does not state the loaf is sliced."
+  },
+  {
+    "key": "eggs_12",
+    "value": 3.18,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Dirk van den Broek (Dirk) – online product page: Scharreleieren M-L 12 stuks",
+    "sourceUrl": "https://www.dirk.nl/boodschappen/zuivel-kaas/eieren/scharreleieren%20m-l/67593",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Barn eggs (scharreleieren), size M-L, pack of 12, regular shelf price at Dirk, Amsterdam-based supermarket chain. Not on promotion when checked. VAT included.",
+    "evidence": "Scharreleieren M-L | 12 Stuks | 3 18 (product data: \"Price\":3.18, EUR)",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf price; egg prices move with feed costs and supply.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "chicken_breast_1kg",
+    "value": 11.36,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Dirk van den Broek (Dirk) – online product page: Vleeschmeesters Kipfilet 800 g",
+    "sourceUrl": "https://www.dirk.nl/boodschappen/vlees-vis/kip-kalkoen/vleeschmeesters%20kipfilet/112179",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Fresh skinless chicken breast fillet (kipfilet), Dirk own butchery brand Vleeschmeesters, 800 g pack at the regular price €9.09 (a separate promotional 'Actie kipfilet 800 g' pack at €8.49 was not used). Per kg: €9.09 ÷ 0.8 = €11.3625, rounded to €11.36. VAT included.",
+    "evidence": "Vleeschmeesters Kipfilet | 800 g | 9 09 (product data: \"Price\":9.09, EUR)",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Supermarket shelf price; changes with poultry prices and retailer pricing.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "internet_home_monthly",
+    "value": 44.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "KPN – Tarieven van Internet, TV en opties (Combivoordeel Thuis met Internet en TV / Internet only)",
+    "sourceUrl": "https://www.kpn.com/service/ugs/tarieven-thuis",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "KPN 'Snel Internet' 100 Mbit/s home internet (unlimited data, wireless modem on loan included), standard monthly price without the time-limited welcome discount (new 2-year contracts currently pay €35 for the first 16 months). One-off connection fee €25 not included. KPN's internet-only page (https://www.kpn.com/internet/internet-only) says the 100 Mbit/s plan is offered at addresses without fibre ('Beschikbaar op adressen zonder glasvezel'); the next tier (Sneller Internet 200 Mbit/s) costs €45. KPN is the former national telecom operator and a mainstream provider in Amsterdam.",
+    "evidence": "Snel Internet - 100 Mbit/s … Prijs abonnement € 44,- /mnd* … Aansluitkosten (eenmalig) € 25,00; internet-only page: 'Nu 16 mnd €35,- /mnd Prijs zonder korting € 44,- /mnd'",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Provider list price; KPN usually indexes prices once a year (typically 1 July).",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    },
+    "checkerNote": "Confirmed €44 (Snel 100) and €45 (Sneller 200) on the tariff page and in KPN's tariff PDF per 1 November 2026. Added the URL of the internet-only page that carries the no-fibre note and the €35 welcome offer."
+  },
+  {
+    "key": "gym_monthly",
+    "value": 27.07,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Basic-Fit Nederland – lidmaatschappen (home page membership overview)",
+    "sourceUrl": "https://www.basic-fit.com/nl-nl/home",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Basic-Fit 'Comfort' membership (24/7 access to all Basic-Fit clubs in the Netherlands, including its many Amsterdam clubs), 52-week contract, billed €24.99 per 4 weeks. Monthly equivalent: €24.99 × 13 ÷ 12 = €27.07. Excludes the one-off €19.99 registration fee and the current '2 weeks free' sign-up offer. Basic-Fit is a national budget gym chain.",
+    "evidence": "Comfort (€ 24,99/4 weken) … Contract van minimaal 52 weken. Daarna per 4 weken opzegbaar. … €19,99 inschrijfkosten",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Chain list price; changes when Basic-Fit reprices memberships.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "cinema_ticket",
+    "value": 14.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Rialto Film – Ticketverkoop en prijzen",
+    "sourceUrl": "https://rialtofilm.nl/en/tickets",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Regular adult ticket at Rialto, an Amsterdam cinema with two locations (Rialto De Pijp and Rialto VU), for films and specials; €2 surcharge for films over 2.5 hours and 3D not included. Pathé (the main multiplex chain) and Kinepolis block automated access, and Vue does not publish prices in its page HTML, so this is an art-house cinema price rather than a multiplex price.",
+    "evidence": "Prijzen voor films en specials – Regulier - € 14,00",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Cinema list price; usually adjusted once a year.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "cappuccino",
+    "value": 4.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Doppio Espresso – menukaart Amsterdam Kinkerstraat (PDF)",
+    "sourceUrl": "https://cavesco.nl/docs/doppio/menukaart_kinkerstraat.pdf",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Regular cappuccino (smallest of three sizes; larger sizes €5.00 and €6.00) at Doppio Espresso, a Dutch coffee-bar chain, on the menu of its Amsterdam Kinkerstraat branch. Eat-in/take-away menu price, VAT included.",
+    "evidence": "Cappuccino 4.00 … 5.00 6.00 – Espresso met warme melk en fluweelzacht melkschuim.",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Café menu price; changes when the chain reprices its menu.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "meal_inexpensive",
+    "value": 13.7,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Burgermeester – menu (burgermeester.eu)",
+    "sourceUrl": "https://burgermeester.eu/",
+    "referencePeriod": "2026-12",
+    "retrievedOn": "2026-12-22",
+    "method": "Cheeseburger (Blonde d'Aquitaine beef, cheddar, harissa mayonnaise) as a main course at Burgermeester, an Amsterdam burger-restaurant chain with three Amsterdam locations (Jordaan, Artis, Centrum). Burger only; fries (€5.40) and drinks not included. VAT and service included as is usual in NL menu prices.",
+    "evidence": "Cheeseburger – Blonde d'Aquitaine rund, cheddar, pittige harissamayonaise – 13,7",
+    "cadence": "MARKET",
+    "nextCheck": "2027-03-22",
+    "why": "Restaurant menu price; changes when the restaurant reprices its menu.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
+      "result": "PASS"
+    }
+  },
+  {
+    "key": "intl_primary_school_annual",
+    "value": 6025.0,
+    "valueLow": null,
+    "valueHigh": null,
+    "currency": "EUR",
+    "sourceType": "OWN_RESEARCH",
+    "sourceName": "Amsterdam International Community School (AICS) – School Guide 2026/2027, 17. Financial matters, Table 1: New Students – Annual School Fees 2026-2027",
+    "sourceUrl": "https://aics.espritscholen.nl/fileadmin/aics/documents/Policies/AICS_Schoolguide_2026-2027_July.pdf",
+    "referencePeriod": "2026-27 school year",
+    "retrievedOn": "2026-12-22",
+    "method": "Total annual school fees for a new primary student in Groups 1-5 at AICS, the government-funded (DUO) international school in Amsterdam: tuition €5,505 + excursions & activities €138 + lunch supervision €363 + yearbook €19 = €6,025. Excludes the €500 deposit and €200 registration fee. Groups 6 and 7 total €6,309 and €6,230. Private international schools in Amsterdam (e.g. International School of Amsterdam) charge much more.",
+    "evidence": "Table 1: New Students - Annual School Fees 2026-2027 … Primary Group 1-5 … Tuition Fees € 5.505,00 … Total School Fees € 6.025,00",
+    "cadence": "SCHEDULED",
+    "nextCheck": "2027-07-15",
+    "why": "Fees are set annually for each school year; the 2027-28 school guide is expected mid-2027.",
+    "factCheck": {
+      "checkedOn": "2026-12-22",
       "result": "PASS"
     }
   }
