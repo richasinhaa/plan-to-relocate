@@ -1,5 +1,5 @@
 {
-  "_note": "Title rewrites for articles not yet published. On deploy, a draft (or article in review) whose title is still exactly \"from\" gets \"to\"; a title changed in the admin, and every published article, is left alone.",
+  "_note": "Title rewrites. On deploy, an article whose title is still exactly \"from\" gets \"to\" (drafts and published articles; the URL never changes and a published article keeps its old title as a revision). A title changed in the admin is left alone.",
   "titles": {
     "1-salary-to-live-comfortably-london": {
       "from": "How much do you need to earn to live in London when you share a flat?",

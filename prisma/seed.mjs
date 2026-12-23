@@ -228,7 +228,7 @@ async function main() {
   console.log(`Official cost figures: ${JSON.stringify(await importCosts(prisma))}`);
   console.log(`City comparisons: ${JSON.stringify(await importComparisons(prisma))}`);
   console.log(`Figure updates: ${JSON.stringify(await importUpdates(prisma))}`);
-  console.log(`Draft titles: ${JSON.stringify(await importTitles(prisma))}`);
+  console.log(`Titles: ${JSON.stringify(await importTitles(prisma))}`);
   console.log(`Figure register: ${JSON.stringify(await importFigures(prisma))}`);
   await ensureBylines();
   await openSections();
