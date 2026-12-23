@@ -1,0 +1,265 @@
+{
+  "article": "63-salary-to-live-comfortably-vancouver",
+  "figures": [
+    {
+      "label": "Vacant one-bedroom average rent, Vancouver CMA",
+      "quote": "renting for an average of CAD 1,965 a month",
+      "value": "CAD 1,965",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "Rent table row: one bedroom (all, occupied, vacant, condo)",
+      "quote": "| One bedroom | CAD 1,841 | CAD 1,836 | CAD 1,965 | CAD 2,108 |",
+      "value": "CAD 1,841 / 1,836 / 1,965 / 2,108",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "Rent table row: studio",
+      "quote": "| Studio | CAD 1,668 | CAD 1,662 | CAD 1,818 | suppressed |",
+      "value": "CAD 1,668 / 1,662 / 1,818",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "Rent table row: two bedrooms",
+      "quote": "| Two bedrooms | CAD 2,419 | CAD 2,406 | CAD 2,789 | CAD 2,960 |",
+      "value": "CAD 2,419 / 2,406 / 2,789 / 2,960",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "Rent table row: three bedrooms or more",
+      "quote": "| Three bedrooms or more | CAD 3,065 | CAD 3,039 | CAD 3,660 | CAD 3,802 (low reliability) |",
+      "value": "CAD 3,065 / 3,039 / 3,660 / 3,802",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "Vacant vs occupied gap (two- and three-bedroom)",
+      "quote": "Vacant two-bedrooms averaged about 16% more than occupied ones, and vacant three-bedrooms about 20% more",
+      "value": "16% / 20%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "Vacancy rates, purpose-built and condo",
+      "quote": "the purpose-built vacancy rate across the CMA was 3.6%, against 3.7% a year earlier",
+      "value": "3.6% (3.7% in 2025); condo 1.5% to 2.9%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "Take-home target, renting a vacant one-bedroom alone",
+      "quote": "| Single, vacant purpose-built one-bedroom | CAD 1,965 | CAD 5,895 | CAD 70,740 |",
+      "value": "CAD 70,740 a year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "Take-home target, sharer (vacant two-bedroom)",
+      "quote": "| Sharer, half a vacant purpose-built two-bedroom | CAD 1,394.50 | CAD 4,183.50 | CAD 50,202 |",
+      "value": "CAD 50,202 a year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "Take-home target, family (vacant three-bedroom)",
+      "quote": "| Family, vacant purpose-built three-bedroom or larger | CAD 3,660 | CAD 10,980 | CAD 131,760 |",
+      "value": "CAD 131,760 a year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "Area table: West End/Downtown vacant rents",
+      "quote": "| West End/Downtown (Zones 1–3) | CAD 2,283 | CAD 82,188 | CAD 3,250 |",
+      "value": "CAD 2,283 / 3,250",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "Area table: City of Vancouver vacant rents",
+      "quote": "| City of Vancouver (Zones 1–10) | CAD 2,097 | CAD 75,492 | CAD 3,103 |",
+      "value": "CAD 2,097 / 3,103",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "Area table: Burnaby vacant rents",
+      "quote": "| Burnaby (Zones 12–14) | CAD 1,766 | CAD 63,576 | CAD 2,343 |",
+      "value": "CAD 1,766 / 2,343",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx?rev=28ea5a7c-f741-45c0-bd49-59def6404ce4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city data tables in December; next update with the October 2027 survey"
+    },
+    {
+      "label": "B.C. rent increase limits 2026 and 2027",
+      "quote": "set the limit at 2.3% for 2026 and 2.2% for 2027",
+      "value": "2.3% / 2.2%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/rent-rtb/rent-increases",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "The Residential Tenancy Branch announces the next year's limit each fall"
+    },
+    {
+      "label": "B.C. lowest tax rate 2026",
+      "quote": "| Up to CAD 50,363 | 5.60% |",
+      "value": "5.60% up to CAD 50,363",
+      "asOf": "2026-04-17",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "B.C. rates can change in each February provincial budget; brackets frozen 2027-2030 under Budget 2026"
+    },
+    {
+      "label": "B.C. top tax rate 2026",
+      "quote": "| Over CAD 265,545 | 20.50% |",
+      "value": "20.50% over CAD 265,545",
+      "asOf": "2026-04-17",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "B.C. rates can change in each February provincial budget"
+    },
+    {
+      "label": "B.C. 2026 middle brackets",
+      "quote": "| CAD 100,728.01 to CAD 115,648 | 10.50% |",
+      "value": "10.50%",
+      "asOf": "2026-04-17",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "B.C. rates can change in each February provincial budget"
+    },
+    {
+      "label": "B.C. basic personal amount 2026",
+      "quote": "for 2026 is CAD 13,216",
+      "value": "CAD 13,216",
+      "asOf": "2026-04-20",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/basic",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Indexed each tax year; 2027 amount published with the B.C. budget"
+    },
+    {
+      "label": "B.C. renter's tax credit maximum and 2026 thresholds",
+      "quote": "For 2026 it shrinks by 2% of adjusted income above CAD 66,189 and reaches zero at CAD 86,189",
+      "value": "CAD 400 max; CAD 66,189 / 86,189",
+      "asOf": "2026-01-12",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/renters-tax-credit",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-01",
+      "why": "Income threshold is indexed each year; 2027 values usually posted early in the year"
+    },
+    {
+      "label": "TransLink adult monthly passes",
+      "quote": "an adult monthly pass costs CAD 117.20 for one zone, CAD 156.70 for two and CAD 211.65 for three",
+      "value": "CAD 117.20 / 156.70 / 211.65",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.translink.ca/transit-fares/pricing-and-fare-zones",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-01",
+      "why": "TransLink fares usually change on July 1"
+    },
+    {
+      "label": "Metro Vancouver childcare median fee, 18-36 months",
+      "quote": "a median monthly fee of CAD 1,785 for group care of children aged 18 to 36 months",
+      "value": "CAD 1,785 a month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/assets/gov/family-and-social-supports/child-care/childcarebc-programs/ccfri/ccfri_funding_guidelines_26_27.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "B.C. publishes new CCFRI guidelines and median fees for each April-March funding year"
+    },
+    {
+      "label": "CCFRI maximum toddler fee reduction",
+      "quote": "reduce parent fees by up to CAD 900 a month for a full-time toddler",
+      "value": "CAD 900 a month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/assets/gov/family-and-social-supports/child-care/childcarebc-programs/ccfri/ccfri_funding_guidelines_26_27.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "Set in each year's CCFRI funding guidelines"
+    },
+    {
+      "label": "Vancouver CMA median employment income, full-year full-time",
+      "quote": "in the Vancouver CMA at CAD 72,500 for 2024",
+      "value": "CAD 72,500",
+      "asOf": "2026-04-29",
+      "sourceUrl": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110024001",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Statistics Canada adds a new reference year to table 11-10-0240-01 each spring"
+    },
+    {
+      "label": "B.C. unemployment rate, November 2026",
+      "quote": "put B.C.'s unemployment rate at 5.9%",
+      "value": "5.9%",
+      "asOf": "2026-12-04",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-15",
+      "why": "Labour Force Survey is released monthly"
+    },
+    {
+      "label": "Canada average hourly wage, November 2026",
+      "quote": "average hourly wages for employees across Canada at CAD 37.88, up 2.4% on a year earlier",
+      "value": "CAD 37.88 (+2.4%)",
+      "asOf": "2026-12-04",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-15",
+      "why": "Labour Force Survey is released monthly"
+    },
+    {
+      "label": "Canada CPI and shelter inflation, November 2026",
+      "quote": "rose 2.4% year over year nationally, with shelter up 1.4%",
+      "value": "2.4% / 1.4%",
+      "asOf": "2026-12-14",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-25",
+      "why": "CPI is released monthly"
+    }
+  ]
+}

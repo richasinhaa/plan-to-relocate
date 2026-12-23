@@ -1,0 +1,155 @@
+{
+  "article": "80-register-gp-uk-newcomer",
+  "figures": [
+    {
+      "label": "IHS standard rate",
+      "quote": "£1,035 a year for most applicants",
+      "value": "£1,035/year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "Set by Home Office fees regulations; can change with a new statutory instrument"
+    },
+    {
+      "label": "IHS reduced rate",
+      "quote": "£776 a year for students, their dependents, Youth Mobility Scheme applicants and anyone under 18",
+      "value": "£776/year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "Set by Home Office fees regulations"
+    },
+    {
+      "label": "Online form time",
+      "quote": "The NHS estimates about 15 minutes per person",
+      "value": "15 minutes",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "NHS guidance can change"
+    },
+    {
+      "label": "Registration confirmation time",
+      "quote": "You should usually hear within 5 days",
+      "value": "5 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "NHS guidance can change"
+    },
+    {
+      "label": "Temporary patient period",
+      "quote": "register as a temporary patient for up to 3 months",
+      "value": "3 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Long-standing GP contract rule"
+    },
+    {
+      "label": "Immediate treatment if temporary refused",
+      "quote": "receive any treatment you need immediately for up to 14 days",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Long-standing GP contract rule"
+    },
+    {
+      "label": "Refusal letter deadline",
+      "quote": "the surgery must write to you within 14 days to explain why",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Long-standing GP contract rule"
+    },
+    {
+      "label": "Children registered by parent",
+      "quote": "children under 16 are usually registered by a parent or guardian",
+      "value": "under 16",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "NHS guidance"
+    },
+    {
+      "label": "Prescription charge England",
+      "quote": "gives the charge in England as £9.90 per item",
+      "value": "£9.90",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "England's prescription charge is set each April"
+    },
+    {
+      "label": "PPC 3-month price",
+      "quote": "| 3-month PPC | £32.05 |",
+      "value": "£32.05",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "PPC prices are set each April"
+    },
+    {
+      "label": "PPC 12-month price",
+      "quote": "| 12-month PPC | £114.50 |",
+      "value": "£114.50",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "PPC prices are set each April"
+    },
+    {
+      "label": "Overseas visitor charge rate",
+      "quote": "charged for NHS secondary (hospital) care at 150% of the standard NHS rate",
+      "value": "150%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/visiting-or-moving-to-england/visitors-from-outside-the-european-economic-area-eea/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set in NHS charging regulations"
+    },
+    {
+      "label": "NHS debt reporting threshold",
+      "quote": "unpaid NHS debts of £500 or more, outstanding for at least 2 months",
+      "value": "£500; 2 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/visiting-or-moving-to-england/visitors-from-outside-the-european-economic-area-eea/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set in NHS charging rules"
+    },
+    {
+      "label": "NHS number length",
+      "quote": "describes it as a 10-digit number",
+      "value": "10 digits",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/online-services/find-nhs-number/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Format does not change"
+    },
+    {
+      "label": "Visa length for IHS entitlement",
+      "quote": "moved to England on a visa of more than six months",
+      "value": "more than 6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/visiting-or-moving-to-england/moving-to-england-from-outside-the-european-economic-area-eea/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Threshold in IHS rules"
+    }
+  ]
+}

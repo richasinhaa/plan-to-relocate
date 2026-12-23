@@ -1,0 +1,95 @@
+{
+  "article": "81-medicare-newcomers-australia",
+  "figures": [
+    {
+      "label": "Health Insurance Act compilation date",
+      "quote": "the compilation in force from November 4, 2026",
+      "value": "Compilation No. 138, November 4, 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A00101/latest/text",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "The Act is amended and recompiled several times a year; eligibility definitions could change"
+    },
+    {
+      "label": "Number of reciprocal agreement countries",
+      "quote": "visitors from 11 reciprocal agreement countries",
+      "value": "11",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/overseas/index.htm",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "New agreements can be signed or old ones ended"
+    },
+    {
+      "label": "Minimum annual benefit limit for condition 8501 cover",
+      "quote": "a global benefit limit of at least AUD 1,000,000 per person per year",
+      "value": "AUD 1,000,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/adequate-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Home Affairs guidance can be revised"
+    },
+    {
+      "label": "Maximum waiting periods recommended",
+      "quote": "maximum waiting periods of 12 months for pre-existing conditions and for pregnancy and birth",
+      "value": "12 months / 0 months (2-year policies) / 2 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/adequate-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Tied to the OSHC Deed, which the government renegotiates"
+    },
+    {
+      "label": "Premium arrears allowance",
+      "quote": "insurers generally allow 60 days of arrears before ending a membership",
+      "value": "60 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/adequate-health-insurance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Industry rule described by Home Affairs; rarely changes"
+    },
+    {
+      "label": "Overseas visitor hospital cost",
+      "quote": "generally higher than $1,000 a day",
+      "value": "over AUD 1,000 per day",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/overseas/index.htm",
+      "cadence": "MARKET",
+      "nextCheck": "2027-06-23",
+      "why": "Hospital charges rise over time; undated guidance"
+    },
+    {
+      "label": "Medicare enrollment visit timing",
+      "quote": "seven to 10 day timing Home Affairs suggests",
+      "value": "7 to 10 days after arrival",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/health-and-wellbeing",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Settlement guidance can be revised"
+    },
+    {
+      "label": "Lifetime Health Cover loading rate",
+      "quote": "you pay a 2% loading for each year you are over 30, up to 70%",
+      "value": "2% per year over 30, maximum 70%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/surcharges_incentives/lifetime_health_cover.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Private Health Insurance Act; rarely changes"
+    },
+    {
+      "label": "LHC base day for new migrants",
+      "quote": "the later of the July 1 following your 31st birthday or the first anniversary of your full Medicare registration",
+      "value": "later of July 1 after 31st birthday or 1st anniversary of Medicare registration",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/surcharges_incentives/lifetime_health_cover.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in law; rarely changes"
+    }
+  ]
+}

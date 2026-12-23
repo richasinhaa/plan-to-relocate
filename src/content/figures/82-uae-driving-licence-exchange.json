@@ -1,0 +1,185 @@
+{
+  "article": "82-uae-driving-licence-exchange",
+  "figures": [
+    {
+      "label": "Countries eligible for exchange",
+      "quote": "one of 60 countries on its exchange list",
+      "value": "60",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=121",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RTA adds or removes countries"
+    },
+    {
+      "label": "Exception countries",
+      "quote": "For 20 of them, which the RTA calls the exception countries",
+      "value": "20",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=121",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RTA adds or removes countries"
+    },
+    {
+      "label": "Exchange total fee",
+      "quote": "| **Total** | **1,050** |",
+      "value": "AED 1,050",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=121",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Dubai Government fee schedule"
+    },
+    {
+      "label": "Exchange license fee",
+      "quote": "| Driving license | 600 |",
+      "value": "AED 600",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=121",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Dubai Government fee schedule"
+    },
+    {
+      "label": "Traffic file fee",
+      "quote": "| Traffic file | 200 |",
+      "value": "AED 200",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=121",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Dubai Government fee schedule"
+    },
+    {
+      "label": "Eye test fee range",
+      "quote": "costs between AED 140 and AED 180 depending on the center",
+      "value": "AED 140-180",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=121",
+      "cadence": "MARKET",
+      "nextCheck": "2027-06-23",
+      "why": "Set by test centers within RTA range"
+    },
+    {
+      "label": "Eye test validity",
+      "quote": "a result stays valid for three years",
+      "value": "3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=617",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "RTA rule; rarely changes"
+    },
+    {
+      "label": "Printed license delivery fees",
+      "quote": "at AED 20 standard, AED 35 same day or AED 50 within two hours",
+      "value": "AED 20 / 35 / 50",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=121",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RTA delivery charges"
+    },
+    {
+      "label": "Singapore exchange total",
+      "quote": "puts the total at AED 1,070, including an AED 400 instant knowledge test",
+      "value": "AED 1,070 / AED 400",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=122",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Dubai Government fee schedule"
+    },
+    {
+      "label": "Minimum age to exchange",
+      "quote": "you must be at least 18 to exchange a license",
+      "value": "18",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/transportation/Driving-and-licensing/get-a-driving-licence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal traffic law"
+    },
+    {
+      "label": "New license validity",
+      "quote": "valid for one year if you are under 21 and two years if you are 21 or older",
+      "value": "1 year / 2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/transportation/Driving-and-licensing/get-a-driving-licence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal traffic law"
+    },
+    {
+      "label": "Renewed license validity for expatriates",
+      "quote": "Renewed licenses for expatriate residents over 21 last five years",
+      "value": "5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/transportation/Driving-and-licensing/get-a-driving-licence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal traffic law"
+    },
+    {
+      "label": "Training sessions with an older license",
+      "quote": "20, if the license was issued more than five years ago",
+      "value": "20 / 30 / 40 sessions",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=617",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RTA training rules"
+    },
+    {
+      "label": "New license fees",
+      "quote": "AED 300 at 21 or older, AED 100 under 21",
+      "value": "AED 300 / AED 100",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=617",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Dubai Government fee schedule"
+    },
+    {
+      "label": "Learning permit fee",
+      "quote": "a learning permit (AED 100 for a car)",
+      "value": "AED 100",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=617",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Dubai Government fee schedule"
+    },
+    {
+      "label": "Automatic to manual permit change",
+      "quote": "switching a learning permit from automatic to manual costs AED 220",
+      "value": "AED 220",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=617",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Dubai Government fee schedule"
+    },
+    {
+      "label": "File suspension period",
+      "quote": "If you take no official test for six months",
+      "value": "6 months / 4 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=617",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RTA training rules"
+    },
+    {
+      "label": "Temporary license validity",
+      "quote": "valid for seven days",
+      "value": "7 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?serviceId=617",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "RTA process rule"
+    }
+  ]
+}

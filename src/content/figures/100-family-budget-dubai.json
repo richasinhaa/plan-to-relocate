@@ -1,0 +1,205 @@
+{
+  "article": "100-family-budget-dubai",
+  "figures": [
+    {
+      "label": "JVC two-bedroom average rent",
+      "quote": "it lists AED 98,051 a year in JVC",
+      "value": "AED 98,051/yr",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.engelvoelkers.com/ae/en/resources/what-is-the-average-apartment-rental-in-dubai",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Property Monitor averages are republished as the market moves"
+    },
+    {
+      "label": "Dubai Sports City two-bedroom rent",
+      "quote": "AED 82,185 in Dubai Sports City",
+      "value": "AED 82,185/yr",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.engelvoelkers.com/ae/en/resources/what-is-the-average-apartment-rental-in-dubai",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Market estimate updated by the agency"
+    },
+    {
+      "label": "Dubai Hills Estate two-bedroom rent",
+      "quote": "AED 141,122 in Dubai Hills Estate",
+      "value": "AED 141,122/yr",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.engelvoelkers.com/ae/en/resources/what-is-the-average-apartment-rental-in-dubai",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Market estimate updated by the agency"
+    },
+    {
+      "label": "Dubai housing fee",
+      "quote": "Dubai tenants pay Dubai Municipality a housing fee of 5% of the yearly rent",
+      "value": "5%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Municipal fee; rarely changes"
+    },
+    {
+      "label": "Broker commission cap",
+      "quote": "up to 5% of the total rent, per the u.ae leasing page",
+      "value": "up to 5%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Portal guidance can be revised"
+    },
+    {
+      "label": "Primary tuition, example school",
+      "quote": "| Year 1 to Year 6 | AED 50,099 | AED 20,039 | AED 15,030 |",
+      "value": "AED 50,099/yr",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gemswellingtonacademy-dso.com/en/tuition-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "KHDA approves fees once a year for the next academic year"
+    },
+    {
+      "label": "Nursery fee, example school",
+      "quote": "| Nursery, 2 to 3 years (five days, 7:30am to 3:30pm) | AED 45,428 | AED 18,168 | AED 13,630 |",
+      "value": "AED 45,428/yr",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gemswellingtonacademy-dso.com/en/tuition-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Set annually for the academic year"
+    },
+    {
+      "label": "Year 8 tuition, example school",
+      "quote": "| Year 8 | AED 79,045 | AED 31,625 | AED 23,710 |",
+      "value": "AED 79,045/yr",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gemswellingtonacademy-dso.com/en/tuition-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Set annually for the academic year"
+    },
+    {
+      "label": "School application fee",
+      "quote": "AED 525 per child at the example school",
+      "value": "AED 525",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gemswellingtonacademy-dso.com/en/tuition-fees",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-05-01",
+      "why": "School can change its admission charges"
+    },
+    {
+      "label": "School registration deposit",
+      "quote": "10% of the year's tuition per child at the example school",
+      "value": "10%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gemswellingtonacademy-dso.com/en/tuition-fees",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-05-01",
+      "why": "School/KHDA policy can change"
+    },
+    {
+      "label": "Dubai private school fee freeze 2026-27",
+      "quote": "private school fees in Dubai would stay unchanged for the 2026-27 academic year",
+      "value": "no increase in 2026-27",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://gulfnews.com/uae/education/dubai-announces-no-private-school-fee-hike-for-202627-khda-confirms-1.500550081",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Decision on 2027-28 fees expected in spring 2027"
+    },
+    {
+      "label": "DEWA electricity slabs",
+      "quote": "AED 0.23 per kWh up to 2,000 kWh and AED 0.28 from 2,001 to 4,000 kWh",
+      "value": "AED 0.23 / 0.28 per kWh",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.propertyfinder.ae/blog/dewa-calculator/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DEWA can revise tariffs"
+    },
+    {
+      "label": "DEWA fuel surcharge",
+      "quote": "with a fuel surcharge of AED 0.06 per kWh",
+      "value": "AED 0.06/kWh",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.propertyfinder.ae/blog/dewa-calculator/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Surcharge changes periodically"
+    },
+    {
+      "label": "Dubai dependents insurance rule",
+      "quote": "sponsors must insure their resident dependents",
+      "value": "rule",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Portal guidance can be revised"
+    },
+    {
+      "label": "Essential Benefits Plan index rates",
+      "quote": "The 20 insurers listed range from AED 643 to AED 826, with a median of AED 725",
+      "value": "AED 643–826, median 725",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/Home/DHAPIResults",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "DHA re-approves participating insurers each year"
+    },
+    {
+      "label": "nol 30-day all-zones pass",
+      "quote": "lists a Silver 30-day all-zones pass at AED 350",
+      "value": "AED 350",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RTA fare changes are irregular"
+    },
+    {
+      "label": "nol 30-day 2-zone pass",
+      "quote": "A 2-zone pass is AED 230",
+      "value": "AED 230",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RTA fare changes are irregular"
+    },
+    {
+      "label": "Children 5 and under ride free",
+      "quote": "Children aged 5 and under travel free on every card type",
+      "value": "free",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RTA fare rules can change"
+    },
+    {
+      "label": "Special 95 petrol price",
+      "quote": "listed Special 95 petrol at AED 3.16 a litre",
+      "value": "AED 3.16/litre",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.adnocdistribution.ae/en/consumer-fuel",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "UAE retail fuel prices are reset monthly"
+    },
+    {
+      "label": "No UAE personal income tax",
+      "quote": "does not levy income tax on individuals",
+      "value": "0%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal tax policy; rarely changes"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "article": "64-salary-to-live-comfortably-melbourne",
+  "figures": [
+    {
+      "label": "Melbourne median weekly rent (Cotality, June 2026)",
+      "quote": "Melbourne's median rent was AUD 641 a week in June 2026",
+      "value": "AUD 641 a week",
+      "asOf": "2026-07-09",
+      "sourceUrl": "https://www.cotality.com/au/insights/articles/rental-growth-accelerates-annually-as-perth-and-brisbane-close-the-gap-to-sydney",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-20",
+      "why": "Cotality publishes a quarterly rental review about 10 days after each quarter; replace with Homes Victoria official medians when reachable"
+    },
+    {
+      "label": "Sydney median rent and gap (Cotality, June 2026)",
+      "quote": "a median of AUD 641 a week for Melbourne, AUD 200 below Sydney's AUD 841",
+      "value": "AUD 841; gap AUD 200",
+      "asOf": "2026-07-09",
+      "sourceUrl": "https://www.cotality.com/au/insights/articles/rental-growth-accelerates-annually-as-perth-and-brisbane-close-the-gap-to-sydney",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-20",
+      "why": "Cotality publishes a quarterly rental review about 10 days after each quarter; replace with Homes Victoria official medians when reachable"
+    },
+    {
+      "label": "Ladder row at the median rent",
+      "quote": "| AUD 641 (Cotality median, June 2026) | AUD 99,996 | about AUD 133,100 | about AUD 59,600 |",
+      "value": "AUD 133,100 / AUD 59,600",
+      "asOf": "2026-07-09",
+      "sourceUrl": "https://www.cotality.com/au/insights/articles/rental-growth-accelerates-annually-as-perth-and-brisbane-close-the-gap-to-sydney",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-20",
+      "why": "Cotality publishes a quarterly rental review about 10 days after each quarter; replace with Homes Victoria official medians when reachable"
+    },
+    {
+      "label": "Sharer gross salary target",
+      "quote": "each needs AUD 49,998 a year after tax, or a gross salary of about **AUD 59,600**",
+      "value": "AUD 59,600",
+      "asOf": "2026-07-09",
+      "sourceUrl": "https://www.cotality.com/au/insights/articles/rental-growth-accelerates-annually-as-perth-and-brisbane-close-the-gap-to-sydney",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-20",
+      "why": "Cotality publishes a quarterly rental review about 10 days after each quarter; replace with Homes Victoria official medians when reachable"
+    },
+    {
+      "label": "Homes Victoria latest edition (DataVic)",
+      "quote": "lists the June quarter 2026 tables as the latest edition, last updated on November 4, 2026",
+      "value": "June quarter 2026",
+      "asOf": "2026-11-04",
+      "sourceUrl": "https://discover.data.vic.gov.au/dataset/rental-report-quarterly-data-tables",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-15",
+      "why": "Homes Victoria adds a new quarter of rent tables a few months after each quarter ends"
+    },
+    {
+      "label": "2026-27 resident tax rates",
+      "quote": "15% to AUD 45,000, 30% to AUD 135,000, 37% to AUD 190,000 and 45% above that",
+      "value": "15% / 30% / 37% / 45%",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-15",
+      "why": "Federal resident rates change on July 1; the 15% rate is legislated to become 14% from 2027-28"
+    },
+    {
+      "label": "Tax-free threshold",
+      "quote": "above the AUD 18,200 tax-free threshold",
+      "value": "AUD 18,200",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-15",
+      "why": "Federal resident rates change on July 1; the 15% rate is legislated to become 14% from 2027-28"
+    },
+    {
+      "label": "Lowest rate falls to 14% from 2027-28",
+      "quote": "The lowest rate is already legislated to fall to 14% from 2027–28",
+      "value": "14% from July 1, 2027",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-15",
+      "why": "Federal resident rates change on July 1; the 15% rate is legislated to become 14% from 2027-28"
+    },
+    {
+      "label": "Medicare levy rate",
+      "quote": "adds a levy of 2% of taxable income",
+      "value": "2%",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03351/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-15",
+      "why": "Set in the Medicare Levy Act; rate has been 2% for years but check each compilation"
+    },
+    {
+      "label": "Tax table row at the full-time median salary",
+      "quote": "| AUD 88,475 | AUD 17,062 | AUD 1,770 | AUD 69,643 | AUD 1,339 |",
+      "value": "AUD 69,643 take-home",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-15",
+      "why": "Federal resident rates change on July 1; the 15% rate is legislated to become 14% from 2027-28"
+    },
+    {
+      "label": "Tax table row at AUD 100,000",
+      "quote": "| AUD 100,000 | AUD 20,520 | AUD 2,000 | AUD 77,480 | AUD 1,490 |",
+      "value": "AUD 77,480 take-home",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-15",
+      "why": "Federal resident rates change on July 1; the 15% rate is legislated to become 14% from 2027-28"
+    },
+    {
+      "label": "Victorian bond cap threshold",
+      "quote": "that limit does not apply once the weekly rent is more than AUD 900",
+      "value": "AUD 900 a week",
+      "asOf": "2026-09-28",
+      "sourceUrl": "https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/bond/bond-payments-and-amounts",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-28",
+      "why": "Set by Victorian renting law; changes only with legislation"
+    },
+    {
+      "label": "myki half-price period end",
+      "quote": "apply only up to and including January 1, 2027",
+      "value": "January 1, 2027",
+      "asOf": "2026-10-13",
+      "sourceUrl": "https://www.vic.gov.au/sites/default/files/2026-10/Victorian-Fares-and-Ticketing-Conditions-for-13.10.2026.docx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Half-price Schedule 1A fares end January 1, 2027; standard fares usually reviewed each January"
+    },
+    {
+      "label": "Standard 7-day myki pass and pass day rate",
+      "quote": "AUD 57 for a 7-day Zone 1+2 pass, or AUD 6.84 a day on a 28- to 325-day pass",
+      "value": "AUD 57 / AUD 6.84 a day",
+      "asOf": "2026-10-13",
+      "sourceUrl": "https://www.vic.gov.au/sites/default/files/2026-10/Victorian-Fares-and-Ticketing-Conditions-for-13.10.2026.docx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Victorian fares are usually indexed each January"
+    },
+    {
+      "label": "Electricity price rise, national CPI",
+      "quote": "electricity prices nationally rose 25.2% in the year to October 2026",
+      "value": "25.2%",
+      "asOf": "2026-11-25",
+      "sourceUrl": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-10",
+      "why": "ABS releases the monthly CPI about four weeks after each month"
+    },
+    {
+      "label": "Greater Melbourne median weekly earnings, full-time",
+      "quote": "put median weekly earnings for full-time employees in Greater Melbourne at about AUD 1,701",
+      "value": "AUD 1,701 a week",
+      "asOf": "2025-12-12",
+      "sourceUrl": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/employee-earnings/aug-2025/63370_Table02.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-01",
+      "why": "ABS lists the next Employee Earnings release date as unknown (checked December 23, 2026); the series is usually published each December"
+    },
+    {
+      "label": "Greater Melbourne median weekly earnings, all employees",
+      "quote": "Including part-time workers, the median was AUD 1,400 a week",
+      "value": "AUD 1,400 a week",
+      "asOf": "2025-12-12",
+      "sourceUrl": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/employee-earnings/aug-2025/63370_Table02.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-01",
+      "why": "ABS lists the next Employee Earnings release date as unknown (checked December 23, 2026); the series is usually published each December"
+    },
+    {
+      "label": "Victoria and Australia full-time adult AWOTE, May 2026",
+      "quote": "AUD 2,041.10 a week for full-time adults in Victoria, against AUD 2,083.70 nationally",
+      "value": "AUD 2,041.10 / AUD 2,083.70",
+      "asOf": "2026-08-13",
+      "sourceUrl": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/average-weekly-earnings-australia/may-2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-25",
+      "why": "Next Average Weekly Earnings release (November 2026) is due February 25, 2027"
+    },
+    {
+      "label": "Melbourne CPI and housing group, October 2026",
+      "quote": "Melbourne's prices up 4.4% in the 12 months to October 2026",
+      "value": "4.4%",
+      "asOf": "2026-11-25",
+      "sourceUrl": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-10",
+      "why": "ABS releases the monthly CPI about four weeks after each month"
+    },
+    {
+      "label": "Melbourne housing CPI and national rents",
+      "quote": "with its housing group up 4.2%. Rents nationally rose 3.5%",
+      "value": "4.2% / 3.5%",
+      "asOf": "2026-11-25",
+      "sourceUrl": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-10",
+      "why": "ABS releases the monthly CPI about four weeks after each month"
+    },
+    {
+      "label": "Low income tax offset at the sharer salary",
+      "quote": "At AUD 59,600 it would be worth about AUD 106 a year",
+      "value": "AUD 106 (max AUD 700; nil from AUD 66,667)",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A05138/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_2/document_2.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-15",
+      "why": "Offset amounts are set in the Income Tax Assessment Act 1997 and can change in a federal budget; check each July 1 compilation"
+    }
+  ]
+}

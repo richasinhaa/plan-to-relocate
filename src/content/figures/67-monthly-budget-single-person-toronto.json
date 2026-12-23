@@ -1,0 +1,225 @@
+{
+  "article": "67-monthly-budget-single-person-toronto",
+  "figures": [
+    {
+      "label": "GTA condo 1-bed average rent",
+      "quote": "rented condos averaged CAD 2,285 for a one-bedroom",
+      "value": "CAD 2,285",
+      "asOf": "2026-10-01",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city tables in December"
+    },
+    {
+      "label": "GTA condo 2-bed average rent",
+      "quote": "CAD 2,829 for a two-bedroom",
+      "value": "CAD 2,829",
+      "asOf": "2026-10-01",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city tables in December"
+    },
+    {
+      "label": "Purpose-built 1-bed, zone 1",
+      "quote": "A one-bedroom averaged CAD 2,005 in CMHC's zone 1",
+      "value": "CAD 2,005",
+      "asOf": "2026-10-01",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city tables in December"
+    },
+    {
+      "label": "Purpose-built 1-bed, rest of Toronto",
+      "quote": "CAD 1,633 across the rest of the city",
+      "value": "CAD 1,633",
+      "asOf": "2026-10-01",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "CMHC surveys rents each October and publishes city tables in December"
+    },
+    {
+      "label": "TTC 47-fare monthly cap",
+      "quote": "for 47 eligible TTC fares in a calendar month",
+      "value": "47 fares",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "TTC fares are set in the city budget, usually early in the year"
+    },
+    {
+      "label": "TTC adult PRESTO fare",
+      "quote": "An adult fare on PRESTO or a tapped card is CAD 3.30",
+      "value": "CAD 3.30",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "TTC fares are set in the city budget, usually early in the year"
+    },
+    {
+      "label": "TTC cash fare",
+      "quote": "Cash fares are CAD 3.35",
+      "value": "CAD 3.35",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "TTC fares are set in the city budget, usually early in the year"
+    },
+    {
+      "label": "TTC Adult 12-Month Pass",
+      "quote": "Adult 12-Month Pass at CAD 143.00 a month",
+      "value": "CAD 143.00/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "TTC fares are set in the city budget, usually early in the year"
+    },
+    {
+      "label": "TTC post-secondary monthly pass",
+      "quote": "separate CAD 128.15 post-secondary pass",
+      "value": "CAD 128.15",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "TTC fares are set in the city budget, usually early in the year"
+    },
+    {
+      "label": "PRESTO card price",
+      "quote": "A PRESTO card itself costs CAD 4",
+      "value": "CAD 4",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "TTC fares are set in the city budget, usually early in the year"
+    },
+    {
+      "label": "Food basket, man 31-50",
+      "quote": "for one man aged 31 to 50 at **CAD 412**",
+      "value": "CAD 412/month",
+      "asOf": "2025-05-31",
+      "sourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/52182614-1f0b-42be-aca4-3f86dc8e004c/resource/6e6502dc-e5e8-4540-8cd4-42b56f2a414e/download/2025-income-scenarios-with-canada-mortgage-and-housing-corporation-average-rent.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-23",
+      "why": "City publishes new Nutritious Food Basket scenarios once a year"
+    },
+    {
+      "label": "Food basket, man 19-30",
+      "quote": "one man aged 19 to 30 at **CAD 436**",
+      "value": "CAD 436/month",
+      "asOf": "2025-05-31",
+      "sourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/52182614-1f0b-42be-aca4-3f86dc8e004c/resource/6e6502dc-e5e8-4540-8cd4-42b56f2a414e/download/2025-income-scenarios-with-canada-mortgage-and-housing-corporation-average-rent.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-23",
+      "why": "City publishes new Nutritious Food Basket scenarios once a year"
+    },
+    {
+      "label": "Food basket family of four 2026",
+      "quote": "puts the 2026 basket for a family of four at CAD 1,242 a month",
+      "value": "CAD 1,242/month",
+      "asOf": "2026-08-12",
+      "sourceUrl": "https://www.toronto.ca/community-people/health-wellness-care/health-programs-advice/nutrition-food-basket/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-08-12",
+      "why": "Updated yearly by Toronto Public Health"
+    },
+    {
+      "label": "Minimum-wage shortfall",
+      "quote": "would need an extra CAD 697 a month",
+      "value": "CAD 697/month",
+      "asOf": "2026-08-12",
+      "sourceUrl": "https://www.toronto.ca/community-people/health-wellness-care/health-programs-advice/nutrition-food-basket/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-08-12",
+      "why": "Updated yearly by the City"
+    },
+    {
+      "label": "OEB time-of-use prices",
+      "quote": "9.1¢ per kWh off-peak (weekday evenings and nights, all weekend), 14.6¢ mid-peak and 18.9¢ on-peak",
+      "value": "9.1 / 14.6 / 18.9 ¢/kWh",
+      "asOf": "2026-11-01",
+      "sourceUrl": "https://www.oeb.ca/consumer-information-and-protection/electricity-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-02",
+      "why": "OEB resets regulated prices every November 1"
+    },
+    {
+      "label": "OEB tiered prices",
+      "quote": "11.2¢ per kWh for the first 1,000 kWh a month in winter",
+      "value": "11.2 / 13.2 ¢/kWh; 1,000/600 kWh",
+      "asOf": "2026-11-01",
+      "sourceUrl": "https://www.oeb.ca/consumer-information-and-protection/electricity-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-02",
+      "why": "OEB resets regulated prices every November 1"
+    },
+    {
+      "label": "OEB ultra-low overnight",
+      "quote": "3.7¢ from 11 p.m. to 7 a.m., but 37.7¢ on weekdays from 4 p.m. to 9 p.m.",
+      "value": "3.7 / 37.7 ¢/kWh",
+      "asOf": "2026-11-01",
+      "sourceUrl": "https://www.oeb.ca/consumer-information-and-protection/electricity-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-02",
+      "why": "OEB resets regulated prices every November 1"
+    },
+    {
+      "label": "Ontario minimum wage",
+      "quote": "CAD 17.95 an hour from October 1, 2026 to September 30, 2027",
+      "value": "CAD 17.95/hour",
+      "asOf": "2026-10-01",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "Ontario indexes the minimum wage every October 1"
+    },
+    {
+      "label": "FitnessTO All Access",
+      "quote": "costs CAD 51.91 a month for an adult before tax",
+      "value": "CAD 51.91",
+      "asOf": "2026-12-18",
+      "sourceUrl": "https://www.toronto.ca/explore-enjoy/recreation/fitness/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "City user fees change with the annual budget"
+    },
+    {
+      "label": "FitnessTO basic",
+      "quote": "A weights-and-cardio-only membership is CAD 35.42 a month",
+      "value": "CAD 35.42",
+      "asOf": "2026-12-18",
+      "sourceUrl": "https://www.toronto.ca/explore-enjoy/recreation/fitness/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "City user fees change with the annual budget"
+    },
+    {
+      "label": "FitnessTO All Access 12 months",
+      "quote": "the 12-month adult All Access membership is CAD 294.35",
+      "value": "CAD 294.35",
+      "asOf": "2026-12-18",
+      "sourceUrl": "https://www.toronto.ca/explore-enjoy/recreation/fitness/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "City user fees change with the annual budget"
+    },
+    {
+      "label": "Ontario rent deposit cap",
+      "quote": "a rent deposit of no more than one month's rent",
+      "value": "1 month's rent",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/06r17",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by RTA s.106; changes only by legislation"
+    }
+  ]
+}

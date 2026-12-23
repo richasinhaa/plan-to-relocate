@@ -1,0 +1,125 @@
+{
+  "article": "72-international-vs-local-schools",
+  "figures": [
+    {
+      "label": "NY free education ages",
+      "quote": "every child aged 5 to 21 without a high school diploma",
+      "value": "5 to 21",
+      "asOf": "2025-12-01",
+      "sourceUrl": "https://ag.ny.gov/education-students/safeguarding-rights-immigrant-students",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in New York law"
+    },
+    {
+      "label": "Ontario fee exemption section",
+      "quote": "Section 49 of Ontario's",
+      "value": "Education Act s.49(6)-(7)",
+      "asOf": "2026-11-30",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/90e02",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Ontario can amend the Act or add exempt classes by regulation"
+    },
+    {
+      "label": "England DfE guidance date",
+      "quote": "last updated March 28, 2024",
+      "value": "March 28, 2024",
+      "asOf": "2024-03-28",
+      "sourceUrl": "https://www.gov.uk/guidance/schools-admissions-applications-from-overseas-children",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DfE updates this guidance when immigration routes change"
+    },
+    {
+      "label": "NSW procedures date",
+      "quote": "updated January 30, 2025",
+      "value": "January 30, 2025",
+      "asOf": "2025-01-30",
+      "sourceUrl": "https://education.nsw.gov.au/policy-library/policies/pd-2002-0006-03",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "NSW reviews its enrollment procedures periodically"
+    },
+    {
+      "label": "SG primary fee non-ASEAN 2027",
+      "quote": "S$1,049.17",
+      "value": "S$1,049.17 a month incl. misc fee and GST",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.moe.gov.sg/financial-matters/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "MOE sets non-citizen fees by calendar year; check the checker for 2028 rates"
+    },
+    {
+      "label": "SG secondary fee non-ASEAN 2027",
+      "quote": "S$2,211.80",
+      "value": "S$2,211.80 a month incl. misc fee and GST",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.moe.gov.sg/financial-matters/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "MOE sets non-citizen fees by calendar year; check the checker for 2028 rates"
+    },
+    {
+      "label": "SG primary fee ASEAN 2027",
+      "quote": "S$609.17",
+      "value": "S$609.17 a month incl. misc fee and GST",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.moe.gov.sg/financial-matters/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "MOE sets non-citizen fees by calendar year; check the checker for 2028 rates"
+    },
+    {
+      "label": "SG secondary fee ASEAN 2027",
+      "quote": "S$1,111.80",
+      "value": "S$1,111.80 a month incl. misc fee and GST",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.moe.gov.sg/financial-matters/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "MOE sets non-citizen fees by calendar year; check the checker for 2028 rates"
+    },
+    {
+      "label": "S-AEIS 2027 dates",
+      "quote": "early January 2027 and the tests as end February to early March 2027",
+      "value": "Jan 2027 application; end Feb to early Mar 2027 tests",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/international-students",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Tentative dates; MOE confirms closer to the period"
+    },
+    {
+      "label": "UAE expat public school tuition",
+      "quote": "for AED 6,000 in tuition",
+      "value": "AED 6,000",
+      "asOf": "2026-12-18",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/admission-to-uae-government-schools",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Ministry of Education can revise fees and conditions"
+    },
+    {
+      "label": "UAE public school score threshold",
+      "quote": "scores at least 85% in Arabic, English and math",
+      "value": "85%",
+      "asOf": "2026-12-18",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/admission-to-uae-government-schools",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Ministry of Education can revise conditions"
+    },
+    {
+      "label": "UAE expat cap",
+      "quote": "expatriates stay within 20% of capacity",
+      "value": "20%",
+      "asOf": "2026-12-18",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/admission-to-uae-government-schools",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Ministry of Education can revise conditions"
+    }
+  ]
+}

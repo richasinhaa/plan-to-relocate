@@ -1,0 +1,125 @@
+{
+  "article": "94-relocation-scouting-trip-checklist",
+  "figures": [
+    {
+      "label": "UK ETA fee",
+      "quote": "says it costs £20 (GBP)",
+      "value": "£20",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/eta",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "Home Office fee; raised before and may change in the April fee round"
+    },
+    {
+      "label": "UK ETA length of visit",
+      "quote": "lets you travel for up to 6 months",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/eta",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set by Immigration Rules"
+    },
+    {
+      "label": "UK ETA validity",
+      "quote": "an ETA lasts for 2 years or until your passport expires",
+      "value": "2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/eta/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set by the Home Office; rarely changes"
+    },
+    {
+      "label": "UK ETA decision time",
+      "quote": "can take up to 3 working days",
+      "value": "3 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/eta/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Service standard can change"
+    },
+    {
+      "label": "UK ETA fee in FAQ",
+      "quote": "need a £20 electronic travel authorisation",
+      "value": "£20",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/eta",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "Same fee as above, repeated in FAQ"
+    },
+    {
+      "label": "Australia ETA stay",
+      "quote": "allows stays of up to 3 months at a time",
+      "value": "3 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Visa condition"
+    },
+    {
+      "label": "Australia ETA app charge",
+      "quote": "charges an AUD 20 service charge for its Australian ETA app",
+      "value": "AUD 20",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Service charge can be changed by the department"
+    },
+    {
+      "label": "US mean commute",
+      "quote": "27.4 minutes in 2025",
+      "value": "27.4 minutes",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.census.gov/topics/employment/commuting/guidance/acs-1yr.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "ACS 1-year estimates released each September"
+    },
+    {
+      "label": "US long commutes",
+      "quote": "with 9.5% of workers traveling 60 minutes or more each way",
+      "value": "9.5%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.census.gov/topics/employment/commuting/guidance/acs-1yr.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "ACS 1-year estimates released each September"
+    },
+    {
+      "label": "England right to rent timing",
+      "quote": "the check must be done in the 28 days before the tenancy begins",
+      "value": "28 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/check-tenant-right-to-rent-documents",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Home Office guidance; can change with renting reforms"
+    },
+    {
+      "label": "England renting reform date",
+      "quote": "The private renting rules also changed on May 1, 2026",
+      "value": "1 May 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/check-tenant-right-to-rent-documents",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Historical date"
+    },
+    {
+      "label": "Ontario standard lease date",
+      "quote": "required for most residential tenancies signed on or after April 30, 2018",
+      "value": "April 30, 2018",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/guide-ontarios-standard-lease",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in regulation"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "article": "71-international-schools-dubai-fees-ratings",
+  "figures": [
+    {
+      "label": "2026-27 fee freeze",
+      "quote": "fees at private schools in the emirate would stay unchanged for the 2026-27 academic year",
+      "value": "No fee increase for 2026-27",
+      "asOf": "2026-05-22",
+      "sourceUrl": "https://gulfnews.com/uae/education/dubai-announces-no-private-school-fee-hike-for-202627-khda-confirms-1.500550081",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-15",
+      "why": "Gulf News expects the 2027-28 decision in April or May"
+    },
+    {
+      "label": "ECI 2025-26",
+      "quote": "set the ECI at 2.35% for Dubai's for-profit private schools in the 2025-26 academic year",
+      "value": "2.35%",
+      "asOf": "2025-05-02",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/school-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-15",
+      "why": "A new ECI is usually calculated in April"
+    },
+    {
+      "label": "Fee framework multiplier",
+      "quote": "a multiplier of up to twice the ECI",
+      "value": "Up to 2x ECI for improved rating",
+      "asOf": "2026-10-13",
+      "sourceUrl": "https://gulfnews.com/uae/will-your-dubai-school-hike-fees-next-year-how-khdas-24-hour-inspections-and-ratings-come-into-play-1.500708744",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-15",
+      "why": "KHDA has not confirmed the 2027-28 formula"
+    },
+    {
+      "label": "Fee decision timing",
+      "quote": "expected in April or May",
+      "value": "April or May 2027",
+      "asOf": "2026-10-13",
+      "sourceUrl": "https://gulfnews.com/uae/will-your-dubai-school-hike-fees-next-year-how-khdas-24-hour-inspections-and-ratings-come-into-play-1.500708744",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-15",
+      "why": "Announcement date may differ"
+    },
+    {
+      "label": "Illustrative ECI rise",
+      "quote": "adds AED 1,175 a year",
+      "value": "AED 1,175 on AED 50,000 at 2.35%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/school-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-15",
+      "why": "Recalculate when a new ECI is set"
+    },
+    {
+      "label": "Curricula count",
+      "quote": "put the number of curricula on offer in Dubai at 17",
+      "value": "17 curricula",
+      "asOf": "2026-05-22",
+      "sourceUrl": "https://gulfnews.com/uae/education/dubai-announces-no-private-school-fee-hike-for-202627-khda-confirms-1.500550081",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Changes as schools open"
+    },
+    {
+      "label": "2024 report counts",
+      "quote": "rating 209 schools, of which 23 were Outstanding and 48 Very Good",
+      "value": "209 / 23 / 48",
+      "asOf": "2026-06-06",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2026/06/06/dubais-khda-to-resume-inspections-and-ratings-for-private-schools/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "New ratings from the 2026-27 cycle will replace these"
+    },
+    {
+      "label": "Inspection notice",
+      "quote": "no more than 24 hours' notice",
+      "value": "24 hours",
+      "asOf": "2026-06-06",
+      "sourceUrl": "https://www.thenationalnews.com/news/uae/2026/06/06/dubais-khda-to-resume-inspections-and-ratings-for-private-schools/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "KHDA can change its inspection model"
+    },
+    {
+      "label": "Appeal window",
+      "quote": "within two months, after which KHDA takes one month",
+      "value": "2 months + 1 month",
+      "asOf": "2026-10-13",
+      "sourceUrl": "https://gulfnews.com/uae/will-your-dubai-school-hike-fees-next-year-how-khdas-24-hour-inspections-and-ratings-come-into-play-1.500708744",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "KHDA can change its inspection model"
+    },
+    {
+      "label": "Expat public school tuition",
+      "quote": "on payment of AED 6,000 in tuition",
+      "value": "AED 6,000",
+      "asOf": "2026-12-18",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/admission-to-uae-government-schools",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Ministry of Education can revise fees and conditions"
+    },
+    {
+      "label": "Public school score threshold",
+      "quote": "at least 85% in Arabic, English and mathematics",
+      "value": "85%",
+      "asOf": "2026-12-18",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/admission-to-uae-government-schools",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Ministry of Education can revise conditions"
+    },
+    {
+      "label": "Public school expat cap",
+      "quote": "expatriates capped at 20%",
+      "value": "20%",
+      "asOf": "2026-12-18",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/admission-to-uae-government-schools",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Ministry of Education can revise conditions"
+    },
+    {
+      "label": "Age cutoff date",
+      "quote": "counts a child's age at August 31 of the year of admission",
+      "value": "August 31",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/acceptance-kgs-and-grade-1",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by ministerial resolution"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "n": 93,
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "read-city-crime-statistics",
+  "title": "Is that city really dangerous? How to read crime statistics from police records and victim surveys before you move",
+  "primaryKeyword": "how to read crime statistics",
+  "secondaryKeywords": [
+    "crime rate per 100,000 meaning",
+    "police recorded crime vs crime survey",
+    "are city safety rankings reliable",
+    "how to compare crime rates between cities",
+    "what does a crime map show"
+  ],
+  "metaTitle": "Reading crime statistics: rates, surveys and police data",
+  "metaDescription": "How to read crime statistics before a move: police vs survey data, rates per 100,000, counting rules and why city safety rankings mislead.",
+  "summary": "- Police figures only count crime that is reported and recorded: in the 2024 US victim survey, about 48% of violent and 30% of property victimizations reached police.\n- Check the base before comparing: BJS uses per 1,000, the ONS gives homicide per 1 million, Statistics Canada and the ABS use per 100,000.\n- Counting rules (scams in or out, one burglary per apartment, date reported vs date occurred) can change totals a lot, and recording improvements can make police trends rise.\n- Street-level maps on police.uk move each crime to an anonymous nearby map point, so they show areas, not addresses.\n- We don't rank cities: official statistics offices warn that their figures don't line up across police forces, let alone countries.",
+  "body": "Fewer than half of nonfatal violent crimes in the United States reach the police. The Bureau of Justice Statistics (BJS) found that about 48% of violent victimizations and 30% of property victimizations were reported to police in 2024, in its [Criminal Victimization, 2024](https://bjs.ojp.gov/library/publications/criminal-victimization-2024) report (September 2025). That single fact is the place to start if you want to learn how to read crime statistics for a city you might move to: every police figure you see is the share of crime that somebody reported and an officer recorded, not all the crime that happened.\n\nThis page is for people comparing cities or neighborhoods before a move who want to use official data rather than \"safest city\" lists. It shows how the statistics offices in the US, England and Wales, Canada, Australia and Singapore build their numbers, and which warnings they attach to them. It does not rank cities, rate neighborhoods or tell you whether a place is safe for you. We read every source on December 23, 2026.\n\n## Police counts and victim surveys measure different things\n\nMost countries publish two kinds of crime figures, and they rarely agree.\n\n**Police-recorded crime** counts offenses that were reported to or found by the police and logged under national counting rules. In the US that is the FBI's National Incident-Based Reporting System (NIBRS), which became the national standard for law enforcement crime data in 2021, according to BJS's [The Nation's Two Crime Measures, 2015–2024](https://bjs.ojp.gov/library/publications/nations-two-crime-measures-2015-2024) (March 2026, [full report PDF](https://bjs.ojp.gov/document/ntcm1524.pdf)). In Canada it is the Uniform Crime Reporting (UCR) Survey, which Statistics Canada says covered 99.6% of the population in 2025.\n\n**Victimization surveys** ask a sample of households what happened to them, whether or not they told the police. The US [National Crime Victimization Survey](https://bjs.ojp.gov/data-collection/ncvs) (NCVS) interviews about 240,000 persons in about 150,000 households each year. The Crime Survey for England and Wales (CSEW) is a face-to-face survey of people aged 16 and over living in households. Australia's Bureau of Statistics (ABS) runs its own Crime Victimisation survey.\n\nThe gap between the two depends on the offense. These are the shares of victimizations reported to police in the 2024 NCVS (Table 4 of the BJS report):\n\n| Type of crime (NCVS, 2024) | Share reported to police |\n|---|---|\n| All violent crime | 47.9% |\n| Robbery | 73.4% |\n| All property crime | 30.5% |\n| Motor vehicle theft | 75.0% |\n| Other theft | 25.4% |\n\nMost car thefts get reported; most petty thefts don't. Australia shows the same pattern: in the ABS [Crime Victimisation, 2024-25](https://www.abs.gov.au/statistics/people/crime-and-justice/crime-victimisation-australia/latest-release) survey (released March 25, 2026), 56% of people who were physically assaulted reported the most recent incident to police, against 40% for face-to-face threatened assault. Statistics Canada's 2025 release cites its 2019 General Social Survey, in which about 29% of victimizations were reported to police.\n\nThe practical lesson: a city where people trust the police and report more can look worse on police data than a city where they don't.\n\n## How to read crime statistics per 100,000 and other rates\n\nRaw counts mean little because cities differ in size. Statistics offices divide by population: a rate per 100,000 is the number of offenses, divided by the population, times 100,000. Statistics Canada reported a police-reported crime rate of 5,585 per 100,000 population in 2025 and a homicide rate of 1.61 per 100,000 in its [Police-reported crime statistics in Canada, 2025](https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm) release (July 22, 2026).\n\nThe trap is that not everyone uses 100,000:\n\n| Publisher | Measure | Base |\n|---|---|---|\n| BJS (NCVS) | Violent victimization | Per 1,000 persons age 12 or older |\n| BJS (NCVS) | Property victimization | Per 1,000 households |\n| BJS (NIBRS estimates) | Violent and property crime | Per 1,000 US residents |\n| ONS (England and Wales) | Homicide | Per 1 million people |\n| Statistics Canada | Crime rate, homicide | Per 100,000 population |\n| ABS Recorded Crime | Victims | Per 100,000 Estimated Resident Population |\n| ABS survey | Victimization | Percentage of persons or households |\n\nThe Office for National Statistics put the homicide rate in England and Wales at 8.3 per 1 million people in the year ending June 2026, in [Crime in England and Wales: year ending June 2026](https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/latest) (October 22, 2026). Divide by 10 and that is 0.83 per 100,000 (our arithmetic), which you might set beside Canada's 1.61. Even then, be careful: the ONS notes that police-recorded homicide figures differ from the Home Office Homicide Index, which takes court outcomes into account, and Canadian and English legal definitions are not identical.\n\n**The denominator problem.** Rates divide by people who live in an area, but crimes are committed against everyone who is there. The ONS points out that police-recorded crime includes offenses against tourists, businesses and society. In our reading, that is why a downtown core with few residents and many workers, shoppers and visitors can show a very high rate per resident without being a riskier place to live than a suburb.\n\n## Volume versus severity: Canada's Crime Severity Index\n\nA conventional crime rate gives every offense the same weight, so a jump in shoplifting moves it as much as the same number of assaults. Statistics Canada built the Crime Severity Index (CSI) in 2009 to fix that: it weights each offense by its seriousness, with 2006 set at 100. The national CSI was 75.0 in 2025, down 4.9% on 2024.\n\nThe same 2025 release shows why the distinction matters. Shoplifting of C$5,000 or under rose 11% to 502 incidents per 100,000, its fifth annual rise, while breaking and entering fell 11% to 264 per 100,000. Statistics Canada also adds that the CSI \"is not intended to be used in isolation or as a universal indicator of overall safety.\" If a city's overall rate rises, check which offenses drove it before reading it as a change in your personal risk.\n\n## Counting rules can double or halve a total\n\nBefore comparing two places, find out what each one counts and how.\n\n- **One burglary or three?** The ABS [Recorded Crime – Victims methodology, 2025](https://www.abs.gov.au/methodologies/recorded-crime-victims-methodology/2025) (released September 3, 2026) counts one victim per separately occupied premises. If three apartments in a block of 10 are broken into, that is three burglaries, plus one more if entry to the building itself is recorded.\n- **When, not just what.** The ABS counts offenses by the date they were reported or detected, which may be long after they happened.\n- **Scams in or out?** The Singapore Police Force publishes physical crime and scams separately. Its [Annual Crime Brief 2025](https://www.police.gov.sg/docs/spf/SPF/Media-Room/Statistics/Annual-Crime-Brief-2025/Annual-Crime-Brief-2025.pdf) recorded 20,857 physical crime cases in 2025, while the [Annual Scam and Cybercrime Brief 2025](https://www.police.gov.sg/docs/spf/SPF/Media-Room/Statistics/Annual-Scams-and-Cybercrime-Brief-2025/Annual-Scam-and-Cybercrime-Brief-2025.pdf) recorded 41,974 scam and cybercrime cases. Add them together (our arithmetic) and scams and cybercrime are about two-thirds of the 62,831 total. A ranking that mixes one city's all-in figure with another's physical-crime figure compares different things.\n- **Revisions.** Statistics Canada accepts revisions to each year's data for one year after first release, then freezes them.\n\nEven within one country, offices warn against simple comparisons. The ABS says some legislative and processing differences remain between Australian states and territories. Statistics Canada says differences in local police policies, procedures and enforcement \"can affect the comparability of crime trends.\"\n\n## A rising line may be better recording, not more crime\n\nFor trends, the ONS is blunt: police-recorded crime \"is not considered a reliable indicator of overall crime trends,\" and much of the increase in recorded volume over the last 10 years reflects improvements in recording standards. The CSEW, which is unaffected by police recording practices, is the measure the ONS uses for long-term trends for the crimes it covers. It estimated 9.7 million incidents of headline crime in the year ending June 2026, which the ONS describes as no statistically significant change from about 9.3 million a year earlier.\n\nThat last phrase matters. Survey figures are estimates with margins of error, and agencies flag which changes are real: BJS marks significance at the 95% and 90% confidence levels, and the ABS says the differences it comments on are significant at 95%. A headline that says \"crime up 4%\" may be describing a change the statisticians themselves don't treat as meaningful.\n\nSystem changes also break series. US law enforcement data moved to incident-based NIBRS reporting from 2021, so BJS uses converted \"Summary Estimates\" for its 10-year comparisons. When a city's numbers jump in the year its police force changed systems, assume the system first.\n\n## What the dots on a street-level crime map mean\n\nStreet-level maps tempt people house-hunting from abroad, so read the small print. On police.uk, which publishes street-level data for England, Wales and Northern Ireland, the [data.police.uk About page](https://data.police.uk/about/) explains that every crime is moved to the nearest point on a master list of anonymous map points: the center of a street, a park, a shopping center or a similar public place, each with a catchment of at least eight postal addresses or none. If the nearest point is more than 20 km away, the coordinates are zeroed out.\n\nSo a cluster of dots outside a mall can be the mall's own shoplifting. A dot on the street you like may be an incident from a neighboring street. Use the maps to compare broad areas over several months, not to judge a single building, and combine them with an evening walk during a [relocation scouting trip](/where-to-live/relocation-scouting-trip-checklist/).\n\n## Why \"safest city\" lists don't add up across borders\n\nPut the pieces together and an international safety league table has to combine police data and survey data, different legal definitions, different counting rules, rates per 1,000 or per 1 million or per 100,000, and different treatment of scams. None of the statistics offices we read publishes such a ranking, and several warn that their own figures don't compare cleanly even inside one country. We could not find an official UAE statistics release with crime rates per 100,000 that we were able to open and check on December 23, 2026, so we quote no UAE figure; media claims about Dubai or Abu Dhabi being among the safest cities are not the same thing as a published official series.\n\nComposite indexes that fold crime into a single score carry the same problems, plus the weighting choices of whoever built them; our guide to [how quality of life indexes work](/where-to-live/quality-of-life-index-explained/) covers that. Safety is one factor in [choosing which country to move to](/where-to-live/how-to-choose-a-country-to-move-to/), next to work, cost and schools; if schools are the deciding factor, see [choosing a neighborhood for schools](/education/choose-neighbourhood-schools/).\n\n## Six questions to put to any crime figure\n\n1. **Police or survey?** If it's police data, what share of that offense does the national victimization survey say is reported?\n2. **Which offenses?** Does the total include fraud, scams, shoplifting or traffic offenses?\n3. **Rate per what?** Per 1,000, per 100,000 or per 1 million, and per resident, household or person aged 12 or 16 and over?\n4. **Which year and which boundary?** City proper, metropolitan area or police force area, for the same period?\n5. **Significant or noise?** Did the publisher say the change is statistically significant, or did a recording system change that year?\n6. **Who is the source?** A national statistics office or police force, or a website that reprocesses their data and others' without showing its method?\n\nAnswering these for two cities in the same country gets you a usable comparison. For two cities in different countries, the honest answer is often that the numbers can't be lined up, and that local official advice, a visit and the pattern over several years tell you more. For the wider picture of a city beyond its crime data, start with a guide such as our [Toronto city guide](/cities/toronto/).",
+  "faqs": [
+    {
+      "q": "What does a crime rate per 100,000 people mean?",
+      "a": "It is the number of recorded offenses divided by the resident population, multiplied by 100,000, so places of different sizes can be compared. Statistics Canada reported 5,585 police-reported crimes per 100,000 people in 2025. Check the base before comparing: US victimization figures use per 1,000 persons aged 12 or older, and the ONS gives homicide per 1 million people."
+    },
+    {
+      "q": "Is a victim survey more accurate than police data?",
+      "a": "Each measures something different. Surveys such as the US NCVS or the Crime Survey for England and Wales capture crime that was never reported to police and are better for trends in common offenses. Police data cover offenses surveys miss, including homicide, crimes against businesses and crimes against children or visitors. BJS says the two, taken together, give a fuller picture of crime, and the ONS uses the survey for long-term trends in the crimes it covers."
+    },
+    {
+      "q": "Why do some cities look more dangerous than they are?",
+      "a": "A few reasons appear in official methodology notes: rates divide by residents while crimes affect commuters and tourists too, higher reporting and better police recording raise counts, and severity is ignored by simple rates. A city center with many visitors and businesses can show a high rate per resident even if residential streets nearby are quiet."
+    },
+    {
+      "q": "Can I compare crime statistics between countries?",
+      "a": "Only with great care. Legal definitions, counting rules, population bases and whether scams are included all differ. Statistics Canada and the ABS warn about comparability even between police services or states in one country. A comparison of the same offense, such as homicide, on the same base and period is the most defensible, and even then definitions differ."
+    },
+    {
+      "q": "Can I trust a crime map for a specific street?",
+      "a": "Use it for the wider area. On police.uk, each crime is moved to the nearest anonymous map point, such as the middle of a street, a park or a shopping center, to protect privacy. A dot on one street may be an incident from the next street, and dots cluster around public places. Look at several months of data rather than one."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Criminal Victimization, 2024 (NCJ 310547)",
+      "publisher": "Bureau of Justice Statistics",
+      "url": "https://bjs.ojp.gov/library/publications/criminal-victimization-2024",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Criminal Victimization, 2024, full report PDF",
+      "publisher": "Bureau of Justice Statistics",
+      "url": "https://bjs.ojp.gov/document/cv24.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "The Nation's Two Crime Measures, 2015–2024 (NCJ 310700)",
+      "publisher": "Bureau of Justice Statistics",
+      "url": "https://bjs.ojp.gov/library/publications/nations-two-crime-measures-2015-2024",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "The Nation's Two Crime Measures, 2015–2024, full report PDF",
+      "publisher": "Bureau of Justice Statistics",
+      "url": "https://bjs.ojp.gov/document/ntcm1524.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "National Crime Victimization Survey (NCVS)",
+      "publisher": "Bureau of Justice Statistics",
+      "url": "https://bjs.ojp.gov/data-collection/ncvs",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Crime in England and Wales: year ending June 2026",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/latest",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Police-reported crime statistics in Canada, 2025 (The Daily, July 22, 2026)",
+      "publisher": "Statistics Canada",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Crime victimisation, 2024-25 financial year",
+      "publisher": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/statistics/people/crime-and-justice/crime-victimisation-australia/latest-release",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Recorded Crime - Victims methodology, 2025",
+      "publisher": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/methodologies/recorded-crime-victims-methodology/2025",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Annual Crime Brief 2025",
+      "publisher": "Singapore Police Force",
+      "url": "https://www.police.gov.sg/docs/spf/SPF/Media-Room/Statistics/Annual-Crime-Brief-2025/Annual-Crime-Brief-2025.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Annual Scam and Cybercrime Brief 2025",
+      "publisher": "Singapore Police Force",
+      "url": "https://www.police.gov.sg/docs/spf/SPF/Media-Room/Statistics/Annual-Scams-and-Cybercrime-Brief-2025/Annual-Scam-and-Cybercrime-Brief-2025.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "About data.police.uk (location anonymisation)",
+      "publisher": "data.police.uk (Single Online Home National Digital Team)",
+      "url": "https://data.police.uk/about/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "FBI pages (ucr.fbi.gov, fbi.gov, le.fbi.gov) returned 403 on December 23, 2026, so FBI's own UCR/NIBRS methodology and its 'caution against ranking' statement were not used; US police-data facts (NIBRS national standard from 2021, Summary Estimates) come from the BJS Two Crime Measures 2015-2024 full report PDF (ntcm1524.pdf, p. 4).",
+    "NCVS reporting shares (47.9% violent, 73.4% robbery, 30.5% property, 75.0% motor vehicle theft, 25.4% other theft) are 2024 values from Table 4 of cv24.pdf; the '48%' and '30%' in the opening are the report's own rounded text.",
+    "NCVS sample (about 240,000 persons in about 150,000 households) from the BJS NCVS data collection page.",
+    "ONS: release dated 22 October 2026, next release 28 January 2027 (update figures then). Homicide 8.3 per 1 million YE June 2026; CSEW 9.7m headline incidents vs about 9.3m, no significant change; quote 'is not considered a reliable indicator of overall crime trends'. 0.83 per 100,000 is our own conversion.",
+    "Statistics Canada 2025 release (July 22, 2026): crime rate 5,585 per 100,000; CSI 75.0 (-4.9%); homicide 1.61 per 100,000; shoplifting 502 per 100,000 (+11%); B&E 264 per 100,000 (-11%); UCR coverage 99.6%; GSS 2019 29% reported; CSI introduced 2009, base 100 in 2006; quotes on CSI and comparability are from the Note to readers.",
+    "ABS Crime Victimisation 2024-25 (released 25 March 2026, next 17 March 2027): physical assault 56% reported, face-to-face threatened assault 40%. Recorded Crime - Victims methodology 2025 released 3 September 2026: burglary counting example, date-reported rule, rates per 100,000 ERP, state comparability caveat.",
+    "Singapore: 20,857 physical crime cases (Annual Crime Brief 2025) and 41,974 scam and cybercrime cases (Annual Scam and Cybercrime Brief 2025). The 62,831 total and 'about two-thirds' (66.8%) are our arithmetic; SPF does not present a combined total in these briefs.",
+    "UAE: no official UAE crime-rate-per-100,000 release could be opened (u.ae open-data page returned 404; no FCSC/Dubai Statistics Center crime table found). The article says so and quotes no UAE figure.",
+    "police.uk anonymisation details (nearest map point, at least eight postal addresses or none, zeroed if over 20 km) from data.police.uk/about.",
+    "'In our reading' statement about downtown rates per resident is our interpretation of the ONS note that police-recorded crime includes tourists, businesses and society; no source states it in those words.",
+    "Verification pass 2026-12-23: NCVS 2024 estimates are from the legacy instrument (split-sample redesign year); Criminal Victimization 2025 not yet published on December 23, 2026 (BJS URL 404) - swap in when out. 47.9%/30.5% = percent of nonfatal violent / property victimizations reported to police (Table 4; violent excludes homicide). StatCan CSI shown as 75.0 / -4.9% in The Daily headline table (text: 75.01, -5%); shoplifting amount is C$5,000. police.uk coverage is England, Wales and Northern Ireland. ABS survey next release March 17, 2027; ONS next release January 28, 2027."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

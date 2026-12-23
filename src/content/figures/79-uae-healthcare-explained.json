@@ -1,0 +1,255 @@
+{
+  "article": "79-uae-healthcare-explained",
+  "figures": [
+    {
+      "label": "Dubai fine for charging employee",
+      "quote": "can be fined AED 10,000 (UAE dirhams) for each employee",
+      "value": "AED 10,000 per person + refund",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/content/docs/Executive%20Council%20Resolution%20No.%20%287%29%20of%202016%20Approving%20Health%20Insurance%20Fees%20and%20Fines%20in%20the%20Emirate%20of%20Dubai.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Fines resolution can be amended by the Executive Council"
+    },
+    {
+      "label": "Dubai late enrollment fine",
+      "quote": "500 per month of delay, part months rounded up",
+      "value": "AED 500/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/content/docs/Executive%20Council%20Resolution%20No.%20%287%29%20of%202016%20Approving%20Health%20Insurance%20Fees%20and%20Fines%20in%20the%20Emirate%20of%20Dubai.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Fines resolution can be amended"
+    },
+    {
+      "label": "Dubai no-card fine",
+      "quote": "No insurance card given to the insured person | 1,000 per incident",
+      "value": "AED 1,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/content/docs/Executive%20Council%20Resolution%20No.%20%287%29%20of%202016%20Approving%20Health%20Insurance%20Fees%20and%20Fines%20in%20the%20Emirate%20of%20Dubai.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Fines resolution can be amended"
+    },
+    {
+      "label": "Dubai lost-card fine",
+      "quote": "doesn't report a lost or damaged card within 30 days | 500",
+      "value": "AED 500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/content/docs/Executive%20Council%20Resolution%20No.%20%287%29%20of%202016%20Approving%20Health%20Insurance%20Fees%20and%20Fines%20in%20the%20Emirate%20of%20Dubai.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Fines resolution can be amended"
+    },
+    {
+      "label": "EBP annual limit",
+      "quote": "AED 150,000, including co-insurance",
+      "value": "AED 150,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/content/docs/PD%2001-2021%20Updated%20TOB%20for%20Essential%20Benefit%20Plan.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DHA can reissue the EBP table of benefits"
+    },
+    {
+      "label": "EBP inpatient caps",
+      "quote": "20% co-insurance, capped at AED 500 per encounter and AED 1,000 a year",
+      "value": "20%; AED 500 / AED 1,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/content/docs/PD%2001-2021%20Updated%20TOB%20for%20Essential%20Benefit%20Plan.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DHA can reissue the EBP table of benefits"
+    },
+    {
+      "label": "EBP outpatient co-insurance",
+      "quote": "20% co-insurance; no co-insurance for a follow-up within seven days",
+      "value": "20%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/content/docs/PD%2001-2021%20Updated%20TOB%20for%20Essential%20Benefit%20Plan.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DHA can reissue the EBP table of benefits"
+    },
+    {
+      "label": "EBP medicines",
+      "quote": "30% co-insurance per prescription; medicines covered up to AED 1,500 a year",
+      "value": "30%; AED 1,500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/content/docs/PD%2001-2021%20Updated%20TOB%20for%20Essential%20Benefit%20Plan.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DHA can reissue the EBP table of benefits"
+    },
+    {
+      "label": "EBP physiotherapy",
+      "quote": "Up to 6 sessions a year, with prior approval",
+      "value": "6 sessions",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/content/docs/PD%2001-2021%20Updated%20TOB%20for%20Essential%20Benefit%20Plan.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DHA can reissue the EBP table of benefits"
+    },
+    {
+      "label": "EBP pre-existing exclusion",
+      "quote": "may be excluded for the first 6 months of your first UAE scheme",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/content/docs/PD%2001-2021%20Updated%20TOB%20for%20Essential%20Benefit%20Plan.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DHA can reissue the EBP table of benefits"
+    },
+    {
+      "label": "Abu Dhabi family definition",
+      "quote": "one spouse and three children under 18",
+      "value": "1 spouse + 3 children under 18",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Portal reflects DoH rules that can change"
+    },
+    {
+      "label": "Abu Dhabi flexible policy",
+      "quote": "AED 150,000 of annual cover",
+      "value": "AED 150,000; 20% / 30% co-pays",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.doh.gov.ae/en/faq",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DoH product terms can change"
+    },
+    {
+      "label": "Abu Dhabi flexible policy price",
+      "quote": "Its stated price is AED 750",
+      "value": "AED 750",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.doh.gov.ae/en/faq",
+      "cadence": "MARKET",
+      "nextCheck": "2027-06-23",
+      "why": "Insurance pricing"
+    },
+    {
+      "label": "Abu Dhabi flexible income threshold",
+      "quote": "earning more than AED 5,000 a month",
+      "value": "AED 5,000/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.doh.gov.ae/en/faq",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DoH eligibility rule"
+    },
+    {
+      "label": "Insurance before residence permit",
+      "quote": "Since January 1, 2025, according to the same portal page",
+      "value": "January 1, 2025",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Fixed start date; check rollout to other emirates"
+    },
+    {
+      "label": "Work permit exception date",
+      "quote": "issued before January 1, 2024 and are still valid",
+      "value": "January 1, 2024",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Transitional rule"
+    },
+    {
+      "label": "Basic package price",
+      "quote": "AED 320 a year, on a policy valid for two years",
+      "value": "AED 320/year; 2-year policy",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MoHRE package terms can change"
+    },
+    {
+      "label": "Basic package ages",
+      "quote": "ages 1 to 64",
+      "value": "1-64",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MoHRE package terms can change"
+    },
+    {
+      "label": "Basic package hospital caps",
+      "quote": "at most AED 500 a visit and AED 1,000 a year including medicines",
+      "value": "20%; AED 500 / AED 1,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MoHRE package terms can change"
+    },
+    {
+      "label": "Basic package outpatient",
+      "quote": "25% co-payment, at most AED 100 a visit",
+      "value": "25%; AED 100",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MoHRE package terms can change"
+    },
+    {
+      "label": "Basic package medicines",
+      "quote": "Medicines carry up to 30%, with an annual cap of AED 1,500",
+      "value": "30%; AED 1,500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MoHRE package terms can change"
+    },
+    {
+      "label": "Basic package network",
+      "quote": "7 hospitals, 46 clinics and medical centers and 45 pharmacies",
+      "value": "7 / 46 / 45",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "MARKET",
+      "nextCheck": "2027-06-23",
+      "why": "Networks change as providers join or leave"
+    },
+    {
+      "label": "Dubai out-of-network emergency payment",
+      "quote": "pay out-of-network emergency care within 7 working days",
+      "value": "7 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/content/docs/PD-03-2025%20Emergency%20Coverage%20Regulation%20-%20v2.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-07",
+      "why": "Regulation revision date October 7, 2027"
+    },
+    {
+      "label": "Ambulance number",
+      "quote": "For an ambulance, dial 998",
+      "value": "998",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/health",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Emergency number; rarely changes"
+    },
+    {
+      "label": "Medication approval time",
+      "quote": "applications are processed within 5 working days",
+      "value": "5 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/health",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Processing time stated by UAE authorities via FCDO"
+    }
+  ]
+}

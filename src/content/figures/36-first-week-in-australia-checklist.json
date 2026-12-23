@@ -52,14 +52,14 @@
       "why": "Agency guidance can change"
     },
     {
-      "label": "Medicare Levy Surcharge age",
-      "quote": "applies to people aged 31 or over",
-      "value": "31 or over",
+      "label": "Lifetime Health Cover age",
+      "quote": "after the July 1 following your 31st birthday",
+      "value": "July 1 after 31st birthday",
       "asOf": "2026-12-23",
-      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/health-and-wellbeing",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/surcharges_incentives/index.htm",
       "cadence": "STABLE",
       "nextCheck": "2027-12-23",
-      "why": "Set in tax law"
+      "why": "Set in private health insurance law"
     },
     {
       "label": "Student address notice (8533)",

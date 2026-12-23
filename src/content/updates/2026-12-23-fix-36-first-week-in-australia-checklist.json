@@ -1,0 +1,11 @@
+{
+  "article": "36-first-week-in-australia-checklist",
+  "date": "2026-12-23",
+  "note": "Age-31 rule corrected: it is Lifetime Health Cover loading; the Medicare Levy Surcharge is income-based",
+  "replacements": [
+    {
+      "from": "3. **The Medicare Levy Surcharge.** The page mentions a surcharge for not having private health insurance that applies to people aged 31 or over, and sends readers to the ATO for the details.",
+      "to": "3. **The Medicare Levy Surcharge and Lifetime Health Cover.** The settlement page links an age of 31 to a surcharge, but the government's [private health insurance site](https://www.privatehealth.gov.au/health_insurance/surcharges_incentives/index.htm) describes two separate rules. The Medicare Levy Surcharge depends on income: you may have to pay it with your tax return if you earn above a certain income threshold and have no private hospital cover. The age rule is Lifetime Health Cover loading, an extra charge on top of your premium if you buy hospital cover after the July 1 following your 31st birthday. New migrants get a later deadline, explained in our Medicare guide below."
+    }
+  ]
+}

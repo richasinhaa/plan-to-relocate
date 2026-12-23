@@ -1,0 +1,255 @@
+{
+  "article": "93-read-city-crime-statistics",
+  "figures": [
+    {
+      "label": "NCVS share of violent crime reported (rounded)",
+      "quote": "about 48% of violent victimizations and 30% of property victimizations were reported to police in 2024",
+      "value": "48% / 30%",
+      "asOf": "2025-09-29",
+      "sourceUrl": "https://bjs.ojp.gov/document/cv24.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Annual BJS Criminal Victimization report; 2025 edition expected"
+    },
+    {
+      "label": "NCVS reporting table violent",
+      "quote": "| All violent crime | 47.9% |",
+      "value": "47.9%",
+      "asOf": "2025-09-29",
+      "sourceUrl": "https://bjs.ojp.gov/document/cv24.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Annual NCVS release"
+    },
+    {
+      "label": "NCVS reporting table robbery",
+      "quote": "| Robbery | 73.4% |",
+      "value": "73.4%",
+      "asOf": "2025-09-29",
+      "sourceUrl": "https://bjs.ojp.gov/document/cv24.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Annual NCVS release"
+    },
+    {
+      "label": "NCVS reporting table property",
+      "quote": "| All property crime | 30.5% |",
+      "value": "30.5%",
+      "asOf": "2025-09-29",
+      "sourceUrl": "https://bjs.ojp.gov/document/cv24.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Annual NCVS release"
+    },
+    {
+      "label": "NCVS reporting table motor vehicle theft",
+      "quote": "| Motor vehicle theft | 75.0% |",
+      "value": "75.0%",
+      "asOf": "2025-09-29",
+      "sourceUrl": "https://bjs.ojp.gov/document/cv24.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Annual NCVS release"
+    },
+    {
+      "label": "NCVS reporting table other theft",
+      "quote": "| Other theft | 25.4% |",
+      "value": "25.4%",
+      "asOf": "2025-09-29",
+      "sourceUrl": "https://bjs.ojp.gov/document/cv24.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Annual NCVS release"
+    },
+    {
+      "label": "NCVS sample size",
+      "quote": "about 240,000 persons in about 150,000 households each year",
+      "value": "240,000 persons / 150,000 households",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://bjs.ojp.gov/data-collection/ncvs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Sample design changes with NCVS redesign"
+    },
+    {
+      "label": "NIBRS national standard year",
+      "quote": "became the national standard for law enforcement crime data in 2021",
+      "value": "2021",
+      "asOf": "2026-03-16",
+      "sourceUrl": "https://bjs.ojp.gov/library/publications/nations-two-crime-measures-2015-2024",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Historical fact"
+    },
+    {
+      "label": "UCR coverage Canada",
+      "quote": "covered 99.6% of the population in 2025",
+      "value": "99.6%",
+      "asOf": "2026-07-22",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-31",
+      "why": "Annual Statistics Canada release each July"
+    },
+    {
+      "label": "ABS physical assault reported",
+      "quote": "56% of people who were physically assaulted reported the most recent incident to police",
+      "value": "56%",
+      "asOf": "2026-03-25",
+      "sourceUrl": "https://www.abs.gov.au/statistics/people/crime-and-justice/crime-victimisation-australia/latest-release",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-17",
+      "why": "Next ABS release 17 March 2027"
+    },
+    {
+      "label": "ABS threatened assault reported",
+      "quote": "against 40% for face-to-face threatened assault",
+      "value": "40%",
+      "asOf": "2026-03-25",
+      "sourceUrl": "https://www.abs.gov.au/statistics/people/crime-and-justice/crime-victimisation-australia/latest-release",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-17",
+      "why": "Next ABS release 17 March 2027"
+    },
+    {
+      "label": "Canada GSS reporting share",
+      "quote": "about 29% of victimizations were reported to police",
+      "value": "29% (2019 GSS)",
+      "asOf": "2026-07-22",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-31",
+      "why": "Updated when a new GSS on victimization is published"
+    },
+    {
+      "label": "Canada crime rate",
+      "quote": "5,585 per 100,000 population in 2025",
+      "value": "5,585",
+      "asOf": "2026-07-22",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-31",
+      "why": "Annual release"
+    },
+    {
+      "label": "Canada homicide rate",
+      "quote": "homicide rate of 1.61 per 100,000",
+      "value": "1.61",
+      "asOf": "2026-07-22",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-31",
+      "why": "Annual release"
+    },
+    {
+      "label": "England and Wales homicide rate",
+      "quote": "8.3 per 1 million people in the year ending June 2026",
+      "value": "8.3 per million",
+      "asOf": "2026-10-22",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/latest",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-28",
+      "why": "Next ONS quarterly bulletin 28 January 2027"
+    },
+    {
+      "label": "Homicide conversion",
+      "quote": "that is 0.83 per 100,000 (our arithmetic)",
+      "value": "0.83 per 100,000",
+      "asOf": "2026-10-22",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/latest",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-28",
+      "why": "Derived from ONS homicide rate"
+    },
+    {
+      "label": "CSI 2025",
+      "quote": "The national CSI was 75.0 in 2025, down 4.9% on 2024",
+      "value": "75.0 / -4.9%",
+      "asOf": "2026-07-22",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-31",
+      "why": "Annual release"
+    },
+    {
+      "label": "Canada shoplifting rate",
+      "quote": "rose 11% to 502 incidents per 100,000",
+      "value": "502 per 100,000",
+      "asOf": "2026-07-22",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-31",
+      "why": "Annual release"
+    },
+    {
+      "label": "Canada break and enter rate",
+      "quote": "breaking and entering fell 11% to 264 per 100,000",
+      "value": "264 per 100,000",
+      "asOf": "2026-07-22",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/260722/dq260722a-eng.htm",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-31",
+      "why": "Annual release"
+    },
+    {
+      "label": "Singapore physical crime",
+      "quote": "recorded 20,857 physical crime cases in 2025",
+      "value": "20,857",
+      "asOf": "2026-02-24",
+      "sourceUrl": "https://www.police.gov.sg/docs/spf/SPF/Media-Room/Statistics/Annual-Crime-Brief-2025/Annual-Crime-Brief-2025.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-28",
+      "why": "SPF annual crime brief each February"
+    },
+    {
+      "label": "Singapore scams and cybercrime",
+      "quote": "recorded 41,974 scam and cybercrime cases",
+      "value": "41,974",
+      "asOf": "2026-02-24",
+      "sourceUrl": "https://www.police.gov.sg/docs/spf/SPF/Media-Room/Statistics/Annual-Scams-and-Cybercrime-Brief-2025/Annual-Scam-and-Cybercrime-Brief-2025.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-28",
+      "why": "SPF annual scam brief each February"
+    },
+    {
+      "label": "Singapore combined total",
+      "quote": "about two-thirds of the 62,831 total",
+      "value": "62,831",
+      "asOf": "2026-02-24",
+      "sourceUrl": "https://www.police.gov.sg/docs/spf/SPF/Media-Room/Statistics/Annual-Scams-and-Cybercrime-Brief-2025/Annual-Scam-and-Cybercrime-Brief-2025.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-28",
+      "why": "Derived from both SPF briefs"
+    },
+    {
+      "label": "CSEW headline incidents",
+      "quote": "It estimated 9.7 million incidents of headline crime in the year ending June 2026",
+      "value": "9.7 million",
+      "asOf": "2026-10-22",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/latest",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-28",
+      "why": "Next ONS quarterly bulletin"
+    },
+    {
+      "label": "CSEW previous year",
+      "quote": "no statistically significant change from about 9.3 million a year earlier",
+      "value": "9.3 million",
+      "asOf": "2026-10-22",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/latest",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-28",
+      "why": "Next ONS quarterly bulletin"
+    },
+    {
+      "label": "police.uk anonymisation threshold",
+      "quote": "If the nearest point is more than 20 km away, the coordinates are zeroed out",
+      "value": "20 km",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://data.police.uk/about/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Method rarely changes (refreshed 2022)"
+    }
+  ]
+}

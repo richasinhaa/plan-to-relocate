@@ -1,0 +1,165 @@
+{
+  "article": "68-renting-in-lisbon-guide",
+  "figures": [
+    {
+      "label": "Lisbon median rent Q2 2026",
+      "quote": "median rent of **€17.79 per square meter**",
+      "value": "€17.79/m²",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-08",
+      "why": "INE publishes local rent statistics quarterly; next release January 8, 2027"
+    },
+    {
+      "label": "Lisbon annual change",
+      "quote": "up 5.1% on a year earlier",
+      "value": "+5.1%",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-08",
+      "why": "INE publishes local rent statistics quarterly; next release January 8, 2027"
+    },
+    {
+      "label": "Lisbon 12-month median",
+      "quote": "Lisbon's median was €17.43",
+      "value": "€17.43/m²",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-08",
+      "why": "INE publishes local rent statistics quarterly; next release January 8, 2027"
+    },
+    {
+      "label": "Cascais and Oeiras 12-month medians",
+      "quote": "followed by Cascais at €16.83 and Oeiras at €15.75",
+      "value": "€16.83 / €15.75 per m²",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-08",
+      "why": "INE publishes local rent statistics quarterly; next release January 8, 2027"
+    },
+    {
+      "label": "Grande Lisboa median Q2 2026",
+      "quote": "the April to June median was €15.24",
+      "value": "€15.24/m²",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-08",
+      "why": "INE publishes local rent statistics quarterly; next release January 8, 2027"
+    },
+    {
+      "label": "navegante passes",
+      "quote": "valid across the whole Lisbon Metropolitan Area, at €40, against €30",
+      "value": "€40 / €30",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.carris.pt/compre/viagens-frequentes/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "TML reviews navegante prices each year; frozen for 2027"
+    },
+    {
+      "label": "Advance rent cap",
+      "quote": "Rent can be paid in advance for no more than two months",
+      "value": "2 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis&ficha=1071&pagina=1&so_miolo=",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by the Civil Code; Portugal has amended lease law several times since 2019"
+    },
+    {
+      "label": "Deposit cap",
+      "quote": "up to a value of two months' rent",
+      "value": "2 months' rent",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis&ficha=1071&pagina=1&so_miolo=",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by the Civil Code; Portugal has amended lease law several times since 2019"
+    },
+    {
+      "label": "Modelo 2 deadline",
+      "quote": "By the end of the month after the lease begins",
+      "value": "End of following month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Casa_e_propriedades/Arrendamento/Contrato%20urbano/Paginas/default.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "AT procedure; changes with stamp duty rules"
+    },
+    {
+      "label": "Stamp duty on leases",
+      "quote": "stamp duty of 10% of one month's rent",
+      "value": "10% of one month's rent",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Casa_e_propriedades/Arrendamento/Contrato%20urbano/Paginas/default.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set in the Stamp Duty Code table (verba 2)"
+    },
+    {
+      "label": "Minimum lease term",
+      "quote": "cannot be shorter than **one year** or longer than 30 years",
+      "value": "1 to 30 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis&ficha=1071&pagina=1&so_miolo=",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by the Civil Code; Portugal has amended lease law several times since 2019"
+    },
+    {
+      "label": "Automatic renewal",
+      "quote": "or for three years if the original term was shorter",
+      "value": "3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis&ficha=1071&pagina=1&so_miolo=",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by the Civil Code; Portugal has amended lease law several times since 2019"
+    },
+    {
+      "label": "Tenant early termination notice",
+      "quote": "you can end the lease at any time with **120 days' notice**",
+      "value": "120 / 60 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis&ficha=1071&pagina=1&so_miolo=",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by the Civil Code; Portugal has amended lease law several times since 2019"
+    },
+    {
+      "label": "Non-renewal notice",
+      "quote": "give 90 days' notice before it ends; the landlord must give 120",
+      "value": "90 / 120 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis&ficha=1071&pagina=1&so_miolo=",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by the Civil Code; Portugal has amended lease law several times since 2019"
+    },
+    {
+      "label": "Rent update notice",
+      "quote": "in writing at least 30 days ahead",
+      "value": "30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=775&tabela=leis&ficha=1071&pagina=1&so_miolo=",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by the Civil Code; Portugal has amended lease law several times since 2019"
+    },
+    {
+      "label": "2027 rent update coefficient",
+      "quote": "For 2027 the coefficient is **1.0256**, a 2.56% rise",
+      "value": "1.0256",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.portaldahabitacao.pt/web/guest/coeficientes-de-atualizacao-de-rendas",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "INE sets the coefficient by notice in the Diário da República by October 30 each year; Portal da Habitação lists it"
+    }
+  ]
+}
