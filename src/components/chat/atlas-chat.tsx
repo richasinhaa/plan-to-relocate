@@ -396,7 +396,7 @@ export function AtlasChat() {
               </button>
             </div>
             <p className="mt-2 px-1 text-[11px] leading-snug text-slate-500">
-              Atlas is an AI and can get things wrong: check the linked guide and official sources before you decide. Chats are sent to Anthropic to generate replies.
+              Atlas is an AI and can get things wrong: check the linked guide and official sources before you decide. Chats are sent to OpenAI to generate replies.
             </p>
           </form>
         </section>

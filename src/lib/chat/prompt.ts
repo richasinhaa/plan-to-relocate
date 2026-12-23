@@ -4,7 +4,7 @@ export const BOT_NAME = "Atlas";
 
 /**
  * The stable part of the prompt: persona, rules and the catalogue of every published guide. It changes only when
- * guides are published or edited, so it stays in Anthropic's prompt cache across visitors.
+ * guides are published or edited, so OpenAI's prompt cache reuses it across visitors.
  */
 export function systemPrompt(guides: ChatGuide[]): string {
   const catalogue = guides.map((g) => `- [${g.title}](${g.url}) · ${g.pillar}${g.description ? ` · ${g.description}` : ""}`).join("\n");

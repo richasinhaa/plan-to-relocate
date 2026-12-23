@@ -33,8 +33,8 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <SiteFooter />
       <AdsScript path={path} />
       <Analytics />
-      {/* The chat assistant appears only when an Anthropic API key is configured. */}
-      {process.env.ANTHROPIC_API_KEY && <AtlasChat />}
+      {/* The chat assistant appears only when an OpenAI API key is configured. */}
+      {process.env.OPENAI_API_KEY && <AtlasChat />}
       <JsonLd
         data={{
           "@context": "https://schema.org",

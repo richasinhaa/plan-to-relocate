@@ -1,4 +1,4 @@
-import Anthropic from "@anthropic-ai/sdk";
+import OpenAI from "openai";
 import { loadGuides, search } from "@/lib/chat/guides";
 import { excerptsBlock, systemPrompt } from "@/lib/chat/prompt";
 import { ipHash } from "@/lib/visitor";
@@ -6,7 +6,10 @@ import { ipHash } from "@/lib/visitor";
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
-const MODEL = "claude-opus-5-6";
+// Fast, low-cost model for chat. Override with OPENAI_MODEL in the environment without a code change.
+const MODEL = process.env.OPENAI_MODEL || "gpt-5.4-mini";
+// Reasoning effort keeps replies quick. Set OPENAI_REASONING_EFFORT="off" for a model that does not take it.
+const EFFORT = (process.env.OPENAI_REASONING_EFFORT || "low") as OpenAI.ReasoningEffort | "off";
 const MAX_HISTORY = 12; // messages kept from the conversation
 const MAX_CHARS = 1000; // per visitor message
 const WINDOW_MS = 10 * 60 * 1000;
@@ -44,7 +47,7 @@ function parse(body: unknown): Incoming[] | null {
 const text = (s: string, status = 200) => new Response(s, { status, headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } });
 
 export async function POST(req: Request) {
-  if (!process.env.ANTHROPIC_API_KEY) return text("The chat is taking a nap right now. Try the search instead! 🧭", 503);
+  if (!process.env.OPENAI_API_KEY) return text("The chat is taking a nap right now. Try the search instead! 🧭", 503);
 
   let msgs: Incoming[] | null = null;
   try {
@@ -68,7 +71,9 @@ export async function POST(req: Request) {
   }
 
   const last = msgs[msgs.length - 1];
-  const messages: Anthropic.Beta.BetaMessageParam[] = [
+  // The system prompt goes first and is identical for every visitor, so OpenAI's automatic prompt caching reuses it.
+  const messages: OpenAI.Chat.ChatCompletionMessageParam[] = [
+    { role: "system", content: systemPrompt(guides) },
     ...msgs.slice(0, -1).map((m) => ({ role: m.role, content: m.content })),
     {
       role: "user",
@@ -79,38 +84,40 @@ export async function POST(req: Request) {
     },
   ];
 
-  const client = new Anthropic();
+  const client = new OpenAI();
   const encoder = new TextEncoder();
 
   const stream = new ReadableStream<Uint8Array>({
     async start(controller) {
       let sent = false;
+      let refused = false;
       try {
-        const s = client.beta.messages.stream(
+        const completion = await client.chat.completions.create(
           {
             model: MODEL,
-            max_tokens: 4000,
-            output_config: { effort: "low" }, // chat: quick, friendly replies
-            betas: ["server-side-fallback-2026-07-01"],
-            fallbacks: "default", // if the model declines for policy reasons, the API retries on a fallback model
-            system: [{ type: "text", text: systemPrompt(guides), cache_control: { type: "ephemeral" } }],
+            max_completion_tokens: 4000,
+            ...(EFFORT !== "off" && { reasoning_effort: EFFORT }),
+            prompt_cache_key: "atlas-chat",
+            safety_identifier: key, // one-way IP hash: lets OpenAI flag abuse without any personal data
             messages,
+            stream: true,
           },
           { signal: req.signal },
         );
-        for await (const event of s) {
-          if (event.type === "content_block_delta" && event.delta.type === "text_delta") {
-            controller.enqueue(encoder.encode(event.delta.text));
+        for await (const chunk of completion) {
+          const delta = chunk.choices[0]?.delta;
+          if (delta?.content) {
+            controller.enqueue(encoder.encode(delta.content));
             sent = true;
           }
+          if (delta?.refusal) refused = true;
         }
-        const final = await s.finalMessage();
-        if (final.stop_reason === "refusal" && !sent) {
+        if (refused && !sent) {
           controller.enqueue(encoder.encode("That one's outside my suitcase, I'm afraid! Ask me about cities, costs, visas or planning your move and I'm all yours. 🧳"));
         }
       } catch (err) {
         if (!req.signal.aborted) {
-          console.error("chat error", err instanceof Anthropic.APIError ? `${err.status} ${err.message}` : err);
+          console.error("chat error", err instanceof OpenAI.APIError ? `${err.status} ${err.message}` : err);
           controller.enqueue(
             encoder.encode(
               sent ? "\n\n…and my connection dropped mid-sentence. Ask again?" : "Turbulence! ✈️ I couldn't reach my notes just now. Give it another go in a moment.",
