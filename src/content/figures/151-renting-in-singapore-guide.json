@@ -1,0 +1,135 @@
+{
+  "article": "151-renting-in-singapore-guide",
+  "figures": [
+    {
+      "label": "Lease duty rate",
+      "quote": "0.4% of the total rent",
+      "value": "0.4% (leases up to 4 years)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Stamp Duties Act; changes only by legislation or Budget"
+    },
+    {
+      "label": "Lease duty exemption threshold",
+      "quote": "average annual rent is S$1,000 or less",
+      "value": "S$1,000 AAR",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory threshold"
+    },
+    {
+      "label": "Stamping deadline in Singapore",
+      "quote": "14 days after signing if the agreement is signed in Singapore",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/docs/default-source/stamp-duty/educational-poster---for-tenants.pdf?sfvrsn=41e262e0_11",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory deadline"
+    },
+    {
+      "label": "Stamping deadline abroad",
+      "quote": "30 days after it is received in Singapore if signed abroad",
+      "value": "30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/docs/default-source/stamp-duty/educational-poster---for-tenants.pdf?sfvrsn=41e262e0_11",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory deadline"
+    },
+    {
+      "label": "Late penalty up to 3 months",
+      "quote": "S$10 or the duty itself, whichever is greater",
+      "value": "greater of S$10 or the duty",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/paying-stamp-duty/late-payment-of-stamp-duty",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory penalty"
+    },
+    {
+      "label": "Late penalty over 3 months",
+      "quote": "S$25 or four times the duty, whichever is greater",
+      "value": "greater of S$25 or 4x duty",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/paying-stamp-duty/late-payment-of-stamp-duty",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory penalty"
+    },
+    {
+      "label": "HDB 4-room median rent Sep-Nov 2026",
+      "quote": "a median of S$3,400 a month for 4-room flats approved from September to November 2026",
+      "value": "S$3,400",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://data.gov.sg/datasets/d_c9f57187485a850908655db0e8cfe651/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-01",
+      "why": "Market rent; recompute when HDB adds Dec 2026-Feb 2027 approvals"
+    },
+    {
+      "label": "Illustration: duty on a 1-year lease",
+      "quote": "Duty at 0.4%, rounded down | S$163",
+      "value": "S$163",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://data.gov.sg/datasets/d_c9f57187485a850908655db0e8cfe651/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-01",
+      "why": "Own arithmetic from the median rent; changes with the median"
+    },
+    {
+      "label": "SCT claim limit",
+      "quote": "is S$20,000 (SGD), or S$30,000 if both sides sign a Memorandum of Consent",
+      "value": "S$20,000 / S$30,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.judiciary.gov.sg/civil/file-small-claim",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by the Small Claims Tribunals Act; changed occasionally"
+    },
+    {
+      "label": "SCT tenancy length limit",
+      "quote": "residential tenancy agreements of up to two years",
+      "value": "2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.judiciary.gov.sg/civil/small-claims",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory scope"
+    },
+    {
+      "label": "Stamp duty remission window",
+      "quote": "you have six months from termination to apply",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/appeals-refunds-reliefs-and-remissions/common-stamp-duty-remissions-and-reliefs-for-property/terminated-leases",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in remission rules"
+    },
+    {
+      "label": "SP account lead time",
+      "quote": "seven business days' lead time",
+      "value": "7 business days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "SP Group service standard"
+    },
+    {
+      "label": "HDB whole-flat occupant cap, 4-room or bigger",
+      "quote": "six for a whole 3-room flat or a 4-room or bigger flat, with HDB raising the cap to eight",
+      "value": "6 (8 from Jan 22, 2024 to Dec 31, 2028)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/housing/various-types-of-housing",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-23",
+      "why": "Temporary higher cap ends December 31, 2028"
+    }
+  ]
+}

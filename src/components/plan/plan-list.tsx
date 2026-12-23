@@ -77,7 +77,7 @@ export function PlanList({ phases }: { phases: Phase[] }) {
                       <Link href={it.href} className={`font-semibold leading-snug hover:text-orange-700 ${on ? "text-slate-500 line-through decoration-slate-300" : "text-navy-900"}`}>
                         {it.title}
                       </Link>
-                      <div className="mt-0.5 text-xs text-slate-500">From the {it.journey} journey</div>
+                      <div className="mt-0.5 text-xs text-slate-500">From the {it.journey}</div>
                     </div>
                   </li>
                 );

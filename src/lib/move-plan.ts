@@ -1,7 +1,7 @@
-import { CLUSTERS, publishedClusterRefs, type Phase } from "@/lib/clusters";
+import { CLUSTERS, getCluster, getTopic, publishedRefs, refOf, type Phase } from "@/lib/clusters";
 import { stageHelp, type HelpLink } from "@/lib/journey-help";
 import { prisma } from "@/lib/db";
-import { PILLARS } from "@/lib/site";
+import { PILLARS, pillarBySlug } from "@/lib/site";
 
 export const ORIGINS = [
   { value: "us", label: "The United States" },
@@ -40,20 +40,42 @@ const ORIGIN_SPECIFIC: Record<string, RegExp> = {
 };
 const fitsOrigin = (ref: string, from: string) => Object.entries(ORIGIN_SPECIFIC).every(([o, re]) => o === from || !re.test(ref));
 
-/** Which journeys (and which of their steps) make up a plan, in reading order. */
-function sources(p: PlanInput): { slug: string; steps?: string[] }[] {
-  const list: { slug: string; steps?: string[] }[] = [];
-  if (p.to === "undecided") list.push({ slug: "choosing-where-to-move" }, { slug: "salary-to-live-comfortably", steps: ["Comparing cities and offers"] });
-  else list.push({ slug: p.to });
-  list.push({ slug: "planning-an-international-move" });
-  if (p.work) list.push({ slug: "working-abroad" });
-  list.push({ slug: "money-when-moving-abroad" });
-  list.push({ slug: "renting-abroad", steps: ["Wherever you're moving"] });
-  if (p.kids) list.push({ slug: "moving-abroad-with-a-family", steps: ["Planning with children", "School places by country"] });
-  if (p.from === "us" && p.to !== "moving-to-the-usa") list.push({ slug: "americans-moving-abroad", steps: ["What follows you", "Keeping your US life running", "Tax, retirement and residency status"] });
-  if (p.from === "uk" && p.to !== "moving-to-the-uk") list.push({ slug: "moving-abroad-from-the-uk", steps: ["Before you leave"] });
-  list.push({ slug: "settling-in-abroad" });
-  return list;
+/** A source of a plan: a journey or a topic series, reduced to steps with guides, timing and help. */
+type Source = { slug: string; name: string; href: string; countries?: string[]; stages: { name: string; when: Phase; refs: string[]; help?: string[] }[] };
+
+const fromJourney = (slug: string, steps?: string[]): Source | null => {
+  const c = getCluster(slug);
+  if (!c) return null;
+  return {
+    slug: c.slug,
+    name: `${c.name} journey`,
+    href: `/guides/${c.slug}/`,
+    countries: c.countries,
+    stages: c.stages.filter((s) => !steps || steps.includes(s.name)).map((s) => ({ name: s.name, when: s.when, refs: [...s.articles, ...(s.general ?? [])], help: s.help })),
+  };
+};
+const fromTopic = (pillar: string, groups: string[]): Source | null => {
+  const t = getTopic(pillar);
+  const info = pillarBySlug(pillar);
+  if (!t || !info) return null;
+  return { slug: pillar, name: `${info.short} series`, href: `/${pillar}/`, stages: t.groups.filter((g) => groups.includes(g.name)).map((g) => ({ name: g.name, when: g.when, refs: g.articles })) };
+};
+
+/** Which journeys and topic series make up a plan, in reading order. */
+function sources(p: PlanInput): Source[] {
+  const list: (Source | null)[] = [];
+  if (p.to === "undecided") list.push(fromJourney("choosing-where-to-move"), fromTopic("cost-of-living", ["Comparing costs between countries"]));
+  else list.push(fromJourney(p.to));
+  if (p.work) list.push(fromTopic("career", ["Getting hired abroad", "Offers, packages and contracts", "Working remotely"]));
+  if (p.kids) list.push(fromTopic("education", ["Planning with children", "Schools by country"]));
+  if (p.from === "us" && p.to !== "moving-to-the-usa") list.push(fromJourney("americans-moving-abroad", ["What follows you", "Keeping your US life running", "Tax, retirement and residency status"]));
+  if (p.from === "uk" && p.to !== "moving-to-the-uk") list.push(fromJourney("moving-abroad-from-the-uk", ["Before you leave"]));
+  // Someone still deciding gets the general guides for every stage too.
+  if (p.to === "undecided") {
+    const any = CLUSTERS.find((c) => c.kind === "destination");
+    if (any) list.push({ slug: "anywhere", name: "Country journeys", href: "/guides/", stages: any.stages.map((s) => ({ name: s.name, when: s.when, refs: s.general ?? [], help: s.help })) });
+  }
+  return list.filter((x): x is Source => Boolean(x));
 }
 
 export type PlanPhase = { key: Phase; title: string; when: string; items: { href: string; title: string; journey: string }[]; help: HelpLink[] };
@@ -73,45 +95,43 @@ function phaseDates(when: string): Record<Phase, string> {
   return { decide: "Now", before: `Now until ${fmt(move)}`, arrive: fmt(move), settle: `From ${fmt(new Date(Date.UTC(y, m, 1)))}` };
 }
 
-/** Builds a plan from the journeys that fit, using published guides only; each guide appears once. */
-export async function buildPlan(p: PlanInput): Promise<{ phases: PlanPhase[]; total: number; journeys: { slug: string; name: string }[] }> {
-  const live = await publishedClusterRefs();
-  const picked = sources(p).flatMap((src) => {
-    const c = CLUSTERS.find((x) => x.slug === src.slug);
-    return c ? [{ c, stages: c.stages.filter((s) => !src.steps || src.steps.includes(s.name)) }] : [];
-  });
-  // Guides that belong to another destination's journey (a Canada job guide in "Working abroad", say) are left out
-  // of a plan for somewhere else. Someone still deciding sees them all.
+/** Builds a plan from the journeys and topic series that fit, using published guides only; each guide appears once. */
+export async function buildPlan(p: PlanInput): Promise<{ phases: PlanPhase[]; total: number; journeys: { href: string; name: string }[] }> {
+  const live = await publishedRefs();
+  const picked = sources(p);
+  // Guides that belong to another country's journey (a Canada job guide in the Jobs series, say) are left out of a
+  // plan for somewhere else. Someone still deciding sees them all.
   const own = new Set(CLUSTERS.find((c) => c.slug === p.to)?.stages.flatMap((s) => s.articles) ?? []);
   const elsewhere = new Set(CLUSTERS.filter((c) => c.kind === "destination" && c.slug !== p.to).flatMap((c) => c.stages.flatMap((s) => s.articles)));
   const fitsDestination = (r: string) => p.to === "undecided" || own.has(r) || !elsewhere.has(r);
-  const refs = [...new Set(picked.flatMap(({ c, stages }) => stages.flatMap((s) => s.articles.filter((r) => live.get(c.slug)?.includes(r) && fitsOrigin(r, p.from) && fitsDestination(r)))))];
+  const fits = (r: string) => live.has(r) && fitsOrigin(r, p.from) && fitsDestination(r);
+  const refs = [...new Set(picked.flatMap((src) => src.stages.flatMap((s) => s.refs.filter(fits))))];
   const rows = refs.length
     ? await prisma.article.findMany({
         where: { status: "PUBLISHED", OR: refs.map((r) => ({ pillar: PILLARS.find((x) => x.slug === r.split("/")[0])!.pillar, slug: r.split("/")[1] })) },
         select: { slug: true, pillar: true, title: true },
       })
     : [];
-  const title = new Map(rows.map((r) => [`${PILLARS.find((x) => x.pillar === r.pillar)!.slug}/${r.slug}`, r.title]));
+  const title = new Map(rows.map((r) => [refOf(r), r.title]));
   const dates = phaseDates(p.when);
   const seen = new Set<string>();
   const phases: PlanPhase[] = [];
   for (const ph of PHASES) {
     const items: PlanPhase["items"] = [];
     const helps: HelpLink[] = [];
-    for (const { c, stages } of picked)
-      for (const s of stages.filter((x) => x.when === ph.key)) {
+    for (const src of picked)
+      for (const s of src.stages.filter((x) => x.when === ph.key)) {
         let added = false;
-        for (const r of s.articles)
-          if (title.has(r) && !seen.has(r)) {
+        for (const r of s.refs)
+          if (title.has(r) && fits(r) && !seen.has(r)) {
             seen.add(r);
             added = true;
-            items.push({ href: `/${r}/`, title: title.get(r)!, journey: c.name });
+            items.push({ href: `/${r}/`, title: title.get(r)!, journey: src.name });
           }
-        if (added) for (const h of await stageHelp(c, s.help)) if (!helps.some((x) => x.href === h.href)) helps.push(h);
+        if (added) for (const h of await stageHelp({ countries: src.countries }, s.help)) if (!helps.some((x) => x.href === h.href)) helps.push(h);
       }
     if (items.length) phases.push({ ...ph, when: dates[ph.key], items, help: helps.slice(0, 5) });
   }
-  const used = picked.filter(({ c }) => phases.some((ph) => ph.items.some((i) => i.journey === c.name))).map(({ c }) => ({ slug: c.slug, name: c.name }));
+  const used = picked.filter((src) => phases.some((ph) => ph.items.some((i) => i.journey === src.name))).map((src) => ({ href: src.href, name: src.name }));
   return { phases, total: seen.size, journeys: used };
 }

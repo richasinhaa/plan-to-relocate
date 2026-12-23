@@ -1,0 +1,125 @@
+{
+  "article": "146-how-express-entry-works",
+  "figures": [
+    {
+      "label": "FSW work experience rule",
+      "quote": "within the 10 years before you apply",
+      "value": "1 year continuous full-time in 10 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by amendment"
+    },
+    {
+      "label": "CEC work experience rule",
+      "quote": "within the three years before you apply",
+      "value": "1 year in Canada within 3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by amendment"
+    },
+    {
+      "label": "FST work experience rule",
+      "quote": "within the five years before you apply",
+      "value": "2 years within 5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by amendment"
+    },
+    {
+      "label": "FSW grid maximums",
+      "quote": "up to 25 points for education, 28 for English and French, 15 for experience, 12 for age, 10 for arranged employment and 10 for adaptability",
+      "value": "25/28/15/12/10/10 = 100",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by amendment"
+    },
+    {
+      "label": "FSW age points",
+      "quote": "Age points are 12 for anyone from 18 to 35 and drop by one point a year to zero at 47",
+      "value": "12 (18-35) to 0 (47+)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by amendment"
+    },
+    {
+      "label": "CRS Canadian experience hours",
+      "quote": "full-time work (30 hours a week)",
+      "value": "30 hours/week; 1 year in 10",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1132",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRCC can change its instructions"
+    },
+    {
+      "label": "ECA validity",
+      "quote": "five years from the date they are issued",
+      "value": "5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=867",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRCC can change its instructions"
+    },
+    {
+      "label": "Language results age",
+      "quote": "must be less than two years old on the day you apply",
+      "value": "2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by amendment"
+    },
+    {
+      "label": "Alberta nomination acceptance",
+      "quote": "30 days to accept the nomination",
+      "value": "30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.alberta.ca/aaip-alberta-express-entry-stream-after-you-are-nominated",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial program rules change without notice"
+    },
+    {
+      "label": "ITA window (Alberta page, not IRCC)",
+      "quote": "60 days after receiving the invitation",
+      "value": "60 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.alberta.ca/aaip-alberta-express-entry-stream-after-you-are-nominated",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Stated on the Government of Alberta's nominee page; IRPA s. 10.3(1)(k) leaves it to ministerial instructions on canada.ca, which did not load on 2026-12-23"
+    },
+    {
+      "label": "Proof of funds formula",
+      "quote": "half of the minimum necessary income",
+      "value": "50% of LICO (urban 500,000+)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by amendment"
+    },
+    {
+      "label": "Historical processing time basis",
+      "quote": "based on 80% of past applications",
+      "value": "80%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=535",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRCC can change how it reports processing times"
+    }
+  ]
+}

@@ -15,7 +15,7 @@ export async function courseSteps(slug: string) {
   const steps = await Promise.all(
     stages.map(async (s) => ({
       name: s.name,
-      guides: s.articles.map((a) => ({ title: a.title, url: a.href })),
+      guides: [...s.articles, ...s.general].slice(0, 8).map((a) => ({ title: a.title, url: a.href })),
       help: (await stageHelp(c, c.stages.find((x) => x.name === s.name)?.help)).map((h) => ({ title: h.label, url: h.href })),
     })),
   );

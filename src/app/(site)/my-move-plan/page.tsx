@@ -67,11 +67,11 @@ export default async function MyMovePlan({ searchParams }: Props) {
             </div>
             {built.journeys.length > 0 && (
               <div className="rounded-2xl border border-slate-200 bg-white p-5">
-                <div className="font-semibold text-navy-900">Built from these journeys</div>
+                <div className="font-semibold text-navy-900">Built from these journeys and series</div>
                 <ul className="mt-3 space-y-2 text-sm">
                   {built.journeys.map((j) => (
-                    <li key={j.slug}>
-                      <Link href={`/guides/${j.slug}/`} className="text-navy-700 hover:text-orange-700 hover:underline">
+                    <li key={j.href}>
+                      <Link href={j.href} className="text-navy-700 hover:text-orange-700 hover:underline">
                         {j.name}
                       </Link>
                     </li>

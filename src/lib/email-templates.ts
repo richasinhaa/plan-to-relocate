@@ -145,31 +145,31 @@ Unsubscribe: ${unsubscribeUrl(to)}`,
   };
 }
 
-/** One email of a journey's email course: one step, its guides and what helps at that step. */
+/** One email of a journey's email course: one stage, its guides and what helps at that step. */
 export function courseEmail(to: string, journey: { name: string; url: string }, step: { n: number; of: number; name: string; guides: Link[]; help: Link[] }, next: string | null): Email {
   const intro =
     step.n === 1
-      ? `<p>Welcome to the <b>${esc(journey.name)}</b> journey by email. Each week we'll send you one step of the move, with the guides to read for it. There are ${step.of} steps.</p>`
-      : `<p>Here's step ${step.n} of ${step.of} of your <b>${esc(journey.name)}</b> journey.</p>`;
+      ? `<p>Welcome to the <b>${esc(journey.name)}</b> journey by email. Each week we'll send you one stage of the move, with the guides to read for it. There are ${step.of} stages.</p>`
+      : `<p>Here's stage ${step.n} of ${step.of} of your <b>${esc(journey.name)}</b> journey.</p>`;
   return {
     to,
-    subject: `${journey.name}, step ${step.n} of ${step.of}: ${step.name}`,
+    subject: `${journey.name}, stage ${step.n} of ${step.of}: ${step.name}`,
     html: layout(to, `<p style="margin-top:0">Hi there,</p>
 ${intro}
-<p style="margin:22px 0 4px;font-size:17px"><b>Step ${step.n}: ${esc(step.name)}</b></p>
+<p style="margin:22px 0 4px;font-size:17px"><b>Stage ${step.n}: ${esc(step.name)}</b></p>
 <ul style="padding-left:18px;margin:0">${linkList(step.guides)}</ul>
-${step.help.length ? `<p style="margin:20px 0 4px"><b>Helpful at this step</b></p><ul style="padding-left:18px;margin:0">${linkList(step.help)}</ul>` : ""}
+${step.help.length ? `<p style="margin:20px 0 4px"><b>Helpful at this stage</b></p><ul style="padding-left:18px;margin:0">${linkList(step.help)}</ul>` : ""}
 <p style="margin:24px 0">${button(journey.url, "See the whole journey")}</p>
-<p>${next ? `Next week: <b>${esc(next)}</b>.` : "That's the last step. Good luck with the move!"} Got a question? Just reply to this email.</p>
+<p>${next ? `Next week: <b>${esc(next)}</b>.` : "That's the last stage. Good luck with the move!"} Got a question? Just reply to this email.</p>
 <p style="margin-bottom:0">The PlanToRelocate team</p>`),
     text: `Hi there,
 
-${journey.name}, step ${step.n} of ${step.of}: ${step.name}
+${journey.name}, stage ${step.n} of ${step.of}: ${step.name}
 
 ${step.guides.map((g) => `- ${g.title}: ${absoluteUrl(g.url)}`).join("\n")}
-${step.help.length ? `\nHelpful at this step:\n${step.help.map((g) => `- ${g.title}: ${absoluteUrl(g.url)}`).join("\n")}\n` : ""}
+${step.help.length ? `\nHelpful at this stage:\n${step.help.map((g) => `- ${g.title}: ${absoluteUrl(g.url)}`).join("\n")}\n` : ""}
 The whole journey: ${journey.url}
-${next ? `Next week: ${next}.` : "That's the last step."}
+${next ? `Next week: ${next}.` : "That's the last stage."}
 
 The PlanToRelocate team
 

@@ -1,0 +1,145 @@
+{
+  "article": "150-first-week-in-singapore-checklist",
+  "figures": [
+    {
+      "label": "Pass issue window after IPA",
+      "quote": "it has to happen within six months of the IPA",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MOM process rule; can change with MOM procedures"
+    },
+    {
+      "label": "Notification letter validity",
+      "quote": "MOM says it is valid for one month",
+      "value": "1 month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MOM process rule"
+    },
+    {
+      "label": "EPSC registration deadline",
+      "quote": "it must happen within two weeks of the pass being issued",
+      "value": "2 weeks after issue",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MOM process rule"
+    },
+    {
+      "label": "Card delivery time",
+      "quote": "within five working days of registration",
+      "value": "5 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MOM service standard"
+    },
+    {
+      "label": "Authorized card recipients",
+      "quote": "one of up to three authorized recipients",
+      "value": "up to 3",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MOM process rule"
+    },
+    {
+      "label": "Collection after failed delivery",
+      "quote": "collected at the EPSC after three working days",
+      "value": "after 2 failed deliveries, 3 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MOM process rule"
+    },
+    {
+      "label": "MOM address/mobile update deadline",
+      "quote": "within five days of a change of residential address or mobile number",
+      "value": "5 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/notify-mom-of-changes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Long-standing MOM requirement; also on the S Pass page"
+    },
+    {
+      "label": "ICA LTVP address update deadline",
+      "quote": "gives them 14 days to report a new address",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/long-term-visit-and-study/change-in-passport-or-address-for-long-term-visit-pass-holder",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "ICA requirement; rarely changes"
+    },
+    {
+      "label": "SP account lead time",
+      "quote": "Allow seven business days after opening the account",
+      "value": "7 business days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "SP Group service standard"
+    },
+    {
+      "label": "SP turn-on appointment notice",
+      "quote": "SP asks for at least a week's notice for appointments",
+      "value": "at least 1 week",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/quick-guide-to-your-utilities-residential",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "SP Group service standard"
+    },
+    {
+      "label": "SimplyGo foreign card admin fee",
+      "quote": "Foreign Bank Card Admin Fee of S$0.60 (SGD) per day of use",
+      "value": "S$0.60 per day",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.simplygo.com.sg/faqs/cards-and-charms/simplygo/contactless-bank-cards/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by SimplyGo/LTA; can change with fare reviews"
+    },
+    {
+      "label": "S Pass minimum medical insurance",
+      "quote": "at least S$60,000 a year",
+      "value": "S$60,000 per year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/s-pass/medical-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MOM revises MI requirements periodically"
+    },
+    {
+      "label": "DP processing time",
+      "quote": "within three weeks for most dependants of EP and S Pass holders",
+      "value": "3 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/dependants-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MOM service standard"
+    },
+    {
+      "label": "DP application and issuance fees",
+      "quote": "a fee of S$105 per application and S$225 per pass",
+      "value": "S$105 / S$225",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/dependants-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MOM fees; changed rarely"
+    }
+  ]
+}

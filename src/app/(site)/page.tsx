@@ -14,6 +14,7 @@ import {
   HeartPulse,
   Home as HomeIcon,
   LifeBuoy,
+  Layers,
   ListOrdered,
   MapPin,
   PawPrint,
@@ -32,8 +33,8 @@ import { UpdatesForm } from "@/components/leads";
 import { GuideTabs, type GuideItem } from "@/components/home/guide-tabs";
 import { prisma } from "@/lib/db";
 import { latestArticles, liveSections } from "@/lib/data";
-import { liveJourneys } from "@/lib/clusters";
-import { JourneyPicker } from "@/components/home/journey-picker";
+import { CLUSTERS, STANDARD_STAGES, liveJourneys, liveTopics } from "@/lib/clusters";
+import { JourneyCards, PhaseTrack, TopicTiles } from "@/components/home/explore";
 import { journeyShort } from "@/lib/journey-label";
 import { COUNTRY_PRIORITY, COUNTRY_SHORT, HOME_SERVICE_CATEGORIES, homeImages } from "@/lib/home-images";
 import { pageMetadata } from "@/lib/seo";
@@ -59,16 +60,11 @@ const shortDate = (d: Date | null) => (d ? new Intl.DateTimeFormat("en-US", { mo
 /** The cost, salary and city-vs-city calculators under /tools/. */
 const CALCULATORS = 3;
 
-const HOW = [
-  { title: "Pick your journey", text: "By where you're moving, or by your situation: a job offer, a family, money, renting." },
-  { title: "Follow the steps in order", text: "Each guide covers one step and links to the next, from before you go to settling in." },
-  { title: "Use the tools at each step", text: "Free calculators, printable checklists and checked relocation services, where you need them." },
-];
 
 const plural = (n: number, word: string, many = `${word}s`) => `${n.toLocaleString("en-US")} ${n === 1 ? word : many}`;
 
 export default async function HomePage() {
-  const [countriesRaw, articles, sections, images, providerGroups, counts, series, byPillar, hubs] = await Promise.all([
+  const [countriesRaw, articles, sections, images, providerGroups, counts, series, byPillar, hubs, topics] = await Promise.all([
     prisma.country.findMany({
       where: { status: "PUBLISHED" },
       select: { slug: true, name: true, cities: { where: { status: "PUBLISHED" }, select: { name: true }, orderBy: { name: "asc" } } },
@@ -85,6 +81,7 @@ export default async function HomePage() {
     liveJourneys(),
     prisma.article.groupBy({ by: ["pillar"], where: { status: "PUBLISHED" }, _count: true }),
     prisma.pillarHub.findMany({ where: { published: true }, select: { pillar: true } }),
+    liveTopics(),
   ]);
   const [guideCount, cityCount, providerCount] = counts;
 
@@ -93,8 +90,9 @@ export default async function HomePage() {
   const live = (slug: string) => PILLARS.some((p) => p.slug === slug && sections.count(p.pillar) > 0);
 
   const quick: { href: string; icon: LucideIcon; label: string }[] = [
-    ...(series.length ? [{ href: "/guides/", icon: ListOrdered, label: "Step-by-step journeys" }] : []),
-    { href: "/relocation-planner/", icon: ClipboardCheck, label: series.length ? "Printable planner" : "Step-by-step planner" },
+    ...(series.length ? [{ href: "#journeys", icon: ListOrdered, label: "Country journeys" }] : []),
+    ...(topics.length ? [{ href: "#topics", icon: Layers, label: "Topic series" }] : []),
+    ...(series.length ? [{ href: "/my-move-plan/", icon: ClipboardCheck, label: "My move plan" }] : [{ href: "/relocation-planner/", icon: ClipboardCheck, label: "Step-by-step planner" }]),
     { href: "/tools/", icon: Calculator, label: "Cost calculators" },
     ...(live("housing") ? [{ href: "/housing/", icon: HomeIcon, label: "Housing and rentals" }] : []),
     ...(live("career") ? [{ href: "/career/", icon: Briefcase, label: "Work abroad" }] : []),
@@ -133,6 +131,9 @@ export default async function HomePage() {
 
   const hero = images.hero;
   const destinationJourneys = series.filter((j) => j.kind === "destination");
+  // Each country journey's card photo: the image chosen for its first country in admin.
+  const journeyCards = destinationJourneys.map((j) => ({ ...j, image: images[`country:${CLUSTERS.find((c) => c.slug === j.slug)?.countries?.[0]}`] ?? null }));
+  const otherJourneys = series.filter((j) => j.kind !== "destination");
   const coverage = countries.map((c) => COUNTRY_SHORT[c.slug] ?? c.name);
 
   return (
@@ -195,17 +196,17 @@ export default async function HomePage() {
 
         <Container className="pb-10 pt-12 sm:pb-14 sm:pt-20">
           <div className="max-w-2xl">
-            <div className="text-xs font-bold uppercase tracking-[0.14em] text-navy-700 sm:text-sm">{series.length ? "Step-by-step relocation journeys" : "The international relocation platform"}</div>
-            <h1 className="mt-3 text-[2.5rem] font-bold leading-[1.04] tracking-tight text-navy-950 sm:text-6xl">{series.length ? "Your move abroad, one step at a time" : "Plan, move and settle abroad with confidence"}</h1>
+            <div className="text-xs font-bold uppercase tracking-[0.14em] text-navy-700 sm:text-sm">{series.length ? "Plan · Prepare · Move · Build a life" : "The international relocation platform"}</div>
+            <h1 className="mt-3 text-[2.5rem] font-bold leading-[1.04] tracking-tight text-navy-950 sm:text-6xl">{series.length ? "Your guided path to a new life abroad" : "Plan, move and settle abroad with confidence"}</h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-700">
               {series.length
-                ? "Pick the journey that matches your move and follow it in order, from choosing where to go to settling in. Every guide is researched from official sources, with dated figures and the tools you need at each step."
+                ? "Choose your country and follow its journey through seven clear stages, from deciding if it's right for you to building a life there. Every guide is researched from official sources, with dated figures, and answers its own question if you only need one."
                 : `Practical guides, official cost figures, free calculators and checked services for your move to ${coverage.length > 1 ? `${coverage.slice(0, -1).join(", ")} and ${coverage.at(-1)}` : "your next country"}.`}
             </p>
             {series.length > 0 && (
               <div className="mt-7 flex flex-wrap items-center gap-3">
                 <a href="#journeys" className="inline-flex items-center gap-2 rounded-xl bg-orange-600 px-6 py-3.5 font-semibold text-white shadow-[0_12px_30px_-12px_rgb(234_88_12/0.7)] transition hover:bg-orange-700">
-                  Find your journey <ArrowRight className="h-4 w-4" aria-hidden />
+                  Choose your country <ArrowRight className="h-4 w-4" aria-hidden />
                 </a>
                 <Link href="/my-move-plan/" className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white/90 px-5 py-3.5 font-semibold text-navy-900 transition hover:border-slate-400">
                   Build my move plan
@@ -222,8 +223,8 @@ export default async function HomePage() {
 
             {destinationJourneys.length > 0 ? (
               <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
-                <span className="font-semibold text-navy-900">Popular journeys:</span>
-                {destinationJourneys.slice(0, 6).map((j) => (
+                <span className="font-semibold text-navy-900">Country journeys:</span>
+                {destinationJourneys.slice(0, 7).map((j) => (
                   <Link key={j.slug} href={`/guides/${j.slug}/`} className="rounded-full border border-slate-200 bg-white/90 px-3 py-1 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
                     {journeyShort(j.name)}
                   </Link>
@@ -251,43 +252,80 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      {/* HOW IT WORKS + JOURNEYS: the site's main idea, then the picker */}
+      {/* COUNTRY JOURNEYS: the heart of the site. Every journey has the same four phases and seven stages. */}
       {series.length > 0 && (
-        <Container id="journeys" className="scroll-mt-24 pt-14 sm:pt-20">
-          <ol className="mb-10 grid grid-cols-1 gap-2 sm:grid-cols-3 sm:gap-3">
-            {HOW.map((h, i) => (
-              <li key={h.title} className="flex gap-3 rounded-2xl border border-slate-200/80 bg-white p-3.5 sm:gap-4 sm:p-5">
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-orange-600 text-sm font-bold text-white sm:h-9 sm:w-9 sm:text-base">{i + 1}</span>
-                <span>
-                  <span className="block font-display font-bold text-navy-950">{h.title}</span>
-                  <span className="mt-0.5 block text-[13px] leading-snug text-slate-600 sm:text-sm">{h.text}</span>
-                </span>
-              </li>
-            ))}
-          </ol>
-          <Heading title="Choose your journey" href="/guides/" link={`All ${series.length} journeys`} />
-          <JourneyPicker journeys={series} />
-        </Container>
+        <section id="journeys" className="scroll-mt-24 pt-16 sm:pt-24">
+          <Container>
+            <div className="max-w-3xl">
+              <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Explore relocation journeys</div>
+              <h2 className="mt-2 text-3xl font-bold leading-tight text-navy-950 sm:text-[2.6rem]">Country-based pathways, from first idea to settled in</h2>
+              <p className="mt-3 text-lg text-slate-700">Every country journey follows the same seven stages, so you always know where you are and what comes next. Start at the beginning, or jump straight to the stage you&apos;re at.</p>
+            </div>
+            <div className="mt-8">
+              <PhaseTrack stages={STANDARD_STAGES.map((s) => s.name)} />
+            </div>
+            {journeyCards.length > 0 && (
+              <div className="mt-6">
+                <JourneyCards journeys={journeyCards} />
+              </div>
+            )}
+            <div className="mt-6 flex flex-col gap-3 rounded-3xl border border-slate-200/80 bg-white p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
+              <div className="flex flex-wrap items-center gap-2 text-sm">
+                {otherJourneys.length > 0 && <span className="font-semibold text-navy-900">Still deciding, or leaving home?</span>}
+                {otherJourneys.map((j) => (
+                  <Link key={j.slug} href={`/guides/${j.slug}/`} className="rounded-full border border-slate-200 px-3 py-1.5 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
+                    {j.name}
+                  </Link>
+                ))}
+              </div>
+              <Link href="/my-move-plan/" className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-navy-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-navy-700">
+                <ClipboardCheck className="h-4 w-4" aria-hidden /> Build my move plan
+              </Link>
+            </div>
+          </Container>
+        </section>
       )}
 
-      {/* DESTINATIONS */}
-      {countries.length > 0 && (
+      {/* TOPIC SERIES: the same guides by subject, whatever the country */}
+      {topics.length > 0 && (
+        <section id="topics" className="mt-16 scroll-mt-24 bg-linear-to-b from-sky-50/70 to-transparent pb-2 pt-14 sm:mt-24 sm:pt-20">
+          <Container>
+            <div className="mb-8 flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
+              <div className="max-w-2xl">
+                <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Explore topic series</div>
+                <h2 className="mt-2 text-3xl font-bold leading-tight text-navy-950 sm:text-[2.6rem]">Go deep on one subject</h2>
+                <p className="mt-3 text-slate-700">Costs, housing, jobs, money, schools and daily life, compared across countries and grouped into series you can read in order.</p>
+              </div>
+              <Link href="/guides/#topics" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-700 hover:text-orange-700">
+                All topic series <ArrowRight className="h-4 w-4" aria-hidden />
+              </Link>
+            </div>
+            <TopicTiles topics={topics} />
+            {countries.length > 0 && (
+              <div className="mt-8 flex flex-wrap items-center gap-2 text-sm">
+                <span className="font-semibold text-navy-900">Country and city cost data:</span>
+                {countries.slice(0, 8).map((c) => (
+                  <Link key={c.slug} href={`/countries/${c.slug}/`} className="rounded-full border border-slate-200 bg-white px-3 py-1.5 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
+                    {COUNTRY_SHORT[c.slug] ?? c.name}
+                  </Link>
+                ))}
+                <Link href="/countries/" className="px-2 font-semibold text-navy-700 hover:text-orange-700">All destinations →</Link>
+              </div>
+            )}
+          </Container>
+        </section>
+      )}
+
+      {/* Fallback while no journeys are live: the destinations grid. */}
+      {!series.length && countries.length > 0 && (
         <Container className="pt-14 sm:pt-20">
           <Heading title="Explore relocation destinations" href="/countries/" link="View all destinations" />
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-6">
             {countries.slice(0, 6).map((c) => (
               <Link key={c.slug} href={`/countries/${c.slug}/`} className="group overflow-hidden rounded-2xl border border-slate-200/80 bg-white transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.3)]">
                 <Photo image={images[`country:${c.slug}`]} label={COUNTRY_SHORT[c.slug] ?? c.name} className="aspect-[4/3]" sizes="(min-width: 1024px) 190px, (min-width: 640px) 33vw, 50vw" />
-                <div className="flex items-end justify-between gap-2 p-3 sm:p-4">
-                  <div className="min-w-0">
-                    <div className="font-display text-lg font-bold text-navy-950">{COUNTRY_SHORT[c.slug] ?? c.name}</div>
-                    <div className="mt-0.5 line-clamp-2 text-xs leading-snug text-slate-600">
-                      {c.cities.length ? `${c.cities.slice(0, 2).map((x) => x.name).join(", ")}${c.cities.length > 2 ? ` +${c.cities.length - 2}` : ""}` : "Country guide"}
-                    </div>
-                  </div>
-                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-orange-200 text-orange-600 transition group-hover:bg-orange-600 group-hover:text-white">
-                    <ArrowRight className="h-3.5 w-3.5" aria-hidden />
-                  </span>
+                <div className="p-3 sm:p-4">
+                  <div className="font-display text-lg font-bold text-navy-950">{COUNTRY_SHORT[c.slug] ?? c.name}</div>
                 </div>
               </Link>
             ))}
@@ -361,7 +399,16 @@ export default async function HomePage() {
       {/* LATEST GUIDES */}
       {guides.length > 0 && (
         <Container className="pt-14 sm:pt-20">
-          <Heading title="Latest relocation guides" href="/all-guides/" link="All guides" />
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+            <div className="max-w-2xl">
+              <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Individual guides</div>
+              <h2 className="mt-2 text-2xl font-bold text-navy-950 sm:text-3xl">One question, answered properly</h2>
+              <p className="mt-2 text-slate-700">Each guide stands on its own and links to the journey and series it belongs to.</p>
+            </div>
+            <Link href="/all-guides/" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-700 hover:text-orange-700">
+              All guides <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+          </div>
           <GuideTabs guides={guides} tabs={tabs} total={guideCount} />
         </Container>
       )}

@@ -1,0 +1,125 @@
+{
+  "article": "149-first-week-in-dubai-checklist",
+  "figures": [
+    {
+      "label": "MoHRE contract deadline",
+      "quote": "Your first fixed deadline in Dubai comes 14 days after you land.",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Job-offers-and-the-employment-process",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MoHRE procedure; can change by ministerial decision"
+    },
+    {
+      "label": "Residence procedures deadline",
+      "quote": "within one month of entering",
+      "value": "1 month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/preparing-to-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Federal residency rules; can change"
+    },
+    {
+      "label": "Passport validity",
+      "quote": "at least six months' validity before arrival",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/preparing-to-work",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Long-standing entry rule"
+    },
+    {
+      "label": "Visitor line validity",
+      "quote": "It also says a visitor line is valid for 90 days.",
+      "value": "90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.etisalat.ae/en/c/support/home/elife/mobile-customer-registration/overview-and-benefits.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "e& operator policy; can change"
+    },
+    {
+      "label": "Ejari fee online",
+      "quote": "the fee as AED 177.75 through the Dubai REST app or website",
+      "value": "AED 177.75",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://dubailand.gov.ae/en/eservices/register-renew-tenancy-contract",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DLD fee schedule; service-partner fee can change"
+    },
+    {
+      "label": "Ejari fee trustee center",
+      "quote": "At a Real Estate Services Trustee Center it is AED 220",
+      "value": "AED 220",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://dubailand.gov.ae/en/eservices/register-renew-tenancy-contract",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DLD fee schedule; service-partner fee can change"
+    },
+    {
+      "label": "Insurance before residence permit",
+      "quote": "Since January 1, 2025, they must also buy a policy before applying",
+      "value": "from 2025-01-01",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal rule; extension to other emirates pending"
+    },
+    {
+      "label": "Nol Silver price",
+      "quote": "| Nol Silver | AED 25 | AED 19 |",
+      "value": "AED 25 incl. AED 19",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/public-transport/nol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RTA can change card prices"
+    },
+    {
+      "label": "Nol Personal price",
+      "quote": "| Personal (Blue) | AED 70 | AED 20 |",
+      "value": "AED 70 incl. AED 20",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/public-transport/nol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RTA can change card prices"
+    },
+    {
+      "label": "Nol Red ticket",
+      "quote": "| Red ticket | AED 2 | none |",
+      "value": "AED 2",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/public-transport/nol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RTA can change card prices"
+    },
+    {
+      "label": "Silver top-up cap",
+      "quote": "top-ups up to AED 1,000 once registered",
+      "value": "AED 1,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rta.ae/wps/portal/rta/ae/public-transport/nol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RTA can change limits"
+    },
+    {
+      "label": "IBAN mandatory year",
+      "quote": "which UAE electronic payments have required since 2012",
+      "value": "2012",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/banking-in-uae",
+      "cadence": "STABLE",
+      "nextCheck": "2028-12-23",
+      "why": "Historical fact"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "n": 146,
+  "pillar": "RELOCATION",
+  "slug": "how-express-entry-works",
+  "title": "How does Express Entry work? Eligibility, CRS rank and what follows an invitation to apply",
+  "primaryKeyword": "how does express entry work",
+  "secondaryKeywords": [
+    "express entry crs score explained",
+    "express entry proof of funds",
+    "what happens after express entry invitation",
+    "express entry category based draws",
+    "federal skilled worker 100 point grid"
+  ],
+  "metaTitle": "How Express Entry works: the pool, CRS rank and your ITA",
+  "metaDescription": "How does Express Entry work? The three programs, eligibility vs CRS rank, category draws, the proof-of-funds rule and what happens after an invitation.",
+  "summary": "- Express Entry has two separate tests: whether you are eligible for at least one of three federal programs, and where your CRS score ranks you in the pool (IRPA s. 10.2).\n- The Federal Skilled Worker 100-point grid in IRPR s. 78–83 only decides eligibility; invitations go by CRS rank, in rounds that can be open to all, one program or a category.\n- Proof of funds equals half of Statistics Canada's low income cut-off for your family size (IRPR s. 76); the Canadian Experience Class has no funds rule.\n- After an invitation you get a fixed window (60 days, according to the Government of Alberta's nominee page, not an IRCC page) to apply, decline or let it lapse; medical exams come before you apply.\n- IRCC's canada.ca pages did not load on December 23, 2026, so current CRS points, fund amounts and cut-offs must be checked there.",
+  "body": "Canadian immigration law does not let you apply for permanent residence as a Federal Skilled Worker, Canadian Experience Class or Federal Skilled Trades candidate until the government invites you. That rule, in [section 10.1 of the Immigration and Refugee Protection Act](https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/I-2.5.xml) (IRPA), is the core of how Express Entry works: you post a profile, the system checks whether you are eligible for at least one program, ranks you against everyone else in the pool, and Immigration, Refugees and Citizenship Canada (IRCC) invites the highest-ranked people in periodic rounds. Only an invitation lets you file the actual application.\n\nThis explainer is for anyone weighing Canada's main skilled-worker route, wherever they live now. It does not cover Quebec, which selects its own skilled workers, and it will not tell you whether you qualify; IRCC's own tools and a licensed consultant or lawyer do that. Origin-specific steps sit in our guides for movers [from India](/relocation/moving-to-canada-from-india/), [from the UK](/relocation/moving-uk-to-canada/) and [from the US](/relocation/moving-us-to-canada/), and the full set of Canada guides is in our [moving to Canada series](/guides/moving-to-canada/).\n\nInformation checked on December 23, 2026. IRCC's main Express Entry pages on canada.ca would not load for us that day, so the rules below come from the Act and the Immigration and Refugee Protection Regulations (IRPR) in Justice Canada's consolidated XML, which the [Open Government Portal](https://open.canada.ca/data/en/dataset/ff56de85-f8b9-4719-8dff-ecf362adf0af) lists as the Department's bulk data release (the Act current to November 12, 2026; the Regulations consolidated November 13, 2026), from IRCC's Help Centre and from Alberta's nominee pages. Where a figure lives only on canada.ca (the CRS points grid, the proof-of-funds dollar table, recent cut-off scores) we say so and leave it out rather than guess.\n\n## Eligibility and rank are two separate tests\n\nSection 10.2 of IRPA splits the process in two. First the Minister decides whether you are **eligible** to be invited, using criteria in ministerial instructions. Then, separately, the system decides whether you hold the **rank** needed to receive an invitation in a given round. Eligibility keeps you in the pool; it does not get you invited.\n\nThe Act lets the Minister set the number of invitations for any round, and says plainly that it can be zero (section 10.3(2)). IRCC's Help Centre agrees: completing a profile [does not guarantee an invitation](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=864), which is based on your score and rank in the pool.\n\n## The three federal programs Express Entry manages\n\nEach program has minimum rules in the regulations; meeting one program's rules makes you eligible, and the system shows which you met: IRCC's Help Centre explains that the \"What am I eligible for?\" table in your account marks each program [\"met\" or \"not met\"](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1338).\n\n| Program (IRPR section) | Work experience the regulation asks for | Settlement funds |\n|---|---|---|\n| Federal Skilled Worker (s. 75–76) | At least one year of continuous full-time work (or part-time equivalent) in one TEER 0–3 occupation, within the 10 years before you apply | Required, unless you have qualifying arranged employment |\n| Canadian Experience Class (s. 87.1) | At least one year of full-time work (or equivalent) in Canada in TEER 0–3 occupations, within the three years before you apply, while you had temporary resident status | Not required by the regulation |\n| Federal Skilled Trades (s. 87.2) | At least two years of full-time work (or equivalent) in a listed skilled trade, within the five years before you apply, plus a certificate of qualification or a qualifying job offer | Required, except for some work-permit holders with a qualifying job offer |\n\nAll three need an approved English or French language test meeting the minimum level the Minister sets. Self-employment and unauthorized work do not count toward the Canadian Experience Class, and neither does work done while you were a full-time student.\n\n### The Federal Skilled Worker 100-point grid\n\nThe Federal Skilled Worker program has a second scoring layer that is not the CRS. Sections 78 to 83 of the IRPR score you out of 100: up to 25 points for education, 28 for English and French, 15 for experience, 12 for age, 10 for arranged employment and 10 for adaptability. Age points are 12 for anyone from 18 to 35 and drop by one point a year to zero at 47. You must reach a minimum pass mark that, under section 76(2), the Minister fixes and publishes; IRCC posts it on canada.ca, which we could not open, so we do not print it here.\n\nThis grid only decides Federal Skilled Worker eligibility; your place in the pool comes from a different score.\n\n## How Express Entry ranks candidates: the CRS score\n\nThe ranking score is IRCC's CRS. IRPA section 10.3(1)(h) lets the Minister set \"the basis on which an eligible foreign national may be ranked\", which is why the points grid sits in ministerial instructions on canada.ca rather than in the regulations. Because we could not load that page on December 23, 2026, we are not reproducing the grid or its maximums. Use IRCC's CRS tool and criteria page on canada.ca for the current numbers.\n\nWhat we could confirm from IRCC's Help Centre:\n\n- **Canadian work experience** earns CRS points only if you were legally allowed to work in Canada, in TEER 0, 1, 2 or 3 jobs, for at least one year of full-time work (30 hours a week) or the part-time equivalent in the 10 years before points are assigned. Time spent as a full-time student or self-employed does not count. [IRCC's answer](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1132) adds that the experience need not be continuous for CRS points, unlike the Federal Skilled Worker rule.\n- **Two or more credentials** earn the higher education points only if at least one is for a program of three years or longer and you have an Educational Credential Assessment for [each credential](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1129).\n- **Credential assessments** are accepted for [five years from the date they are issued](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=867).\n- **Language tests** are required of everyone, including native English or French speakers, because IRCC assesses all candidates by the [same third-party standard](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=997). For the Federal Skilled Worker program the results must be less than two years old on the day you apply (IRPR s. 75(2)(d)).\n\nA provincial nomination works differently. Provinces nominate under agreements with Ottawa, IRPA section 10.1(2.1) lets those nominees be brought into the system, and the province tells you how to accept. Alberta, for example, gives nominees [30 days to accept the nomination](https://www.alberta.ca/aaip-alberta-express-entry-stream-after-you-are-nominated) in their IRCC Express Entry profile, and its nomination is tied to that one profile.\n\n## Category-based draws and the rules behind them\n\nRounds of invitations can be open to everyone in the pool, to one program, or to a category. IRPA section 10.3(1)(h.2) lets the Minister create categories with their own eligibility criteria, and section 10.3(1.1) requires each instruction creating one to state \"the economic goal\" it supports.\n\nCategories cannot be invented overnight. Section 10.5 requires public consultation with provinces, employers, unions, workers and other groups on labor shortages before a category is set, and the Minister must table a yearly report to Parliament listing the categories and how they were chosen. The current list of categories, and each round's size and lowest invited score, are published on IRCC's rounds-of-invitations page on canada.ca. We could not open it on December 23, 2026, so we quote none of them.\n\nTwo practical points follow. In our reading of section 10.3(1)(h.1), a category round ranks you only against others in that category, so its lowest invited score can differ sharply from an all-program round. And if you are invited because you fit a category, you must still meet that category's criteria when your application is received, or the officer cannot issue the visa (IRPA s. 11.2(1)(c)).\n\n## Express Entry proof of funds: the formula IRCC's table follows\n\nFederal Skilled Worker and Federal Skilled Trades candidates must show money that is \"transferable and available\" and \"unencumbered by debts or other obligations\", equal to **half of the minimum necessary income** for the applicant and their family members (IRPR s. 76(1)(b) and s. 87.2(5)).\n\nThe regulations define minimum necessary income by pointing to Statistics Canada's most recent low income cut-off for urban areas of 500,000 people or more, for a household of your size. Statistics Canada publishes that figure annually; the dollar amounts by family size sit on IRCC's proof-of-funds page on canada.ca, which did not load for us, so check them there before you plan your savings.\n\nWho is exempt follows from the same sections. The Canadian Experience Class has no funds requirement in section 87.1. Federal Skilled Worker candidates who earn arranged-employment points under paragraphs 82(2)(a), (b) or (d), broadly people already authorized to work in Canada who hold a qualifying job offer, are exempt under section 76(1)(b)(ii). Our [budget planner](/tools/relocation-budget-planner/) helps you see how far the required amount goes once landing costs are counted.\n\n## What happens after an Express Entry invitation\n\nThe invitation opens a fixed window. IRPA leaves its length to ministerial instructions; Alberta's nominee page states that you have [60 days after receiving the invitation](https://www.alberta.ca/aaip-alberta-express-entry-stream-after-you-are-nominated) to submit your permanent residence application online. The law then sets three outcomes:\n\n1. **You apply in time.** You complete the online application, upload the documents on your personalized checklist and pay the fees. Alberta notes that the system blocks submission until every required document, fee and mandatory field is in.\n2. **You decline in time.** Under IRPA section 10.1(7), declining within the window does not count against you. IRCC's Help Centre describes declining as a way back into the pool, for example if your [work permit is refused](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1134) after you are invited and your profile is no longer accurate.\n3. **You let it lapse.** Section 10.1(6) says you cannot be invited again on the basis of the same profile.\n\nThe application stage asks for more than the profile did. IRCC says that for Express Entry you must do your [immigration medical exam before you apply](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=986), and Alberta's page adds that you and your family must pass medical, criminal and security checks. Your qualifications must still be true on the day IRCC receives the application. Section 11.2 of IRPA bars a visa if you no longer had the qualifications you were ranked on, with narrow exceptions, such as a birthday that cost you age points after the invitation, or a change that still leaves you ranked no lower than the round required.\n\nAfter you submit, you cannot add documents through your account unless IRCC asks; anything unrequested goes through IRCC's [web form](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1137). IRCC publishes historical processing times, based on 80% of past applications and updated weekly, and monthly [forward-looking estimates](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=535). Fees and the right of permanent residence fee are set out in our guide for [Americans moving to Canada](/relocation/moving-us-to-canada/). Approval leads to confirmation of permanent residence and landing, which our [first week in Canada checklist](/relocation/first-week-in-canada-checklist/) picks up.\n\n*Rules change often. Check the official page before you apply; this is general information, not immigration advice.*\n\n## Profile rules that trip people up\n\n- **One profile at a time.** IRCC says this is set in law, and a second profile does not improve your chances.\n- **Expired profiles are not saved.** IRCC's Help Centre says the system [does not keep your information](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1164) when a profile expires, so take screenshots and submit a new profile once the old one lapses.\n- **An ineligible profile is dead.** It cannot be edited; you [create a new one](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1001), and unless your facts changed you will likely be found ineligible again.\n- **Misrepresentation locks you out.** IRPA section 10.1(4) bars anyone found inadmissible for misrepresentation from submitting an expression of interest while that finding lasts.\n- **Paid help must be authorized.** IRPR section 315.47 forbids anyone except authorized representatives from advising on an expression of interest for a fee.\n\nWhile you wait in the pool, IRCC suggests [creating a Job Bank account](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1359) with your profile number and job seeker validation code. A qualifying job offer opens the arranged-employment routes described above, and our guide to [getting a job in Canada from abroad](/career/job-in-canada-from-abroad/) explains LMIA-backed offers and what employers check.\n",
+  "faqs": [
+    {
+      "q": "Is Express Entry an immigration program?",
+      "a": "Not in itself. It is the electronic system IRCC uses to manage applications for three federal economic classes: the Federal Skilled Worker, Canadian Experience and Federal Skilled Trades classes, plus part of the provincial nominee class. The legal basis is Division 0.1 of the Immigration and Refugee Protection Act, which requires an invitation before you can apply under any class the Minister places in the system."
+    },
+    {
+      "q": "Does a provincial nomination guarantee permanent residence?",
+      "a": "No. Alberta's program states that its nomination does not mean you will receive permanent residence and that only IRCC can issue a permanent resident visa. A nomination changes your position in Express Entry, but you still need an invitation, a complete application, medical, criminal and security checks, and an officer's decision. Each province sets its own streams and deadlines, so read the nominating province's instructions."
+    },
+    {
+      "q": "Can I keep improving my profile after I enter the pool?",
+      "a": "Yes, while the profile is active. New language results, an extra year of work or a new credential assessment can change your score, and IRCC's Help Centre explains how to update a profile that was found eligible. What you cannot do is hold two profiles at once or edit a profile that has been found ineligible; in that case you start again with a new one."
+    },
+    {
+      "q": "Why are no CRS cut-off scores quoted here?",
+      "a": "Cut-offs change with every round, and IRCC publishes them only on its canada.ca rounds page, which did not load for us on December 23, 2026. Quoting a score from memory or from an unofficial tracker would break our sourcing rules. Look at the most recent rounds on canada.ca, and note which category or program each round targeted before comparing it with your own score."
+    },
+    {
+      "q": "Do I need a job offer to use Express Entry?",
+      "a": "The regulations do not require one for the Federal Skilled Worker or Canadian Experience classes. The Federal Skilled Trades class needs either a certificate of qualification from a Canadian authority or a qualifying job offer. Federal Skilled Worker candidates who earn arranged-employment points under IRPR paragraphs 82(2)(a), (b) or (d), which all require being authorized to work in Canada, are also exempt from the settlement-funds rule (s. 76(1)(b)(ii))."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Immigration and Refugee Protection Act (S.C. 2001, c. 27), consolidated XML current to November 12, 2026 (last amended November 3, 2026): Division 0.1, ss. 11.2, 91",
+      "publisher": "Department of Justice Canada (bulk XML of the Justice Laws Website, GitHub repository justicecanada/laws-lois-xml)",
+      "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/acts/I-2.5.xml",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Immigration and Refugee Protection Regulations (SOR/2002-227), consolidated XML, consolidation date November 13, 2026: ss. 2, 75–83, 86, 87.1, 87.2, 315.47",
+      "publisher": "Department of Justice Canada (bulk XML of the Justice Laws Website, GitHub repository justicecanada/laws-lois-xml)",
+      "url": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Consolidated federal Acts and regulations - Bulk XML file (dataset record naming github.com/justicecanada/laws-lois-xml as the bulk XML resource)",
+      "publisher": "Open Government Portal, Government of Canada (publisher: Department of Justice Canada)",
+      "url": "https://open.canada.ca/data/en/dataset/ff56de85-f8b9-4719-8dff-ecf362adf0af",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "I have been working in Canada for the last 6 months but didn't get points for work experience. Why not?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1132",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "How do I get education points for Express Entry if I have 2 or more degrees or diplomas?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1129",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Can I re-use my Educational Credential Assessment (ECA) report to submit my Express Entry profile?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=867",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "I am a native English or French speaker. Why do I need to take a language test for Express Entry?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=997",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Can I have more than one Express Entry profile?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=864",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "I am in the Express Entry pool. How do I find out what programs I am eligible for?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1338",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "What if I am invited to apply for Express Entry while waiting for a new work permit?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1134",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Can I have a medical exam done in advance to speed up my application?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=986",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "How do I upload more supporting documents after I have already submitted my online application for permanent residence through Express Entry?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1137",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "What is the difference between processing times and service standards?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=535",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "If my Express Entry profile expires, will the system keep my information?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1164",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "I was found not eligible for Express Entry and I can't change my profile. What do I do?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1001",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "I'm in the Express Entry pool. How can I look for a job in Canada?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1359",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "I already submitted my Express Entry profile. Can I still update it?",
+      "publisher": "IRCC Help Centre",
+      "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1005",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Alberta Express Entry Stream – After you are nominated",
+      "publisher": "Government of Alberta",
+      "url": "https://www.alberta.ca/aaip-alberta-express-entry-stream-after-you-are-nominated",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": true,
+  "factCheckNotes": [
+    "Independent check 2026-12-23: canada.ca (CRS criteria, proof of funds, rounds of invitations, Express Entry home, rounds JSON) still returned HTTP 000 on every attempt; Help Centre answers that redirect to canada.ca (qnum 1140, 1294, 736, 739) also failed. So the CRS points maximums, the proof-of-funds dollar table, categories and cut-offs are deliberately NOT in the article. Next update: add them once canada.ca opens, each checked on the page and added to the figure register (stay within 2,000 words).",
+    "Legal source: github.com/justicecanada/laws-lois-xml confirmed as Justice Canada's official publication via the Open Government Portal record ff56de85-f8b9-4719-8dff-ecf362adf0af (publisher Department of Justice Canada; resource 'Bulk XML files for all consolidated federal Acts and regulations' = that GitHub URL). laws-lois.justice.gc.ca still returned a 403 security check. IRPA XML: lastAmendedDate 2026-11-03, current-date 2026-11-12. IRPR XML: ConsolidationDate 2026-11-13, lastAmendedDate 2026-11-03.",
+    "The 60-day window after an invitation is from the Government of Alberta's 'After you are nominated' page (Step 3), labelled as such in text and summary; no IRCC page confirming it opened. The title no longer states '60 days'. The 30-day nomination acceptance period is Alberta-specific.",
+    "FSW grid checked in IRPR ss. 78-83: 25 education, 28 language (24 first + 4 second, s. 79(3)), 15 experience, 12 age, 10 arranged employment, 10 adaptability = 100. Age (s. 81): 12 points 18-35, 11 at 36 ... 1 at 46, 0 at 47+. Pass mark fixed by the Minister under s. 76(2), not quoted.",
+    "Program rules checked: FSW s. 75(2)(a) one continuous year in 10 years, TEER 0-3, (d) language results under 2 years old, (e)(ii) ECA under 5 years; CEC s. 87.1(2)(a) one year in Canada within three years, s. 87.1(3) excludes full-time study, self-employment, unauthorized work, requires temporary resident status; FST s. 87.2(3)(b) two years within five, (d) certificate of qualification or job-offer routes; funds s. 76(1)(b), 87.2(5), s. 2 'minimum necessary income' = StatCan LICO, urban 500,000+. FSW funds exemption only for arranged-employment points under 82(2)(a), (b), (d) (all require authorization to work in Canada); FAQ corrected from 'a valid arranged-employment offer'. FST exemptions: 87.2(3)(d)(ii), (iii), (v).",
+    "IRPA checked: 10.1(1), (2.1), (4), (6), (7); 10.2(1); 10.3(1)(h), (h.1), (h.2), (k), (1.01), (1.1), (2); 10.5(1), (3); 11.2(1)-(2). The 'category round ranks you only against others in that category' statement is our reading of 10.3(1)(h.1)(iii). IRPR 315.47 paid representation.",
+    "Help Centre answers re-opened 2026-12-23 (all 'Date modified 2026-12-14'): 864, 1338, 1132 (30 h/week, 1 year in 10, TEER 0-3), 1129, 867 (ECA 5 years), 997, 1134, 986 (medical exam before applying), 1137, 535 (historical times = 80%, weekly; forward-looking monthly), 1164, 1001, 1359, 1005.",
+    "Corrections in this pass: removed unsourced 'police certificates' (replaced with Alberta's 'medical, criminal and security checks'), removed unsourced 'processing starts when IRCC receives a complete application', removed 'IRCC updates the dollar table periodically', fixed s. 10.1(1.1)/(2.1) wording on provincial nominees, s. 11.2(2)(b) phrased as rank not score, FST funds exceptions narrowed."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "article": "148-australia-skilled-visa-points-test",
+  "figures": [
+    {
+      "label": "Pass mark",
+      "quote": "Score at least 65.",
+      "value": "65 points",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-01",
+      "why": "Set by legislative instrument; check whether it changes with the July 1, 2027 points test"
+    },
+    {
+      "label": "Age limit",
+      "quote": "You must be under 45 then.",
+      "value": "under 45 at invitation",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Migration Regulations"
+    },
+    {
+      "label": "Invitation window",
+      "quote": "An invitation gives you 60 calendar days to lodge",
+      "value": "60 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Migration Regulations"
+    },
+    {
+      "label": "EOI life",
+      "quote": "An EOI can be invited for up to 2 years after you submit it",
+      "value": "2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "SkillSelect rule"
+    },
+    {
+      "label": "Age points",
+      "quote": "18 to 24 / 25 to 32 / 33 to 39 / 40 to 44 | 25 / 30 / 25 / 15",
+      "value": "25/30/25/15",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-01",
+      "why": "Replaced for applications made from July 1, 2027 (F2026L01742); rewrite before then"
+    },
+    {
+      "label": "English points",
+      "quote": "Competent / Proficient / Superior | 0 / 10 / 20",
+      "value": "0/10/20",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-01",
+      "why": "Replaced for applications made from July 1, 2027 (F2026L01742); rewrite before then"
+    },
+    {
+      "label": "Overseas work points",
+      "quote": "Under 3 years / 3 to 4 / 5 to 7 / 8 or more | 0 / 5 / 10 / 15",
+      "value": "0/5/10/15",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-01",
+      "why": "Replaced for applications made from July 1, 2027 (F2026L01742); rewrite before then"
+    },
+    {
+      "label": "Australian work points",
+      "quote": "Under 1 year / 1 to 2 / 3 to 4 / 5 to 7 / 8 or more | 0 / 5 / 10 / 15 / 20",
+      "value": "0/5/10/15/20",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-01",
+      "why": "Replaced for applications made from July 1, 2027 (F2026L01742); rewrite before then"
+    },
+    {
+      "label": "Work points cap",
+      "quote": "Work experience is capped at 20 points.",
+      "value": "20",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-01",
+      "why": "Replaced for applications made from July 1, 2027 (F2026L01742); rewrite before then"
+    },
+    {
+      "label": "Qualification points",
+      "quote": "bachelor degree / Australian diploma or trade qualification, or an award your assessing authority recognizes | 20 / 15 / 10",
+      "value": "20/15/10",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-01",
+      "why": "Replaced for applications made from July 1, 2027 (F2026L01742); rewrite before then"
+    },
+    {
+      "label": "190 nomination points",
+      "quote": "Subclass 190 state or territory nomination | 5",
+      "value": "5",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190/points-table",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-01",
+      "why": "Replaced for applications made from July 1, 2027 (F2026L01742); rewrite before then"
+    },
+    {
+      "label": "491 nomination points",
+      "quote": "Nomination or sponsorship | Subclass 491 | 15",
+      "value": "15",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491/points-table",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-01",
+      "why": "Replaced for applications made from July 1, 2027 (F2026L01742); rewrite before then"
+    },
+    {
+      "label": "491 duration and PR wait",
+      "quote": "held the 491 for 3 years",
+      "value": "5-year visa; 3 years before PR",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491/application",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Visa rules; rarely change"
+    },
+    {
+      "label": "Oct 2026 round size",
+      "quote": "20,000 invitations for the subclass 189 on October 15, 2026",
+      "value": "20,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect/invitation-rounds",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Updated after each invitation round"
+    },
+    {
+      "label": "Oct 2026 minimum scores",
+      "quote": "**100 points** for Urologist and ICT Security Specialist",
+      "value": "65 to 100 by occupation",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect/invitation-rounds",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Updated after each invitation round"
+    },
+    {
+      "label": "IELTS thresholds",
+      "quote": "IELTS General Training thresholds on those pages are at least 6 in each of the four components for competent, 7 for proficient and 8 for superior",
+      "value": "6/7/8",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/proficient-english",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Approved tests and scores changed August 7, 2025; can change again"
+    },
+    {
+      "label": "Skills assessment validity",
+      "quote": "An assessment with no stated validity counts for 3 years from issue.",
+      "value": "3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skills-assessment",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Home Affairs policy"
+    },
+    {
+      "label": "New points test start",
+      "quote": "replaces Schedule 6D for visa applications made on or after July 1, 2027",
+      "value": "2027-07-01",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L01742/asmade/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-01",
+      "why": "Commencement date of Schedule 1 Part 2 of F2026L01742"
+    },
+    {
+      "label": "2027 age points",
+      "quote": "35 at 18 to 20, 40 at 21 to 29, 32 at 30 to 33, 24 at 34 to 36, 16 at 37 to 39, 8 at 40 to 41, 4 at 42 to 43",
+      "value": "35/40/32/24/16/8/4",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L01742/asmade/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-01",
+      "why": "New Schedule 6D from July 1, 2027; could be amended before commencement"
+    },
+    {
+      "label": "2027 English points",
+      "quote": "| English | Proficient 20, superior 40 |",
+      "value": "20/40",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L01742/asmade/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-01",
+      "why": "New Schedule 6D from July 1, 2027"
+    },
+    {
+      "label": "2027 work points",
+      "quote": "20 for at least 24 months in a Skill Level 1 occupation (ANZSCO), 10 for Skill Level 2",
+      "value": "20/10",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L01742/asmade/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-01",
+      "why": "New Schedule 6D from July 1, 2027"
+    },
+    {
+      "label": "2027 education points",
+      "quote": "Doctorate 50, bachelor 20, Australian diploma or trade qualification 10, \"priority skills requirement\" 50",
+      "value": "50/20/10/50",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L01742/asmade/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-01",
+      "why": "New Schedule 6D from July 1, 2027; priority skills set by separate instrument"
+    },
+    {
+      "label": "2027 nomination points",
+      "quote": "5 to 25, depending on which of five groups the state or territory is in",
+      "value": "5-25",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L01742/asmade/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-01",
+      "why": "Groups set by ministerial instrument under new reg 2.30"
+    }
+  ]
+}

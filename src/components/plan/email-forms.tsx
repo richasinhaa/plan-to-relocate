@@ -47,7 +47,7 @@ export function EmailPlanForm({ plan }: { plan: string }) {
   return <EmailBox action={action} state={state} pending={pending} hidden={{ plan }} label="Email me this plan" button="Email my plan" done="Sent. Check your inbox for your plan." stack />;
 }
 
-/** Sign-up for a journey's weekly emails: one step a week. */
+/** Sign-up for a journey's weekly emails: one stage a week. */
 export function JourneyCourseForm({ journey, name, steps, dark }: { journey: string; name: string; steps: number; dark?: boolean }) {
   const [state, action, pending] = useActionState<LeadState, FormData>(joinCourse, {});
   return (
@@ -57,9 +57,9 @@ export function JourneyCourseForm({ journey, name, steps, dark }: { journey: str
       pending={pending}
       hidden={{ journey }}
       dark={dark}
-      label={`Get ${name} by email: one step a week, ${steps} steps`}
-      button="Send me step 1"
-      done="Step 1 is on its way. The next step arrives in a week."
+      label={`Get ${name} by email: one stage a week, ${steps} stages`}
+      button="Send me stage 1"
+      done="Stage 1 is on its way. The next stage arrives in a week."
       stack
     />
   );

@@ -2,7 +2,7 @@ import { prisma } from "@/lib/db";
 import { liveServiceCountries } from "@/lib/services";
 import { PILLARS, REGION_LABELS } from "@/lib/site";
 import { TOOLS } from "@/lib/tools/registry";
-import { liveClusters } from "@/lib/clusters";
+import { getTopic, liveClusters, publishedRefs, slugify } from "@/lib/clusters";
 import { COUNTRY_PRIORITY } from "@/lib/home-images";
 import { HeaderNav } from "./header-nav";
 import type { NavMenu } from "./nav-types";
@@ -25,19 +25,19 @@ export async function SiteHeader() {
   ]);
   const clusters = await liveClusters();
   const journeyLink = (c: (typeof clusters)[number]) => ({ label: c.name, href: `/guides/${c.slug}/` });
-  const byKind = (k: "destination" | "situation") => clusters.filter((c) => c.kind === k);
+  const byKind = (...k: (typeof clusters)[number]["kind"][]) => clusters.filter((c) => k.includes(c.kind));
   const published = new Set(hubs.map((h) => h.pillar));
 
   const menus: NavMenu[] = [];
-  // The site's main idea comes first: journeys you follow step by step, by destination or by situation.
+  // The site's main idea comes first: country journeys you follow stage by stage, then topic series.
   if (clusters.length) {
     menus.push({
       label: "Journeys",
       href: "/guides/",
       wide: true,
       columns: [
-        { heading: "Where you're moving", links: byKind("destination").map(journeyLink) },
-        { heading: "Your situation", links: byKind("situation").map(journeyLink) },
+        { heading: "Country journeys", links: byKind("destination").map(journeyLink) },
+        ...(byKind("deciding", "origin").length ? [{ heading: "Still deciding, or leaving", links: byKind("deciding", "origin").map(journeyLink) }] : []),
         {
           heading: "Start here",
           links: [
@@ -65,14 +65,19 @@ export async function SiteHeader() {
       });
     }
   } else {
+    // Topic series: each section page groups its guides into series, whatever the country.
+    const liveRefs = await publishedRefs();
     menus.push({
-      label: "Guides",
+      label: "Topics",
       href: `/${live[0].slug}/`,
       wide: true,
       columns: [...live.map((p) => ({
         heading: p.title,
         links: [
-          ...articles.filter((a) => a.pillar === p.pillar).slice(0, 3).map((a) => ({ label: a.title, href: `/${p.slug}/${a.slug}/` })),
+          ...(getTopic(p.slug)?.groups ?? [])
+            .filter((g) => g.articles.some((ref) => liveRefs.has(ref)))
+            .slice(0, 3)
+            .map((g) => ({ label: g.name, href: `/${p.slug}/#${slugify(g.name)}` })),
           { label: `All ${p.short.toLowerCase()} guides →`, href: `/${p.slug}/` },
         ],
       }))],

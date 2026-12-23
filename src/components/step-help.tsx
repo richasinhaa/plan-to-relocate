@@ -4,8 +4,8 @@ import type { HelpLink } from "@/lib/journey-help";
 
 const ICON: Record<HelpLink["kind"], LucideIcon> = { tool: Calculator, checklist: FileDown, service: Handshake, help: LifeBuoy };
 
-/** "Helpful at this step": the tools, checklists and services that fit one step of a journey. */
-export function StepHelp({ links, className = "", title = "Helpful at this step" }: { links: HelpLink[]; className?: string; title?: string }) {
+/** "Helpful at this stage": the tools, checklists and services that fit one step of a journey. */
+export function StepHelp({ links, className = "", title = "Helpful at this stage" }: { links: HelpLink[]; className?: string; title?: string }) {
   if (!links.length) return null;
   return (
     <div className={`rounded-2xl bg-orange-50/70 p-3 sm:p-4 ${className}`}>

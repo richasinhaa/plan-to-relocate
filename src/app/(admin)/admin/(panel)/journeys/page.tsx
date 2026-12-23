@@ -3,7 +3,7 @@ import { AdminPage, Panel, StatusPill } from "@/components/admin/ui";
 import { CopyButton } from "@/components/admin/copy-button";
 import { prisma } from "@/lib/db";
 import { CLUSTERS, MIN_ARTICLES_FOR_CLUSTER } from "@/lib/clusters";
-import { JOURNEY_GROUPS } from "@/lib/journey-label";
+import { JOURNEY_GROUPS, JOURNEY_KINDS } from "@/lib/journey-label";
 import { PILLARS } from "@/lib/site";
 import roadmap from "@/content/roadmap.json";
 
@@ -34,12 +34,12 @@ export default async function JourneysAdmin() {
       title="Journeys"
       intro={
         <>
-          Each journey is a step-by-step series on the site. A journey goes live with {MIN_ARTICLES_FOR_CLUSTER} published guides, and a step only shows once one of its
-          guides is published. {toPublish > 0 ? `${toPublish} drafts would fill in journeys if published.` : "Every guide in every journey is published."}
+          Country journeys all use the same 7 stages; general guides (useful wherever you move) fill each stage too, and are not counted here. A journey goes
+          live with {MIN_ARTICLES_FOR_CLUSTER} of its own published guides. Every article must also sit in its section&apos;s topic series: the content check enforces both. {toPublish > 0 ? `${toPublish} drafts would fill in journeys if published.` : "Every guide in every journey is published."}
         </>
       }
     >
-      {(["destination", "situation"] as const).map((kind) => (
+      {JOURNEY_KINDS.map((kind) => (
         <div key={kind} className="mb-8">
           <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-500">{JOURNEY_GROUPS[kind]}</h2>
           <div className="space-y-4">
@@ -54,7 +54,7 @@ export default async function JourneysAdmin() {
                       <span className="text-sm text-slate-600">
                         {j.live} of {j.total} published
                         {j.waiting.length > 0 && ` · ${j.waiting.length} to publish`}
-                        {j.emptySteps > 0 && ` · ${j.emptySteps} step${j.emptySteps === 1 ? "" : "s"} hidden`}
+                        {j.emptySteps > 0 && ` · ${j.emptySteps} stage${j.emptySteps === 1 ? "" : "s"} without a ${j.c.kind === "destination" ? "country" : ""} guide yet`.replace("a  guide", "a guide")}
                         {j.missing.length > 0 && ` · ${j.missing.length} being written`}
                       </span>
                       {j.isLive && (
