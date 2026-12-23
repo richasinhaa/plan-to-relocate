@@ -3142,5 +3142,154 @@
       "https://expatriates.stackexchange.com/questions/27416 (3,008 views)",
       "https://expatriates.stackexchange.com/questions/19586 (5,185 views)"
     ]
+  },
+  {
+    "n": 141,
+    "wave": 9,
+    "pillar": "MONEY",
+    "title": "How to freeze your US credit while living abroad, and check your report from overseas",
+    "slug": "freeze-us-credit-while-living-abroad",
+    "keyword": "freeze credit while living abroad",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Why your US credit file matters after you leave (identity theft, keeping a file alive for a return), how freezes, fraud alerts and free reports work under federal law, what each of the three bureaus asks for when you have no US address or phone, unfreezing from overseas, and reporting identity theft from abroad. Not building credit (53, 111) or keeping cards open (135).",
+    "sources": [
+      "CFPB credit freeze and fraud alert pages; FTC IdentityTheft.gov and credit freeze pages; AnnualCreditReport.com; Equifax, Experian and TransUnion freeze pages (dated); FCRA section 605A (15 U.S.C. 1681c-1)"
+    ],
+    "links": [
+      "/money/us-credit-card-foreign-billing-address/",
+      "/money/keep-us-phone-number-abroad-bank-codes/"
+    ],
+    "secondary": [
+      "access us credit report from outside us",
+      "annualcreditreport from abroad",
+      "unfreeze credit from overseas",
+      "identity theft us citizen abroad"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-23); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://expatriates.stackexchange.com/questions/12104 (4,251 views)",
+      "https://money.stackexchange.com/questions/54044 (1,714 views)"
+    ]
+  },
+  {
+    "n": 142,
+    "wave": 9,
+    "pillar": "MONEY",
+    "title": "Can you keep an HSA if you move abroad? Contributions, foreign health insurance and spending it overseas",
+    "slug": "hsa-after-moving-abroad",
+    "keyword": "can i keep my hsa if i move abroad",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Keeping an HSA after leaving: who can contribute (HDHP coverage, other coverage rules, whether a foreign plan can be an HDHP), the FEIE and contribution interplay, paying qualified medical expenses abroad, prescription drugs bought abroad, Form 8889 every year, and states that don't follow HSA treatment (California). Not 401(k)/IRA (139).",
+    "sources": [
+      "IRS Pub 969 (current); Form 8889 instructions; IRS Pub 502 (medical expenses, including drugs from other countries); California FTB pages on HSAs"
+    ],
+    "links": [
+      "/money/401k-ira-after-moving-abroad/",
+      "/money/us-taxes-americans-abroad/"
+    ],
+    "secondary": [
+      "hsa contributions while living abroad",
+      "use hsa for medical expenses abroad",
+      "hsa eligibility with foreign health insurance",
+      "hsa state tax california abroad"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-23); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://money.stackexchange.com/questions/27707 (23,304 views)"
+    ]
+  },
+  {
+    "n": 143,
+    "wave": 9,
+    "pillar": "HOUSING",
+    "title": "Breaking a lease to move abroad: what you owe a US landlord, and whether the debt follows you",
+    "slug": "breaking-lease-to-move-abroad",
+    "keyword": "breaking a lease to move abroad",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "Ending a US apartment lease early because you're moving overseas: the landlord's duty to re-rent (California Civil Code 1951.2, New York RPL 227-e, Texas Property Code 91.006, Florida 83.595 early-termination option), notice and subletting rules, the security deposit return deadlines, what happens to unpaid rent once you've left (collections, credit reports, CFPB debt collection rules for consumers abroad), and military and other legal exceptions. Not renting at the destination (other housing pages).",
+    "sources": [
+      "California Civil Code 1951.2 and 1950.5; New York Real Property Law 227-e and 7-108; Texas Property Code 91.006 and 92.103; Florida Statutes 83.595 and 83.49; CFPB debt collection (Regulation F) pages; Servicemembers Civil Relief Act lease section (50 U.S.C. 3955)"
+    ],
+    "links": [
+      "/relocation/moving-abroad-from-usa-checklist/",
+      "/money/freeze-us-credit-while-living-abroad/"
+    ],
+    "secondary": [
+      "what happens if i break my lease and move out of the country",
+      "can landlord collect after moving abroad",
+      "early lease termination moving overseas",
+      "sublet vs break lease before moving abroad"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-23); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://money.stackexchange.com/questions/27733 (5,912 views)"
+    ]
+  },
+  {
+    "n": 144,
+    "wave": 9,
+    "pillar": "RELOCATION",
+    "title": "Registering your baby's birth abroad as a US citizen: the CRBA, first passport and Social Security number",
+    "slug": "register-birth-abroad-us-citizen",
+    "keyword": "how to register birth abroad us citizen",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "For American parents having a baby overseas: what the Consular Report of Birth Abroad is, the parents' US-presence requirements for passing on citizenship (from the law, 8 U.S.C. 1401 and 1409), applying for the CRBA and first passport together, getting a Social Security number for a child abroad, and claiming the child on your US return (the SSN requirement for the child tax credit). General information from the State Department, SSA, IRS and the law only; no advice on individual cases.",
+    "sources": [
+      "8 U.S.C. 1401 and 1409; 22 CFR 50.5-50.7; State Department CRBA and passport pages; SSA pages on numbers for children born abroad; IRS child tax credit and dependents pages; IRS Pub 54"
+    ],
+    "links": [
+      "/money/us-taxes-americans-abroad/",
+      "/relocation/moving-abroad-from-usa-checklist/"
+    ],
+    "secondary": [
+      "consular report of birth abroad requirements",
+      "do i have to register my child's birth abroad",
+      "ssn for child born abroad",
+      "claim child born abroad as dependent"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-23); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://expatriates.stackexchange.com/questions/7282 (4,438 views)",
+      "https://expatriates.stackexchange.com/questions/4421 (2,210 views)"
+    ]
+  },
+  {
+    "n": 145,
+    "wave": 9,
+    "pillar": "MONEY",
+    "title": "US citizen married to a nonresident alien: your filing status, the spouse's ITIN and the election to treat them as resident",
+    "slug": "us-citizen-married-to-nonresident-alien-taxes",
+    "keyword": "us citizen married to non resident alien filing status",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "For Americans with a non-American spouse: the filing statuses open to you (married filing separately, head of household, the section 6013(g) election and what it costs), whether the spouse needs an ITIN and how to get one (Form W-7, certifying acceptance agents abroad), how the election interacts with the FEIE and foreign tax credit, community property countries, and ending the election. Not FBAR or Form 8938 (106) or W-9 joint accounts (137).",
+    "sources": [
+      "IRS Pub 54 and Pub 519 (nonresident spouse sections); IRS international taxpayers FAQ; IRS ITIN and Form W-7 pages and instructions; 26 U.S.C. 6013(g) and (h); IRS Pub 555 (community property)"
+    ],
+    "links": [
+      "/money/us-taxes-americans-abroad/",
+      "/money/foreign-bank-w9-us-citizen/"
+    ],
+    "secondary": [
+      "file taxes us expat married to foreign national",
+      "nonresident alien spouse election 6013(g)",
+      "married filing separately foreign spouse",
+      "does my foreign spouse need an itin"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-23); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://money.stackexchange.com/questions/136868 (533 views)",
+      "https://money.stackexchange.com/questions/62953 (481 views)",
+      "https://money.stackexchange.com/questions/54849 (327 views)"
+    ]
   }
 ]

@@ -1,0 +1,145 @@
+{
+  "article": "143-breaking-lease-to-move-abroad",
+  "figures": [
+    {
+      "label": "CA deposit return deadline",
+      "quote": "21 days to return the deposit or an itemized statement of deductions",
+      "value": "21 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://selfhelp.courts.ca.gov/guide-security-deposits",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Civil Code 1950.5; changes only by legislation"
+    },
+    {
+      "label": "CA receipts threshold",
+      "quote": "Deductions over $125 need copies of invoices or receipts attached",
+      "value": "$125",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://selfhelp.courts.ca.gov/guide-security-deposits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Statutory threshold; can change with legislation"
+    },
+    {
+      "label": "NY deposit statement deadline",
+      "quote": "14 days for an itemized statement and the balance",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/GOB/7-108",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statute; changes only by legislation"
+    },
+    {
+      "label": "TX deposit refund deadline",
+      "quote": "On or before the 30th day after you surrender the unit",
+      "value": "30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PR/htm/PR.92.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statute; changes only by legislation"
+    },
+    {
+      "label": "FL deposit deadlines",
+      "quote": "15 days if no claim; written notice of any claim within 30 days",
+      "value": "15 / 30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.49.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-01",
+      "why": "Florida often amends chapter 83; check after the 2027 session"
+    },
+    {
+      "label": "FL early termination fee cap",
+      "quote": "That fee can't exceed 2 months' rent, the notice required to use an early termination fee can't exceed 60 days",
+      "value": "2 months' rent; 60 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.595.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-01",
+      "why": "Florida often amends chapter 83; check after the 2027 session"
+    },
+    {
+      "label": "FL tenant notice before vacating",
+      "quote": "give at least 7 days' written notice by certified mail or personal delivery",
+      "value": "7 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.49.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-01",
+      "why": "Florida often amends chapter 83; check after the 2027 session"
+    },
+    {
+      "label": "NY sublet response times",
+      "quote": "The landlord has 10 days to ask for more information and 30 days to answer",
+      "value": "10 / 30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/RPP/226-B",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statute; changes only by legislation"
+    },
+    {
+      "label": "TX withheld last month's rent penalty",
+      "quote": "can owe three times the rent withheld plus attorney's fees",
+      "value": "3x rent withheld",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PR/htm/PR.92.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statute; changes only by legislation"
+    },
+    {
+      "label": "CFPB negative information period",
+      "quote": "most negative information can be reported for seven years",
+      "value": "7 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/how-long-does-negative-information-remain-on-my-credit-report-en-323/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by the Fair Credit Reporting Act"
+    },
+    {
+      "label": "SCRA deployment threshold",
+      "quote": "a deployment of at least 90 days",
+      "value": "90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap50-subchapIII-sec3955.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal statute; amended occasionally by Congress"
+    },
+    {
+      "label": "SCRA termination effective date",
+      "quote": "termination takes effect 30 days after the next rent due date following delivery of the notice",
+      "value": "30 days after next rent due date",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap50-subchapIII-sec3955.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal statute; amended occasionally by Congress"
+    },
+    {
+      "label": "FL servicemember distance rule",
+      "quote": "permanent change of station orders moving a servicemember 35 miles or more, with at least 30 days' notice",
+      "value": "35 miles; 30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.682.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-01",
+      "why": "Florida often amends chapter 83; check after the 2027 session"
+    },
+    {
+      "label": "CA survivor notice period",
+      "quote": "a 14-day notice right for victims of domestic violence",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.dre.ca.gov/publications/ResourceGuidebook/2026_Landlord_Tenant_Guide.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "DRE guide is revised each January; check the 2027 edition"
+    }
+  ]
+}

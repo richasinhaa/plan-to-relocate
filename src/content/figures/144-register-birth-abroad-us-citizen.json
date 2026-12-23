@@ -1,0 +1,145 @@
+{
+  "article": "144-register-birth-abroad-us-citizen",
+  "figures": [
+    {
+      "label": "CRBA application fee",
+      "quote": "sets the CRBA fee at $100",
+      "value": "$100",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-22/section-22.1",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "State Department fee schedule; changed by rulemaking"
+    },
+    {
+      "label": "Passport book application fee, under 16",
+      "quote": "| Item 2(b): passport book application, under 16 | $20 |",
+      "value": "$20",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-22/section-22.1",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Fee schedule; changed by rulemaking"
+    },
+    {
+      "label": "Passport book security surcharge",
+      "quote": "| Item 2(g): passport book security surcharge | $80 |",
+      "value": "$80",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-22/section-22.1",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Fee schedule; changed by rulemaking"
+    },
+    {
+      "label": "Passport execution fee",
+      "quote": "| Item 1: execution fee for first-time and in-person applicants | $35 |",
+      "value": "$35",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-22/section-22.1",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Fee schedule; changed by rulemaking"
+    },
+    {
+      "label": "Child's first passport and CRBA, total fees",
+      "quote": "that is $135 for the passport book and $235 with the CRBA",
+      "value": "$135 / $235",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-22/section-22.1",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Own sum of 22 CFR 22.1 items; recheck with each fee change"
+    },
+    {
+      "label": "Replacement CRBA fee",
+      "quote": "replaced by the State Department's Passport Office for $50",
+      "value": "$50",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-22/section-22.1",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Fee schedule; changed by rulemaking"
+    },
+    {
+      "label": "Physical presence to transmit citizenship (one citizen parent)",
+      "quote": "Physical presence in the US totaling at least five years, at least two of them after the parent's 14th birthday",
+      "value": "5 years, 2 after age 14",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/link/uscode/8/1401?link-type=html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statute (8 U.S.C. 1401(g)); changes only by legislation"
+    },
+    {
+      "label": "Unmarried US citizen mother, statutory rule",
+      "quote": "The statute says one continuous year; see the 2017 ruling below",
+      "value": "1 year continuous (statute)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/link/uscode/8/1409?link-type=html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statute (8 U.S.C. 1409(c)), as affected by Morales-Santana (2017)"
+    },
+    {
+      "label": "Child passport validity",
+      "quote": "A passport issued to a child under 16 is valid for five years, not ten",
+      "value": "5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-22/section-51.4",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by rulemaking"
+    },
+    {
+      "label": "SSN interview age",
+      "quote": "An interview is required from age 12",
+      "value": "Age 12",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-20/section-422.107",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by rulemaking"
+    },
+    {
+      "label": "SSN processing time",
+      "quote": "a number usually takes about two weeks once the SSA has everything it needs",
+      "value": "About 2 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p501",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "IRS publication; revised each filing season"
+    },
+    {
+      "label": "Child Tax Credit 2026",
+      "quote": "| 2026 | Up to $2,200 | Up to $1,700 | IRS Child Tax Credit page |",
+      "value": "$2,200; refundable $1,700",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/credits-deductions/individuals/child-tax-credit",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "Inflation-adjusted yearly; IRS page updated each filing season"
+    },
+    {
+      "label": "Child Tax Credit 2027",
+      "quote": "| 2027 | Up to $2,300 | Up to $1,800 | Rev. Proc. 2026-35, IR-2026-133 |",
+      "value": "$2,300; refundable $1,800",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "Annual inflation adjustment; 2028 figures expected in autumn 2027"
+    },
+    {
+      "label": "Trump Account pilot contribution",
+      "quote": "may get a one-time $1,000 federal contribution",
+      "value": "$1,000; births 2025-2028",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/trumpaccounts",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "New program; IRS guidance still developing"
+    }
+  ]
+}

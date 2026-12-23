@@ -1,0 +1,123 @@
+{
+  "n": 145,
+  "pillar": "MONEY",
+  "slug": "us-citizen-married-to-nonresident-alien-taxes",
+  "title": "Married to a non-American: your US filing status as a citizen with a nonresident alien spouse, the ITIN question and the 6013(g) election",
+  "primaryKeyword": "us citizen married to non resident alien filing status",
+  "secondaryKeywords": [
+    "file taxes us expat married to foreign national",
+    "nonresident alien spouse election 6013(g)",
+    "married filing separately foreign spouse",
+    "does my foreign spouse need an itin",
+    "head of household with nonresident alien spouse"
+  ],
+  "metaTitle": "Nonresident alien spouse: separate, HOH or 6013(g) joint?",
+  "metaDescription": "A US citizen married to a nonresident alien: filing status options, when your spouse needs an ITIN, what the 6013(g) election costs, and how it ends.",
+  "summary": "- A US citizen married to a nonresident alien files married filing separately by default; head of household needs a qualifying child or relative, and a joint return needs the 6013(g) election.\n- On a separate return the Form 1040 instructions let you enter \"NRA\" for a spouse with no SSN or ITIN, including when e-filing, though the IRS's nonresident spouse page says a spouse needs a number for a joint or separate return; under the W-7 rules a spouse generally can't get an ITIN just for your separate return.\n- The election makes your spouse a US resident for income tax on worldwide income for that year and every later year until revocation, death, divorce or legal separation, or IRS termination.\n- Once ended, the IRS says neither spouse can elect again; both spouses can still claim the foreign earned income exclusion ($132,900 each for 2026, $137,300 for 2027) if each qualifies.",
+  "body": "For a US citizen married to a nonresident alien, the default filing status is married filing separately. Two other doors exist: head of household, if a child or other qualifying relative lives with you, and a joint return, which is only open if you and your spouse both elect under section 6013(g) of the Internal Revenue Code to treat your spouse as a US resident. That election brings your spouse's worldwide income into the US system for every later year until it ends, and once it ends, the IRS says you can't make it again.\n\nThis is for Americans abroad (and US-resident green card holders) with a spouse who is neither a citizen nor a US resident for tax purposes. It covers which status you can use, whether your spouse needs an ITIN, and how the election plays with the foreign earned income exclusion. It doesn't cover the FBAR or Form 8938, which are in our [guide to US taxes for Americans living abroad](/money/us-taxes-americans-abroad/), or joint bank accounts abroad, covered in [why a foreign bank asks for a W-9](/money/foreign-bank-w9-us-citizen/). We read the IRS pages and the statute on December 23, 2026. It is general information, not tax advice; a tax professional who knows both countries' rules can run your numbers.\n\n## Filing status choices for a US citizen married to a nonresident alien\n\nBeing married at the end of the year rules out \"single\". From there:\n\n| Status | When it's open | Whose income goes on the return | Standard deduction 2026 / 2027 |\n|---|---|---|---|\n| Married filing separately | Always | Generally only yours | $16,100 / $16,600 |\n| Head of household | No election, and you pay more than half the cost of a home for a qualifying person other than your spouse | Yours | $24,150 / $24,925 |\n| Married filing jointly | Only with the 6013(g) election | Both spouses' worldwide income | $32,200 / $33,200 |\n\nThe deductions come from the IRS's inflation announcements: IR-2025-103 for [tax year 2026](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill) and IR-2026-133 for [tax year 2027](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts) (Rev. Proc. 2026-35). Returns filed in early 2027 are for tax year 2026.\n\n## Married filing separately with \"NRA\" in the spouse box\n\nMarried filing separately keeps your spouse's income off your return. The [Form 1040 instructions](https://www.irs.gov/instructions/i1040gi) (tax year 2025, the latest posted when we checked) say that if your spouse doesn't have and isn't required to have an SSN or ITIN, you enter \"NRA\" in the spouse's number space. For electronic filing, they say to enter the spouse's name or \"NRA\" in the entry space. So the 1040 instructions don't require a number for your spouse on a separate return, e-filed or on paper.\n\nOther IRS wording doesn't match. The IRS's [nonresident spouse page](https://www.irs.gov/individuals/international-taxpayers/nonresident-spouse) says that if you file a joint or separate return, your nonresident spouse must have an SSN or ITIN. The 1040 instructions' own \"Nonresident Alien Spouse\" entry says a number is needed if you file jointly or if your spouse is filing a separate return. In our reading, the filing-status instructions are the more specific guidance for what goes in that box, but the inconsistency is real.\n\nCan you get an ITIN for your spouse anyway? Usually not for this purpose. The [Form W-7 instructions](https://www.irs.gov/instructions/iw7) (December 2024 revision) say that for tax years after December 31, 2017, spouses aren't eligible for an ITIN unless they are claimed for an allowable tax benefit or file their own tax return. The listed benefits include a spouse filing a joint return, but not appearing on your separate return.\n\nCommunity property is the other wrinkle. If either of you is subject to a foreign country's or US state's community property laws, [Publication 519](https://www.irs.gov/publications/p519) (2025) says that without the election you disregard certain of those laws: earned income is treated as the income of the spouse whose work produced it. If you do elect and are domiciled in a community property state or country, [Publication 555](https://www.irs.gov/publications/p555) (December 2024) says the community property rules apply.\n\n## Head of household without counting your spouse\n\nYour spouse can never be the person who qualifies you as head of household. But [Publication 54](https://www.irs.gov/publications/p54) (December 2025) says that if your spouse was a nonresident alien at any time during the year and you don't make the election, you're treated as unmarried for head of household purposes. You then need another qualifying person, such as a child or other relative, and must meet the other tests, including paying more than half the cost of keeping up the household.\n\n## What the 6013(g) election to treat your spouse as resident costs\n\nThe election is set out in [26 U.S.C. 6013(g)](https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleF-chap61-subchapA-partII-subpartB-sec6013.htm). Both spouses must make it, and the nonresident spouse is then treated as a US resident for income tax and for wage withholding. The IRS's [nonresident spouse page](https://www.irs.gov/individuals/international-taxpayers/nonresident-spouse) (last reviewed March 14, 2026) spells out what follows:\n\n- You must file a joint return for the year you make the choice. In later years you can file jointly or separately, but the choice stays in force.\n- Each spouse reports their entire worldwide income for that year and every later year until the choice ends or is suspended.\n- Generally neither of you can claim treaty benefits as a resident of a foreign country while it's in effect.\n- For Social Security and Medicare withholding, the spouse may still be treated as a nonresident.\n\nThe Form 1040 instructions add one more cost: on a joint return, both spouses are generally responsible for the tax, interest and penalties, and if one spouse doesn't report the correct tax, both may be responsible for the extra tax the IRS assesses.\n\nThat second bullet matters if you want to switch back. If you elect and later file separately, your spouse remains a resident for tax purposes and, in our reading of the IRS page, would report worldwide income on their own return. Changing your status doesn't end the election; only the events below do.\n\n### How you make it\n\nYou attach a statement signed by both spouses to the joint return for the first year. It declares that on the last day of the year one spouse was a nonresident alien and the other a citizen or resident, and that you choose to be treated as US residents for the whole year, with each spouse's name, address and SSN or ITIN. The 1040 instructions also have you check the box in the Filing Status section and enter your spouse's name, including in later years while the choice remains in effect. Publication 54 allows the choice on an amended joint return (Form 1040-X), generally within 3 years from the date you filed the original return or 2 years from the date you paid the tax, whichever is later, but then you must amend any later returns too.\n\nIf your spouse became a US resident partway through the year, a different election under section 6013(h) applies; our page on the [first-year green card holder tax return](/money/first-year-green-card-tax-return/) covers dual-status years.\n\n## Where the election meets the FEIE and the foreign tax credit\n\nThe election doesn't stop either of you from using the foreign earned income exclusion. Publication 54 says that if you both work abroad, have a tax home abroad and each meets the bona fide residence or physical presence test, each of you can exclude up to the maximum, figured separately and capped at each person's own foreign earned income. The maximum is $132,900 per person for tax year 2026 and $137,300 for 2027, per the IRS releases above.\n\nThe exclusion covers earned income only; a spouse's investment, rental or pension income stays taxable on a joint return. Publication 54 lets you take a credit or a deduction for foreign income taxes, not both, and bars either one for taxes on earnings you've excluded. Whether foreign tax on your spouse's other income offsets the US tax depends on local rates and Form 1116 limits.\n\nIn our reading, the election tends to help a couple where one spouse earns little or nothing, because the joint deduction and brackets are wider, and tends to hurt where the foreign spouse has substantial investment income or assets the US taxes differently from your country. The only reliable way to know is to prepare both versions of the return.\n\n**Illustrative example (assumptions ours):** you have $40,000 of US-source rental and interest income that the exclusion can't touch, your spouse has no income, and you take the standard deduction for tax year 2027. Filing separately, taxable income is $40,000 minus $16,600, or $23,400. Filing jointly under the election, it's $40,000 minus $33,200, or $6,800. If your spouse instead had $40,000 of foreign dividends, the joint return would add them, and the comparison could flip.\n\n## Ending the election, and why the IRS calls it once in a lifetime\n\nUnder section 6013(g)(3), the election is suspended for any year in which neither spouse is a US citizen or resident at any time. In our reading, that suspension can't happen while one of you is a US citizen; it's mainly relevant when a green card holder who made the election gives up residence (see [green card holders living abroad](/relocation/green-card-holder-living-abroad/)).\n\nIt ends permanently in four ways, listed in Publication 54's Table 1-1 and the statute:\n\n1. **Revocation by either spouse**, by the due date of the return for that year, with a signed statement giving each spouse's name, address and SSN or ITIN, and a list of any states, foreign countries and US territories with community property laws where either spouse is domiciled or has real property producing income.\n2. **Death** of either spouse, from the first tax year after the year of death, with an extension while a surviving US spouse can use joint rates.\n3. **Divorce or legal separation**, from the start of the tax year it occurs.\n4. **IRS termination** for any year either spouse fails to keep adequate records or give access to them.\n\nThe statute's section 6013(g)(6) says that once an election is terminated, \"such two individuals\" can't make another. The IRS page goes further: neither spouse can make the choice in any later year, \"even if married to a different individual\". That broader version is the IRS's published position, and it's the one its pages and Publication 54 repeat.\n\n## Getting an ITIN for your spouse from abroad\n\nIf you elect, your spouse needs an SSN or ITIN. A spouse eligible for an SSN applies through the Social Security Administration or a US consulate, Publication 54 says; otherwise it's Form W-7, reason \"e\" (spouse of a US citizen or resident alien), filed with the joint return on which you make the election.\n\nThe W-7 instructions require original identity documents or certified copies from the issuing agency; a passport is the only document that stands alone for identity and foreign status. The IRS returns originals by mail and says to call if they're not back within 60 days. To keep the passport at home, use an acceptance agent: these exist abroad as well as in the US, and a Certifying Acceptance Agent can check the originals and hand them straight back. The IRS says to allow 7 weeks to hear about the application, or 9 to 11 weeks if you file from overseas or between January 15 and April 30.\n\nAn ITIN not used on a federal return for 3 consecutive tax years expires on December 31 of the third year and must be renewed before it's used again. In our reading, if you switch to separate returns after electing and your spouse files no return of their own, the ITIN can expire.\n\nYour state may treat a nonresident spouse differently again; [state taxes after moving abroad](/money/state-income-tax-after-moving-abroad/) covers which states keep a claim. For the rest of the series, start at [Americans moving abroad](/guides/americans-moving-abroad/), and use the [salary and living expense calculator](/tools/salary-living-expense-calculator/) to see what one or two incomes cover where you live.",
+  "faqs": [
+    {
+      "q": "Does my foreign spouse have to file anything with the IRS if I file separately?",
+      "a": "Your separate return generally reports only your own income, and the Form 1040 instructions let you write \"NRA\" where your spouse's number would go. Whether your spouse has a separate US filing duty depends on their own situation, such as US-source income; Publication 519 covers nonresident aliens. If you later make the 6013(g) election, your spouse is treated as a US resident and reports worldwide income."
+    },
+    {
+      "q": "Can I e-file a married filing separately return if my spouse has no SSN or ITIN?",
+      "a": "The IRS's Form 1040 instructions (tax year 2025) say that for electronic filing you enter your spouse's name or \"NRA\" in the entry space if the spouse doesn't have an SSN or ITIN. The IRS's nonresident spouse page, however, says a nonresident spouse must have an SSN or ITIN if you file a joint or separate return, so the IRS's own wording isn't consistent, and some software asks for a number. Under the Form W-7 rules, a spouse generally can't get an ITIN just to appear on your separate return."
+    },
+    {
+      "q": "Does my foreign spouse need an ITIN?",
+      "a": "Only if your spouse is on a return in a way that needs one. Under the Form W-7 instructions, a spouse qualifies for an ITIN when filing a joint return (which for a nonresident spouse means making the 6013(g) election) or filing their own return, and isn't eligible to get an SSN. The ITIN application goes in with that return, and acceptance agents abroad can verify the documents."
+    },
+    {
+      "q": "If we file jointly once, are we stuck filing jointly forever?",
+      "a": "No. After the first year you can file jointly or separately. What sticks is the election itself: your spouse stays a US resident for income tax, reporting worldwide income, until the election is revoked, ends through death, divorce or legal separation, or is terminated by the IRS. Once ended, the IRS says neither of you can make it again."
+    },
+    {
+      "q": "Can we both claim the foreign earned income exclusion on a joint return?",
+      "a": "Yes, if each of you has a tax home abroad and meets the bona fide residence or physical presence test, according to Publication 54. You figure the exclusion separately, each capped at your own foreign earned income and the annual maximum, which is $132,900 per person for tax year 2026. Investment income isn't covered by the exclusion."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nonresident spouse",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/nonresident-spouse",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Publication 54 (12/2025), Tax Guide for U.S. Citizens and Resident Aliens Abroad",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/publications/p54",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Publication 519 (2025), U.S. Tax Guide for Aliens",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/publications/p519",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "26 U.S.C. 6013: Joint returns of income tax by husband and wife (United States Code, 2024 edition)",
+      "publisher": "U.S. Government Publishing Office (govinfo)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleF-chap61-subchapA-partII-subpartB-sec6013.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "1040 (2025) Instructions",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/instructions/i1040gi",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Instructions for Form W-7 (12/2024)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/instructions/iw7",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Publication 555 (12/2024), Community Property",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/publications/p555",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "IR-2025-103: IRS releases tax inflation adjustments for tax year 2026, including amendments from the One, Big, Beautiful Bill",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "IR-2026-133: IRS releases tax inflation adjustments for tax year 2027",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Standard deductions: IR-2025-103 (Oct. 9, 2025): 2026 MFJ $32,200, single/MFS $16,100, HOH $24,150. IR-2026-133 (Nov. 5, 2026, Rev. Proc. 2026-35): 2027 MFJ $33,200, single/MFS $16,600, HOH $24,925; FEIE 2027 $137,300 up from $132,900 for 2026.",
+    "'NRA' rule and e-file wording: 1040 (2025) instructions, Married Filing Separately (page last reviewed 07-May-2026). 2026 instructions not yet posted on 2026-12-23; recheck when released.",
+    "SSN/ITIN conflict now stated in the body, summary and FAQ: IRS 'Nonresident spouse' page (reviewed 14-Mar-2026): spouse 'must have either an SSN or ITIN' if 'you file a joint or separate return'; 1040 (2025) instructions 'Nonresident Alien Spouse' entry: needed if you file a joint return or 'your spouse is filing a separate return'; Married Filing Separately entry: enter 'NRA' if spouse doesn't have and isn't required to have one; e-file: name or 'NRA'. Our reading (labeled) that the filing-status instruction is the more specific guidance. Recheck both when the 2026 1040 instructions are posted (usually December/January).",
+    "W-7 instructions (12/2024, page reviewed 24-Aug-2026): reason e; original or certified copies; passport only stand-alone document; 60 days for return of originals; AAs and CAAs domestic and abroad; 7 weeks, 9 to 11 weeks overseas or Jan 15-Apr 30; ITIN expires after 3 consecutive unused tax years on Dec 31 of the third year.",
+    "Election mechanics: IRS nonresident spouse page; Pub 54 (12/2025) 'Nonresident Alien Spouse Treated as a Resident', Table 1-1 (revocation statement includes community property jurisdictions list; death; divorce/legal separation; inadequate records), amended return 3 years/2 years rule; 26 U.S.C. 6013(g)(1)-(6) and (h) on govinfo (2024 edition). Statute says 'such two individuals' are ineligible; IRS page says neither spouse can make it again 'even if married to a different individual' - both reported.",
+    "'In our reading' statements: suspension can't apply while one spouse is a US citizen (follows from 6013(g)(3) because a citizen is a citizen all year); spouse filing own return as a resident after switching to MFS (from the IRS page's worldwide-income rule); when the election tends to help or hurt (general reasoning, hedged).",
+    "Community property: Pub 519 (2025) Community Income - disregard certain community property laws if one spouse NRA and no election; earned income to the earner. Pub 555 (12/2024) cited as source for electing couples using community property rules (not quoted in body beyond the revocation list).",
+    "Illustrative example: own arithmetic using 2027 standard deductions only ($40,000 - $16,600 = $23,400; $40,000 - $33,200 = $6,800). No tax amounts computed because 2027 MFS brackets aren't stated in IR-2026-133.",
+    "Pub 54 HOH FAQ: spouse NRA at any time during the year and no election = treated as unmarried for HOH; needs another qualifying person.",
+    "Verification pass 2026-12-23: all 9 sources re-opened. Confirmed IR-2025-103 (Oct. 9, 2025) and IR-2026-133 (Nov. 5, 2026) standard deductions and FEIE; 6013(g)(1)-(6), (h) text; Pub 54 Table 1-1, amended-return window, HOH FAQ, FEIE for both spouses, credit-or-deduction rule; W-7 (page reviewed 24-Aug-2026) eligibility, reason e, 60 days, 7 / 9-11 weeks, AAs and CAAs abroad, 3-year expiry; Pub 519 community income; Pub 555 'domiciled'. Fixed: HOH table cell now matches Pub 54 ('pay more than half the cost' of a household for a qualifying person other than the nonresident spouse, no election); 6013(g)(3) described as suspension (statute/IRS wording) not lapse; joint-liability wording matched to the 1040 instructions; re-election paragraph reports statute ('such two individuals') and IRS page ('even if married to a different individual') without telling readers which applies; ITIN-expiry inference labeled 'in our reading'."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

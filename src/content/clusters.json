@@ -105,7 +105,10 @@
             "lifestyle/us-drivers-license-after-moving-abroad",
             "lifestyle/us-car-registration-insurance-while-abroad",
             "money/keep-us-phone-number-abroad-bank-codes",
-            "money/us-credit-card-foreign-billing-address"
+            "money/us-credit-card-foreign-billing-address",
+            "money/freeze-us-credit-while-living-abroad",
+            "housing/breaking-lease-to-move-abroad",
+            "relocation/register-birth-abroad-us-citizen"
           ]
         },
         {
@@ -115,7 +118,9 @@
             "money/foreign-bank-w9-us-citizen",
             "money/state-income-tax-after-moving-abroad",
             "money/401k-ira-after-moving-abroad",
-            "relocation/green-card-holder-living-abroad"
+            "relocation/green-card-holder-living-abroad",
+            "money/hsa-after-moving-abroad",
+            "money/us-citizen-married-to-nonresident-alien-taxes"
           ]
         }
       ],

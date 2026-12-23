@@ -1,0 +1,115 @@
+{
+  "article": "142-hsa-after-moving-abroad",
+  "figures": [
+    {
+      "label": "HDHP thresholds 2026",
+      "quote": "For 2026, a plan needs a minimum annual deductible of $1,700 for self-only coverage or $3,400 for family coverage",
+      "value": "$1,700/$3,400 deductible; $8,500/$17,000 out-of-pocket",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p969",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-31",
+      "why": "Inflation-adjusted yearly by revenue procedure"
+    },
+    {
+      "label": "HDHP thresholds 2027",
+      "quote": "raises these to $1,750 and $3,500 for the deductible and $8,700 and $17,400 for the out-of-pocket cap",
+      "value": "$1,750/$3,500; $8,700/$17,400",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-31",
+      "why": "2028 figures expected in a spring 2027 revenue procedure"
+    },
+    {
+      "label": "HSA limit 2026",
+      "quote": "| 2026 | $4,400 | $8,750 | Publication 969 |",
+      "value": "$4,400 self-only / $8,750 family",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p969",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-31",
+      "why": "Inflation-adjusted yearly"
+    },
+    {
+      "label": "HSA limit 2027",
+      "quote": "| 2027 | $4,500 | $9,000 | Rev. Proc. 2026-24 |",
+      "value": "$4,500 self-only / $9,000 family",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-31",
+      "why": "2028 limits expected spring 2027"
+    },
+    {
+      "label": "Catch-up contribution",
+      "quote": "The $1,000 catch-up for people 55 or older",
+      "value": "$1,000 at 55+",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p969",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Fixed in Code section 223; not inflation-indexed"
+    },
+    {
+      "label": "Last-month rule additional tax",
+      "quote": "becomes taxable income plus a 10% additional tax",
+      "value": "10%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p969",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory"
+    },
+    {
+      "label": "Excess contribution excise",
+      "quote": "taxed at 6% for each year it stays in the account",
+      "value": "6% a year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p969",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory"
+    },
+    {
+      "label": "Non-qualified distribution additional tax",
+      "quote": "generally carries a 20% additional tax",
+      "value": "20%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p969",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory"
+    },
+    {
+      "label": "Illustrative prorated limit",
+      "quote": "6 ÷ 12 × $4,400 = $2,200",
+      "value": "$2,200 (own arithmetic, 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p969",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-31",
+      "why": "Built on the 2026 limit; update if the example year moves"
+    },
+    {
+      "label": "Imported drugs rule",
+      "quote": "legal both there and in the United States",
+      "value": "Pub 502 rule for drugs bought and consumed abroad",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p502",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-30",
+      "why": "New Pub 502 edition each year"
+    },
+    {
+      "label": "California nonconformity",
+      "quote": "California doesn't allow the deduction for contributions",
+      "value": "No CA deduction; earnings taxed yearly (2025)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2025/2025-1001-publication.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "FTB Pub 1001 is published yearly; conformity bills proposed"
+    }
+  ]
+}

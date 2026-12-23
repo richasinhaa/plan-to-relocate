@@ -1,0 +1,115 @@
+{
+  "article": "145-us-citizen-married-to-nonresident-alien-taxes",
+  "figures": [
+    {
+      "label": "Standard deduction MFS 2026/2027",
+      "quote": "$16,100 / $16,600",
+      "value": "$16,100 (2026); $16,600 (2027)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "IRS announces inflation adjustments each October/November"
+    },
+    {
+      "label": "Standard deduction HOH 2026/2027",
+      "quote": "$24,150 / $24,925",
+      "value": "$24,150 (2026); $24,925 (2027)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "IRS announces inflation adjustments each October/November"
+    },
+    {
+      "label": "Standard deduction MFJ 2026/2027",
+      "quote": "$32,200 / $33,200",
+      "value": "$32,200 (2026); $33,200 (2027)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "IRS announces inflation adjustments each October/November"
+    },
+    {
+      "label": "FEIE maximum 2026 and 2027",
+      "quote": "$132,900 per person for tax year 2026 and $137,300 for 2027",
+      "value": "$132,900 (2026); $137,300 (2027)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "Indexed annually; 2028 figure due in late 2027"
+    },
+    {
+      "label": "Illustrative MFS taxable income",
+      "quote": "$40,000 minus $16,600, or $23,400",
+      "value": "$23,400",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "Follows the 2027 standard deduction"
+    },
+    {
+      "label": "Illustrative MFJ taxable income",
+      "quote": "$40,000 minus $33,200, or $6,800",
+      "value": "$6,800",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "Follows the 2027 standard deduction"
+    },
+    {
+      "label": "Amended-return window for the election",
+      "quote": "within 3 years from the date you filed the original return or 2 years from the date you paid the tax",
+      "value": "3 years / 2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p54",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "IRS amended-return time limit; rarely changes"
+    },
+    {
+      "label": "ITIN processing time",
+      "quote": "allow 7 weeks to hear about the application, or 9 to 11 weeks if you file from overseas",
+      "value": "7 weeks; 9 to 11 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/instructions/iw7",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRS processing guidance; revised with new W-7 instructions"
+    },
+    {
+      "label": "ITIN expiry rule",
+      "quote": "3 consecutive tax years expires on December 31 of the third year",
+      "value": "3 consecutive tax years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/instructions/iw7",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "IRS ITIN expiry rule; rarely changes"
+    },
+    {
+      "label": "Return of original documents",
+      "quote": "call if they're not back within 60 days",
+      "value": "60 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/instructions/iw7",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRS procedural guidance"
+    },
+    {
+      "label": "ITIN eligibility cutoff year",
+      "quote": "for tax years after December 31, 2017, spouses aren't eligible for an ITIN",
+      "value": "after December 31, 2017",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/instructions/iw7",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Tied to the personal exemption rules; can change with legislation"
+    }
+  ]
+}

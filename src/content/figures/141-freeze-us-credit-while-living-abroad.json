@@ -1,0 +1,135 @@
+{
+  "article": "141-freeze-us-credit-while-living-abroad",
+  "figures": [
+    {
+      "label": "Freeze placement deadline",
+      "quote": "| Place the freeze | within 1 business day | within 3 business days of receiving it |",
+      "value": "1 business day online/phone; 3 business days mail",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681c-1.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by statute (FCRA 605A(i)); changes only by Act of Congress"
+    },
+    {
+      "label": "Freeze removal deadline",
+      "quote": "| Remove or lift it | within 1 hour | within 3 business days of receiving it |",
+      "value": "1 hour online/phone; 3 business days mail",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681c-1.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by statute"
+    },
+    {
+      "label": "Freeze confirmation deadline",
+      "quote": "within 5 business days of placing it",
+      "value": "5 business days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681c-1.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by statute"
+    },
+    {
+      "label": "Initial fraud alert duration",
+      "quote": "it lasts one year and can be placed again",
+      "value": "1 year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-think-i-have-been-a-victim-of-identity-theft-en-31/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory; CFPB page may be revised"
+    },
+    {
+      "label": "Extended fraud alert terms",
+      "quote": "it lasts seven years, comes with two free reports from each bureau over 12 months and takes you off prescreened offer lists for five years",
+      "value": "7 years; 2 reports; 5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-think-i-have-been-a-victim-of-identity-theft-en-31/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory"
+    },
+    {
+      "label": "Identity theft block deadline",
+      "quote": "must block fraudulent information within four business days",
+      "value": "4 business days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-think-i-have-been-a-victim-of-identity-theft-en-31/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory (FCRA 605B)"
+    },
+    {
+      "label": "Free report frequency",
+      "quote": "free report from each of the three bureaus once a week",
+      "value": "weekly",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Weekly access is a bureau program beyond the 12-month legal right; could change"
+    },
+    {
+      "label": "Annual credit report phone and mail",
+      "quote": "(877) 322-8228 or a mailed Annual Credit Report Request form sent to P.O. Box 105281, Atlanta, GA 30348-5281",
+      "value": "(877) 322-8228; P.O. Box 105281",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Contact details can change"
+    },
+    {
+      "label": "Equifax freeze phone",
+      "quote": "(888) 298-0045",
+      "value": "(888) 298-0045",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.equifax.com/personal/credit-report-services/credit-freeze/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Company contact details can change"
+    },
+    {
+      "label": "Equifax freeze mail address",
+      "quote": "P.O. Box 105788, Atlanta, GA 30348-5788",
+      "value": "P.O. Box 105788, Atlanta, GA 30348-5788",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.equifax.com/assets/personal/Security_Freeze_Request_Form.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Company form can change"
+    },
+    {
+      "label": "Experian freeze phone and mail",
+      "quote": "Experian Security Freeze, P.O. Box 9554, Allen, TX 75013",
+      "value": "P.O. Box 9554, Allen, TX 75013; 1-888-397-3742",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.experian.com/freeze/center.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Company contact details can change"
+    },
+    {
+      "label": "TransUnion freeze contacts (via Experian)",
+      "quote": "P.O. Box 160, Woodlyn, PA 19094 and 1-800-916-8800",
+      "value": "P.O. Box 160, Woodlyn, PA 19094; 1-800-916-8800",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.experian.com/freeze/center.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Taken from Experian's page; TransUnion's own page was blocked"
+    },
+    {
+      "label": "IRS IP PIN online outage",
+      "quote": "offline for maintenance from November 16, 2026 until mid-January 2027",
+      "value": "offline Nov 16, 2026 to mid-Jan 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-31",
+      "why": "Temporary outage; remove sentence once system is back"
+    }
+  ]
+}
