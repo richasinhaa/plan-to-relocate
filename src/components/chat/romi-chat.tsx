@@ -478,13 +478,15 @@ export function RomiChat() {
             <>
               <span className="relative">
                 <Avatar size={48} />
-                <span className="absolute bottom-0 right-0 h-3 w-3 rounded-full bg-emerald-500 ring-2 ring-white" />
+                {/* One dot at a time: green "online", or orange on larger screens while the greeting bubble is showing. */}
+                <span className={`absolute bottom-0 right-0 h-3 w-3 rounded-full bg-emerald-500 ring-2 ring-white ${nudge ? "sm:hidden" : ""}`} />
               </span>
               <span className="hidden text-left leading-tight sm:block">
                 <span className="block text-[14px] font-semibold text-navy-900">Ask Romi</span>
                 <span className="block text-[12px] text-slate-500">Relocation help, instantly</span>
               </span>
-              {nudge && <span className="absolute -right-0.5 -top-0.5 h-3 w-3 rounded-full bg-orange-500 ring-2 ring-white" />}
+              {/* Phones hide the greeting bubble, so they don't get its dot either. */}
+              {nudge && <span className="absolute -right-0.5 -top-0.5 hidden h-3 w-3 rounded-full bg-orange-500 ring-2 ring-white sm:block" />}
             </>
           )}
         </button>

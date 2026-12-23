@@ -13,7 +13,7 @@ export function JourneyPicker({ journeys }: { journeys: Journey[] }) {
   if (!j) return null;
   return (
     <div className="rounded-3xl border border-slate-200/80 bg-white p-4 sm:p-6">
-      <div role="tablist" aria-label="Journeys" className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 lg:flex-wrap lg:overflow-visible">
+      <div role="tablist" aria-label="Journeys" className="flex flex-wrap gap-2">
         {journeys.map((x) => (
           <button
             key={x.slug}
