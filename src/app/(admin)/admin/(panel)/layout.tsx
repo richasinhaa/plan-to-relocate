@@ -2,8 +2,10 @@ import { Logo } from "@/components/logo";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import type { Metadata } from "next";
-import { currentUser, signOut } from "@/lib/auth";
+import { can, currentUser, signOut } from "@/lib/auth";
+import { prisma } from "@/lib/db";
 import { AdminNav } from "@/components/admin/mobile-nav";
+import { ChatInboxIcon } from "@/components/admin/chat-inbox";
 
 export const metadata: Metadata = { title: "Admin", robots: { index: false, follow: false } };
 export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
@@ -15,6 +17,7 @@ const NAV = [
   { href: "/admin/comments/", label: "Comments" },
   { href: "/admin/partners/", label: "Partners & services" },
   { href: "/admin/leads/", label: "Leads" },
+  { href: "/admin/chats/", label: "Chats", badge: "chats" as const },
   { href: "/admin/messages/", label: "Messages" },
   { href: "/admin/roadmap/", label: "Content roadmap" },
   { href: "/admin/media/", label: "Media" },
@@ -34,6 +37,10 @@ const NAV = [
 export default async function PanelLayout({ children }: { children: React.ReactNode }) {
   const user = await currentUser();
   if (!user) redirect("/admin/login/");
+  // Chats hold what visitors typed, so only editors and admins see them (as with contact messages).
+  const seesChats = can.publish(user.role);
+  const unreadChats = seesChats ? await prisma.chatConversation.count({ where: { read: false } }) : 0;
+  const nav = seesChats ? NAV : NAV.filter((n) => n.href !== "/admin/chats/");
   const footer = (
     <>
       <div className="font-medium text-navy-900">{user.email}</div>
@@ -57,10 +64,13 @@ export default async function PanelLayout({ children }: { children: React.ReactN
         <div className="hidden p-4 lg:block">
           <Link href="/admin/">
             <Logo size="sm" />
-            <span className="mt-1 block text-xs font-semibold uppercase tracking-wider text-slate-500">Admin</span>
           </Link>
+          <div className="mt-1 flex items-center justify-between">
+            <Link href="/admin/" className="text-xs font-semibold uppercase tracking-wider text-slate-500">Admin</Link>
+            {seesChats && <ChatInboxIcon initial={unreadChats} />}
+          </div>
         </div>
-        <AdminNav items={NAV} footer={footer} />
+        <AdminNav items={nav} footer={footer} unreadChats={seesChats ? unreadChats : null} />
       </aside>
       <main className="min-w-0 px-3 py-4 pb-28 sm:p-8">{children}</main>
     </div>

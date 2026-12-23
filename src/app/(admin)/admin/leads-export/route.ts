@@ -7,11 +7,12 @@ export const dynamic = "force-dynamic";
 const WHERE: Record<string, Prisma.LeadWhereInput> = {
   new: { kind: "MOVE_HELP", status: "NEW" },
   requests: { kind: "MOVE_HELP", status: { not: "SPAM" } },
+  chat: { kind: "CHAT", status: { not: "SPAM" } },
   shareable: { kind: "MOVE_HELP", shareConsent: true, status: { notIn: ["SPAM", "CLOSED"] } },
   updates: { updatesConsent: true, status: { not: "SPAM" } },
   spam: { status: "SPAM" },
 };
-const COLS = ["createdAt", "kind", "status", "name", "email", "phone", "fromCountry", "toCountry", "toCity", "moveWindow", "household", "services", "notes", "shareConsent", "updatesConsent", "referredTo", "adminNote", "sourcePath"] as const;
+const COLS = ["createdAt", "kind", "status", "name", "email", "phone", "fromCountry", "toCountry", "toCity", "moveWindow", "household", "services", "notes", "shareConsent", "updatesConsent", "referredTo", "adminNote", "sourcePath", "chatConversationId"] as const;
 
 function cell(v: unknown): string {
   const s = v instanceof Date ? v.toISOString() : Array.isArray(v) ? v.join("; ") : v == null ? "" : String(v);

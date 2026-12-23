@@ -163,11 +163,16 @@ h1, h2, h3, .font-display {
   to { opacity: 1; transform: none; }
 }
 .romi-pop { animation: romi-pop 0.22s ease-out both; transform-origin: bottom right; }
-@keyframes romi-fly {
-  0%, 100% { transform: translate(0, 0) rotate(-8deg); }
-  50% { transform: translate(4px, -3px) rotate(4deg); }
-}
-.romi-plane { display: inline-block; animation: romi-fly 1.2s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
-  .romi-pop, .romi-plane { animation: none; }
+  .romi-pop { animation: none; }
 }
+@keyframes romi-dot {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+  30% { transform: translateY(-4px); opacity: 1; }
+}
+.romi-dot { display: inline-block; height: 7px; width: 7px; border-radius: 9999px; background: var(--color-navy-700); animation: romi-dot 1s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .romi-dot { animation: none; opacity: 0.6; }
+}
+/* The chat's own fields show focus with their rounded container, so skip the site-wide outline. */
+.romi-field:focus-visible { outline: none; }
