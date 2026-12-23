@@ -19,7 +19,7 @@ import { partnerSlugs } from "@/components/prose";
 import { MessageCircle } from "lucide-react";
 import { formatDate } from "@/lib/format";
 import { prisma } from "@/lib/db";
-import { articleInclude, notFoundOrRedirect } from "@/lib/data";
+import { articleInclude, notFoundOrRedirect, relatedArticles } from "@/lib/data";
 import { headingsFromMarkdown, readingMinutes } from "@/lib/markdown";
 import { pageMetadata } from "@/lib/seo";
 import { absoluteUrl, pillarBySlug, pillarInfo } from "@/lib/site";
@@ -87,20 +87,7 @@ export default async function ArticlePage({ params }: Props) {
   ]);
   const url = absoluteUrl(path);
 
-  const related = await prisma.article.findMany({
-    where: {
-      status: "PUBLISHED",
-      id: { not: a.id },
-      OR: [
-        { cities: { some: { slug: { in: a.cities.map((c) => c.slug) } } } },
-        { countries: { some: { slug: { in: a.countries.map((c) => c.slug) } } } },
-        { pillar: a.pillar },
-      ],
-    },
-    take: 3,
-    orderBy: { publishedAt: "desc" },
-    select: { id: true, slug: true, pillar: true, title: true, metaDescription: true, featuredImage: { select: { url: true, alt: true, width: true, height: true } } },
-  });
+  const related = await relatedArticles(a);
 
   return (
     <Container>
