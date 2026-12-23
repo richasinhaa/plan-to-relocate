@@ -123,3 +123,33 @@ export async function publishedComparisons(take?: number) {
     ...(take ? { take } : {}),
   });
 }
+
+/**
+ * Related guides: most shared cities, then countries, then the same section. Ties go to the next guides in
+ * date order after this one (wrapping round), so every guide gets links, not just the newest few.
+ */
+export async function relatedArticles(a: { id: string; pillar: Pillar; cities: { slug: string }[]; countries: { slug: string }[] }, take = 6) {
+  const all = await prisma.article.findMany({
+    where: { status: "PUBLISHED" },
+    orderBy: [{ publishedAt: "desc" }, { id: "asc" }],
+    select: { id: true, pillar: true, cities: { select: { slug: true } }, countries: { select: { slug: true } } },
+  });
+  const cities = new Set(a.cities.map((c) => c.slug));
+  const countries = new Set(a.countries.map((c) => c.slug));
+  const self = all.findIndex((x) => x.id === a.id);
+  const ids = all
+    .map((x, i) => ({
+      id: x.id,
+      gap: (i - self + all.length) % all.length,
+      score: 3 * x.cities.filter((c) => cities.has(c.slug)).length + 2 * x.countries.filter((c) => countries.has(c.slug)).length + (x.pillar === a.pillar ? 1 : 0),
+    }))
+    .filter((x) => x.id !== a.id && x.score > 0)
+    .sort((x, y) => y.score - x.score || x.gap - y.gap)
+    .slice(0, take)
+    .map((x) => x.id);
+  const rows = await prisma.article.findMany({
+    where: { id: { in: ids } },
+    select: { id: true, slug: true, pillar: true, title: true, metaDescription: true, featuredImage: { select: { url: true, alt: true, width: true, height: true } } },
+  });
+  return rows.sort((x, y) => ids.indexOf(x.id) - ids.indexOf(y.id));
+}

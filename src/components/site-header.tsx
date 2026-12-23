@@ -13,7 +13,6 @@ export async function SiteHeader() {
     prisma.article.findMany({
       where: { status: "PUBLISHED" },
       orderBy: { publishedAt: "desc" },
-      take: 60,
       select: { slug: true, pillar: true, title: true },
     }),
     prisma.country.findMany({ where: { status: "PUBLISHED" }, orderBy: { name: "asc" }, select: { slug: true, name: true, region: true } }),
