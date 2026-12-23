@@ -313,6 +313,19 @@ export function RomiChat() {
   const [contact, setContact] = useState<Contact>({ name: "", email: "" });
   const [thinking, setThinking] = useState(THINKING[0]);
   const [nudge, setNudge] = useState(false);
+  // Phones: the chat covers the page, so tapping a link closes it and offers a way back.
+  const [resume, setResume] = useState(false);
+  useEffect(() => {
+    if (!resume) return;
+    const t = setTimeout(() => setResume(false), 15_000);
+    return () => clearTimeout(t);
+  }, [resume]);
+  function onPanelClick(e: React.MouseEvent) {
+    const a = (e.target as HTMLElement).closest("a");
+    if (!a || a.target === "_blank" || !window.matchMedia("(max-width: 639px)").matches) return;
+    setOpen(false);
+    setResume(true);
+  }
   const scroller = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const abort = useRef<AbortController | null>(null);
@@ -360,6 +373,7 @@ export function RomiChat() {
   }, [open]);
 
   function toggle() {
+    setResume(false);
     if (open) return setOpen(false);
     // First open in this page view: restore the tab's conversation and pick a greeting (client-only, after hydration).
     if (!restored.current) {
@@ -433,6 +447,14 @@ export function RomiChat() {
     <>
       {/* Launcher */}
       <div className={`fixed bottom-4 right-4 z-40 flex flex-col items-end gap-3 sm:bottom-6 sm:right-6 print:hidden ${open ? "max-sm:hidden" : ""}`}>
+        {resume && !open && (
+          <button
+            onClick={toggle}
+            className="romi-pop flex items-center gap-2 rounded-full bg-navy-900 py-2 pl-3 pr-4 text-[13.5px] font-semibold text-white shadow-[0_12px_30px_-8px_rgba(2,30,57,0.5)] sm:hidden"
+          >
+            <ChevronDown className="h-4 w-4 rotate-180" /> Back to your chat with Romi
+          </button>
+        )}
         {nudge && !open && (
           <div className="romi-pop relative hidden w-64 rounded-2xl bg-white p-3.5 pr-8 text-[13.5px] leading-snug text-slate-700 shadow-[0_12px_40px_-8px_rgba(2,30,57,0.25)] ring-1 ring-black/5 sm:block">
             <button onClick={() => setNudge(false)} aria-label="Dismiss" className="absolute right-2 top-2 rounded-full p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-600">
@@ -472,6 +494,7 @@ export function RomiChat() {
         <section
           role="dialog"
           aria-label="Chat with Romi"
+          onClick={onPanelClick}
           style={sheet ? { top: sheet.top, height: sheet.height } : undefined}
           className="fixed inset-x-0 top-0 z-50 romi-pop flex h-dvh flex-col overflow-hidden bg-white sm:inset-x-auto sm:bottom-24 sm:right-6 sm:top-auto sm:z-40 sm:h-[min(680px,calc(100vh-8rem))] sm:w-[410px] sm:rounded-[28px] sm:shadow-[0_24px_80px_-12px_rgba(2,30,57,0.4)] sm:ring-1 sm:ring-black/5 print:hidden"
         >
