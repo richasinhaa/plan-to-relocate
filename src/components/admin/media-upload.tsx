@@ -1,4 +1,5 @@
 import { Button, Field, Select } from "@/components/admin/ui";
+import { ImageFileInput } from "@/components/admin/image-file-input";
 import { uploadMedia } from "@/app/(admin)/admin/(panel)/media/actions";
 import { DEFAULT_CREDIT, DEFAULT_LICENCE } from "@/lib/media";
 
@@ -18,7 +19,7 @@ export function UploadForm({ returnTo, defaultAlt, compact }: { returnTo?: strin
       {returnTo && <input type="hidden" name="returnTo" value={returnTo} />}
       <label className="block sm:col-span-2">
         <span className="text-sm font-medium">Image</span>
-        <input name="file" type="file" accept="image/jpeg,image/png,image/webp,image/avif" required className="mt-1 block w-full text-sm file:mr-3 file:min-h-11 file:rounded-lg file:border-0 file:bg-navy-900 file:px-4 file:py-2 file:text-sm file:font-semibold file:text-white" />
+        <ImageFileInput />
         <span className="mt-1 block text-xs text-slate-500">JPG, PNG, WebP or AVIF, up to 15 MB. Resized to 2000 px wide and converted to WebP automatically.</span>
       </label>
       <div className="sm:col-span-2">

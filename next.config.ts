@@ -4,7 +4,8 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
   // Image uploads go through server actions (default limit is 1 MB).
-  experimental: { serverActions: { bodySizeLimit: "16mb" } },
+  // The middleware buffers request bodies too (default 10 MB): keep both limits in step, or larger uploads are cut off.
+  experimental: { serverActions: { bodySizeLimit: "16mb" }, proxyClientMaxBodySize: "16mb" },
   async headers() {
     return [
       {
