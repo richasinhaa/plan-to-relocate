@@ -6,7 +6,7 @@ import { ArrowUp, ArrowUpRight, Banknote, BookOpen, ChevronDown, Laptop, Mail, P
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Rich, safeHref } from "./rich-text";
 
-type Msg = { role: "user" | "assistant"; content: string };
+type Msg = { role: "user" | "assistant"; content: string; at?: number }; // at: when sent, shown in the visitor's local time
 
 const STORE = "ptr_romi_chat";
 
@@ -313,6 +313,19 @@ export function RomiChat() {
   const [contact, setContact] = useState<Contact>({ name: "", email: "" });
   const [thinking, setThinking] = useState(THINKING[0]);
   const [nudge, setNudge] = useState(false);
+  // Phones: the chat covers the page, so tapping a link closes it and offers a way back.
+  const [resume, setResume] = useState(false);
+  useEffect(() => {
+    if (!resume) return;
+    const t = setTimeout(() => setResume(false), 15_000);
+    return () => clearTimeout(t);
+  }, [resume]);
+  function onPanelClick(e: React.MouseEvent) {
+    const a = (e.target as HTMLElement).closest("a");
+    if (!a || a.target === "_blank" || !window.matchMedia("(max-width: 639px)").matches) return;
+    setOpen(false);
+    setResume(true);
+  }
   const scroller = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const abort = useRef<AbortController | null>(null);
@@ -334,9 +347,17 @@ export function RomiChat() {
     } catch {}
   }, [msgs, offers, contact]);
 
+  // Keep the start of Romi's reply in view: follow the reply as it streams in, but once it is taller than the
+  // chat, stop with its first line at the top so the visitor reads it from the beginning.
   useEffect(() => {
-    scroller.current?.scrollTo({ top: scroller.current.scrollHeight, behavior: "smooth" });
-  }, [msgs, busy]);
+    const box = scroller.current;
+    if (!box) return;
+    const lastIdx = msgs.length - 1;
+    const bottom = box.scrollHeight - box.clientHeight;
+    const reply = msgs[lastIdx]?.role === "assistant" ? box.querySelector<HTMLElement>(`[data-msg="${lastIdx}"]`) : null;
+    const target = reply ? Math.min(bottom, reply.offsetTop - 12) : bottom;
+    if (box.scrollTop < target - 2) box.scrollTo({ top: target, behavior: "smooth" });
+  }, [msgs, busy, offers]);
 
   useEffect(() => {
     if (!busy) return;
@@ -352,6 +373,7 @@ export function RomiChat() {
   }, [open]);
 
   function toggle() {
+    setResume(false);
     if (open) return setOpen(false);
     // First open in this page view: restore the tab's conversation and pick a greeting (client-only, after hydration).
     if (!restored.current) {
@@ -375,7 +397,7 @@ export function RomiChat() {
   async function send(text: string) {
     const q = text.trim();
     if (!q || busy) return;
-    const history: Msg[] = [...msgs, { role: "user", content: q }];
+    const history: Msg[] = [...msgs, { role: "user", content: q, at: Date.now() }];
     setMsgs([...history, { role: "assistant", content: "" }]);
     setInput("");
     setBusy(true);
@@ -385,18 +407,19 @@ export function RomiChat() {
       const res = await fetch("/api/chat/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ messages: history, conversationId: (convoId.current ??= newId()), path: window.location.pathname }),
+        body: JSON.stringify({ messages: history.map(({ role, content }) => ({ role, content })), conversationId: (convoId.current ??= newId()), path: window.location.pathname }),
         signal: abort.current.signal,
       });
       if (!res.body) throw new Error("no body");
       const reader = res.body.getReader();
       const dec = new TextDecoder();
       let acc = "";
+      const replyAt = Date.now();
       for (;;) {
         const { done, value } = await reader.read();
         if (done) break;
         acc += dec.decode(value, { stream: true });
-        setMsgs([...history, { role: "assistant", content: acc }]);
+        setMsgs([...history, { role: "assistant", content: acc, at: replyAt }]);
       }
       if (!acc.trim()) setMsgs([...history, { role: "assistant", content: "I seem to have lost my train of thought somewhere over the Atlantic. 🌊 Try asking again?" }]);
     } catch (e) {
@@ -425,6 +448,14 @@ export function RomiChat() {
     <>
       {/* Launcher */}
       <div className={`fixed bottom-4 right-4 z-40 flex flex-col items-end gap-3 sm:bottom-6 sm:right-6 print:hidden ${open ? "max-sm:hidden" : ""}`}>
+        {resume && !open && (
+          <button
+            onClick={toggle}
+            className="romi-pop flex items-center gap-2 rounded-full bg-navy-900 py-2 pl-3 pr-4 text-[13.5px] font-semibold text-white shadow-[0_12px_30px_-8px_rgba(2,30,57,0.5)] sm:hidden"
+          >
+            <ChevronDown className="h-4 w-4 rotate-180" /> Back to your chat with Romi
+          </button>
+        )}
         {nudge && !open && (
           <div className="romi-pop relative hidden w-64 rounded-2xl bg-white p-3.5 pr-8 text-[13.5px] leading-snug text-slate-700 shadow-[0_12px_40px_-8px_rgba(2,30,57,0.25)] ring-1 ring-black/5 sm:block">
             <button onClick={() => setNudge(false)} aria-label="Dismiss" className="absolute right-2 top-2 rounded-full p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-600">
@@ -464,6 +495,7 @@ export function RomiChat() {
         <section
           role="dialog"
           aria-label="Chat with Romi"
+          onClick={onPanelClick}
           style={sheet ? { top: sheet.top, height: sheet.height } : undefined}
           className="fixed inset-x-0 top-0 z-50 romi-pop flex h-dvh flex-col overflow-hidden bg-white sm:inset-x-auto sm:bottom-24 sm:right-6 sm:top-auto sm:z-40 sm:h-[min(680px,calc(100vh-8rem))] sm:w-[410px] sm:rounded-[28px] sm:shadow-[0_24px_80px_-12px_rgba(2,30,57,0.4)] sm:ring-1 sm:ring-black/5 print:hidden"
         >
@@ -490,7 +522,7 @@ export function RomiChat() {
             </button>
           </header>
 
-          <div ref={scroller} className="flex-1 overflow-y-auto overscroll-contain text-[14.5px] leading-relaxed" aria-live="polite">
+          <div ref={scroller} className="relative flex-1 overflow-y-auto overscroll-contain text-[14.5px] leading-relaxed" aria-live="polite">
             {msgs.length === 0 ? (
               <div className="flex min-h-full flex-col bg-[radial-gradient(120%_60%_at_50%_0%,rgb(255_237_213/0.7),transparent_70%)] px-5 pb-5 pt-8">
                 <div className="flex flex-col items-center text-center">
@@ -530,7 +562,7 @@ export function RomiChat() {
               <div className="space-y-4 px-4 py-5">
                 {msgs.map((m, i) =>
                   m.role === "user" ? (
-                    <Bubble key={i} role="user">
+                    <Bubble key={i} idx={i} at={m.at} role="user">
                       {m.content}
                     </Bubble>
                   ) : m.content ? (
@@ -538,7 +570,7 @@ export function RomiChat() {
                       const streaming = busy && i === msgs.length - 1;
                       const { text, location, contactUs } = splitOffer(m.content);
                       return (
-                        <Bubble key={i} role="assistant">
+                        <Bubble key={i} idx={i} at={streaming ? undefined : m.at} role="assistant">
                           <Rich text={text} />
                           {!streaming && <GuideCards text={text} />}
                           {!streaming && location && !offers[i] && (
@@ -646,18 +678,25 @@ export function RomiChat() {
   );
 }
 
-function Bubble({ role, children }: { role: "user" | "assistant"; children: ReactNode }) {
+/** Time a message was sent, in the visitor's own time zone and clock format. */
+const clock = (at: number) => new Date(at).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" });
+
+function Bubble({ role, idx, at, children }: { role: "user" | "assistant"; idx?: number; at?: number; children: ReactNode }) {
   if (role === "user") {
     return (
-      <div className="flex justify-end">
+      <div data-msg={idx} className="flex flex-col items-end">
         <div className="max-w-[82%] whitespace-pre-wrap rounded-[20px] rounded-br-md bg-navy-900 px-4 py-2.5 text-white">{children}</div>
+        {at && <time className="mr-1 mt-1 text-[11px] text-slate-400">{clock(at)}</time>}
       </div>
     );
   }
   return (
-    <div className="flex items-end gap-2">
-      <Avatar size={28} className="mb-0.5" />
-      <div className="min-w-0 max-w-[85%] rounded-[20px] rounded-bl-md bg-slate-100 px-4 py-2.5 text-slate-800">{children}</div>
+    <div data-msg={idx} className="flex items-end gap-2">
+      <Avatar size={28} className={at ? "mb-5" : "mb-0.5"} />
+      <div className="flex min-w-0 max-w-[85%] flex-col items-start">
+        <div className="min-w-0 max-w-full rounded-[20px] rounded-bl-md bg-slate-100 px-4 py-2.5 text-slate-800">{children}</div>
+        {at && <time className="ml-1 mt-1 text-[11px] text-slate-400">{clock(at)}</time>}
+      </div>
     </div>
   );
 }

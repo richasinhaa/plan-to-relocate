@@ -1,3 +1,4 @@
+import { LocalTime } from "@/components/local-time";
 import Link from "next/link";
 import type { Prisma } from "@prisma/client";
 import { AdminPage, Button, Flash, Panel } from "@/components/admin/ui";
@@ -61,7 +62,7 @@ export default async function Leads({ searchParams }: { searchParams: Promise<{ 
                 <a href={`mailto:${l.email}?subject=${encodeURIComponent("Your move – PlanToRelocate")}`} className="text-sm text-navy-700 underline">{l.email}</a>
                 {l.phone && <span className="ml-3 text-sm text-slate-600">{l.phone}</span>}
                 <div className="text-xs text-slate-500">
-                  {l.createdAt.toLocaleString("en-GB", { timeZone: "UTC" })} UTC{l.sourcePath ? <> · from <span className="break-all">{l.sourcePath}</span></> : null}
+                  <LocalTime date={l.createdAt} style="datetime" />{l.sourcePath ? <> · from <span className="break-all">{l.sourcePath}</span></> : null}
                 </div>
               </div>
               <div className="flex flex-wrap gap-1.5 text-xs font-semibold">
