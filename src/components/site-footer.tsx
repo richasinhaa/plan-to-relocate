@@ -24,7 +24,7 @@ export async function SiteFooter() {
   const year = new Date().getUTCFullYear();
   const cols: { heading: string; links: { label: string; href: string }[] }[] = [
     ...(destinations.length > 0 ? [{ heading: "Destinations", links: destinations }] : []),
-    { heading: "Tools", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/` })), { label: "Printable relocation planner (PDF)", href: "/relocation-planner/" }, { label: "Get help with your move", href: "/get-relocation-help/" }, { label: "Methodology", href: "/methodology/" }] },
+    { heading: "Tools", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/` })), { label: "Printable relocation planner (PDF)", href: "/relocation-planner/" }, { label: "Free moving checklists", href: "/free-checklists/" }, { label: "Get help with your move", href: "/get-relocation-help/" }, { label: "Methodology", href: "/methodology/" }] },
     {
       heading: "Company",
       links: [
@@ -65,7 +65,7 @@ export async function SiteFooter() {
               Contact us
             </Link>
             <div className="mt-8">
-              <UpdatesForm dark label="New guides and checklists by email" />
+              <UpdatesForm dark label="Free Relocation Planner (PDF) + new guides by email" />
             </div>
           </div>
           {cols.map((c) => (

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { AdminPage, Button, Flash, Panel } from "@/components/admin/ui";
 import { prisma } from "@/lib/db";
 import { can, requireUser } from "@/lib/auth";
@@ -19,7 +20,7 @@ export default async function Messages({ searchParams }: { searchParams: Promise
               <div>
                 <div className="font-semibold text-slate-900">{m.name} <span className="font-normal text-slate-500">· {m.topic}</span></div>
                 <a href={`mailto:${m.email}?subject=${encodeURIComponent(`Re: ${m.topic} – PlanToRelocate`)}`} className="text-sm text-navy-700 underline">{m.email}</a>
-                <div className="text-xs text-slate-500">{m.createdAt.toLocaleString("en-GB", { timeZone: "UTC" })} UTC{m.pageUrl ? <> · page: <span className="break-all">{m.pageUrl}</span></> : null}</div>
+                <div className="text-xs text-slate-500">{m.createdAt.toLocaleString("en-GB", { timeZone: "UTC" })} UTC{m.pageUrl?.startsWith("/admin/chats/") ? <> · <Link href={m.pageUrl} className="text-navy-700 underline">read the Romi chat</Link></> : m.pageUrl ? <> · page: <span className="break-all">{m.pageUrl}</span></> : null}</div>
               </div>
               <div className="flex gap-2">
                 <form action={toggleRead}><input type="hidden" name="id" value={m.id} /><input type="hidden" name="read" value={m.read ? "0" : "1"} /><Button variant="secondary">{m.read ? "Mark unread" : "Mark read"}</Button></form>
