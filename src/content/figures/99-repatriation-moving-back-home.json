@@ -1,0 +1,225 @@
+{
+  "article": "99-repatriation-moving-back-home",
+  "figures": [
+    {
+      "label": "US household effects use period",
+      "quote": "Household effects used abroad for at least 1 year",
+      "value": "1 year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-19/section-148.52",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal regulation; rarely changes"
+    },
+    {
+      "label": "US 10-year arrival limit",
+      "quote": "more than 10 years after you last arrived from that country",
+      "value": "10 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-19/section-148.52",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal regulation; rarely changes"
+    },
+    {
+      "label": "US 25-year absolute limit",
+      "quote": "never qualify after 25",
+      "value": "25 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-19/section-148.52",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal regulation; rarely changes"
+    },
+    {
+      "label": "UK ToR months outside UK",
+      "quote": "Lived outside the UK 12 consecutive months",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Customs relief rules; rarely change"
+    },
+    {
+      "label": "UK ToR ownership period",
+      "quote": "goods owned at least 6 months",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Customs relief rules; rarely change"
+    },
+    {
+      "label": "UK ToR import window",
+      "quote": "imported within 12 months of moving",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Customs relief rules; rarely change"
+    },
+    {
+      "label": "Australia UPE furniture period",
+      "quote": "Furniture and household goods personally owned and used for 12 months",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.abf.gov.au/entering-and-leaving-australia/moving-to-australia/upe",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Customs by-law can be amended"
+    },
+    {
+      "label": "FEIE 2026 maximum",
+      "quote": "sets the 2026 maximum at $132,900 per person",
+      "value": "$132,900",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Indexed for inflation each year; IRS posts the 2027 figure on the same page"
+    },
+    {
+      "label": "Open Enrollment 2027 dates",
+      "quote": "Open Enrollment for 2027 runs November 1 to January 31",
+      "value": "Nov 1 - Jan 31",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-08-01",
+      "why": "CMS sets dates each plan year"
+    },
+    {
+      "label": "Ontario presence rule",
+      "quote": "physically present for 153 of your first 183 days",
+      "value": "153 of 183 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Ontario regulation; rarely changes"
+    },
+    {
+      "label": "BC MSP wait period",
+      "quote": "the rest of the month you arrive plus two months",
+      "value": "balance of month + 2 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial policy; could be changed or waived"
+    },
+    {
+      "label": "LHC loading rate",
+      "quote": "add 2% to hospital premiums for every year you are over 30",
+      "value": "2% per year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/surcharges_incentives/lifetime_health_cover.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Private Health Insurance Act; rarely changes"
+    },
+    {
+      "label": "LHC maximum loading",
+      "quote": "up to 70%",
+      "value": "70%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/surcharges_incentives/lifetime_health_cover.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Private Health Insurance Act; rarely changes"
+    },
+    {
+      "label": "LHC days without cover",
+      "quote": "1,094 permitted days without cover",
+      "value": "1,094 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/surcharges_incentives/lifetime_health_cover.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Private Health Insurance Act; rarely changes"
+    },
+    {
+      "label": "LHC visit length",
+      "quote": "visits home of up to 90 consecutive days still count as time overseas",
+      "value": "90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/surcharges_incentives/lifetime_health_cover.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Private Health Insurance rules; rarely changes"
+    },
+    {
+      "label": "ITR-1 assessment year",
+      "quote": "return-form guidance for assessment year 2026-27",
+      "value": "AY 2026-27",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-15",
+      "why": "New ITR forms each assessment year"
+    },
+    {
+      "label": "RBI FAQ date",
+      "quote": "FAQ, as on January 16, 2025",
+      "value": "2025-01-16",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=52",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RBI updates FAQs and FEMA deposit regulations"
+    },
+    {
+      "label": "HMRC ToR guidance update",
+      "quote": "last updated November 12, 2025",
+      "value": "2025-11-12",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "HMRC guidance can change"
+    },
+    {
+      "label": "FEIE part-year illustration",
+      "quote": "$132,900 × 181 ÷ 365 = $65,904",
+      "value": "$65,904 (181 days, own arithmetic)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Recalculate when the 2027 maximum replaces the 2026 figure"
+    },
+    {
+      "label": "UK temporary non-residence window",
+      "quote": "Return within five years of moving abroad, after being UK resident in at least four of the seven tax years",
+      "value": "5 years; 4 of 7 tax years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/tax-return-uk",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 rules; Budgets can amend"
+    },
+    {
+      "label": "IRDAI porting notice",
+      "quote": "asking at least 45 days before it is due",
+      "value": "45 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://policyholder.gov.in/portability-of-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRDAI can revise portability guidelines"
+    },
+    {
+      "label": "NHS returner guidance date",
+      "quote": "(dated March 27, 2019)",
+      "value": "2019-03-27",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/using-the-nhs-when-you-return-to-live-in-the-uk",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Re-check the document list if DHSC updates the page"
+    }
+  ]
+}

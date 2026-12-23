@@ -1,0 +1,225 @@
+{
+  "article": "66-monthly-budget-single-person-singapore",
+  "figures": [
+    {
+      "label": "Tampines 3-room median rent",
+      "quote": "for a whole three-room flat in Tampines, S$2,900",
+      "value": "S$2,900",
+      "asOf": "2026-09-30",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "HDB quarterly release"
+    },
+    {
+      "label": "Sengkang 2-room median rent",
+      "quote": "**S$2,280 in Sengkang**",
+      "value": "S$2,280",
+      "asOf": "2026-09-30",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "HDB quarterly release"
+    },
+    {
+      "label": "Bukit Merah 2-room median rent",
+      "quote": "**S$2,650 in Bukit Merah**",
+      "value": "S$2,650",
+      "asOf": "2026-09-30",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "HDB quarterly release"
+    },
+    {
+      "label": "HDB 2-room average utility bill",
+      "quote": "| HDB 2-room | S$88.89 | 189 kWh |",
+      "value": "S$88.89; 189 kWh",
+      "asOf": "2026-11-30",
+      "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-31",
+      "why": "SP Group updates monthly"
+    },
+    {
+      "label": "HDB 3-room average utility bill",
+      "quote": "| HDB 3-room | S$112.84 | 272 kWh |",
+      "value": "S$112.84; 272 kWh",
+      "asOf": "2026-11-30",
+      "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-31",
+      "why": "SP Group updates monthly"
+    },
+    {
+      "label": "Apartment average utility bill",
+      "quote": "| Private apartment | S$171.46 | 566 kWh |",
+      "value": "S$171.46; 566 kWh",
+      "asOf": "2026-11-30",
+      "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-31",
+      "why": "SP Group updates monthly"
+    },
+    {
+      "label": "HDB 3-room bill seasonal range",
+      "quote": "ranged from S$101.34 in February to S$126.14 in September 2026",
+      "value": "S$101.34 to S$126.14",
+      "asOf": "2026-11-30",
+      "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
+      "cadence": "MARKET",
+      "nextCheck": "2027-06-30",
+      "why": "Seasonal; refresh with the next 12-month file"
+    },
+    {
+      "label": "Electricity tariff Q4 2026",
+      "quote": "31.16 cents per kWh including GST for October to December 2026",
+      "value": "31.16 c/kWh",
+      "asOf": "2026-10-01",
+      "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-02",
+      "why": "Revised every quarter"
+    },
+    {
+      "label": "Adult Monthly Travel Pass",
+      "quote": "Singapore sells an Adult Monthly Travel Pass for S$122",
+      "value": "S$122 (citizens/PRs only)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://simplygo.com.sg/concession-monthly-travel-cards/adult/adult-monthly-travel-card/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-02",
+      "why": "Annual PTC fare review; 2026 outcome could not be checked (ptc.gov.sg 403), new fares usually take effect late December"
+    },
+    {
+      "label": "Shortest card fare",
+      "quote": "charges adults S$1.28 for basic bus and train trips up to 3.2 km",
+      "value": "S$1.28",
+      "asOf": "2025-12-27",
+      "sourceUrl": "https://www.lta.gov.sg/content/dam/ltagov/img/map/bus/fare-table.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-02",
+      "why": "Annual PTC fare review; 2026 outcome could not be checked (ptc.gov.sg 403), new fares usually take effect late December"
+    },
+    {
+      "label": "11 km card fare",
+      "quote": "S$1.90 for 10.3 to 11.2 km",
+      "value": "S$1.90",
+      "asOf": "2025-12-27",
+      "sourceUrl": "https://www.lta.gov.sg/content/dam/ltagov/img/map/bus/fare-table.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-02",
+      "why": "Annual PTC fare review; 2026 outcome could not be checked (ptc.gov.sg 403), new fares usually take effect late December"
+    },
+    {
+      "label": "Chicken rice price",
+      "quote": "| Chicken rice, per plate | S$4.25 |",
+      "value": "S$4.25",
+      "asOf": "2026-10-31",
+      "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-31",
+      "why": "SingStat monthly price survey"
+    },
+    {
+      "label": "Economical rice price",
+      "quote": "| Economical rice, 1 meat and 2 vegetables | S$3.82 |",
+      "value": "S$3.82",
+      "asOf": "2026-10-31",
+      "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-31",
+      "why": "SingStat monthly price survey"
+    },
+    {
+      "label": "Kopi price",
+      "quote": "| Coffee or tea with condensed milk, per cup | S$1.45 |",
+      "value": "S$1.45",
+      "asOf": "2026-10-31",
+      "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-31",
+      "why": "SingStat monthly price survey"
+    },
+    {
+      "label": "Milk price",
+      "quote": "| Fresh milk, per liter | S$3.76 |",
+      "value": "S$3.76",
+      "asOf": "2026-10-31",
+      "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-31",
+      "why": "SingStat monthly price survey"
+    },
+    {
+      "label": "Eggs price",
+      "quote": "| Hen eggs, per 10 | S$3.31 |",
+      "value": "S$3.31",
+      "asOf": "2026-10-31",
+      "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-31",
+      "why": "SingStat monthly price survey"
+    },
+    {
+      "label": "Bread price",
+      "quote": "| Wholemeal bread, 400 g | S$2.86 |",
+      "value": "S$2.86",
+      "asOf": "2026-10-31",
+      "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-31",
+      "why": "SingStat monthly price survey"
+    },
+    {
+      "label": "Singtel SIM-only plan",
+      "quote": "has a usual price of S$35 a month on a 12-month contract",
+      "value": "S$35/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.singtel.com/personal/products-services/mobile/sim-only-plans",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Operator pricing changes often"
+    },
+    {
+      "label": "ActiveSG gym pass",
+      "quote": "costs S$30 a month for adults at all opening hours, or S$15 off-peak",
+      "value": "S$30 / S$15",
+      "asOf": "2026-12-03",
+      "sourceUrl": "https://www.activesgcircle.gov.sg/facilities/individual-rates",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Sport Singapore rate card"
+    },
+    {
+      "label": "Shared-room monthly total",
+      "quote": "| **Total** | **S$2,012.80** | **S$2,875.27**",
+      "value": "S$2,012.80 / S$2,875.27 (own arithmetic)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-31",
+      "why": "Recalculate when rents, bills or fares change"
+    },
+    {
+      "label": "Gross salary for Sengkang flat",
+      "quote": "| One-bedroom HDB flat, Sengkang | S$2,280 | S$6,840 | S$86,000 |",
+      "value": "S$86,006 (own arithmetic, IRAS resident rates)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-31",
+      "why": "Recalculate when rents or IRAS rates change"
+    },
+    {
+      "label": "Gross salary for Bukit Merah flat",
+      "quote": "| One-bedroom HDB flat, Bukit Merah | S$2,650 | S$7,950 | S$101,100 |",
+      "value": "S$101,057 (own arithmetic, IRAS resident rates)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-31",
+      "why": "Recalculate when rents or IRAS rates change"
+    }
+  ]
+}

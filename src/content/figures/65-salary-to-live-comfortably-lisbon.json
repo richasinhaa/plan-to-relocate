@@ -1,0 +1,225 @@
+{
+  "article": "65-salary-to-live-comfortably-lisbon",
+  "figures": [
+    {
+      "label": "Lisbon median new-lease rent Q2 2026",
+      "quote": "a median of €17.79 per square meter a month on newly signed leases",
+      "value": "€17.79/m² per month",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-09",
+      "why": "INE quarterly rent statistics; next release January 8, 2027"
+    },
+    {
+      "label": "Greater Lisbon median rent Q2 2026",
+      "quote": "| Greater Lisbon sub-region | €15.24 |",
+      "value": "€15.24/m²",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-09",
+      "why": "INE quarterly release"
+    },
+    {
+      "label": "Portugal median rent Q2 2026",
+      "quote": "| Portugal | €10.17 |",
+      "value": "€10.17/m²",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-09",
+      "why": "INE quarterly release"
+    },
+    {
+      "label": "Lisbon 12-month median rent",
+      "quote": "Over the 12 months to June 2026, Lisbon's median was €17.43",
+      "value": "€17.43/m²",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-09",
+      "why": "INE quarterly release"
+    },
+    {
+      "label": "Lisbon annual rent rise",
+      "quote": "Lisbon's year-on-year rise was 5.1%, against 10.2% for the country",
+      "value": "5.1% / 10.2%",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-09",
+      "why": "INE quarterly release"
+    },
+    {
+      "label": "Next INE rent release",
+      "quote": "The next INE release is due on January 8, 2027",
+      "value": "2027-01-08",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-09",
+      "why": "Release calendar date; update figures after it"
+    },
+    {
+      "label": "Minimum wage 2026",
+      "quote": "the national minimum wage was €920 a month in 2026",
+      "value": "€920/month",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.gov.pt/guias/trabalhar-em-portugal",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Set annually by decree-law"
+    },
+    {
+      "label": "Minimum wage 2027",
+      "quote": "sets €970 from January 1, 2027",
+      "value": "€970/month",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-16-de-dezembro-de-2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Confirm decree-law publication in Diário da República"
+    },
+    {
+      "label": "Employee social security rate",
+      "quote": "Employees pay 11% of gross pay and employers a further 23.75%",
+      "value": "11% / 23.75%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://taxsummaries.pwc.com/portugal/individual/other-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in the Contributory Code; rarely changes"
+    },
+    {
+      "label": "Specific deduction 2026",
+      "quote": "the floor €4,587.09",
+      "value": "€4,587.09 (8.54 × IAS €537.13)",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://taxsummaries.pwc.com/portugal/individual/other-tax-credits-and-incentives",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "IAS is updated every January"
+    },
+    {
+      "label": "IRS top band",
+      "quote": "| Over 86,634 | 48% |",
+      "value": "48% above €86,634",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Bands for 2026 income (per PwC); change with the State Budget; 2027 budget pending"
+    },
+    {
+      "label": "IRS first band",
+      "quote": "| Up to 8,342 | 12.2% |",
+      "value": "12.2% up to €8,342",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Bands change with the State Budget"
+    },
+    {
+      "label": "Solidarity rate",
+      "quote": "Above €80,000 of taxable income, [article 68-A](",
+      "value": "2.5% above €80,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68a.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Rarely changes"
+    },
+    {
+      "label": "Dependent deduction",
+      "quote": "claiming the €600 deduction per child",
+      "value": "€600 per dependent",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78a.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Fixed in the IRS Code; changes only by budget law"
+    },
+    {
+      "label": "IRS Jovem schedule",
+      "quote": "The exemption is 100% in the first year, 75% in years two to four, 50% in years five to seven and 25% in years eight to ten, capped at 55 times the IAS",
+      "value": "100/75/50/25%, cap 55 × IAS",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs12b.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-15",
+      "why": "Changed by recent budgets; check each State Budget"
+    },
+    {
+      "label": "Sharer gross salary",
+      "quote": "which needs a gross salary of about **€33,500**",
+      "value": "€33,453 (own arithmetic)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://eco.sapo.pt/2026/09/29/novas-rendas-sobem-102-num-ano-e-nenhuma-regiao-escapa/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-09",
+      "why": "Recalculate when INE rents or IRS bands change"
+    },
+    {
+      "label": "Couple one earner joint",
+      "quote": "One earner filing jointly with a spouse or de facto partner needs about **€67,900**",
+      "value": "€67,912 (own arithmetic)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs69.aspx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-09",
+      "why": "Recalculate when INE rents or IRS bands change"
+    },
+    {
+      "label": "Family one earner",
+      "quote": "that means about **€93,400** gross",
+      "value": "€93,358 (own arithmetic)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78a.aspx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-09",
+      "why": "Recalculate when INE rents or IRS bands change"
+    },
+    {
+      "label": "Navegante passes",
+      "quote": "for €30 a month, valid on all regular public transport within one municipality, and the navegante Metropolitano for €40",
+      "value": "€30 / €40",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.carris.pt/compre/viagens-frequentes/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "TML set 2027 prices unchanged; review for 2028"
+    },
+    {
+      "label": "NOS SIM-only plan",
+      "quote": "with 100 GB of data at €14.99 a month on a 24-month contract",
+      "value": "€14.99/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nos.pt/movel/tarifarios-movel/pos-pagos-outra-fidelizacao",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Operator pricing changes often"
+    },
+    {
+      "label": "CUF GP visit",
+      "quote": "cost €104 on its [published price list]",
+      "value": "€104",
+      "asOf": "2026-02-01",
+      "sourceUrl": "https://www.cuf.pt/media/54392/download?inline",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-02-01",
+      "why": "Provider price list, republished periodically"
+    },
+    {
+      "label": "OIS primary fee",
+      "quote": "[€13,980 a year](",
+      "value": "€13,980 (2026-27)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://ois.pt/wp-content/uploads/docs/Admission/OIS_School_Fees.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "Fees set per school year"
+    }
+  ]
+}

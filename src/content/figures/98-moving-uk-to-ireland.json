@@ -1,0 +1,205 @@
+{
+  "article": "98-moving-uk-to-ireland",
+  "figures": [
+    {
+      "label": "Irish residence 183-day test",
+      "quote": "present for 183 days or more in that year",
+      "value": "183 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/tax-residence/resident-for-tax-purposes.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Taxes Consolidation Act 1997; rarely changes"
+    },
+    {
+      "label": "Irish residence 280-day two-year test",
+      "quote": "280 days or more across that year and the one before together",
+      "value": "280 days over 2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/tax-residence/resident-for-tax-purposes.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Taxes Consolidation Act 1997; rarely changes"
+    },
+    {
+      "label": "30-day de minimis year",
+      "quote": "You will not be resident in Ireland if you are here for 30 days or less in a tax year.",
+      "value": "30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/tax-residence/resident-for-tax-purposes.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Taxes Consolidation Act 1997; rarely changes"
+    },
+    {
+      "label": "Split-year claim via return",
+      "quote": "If you moved after December 31, 2024, you can claim it on your Income Tax return",
+      "value": "moves after 2024-12-31",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/life-events-and-personal-circumstances/moving-to-or-from-ireland/moving-or-returning-to-ireland/split-year-treatment-in-your-year-of-arrival.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Revenue can change its claim process"
+    },
+    {
+      "label": "ToR goods possession period",
+      "quote": "you have owned and used them for at least six months before you move",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/customs/individuals/transfer-residence/rules.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "EU customs relief rules; rarely change"
+    },
+    {
+      "label": "ToR 12 months outside EU",
+      "quote": "you have lived outside the EU for a continuous 12 months before the move",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/customs/individuals/transfer-residence/rules.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "EU customs relief rules; rarely change"
+    },
+    {
+      "label": "ToR import window",
+      "quote": "you import them within six months before or 12 months after the date you move",
+      "value": "6 months before / 12 months after",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/customs/individuals/transfer-residence/rules.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "EU customs relief rules; rarely change"
+    },
+    {
+      "label": "C&E 1076 lead time",
+      "quote": "two weeks before the goods arrive",
+      "value": "2 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/customs/individuals/transfer-residence/procedure-at-importation.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Revenue procedure; can change"
+    },
+    {
+      "label": "An Post stopped ToR",
+      "quote": "An Post stopped handling these applications on January 1, 2024",
+      "value": "2024-01-01",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/customs/individuals/transfer-residence/procedure-at-importation.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Historical date"
+    },
+    {
+      "label": "VRT relief car possession",
+      "quote": "You have owned and used the car for at least six months before the move",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/vrt/reliefs-and-exemptions/transfer-of-residence.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in VRT law; rarely changes"
+    },
+    {
+      "label": "VRT NCTS booking and claim deadline",
+      "quote": "within seven days of the car arriving, and claim the relief within seven days",
+      "value": "7 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/vrt/reliefs-and-exemptions/transfer-of-residence.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Revenue procedure; can change"
+    },
+    {
+      "label": "Car registration deadline",
+      "quote": "You register it within 30 days of bringing it in",
+      "value": "30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/vrt/reliefs-and-exemptions/transfer-of-residence.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in VRT law; rarely changes"
+    },
+    {
+      "label": "VRT clawback period",
+      "quote": "You keep it for 12 months after registration",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/vrt/reliefs-and-exemptions/transfer-of-residence.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in VRT law; rarely changes"
+    },
+    {
+      "label": "VRT refund time",
+      "quote": "refunded within five working days of approval",
+      "value": "5 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/vrt/reliefs-and-exemptions/transfer-of-residence.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Revenue service standard; can change"
+    },
+    {
+      "label": "UK license visitor period",
+      "quote": "a UK license works for up to 12 months while you are a visitor",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/living-in-ireland",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "FCDO/NDLS guidance; Irish licensing rules can change"
+    },
+    {
+      "label": "Medical card residence condition",
+      "quote": "plans to stay at least a year can apply for a [medical card]",
+      "value": "1 year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/what-it-covers/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "HSE eligibility rule; rarely changes"
+    },
+    {
+      "label": "GP visit card age groups",
+      "quote": "children under 8 and people over 70 can register for one, and anyone aged 8 to 69 can apply",
+      "value": "under 8 / over 70 / 8 to 69",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/gp-visit-cards/gp-visit-cards/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Irish budgets have widened GP visit card eligibility before (under-8s now covered)"
+    },
+    {
+      "label": "CTA MoU date",
+      "quote": "A May 2019 Memorandum of Understanding",
+      "value": "May 2019",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/common-travel-area-guidance/common-travel-area-guidance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Historical date"
+    },
+    {
+      "label": "PPSN CIS phone from abroad",
+      "quote": "+353 71 9672616 from abroad",
+      "value": "+353 71 9672616",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/personal-public-service-number/index.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Contact details can change"
+    },
+    {
+      "label": "DHSC Ireland healthcare page date",
+      "quote": "last updated on October 21, 2021",
+      "value": "2021-10-21",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/healthcare-in-ireland",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "If GOV.UK updates the page, re-check the same-basis rule and the date in the text"
+    }
+  ]
+}
