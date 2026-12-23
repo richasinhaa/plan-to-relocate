@@ -1,0 +1,175 @@
+{
+  "article": "50-employment-contracts-abroad-differences",
+  "figures": [
+    {
+      "label": "UK employer notice scale (ERA s86)",
+      "quote": "then 1 week per year, capped at 12 weeks",
+      "value": "1 week (<2 yrs), 1 week/yr (2–12), 12 weeks (12+)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.uk/ukpga/1996/18/section/86",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in statute; changes only by amendment; legislation.gov.uk flags future changes"
+    },
+    {
+      "label": "UK employee minimum notice",
+      "quote": "An employee with one month's service must give at least one week",
+      "value": "1 week",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.uk/ukpga/1996/18/section/86",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in statute; changes only by amendment"
+    },
+    {
+      "label": "UK unfair dismissal qualifying period from 2027",
+      "quote": "qualifying period for ordinary unfair dismissal falls from two years to six months from that date",
+      "value": "6 months from January 1, 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.business.gov.uk/campaign/employment-changes/employee/unfair-dismissal-rights/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Commences January 1, 2027 under the Employment Rights Act 2025; confirm in force"
+    },
+    {
+      "label": "UK wider written statement deadline",
+      "quote": "the wider statement within 2 months",
+      "value": "2 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/employment-contracts-and-conditions/written-statement-of-employment-particulars",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in statute; changes only by amendment"
+    },
+    {
+      "label": "UAE notice range (Art 43)",
+      "quote": "written notice of between 30 and 90 days",
+      "value": "30–90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "UAE Labour Law has been amended by decree-law several times since 2021"
+    },
+    {
+      "label": "UAE probation cap (Art 9)",
+      "quote": "Probation cannot exceed 6 months",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "UAE Labour Law has been amended by decree-law several times since 2021"
+    },
+    {
+      "label": "UAE employer notice in probation",
+      "quote": "The employer can end the contract during probation with 14 days' written notice",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "UAE Labour Law amendments"
+    },
+    {
+      "label": "UAE work permit bar after probation exit",
+      "quote": "is not granted a work permit for one year",
+      "value": "1 year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "UAE Labour Law amendments and MoHRE exemptions"
+    },
+    {
+      "label": "UAE non-compete limit (Art 10)",
+      "quote": "Article 10 limits non-compete clauses to two years",
+      "value": "2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "UAE Labour Law amendments"
+    },
+    {
+      "label": "Singapore fallback notice scale",
+      "quote": "| 5 years or more | 4 weeks |",
+      "value": "1 day / 1 week / 2 weeks / 4 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/employment-practices/termination-of-employment/termination-with-notice",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Employment Act scale; rarely changed"
+    },
+    {
+      "label": "Singapore KETs deadline",
+      "quote": "in writing within 14 days of the start",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/employment-practices/contract-of-service/what-is-a-contract-of-service",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Employment Act requirement since 2016"
+    },
+    {
+      "label": "Australia notice table (FW Act s117)",
+      "quote": "4 weeks for more than 5 years",
+      "value": "1–4 weeks by service",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in statute; changes only by amendment"
+    },
+    {
+      "label": "Australia over-45 extra week",
+      "quote": "The period goes up by one week if the employee is over 45",
+      "value": "+1 week (over 45, 2+ years' service)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in statute; changes only by amendment"
+    },
+    {
+      "label": "Australia minimum employment period (s383)",
+      "quote": "6 months, or one year if the employer is a small business",
+      "value": "6 months / 1 year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_2/document_2.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in statute; changes only by amendment"
+    },
+    {
+      "label": "Australia small business threshold",
+      "quote": "a small business is one with fewer than 15 employees",
+      "value": "fewer than 15 employees",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://business.gov.au/people/employees/end-employment",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in statute; changes only by amendment"
+    },
+    {
+      "label": "Ontario notice scale",
+      "quote": "up to 8 weeks at 8 years or more",
+      "value": "1–8 weeks after 3 months' employment",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "ESA scale; rarely changed"
+    },
+    {
+      "label": "US WARN Act notice",
+      "quote": "at least 60 calendar days' written notice",
+      "value": "60 days; 100+ employees; 50+ affected at a site",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.dol.gov/general/topic/termination/plantclosings",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal statute; rarely changed"
+    }
+  ]
+}

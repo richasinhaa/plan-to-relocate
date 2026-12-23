@@ -1,0 +1,195 @@
+{
+  "article": "45-uk-skilled-worker-salary-threshold",
+  "figures": [
+    {
+      "label": "General salary threshold",
+      "quote": "£41,700 (GBP) a year, or the going rate for your occupation",
+      "value": "£41,700",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-job",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Set in the Immigration Rules; changed by statements of changes, often with little notice"
+    },
+    {
+      "label": "Going rate 2134 software developers",
+      "quote": "| 2134 Programmers and software development professionals | £54,700 |",
+      "value": "£54,700",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/skilled-worker-visa-going-rates-for-eligible-occupations/skilled-worker-visa-going-rates-for-eligible-occupation-codes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Going rates table updated when the rules change (last 22 July 2025)"
+    },
+    {
+      "label": "Going rate 2421 accountants",
+      "quote": "| 2421 Chartered and certified accountants | £49,200 |",
+      "value": "£49,200",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/skilled-worker-visa-going-rates-for-eligible-occupations/skilled-worker-visa-going-rates-for-eligible-occupation-codes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Going rates table updated when the rules change"
+    },
+    {
+      "label": "Going rate 2135 cyber security",
+      "quote": "| 2135 Cyber security professionals | £48,500 |",
+      "value": "£48,500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/skilled-worker-visa-going-rates-for-eligible-occupations/skilled-worker-visa-going-rates-for-eligible-occupation-codes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Going rates table updated when the rules change"
+    },
+    {
+      "label": "Going rate 2136 IT testing",
+      "quote": "| 2136 IT quality and testing professionals | £41,200 |",
+      "value": "£41,200",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/skilled-worker-visa-going-rates-for-eligible-occupations/skilled-worker-visa-going-rates-for-eligible-occupation-codes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Going rates table updated when the rules change"
+    },
+    {
+      "label": "Hourly going rate 2134",
+      "quote": "£28.05 an hour for code 2134",
+      "value": "£28.05/hour",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/skilled-worker-visa-going-rates-for-eligible-occupations/skilled-worker-visa-going-rates-for-eligible-occupation-codes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Going rates table updated when the rules change"
+    },
+    {
+      "label": "48-hour cap",
+      "quote": "SW 14.3 counts pay for the first 48 hours a week only",
+      "value": "48 hours",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Long-standing rule in Appendix Skilled Worker"
+    },
+    {
+      "label": "Lower floor options C-E",
+      "quote": "| C | Relevant PhD in a STEM subject | £33,400 | 80% of going rate |",
+      "value": "£33,400 / 80%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/when-you-can-be-paid-less",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Set in the Immigration Rules; changed by statements of changes, often with little notice"
+    },
+    {
+      "label": "Non-STEM PhD floor",
+      "quote": "| B | Relevant PhD, non-STEM | £37,500 | 90% of going rate |",
+      "value": "£37,500 / 90%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/when-you-can-be-paid-less",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Set in the Immigration Rules; changed by statements of changes, often with little notice"
+    },
+    {
+      "label": "New entrant floor",
+      "quote": "| E | New entrant | £33,400 | 70% of going rate |",
+      "value": "£33,400 / 70%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/when-you-can-be-paid-less",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Set in the Immigration Rules; changed by statements of changes, often with little notice"
+    },
+    {
+      "label": "New entrant four-year cap",
+      "quote": "cannot exceed four years",
+      "value": "4 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Set in the Immigration Rules; changed by statements of changes, often with little notice"
+    },
+    {
+      "label": "ISL closure date",
+      "quote": "Those paragraphs take effect on January 1, 2027",
+      "value": "January 1, 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Commencement set by HC 791; guidance pages will be updated after it"
+    },
+    {
+      "label": "Temporary Shortage List removal date",
+      "quote": "open to certificates issued on or before July 31, 2028",
+      "value": "July 31, 2028",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Set in the Immigration Rules; changed by statements of changes, often with little notice"
+    },
+    {
+      "label": "Health and education floor",
+      "quote": "listed roles need at least £25,000",
+      "value": "£25,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/if-you-work-in-healthcare-or-education",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Set in the Immigration Rules; changed by statements of changes, often with little notice"
+    },
+    {
+      "label": "Option F floor for pre-2024 workers",
+      "quote": "with a general floor of £31,300 under option F",
+      "value": "£31,300",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Set in the Immigration Rules; changed by statements of changes, often with little notice"
+    },
+    {
+      "label": "Transitional cutoff extended",
+      "quote": "from April 4, 2030 to April 4, 2035, from January 27, 2027",
+      "value": "April 4, 2035",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Set in the Immigration Rules; changed by statements of changes, often with little notice"
+    },
+    {
+      "label": "Five-year settlement salary",
+      "quote": "\"paid at least £50,271 by their sponsor\"",
+      "value": "£50,271",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "New settlement rule from January 27, 2027; Earned Settlement still being implemented"
+    },
+    {
+      "label": "Apply window after CoS",
+      "quote": "you must apply within 3 months of getting your certificate of sponsorship",
+      "value": "3 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-job",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Long-standing process rule"
+    },
+    {
+      "label": "Apply before start date",
+      "quote": "you can apply up to 3 months before your start date",
+      "value": "3 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Long-standing process rule"
+    }
+  ]
+}

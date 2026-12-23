@@ -1,0 +1,155 @@
+{
+  "article": "48-working-remotely-from-abroad",
+  "figures": [
+    {
+      "label": "UK visitor remote work rule",
+      "quote": "providing this is not the primary purpose of their visit",
+      "value": "Permitted if not primary purpose (PA 4(h))",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-permitted-activities",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Immigration Rules are amended several times a year"
+    },
+    {
+      "label": "ES employer seniority",
+      "quote": "their income, and \"explicit permission from the company\"",
+      "value": "Explicit permission; 3 months' seniority",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Consular requirements can change"
+    },
+    {
+      "label": "ES Spanish-company cap",
+      "quote": "companies in Spain for up to 20% of their total professional activity",
+      "value": "20%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Spanish law"
+    },
+    {
+      "label": "ES experience requirement",
+      "quote": "at least 3 years of professional experience",
+      "value": "3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Spanish law"
+    },
+    {
+      "label": "ES SMI 2026",
+      "quote": "€1,221 (EUR) a month in 2026",
+      "value": "€1,221/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Replaced by the 2027 SMI (RD 1013/2026) from January 1, 2027"
+    },
+    {
+      "label": "ES minimum income single",
+      "quote": "200% of it, €2,442 a month",
+      "value": "€2,442/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Follows SMI; consulate should publish 2027 amounts based on €1,286"
+    },
+    {
+      "label": "ES family add-ons",
+      "quote": "plus 75% (€916) for the first family member and 25% (€306) for each additional one",
+      "value": "€916 / €306",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Follows SMI"
+    },
+    {
+      "label": "ES SMI 2027",
+      "quote": "sets the SMI at €1,286 a month from January 1, 2027. In our arithmetic, 200% of that is €2,572",
+      "value": "€1,286/month SMI from 2027; €2,572 (own arithmetic)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-24189",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Replace own arithmetic with the consulate's published 2027 amounts"
+    },
+    {
+      "label": "ES visa and permit validity",
+      "quote": "The visa is valid for up to 1 year",
+      "value": "1 year visa; 3-year permit",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Spanish law"
+    },
+    {
+      "label": "ES visa fees",
+      "quote": "they were $190 for US citizens and $963 for UK citizens",
+      "value": "US$190 (US) / US$963 (UK), Washington consulate, from January 1, 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-15",
+      "why": "Revised quarterly with exchange rates; check the 2027 schedule"
+    },
+    {
+      "label": "EU tax residence rule of thumb",
+      "quote": "usually tax-resident where you spend more than 6 months a year",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://europa.eu/youreurope/citizens/work/taxes/income-taxes-abroad/index_en.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "General guidance; national rules vary"
+    },
+    {
+      "label": "UK 183-day test",
+      "quote": "183 or more days in the UK in the tax year",
+      "value": "183 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/tax-foreign-income/residence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory Residence Test in legislation"
+    },
+    {
+      "label": "UK overseas tests",
+      "quote": "fewer than 16 days (46 if you were not UK resident in the 3 previous tax years)",
+      "value": "16 / 46 days; 91 days, 30 working",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/tax-foreign-income/residence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory Residence Test in legislation"
+    },
+    {
+      "label": "UK NI 52 weeks",
+      "quote": "you pay UK National Insurance for the first 52 weeks only if",
+      "value": "52 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/national-insurance-if-you-go-abroad/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Rule rarely changes"
+    },
+    {
+      "label": "EU PD A1 maximum",
+      "quote": "issued for a maximum of 24 months",
+      "value": "24 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://europa.eu/youreurope/citizens/work/unemployment-and-benefits/country-coverage/index_en.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in EU Regulation 883/2004"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "article": "53-build-credit-history-new-country",
+  "figures": [
+    {
+      "label": "AU repayment history retention",
+      "quote": "two years from the date each monthly payment fell due",
+      "value": "2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03712/latest/text",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Privacy Act can be amended"
+    },
+    {
+      "label": "AU default retention",
+      "quote": "five years from the date the body collected it",
+      "value": "5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03712/latest/text",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Privacy Act can be amended"
+    },
+    {
+      "label": "AU information request retention",
+      "quote": "five years from the date of the request",
+      "value": "5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03712/latest/text",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Privacy Act can be amended"
+    },
+    {
+      "label": "AU access response time",
+      "quote": "It must respond within 10 days",
+      "value": "10 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03712/latest/text",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Privacy Act s20R"
+    },
+    {
+      "label": "AU free access interval",
+      "quote": "previous three months",
+      "value": "3 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A03712/latest/text",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Privacy Act s20R(5)"
+    },
+    {
+      "label": "AU main credit reporting bodies",
+      "quote": "there are now two main ones",
+      "value": "2 (Equifax, Experian incl. illion)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.creditsmart.org.au/otherhelpfulservices/credit-reporting-bodies",
+      "cadence": "MARKET",
+      "nextCheck": "2027-06-23",
+      "why": "Industry consolidation changes the list"
+    },
+    {
+      "label": "UAE AECB payment history window",
+      "quote": "payment history for the last 36 months",
+      "value": "36 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/business/Finance-and-tax/financial-credibility-for-individuals-and-companies",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "AECB can change report contents"
+    },
+    {
+      "label": "UAE AECB report period",
+      "quote": "bills for the past three years",
+      "value": "3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/business/Finance-and-tax/financial-credibility-for-individuals-and-companies",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "AECB can change report contents"
+    },
+    {
+      "label": "FCA consistent default records",
+      "quote": "around 30% of matched individuals",
+      "value": "around 30%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fca.org.uk/publication/market-studies/ms-19-1-3.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Historic study finding; replace if FCA publishes new data"
+    },
+    {
+      "label": "FCA statutory report awareness",
+      "quote": "close to half of consumers (43%) did not know",
+      "value": "43%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fca.org.uk/publication/market-studies/ms-19-1-3.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Historic study finding"
+    },
+    {
+      "label": "FCA CP26/7 consultation close",
+      "quote": "the consultation closed on May 1, 2026",
+      "value": "May 1, 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fca.org.uk/news/press-releases/fca-proposes-action-close-gaps-borrowers-credit-files",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Final rules expected; update article when published"
+    },
+    {
+      "label": "UK EU voter eligibility cut-off",
+      "quote": "on or before December 31, 2020",
+      "value": "December 31, 2020",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/register-to-vote",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Electoral law can change"
+    },
+    {
+      "label": "Ontario free online report",
+      "quote": "online once a month for free",
+      "value": "once a month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/credit-reports",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial rules can change"
+    },
+    {
+      "label": "Equifax Canada scoreable timeline",
+      "quote": "four to five months in all",
+      "value": "4-5 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/what-is-unscoreable-on-credit-report/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Bureau guidance can change"
+    },
+    {
+      "label": "Equifax Canada three months",
+      "quote": "about three months of reported credit",
+      "value": "about 3 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.equifax.ca/personal/education/credit-report/articles/-/learn/what-is-unscoreable-on-credit-report/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Bureau guidance can change"
+    },
+    {
+      "label": "US free report frequency",
+      "quote": "Weekly, at AnnualCreditReport.com",
+      "value": "weekly",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Free-report frequency can change"
+    }
+  ]
+}

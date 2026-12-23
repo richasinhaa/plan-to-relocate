@@ -1,0 +1,185 @@
+{
+  "article": "55-uk-statutory-residence-test",
+  "figures": [
+    {
+      "label": "183-day automatic UK test",
+      "quote": "Spend 183 days or more in the UK between April 6 and April 5",
+      "value": "183 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "First automatic overseas test",
+      "quote": "spend fewer than 16 days in the UK this year",
+      "value": "fewer than 16 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "Second automatic overseas test",
+      "quote": "spend fewer than 46 days here",
+      "value": "fewer than 46 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "Third automatic overseas test limits",
+      "quote": "spend fewer than 91 days in the UK, work more than three hours a day in the UK on fewer than 31 days",
+      "value": "<91 UK days, <31 UK workdays",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "Full-time overseas average hours",
+      "quote": "needs an average of 35 or more",
+      "value": "35 hours a week",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig20150",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "Significant break length",
+      "quote": "A significant break is 31 days in a row",
+      "value": "31 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "Child family tie threshold",
+      "quote": "fewer than 61 days in the year",
+      "value": "61 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig20530",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "Accommodation tie thresholds",
+      "quote": "available to you for 91 days or more in a row and you spend at least one night there",
+      "value": "91 days / 1 night / 16 nights",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig20550",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "Work tie threshold",
+      "quote": "on at least 40 days",
+      "value": "40 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig20560",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "90-day tie",
+      "quote": "more than 90 days in the UK in either of the two previous tax years",
+      "value": "more than 90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig20570",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "Ties table: 16-45 days",
+      "quote": "| 16 to 45 | At least 4 |",
+      "value": "4 ties",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "Deeming rule threshold",
+      "quote": "every such day after the first 30 is added to your count",
+      "value": "30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig20720",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "Case 1 October limits",
+      "quote": "| October 1 to 31 | 15 | 45 |",
+      "value": "15 workdays / 45 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig21070",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "Case 3 day limit",
+      "quote": "spend fewer than 16 days in the UK for the rest of the tax year",
+      "value": "fewer than 16 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig21130",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "Temporary non-residence window",
+      "quote": "at least 4 of the 7 tax years before you left and your period abroad lasts 5 years or less",
+      "value": "4 of 7 years; 5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in Finance Act 2013 Schedule 45; changes only with legislation"
+    },
+    {
+      "label": "SA109 paper deadline",
+      "quote": "the paper deadline is October 31",
+      "value": "October 31",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/tax-right-retire-abroad-return-to-uk",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Self Assessment deadline; rarely changes"
+    },
+    {
+      "label": "Visiting UK guidance",
+      "quote": "visit for up to 90 days with no more than 30 workdays",
+      "value": "90 days / 30 workdays",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/tax-right-retire-abroad-return-to-uk",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "GOV.UK guidance wording can change"
+    },
+    {
+      "label": "Residence checker coverage",
+      "quote": "covers the current tax year and the six before it",
+      "value": "current + 6 previous years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/tax-foreign-income/residence",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Online service scope can change"
+    }
+  ]
+}

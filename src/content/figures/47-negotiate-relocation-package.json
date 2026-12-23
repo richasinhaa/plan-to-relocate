@@ -1,0 +1,135 @@
+{
+  "article": "47-negotiate-relocation-package",
+  "figures": [
+    {
+      "label": "UK qualifying relocation exemption",
+      "quote": "up to £8,000 of qualifying moving costs paid by an employer is free of tax and National Insurance",
+      "value": "£8,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/expenses-and-benefits-relocation/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Fixed in legislation for many years; changes only by Budget"
+    },
+    {
+      "label": "US moving reimbursement exclusion",
+      "quote": "\"permanently eliminates\" the exclusion",
+      "value": "Exclusion eliminated (kept only for active-duty Armed Forces PCS moves and intelligence community reassignments)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p15b",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by P.L. 119-21; changes only by new law"
+    },
+    {
+      "label": "US supplemental wage withholding",
+      "quote": "the flat withholding rate on supplemental wages remains 22% (37% once supplemental wages paid to an employee in a calendar year exceed $1 million)",
+      "value": "22% / 37%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p15b",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-15",
+      "why": "Republished each year in Pub. 15-B"
+    },
+    {
+      "label": "Gross-up illustration",
+      "quote": "the employer would have to pay about $12,821",
+      "value": "$12,821 (own arithmetic from 22%)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p15b",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-15",
+      "why": "Depends on the supplemental withholding rate"
+    },
+    {
+      "label": "SG home leave passages",
+      "quote": "home leave passages for expatriate employees have been fully taxable since Year of Assessment 2018",
+      "value": "Fully taxable from YA 2018",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/employees/scenario-based-faqs-for-working-in-singapore-and-abroad/i-am-relocating-to-singapore",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRAS can change treatment of benefits"
+    },
+    {
+      "label": "SG cash relocation allowance",
+      "quote": "You pay tax on the full cash allowance whether or not you spend it",
+      "value": "Taxable in full",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/employees/scenario-based-faqs-for-working-in-singapore-and-abroad/i-am-relocating-to-singapore",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRAS can change treatment of benefits"
+    },
+    {
+      "label": "NL extraterritorial housing threshold",
+      "quote": "initial housing costs above 18% of wages",
+      "value": "18% of wages",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Dutch tax rules can change with annual tax plan"
+    },
+    {
+      "label": "NL untaxed share of salary",
+      "quote": "the employer can pay up to 30% of salary untaxed in 2026",
+      "value": "Up to 30% (2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Falls to 27% from January 1, 2027 for post-2024 starters; re-check the Belastingdienst page"
+    },
+    {
+      "label": "NL 2027 maximum percentage",
+      "quote": "from January 1, 2027 the maximum falls from 30% to 27% of wages for employees who started using the scheme on or after January 1, 2024",
+      "value": "27% from 2027 (post-2024 starters); 30% kept by pre-2024 starters",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://business.gov.nl/regulation/30-percent-ruling/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Takes effect January 1, 2027; confirm on Belastingdienst page and add 2027 thresholds"
+    },
+    {
+      "label": "NL max untaxed allowance",
+      "quote": "For 2026 the page sets the maximum untaxed allowance at €78,600 (EUR), reached with a salary of €262,000 or more",
+      "value": "€78,600 / €262,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Indexed annually"
+    },
+    {
+      "label": "NL salary threshold",
+      "quote": "had to be above €48,013 in 2026 (€36,497 if you are under 30",
+      "value": "€48,013 / €36,497 (2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Indexed annually"
+    },
+    {
+      "label": "NL border distance rule",
+      "quote": "lived more than 150 kilometers from the Dutch border for more than 16 of the previous 24 months",
+      "value": "150 km; 16 of 24 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory condition; rarely changes"
+    },
+    {
+      "label": "NL decision time",
+      "quote": "the Belastingdienst says it decides within 8 weeks",
+      "value": "8 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Administrative timeline"
+    }
+  ]
+}

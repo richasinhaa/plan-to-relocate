@@ -1,0 +1,105 @@
+{
+  "article": "49-cv-format-by-country",
+  "figures": [
+    {
+      "label": "UK CV length (NCS)",
+      "quote": "Keep the CV to 2 pages or fewer",
+      "value": "2 pages or fewer",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://nationalcareers.service.gov.uk/careers-advice/cv-sections",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Careers guidance page; wording can be revised at any time"
+    },
+    {
+      "label": "UK CV font size (NCS)",
+      "quote": "in size 11 or bigger",
+      "value": "11 point or larger",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://nationalcareers.service.gov.uk/careers-advice/cv-sections",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Careers guidance page; wording can be revised at any time"
+    },
+    {
+      "label": "US federal resume page limit",
+      "quote": "federal agencies accept resumes of up to two pages to comply with the Merit Hiring Plan",
+      "value": "2 pages",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://home.treasury.gov/about/careers-at-treasury/how-to-apply/resume-tips",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Federal hiring policy; set by OPM/administration and can change"
+    },
+    {
+      "label": "US federal resume file size",
+      "quote": "Files must be 5 MB or less",
+      "value": "5 MB",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://home.treasury.gov/about/careers-at-treasury/how-to-apply/resume-tips",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "USAJOBS technical limit; can change"
+    },
+    {
+      "label": "Ontario Canadian-experience posting ban start",
+      "quote": "Since January 1, 2026, Ontario's Employment Standards Act has gone further",
+      "value": "January 1, 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/requirements-related-publicly-advertised-job",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Fixed commencement date in statute"
+    },
+    {
+      "label": "Ontario job posting rules employer threshold",
+      "quote": "employers with 25 or more employees may not include any requirement related to Canadian experience",
+      "value": "25 employees",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/requirements-related-publicly-advertised-job",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Threshold set by regulation; Ontario has amended ESA rules often"
+    },
+    {
+      "label": "OHRC age question on application forms",
+      "quote": "the only permitted question on an application form is whether the applicant is 18 or over",
+      "value": "18 or over",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ohrc.on.ca/en/iv-human-rights-issues-all-stages-employment/4-designing-application-forms",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Long-standing commission policy"
+    },
+    {
+      "label": "OHRC Canadian experience policy date",
+      "quote": "approved on February 1, 2013",
+      "value": "February 1, 2013",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ohrc.on.ca/en/policy-removing-canadian-experience-barrier",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Historic approval date; check the policy has not been replaced"
+    },
+    {
+      "label": "u.ae job search page update date",
+      "quote": "(updated December 15, 2026)",
+      "value": "December 15, 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Find-a-job/searching-for-a-job",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Portal page is updated irregularly; recheck advice on fees and CVs"
+    },
+    {
+      "label": "Ontario pay-transparency exemption threshold",
+      "quote": "unless the pay is more than $200,000 a year",
+      "value": "CAD 200,000 a year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/requirements-related-publicly-advertised-job",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Threshold set by regulation; Ontario amends ESA rules often"
+    }
+  ]
+}

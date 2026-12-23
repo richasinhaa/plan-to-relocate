@@ -1,0 +1,155 @@
+{
+  "article": "46-singapore-compass-framework",
+  "figures": [
+    {
+      "label": "COMPASS pass mark",
+      "quote": "Forty points. That is the pass mark",
+      "value": "40 points",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Framework design set by MOM"
+    },
+    {
+      "label": "Qualifying salary floor 2027",
+      "quote": "goes from S$5,600 (SGD) to S$6,000 in most sectors",
+      "value": "S$5,600 → S$6,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-23",
+      "why": "MOM reviews the qualifying salary periodically and announces changes ahead"
+    },
+    {
+      "label": "Financial services floor 2027",
+      "quote": "from S$6,200 to S$6,600 in financial services",
+      "value": "S$6,200 → S$6,600",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-23",
+      "why": "MOM reviews the qualifying salary periodically and announces changes ahead"
+    },
+    {
+      "label": "Qualifying salary age 30",
+      "quote": "| 30 | S$7,223 | S$7,750 | S$8,541 |",
+      "value": "S$7,750 from Jan 1, 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-23",
+      "why": "MOM reviews the qualifying salary periodically and announces changes ahead"
+    },
+    {
+      "label": "Qualifying salary age 35",
+      "quote": "| 35 | S$8,382 | S$9,000 | S$9,927 |",
+      "value": "S$9,000 from Jan 1, 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-23",
+      "why": "MOM reviews the qualifying salary periodically and announces changes ahead"
+    },
+    {
+      "label": "Qualifying salary age 40",
+      "quote": "| 40 | S$9,541 | S$10,250 | S$11,314 |",
+      "value": "S$10,250 from Jan 1, 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-23",
+      "why": "MOM reviews the qualifying salary periodically and announces changes ahead"
+    },
+    {
+      "label": "Qualifying salary age 45+",
+      "quote": "| 45 or above | S$10,700 | S$11,500 | S$12,700 |",
+      "value": "S$11,500 / S$12,700 from Jan 1, 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-23",
+      "why": "MOM reviews the qualifying salary periodically and announces changes ahead"
+    },
+    {
+      "label": "C1 ICT age 30 benchmarks",
+      "quote": "a 30-year-old needs S$9,226 a month for 10 C1 points and S$14,204 for 20",
+      "value": "S$9,226 / S$14,204",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/-/media/mom/documents/work-passes-and-permits/compass/c1-salary-benchmarks-upcoming.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-08-31",
+      "why": "C1 benchmarks are updated once a year (next set expected around August 2027)"
+    },
+    {
+      "label": "COMPASS exemption salary",
+      "quote": "a fixed monthly salary of at least S$22,500",
+      "value": "S$22,500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Pegged to the FCF advertising exemption; MOM can change it"
+    },
+    {
+      "label": "Small firm default",
+      "quote": "Firms with fewer than 25 PMETs get 10 points by default",
+      "value": "25 PMETs / 10 points",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Framework design set by MOM"
+    },
+    {
+      "label": "C4 local share safety net",
+      "quote": "a local share of at least 70% earns at least 10 points",
+      "value": "70%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Framework design set by MOM"
+    },
+    {
+      "label": "SEP bonus duration",
+      "quote": "it lasts up to three years",
+      "value": "3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "Framework design set by MOM"
+    },
+    {
+      "label": "FCF advertising period",
+      "quote": "for at least 14 consecutive days",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/employment-practices/fair-consideration-framework",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "FCF rules can change"
+    },
+    {
+      "label": "EP duration",
+      "quote": "first-time passes run up to 2 years and renewals up to 3",
+      "value": "2 / 3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/key-facts",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-23",
+      "why": "MOM can change pass durations"
+    },
+    {
+      "label": "SOL review cycle",
+      "quote": "gets a full review every three years",
+      "value": "3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility/compass-c5-skills-bonus-shortage-occupation-list-sol",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Stated review cycle"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "article": "54-uae-income-tax-explained",
+  "figures": [
+    {
+      "label": "No UAE income tax on individuals",
+      "quote": "The UAE does not levy income tax on individuals",
+      "value": "none",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Policy statement; would change only with new federal law"
+    },
+    {
+      "label": "Dubai foreign bank tax rate",
+      "quote": "at 20% of annual taxable income",
+      "value": "20%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Dubai law can be amended"
+    },
+    {
+      "label": "VAT standard rate",
+      "quote": "gives the rate as 5 per cent",
+      "value": "5%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Federal VAT rate set by decree-law"
+    },
+    {
+      "label": "VAT mandatory registration threshold",
+      "quote": "exceed AED 375,000 a year",
+      "value": "AED 375,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Threshold set in VAT executive regulations"
+    },
+    {
+      "label": "VAT voluntary registration threshold",
+      "quote": "optional above AED 187,500",
+      "value": "AED 187,500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Threshold set in VAT executive regulations"
+    },
+    {
+      "label": "Excise rates tobacco and energy drinks",
+      "quote": "100 per cent on tobacco products and energy drinks",
+      "value": "100%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/excise-tax",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Excise rates changed by Cabinet Decision; sweetened-drink basis under review"
+    },
+    {
+      "label": "Corporate tax rates",
+      "quote": "0% on taxable income up to AED 375,000 and 9% above it",
+      "value": "0% / 9% above AED 375,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Rates set by Cabinet/MoF; Pillar Two rate for multinationals"
+    },
+    {
+      "label": "Natural person CT turnover threshold",
+      "quote": "more than AED 1 million in a calendar year",
+      "value": "AED 1 million",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxation%20of%20natural%20persons%20-%2025%2011%202023.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by Cabinet Decision No. 49 of 2023; FTA guides are updated"
+    },
+    {
+      "label": "FTA consultant example",
+      "quote": "paid AED 1,200,000 in a year",
+      "value": "AED 1,200,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxation%20of%20natural%20persons%20-%2025%2011%202023.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Worked example in the FTA guide; check the guide is still current"
+    },
+    {
+      "label": "Tax residency 183-day test",
+      "quote": "183 days or more in the relevant 12 consecutive months",
+      "value": "183 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Cabinet%20Decision%2085%20of%202022%20-%20For%20publishing.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Cabinet Decision may be amended"
+    },
+    {
+      "label": "Tax residency 90-day test",
+      "quote": "present for 90 days or more in that period",
+      "value": "90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Cabinet%20Decision%2085%20of%202022%20-%20For%20publishing.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Cabinet Decision may be amended"
+    },
+    {
+      "label": "TRC submission fee",
+      "quote": "a AED 50 submission fee",
+      "value": "AED 50",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://tax.gov.ae/en/services/issuance.of.tax.certificates.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "FTA fee schedule (Cabinet Decision No. 65 of 2020)"
+    },
+    {
+      "label": "TRC review fee individual",
+      "quote": "AED 1,000 to review the application",
+      "value": "AED 1,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://tax.gov.ae/en/services/issuance.of.tax.certificates.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "FTA fee schedule"
+    },
+    {
+      "label": "TRC printed copy fee",
+      "quote": "AED 250 for each printed copy",
+      "value": "AED 250",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://tax.gov.ae/en/services/issuance.of.tax.certificates.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "FTA fee schedule"
+    },
+    {
+      "label": "TRC processing time",
+      "quote": "within 10 business days",
+      "value": "10 business days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://tax.gov.ae/en/services/issuance.of.tax.certificates.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "FTA service standard"
+    },
+    {
+      "label": "Double tax agreements count",
+      "quote": "has 193 agreements to avoid double taxation",
+      "value": "193",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Treaty count grows as agreements are signed"
+    },
+    {
+      "label": "US automatic extension date",
+      "quote": "automatic two-month extension to June 15",
+      "value": "June 15",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory extension rule for taxpayers abroad"
+    },
+    {
+      "label": "UK overseas full-time work test",
+      "quote": "averaging at least 35 hours a week, and spend fewer than 91 days in the UK",
+      "value": "35 hours / 91 days / 30 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/tax-foreign-income/residence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory residence test in Finance Act 2013"
+    },
+    {
+      "label": "India employment-abroad day test",
+      "quote": "resident only if they spend 182 days or more in India",
+      "value": "182 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/non%20resident%20-faq",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "Indian residence rules can change in each annual Finance Act"
+    },
+    {
+      "label": "India deemed residence income line",
+      "quote": "citizens with total income above INR 15 lakh",
+      "value": "INR 15 lakh",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/non%20resident%20-faq",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "Threshold can change in each annual Finance Act"
+    }
+  ]
+}

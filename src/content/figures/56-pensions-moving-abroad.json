@@ -1,0 +1,195 @@
+{
+  "article": "56-pensions-moving-abroad",
+  "figures": [
+    {
+      "label": "Full new State Pension weekly rate",
+      "quote": "£241.30 (GBP) a week for the 2026 to 2027 tax year",
+      "value": "£241.30/week",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-06",
+      "why": "Uprated every April"
+    },
+    {
+      "label": "Uprated countries list",
+      "quote": "[list of countries where it pays an annual increase]",
+      "value": "EEA, Switzerland, agreement countries (not Canada/NZ)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/state-pensions-annual-increases-if-you-live-abroad/countries-where-we-pay-an-annual-increase-in-the-state-pension",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Changes only if agreements change"
+    },
+    {
+      "label": "Conversion charge on overseas payments",
+      "quote": "after a 0.39% conversion charge",
+      "value": "0.39%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/state-pension-if-you-retire-abroad/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DWP payment terms can change"
+    },
+    {
+      "label": "Minimum qualifying years",
+      "quote": "You need 10 qualifying years",
+      "value": "10 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/new-state-pension/eligibility",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in legislation"
+    },
+    {
+      "label": "Years for full rate",
+      "quote": "usually 35 for the full rate",
+      "value": "35 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/new-state-pension/eligibility",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in legislation"
+    },
+    {
+      "label": "Class 3 weekly rate",
+      "quote": "Class 3 costs £18.40 a week for 2026 to 2027",
+      "value": "£18.40/week",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/voluntary-national-insurance-contributions/print",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-06",
+      "why": "New rate each tax year"
+    },
+    {
+      "label": "Class 3 abroad eligibility",
+      "quote": "lived in the UK for 10 years in a row or paid 10 years of qualifying contributions",
+      "value": "10 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/voluntary-national-insurance-contributions/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Rule changed April 2026; may change again"
+    },
+    {
+      "label": "Transitional Class 3 deadline",
+      "quote": "applying for 2026 to 2027 by April 5, 2027",
+      "value": "April 5, 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/voluntary-national-insurance-contributions/print",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-06",
+      "why": "Deadline passes April 2027"
+    },
+    {
+      "label": "Minimum pension age",
+      "quote": "can usually be taken from age 55",
+      "value": "55",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/early-retirement-pension/print",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-23",
+      "why": "Rising to 57 in 2028"
+    },
+    {
+      "label": "Minimum pension age from 2028",
+      "quote": "rises to 57 on and after April 6, 2028",
+      "value": "57 from April 6, 2028",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/increasing-normal-minimum-pension-age/increasing-normal-minimum-pension-age",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-23",
+      "why": "Legislated change takes effect April 6, 2028"
+    },
+    {
+      "label": "Unauthorized payment tax",
+      "quote": "taxed at up to 55%",
+      "value": "up to 55%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/early-retirement-pension/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Tax rule can change at a Budget"
+    },
+    {
+      "label": "Non-QROPS transfer tax",
+      "quote": "you pay at least 40% tax",
+      "value": "at least 40%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/transferring-your-pension/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Tax rule can change at a Budget"
+    },
+    {
+      "label": "Overseas transfer charge",
+      "quote": "A 25% overseas transfer charge",
+      "value": "25%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/transferring-your-pension/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Tax rule can change at a Budget"
+    },
+    {
+      "label": "Overseas transfer allowance",
+      "quote": "The allowance is usually £1,073,100",
+      "value": "£1,073,100",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/transferring-your-pension/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set in legislation; can change at a Budget"
+    },
+    {
+      "label": "APSS 263 deadline",
+      "quote": "within 60 days of asking for the transfer",
+      "value": "60 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/transferring-your-pension/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "HMRC process can change"
+    },
+    {
+      "label": "QROPS five-year window",
+      "quote": "Move away from the QROPS country within five years",
+      "value": "5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/transferring-your-pension/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in legislation"
+    },
+    {
+      "label": "State Pension claim window",
+      "quote": "within four months of State Pension age",
+      "value": "4 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/state-pension-if-you-retire-abroad/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "DWP claim rule; rarely changes"
+    },
+    {
+      "label": "EU advance warning",
+      "quote": "at least six months before you retire",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://europa.eu/youreurope/citizens/work/retire-abroad/state-pensions-abroad/index_en.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Guidance; rarely changes"
+    },
+    {
+      "label": "Previous full new State Pension rate",
+      "quote": "up from £230.25 in 2025 to 2026",
+      "value": "£230.25/week (2025/26)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Historic rate; context only"
+    }
+  ]
+}
