@@ -4,6 +4,7 @@ import { AdminPage, Button, Flash, Panel } from "@/components/admin/ui";
 import { prisma } from "@/lib/db";
 import { can, requireUser } from "@/lib/auth";
 import { deleteMessage, toggleRead } from "./actions";
+import { RefreshInbox } from "@/components/admin/chat-inbox";
 
 export default async function Messages({ searchParams }: { searchParams: Promise<{ ok?: string }> }) {
   await requireUser(can.publish);
@@ -12,6 +13,7 @@ export default async function Messages({ searchParams }: { searchParams: Promise
   const unread = list.filter((m) => !m.read).length;
   return (
     <AdminPage title="Messages" intro={`Sent through the contact form. ${unread} unread. Reply from your own email; messages older than two years should be deleted (privacy policy).`}>
+      <RefreshInbox key={unread} />
       <Flash message={ok} />
       {list.length === 0 && <Panel><p className="text-slate-600">No messages yet.</p></Panel>}
       <div className="grid gap-4">

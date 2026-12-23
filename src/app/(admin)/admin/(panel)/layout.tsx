@@ -18,7 +18,7 @@ const NAV = [
   { href: "/admin/partners/", label: "Partners & services" },
   { href: "/admin/leads/", label: "Leads" },
   { href: "/admin/chats/", label: "Chats", badge: "chats" as const },
-  { href: "/admin/messages/", label: "Messages" },
+  { href: "/admin/messages/", label: "Messages", badge: "messages" as const },
   { href: "/admin/roadmap/", label: "Content roadmap" },
   { href: "/admin/media/", label: "Media" },
   { href: "/admin/countries/", label: "Countries" },
@@ -39,8 +39,10 @@ export default async function PanelLayout({ children }: { children: React.ReactN
   if (!user) redirect("/admin/login/");
   // Chats hold what visitors typed, so only editors and admins see them (as with contact messages).
   const seesChats = can.publish(user.role);
-  const unreadChats = seesChats ? await prisma.chatConversation.count({ where: { read: false } }) : 0;
-  const nav = seesChats ? NAV : NAV.filter((n) => n.href !== "/admin/chats/");
+  const [unreadChats, unreadMessages] = seesChats
+    ? await Promise.all([prisma.chatConversation.count({ where: { read: false } }), prisma.contactMessage.count({ where: { read: false } })])
+    : [0, 0];
+  const nav = seesChats ? NAV : NAV.filter((n) => n.href !== "/admin/chats/" && n.href !== "/admin/messages/");
   const footer = (
     <>
       <div className="font-medium text-navy-900">{user.email}</div>
@@ -70,7 +72,7 @@ export default async function PanelLayout({ children }: { children: React.ReactN
             {seesChats && <ChatInboxIcon initial={unreadChats} />}
           </div>
         </div>
-        <AdminNav items={nav} footer={footer} unreadChats={seesChats ? unreadChats : null} />
+        <AdminNav items={nav} footer={footer} unreadChats={seesChats ? unreadChats : null} unreadMessages={seesChats ? unreadMessages : null} />
       </aside>
       <main className="min-w-0 px-3 py-4 pb-28 sm:p-8">{children}</main>
     </div>

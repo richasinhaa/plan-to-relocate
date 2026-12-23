@@ -11,12 +11,13 @@ import clsx from "clsx";
  * every 30 seconds while the tab is visible, and again whenever the tab regains focus or the admin changes page.
  */
 const POLL_MS = 30_000;
-let count: number | null = null;
+type Counts = { chats: number; messages: number };
+let count: Counts | null = null;
 let timer: ReturnType<typeof setInterval> | null = null;
 const listeners = new Set<() => void>();
 
-function set(n: number) {
-  if (n === count) return;
+function set(n: Counts) {
+  if (count && n.chats === count.chats && n.messages === count.messages) return;
   count = n;
   listeners.forEach((l) => l());
 }
@@ -25,7 +26,10 @@ export async function refreshChatInbox() {
   if (typeof document !== "undefined" && document.visibilityState === "hidden") return;
   try {
     const res = await fetch("/api/admin/chats/unread/", { cache: "no-store" });
-    if (res.ok) set(((await res.json()) as { count: number }).count);
+    if (res.ok) {
+      const j = (await res.json()) as { count: number; messages?: number };
+      set({ chats: j.count, messages: j.messages ?? 0 });
+    }
   } catch {
     // offline: keep the last count
   }
@@ -49,14 +53,23 @@ function subscribe(l: () => void) {
   };
 }
 
-/** The live unread count, starting from the server-rendered one. */
-export function useUnreadChats(initial: number): number {
+function useCounts(): Counts | null {
   const live = useSyncExternalStore(subscribe, () => count, () => null);
   const pathname = usePathname();
   useEffect(() => {
-    refreshChatInbox(); // opening a chat marks it read, so re-check after every page change
+    refreshChatInbox(); // opening a chat or marking a message read changes the counts, so re-check after every page change
   }, [pathname]);
-  return live ?? initial;
+  return live;
+}
+
+/** The live unread chat count, starting from the server-rendered one. */
+export function useUnreadChats(initial: number): number {
+  return useCounts()?.chats ?? initial;
+}
+
+/** The live count of unread contact-form and Romi enquiries (Admin → Messages). */
+export function useUnreadMessages(initial: number): number {
+  return useCounts()?.messages ?? initial;
 }
 
 export function Bubble({ n, className }: { n: number; className?: string }) {
@@ -92,4 +105,12 @@ export function ChatInboxIcon({ initial }: { initial: number }) {
       )}
     </Link>
   );
+}
+
+/** Re-reads the unread counts when it mounts. Render with key={count} on a page whose actions change the count. */
+export function RefreshInbox() {
+  useEffect(() => {
+    refreshChatInbox();
+  }, []);
+  return null;
 }

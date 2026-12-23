@@ -5,18 +5,19 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import clsx from "clsx";
-import { Bubble, ChatInboxIcon, useUnreadChats } from "./chat-inbox";
+import { Bubble, ChatInboxIcon, useUnreadChats, useUnreadMessages } from "./chat-inbox";
 
-export type NavItem = { href: string; label: string; badge?: "chats" };
+export type NavItem = { href: string; label: string; badge?: "chats" | "messages" };
 
 function active(pathname: string, href: string) {
   return href === "/admin/" ? pathname === "/admin/" || pathname === "/admin" : pathname.startsWith(href);
 }
 
 /** Sidebar on large screens; a top bar with a full-screen menu on phones. */
-export function AdminNav({ items, footer, unreadChats }: { items: NavItem[]; footer: React.ReactNode; unreadChats: number | null }) {
+export function AdminNav({ items, footer, unreadChats, unreadMessages }: { items: NavItem[]; footer: React.ReactNode; unreadChats: number | null; unreadMessages: number | null }) {
   const pathname = usePathname();
   const chats = useUnreadChats(unreadChats ?? 0);
+  const messages = useUnreadMessages(unreadMessages ?? 0);
   // The menu remembers the page it was opened on, so it closes by itself after navigating.
   const [openOn, setOpenOn] = useState<string | null>(null);
   const open = openOn === pathname;
@@ -38,6 +39,7 @@ export function AdminNav({ items, footer, unreadChats }: { items: NavItem[]; foo
         >
           {n.label}
           {n.badge === "chats" && unreadChats !== null && <Bubble n={chats} />}
+          {n.badge === "messages" && unreadMessages !== null && <Bubble n={messages} />}
         </Link>
       ))}
       <Link href="/" target="_blank" className="rounded-lg px-3 py-3 text-base text-slate-500 hover:bg-slate-100 lg:py-2 lg:text-sm">
@@ -57,9 +59,11 @@ export function AdminNav({ items, footer, unreadChats }: { items: NavItem[]; foo
           onClick={() => setOpenOn(open ? null : pathname)}
           aria-expanded={open}
           aria-label={open ? "Close menu" : "Open menu"}
-          className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-navy-900"
+          className="relative inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-navy-900"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          {/* New messages live in the menu, so the menu button shows their count while it is closed. */}
+          {!open && unreadMessages !== null && <Bubble n={messages} className="absolute -right-2 -top-2" />}
         </button>
         </div>
       </div>
