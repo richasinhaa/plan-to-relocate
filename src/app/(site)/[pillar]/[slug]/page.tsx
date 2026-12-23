@@ -6,6 +6,7 @@ import { ChecklistOffer } from "@/components/checklist-offer";
 import { magnetInfoFor } from "@/lib/magnet-info";
 import { CalculatorCta } from "@/components/calculator-cta";
 import { SeriesBadge, SeriesNav } from "@/components/article/series-nav";
+import { seriesPositions } from "@/lib/clusters";
 import { ArticleCard, Container, Disclaimer, LinkCard } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { JsonLd } from "@/components/json-ld";
@@ -81,6 +82,8 @@ export default async function ArticlePage({ params }: Props) {
   const due = dueDate(a.reviewBy, a.figures);
 
   const linkedPartners = [...partnerSlugs(a.body), ...[...a.body.matchAll(/\]\(\/go\/([a-z0-9-]+)\/?\)/g)].map((m) => m[1])];
+  // The live journeys this guide is part of, for structured data.
+  const journeys = (await seriesPositions(`${pillar}/${slug}`)).filter((x) => x.hub);
   const [likeCount, comments, commercial, staff] = await Promise.all([
     prisma.articleLike.count({ where: { articleId: a.id } }),
     prisma.comment.findMany({ where: { articleId: a.id, status: "APPROVED" }, orderBy: { createdAt: "asc" }, select: { id: true, name: true, body: true, createdAt: true, reply: true } }),
@@ -255,6 +258,7 @@ export default async function ArticlePage({ params }: Props) {
           author: a.author ? { "@type": a.author.isTeam ? "Organization" : "Person", name: a.author.name, url: absoluteUrl(`/authors/${a.author.slug}/`) } : undefined,
           citation: a.sources.length ? a.sources.map((s) => s.url) : undefined,
           publisher: { "@type": "Organization", name: "PlanToRelocate", logo: { "@type": "ImageObject", url: absoluteUrl("/android-chrome-512x512.png") } },
+          isPartOf: journeys.length ? journeys.map((j) => ({ "@type": "CollectionPage", name: j.name, url: absoluteUrl(`/guides/${j.slug}/`) })) : undefined,
         }}
       />
     </Container>

@@ -17,12 +17,14 @@ const TABS: { key: string; label: string; where: Prisma.LeadWhereInput }[] = [
   { key: "chat", label: "From Romi", where: { kind: "CHAT", status: { not: "SPAM" } } },
   { key: "downloads", label: "Checklist downloads", where: { kind: "DOWNLOAD", status: { not: "SPAM" } } },
   { key: "results", label: "Calculator results", where: { kind: "RESULTS", status: { not: "SPAM" } } },
+  { key: "plans", label: "Move plans", where: { kind: "PLAN", status: { not: "SPAM" } } },
+  { key: "courses", label: "Journey emails", where: { kind: "COURSE", status: { not: "SPAM" } } },
   { key: "shareable", label: "Can share with providers", where: { kind: "MOVE_HELP", shareConsent: true, status: { notIn: ["SPAM", "CLOSED"] } } },
   { key: "updates", label: "Email list", where: { updatesConsent: true, status: { not: "SPAM" } } },
   { key: "spam", label: "Spam", where: { status: "SPAM" } },
 ];
 const STATUS_OPTIONS = ["NEW", "CONTACTED", "REFERRED", "CLOSED", "SPAM"];
-const KIND_LABEL = { MOVE_HELP: "Help request", CHAT: "Romi request", DOWNLOAD: "Checklist download", RESULTS: "Calculator results", UPDATES: "Updates" } as const;
+const KIND_LABEL = { MOVE_HELP: "Help request", CHAT: "Romi request", DOWNLOAD: "Checklist download", RESULTS: "Calculator results", UPDATES: "Updates", PLAN: "Move plan", COURSE: "Journey emails" } as const;
 const svcLabel = (k: string) => LEAD_SERVICES.find((s) => s.key === k)?.label ?? k;
 
 export default async function Leads({ searchParams }: { searchParams: Promise<{ tab?: string; ok?: string }> }) {

@@ -41,6 +41,7 @@ export async function SiteHeader() {
         {
           heading: "Start here",
           links: [
+            { label: "My move plan", href: "/my-move-plan/", note: "Four questions, one step-by-step plan" },
             { label: "All journeys →", href: "/guides/", note: "Pick the one that matches your move" },
             { label: "Every guide, newest first →", href: "/all-guides/" },
             { label: "Printable relocation planner", href: "/relocation-planner/", note: "Free PDF workbook" },

@@ -176,3 +176,15 @@ h1, h2, h3, .font-display {
 }
 /* The chat's own fields show focus with their rounded container, so skip the site-wide outline. */
 .romi-field:focus-visible { outline: none; }
+
+/* Printing a page (e.g. My move plan): content only, no site chrome or floating widgets. */
+@media print {
+  [data-print-hide],
+  [aria-label^="Chat with Romi"],
+  .fixed {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+  }
+}

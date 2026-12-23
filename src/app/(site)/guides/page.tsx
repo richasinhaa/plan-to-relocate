@@ -20,6 +20,15 @@ export default async function GuidesIndex() {
     <Container>
       <Breadcrumbs items={[{ name: "Journeys", path: "/guides/" }]} />
       <PageHeader title="Relocation journeys, step by step" intro="Each journey covers one kind of move from start to finish, in the order you'll need it. Choose by where you're moving, or by your situation." />
+      <Link href="/my-move-plan/" className="mb-10 flex flex-wrap items-center justify-between gap-3 rounded-3xl bg-navy-900 p-5 text-white transition hover:bg-navy-800 sm:p-6">
+        <span>
+          <span className="block font-display text-lg font-bold">Moving soon? Build your own plan</span>
+          <span className="block text-sm text-slate-300">Four questions. We combine the journeys that fit your move into one plan you can tick off.</span>
+        </span>
+        <span className="inline-flex items-center gap-1.5 rounded-xl bg-orange-600 px-4 py-2.5 text-sm font-semibold">
+          Build my move plan <ArrowRight className="h-4 w-4" aria-hidden />
+        </span>
+      </Link>
       {(["destination", "situation"] as const).map((kind) => {
         const group = clusters.filter((c) => c.kind === kind);
         if (!group.length) return null;

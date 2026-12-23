@@ -1,18 +1,25 @@
+import { cache } from "react";
 import data from "@/content/clusters.json";
 import { prisma } from "@/lib/db";
 import { PILLARS } from "@/lib/site";
+
+/** Where a step sits on a move's timeline (My move plan). */
+export type Phase = "decide" | "before" | "arrive" | "settle";
 
 export type Cluster = {
   slug: string;
   name: string;
   /** destination: moving to one country; situation: a kind of move, wherever you go. */
   kind: "destination" | "situation";
+  /** Country page slugs a destination journey belongs to. */
+  countries?: string[];
   h1: string;
   keyword: string;
   metaTitle: string;
   metaDescription: string;
   intro: string;
-  stages: { name: string; articles: string[] }[];
+  /** help: what to offer at that step (see src/lib/journey-help.ts). */
+  stages: { name: string; when: Phase; articles: string[]; help?: string[] }[];
   links: { href: string; label: string }[];
 };
 
@@ -32,12 +39,12 @@ const refWhere = (refs: string[]) => {
 };
 
 /** Published refs ("pillar/slug") per cluster, in reading order. */
-export async function publishedClusterRefs(): Promise<Map<string, string[]>> {
+export const publishedClusterRefs = cache(async function publishedClusterRefs(): Promise<Map<string, string[]>> {
   const all = [...new Set(CLUSTERS.flatMap(clusterRefs))];
   const rows = await prisma.article.findMany({ where: refWhere(all), select: { slug: true, pillar: true } });
   const live = new Set(rows.map((r) => `${PILLARS.find((p) => p.pillar === r.pillar)!.slug}/${r.slug}`));
   return new Map(CLUSTERS.map((c) => [c.slug, clusterRefs(c).filter((r) => live.has(r))]));
-}
+});
 
 /** Clusters with enough published guides to have a public hub page. */
 export async function liveClusters() {

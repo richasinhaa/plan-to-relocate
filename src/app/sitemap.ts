@@ -28,6 +28,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     u("/"),
     ...PILLARS.filter((p) => hubs.some((h) => h.pillar === p.pillar) && articles.some((a) => a.pillar === p.pillar)).map((p) => u(`/${p.slug}/`)),
     ...(articles.length ? [u("/all-guides/")] : []),
+    ...(clusters.length ? [u("/my-move-plan/")] : []),
     ...(clusters.length ? [u("/guides/"), ...clusters.map((c) => u(`/guides/${c.slug}/`))] : []),
     ...articles.map((a) => u(`/${pillarInfo(a.pillar).slug}/${a.slug}/`, a.lastSubstantiveAt ?? a.publishedAt)),
     ...(countries.length ? [u("/countries/")] : []),

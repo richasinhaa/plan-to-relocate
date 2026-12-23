@@ -599,6 +599,8 @@ enum LeadKind {
   CHAT // asked Romi, the chat assistant, to email more about a location (toCity holds the location)
   DOWNLOAD // gave an email for a free checklist (magnet holds its slug)
   RESULTS // asked for a calculator's results by email (magnet holds the tool slug)
+  PLAN // emailed themselves a My move plan (magnet holds the plan's query string)
+  COURSE // joined a journey's email course (magnet holds the journey slug)
 }
 
 enum LeadStatus {
@@ -687,4 +689,21 @@ model ChatMessage {
   pagePath       String? // page the visitor was on when sending this message
 
   @@index([conversationId, createdAt])
+}
+
+/** One person on one journey's email course: one step per email, a week apart. */
+model CourseEnrollment {
+  id         String    @id @default(cuid())
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+  email      String
+  journey    String // clusters.json slug
+  sent       Int       @default(0) // emails sent so far (email n covers step n)
+  nextSendAt DateTime
+  active     Boolean   @default(true)
+  finishedAt DateTime?
+  lastError  String?
+
+  @@unique([email, journey])
+  @@index([active, nextSendAt])
 }

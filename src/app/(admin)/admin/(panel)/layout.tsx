@@ -19,6 +19,7 @@ const NAV = [
   { href: "/admin/leads/", label: "Leads" },
   { href: "/admin/chats/", label: "Chats", badge: "chats" as const },
   { href: "/admin/messages/", label: "Messages", badge: "messages" as const },
+  { href: "/admin/journeys/", label: "Journeys" },
   { href: "/admin/roadmap/", label: "Content roadmap" },
   { href: "/admin/media/", label: "Media" },
   { href: "/admin/countries/", label: "Countries" },

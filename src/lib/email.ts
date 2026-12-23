@@ -126,6 +126,8 @@ export async function syncContact(email: string, name?: string | null, unsubscri
 export async function unsubscribe(email: string) {
   const e = email.toLowerCase();
   const { count } = await prisma.lead.updateMany({ where: { email: e, updatesConsent: true }, data: { updatesConsent: false } });
+  // Unsubscribing also stops every journey email course.
+  await prisma.courseEnrollment.updateMany({ where: { email: e, active: true }, data: { active: false } });
   await syncContact(e, null, true);
   return count;
 }

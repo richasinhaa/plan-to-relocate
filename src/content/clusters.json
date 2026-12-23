@@ -1,10 +1,13 @@
 {
-  "_note": "Topic clusters. Hub pages live at /guides/{slug}/ and only appear once 3+ listed articles are published. Article refs are {pillar-slug}/{article-slug}. Order matters: destinations first (owner priority: USA, Canada, UK/Europe, Middle East, then others), then series in the order a move happens. \"kind\": destination journeys (moving to one country) or situation journeys (a kind of move, whatever the country).",
+  "_note": "Topic clusters. Hub pages live at /guides/{slug}/ and only appear once 3+ listed articles are published. Article refs are {pillar-slug}/{article-slug}. Order matters: destinations first (owner priority: USA, Canada, UK/Europe, Middle East, then others), then series in the order a move happens. \"kind\": destination journeys (moving to one country) or situation journeys (a kind of move, whatever the country). \"countries\": country page slugs this destination journey belongs to. Each stage's \"help\" lists what to offer at that step: budget, salary, compare, planner, get-help, checklist:<magnet slug>, service:<category> (resolved in src/lib/journey-help.ts). Each stage's \"when\" places it on a My move plan timeline: decide, before (before you go), arrive (first weeks) or settle (first months).",
   "clusters": [
     {
       "slug": "moving-to-the-usa",
       "name": "Moving to the USA",
       "kind": "destination",
+      "countries": [
+        "united-states"
+      ],
       "h1": "How to move to the US from another country",
       "keyword": "how to move to the us from another country",
       "metaTitle": "How to Move to the US from Another Country, Step by Step",
@@ -13,31 +16,51 @@
       "stages": [
         {
           "name": "Before you go",
+          "when": "before",
           "articles": [
+            "relocation/us-work-visa-options",
             "relocation/moving-to-usa-checklist",
             "relocation/moving-india-to-usa",
             "relocation/moving-uk-to-usa"
+          ],
+          "help": [
+            "checklist:documents-checklist",
+            "service:IMMIGRATION_ADVICE",
+            "get-help"
           ]
         },
         {
           "name": "Your first weeks",
+          "when": "arrive",
           "articles": [
             "relocation/social-security-number-newcomer",
             "money/open-us-bank-account-without-ssn",
             "lifestyle/us-health-insurance-newcomers",
             "lifestyle/us-drivers-license-foreigner"
+          ],
+          "help": [
+            "checklist:first-30-days-checklist",
+            "service:BANKING",
+            "service:HEALTH_INSURANCE"
           ]
         },
         {
           "name": "Credit, renting and tax",
+          "when": "arrive",
           "articles": [
             "money/build-credit-after-moving-to-us",
             "housing/renting-apartment-us-no-credit-history",
             "money/first-year-green-card-tax-return"
+          ],
+          "help": [
+            "checklist:renting-abroad-checklist",
+            "service:RENTAL_AGENTS",
+            "service:TAX_ADVICE"
           ]
         },
         {
           "name": "What US cities cost",
+          "when": "decide",
           "articles": [
             "cost-of-living/salary-to-live-comfortably-new-york",
             "cost-of-living/family-budget-new-york",
@@ -47,6 +70,11 @@
             "relocation/moving-to-seattle-for-a-job",
             "cost-of-living/salary-to-live-comfortably-san-francisco",
             "cost-of-living/salary-to-live-comfortably-austin"
+          ],
+          "help": [
+            "salary",
+            "compare",
+            "budget"
           ]
         }
       ],
@@ -69,6 +97,9 @@
       "slug": "moving-to-canada",
       "name": "Moving to Canada",
       "kind": "destination",
+      "countries": [
+        "canada"
+      ],
       "h1": "Newcomer to Canada: your first year, in order",
       "keyword": "newcomer to canada",
       "metaTitle": "Newcomer to Canada: Guides for Your First Year, in Order",
@@ -77,23 +108,36 @@
       "stages": [
         {
           "name": "Before you go",
+          "when": "before",
           "articles": [
+            "relocation/how-express-entry-works",
             "relocation/moving-to-canada-from-india",
             "relocation/moving-uk-to-canada",
             "relocation/moving-us-to-canada",
             "career/job-in-canada-from-abroad"
+          ],
+          "help": [
+            "checklist:documents-checklist",
+            "service:IMMIGRATION_ADVICE",
+            "get-help"
           ]
         },
         {
           "name": "Your first weeks",
+          "when": "arrive",
           "articles": [
             "relocation/first-week-in-canada-checklist",
             "money/newcomer-bank-account-canada",
             "money/build-credit-canada-newcomer"
+          ],
+          "help": [
+            "checklist:first-30-days-checklist",
+            "service:BANKING"
           ]
         },
         {
           "name": "Renting and living costs",
+          "when": "settle",
           "articles": [
             "housing/renting-in-toronto-newcomer",
             "housing/renting-in-vancouver-guide",
@@ -101,6 +145,11 @@
             "cost-of-living/monthly-budget-single-person-toronto",
             "cost-of-living/cost-of-living-toronto-international-students",
             "cost-of-living/salary-to-live-comfortably-vancouver"
+          ],
+          "help": [
+            "salary",
+            "compare",
+            "service:RENTAL_AGENTS"
           ]
         }
       ],
@@ -119,6 +168,9 @@
       "slug": "moving-to-the-uk",
       "name": "Moving to the UK",
       "kind": "destination",
+      "countries": [
+        "united-kingdom"
+      ],
       "h1": "How to move to the UK from another country",
       "keyword": "how to move to the uk",
       "metaTitle": "How to Move to the UK: Visa, First Week, Renting and Costs",
@@ -127,27 +179,44 @@
       "stages": [
         {
           "name": "The visa and the job",
+          "when": "before",
           "articles": [
             "career/uk-skilled-worker-salary-threshold",
             "relocation/moving-us-to-uk"
+          ],
+          "help": [
+            "checklist:job-offer-abroad-checklist",
+            "service:IMMIGRATION_ADVICE",
+            "get-help"
           ]
         },
         {
           "name": "Your first weeks",
+          "when": "arrive",
           "articles": [
             "relocation/first-week-in-the-uk-checklist",
             "lifestyle/register-gp-uk-newcomer",
             "lifestyle/exchange-foreign-driving-licence-uk"
+          ],
+          "help": [
+            "checklist:first-30-days-checklist",
+            "service:BANKING"
           ]
         },
         {
           "name": "Renting, schools and costs",
+          "when": "settle",
           "articles": [
             "housing/renting-in-the-uk-newcomers",
             "education/uk-school-admissions-from-abroad",
             "cost-of-living/salary-to-live-comfortably-london",
             "cost-of-living/family-budget-london",
             "cost-of-living/salary-to-live-comfortably-manchester"
+          ],
+          "help": [
+            "salary",
+            "compare",
+            "checklist:renting-abroad-checklist"
           ]
         }
       ],
@@ -167,9 +236,109 @@
       ]
     },
     {
+      "slug": "moving-to-europe",
+      "name": "Moving to Europe",
+      "kind": "destination",
+      "countries": [
+        "netherlands",
+        "ireland",
+        "portugal",
+        "germany"
+      ],
+      "h1": "How to move to Europe from the US or the UK",
+      "keyword": "how to move to europe",
+      "metaTitle": "How to Move to Europe: Netherlands, Ireland, Portugal, Germany",
+      "metaDescription": "Move to Europe from the US or UK: the cost, then country by country for the Netherlands, Ireland, Portugal and Germany: the move, first weeks, renting and salaries.",
+      "intro": "This journey starts with the question most people ask first: what a move to Europe costs, and which countries are easiest to get into. Then it goes country by country. For the Netherlands, Ireland, Portugal and Germany you'll find the move itself, from the US or the UK, then renting and the salary you need in Amsterdam, Dublin and Lisbon, and your first weeks in Germany.",
+      "stages": [
+        {
+          "name": "Before you choose",
+          "when": "decide",
+          "articles": [
+            "relocation/cost-to-move-to-europe-from-usa",
+            "where-to-live/easiest-countries-for-americans"
+          ],
+          "help": [
+            "budget",
+            "compare",
+            "planner"
+          ]
+        },
+        {
+          "name": "The Netherlands",
+          "when": "before",
+          "articles": [
+            "relocation/moving-us-to-netherlands",
+            "relocation/moving-uk-to-netherlands",
+            "housing/renting-in-amsterdam-guide",
+            "cost-of-living/salary-to-live-comfortably-amsterdam"
+          ],
+          "help": [
+            "salary",
+            "checklist:renting-abroad-checklist"
+          ]
+        },
+        {
+          "name": "Ireland",
+          "when": "before",
+          "articles": [
+            "relocation/moving-uk-to-ireland",
+            "housing/renting-in-dublin-guide",
+            "cost-of-living/salary-to-live-comfortably-dublin"
+          ],
+          "help": [
+            "salary",
+            "checklist:renting-abroad-checklist"
+          ]
+        },
+        {
+          "name": "Portugal",
+          "when": "before",
+          "articles": [
+            "relocation/moving-us-to-portugal",
+            "housing/renting-in-lisbon-guide",
+            "cost-of-living/salary-to-live-comfortably-lisbon"
+          ],
+          "help": [
+            "salary",
+            "checklist:renting-abroad-checklist"
+          ]
+        },
+        {
+          "name": "Germany",
+          "when": "arrive",
+          "articles": [
+            "relocation/moving-to-germany-from-usa",
+            "relocation/first-week-in-germany-checklist"
+          ],
+          "help": [
+            "checklist:first-30-days-checklist",
+            "service:RELOCATION_COMPANIES"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/tools/city-comparison/",
+          "label": "City vs City"
+        },
+        {
+          "href": "/tools/salary-living-expense-calculator/",
+          "label": "Salary calculator"
+        },
+        {
+          "href": "/get-relocation-help/",
+          "label": "Get help with your move"
+        }
+      ]
+    },
+    {
       "slug": "moving-to-dubai",
       "name": "Moving to Dubai and the UAE",
       "kind": "destination",
+      "countries": [
+        "united-arab-emirates"
+      ],
       "h1": "Moving to Dubai for work",
       "keyword": "moving to dubai for work",
       "metaTitle": "Moving to Dubai for Work: Visa, Salary, Rent and Costs",
@@ -178,6 +347,7 @@
       "stages": [
         {
           "name": "The job and the visa",
+          "when": "before",
           "articles": [
             "relocation/moving-uk-to-uae",
             "relocation/moving-to-dubai-from-india",
@@ -186,25 +356,53 @@
             "career/uae-end-of-service-gratuity",
             "relocation/uae-residence-visa-emirates-id-steps",
             "money/uae-income-tax-explained"
+          ],
+          "help": [
+            "checklist:job-offer-abroad-checklist",
+            "salary",
+            "get-help"
+          ]
+        },
+        {
+          "name": "Your first weeks",
+          "when": "arrive",
+          "articles": [
+            "relocation/first-week-in-dubai-checklist",
+            "lifestyle/uae-healthcare-explained",
+            "lifestyle/uae-driving-licence-exchange"
+          ],
+          "help": [
+            "checklist:first-30-days-checklist",
+            "service:HEALTH_INSURANCE",
+            "service:BANKING"
           ]
         },
         {
           "name": "Renting and living costs",
+          "when": "settle",
           "articles": [
             "housing/renting-in-dubai-guide",
             "cost-of-living/dewa-bills-explained",
             "cost-of-living/salary-to-live-comfortably-dubai",
             "cost-of-living/monthly-budget-single-person-dubai",
-            "cost-of-living/family-budget-dubai",
             "cost-of-living/salary-to-live-comfortably-abu-dhabi"
+          ],
+          "help": [
+            "compare",
+            "checklist:renting-abroad-checklist",
+            "service:RENTAL_AGENTS"
           ]
         },
         {
-          "name": "Health, driving and schools",
+          "name": "Schools and family costs",
+          "when": "settle",
           "articles": [
-            "lifestyle/uae-healthcare-explained",
-            "lifestyle/uae-driving-licence-exchange",
-            "education/international-schools-dubai-fees-ratings"
+            "education/international-schools-dubai-fees-ratings",
+            "cost-of-living/family-budget-dubai"
+          ],
+          "help": [
+            "checklist:moving-with-kids-checklist",
+            "salary"
           ]
         }
       ],
@@ -223,6 +421,9 @@
       "slug": "moving-to-australia",
       "name": "Moving to Australia",
       "kind": "destination",
+      "countries": [
+        "australia"
+      ],
       "h1": "How to move to Australia and settle in",
       "keyword": "how to move to australia",
       "metaTitle": "How to Move to Australia: First Steps, Medicare and Costs",
@@ -231,24 +432,42 @@
       "stages": [
         {
           "name": "Before you go",
+          "when": "before",
           "articles": [
             "relocation/moving-uk-to-australia",
+            "relocation/australia-skilled-visa-points-test",
             "education/study-canada-vs-australia"
+          ],
+          "help": [
+            "checklist:documents-checklist",
+            "service:IMMIGRATION_ADVICE",
+            "get-help"
           ]
         },
         {
           "name": "Your first weeks",
+          "when": "arrive",
           "articles": [
             "relocation/first-week-in-australia-checklist",
             "lifestyle/medicare-newcomers-australia"
+          ],
+          "help": [
+            "checklist:first-30-days-checklist",
+            "service:HEALTH_INSURANCE"
           ]
         },
         {
           "name": "Renting and living costs",
+          "when": "settle",
           "articles": [
             "housing/renting-in-sydney-guide",
             "cost-of-living/salary-to-live-comfortably-sydney",
             "cost-of-living/salary-to-live-comfortably-melbourne"
+          ],
+          "help": [
+            "salary",
+            "compare",
+            "checklist:renting-abroad-checklist"
           ]
         }
       ],
@@ -271,6 +490,9 @@
       "slug": "moving-to-singapore",
       "name": "Moving to Singapore",
       "kind": "destination",
+      "countries": [
+        "singapore"
+      ],
       "h1": "How to move to Singapore for work",
       "keyword": "how to move to singapore for work",
       "metaTitle": "How to Move to Singapore for Work: Pass, Housing and Costs",
@@ -279,23 +501,51 @@
       "stages": [
         {
           "name": "The job and the pass",
+          "when": "before",
           "articles": [
             "career/singapore-compass-framework",
             "relocation/moving-uk-to-singapore"
+          ],
+          "help": [
+            "checklist:job-offer-abroad-checklist",
+            "salary"
+          ]
+        },
+        {
+          "name": "Your first weeks",
+          "when": "arrive",
+          "articles": [
+            "relocation/first-week-in-singapore-checklist"
+          ],
+          "help": [
+            "checklist:first-30-days-checklist",
+            "service:BANKING"
           ]
         },
         {
           "name": "Housing and schools",
+          "when": "settle",
           "articles": [
+            "housing/renting-in-singapore-guide",
             "housing/hdb-vs-condo-expats",
             "education/singapore-schools-expat"
+          ],
+          "help": [
+            "checklist:renting-abroad-checklist",
+            "service:RENTAL_AGENTS",
+            "checklist:moving-with-kids-checklist"
           ]
         },
         {
           "name": "What it costs",
+          "when": "decide",
           "articles": [
             "cost-of-living/monthly-budget-single-person-singapore",
             "cost-of-living/salary-to-live-comfortably-singapore"
+          ],
+          "help": [
+            "salary",
+            "compare"
           ]
         }
       ],
@@ -326,14 +576,20 @@
       "stages": [
         {
           "name": "A method for comparing",
+          "when": "decide",
           "articles": [
             "where-to-live/how-to-choose-a-country-to-move-to",
             "cost-of-living/compare-cost-of-living-between-countries",
             "cost-of-living/purchasing-power-parity-explained"
+          ],
+          "help": [
+            "compare",
+            "salary"
           ]
         },
         {
           "name": "One factor at a time",
+          "when": "decide",
           "articles": [
             "where-to-live/choosing-a-city-english-speakers",
             "where-to-live/where-can-i-afford-50000-salary",
@@ -342,13 +598,22 @@
             "where-to-live/work-life-balance-abroad",
             "where-to-live/read-city-crime-statistics",
             "lifestyle/climate-choosing-where-to-live"
+          ],
+          "help": [
+            "compare",
+            "salary"
           ]
         },
         {
           "name": "Before you decide",
+          "when": "decide",
           "articles": [
             "where-to-live/easiest-countries-for-americans",
             "where-to-live/relocation-scouting-trip-checklist"
+          ],
+          "help": [
+            "planner",
+            "budget"
           ]
         }
       ],
@@ -379,27 +644,45 @@
       "stages": [
         {
           "name": "The plan and the budget",
+          "when": "before",
           "articles": [
             "relocation/international-relocation-checklist",
             "relocation/cost-to-move-abroad",
             "cost-of-living/hidden-costs-living-abroad"
+          ],
+          "help": [
+            "planner",
+            "budget",
+            "checklist:documents-checklist"
           ]
         },
         {
           "name": "Getting your things there",
+          "when": "before",
           "articles": [
             "relocation/ship-or-sell-furniture-moving-abroad",
             "relocation/compare-international-movers-quotes",
             "relocation/moving-abroad-with-pets",
             "relocation/ship-car-abroad-or-buy"
+          ],
+          "help": [
+            "checklist:packing-shipping-checklist",
+            "service:MOVERS",
+            "checklist:moving-with-pets-checklist"
           ]
         },
         {
           "name": "Money for the first months",
+          "when": "arrive",
           "articles": [
             "relocation/open-bank-account-before-moving-abroad",
             "money/emergency-fund-moving-abroad",
             "money/first-three-months-abroad-budget"
+          ],
+          "help": [
+            "budget",
+            "service:MONEY_TRANSFER",
+            "service:BANKING"
           ]
         }
       ],
@@ -430,33 +713,53 @@
       "stages": [
         {
           "name": "Getting hired",
+          "when": "decide",
           "articles": [
             "career/cv-format-by-country",
             "career/job-in-canada-from-abroad",
             "career/job-in-dubai-from-uk"
+          ],
+          "help": [
+            "checklist:job-offer-abroad-checklist"
           ]
         },
         {
           "name": "Visa salary rules",
+          "when": "before",
           "articles": [
             "career/uk-skilled-worker-salary-threshold",
             "career/singapore-compass-framework"
+          ],
+          "help": [
+            "checklist:documents-checklist",
+            "service:IMMIGRATION_ADVICE"
           ]
         },
         {
           "name": "The offer and the contract",
+          "when": "before",
           "articles": [
             "career/negotiate-relocation-package",
             "career/employment-contracts-abroad-differences",
             "career/uae-salary-package-explained",
             "cost-of-living/compare-job-offers-across-countries"
+          ],
+          "help": [
+            "salary",
+            "compare",
+            "checklist:job-offer-abroad-checklist"
           ]
         },
         {
           "name": "Working remotely",
+          "when": "settle",
           "articles": [
             "career/working-remotely-from-abroad",
             "money/working-remotely-for-us-company-abroad-taxes"
+          ],
+          "help": [
+            "service:TAX_ADVICE",
+            "salary"
           ]
         }
       ],
@@ -487,24 +790,35 @@
       "stages": [
         {
           "name": "United States",
+          "when": "decide",
           "articles": [
             "cost-of-living/salary-to-live-comfortably-new-york",
             "cost-of-living/salary-to-live-comfortably-seattle",
             "cost-of-living/salary-to-live-comfortably-san-francisco",
             "cost-of-living/salary-to-live-comfortably-austin",
             "cost-of-living/family-budget-new-york"
+          ],
+          "help": [
+            "salary",
+            "compare"
           ]
         },
         {
           "name": "Canada",
+          "when": "decide",
           "articles": [
             "cost-of-living/salary-to-live-comfortably-toronto",
             "cost-of-living/salary-to-live-comfortably-vancouver",
             "cost-of-living/monthly-budget-single-person-toronto"
+          ],
+          "help": [
+            "salary",
+            "compare"
           ]
         },
         {
           "name": "Europe",
+          "when": "decide",
           "articles": [
             "cost-of-living/salary-to-live-comfortably-london",
             "cost-of-living/family-budget-london",
@@ -512,10 +826,15 @@
             "cost-of-living/salary-to-live-comfortably-dublin",
             "cost-of-living/salary-to-live-comfortably-amsterdam",
             "cost-of-living/salary-to-live-comfortably-lisbon"
+          ],
+          "help": [
+            "salary",
+            "compare"
           ]
         },
         {
           "name": "Middle East, Asia and Australia",
+          "when": "decide",
           "articles": [
             "cost-of-living/salary-to-live-comfortably-dubai",
             "cost-of-living/monthly-budget-single-person-dubai",
@@ -525,14 +844,24 @@
             "cost-of-living/monthly-budget-single-person-singapore",
             "cost-of-living/salary-to-live-comfortably-sydney",
             "cost-of-living/salary-to-live-comfortably-melbourne"
+          ],
+          "help": [
+            "salary",
+            "compare"
           ]
         },
         {
           "name": "Comparing cities and offers",
+          "when": "decide",
           "articles": [
             "cost-of-living/compare-cost-of-living-between-countries",
             "cost-of-living/compare-job-offers-across-countries",
             "cost-of-living/purchasing-power-parity-explained"
+          ],
+          "help": [
+            "salary",
+            "compare",
+            "checklist:job-offer-abroad-checklist"
           ]
         }
       ],
@@ -559,25 +888,43 @@
       "stages": [
         {
           "name": "Before you go",
+          "when": "before",
           "articles": [
             "money/emergency-fund-moving-abroad",
+            "money/183-day-rule-tax-residency",
             "relocation/open-bank-account-before-moving-abroad",
             "money/pensions-moving-abroad"
+          ],
+          "help": [
+            "budget",
+            "planner",
+            "service:TAX_ADVICE"
           ]
         },
         {
           "name": "Moving your money",
+          "when": "before",
           "articles": [
             "money/sending-money-abroad-fees",
             "money/currency-risk-expats"
+          ],
+          "help": [
+            "service:MONEY_TRANSFER",
+            "salary"
           ]
         },
         {
           "name": "After you arrive",
+          "when": "arrive",
           "articles": [
             "money/expat-health-insurance-local-vs-international",
             "money/build-credit-history-new-country",
             "money/first-three-months-abroad-budget"
+          ],
+          "help": [
+            "service:HEALTH_INSURANCE",
+            "service:BANKING",
+            "budget"
           ]
         }
       ],
@@ -608,15 +955,21 @@
       "stages": [
         {
           "name": "Wherever you're moving",
+          "when": "before",
           "articles": [
             "housing/upfront-rent-costs-moving-abroad",
             "housing/rental-scams-moving-abroad",
             "housing/furnished-vs-unfurnished-relocation",
             "housing/buy-or-rent-after-moving-abroad"
+          ],
+          "help": [
+            "checklist:renting-abroad-checklist",
+            "budget"
           ]
         },
         {
           "name": "City by city",
+          "when": "arrive",
           "articles": [
             "housing/renting-apartment-us-no-credit-history",
             "housing/renting-in-toronto-newcomer",
@@ -627,7 +980,13 @@
             "housing/renting-in-lisbon-guide",
             "housing/renting-in-dubai-guide",
             "housing/renting-in-sydney-guide",
-            "housing/hdb-vs-condo-expats"
+            "housing/hdb-vs-condo-expats",
+            "housing/renting-in-singapore-guide"
+          ],
+          "help": [
+            "checklist:renting-abroad-checklist",
+            "compare",
+            "service:RENTAL_AGENTS"
           ]
         }
       ],
@@ -654,27 +1013,42 @@
       "stages": [
         {
           "name": "Planning with children",
+          "when": "before",
           "articles": [
             "education/moving-abroad-with-kids",
             "education/international-vs-local-schools",
             "education/choose-neighbourhood-schools",
             "education/childcare-costs-abroad"
+          ],
+          "help": [
+            "checklist:moving-with-kids-checklist",
+            "planner"
           ]
         },
         {
           "name": "School places by country",
+          "when": "before",
           "articles": [
             "education/uk-school-admissions-from-abroad",
             "education/international-schools-dubai-fees-ratings",
             "education/singapore-schools-expat"
+          ],
+          "help": [
+            "checklist:moving-with-kids-checklist",
+            "service:RELOCATION_COMPANIES"
           ]
         },
         {
           "name": "Family budgets",
+          "when": "decide",
           "articles": [
             "cost-of-living/family-budget-london",
             "cost-of-living/family-budget-dubai",
             "cost-of-living/family-budget-new-york"
+          ],
+          "help": [
+            "salary",
+            "budget"
           ]
         }
       ],
@@ -705,31 +1079,47 @@
       "stages": [
         {
           "name": "Choosing where to go",
+          "when": "decide",
           "articles": [
             "where-to-live/easiest-countries-for-americans",
             "relocation/cost-to-move-to-europe-from-usa"
+          ],
+          "help": [
+            "compare",
+            "salary"
           ]
         },
         {
           "name": "Country by country",
+          "when": "before",
           "articles": [
             "relocation/moving-us-to-canada",
             "relocation/moving-us-to-uk",
             "relocation/moving-us-to-portugal",
             "relocation/moving-us-to-netherlands",
             "relocation/moving-to-germany-from-usa"
+          ],
+          "help": [
+            "planner",
+            "checklist:documents-checklist"
           ]
         },
         {
           "name": "What follows you",
+          "when": "before",
           "articles": [
             "relocation/moving-abroad-from-usa-checklist",
             "money/us-taxes-americans-abroad",
             "money/keep-us-bank-account-abroad"
+          ],
+          "help": [
+            "service:TAX_ADVICE",
+            "checklist:packing-shipping-checklist"
           ]
         },
         {
           "name": "Keeping your US life running",
+          "when": "settle",
           "articles": [
             "lifestyle/renew-us-drivers-license-abroad",
             "lifestyle/us-drivers-license-after-moving-abroad",
@@ -739,10 +1129,15 @@
             "money/freeze-us-credit-while-living-abroad",
             "housing/breaking-lease-to-move-abroad",
             "relocation/register-birth-abroad-us-citizen"
+          ],
+          "help": [
+            "checklist:first-30-days-checklist",
+            "service:MONEY_TRANSFER"
           ]
         },
         {
           "name": "Tax, retirement and residency status",
+          "when": "settle",
           "articles": [
             "money/working-remotely-for-us-company-abroad-taxes",
             "money/foreign-bank-w9-us-citizen",
@@ -751,6 +1146,10 @@
             "relocation/green-card-holder-living-abroad",
             "money/hsa-after-moving-abroad",
             "money/us-citizen-married-to-nonresident-alien-taxes"
+          ],
+          "help": [
+            "service:TAX_ADVICE",
+            "budget"
           ]
         }
       ],
@@ -777,15 +1176,22 @@
       "stages": [
         {
           "name": "Before you leave",
+          "when": "before",
           "articles": [
             "relocation/international-relocation-checklist",
             "money/uk-statutory-residence-test",
             "money/pensions-moving-abroad",
             "money/keep-home-bank-account-abroad"
+          ],
+          "help": [
+            "planner",
+            "checklist:documents-checklist",
+            "service:TAX_ADVICE"
           ]
         },
         {
           "name": "Where to",
+          "when": "decide",
           "articles": [
             "relocation/moving-uk-to-usa",
             "relocation/moving-uk-to-canada",
@@ -794,6 +1200,11 @@
             "relocation/moving-uk-to-ireland",
             "relocation/moving-uk-to-netherlands",
             "relocation/moving-uk-to-singapore"
+          ],
+          "help": [
+            "compare",
+            "salary",
+            "service:MOVERS"
           ]
         }
       ],
@@ -816,16 +1227,26 @@
       "stages": [
         {
           "name": "The first months",
+          "when": "settle",
           "articles": [
             "lifestyle/culture-shock-settling-in",
-            "lifestyle/making-friends-after-moving-abroad"
+            "lifestyle/making-friends-after-moving-abroad",
+            "lifestyle/free-language-classes-immigrants"
+          ],
+          "help": [
+            "checklist:first-30-days-checklist"
           ]
         },
         {
           "name": "Staying or going home",
+          "when": "settle",
           "articles": [
             "housing/buy-or-rent-after-moving-abroad",
             "relocation/repatriation-moving-back-home"
+          ],
+          "help": [
+            "budget",
+            "checklist:packing-shipping-checklist"
           ]
         }
       ],

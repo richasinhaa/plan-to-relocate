@@ -12,6 +12,9 @@ import { ChecklistOffer } from "@/components/checklist-offer";
 import { magnetInfoFor } from "@/lib/magnet-info";
 import { MIN_ARTICLES_FOR_CLUSTER, clusterArticles, getCluster, liveClusters } from "@/lib/clusters";
 import { pageMetadata } from "@/lib/seo";
+import { stageHelp } from "@/lib/journey-help";
+import { StepHelp } from "@/components/step-help";
+import { JourneyCourseForm } from "@/components/plan/email-forms";
 import { absoluteUrl } from "@/lib/site";
 
 type Props = { params: Promise<{ cluster: string }> };
@@ -32,6 +35,7 @@ export default async function ClusterHub({ params }: Props) {
   if (total < MIN_ARTICLES_FOR_CLUSTER) notFound();
   const others = (await liveClusters()).filter((x) => x.slug !== c.slug);
   const path = `/guides/${c.slug}/`;
+  const helps = await Promise.all(stages.map((st) => stageHelp(c, c.stages.find((x) => x.name === st.name)?.help)));
   const offsets = stages.map((_, i) => stages.slice(0, i).reduce((n, s) => n + s.articles.length, 0));
 
   return (
@@ -96,11 +100,19 @@ export default async function ClusterHub({ params }: Props) {
                   );
                 })}
               </ol>
+              {helps[si].length > 0 && <StepHelp links={helps[si]} className="mt-4" />}
             </section>
           ))}
         </div>
 
         <aside className="space-y-6">
+          <div className="rounded-2xl border border-orange-200 bg-orange-50/60 p-5">
+            <JourneyCourseForm journey={c.slug} name={c.name} steps={stages.length} />
+          </div>
+          <Link href="/my-move-plan/" className="block rounded-2xl border border-slate-200/80 bg-white p-5 transition hover:border-slate-300">
+            <span className="block font-semibold text-navy-900">Build your own move plan</span>
+            <span className="mt-1 block text-sm text-slate-600">Combine this journey with money, renting, family and settling-in steps that fit your move.</span>
+          </Link>
           {c.links.length > 0 && (
             <div className="rounded-2xl border border-slate-200/80 bg-white p-5">
               <div className="font-semibold text-navy-900">Useful for this journey</div>

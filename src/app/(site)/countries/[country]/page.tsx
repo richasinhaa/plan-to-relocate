@@ -3,6 +3,7 @@ import { ExternalLink } from "lucide-react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { LeadCta } from "@/components/lead-cta";
 import { ChecklistOffer } from "@/components/checklist-offer";
+import { JourneyCallout } from "@/components/journey-callout";
 import { magnetInfo } from "@/lib/magnet-info";
 import { PLANNER } from "@/lib/magnets";
 
@@ -56,6 +57,7 @@ export default async function CountryPage({ params }: Props) {
           </>
         }
       />
+      <JourneyCallout country={c.slug} place={c.name} className="mb-8" />
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="min-w-0">
           {c.overview ? (

@@ -1,0 +1,66 @@
+"use client";
+
+import Link from "next/link";
+import { useActionState, useState } from "react";
+import { usePathname } from "next/navigation";
+import { CheckCircle2, Mail } from "lucide-react";
+import { Captcha } from "@/components/captcha";
+import { Traps } from "@/components/leads";
+import { emailPlan, joinCourse, type LeadState } from "@/lib/lead-actions";
+
+function EmailBox({ action, state, pending, hidden, label, button, done, dark, stack }: { action: (fd: FormData) => void; state: LeadState; pending: boolean; hidden: Record<string, string>; label: string; button: string; done: string; dark?: boolean; stack?: boolean }) {
+  const [started] = useState(() => Date.now());
+  const path = usePathname();
+  if (state.ok)
+    return (
+      <p className={`flex items-center gap-2 text-sm font-medium ${dark ? "text-emerald-300" : "text-emerald-700"}`}>
+        <CheckCircle2 className="h-4 w-4 shrink-0" /> {state.emailed === false ? "You're signed up. The email is delayed, so it may take a little while to arrive." : done}
+      </p>
+    );
+  return (
+    <form action={action} className="relative">
+      <Traps started={started} />
+      <input type="hidden" name="source" value={path} />
+      {Object.entries(hidden).map(([k, v]) => (
+        <input key={k} type="hidden" name={k} value={v} />
+      ))}
+      <label className={`text-sm font-medium ${dark ? "text-white" : "text-slate-800"}`}>
+        {label}
+        <div className={`mt-2 flex flex-col gap-2 ${stack ? "" : "sm:flex-row"}`}>
+          <input name="email" type="email" required maxLength={200} autoComplete="email" placeholder="you@example.com" className={`min-w-0 flex-1 rounded-full border px-4 py-2.5 text-base font-normal outline-none focus:ring-2 sm:text-sm ${dark ? "border-white/15 bg-white/5 text-white placeholder:text-slate-500 focus:ring-white/20" : "border-slate-300 bg-white text-slate-900 focus:ring-navy-700/15"}`} />
+          <button disabled={pending} className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-700 disabled:opacity-60">
+            <Mail className="h-4 w-4" aria-hidden /> {pending ? "Sending…" : button}
+          </button>
+        </div>
+      </label>
+      <Captcha reset={state} className="mt-2" />
+      {state.error && <p role="alert" className={`mt-2 text-sm ${dark ? "text-red-300" : "text-red-700"}`}>{state.error}</p>}
+      <p className="mt-2 text-xs text-slate-500">
+        You&apos;ll also get our occasional relocation newsletter. Unsubscribe any time. <Link href="/privacy-policy/" className="underline">Privacy policy</Link>.
+      </p>
+    </form>
+  );
+}
+
+export function EmailPlanForm({ plan }: { plan: string }) {
+  const [state, action, pending] = useActionState<LeadState, FormData>(emailPlan, {});
+  return <EmailBox action={action} state={state} pending={pending} hidden={{ plan }} label="Email me this plan" button="Email my plan" done="Sent. Check your inbox for your plan." stack />;
+}
+
+/** Sign-up for a journey's weekly emails: one step a week. */
+export function JourneyCourseForm({ journey, name, steps, dark }: { journey: string; name: string; steps: number; dark?: boolean }) {
+  const [state, action, pending] = useActionState<LeadState, FormData>(joinCourse, {});
+  return (
+    <EmailBox
+      action={action}
+      state={state}
+      pending={pending}
+      hidden={{ journey }}
+      dark={dark}
+      label={`Get ${name} by email: one step a week, ${steps} steps`}
+      button="Send me step 1"
+      done="Step 1 is on its way. The next step arrives in a week."
+      stack
+    />
+  );
+}

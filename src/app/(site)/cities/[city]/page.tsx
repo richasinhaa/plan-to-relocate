@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LeadCta } from "@/components/lead-cta";
 import { ChecklistOffer } from "@/components/checklist-offer";
+import { JourneyCallout } from "@/components/journey-callout";
 import { magnetInfo } from "@/lib/magnet-info";
 import { PLANNER } from "@/lib/magnets";
 import { ArrowRight } from "lucide-react";
@@ -73,6 +74,7 @@ export default async function CityPage({ params }: Props) {
           </>
         }
       />
+      <JourneyCallout country={c.country.slug} place={c.name} className="mb-8" />
 
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">
         <div className="min-w-0">

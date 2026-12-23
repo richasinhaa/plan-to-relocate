@@ -207,8 +207,8 @@ export default async function HomePage() {
                 <a href="#journeys" className="inline-flex items-center gap-2 rounded-xl bg-orange-600 px-6 py-3.5 font-semibold text-white shadow-[0_12px_30px_-12px_rgb(234_88_12/0.7)] transition hover:bg-orange-700">
                   Find your journey <ArrowRight className="h-4 w-4" aria-hidden />
                 </a>
-                <Link href="/relocation-planner/" className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white/90 px-5 py-3.5 font-semibold text-navy-900 transition hover:border-slate-400">
-                  Free printable planner
+                <Link href="/my-move-plan/" className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white/90 px-5 py-3.5 font-semibold text-navy-900 transition hover:border-slate-400">
+                  Build my move plan
                 </Link>
               </div>
             )}

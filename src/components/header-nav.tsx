@@ -73,7 +73,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
   }, [open]);
 
   return (
-    <header className="sticky top-0 isolate z-40 px-3 pt-3 sm:px-4">
+    <header data-print-hide className="sticky top-0 isolate z-40 px-3 pt-3 sm:px-4">
       <div className="relative mx-auto flex h-14 max-w-7xl items-center gap-2 rounded-full border border-slate-200/70 bg-white/[0.97] pl-3 pr-1.5 shadow-[0_8px_30px_-12px_rgb(2_30_57/0.25)] sm:h-16 sm:gap-4 sm:pl-5 sm:pr-2">
         <Link href="/" className="shrink-0" aria-label="PlanToRelocate home">
           <Logo priority />

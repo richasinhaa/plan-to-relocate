@@ -113,3 +113,66 @@ Romi and the PlanToRelocate team
 Unsubscribe: ${unsubscribeUrl(to)}`,
   };
 }
+
+type Link = { title: string; url: string };
+const linkList = (items: Link[]) => items.map((g) => `<li style="margin:6px 0"><a href="${esc(absoluteUrl(g.url))}" style="color:#0b2a4a;font-weight:600">${esc(g.title)}</a></li>`).join("");
+
+/** A My move plan, sent to the visitor who built it: guides grouped by when they matter, with a link back to the live plan. */
+export function planEmail(to: string, planUrl: string, phases: { title: string; when: string; items: Link[] }[]): Email {
+  const blocks = phases
+    .map((p) => `<p style="margin:22px 0 4px"><b>${esc(p.title)}</b> <span style="color:#64748b">· ${esc(p.when)}</span></p><ul style="padding-left:18px;margin:0">${linkList(p.items)}</ul>`)
+    .join("");
+  const total = phases.reduce((n, p) => n + p.items.length, 0);
+  return {
+    to,
+    subject: "Your move plan, step by step",
+    html: layout(to, `<p style="margin-top:0">Hi there,</p>
+<p>Here's the move plan you built on PlanToRelocate: ${total} guides in the order you'll need them. Open it any time to tick off what you've done (your ticks are kept on the device you use).</p>
+<p style="margin:22px 0">${button(planUrl, "Open my plan")}</p>
+${blocks}
+<p style="margin-top:24px">Rules and costs change, so every guide shows when it was last checked. Got a question? Just reply to this email.</p>
+<p style="margin-bottom:0">Happy planning,<br>The PlanToRelocate team</p>`),
+    text: `Hi there,
+
+Here's the move plan you built on PlanToRelocate: ${planUrl}
+
+${phases.map((p) => `${p.title} (${p.when})\n${p.items.map((g) => `- ${g.title}: ${absoluteUrl(g.url)}`).join("\n")}`).join("\n\n")}
+
+Happy planning,
+The PlanToRelocate team
+
+Unsubscribe: ${unsubscribeUrl(to)}`,
+  };
+}
+
+/** One email of a journey's email course: one step, its guides and what helps at that step. */
+export function courseEmail(to: string, journey: { name: string; url: string }, step: { n: number; of: number; name: string; guides: Link[]; help: Link[] }, next: string | null): Email {
+  const intro =
+    step.n === 1
+      ? `<p>Welcome to the <b>${esc(journey.name)}</b> journey by email. Each week we'll send you one step of the move, with the guides to read for it. There are ${step.of} steps.</p>`
+      : `<p>Here's step ${step.n} of ${step.of} of your <b>${esc(journey.name)}</b> journey.</p>`;
+  return {
+    to,
+    subject: `${journey.name}, step ${step.n} of ${step.of}: ${step.name}`,
+    html: layout(to, `<p style="margin-top:0">Hi there,</p>
+${intro}
+<p style="margin:22px 0 4px;font-size:17px"><b>Step ${step.n}: ${esc(step.name)}</b></p>
+<ul style="padding-left:18px;margin:0">${linkList(step.guides)}</ul>
+${step.help.length ? `<p style="margin:20px 0 4px"><b>Helpful at this step</b></p><ul style="padding-left:18px;margin:0">${linkList(step.help)}</ul>` : ""}
+<p style="margin:24px 0">${button(journey.url, "See the whole journey")}</p>
+<p>${next ? `Next week: <b>${esc(next)}</b>.` : "That's the last step. Good luck with the move!"} Got a question? Just reply to this email.</p>
+<p style="margin-bottom:0">The PlanToRelocate team</p>`),
+    text: `Hi there,
+
+${journey.name}, step ${step.n} of ${step.of}: ${step.name}
+
+${step.guides.map((g) => `- ${g.title}: ${absoluteUrl(g.url)}`).join("\n")}
+${step.help.length ? `\nHelpful at this step:\n${step.help.map((g) => `- ${g.title}: ${absoluteUrl(g.url)}`).join("\n")}\n` : ""}
+The whole journey: ${journey.url}
+${next ? `Next week: ${next}.` : "That's the last step."}
+
+The PlanToRelocate team
+
+Unsubscribe: ${unsubscribeUrl(to)}`,
+  };
+}

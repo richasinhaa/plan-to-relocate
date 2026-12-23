@@ -23,7 +23,9 @@ export default function FreeChecklistsPage() {
       />
       <div className="mb-16 grid grid-cols-1 gap-5 lg:grid-cols-2">
         {MAGNETS.map((m) => (
-          <ChecklistOffer key={m.slug} magnet={magnetInfo(m)} headline={m.title} />
+          <div key={m.slug} id={m.slug} className="scroll-mt-28">
+            <ChecklistOffer magnet={magnetInfo(m)} headline={m.title} />
+          </div>
         ))}
       </div>
       <JsonLd

@@ -168,3 +168,53 @@ export async function emailResults(_prev: LeadState, fd: FormData): Promise<Lead
   if (!emailed) return { error: "We couldn't send the email just now. Please try again later." };
   return { ok: true, emailed };
 }
+
+/** Emails a My move plan to the visitor who built it (and signs them up, as the form says). */
+export async function emailPlan(_prev: LeadState, fd: FormData): Promise<LeadState> {
+  const get = (k: string) => String(fd.get(k) ?? "").trim();
+  const s = await screen(fd, 1500);
+  if (s.silent) return { ok: true };
+  if (s.error) return { error: s.error };
+  const email = clean(get("email"), 200).toLowerCase();
+  if (!EMAIL_RE.test(email)) return { error: "Please enter a valid email address." };
+  const { parsePlan, planQuery, buildPlan } = await import("@/lib/move-plan");
+  const plan = parsePlan(Object.fromEntries(new URLSearchParams(get("plan"))));
+  if (!plan) return { error: "Something went wrong. Please refresh the page and try again." };
+  const q = planQuery(plan);
+  const built = await buildPlan(plan);
+  if (!built.total) return { error: "Your plan has no guides yet. Please try another choice." };
+  const dup = await prisma.lead.findFirst({ where: { kind: "PLAN", email, magnet: q, createdAt: { gte: new Date(Date.now() - 86400_000) } }, select: { id: true } });
+  if (dup) return { ok: true, emailed: true };
+  const lead = await prisma.lead.create({
+    data: { kind: "PLAN", email, magnet: q, toCountry: plan.to, moveWindow: plan.when || null, updatesConsent: true, sourcePath: sourcePath(fd), ipHash: s.ip },
+  });
+  const { planEmail } = await import("@/lib/email-templates");
+  const { absoluteUrl } = await import("@/lib/site");
+  const emailed = await sendEmail(planEmail(email, absoluteUrl(`/my-move-plan/?${q}`), built.phases.map((p) => ({ title: p.title, when: p.when, items: p.items.map((i) => ({ title: i.title, url: i.href })) }))));
+  if (emailed) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
+  await syncContact(email);
+  return { ok: true, emailed };
+}
+
+/** Joins a journey's email course: step 1 now, then one step a week. */
+export async function joinCourse(_prev: LeadState, fd: FormData): Promise<LeadState> {
+  const get = (k: string) => String(fd.get(k) ?? "").trim();
+  const s = await screen(fd, 1500);
+  if (s.silent) return { ok: true };
+  if (s.error) return { error: s.error };
+  const email = clean(get("email"), 200).toLowerCase();
+  if (!EMAIL_RE.test(email)) return { error: "Please enter a valid email address." };
+  const { getCluster } = await import("@/lib/clusters");
+  const c = getCluster(get("journey"));
+  if (!c) return { error: "Something went wrong. Please refresh the page and try again." };
+  const existing = await prisma.courseEnrollment.findUnique({ where: { email_journey: { email, journey: c.slug } } });
+  if (existing?.active) return { ok: true, emailed: true };
+  await prisma.lead.create({ data: { kind: "COURSE", email, magnet: c.slug, updatesConsent: true, sourcePath: sourcePath(fd), ipHash: s.ip } });
+  const e = existing
+    ? await prisma.courseEnrollment.update({ where: { id: existing.id }, data: { active: true, sent: 0, nextSendAt: new Date(), finishedAt: null } })
+    : await prisma.courseEnrollment.create({ data: { email, journey: c.slug, nextSendAt: new Date() } });
+  const { sendNext } = await import("@/lib/course");
+  const emailed = await sendNext(e);
+  await syncContact(email);
+  return { ok: true, emailed };
+}
