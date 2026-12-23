@@ -97,7 +97,7 @@ export async function POST(req: Request) {
             model: MODEL,
             max_completion_tokens: 4000,
             ...(EFFORT !== "off" && { reasoning_effort: EFFORT }),
-            prompt_cache_key: "atlas-chat",
+            prompt_cache_key: "romi-chat",
             safety_identifier: key, // one-way IP hash: lets OpenAI flag abuse without any personal data
             messages,
             stream: true,

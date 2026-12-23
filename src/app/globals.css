@@ -157,17 +157,17 @@ h1, h2, h3, .font-display {
 }
 .animate-nav-progress { animation: nav-progress 6s cubic-bezier(0.1, 0.7, 0.3, 1) forwards; }
 
-/* Atlas chat assistant */
-@keyframes atlas-pop {
+/* Romi chat assistant */
+@keyframes romi-pop {
   from { opacity: 0; transform: translateY(12px) scale(0.97); }
   to { opacity: 1; transform: none; }
 }
-.atlas-pop { animation: atlas-pop 0.22s ease-out both; transform-origin: bottom right; }
-@keyframes atlas-fly {
+.romi-pop { animation: romi-pop 0.22s ease-out both; transform-origin: bottom right; }
+@keyframes romi-fly {
   0%, 100% { transform: translate(0, 0) rotate(-8deg); }
   50% { transform: translate(4px, -3px) rotate(4deg); }
 }
-.atlas-plane { display: inline-block; animation: atlas-fly 1.2s ease-in-out infinite; }
+.romi-plane { display: inline-block; animation: romi-fly 1.2s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
-  .atlas-pop, .atlas-plane { animation: none; }
+  .romi-pop, .romi-plane { animation: none; }
 }

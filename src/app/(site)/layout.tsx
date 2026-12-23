@@ -6,7 +6,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { AdsScript } from "@/components/ads";
 import { Analytics } from "@/components/analytics";
 import { JsonLd } from "@/components/json-ld";
-import { AtlasChat } from "@/components/chat/atlas-chat";
+import { RomiChat } from "@/components/chat/romi-chat";
 import { SITE_NAME, absoluteUrl } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
@@ -34,7 +34,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <AdsScript path={path} />
       <Analytics />
       {/* The chat assistant appears only when an OpenAI API key is configured. */}
-      {process.env.OPENAI_API_KEY && <AtlasChat />}
+      {process.env.OPENAI_API_KEY && <RomiChat />}
       <JsonLd
         data={{
           "@context": "https://schema.org",

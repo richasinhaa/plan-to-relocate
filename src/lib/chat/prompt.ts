@@ -1,6 +1,6 @@
 import type { ChatGuide, Hit } from "./guides";
 
-export const BOT_NAME = "Atlas";
+export const BOT_NAME = "Romi";
 
 /**
  * The stable part of the prompt: persona, rules and the catalogue of every published guide. It changes only when

@@ -6,12 +6,12 @@ import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
 
 type Msg = { role: "user" | "assistant"; content: string };
 
-const STORE = "ptr_atlas_chat";
+const STORE = "ptr_romi_chat";
 
 const GREETINGS = [
-  "Hey there, future expat! 👋 I'm **Atlas**, your relocation sidekick. I've read every guide on this site so you don't have to (well, you should, they're good). Where are you dreaming of moving?",
-  "Passport ready? 🛂 I'm **Atlas**. Ask me anything about cities, living costs, visas or planning the big move, and I'll point you to the guide that has the details.",
-  "Well hello, wanderer! 🌍 I'm **Atlas**, the site's resident globe-trotter. Thinking about a move? Tell me where, or let me surprise you.",
+  "Hey there, future expat! 👋 I'm **Romi**, your relocation sidekick. I've read every guide on this site so you don't have to (well, you should, they're good). Where are you dreaming of moving?",
+  "Passport ready? 🛂 I'm **Romi**. Ask me anything about cities, living costs, visas or planning the big move, and I'll point you to the guide that has the details.",
+  "Well hello, wanderer! 🌍 I'm **Romi**, the site's resident globe-trotter. Thinking about a move? Tell me where, or let me surprise you.",
 ];
 
 const SUGGESTIONS = [
@@ -153,7 +153,7 @@ function GuideCards({ text }: { text: string }) {
   );
 }
 
-export function AtlasChat() {
+export function RomiChat() {
   const [open, setOpen] = useState(false);
   const [greeting, setGreeting] = useState(GREETINGS[0]);
   const [chips, setChips] = useState(SUGGESTIONS.slice(0, 3));
@@ -271,14 +271,14 @@ export function AtlasChat() {
         {nudge && !open && (
           <button
             onClick={toggle}
-            className="atlas-pop mb-2 hidden max-w-[220px] rounded-2xl rounded-br-sm bg-white px-4 py-2.5 text-left text-sm text-navy-900 shadow-lg ring-1 ring-mist-200 sm:block"
+            className="romi-pop mb-2 hidden max-w-[220px] rounded-2xl rounded-br-sm bg-white px-4 py-2.5 text-left text-sm text-navy-900 shadow-lg ring-1 ring-mist-200 sm:block"
           >
             Planning a move? <span className="font-semibold text-orange-700">Ask me anything</span> about cities, costs or visas 🌍
           </button>
         )}
         <button
           onClick={toggle}
-          aria-label={open ? "Close chat with Atlas" : "Chat with Atlas, the relocation assistant"}
+          aria-label={open ? "Close chat with Romi" : "Chat with Romi, the relocation assistant"}
           aria-expanded={open}
           className="group relative grid h-14 w-14 place-items-center rounded-full bg-navy-900 text-white shadow-xl ring-4 ring-white transition hover:scale-105 hover:bg-navy-700 active:scale-95"
         >
@@ -292,14 +292,14 @@ export function AtlasChat() {
       {open && (
         <section
           role="dialog"
-          aria-label="Chat with Atlas"
-          className="atlas-pop fixed inset-x-2 bottom-20 top-16 z-40 flex flex-col overflow-hidden rounded-3xl bg-sand-50 shadow-2xl ring-1 ring-navy-900/10 sm:inset-x-auto sm:bottom-24 sm:right-6 sm:top-auto sm:h-[min(640px,calc(100vh-8rem))] sm:w-[400px] print:hidden"
+          aria-label="Chat with Romi"
+          className="romi-pop fixed inset-x-2 bottom-20 top-16 z-40 flex flex-col overflow-hidden rounded-3xl bg-sand-50 shadow-2xl ring-1 ring-navy-900/10 sm:inset-x-auto sm:bottom-24 sm:right-6 sm:top-auto sm:h-[min(640px,calc(100vh-8rem))] sm:w-[400px] print:hidden"
         >
           <header className="relative flex items-center gap-3 overflow-hidden bg-navy-900 px-4 py-3.5 text-white">
             <div aria-hidden className="absolute -right-10 -top-12 h-40 w-40 rounded-full bg-[radial-gradient(closest-side,rgb(245_145_35/0.45),transparent)]" />
             <div className="relative grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-amber-400 to-orange-600 text-xl shadow-inner">🧭</div>
             <div className="relative min-w-0 flex-1">
-              <p className="font-display text-base font-bold leading-tight">Atlas</p>
+              <p className="font-display text-base font-bold leading-tight">Romi</p>
               <p className="flex items-center gap-1.5 truncate text-xs text-mist-200">
                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400" />
                 {busy ? "Typing with jet lag…" : <>Relocation sidekick<span className="hidden sm:inline"> · bags packed</span></>}
@@ -354,7 +354,7 @@ export function AtlasChat() {
             {lastIsEmptyAssistant && (
               <Bubble role="assistant">
                 <span className="flex items-center gap-2 text-slate-600">
-                  <span className="atlas-plane" aria-hidden>
+                  <span className="romi-plane" aria-hidden>
                     ✈️
                   </span>
                   <span className="italic">{thinking}</span>
@@ -383,7 +383,7 @@ export function AtlasChat() {
                 }}
                 rows={1}
                 placeholder="Ask about a city, costs, visas…"
-                aria-label="Your question for Atlas"
+                aria-label="Your question for Romi"
                 className="max-h-28 flex-1 resize-none bg-transparent py-1 text-[15px] outline-none focus-visible:outline-none placeholder:text-slate-400"
               />
               <button
@@ -396,7 +396,7 @@ export function AtlasChat() {
               </button>
             </div>
             <p className="mt-2 px-1 text-[11px] leading-snug text-slate-500">
-              Atlas is an AI and can get things wrong: check the linked guide and official sources before you decide. Chats are sent to OpenAI to generate replies.
+              Romi is an AI and can get things wrong: check the linked guide and official sources before you decide. Chats are sent to OpenAI to generate replies.
             </p>
           </form>
         </section>
