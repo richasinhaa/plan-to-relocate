@@ -596,6 +596,7 @@ model ServiceProvider {
 enum LeadKind {
   MOVE_HELP // "Get help with your move" request
   UPDATES // email updates signup only
+  CHAT // asked Romi, the chat assistant, to email more about a location (toCity holds the location)
 }
 
 enum LeadStatus {
@@ -630,6 +631,7 @@ model Lead {
   ipHash         String?
   adminNote      String?
   referredTo     String?
+  chatConversationId String? // the Romi conversation the request came from
 
   @@index([status, createdAt])
   @@index([kind, createdAt])
@@ -648,4 +650,37 @@ model ArticleDailyStat {
 
   @@id([articleId, day])
   @@index([day])
+}
+
+enum ChatRole {
+  USER
+  ASSISTANT
+}
+
+/// A conversation with Romi, the chat assistant. Logged so the team can read what visitors ask.
+/// No name, email or IP address is stored: only a one-way IP hash, used for spam limits.
+model ChatConversation {
+  id            String        @id // random UUID made in the visitor's browser
+  createdAt     DateTime      @default(now())
+  lastMessageAt DateTime      @default(now())
+  pagePath      String? // page the chat was started on
+  ipHash        String?
+  messageCount  Int           @default(0)
+  read          Boolean       @default(false) // false again whenever the visitor sends a new message
+  messages      ChatMessage[]
+
+  @@index([lastMessageAt])
+  @@index([read])
+}
+
+model ChatMessage {
+  id             String           @id @default(cuid())
+  createdAt      DateTime         @default(now())
+  conversationId String
+  conversation   ChatConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  role           ChatRole
+  content        String
+  pagePath       String? // page the visitor was on when sending this message
+
+  @@index([conversationId, createdAt])
 }

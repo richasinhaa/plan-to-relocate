@@ -10,6 +10,7 @@ import { deleteLead, updateLead } from "./actions";
 const TABS: { key: string; label: string; where: Prisma.LeadWhereInput }[] = [
   { key: "new", label: "New requests", where: { kind: "MOVE_HELP", status: "NEW" } },
   { key: "requests", label: "All requests", where: { kind: "MOVE_HELP", status: { not: "SPAM" } } },
+  { key: "chat", label: "From Romi", where: { kind: "CHAT", status: { not: "SPAM" } } },
   { key: "shareable", label: "Can share with providers", where: { kind: "MOVE_HELP", shareConsent: true, status: { notIn: ["SPAM", "CLOSED"] } } },
   { key: "updates", label: "Email list", where: { updatesConsent: true, status: { not: "SPAM" } } },
   { key: "spam", label: "Spam", where: { status: "SPAM" } },
@@ -31,7 +32,7 @@ export default async function Leads({ searchParams }: { searchParams: Promise<{ 
   return (
     <AdminPage
       title="Leads"
-      intro="Requests from “Get help with your move” forms and email sign-ups. Reply from your own email. Only pass a request to a provider when “may share” is ticked, and only to providers you have checked. Delete requests after two years (privacy policy)."
+      intro="Requests from “Get help with your move” forms, Romi chat email requests and email sign-ups. Reply from your own email. Only pass a request to a provider when “may share” is ticked, and only to providers you have checked. Delete requests after two years (privacy policy)."
       actions={<a href={`/admin/leads-export/?tab=${tab.key}`} className="inline-flex items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-navy-900 hover:bg-slate-50">Export CSV</a>}
     >
       <Flash message={ok} />
@@ -45,11 +46,11 @@ export default async function Leads({ searchParams }: { searchParams: Promise<{ 
       {list.length === 0 && <Panel><p className="text-slate-600">Nothing here yet.</p></Panel>}
       <div className="grid gap-4">
         {list.map((l) => (
-          <Panel key={l.id} className={l.status === "NEW" && l.kind === "MOVE_HELP" ? "border-l-4 border-l-orange-500" : ""}>
+          <Panel key={l.id} className={l.status === "NEW" && l.kind !== "UPDATES" ? "border-l-4 border-l-orange-500" : ""}>
             <div id={l.id} className="flex flex-wrap items-start justify-between gap-3 scroll-mt-24">
               <div>
                 <div className="font-semibold text-slate-900">
-                  {l.name ?? "Email sign-up"} <span className="font-normal text-slate-500">· {l.kind === "MOVE_HELP" ? "Help request" : "Updates"} · {l.status.toLowerCase()}</span>
+                  {l.name ?? "Email sign-up"} <span className="font-normal text-slate-500">· {l.kind === "MOVE_HELP" ? "Help request" : l.kind === "CHAT" ? "Romi request" : "Updates"} · {l.status.toLowerCase()}</span>
                 </div>
                 <a href={`mailto:${l.email}?subject=${encodeURIComponent("Your move – PlanToRelocate")}`} className="text-sm text-navy-700 underline">{l.email}</a>
                 {l.phone && <span className="ml-3 text-sm text-slate-600">{l.phone}</span>}
@@ -69,6 +70,12 @@ export default async function Leads({ searchParams }: { searchParams: Promise<{ 
                 <div><dt className="inline text-slate-500">Who: </dt><dd className="inline">{l.household ?? "—"}</dd></div>
                 <div><dt className="inline text-slate-500">Needs: </dt><dd className="inline">{l.services.length ? l.services.map(svcLabel).join(", ") : "—"}</dd></div>
               </dl>
+            )}
+            {l.kind === "CHAT" && (
+              <p className="mt-2 text-sm text-slate-700">
+                📬 Asked Romi for more on <strong>{l.toCity}</strong> by email.
+                {l.chatConversationId && <> <Link href={`/admin/chats/${l.chatConversationId}/`} className="text-navy-700 underline">Read the chat</Link></>}
+              </p>
             )}
             {l.kind === "UPDATES" && l.toCountry && <p className="mt-2 text-sm text-slate-600">Interested in: {dest(l.toCountry)}</p>}
             {l.notes && <p className="mt-3 whitespace-pre-wrap rounded-2xl bg-slate-50 p-3 text-sm text-slate-800">{l.notes}</p>}

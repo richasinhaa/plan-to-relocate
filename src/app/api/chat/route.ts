@@ -1,6 +1,7 @@
 import OpenAI from "openai";
 import { loadGuides, search } from "@/lib/chat/guides";
 import { excerptsBlock, systemPrompt } from "@/lib/chat/prompt";
+import { conversationId, logAssistantMessage, logUserMessage, pagePath } from "@/lib/chat/log";
 import { ipHash } from "@/lib/visitor";
 
 export const dynamic = "force-dynamic";
@@ -49,15 +50,17 @@ const text = (s: string, status = 200) => new Response(s, { status, headers: { "
 export async function POST(req: Request) {
   if (!process.env.OPENAI_API_KEY) return text("The chat is taking a nap right now. Try the search instead! 🧭", 503);
 
-  let msgs: Incoming[] | null = null;
+  let body: unknown = null;
   try {
-    msgs = parse(await req.json());
+    body = await req.json();
   } catch {
-    msgs = null;
+    body = null;
   }
+  const msgs = parse(body);
   if (!msgs) return text("Hmm, that message got lost in transit. Try again?", 400);
 
-  const key = (await ipHash()) ?? "anon";
+  const hash = await ipHash();
+  const key = hash ?? "anon";
   if (limited(key)) return text("Whoa, you're moving faster than a connecting flight at Heathrow! ✈️ Give me a few minutes to catch my breath, then ask away.", 429);
 
   const guides = await loadGuides();
@@ -71,6 +74,9 @@ export async function POST(req: Request) {
   }
 
   const last = msgs[msgs.length - 1];
+  // Log the conversation for the admin Chats inbox.
+  const convo = conversationId((body as { conversationId?: unknown }).conversationId);
+  if (convo) await logUserMessage(convo, last.content, pagePath((body as { path?: unknown }).path), hash);
   // The system prompt goes first and is identical for every visitor, so OpenAI's automatic prompt caching reuses it.
   const messages: OpenAI.Chat.ChatCompletionMessageParam[] = [
     { role: "system", content: systemPrompt(guides) },
@@ -91,6 +97,11 @@ export async function POST(req: Request) {
     async start(controller) {
       let sent = false;
       let refused = false;
+      let reply = "";
+      const say = (t: string) => {
+        reply += t;
+        controller.enqueue(encoder.encode(t));
+      };
       try {
         const completion = await client.chat.completions.create(
           {
@@ -107,25 +118,22 @@ export async function POST(req: Request) {
         for await (const chunk of completion) {
           const delta = chunk.choices[0]?.delta;
           if (delta?.content) {
-            controller.enqueue(encoder.encode(delta.content));
+            say(delta.content);
             sent = true;
           }
           if (delta?.refusal) refused = true;
         }
         if (refused && !sent) {
-          controller.enqueue(encoder.encode("That one's outside my suitcase, I'm afraid! Ask me about cities, costs, visas or planning your move and I'm all yours. 🧳"));
+          say("That one's outside my suitcase, I'm afraid! Ask me about cities, costs, visas or planning your move and I'm all yours. 🧳");
         }
       } catch (err) {
         if (!req.signal.aborted) {
           console.error("chat error", err instanceof OpenAI.APIError ? `${err.status} ${err.message}` : err);
-          controller.enqueue(
-            encoder.encode(
-              sent ? "\n\n…and my connection dropped mid-sentence. Ask again?" : "Turbulence! ✈️ I couldn't reach my notes just now. Give it another go in a moment.",
-            ),
-          );
+          say(sent ? "\n\n…and my connection dropped mid-sentence. Ask again?" : "Turbulence! ✈️ I couldn't reach my notes just now. Give it another go in a moment.");
         }
       } finally {
         controller.close();
+        if (convo && reply.trim()) await logAssistantMessage(convo, reply);
       }
     },
   });
