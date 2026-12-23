@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUp, ArrowUpRight, Banknote, BookOpen, ChevronDown, Laptop, Mail, PiggyBank, RotateCcw, Send, Shuffle, Users, Wallet, X, type LucideIcon } from "lucide-react";
+import { ArrowUp, ArrowUpRight, Banknote, BookOpen, ChevronDown, ClipboardCheck, Laptop, Mail, Route, PiggyBank, RotateCcw, Send, Shuffle, Users, Wallet, X, type LucideIcon } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Rich, safeHref } from "./rich-text";
 
@@ -13,11 +13,13 @@ const STORE = "ptr_romi_chat";
 const GREETINGS = [
   "I've read every guide on this site, so ask me anything about cities, costs, visas or planning your move.",
   "Thinking about a move? Tell me where you're dreaming of, and I'll point you to the guide with the details.",
-  "Your relocation sidekick: cities, living costs, visas and moving plans, with a link to the guide behind every answer.",
+  "Your relocation sidekick: tell me where you're moving and I'll show you where you are in the journey and what comes next.",
 ];
 
 type Suggestion = { icon: LucideIcon; label: string; q: string };
 const SUGGESTIONS: Suggestion[] = [
+  { icon: Route, label: "Where do I start?", q: "I'm moving to Canada. Where do I start?" },
+  { icon: ClipboardCheck, label: "Make my move plan", q: "Can you help me make a plan for my move?" },
   { icon: Wallet, label: "Cost of living", q: "What does it really cost to live in Lisbon?" },
   { icon: Laptop, label: "Remote-work cities", q: "Which cities are best for remote workers?" },
   { icon: PiggyBank, label: "Budget my move", q: "How do I budget for an international move?" },
@@ -379,7 +381,7 @@ export function RomiChat() {
     if (!restored.current) {
       restored.current = true;
       setGreeting(pick(GREETINGS));
-      setChips(sample(SUGGESTIONS, 4));
+      setChips([SUGGESTIONS[0], ...sample(SUGGESTIONS.slice(1), 3)]);
       try {
         const saved = JSON.parse(sessionStorage.getItem(STORE) ?? "null");
         if (Array.isArray(saved?.msgs)) setMsgs(saved.msgs);
@@ -438,7 +440,7 @@ export function RomiChat() {
     setOffers({});
     convoId.current = null;
     setGreeting(pick(GREETINGS));
-    setChips(sample(SUGGESTIONS, 4));
+    setChips([SUGGESTIONS[0], ...sample(SUGGESTIONS.slice(1), 3)]);
     inputRef.current?.focus();
   }
 

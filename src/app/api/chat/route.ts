@@ -1,6 +1,7 @@
 import OpenAI from "openai";
 import { loadGuides, loadPlaces, search, terms } from "@/lib/chat/guides";
 import { excerptsBlock, systemPrompt } from "@/lib/chat/prompt";
+import { loadSiteMap } from "@/lib/chat/site-map";
 import { conversationId, logAssistantMessage, logUserMessage, pagePath } from "@/lib/chat/log";
 import { gapsIn, notifyGaps } from "@/lib/chat/gaps";
 import { ipHash } from "@/lib/visitor";
@@ -64,7 +65,7 @@ export async function POST(req: Request) {
   const key = hash ?? "anon";
   if (limited(key)) return text("Whoa, you're moving faster than a connecting flight at Heathrow! ✈️ Give me a few minutes to catch my breath, then ask away.", 429);
 
-  const [guides, places] = await Promise.all([loadGuides(), loadPlaces()]);
+  const [guides, places, map] = await Promise.all([loadGuides(), loadPlaces(), loadSiteMap()]);
   // Search on the latest question plus the one before it, so follow-ups like "and the rent there?" keep their context.
   const userTurns = msgs.filter((m) => m.role === "user").map((m) => m.content);
   const query = userTurns.slice(-2).join(" ");
@@ -82,7 +83,7 @@ export async function POST(req: Request) {
   if (convo) await logUserMessage(convo, last.content, pagePath((body as { path?: unknown }).path), hash);
   // The system prompt goes first and is identical for every visitor, so OpenAI's automatic prompt caching reuses it.
   const messages: OpenAI.Chat.ChatCompletionMessageParam[] = [
-    { role: "system", content: systemPrompt(guides, places) },
+    { role: "system", content: systemPrompt(guides, places, map) },
     ...msgs.slice(0, -1).map((m) => ({ role: m.role, content: m.content })),
     {
       role: "user",
