@@ -1,0 +1,185 @@
+{
+  "article": "154-free-language-classes-immigrants",
+  "figures": [
+    {
+      "label": "IRCC limited window for economic class PRs",
+      "quote": "starting April 1, 2026, economic class permanent residents can use newcomer services only for a limited time",
+      "value": "From April 1, 2026 (length not stated)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ircc.canada.ca/english/newcomers/services/index.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "IRCC policy; add the window length once canada.ca can be checked"
+    },
+    {
+      "label": "Ontario adult ESL cost",
+      "quote": "is free (providers may charge a small fee for materials)",
+      "value": "Free",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/adult-learning-english-second-language",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial program terms can change"
+    },
+    {
+      "label": "AMEP visa start cut-off date",
+      "quote": "If your eligible visa started on or before October 1, 2020",
+      "value": "October 1, 2020",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/amep/about-the-program",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in AMEP rules; rarely changes"
+    },
+    {
+      "label": "AMEP registration, start and completion limits",
+      "quote": "register with a provider within 6 months, start within 12 months and finish within 5 years",
+      "value": "6 months / 12 months / 5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/amep/about-the-program",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Department can change program rules"
+    },
+    {
+      "label": "AMEP class locations",
+      "quote": "Classes run at around 300 locations",
+      "value": "around 300",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/amep/about-the-program",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provider network changes"
+    },
+    {
+      "label": "AMEP eligible temporary visa list",
+      "quote": "(current as at September 2023)",
+      "value": "List dated September 2023",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/amep-subsite/Files/amep-eligible-temporary-visas.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "List is updated when visas change"
+    },
+    {
+      "label": "Integration course contribution per unit",
+      "quote": "sets the participant's contribution at EUR 2.29 per teaching unit (EUR 2.20 if you registered before August 1, 2022)",
+      "value": "EUR 2.29 (EUR 2.20 pre-Aug 2022)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/TeilnahmeKosten/Titelab2005/titelab2005.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "BAMF can reset the reimbursement rate the contribution is based on"
+    },
+    {
+      "label": "Integration course total cost",
+      "quote": "A general course of 700 units therefore costs €1,603, and a special course of 1,000 units costs €2,290",
+      "value": "EUR 1,603 / EUR 2,290",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/TeilnahmeKosten/Titelab2005/titelab2005.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Follows the per-unit rate"
+    },
+    {
+      "label": "Half refund deadline",
+      "quote": "within two years of your entitlement being issued (three years for special courses)",
+      "value": "2 years (3 for special courses)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/TeilnahmeKosten/Titelab2005/titelab2005.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in IntV s.9(6)"
+    },
+    {
+      "label": "Travel subsidy distance",
+      "quote": "the walking distance to the course is at least 5.0 km",
+      "value": "5.0 km",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/TeilnahmeKosten/Titelab2005/titelab2005.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "BAMF administrative rule"
+    },
+    {
+      "label": "Course start within six weeks",
+      "quote": "a course should start within six weeks of registering",
+      "value": "6 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/RechtePflichten/rechtepflichten-node.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "BAMF rule; rarely changes"
+    },
+    {
+      "label": "Entitlement lapses after a year",
+      "quote": "The right lapses a year after the permit is issued",
+      "value": "1 year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthg_2004/__44.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in AufenthG s.44(2)"
+    },
+    {
+      "label": "Netherlands integration deadline",
+      "quote": "Newcomers have 3 years to finish",
+      "value": "3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.government.nl/themes/migration-and-travel/integration-in-the-netherlands/civic-integration-in-the-netherlands",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Civic Integration Act 2021"
+    },
+    {
+      "label": "Netherlands Act in force",
+      "quote": "in force since January 1, 2022",
+      "value": "January 1, 2022",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.government.nl/themes/migration-and-travel/integration-in-the-netherlands/civic-integration-in-the-netherlands",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Historical date"
+    },
+    {
+      "label": "IND permanent residence language level",
+      "quote": "civic integration diploma at language level A2",
+      "value": "A2",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ind.nl/en/civic-integration",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Integration requirements are set by policy and can change"
+    },
+    {
+      "label": "England ESOL earnings threshold",
+      "quote": "ESOL up to level 2 is fully funded for learners earning below GBP 26,800 a year gross",
+      "value": "GBP 26,800 (2026 to 2027)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "New funding rules published each academic year"
+    },
+    {
+      "label": "England asylum seeker wait",
+      "quote": "Asylum seekers qualify after 6 months in the UK",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "New funding rules each academic year"
+    },
+    {
+      "label": "National Careers Service helpline",
+      "quote": "call its helpline on 0800 100 900",
+      "value": "0800 100 900, 8am to 10pm, 7 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/improve-english-maths-it-skills",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Contact details can change"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "article": "153-183-day-rule-tax-residency",
+  "figures": [
+    {
+      "label": "UK automatic residence at 183 days",
+      "quote": "if you spend 183 days or more in the UK in a tax year",
+      "value": "183 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Schedule 45 Finance Act 2013; changes only by legislation"
+    },
+    {
+      "label": "UK automatic overseas tests day limits",
+      "quote": "fewer than 16 UK days if you were resident in one or more",
+      "value": "16 / 46 / 91 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory test; HMRC guidance updated irregularly"
+    },
+    {
+      "label": "UK ties table B for arrivals",
+      "quote": "all four ties for 46 to 90 days, at least three for 91 to 120 days",
+      "value": "46-90: 4 ties; 91-120: 3; over 120: 2",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory table"
+    },
+    {
+      "label": "RDR3 last update",
+      "quote": "last updated June 11, 2026",
+      "value": "June 11, 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "HMRC updates guidance without a schedule"
+    },
+    {
+      "label": "US substantial presence test thresholds",
+      "quote": "needs at least 31 days in the US in the current year and 183 days over three years",
+      "value": "31 days; 183 days weighted (1, 1/3, 1/6)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in IRC 7701(b); changes only by legislation"
+    },
+    {
+      "label": "IRS worked example",
+      "quote": "120 + 40 + 20 = 180",
+      "value": "180 days (not resident)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRS may update the example years"
+    },
+    {
+      "label": "FEIE physical presence test",
+      "quote": "330 full days in a foreign country or countries during any 12 consecutive months",
+      "value": "330 full days in 12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-physical-presence-test",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory test"
+    },
+    {
+      "label": "Closer connection exception day limit",
+      "quote": "were in the US fewer than 183 days in the year",
+      "value": "fewer than 183 days; Form 8840",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/closer-connection-exception-to-the-substantial-presence-test",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory exception; form requirements may change"
+    },
+    {
+      "label": "Australia half-year limb",
+      "quote": "during more than one-half of the year of income",
+      "value": "more than one-half of the year of income",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C1936A00027/2026-10-01/2026-10-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Act is recompiled when amended; check the latest compilation"
+    },
+    {
+      "label": "Germany habitual abode six months",
+      "quote": "a continuous stay of more than six months always counts as a habitual abode",
+      "value": "more than six months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gesetze-im-internet.de/ao_1977/__9.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Fiscal Code section 9; rarely amended"
+    },
+    {
+      "label": "Treaty employment article 183 days",
+      "quote": "no more than 183 days in any continuous 12 months",
+      "value": "183 days in any 12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/international-manual/intm153170",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Model treaty wording; individual treaties vary"
+    },
+    {
+      "label": "UK-US convention Article 14(2) period",
+      "quote": "any twelve-month period commencing or ending in the taxable year",
+      "value": "183 days in any 12-month period",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/usa-tax-treaties/2001-uk-usa-double-taxation-convention-as-amended-by-the-2002-protocol-in-force",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Changes only by a new protocol"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "n": 153,
+  "pillar": "MONEY",
+  "slug": "183-day-rule-tax-residency",
+  "title": "The 183-day rule and tax residency: why half a year abroad doesn't settle where you pay",
+  "primaryKeyword": "183 day rule tax residency",
+  "secondaryKeywords": [
+    "do i pay tax if i live abroad for 6 months",
+    "tax residency when moving abroad",
+    "dual tax residency tie breaker",
+    "substantial presence test",
+    "183 days treaty employment article"
+  ],
+  "metaTitle": "183 days and tax residency: UK, US, Australia, Germany",
+  "metaDescription": "The 183 day rule for tax residency isn't universal. How the UK, US, Australia and Germany count days, and how treaty tie-breakers settle dual residence.",
+  "summary": "- No country we checked ends your tax residence just because you spent 183 days abroad; most day counts decide when newcomers become resident.\n- The UK makes you resident at 183 days in a tax year, but a home or ties can do it with far fewer days (HMRC RDR3, updated June 11, 2026).\n- The US taxes citizens wherever they live; non-citizens face the weighted 183-day substantial presence test.\n- Germany needs no day count: a home there, or a stay of more than six months, makes you fully liable to income tax.\n- In treaties, 183 days also appears in the employment article, which decides who taxes a salary on a short assignment, not where you live.",
+  "body": "No country we checked has a law saying that 183 days abroad ends your tax residence. The number shows up in several systems, but each uses it differently. In the UK, 183 days or more in the country in a tax year makes you resident outright. In the US, 183 is the weighted three-year total in the substantial presence test. Australia's law says \"more than one-half of the year of income\". In tax treaties, 183 days is a limit in the employment article that decides where a salary is taxed, not where you live. The 183 day rule for tax residency is real, then, but it is mostly a test for people arriving, not an exit door for people leaving.\n\nThis is for people planning a move abroad, or just arrived, who want to see how the day counts fit together before they speak to a tax adviser. We cover the UK, the US, Australia and Germany, then the treaty rules that settle conflicts between two countries. Canada is missing because the Canada Revenue Agency's residency pages wouldn't open for us on December 23, 2026. It is general information from laws and official guidance read that day, not tax advice. We leave out companies, trusts, government employees, and how to file in each country.\n\n## Do you pay tax if you live abroad for 6 months?\n\nUsually you can't tell from one country's rules alone. Two questions decide it. Does the country you left still treat you as resident? Does the country you moved to already treat you as resident? Both answers can be yes at once, and then a tax treaty, if one exists, decides which country gets first claim on which income.\n\nSix months abroad rarely settles the first question on its own. A home you keep, a family that stays behind or a passport can keep you resident at home whatever your day count. The US goes furthest: it taxes its citizens wherever they live. And in the new country, as the sections below show, the clock often doesn't matter at all once you have a home there.\n\n## The UK counts 183 days first, then everything else\n\nHMRC's [RDR3 guidance note on the Statutory Residence Test](https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3) (last updated June 11, 2026) starts with the number: if you spend 183 days or more in the UK in a tax year, you are UK resident and no other test matters. Under 183 days, HMRC works through a set order:\n\n1. **Automatic overseas tests** make you non-resident: fewer than 16 UK days if you were resident in one or more of the previous three tax years, fewer than 46 days if you were resident in none of them, or full-time work overseas with fewer than 91 UK days.\n2. **Automatic UK tests** make you resident: the 183 days, a UK home you use under the conditions HMRC lists, or full-time work in the UK.\n3. **The sufficient ties test** weighs your days against your connections.\n\nFor someone arriving who wasn't UK resident in any of the previous three tax years, HMRC's Table B sets the ties needed: all four ties for 46 to 90 days, at least three for 91 to 120 days, and at least two above 120 days. The four ties for that group are family, accommodation, work and a 90-day tie. A newcomer with a UK job and a UK home can therefore be resident well short of 183 days. People leaving the UK face a stricter table; our guide to the [statutory residence test](/money/uk-statutory-residence-test/) covers it, along with split years and how days are counted.\n\n## The US taxes citizens first and counts days for everyone else\n\nThe IRS page for [US citizens and resident aliens abroad](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad) (updated October 20, 2026) says that citizens and resident aliens are taxed on worldwide income, and that the filing rules are generally the same at home or abroad. Six months abroad doesn't change that. What it can change is how much tax is due, through the exclusion and credits in our guide to [US taxes for Americans living abroad](/money/us-taxes-americans-abroad/). Your old state may also keep a claim; see [state income tax after moving abroad](/money/state-income-tax-after-moving-abroad/).\n\nThe day count most Americans abroad meet is a different one. The IRS [physical presence test](https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-physical-presence-test) for the foreign earned income exclusion asks for 330 full days in a foreign country or countries during any 12 consecutive months. A full day runs from midnight to midnight, so travel days usually don't count. It decides whether you can claim the exclusion, not whether you are resident.\n\n### The substantial presence test for newcomers\n\nPeople who aren't US citizens are nonresidents unless they meet the green card test or the substantial presence test for the calendar year, per the IRS page on [determining tax residency status](https://www.irs.gov/individuals/international-taxpayers/determining-an-individuals-tax-residency-status) (updated December 15, 2026). The [substantial presence test](https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test) needs at least 31 days in the US in the current year and 183 days over three years, counting:\n\n| Year | Days counted |\n|---|---|\n| Current year | All days present |\n| Year before | One-third of days present |\n| Year before that | One-sixth of days present |\n\nThe IRS's own example: 120 days in each of 2023, 2024 and 2025 gives 120 + 40 + 20 = 180 for 2025, so that person isn't resident under the test. Any part of a day counts as a day. The IRS leaves out days of regular commuting from Canada or Mexico, transits of under 24 hours, days as crew of a foreign vessel, days kept in the US by a medical condition that arose there, and days as an \"exempt individual\", which covers many F, J, M and Q visa holders. Excluding exempt or medical days needs Form 8843.\n\n**Illustrative example.** Assume 60 US days in 2025, 120 in 2026 and 150 in 2027. For 2027 the count is 150 + 40 (a third of 120) + 10 (a sixth of 60) = 200, so the test is met in 2027 although no single year reached 183. The figures are ours.\n\nEven then, the [closer connection exception](https://www.irs.gov/individuals/international-taxpayers/closer-connection-exception-to-the-substantial-presence-test) (page updated July 16, 2026) can keep someone a nonresident if they were in the US fewer than 183 days in the year, kept a tax home in one foreign country all year, had a closer connection to it, and had taken no steps toward a green card. It must be claimed on Form 8840, and a late form can lose it. People who do become resident partway through a year often file a dual-status return; our guide to the [first-year green card tax return](/money/first-year-green-card-tax-return/) shows how that works.\n\n## Australia writes \"more than one-half of the year of income\"\n\nThe definition sits in section 6(1) of the [Income Tax Assessment Act 1936](https://www.legislation.gov.au/C1936A00027/2026-10-01/2026-10-01/text/original/epub/OEBPS/document_1/document_1.html), in the compilation in force from October 1, 2026. A person who resides in Australia is resident. So is a person whose domicile is in Australia, unless the Commissioner is satisfied their permanent place of abode is outside it. The day-count limb covers a person \"actually in Australia, continuously or intermittently, during more than one-half of the year of income\", unless the Commissioner is satisfied their usual place of abode is outside Australia and they don't intend to take up residence.\n\nIn our reading, the half-year limb only ever adds people. Someone who has moved to Australia to live there \"resides\" there from arrival, whatever the count. Someone whose domicile is in Australia stays resident through the domicile limb when they leave, unless the Commissioner is satisfied their permanent place of abode is outside Australia, and half a year away proves nothing on its own. The ATO's residency pages refused our automated request, so this paragraph rests on the Act alone.\n\n## Germany needs only a home, or six months\n\nSection 1(1) of the [Income Tax Act (EStG)](https://www.gesetze-im-internet.de/estg/__1.html) makes anyone with a domicile (Wohnsitz) or habitual abode (gewöhnlicher Aufenthalt) in Germany fully liable to income tax. [Section 8 of the Fiscal Code (AO)](https://www.gesetze-im-internet.de/ao_1977/__8.html) says you have a domicile wherever you hold a dwelling in circumstances suggesting you will keep and use it. No day count appears at all.\n\nThe six months are in [section 9 AO](https://www.gesetze-im-internet.de/ao_1977/__9.html): a continuous stay of more than six months always counts as a habitual abode, from the first day, and short interruptions are ignored. Stays purely for visits, holidays, cures or similar private reasons are excluded if they last no longer than a year. In our reading, someone who rents an apartment in Germany for a new job is resident from the move, long before any six-month mark. The paperwork that follows is in our checklist of [things to do after moving to Germany](/relocation/first-week-in-germany-checklist/).\n\n## When two countries claim you: the dual tax residency tie-breaker\n\nTreaties deal with the overlap. HMRC's International Manual page [INTM154020](https://www.gov.uk/hmrc-internal-manuals/international-manual/intm154020) explains that the residence article in modern UK treaties contains \"tie-breaker\" rules that usually follow the OECD Model closely, applied in order until one gives an answer:\n\n1. **Permanent home.** The country where you have a permanent home available, owned or not.\n2. **Centre of vital interests.** If you have a home in both, the country your personal and economic relations are closer to.\n3. **Habitual abode.** If that can't be settled, or you have a home in neither, where you habitually live.\n4. **Nationality.** If you habitually live in both or neither.\n5. **Mutual agreement.** If you hold both nationalities or neither, the two tax authorities negotiate.\n\nThe same order appears in Article 4(4) of the [2001 UK–US double taxation convention](https://www.gov.uk/government/publications/usa-tax-treaties/2001-uk-usa-double-taxation-convention-as-amended-by-the-2002-protocol-in-force), as amended by the 2002 protocol. Two limits matter. HMRC notes that winning the tie-breaker doesn't erase domestic residence: a UK resident treated as resident elsewhere under a treaty still has UK returns and obligations. And Article 1(4) of that convention lets each country tax its own citizens as if the convention had not come into effect, subject to listed exceptions. The IRS [tax treaties page](https://www.irs.gov/individuals/international-taxpayers/tax-treaties) puts it plainly: with certain exceptions, treaties don't reduce the US tax of US citizens.\n\n## The other 183 days: who taxes a salary during a short assignment\n\nThe treaty number people half-remember is in the employment article, and it is about salaries, not residence. HMRC's page [INTM153170](https://www.gov.uk/hmrc-internal-manuals/international-manual/intm153170) lists four conditions under agreements following the current OECD Model. Pay for work done in the other country stays taxable only at home if you are not resident in that other country, are present there no more than 183 days in any continuous 12 months, are paid by an employer not resident there, and the pay isn't borne by a permanent establishment the employer has there. HMRC adds that many older agreements count the 183 days by calendar or fiscal year instead.\n\nThe UK–US convention's version, Article 14(2), uses \"any twelve-month period commencing or ending in the taxable year\". The rule fits a short secondment. It doesn't fit a move: once you are hired and paid by a local employer, the employer condition fails from the first day. For a home-country employer while abroad, see our guide to [working remotely for a US company abroad](/money/working-remotely-for-us-company-abroad-taxes/).\n\n## The records worth keeping from your first day abroad\n\nIn our reading, a residence question is easier to settle with records. Keep a dated log of every entry and exit, flight confirmations, your lease, and the date a job, school place or health registration started in each country. If a foreign tax office asks for proof that the US treats you as resident, the IRS treaties page points to Form 8802 and the Form 6166 certificate.\n\nResidence also shapes two other money decisions covered separately: [what happens to your pension](/money/pensions-moving-abroad/) and whether [keeping your home bank account](/money/keep-home-bank-account-abroad/) still works once you are non-resident. Country-by-country help with the rest of a move is in [our moving guides](/guides/). If you are weighing a \"no income tax\" destination, read [what tax-free salary countries really mean](/where-to-live/tax-free-salary-countries-explained/) first, because the country you leave still applies its own tests.",
+  "faqs": [
+    {
+      "q": "Does leaving my country for 183 days stop me being a tax resident there?",
+      "a": "Not by itself in any of the systems we checked. The UK applies its statutory residence test each tax year, where a home or ties can keep you resident; the US taxes citizens wherever they live; Australia keeps people with an Australian domicile resident unless the Commissioner is satisfied their permanent place of abode is outside Australia; Germany looks at whether you keep a home there. A day count is one factor at most."
+    },
+    {
+      "q": "Can I be tax resident in two countries at the same time?",
+      "a": "Yes. Each country applies its own law, so both can treat you as resident for the same period. Where the two countries have a tax treaty, its residence article settles which one counts as your residence for treaty purposes, using the order HMRC describes: permanent home, centre of vital interests, habitual abode, nationality, then agreement between the tax authorities. Without a treaty, any relief depends on each country's domestic rules."
+    },
+    {
+      "q": "Do days of arrival and departure count under the US substantial presence test?",
+      "a": "Generally yes. The IRS treats you as present on any day you are physically in the United States at any time during that day. It lists exceptions: regular commuting days from Canada or Mexico, transits of under 24 hours between two places outside the US, days as a crew member of a foreign vessel, days as an exempt individual, and days you couldn't leave because of a medical condition that arose in the US. Excluding exempt or medical days needs Form 8843."
+    },
+    {
+      "q": "Is the 183-day treaty rule the same as being non-resident?",
+      "a": "No. The 183 days in a treaty's employment article only decide whether the country where you work may tax that salary. HMRC's summary of the OECD-style rule also requires that you are not resident there, that your employer is not resident there, and that no local branch of the employer bears the cost. Your residence is decided separately, under each country's law and the treaty's residence article."
+    },
+    {
+      "q": "Which records help prove where I was resident?",
+      "a": "In our reading, dated evidence of where you slept and lived: passport stamps or a travel log, flight bookings, leases, employment contracts and registrations with local authorities. For US treaty claims abroad, the IRS tax treaties page points to Form 8802, the application for US residency certification, and to Form 6166, the certification of US tax residency that foreign tax authorities sometimes ask for. A tax adviser can say what a particular country expects."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RDR3: Statutory Residence Test (SRT) notes",
+      "publisher": "HM Revenue & Customs (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "U.S. citizens and resident aliens abroad",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Foreign earned income exclusion: physical presence test",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-physical-presence-test",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Determining an individual's tax residency status",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/determining-an-individuals-tax-residency-status",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Substantial presence test",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Closer connection exception to the substantial presence test",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/closer-connection-exception-to-the-substantial-presence-test",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Income Tax Assessment Act 1936, section 6(1) (compilation in force from October 1, 2026)",
+      "publisher": "Federal Register of Legislation (Australian Government)",
+      "url": "https://www.legislation.gov.au/C1936A00027/2026-10-01/2026-10-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Einkommensteuergesetz (EStG) § 1 Steuerpflicht",
+      "publisher": "Federal Ministry of Justice (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/estg/__1.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Abgabenordnung (AO) § 8 Wohnsitz",
+      "publisher": "Federal Ministry of Justice (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/ao_1977/__8.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Abgabenordnung (AO) § 9 Gewöhnlicher Aufenthalt",
+      "publisher": "Federal Ministry of Justice (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/ao_1977/__9.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "INTM154020: Double taxation agreements: residence: dual residents",
+      "publisher": "HM Revenue & Customs (GOV.UK)",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual/intm154020",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "2001 UK-USA Double Taxation Convention as amended by the 2002 protocol (in force)",
+      "publisher": "HM Revenue & Customs (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/usa-tax-treaties/2001-uk-usa-double-taxation-convention-as-amended-by-the-2002-protocol-in-force",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Tax treaties",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/tax-treaties",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "INTM153170: Description of double taxation agreements: dependent personal services (employment)",
+      "publisher": "HM Revenue & Customs (GOV.UK)",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual/intm153170",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Independent check December 23, 2026: every source re-opened. Page dates: RDR3 updated June 11, 2026 (GOV.UK change history: 'Temporary non-residence' section added); IRS US citizens abroad 20-Oct-2026; IRS determining residency 15-Dec-2026; IRS substantial presence test 14-Mar-2026; IRS closer connection 16-Jul-2026; IRS tax treaties 15-Dec-2026.",
+    "UK: 183 days, 16/46/91-day automatic overseas tests, four ties for arrivers and Table B (46-90 all 4; 91-120 at least 3; over 120 at least 2) from RDR3; Table A (leavers) is stricter.",
+    "US: substantial presence test (31 days; 183 weighted 1, 1/3, 1/6; IRS example 120+40+20=180), excluded days incl. foreign-vessel crew, Form 8843; closer connection conditions and Form 8840; 330 full days and midnight-to-midnight full day from the physical presence test page.",
+    "Illustrative example 60/120/150 days -> 150 + 40 + 10 = 200 is our own arithmetic (rechecked).",
+    "Australia: ITAA 1936 s 6(1) 'resident or resident of Australia', Compilation No. 193, compilation date October 1, 2026. ATO residency page returned HTTP 403 again on December 23, 2026; the 'in our reading' paragraph is our interpretation of the Act only.",
+    "Germany: EStG s 1(1), AO s 8 and s 9 checked on gesetze-im-internet.de (site loads intermittently). 'Resident from the move' labeled our reading.",
+    "Canada NOT covered: canada.ca (CRA 'Determining your residency status' and Income Tax Folio S5-F1-C1) failed again on December 23, 2026 (no response from the server through the proxy, also over HTTP/1.1). Add a short Canada section (sojourning 183 days, residential ties) when the CRA page opens.",
+    "OECD Model: oecd.org not used. No OECD article numbers or wording are stated; the tie-breaker order and the four employment conditions come from HMRC INTM154020 and INTM153170, which describe the OECD Model, and from the 2001 UK-US convention on GOV.UK (Art. 1(4) saving clause, Art. 4(4) tie-breaker, Art. 14(2) 183 days in any twelve-month period commencing or ending in the taxable year)."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

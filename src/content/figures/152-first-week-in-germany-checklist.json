@@ -1,0 +1,145 @@
+{
+  "article": "152-first-week-in-germany-checklist",
+  "figures": [
+    {
+      "label": "Registration deadline",
+      "quote": "sets the deadline: two weeks after moving in",
+      "value": "14 days (two weeks)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gesetze-im-internet.de/bmg/__17.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Federal Registration Act"
+    },
+    {
+      "label": "Registration fee in Munich",
+      "quote": "registration there is free",
+      "value": "free",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://stadt.muenchen.de/service/info/hauptabteilung-ii-buergerangelegenheiten/1063475/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "City fee schedules can change"
+    },
+    {
+      "label": "Late registration fine",
+      "quote": "allows a fine of up to €1,000",
+      "value": "up to EUR 1,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gesetze-im-internet.de/bmg/__54.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory maximum; changes only by legislation"
+    },
+    {
+      "label": "Three-month exception for people living abroad",
+      "quote": "only have to register once a stay passes three months",
+      "value": "3 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gesetze-im-internet.de/bmg/__27.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory exception"
+    },
+    {
+      "label": "Tax ID letter wait in Munich",
+      "quote": "about two to four weeks after a first registration",
+      "value": "2-4 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://stadt.muenchen.de/service/info/hauptabteilung-ii-buergerangelegenheiten/1063475/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Processing times vary"
+    },
+    {
+      "label": "Ask BZSt after three months",
+      "quote": "If nothing has arrived after three months",
+      "value": "3 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bzst.de/EN/Private_individuals/Tax_identification_number/FAQ/faq_tin_node.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Agency guidance can change"
+    },
+    {
+      "label": "Late health insurance surcharge",
+      "quote": "dropping to one-sixth of a premium a month from the sixth month",
+      "value": "1 monthly premium per month; 1/6 from month 6",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gesetze-im-internet.de/vvg_2008/__193.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory rule"
+    },
+    {
+      "label": "Compulsory insurance earnings limit 2026",
+      "quote": "sets the 2026 compulsory insurance earnings limit at €77,400 a year",
+      "value": "EUR 77,400 (2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/beitraege",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Reset every January 1 (Bundesregierung: values set anew each year); 2027 value not yet checked on an official page"
+    },
+    {
+      "label": "Health fund binding period",
+      "quote": "are normally bound to their choice for 12 months",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wahl-und-wechsel-der-krankenkasse",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory minimum binding period"
+    },
+    {
+      "label": "Residence permit application window for visa-free nationals",
+      "quote": "within 90 days of entry",
+      "value": "90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gesetze-im-internet.de/aufenthv/__41.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Residence Ordinance; changes only by regulation"
+    },
+    {
+      "label": "EU job seekers' right of residence",
+      "quote": "job seekers have it for up to six months",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gesetze-im-internet.de/freiz_gg_eu_2004/__2.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory rule"
+    },
+    {
+      "label": "Basic account decision period",
+      "quote": "A bank has ten business days from a complete application",
+      "value": "10 business days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bafin.de/EN/verbraucherinnen-verbraucher/themen-finanzprodukte/konten-zahlungen/konten/basiskonto/basiskonto_en.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Payment Accounts Act"
+    },
+    {
+      "label": "Broadcasting fee",
+      "quote": "The current fee for a private household is €18.36 a month",
+      "value": "EUR 18.36 a month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rundfunkbeitrag.de/welcome/englisch/index_ger.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by the federal states per fee period; changes need state treaties"
+    },
+    {
+      "label": "Foreign license validity",
+      "quote": "keep driving for six months after taking up normal residence",
+      "value": "6 months (+ up to 6 if staying no more than 12 months)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gesetze-im-internet.de/fev_2010/__29.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Driving License Ordinance"
+    }
+  ]
+}
