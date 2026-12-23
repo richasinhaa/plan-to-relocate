@@ -6,7 +6,7 @@ import { ArrowUp, ArrowUpRight, Banknote, BookOpen, ChevronDown, Laptop, Mail, P
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Rich, safeHref } from "./rich-text";
 
-type Msg = { role: "user" | "assistant"; content: string };
+type Msg = { role: "user" | "assistant"; content: string; at?: number }; // at: when sent, shown in the visitor's local time
 
 const STORE = "ptr_romi_chat";
 
@@ -397,7 +397,7 @@ export function RomiChat() {
   async function send(text: string) {
     const q = text.trim();
     if (!q || busy) return;
-    const history: Msg[] = [...msgs, { role: "user", content: q }];
+    const history: Msg[] = [...msgs, { role: "user", content: q, at: Date.now() }];
     setMsgs([...history, { role: "assistant", content: "" }]);
     setInput("");
     setBusy(true);
@@ -407,18 +407,19 @@ export function RomiChat() {
       const res = await fetch("/api/chat/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ messages: history, conversationId: (convoId.current ??= newId()), path: window.location.pathname }),
+        body: JSON.stringify({ messages: history.map(({ role, content }) => ({ role, content })), conversationId: (convoId.current ??= newId()), path: window.location.pathname }),
         signal: abort.current.signal,
       });
       if (!res.body) throw new Error("no body");
       const reader = res.body.getReader();
       const dec = new TextDecoder();
       let acc = "";
+      const replyAt = Date.now();
       for (;;) {
         const { done, value } = await reader.read();
         if (done) break;
         acc += dec.decode(value, { stream: true });
-        setMsgs([...history, { role: "assistant", content: acc }]);
+        setMsgs([...history, { role: "assistant", content: acc, at: replyAt }]);
       }
       if (!acc.trim()) setMsgs([...history, { role: "assistant", content: "I seem to have lost my train of thought somewhere over the Atlantic. 🌊 Try asking again?" }]);
     } catch (e) {
@@ -561,7 +562,7 @@ export function RomiChat() {
               <div className="space-y-4 px-4 py-5">
                 {msgs.map((m, i) =>
                   m.role === "user" ? (
-                    <Bubble key={i} idx={i} role="user">
+                    <Bubble key={i} idx={i} at={m.at} role="user">
                       {m.content}
                     </Bubble>
                   ) : m.content ? (
@@ -569,7 +570,7 @@ export function RomiChat() {
                       const streaming = busy && i === msgs.length - 1;
                       const { text, location, contactUs } = splitOffer(m.content);
                       return (
-                        <Bubble key={i} idx={i} role="assistant">
+                        <Bubble key={i} idx={i} at={streaming ? undefined : m.at} role="assistant">
                           <Rich text={text} />
                           {!streaming && <GuideCards text={text} />}
                           {!streaming && location && !offers[i] && (
@@ -677,18 +678,25 @@ export function RomiChat() {
   );
 }
 
-function Bubble({ role, idx, children }: { role: "user" | "assistant"; idx?: number; children: ReactNode }) {
+/** Time a message was sent, in the visitor's own time zone and clock format. */
+const clock = (at: number) => new Date(at).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" });
+
+function Bubble({ role, idx, at, children }: { role: "user" | "assistant"; idx?: number; at?: number; children: ReactNode }) {
   if (role === "user") {
     return (
-      <div data-msg={idx} className="flex justify-end">
+      <div data-msg={idx} className="flex flex-col items-end">
         <div className="max-w-[82%] whitespace-pre-wrap rounded-[20px] rounded-br-md bg-navy-900 px-4 py-2.5 text-white">{children}</div>
+        {at && <time className="mr-1 mt-1 text-[11px] text-slate-400">{clock(at)}</time>}
       </div>
     );
   }
   return (
     <div data-msg={idx} className="flex items-end gap-2">
-      <Avatar size={28} className="mb-0.5" />
-      <div className="min-w-0 max-w-[85%] rounded-[20px] rounded-bl-md bg-slate-100 px-4 py-2.5 text-slate-800">{children}</div>
+      <Avatar size={28} className={at ? "mb-5" : "mb-0.5"} />
+      <div className="flex min-w-0 max-w-[85%] flex-col items-start">
+        <div className="min-w-0 max-w-full rounded-[20px] rounded-bl-md bg-slate-100 px-4 py-2.5 text-slate-800">{children}</div>
+        {at && <time className="ml-1 mt-1 text-[11px] text-slate-400">{clock(at)}</time>}
+      </div>
     </div>
   );
 }

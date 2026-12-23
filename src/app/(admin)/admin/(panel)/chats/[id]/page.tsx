@@ -1,10 +1,10 @@
+import { LocalTime } from "@/components/local-time";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AdminPage, Button, Panel } from "@/components/admin/ui";
 import { Rich } from "@/components/chat/rich-text";
 import { prisma } from "@/lib/db";
 import { can, requireUser } from "@/lib/auth";
-import { when } from "@/lib/chat/when";
 import { deleteChat, setChatRead } from "../actions";
 
 export default async function ChatTranscript({ params }: { params: Promise<{ id: string }> }) {
@@ -15,14 +15,13 @@ export default async function ChatTranscript({ params }: { params: Promise<{ id:
   // Opening a chat marks it read, which clears it from the inbox bubble.
   if (!chat.read) await prisma.chatConversation.update({ where: { id }, data: { read: true } });
   const leads = await prisma.lead.findMany({ where: { chatConversationId: id }, orderBy: { createdAt: "asc" } });
-  const now = new Date();
 
   return (
     <AdminPage
       title="Chat with Romi"
       intro={
         <>
-          Started {when(chat.createdAt, now)} UTC{chat.pagePath ? <> on <a href={chat.pagePath} target="_blank" className="underline">{chat.pagePath}</a></> : null} · {chat.messageCount} messages · last message {when(chat.lastMessageAt, now)}
+          Started <LocalTime date={chat.createdAt} />{chat.pagePath ? <> on <a href={chat.pagePath} target="_blank" className="underline">{chat.pagePath}</a></> : null} · {chat.messageCount} messages · last message <LocalTime date={chat.lastMessageAt} />
         </>
       }
       actions={
@@ -38,7 +37,7 @@ export default async function ChatTranscript({ params }: { params: Promise<{ id:
           <p className="font-semibold text-slate-900">📬 {l.name} asked for more on {l.toCity} by email</p>
           <p className="mt-1 text-sm">
             <a href={`mailto:${l.email}?subject=${encodeURIComponent(`More on ${l.toCity ?? "your move"} – PlanToRelocate`)}`} className="text-navy-700 underline">{l.email}</a>
-            <span className="text-slate-500"> · {when(l.createdAt, now)} · {l.status.toLowerCase()}{l.updatesConsent ? " · wants guide updates" : ""} · </span>
+            <span className="text-slate-500"> · <LocalTime date={l.createdAt} /> · {l.status.toLowerCase()}{l.updatesConsent ? " · wants guide updates" : ""} · </span>
             <Link href={`/admin/leads/?tab=chat#${l.id}`} className="underline">open lead</Link>
           </p>
         </Panel>
@@ -53,7 +52,7 @@ export default async function ChatTranscript({ params }: { params: Promise<{ id:
             return m.role === "USER" ? (
               <div key={m.id} className="flex flex-col items-end">
                 <div className="max-w-[85%] whitespace-pre-wrap rounded-2xl rounded-br-sm bg-navy-900 px-3.5 py-2.5 text-white">{text}</div>
-                <div className="mt-1 text-xs text-slate-500">Visitor · {when(m.createdAt, now)}{m.pagePath && m.pagePath !== chat.pagePath ? ` · on ${m.pagePath}` : ""}</div>
+                <div className="mt-1 text-xs text-slate-500">Visitor · <LocalTime date={m.createdAt} />{m.pagePath && m.pagePath !== chat.pagePath ? ` · on ${m.pagePath}` : ""}</div>
               </div>
             ) : (
               <div key={m.id} className="flex flex-col items-start">
@@ -63,7 +62,7 @@ export default async function ChatTranscript({ params }: { params: Promise<{ id:
                   {contactUs && <p className="mt-2 text-xs font-semibold text-navy-700">✉️ Offered the contact form</p>}
                   {gaps.length > 0 && <p className="mt-2 text-xs font-semibold text-sky-800">🗺️ Not covered yet: {gaps.join(", ")} (team emailed)</p>}
                 </div>
-                <div className="mt-1 text-xs text-slate-500">Romi · {when(m.createdAt, now)}</div>
+                <div className="mt-1 text-xs text-slate-500">Romi · <LocalTime date={m.createdAt} /></div>
               </div>
             );
           })}
