@@ -1,5 +1,5 @@
 import OpenAI from "openai";
-import { loadGuides, search } from "@/lib/chat/guides";
+import { loadGuides, loadPlaces, search, terms } from "@/lib/chat/guides";
 import { excerptsBlock, systemPrompt } from "@/lib/chat/prompt";
 import { conversationId, logAssistantMessage, logUserMessage, pagePath } from "@/lib/chat/log";
 import { ipHash } from "@/lib/visitor";
@@ -9,8 +9,8 @@ export const runtime = "nodejs";
 
 // Fast, low-cost model for chat. Override with OPENAI_MODEL in the environment without a code change.
 const MODEL = process.env.OPENAI_MODEL || "gpt-5.4-mini";
-// Reasoning effort keeps replies quick. Set OPENAI_REASONING_EFFORT="off" for a model that does not take it.
-const EFFORT = (process.env.OPENAI_REASONING_EFFORT || "low") as OpenAI.ReasoningEffort | "off";
+// "medium" lets Romi follow the conversation and pick the right guides; "low" is quicker. "off" for models without it.
+const EFFORT = (process.env.OPENAI_REASONING_EFFORT || "medium") as OpenAI.ReasoningEffort | "off";
 const MAX_HISTORY = 12; // messages kept from the conversation
 const MAX_CHARS = 1000; // per visitor message
 const WINDOW_MS = 10 * 60 * 1000;
@@ -63,11 +63,13 @@ export async function POST(req: Request) {
   const key = hash ?? "anon";
   if (limited(key)) return text("Whoa, you're moving faster than a connecting flight at Heathrow! ✈️ Give me a few minutes to catch my breath, then ask away.", 429);
 
-  const guides = await loadGuides();
+  const [guides, places] = await Promise.all([loadGuides(), loadPlaces()]);
   // Search on the latest question plus the one before it, so follow-ups like "and the rent there?" keep their context.
   const userTurns = msgs.filter((m) => m.role === "user").map((m) => m.content);
   const query = userTurns.slice(-2).join(" ");
-  let hits = search(guides, userTurns[userTurns.length - 1], 5);
+  const latest = userTurns[userTurns.length - 1];
+  // A short follow-up ("add Paris", "and the rent?") means little alone: search it with the turn before.
+  let hits = search(guides, terms(latest).length < 4 ? query : latest, 5);
   if (hits.length < 3) {
     const more = search(guides, query, 5).filter((h) => !hits.some((x) => x.guide.url === h.guide.url));
     hits = [...hits, ...more].slice(0, 5);
@@ -79,7 +81,7 @@ export async function POST(req: Request) {
   if (convo) await logUserMessage(convo, last.content, pagePath((body as { path?: unknown }).path), hash);
   // The system prompt goes first and is identical for every visitor, so OpenAI's automatic prompt caching reuses it.
   const messages: OpenAI.Chat.ChatCompletionMessageParam[] = [
-    { role: "system", content: systemPrompt(guides) },
+    { role: "system", content: systemPrompt(guides, places) },
     ...msgs.slice(0, -1).map((m) => ({ role: m.role, content: m.content })),
     {
       role: "user",

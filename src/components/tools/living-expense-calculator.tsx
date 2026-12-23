@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { EmailResults } from "./email-results";
 import { Plus, Trash2 } from "lucide-react";
 import { calculateLivingBudget, type ExpenseLine } from "@/lib/tools/living-budget";
 import { formatMoney, formatPercent } from "@/lib/format";
@@ -123,6 +124,18 @@ export function LivingExpenseCalculator({ cityName, cityCurrency, prefill }: { c
             </div>
           ))}
         </div>
+        {result.totalExpenses > 0 && (
+          <EmailResults
+            tool="salary-living-expense-calculator"
+            heading={`${cityName ? `${cityName}: ` : ""}${money(result.surplus)} left each month`}
+            rows={[
+              ...(num(income) > 0 ? [{ label: "Monthly take-home pay", value: money(num(income)) }] : []),
+              ...lines.filter((l) => num(l.amount) > 0).map((l) => ({ label: l.label || "Other", value: money(num(l.amount)) })),
+              { label: "Total costs", value: money(result.totalExpenses) },
+              { label: "Left each month", value: money(result.surplus) },
+            ]}
+          />
+        )}
         {result.notes.length > 0 && (
           <ul className="space-y-2 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
             {result.notes.map((n) => (

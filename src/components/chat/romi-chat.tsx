@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUp, ArrowUpRight, Banknote, BookOpen, ChevronDown, Laptop, Mail, PiggyBank, Shuffle, SquarePen, Users, Wallet, X, type LucideIcon } from "lucide-react";
+import { ArrowUp, ArrowUpRight, Banknote, BookOpen, ChevronDown, Laptop, Mail, PiggyBank, RotateCcw, Send, Shuffle, Users, Wallet, X, type LucideIcon } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Rich, safeHref } from "./rich-text";
 
@@ -69,16 +69,92 @@ function Avatar({ size, className = "" }: { size: number; className?: string }) 
 }
 
 /** Pulls Romi's [[email:Place]] marker out of a reply; also hides a half-streamed marker. */
-function splitOffer(text: string): { text: string; location: string | null } {
+function splitOffer(text: string): { text: string; location: string | null; contactUs: boolean } {
   let location: string | null = null;
+  let contactUs = false;
   const out = text
+    .replace(/\[\[contact\]\]/g, () => {
+      contactUs = true;
+      return "";
+    })
     .replace(/\[\[email:\s*([^\]\n]{1,80})\]\]/g, (_, loc: string) => {
       location = loc.trim();
       return "";
     })
     .replace(/\[\[[^\]\n]*\]?$/, "")
     .trimEnd();
-  return { text: out, location };
+  return { text: out, location, contactUs };
+}
+
+/** "Message the team" form, shown when Romi offers to pass on an enquiry. */
+function ContactCard({ conversationId, contact, onDone }: { conversationId: () => string; contact: Contact; onDone: (state: Offer, contact?: Contact) => void }) {
+  const [name, setName] = useState(contact.name);
+  const [email, setEmail] = useState(contact.email);
+  const [message, setMessage] = useState("");
+  const [state, setState] = useState<"idle" | "sending" | "sent">("idle");
+  const [error, setError] = useState("");
+
+  async function submit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setState("sending");
+    setError("");
+    const website = String(new FormData(e.currentTarget).get("website") ?? "");
+    try {
+      const res = await fetch("/api/chat/contact/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ conversationId: conversationId(), name, email, message, website, path: window.location.pathname }),
+      });
+      const data = (await res.json()) as { ok?: boolean; error?: string };
+      if (!data.ok) throw new Error(data.error || "Something went wrong. Please try again.");
+      setState("sent");
+      onDone("sent", { name, email });
+    } catch (err) {
+      setError((err as Error).message);
+      setState("idle");
+    }
+  }
+
+  if (state === "sent")
+    return (
+      <div className="romi-pop mt-3 flex gap-2.5 rounded-2xl bg-emerald-50 p-3 text-[13px] leading-snug text-emerald-900 ring-1 ring-emerald-200">
+        <Send className="mt-0.5 h-4 w-4 shrink-0" />
+        <p>Message sent, {name.split(" ")[0]}! A real person on our team will reply to <strong>{email}</strong>, usually within a couple of working days.</p>
+      </div>
+    );
+
+  const input = "romi-field w-full rounded-xl border-0 bg-slate-50 px-3 py-2 text-[14px] text-navy-900 ring-1 ring-slate-200 outline-none transition placeholder:text-slate-400 focus:bg-white focus:ring-2 focus:ring-navy-900/20 focus-visible:outline-none";
+  return (
+    <form onSubmit={submit} className="romi-pop mt-3 space-y-2 rounded-2xl bg-white p-3.5 shadow-sm ring-1 ring-slate-200">
+      <div className="flex items-center gap-2.5 pb-1">
+        <span className="grid h-8 w-8 place-items-center rounded-lg bg-navy-900/5 text-navy-900">
+          <Send className="h-4 w-4" />
+        </span>
+        <div className="leading-tight">
+          <p className="text-[13.5px] font-semibold text-navy-900">Message the PlanToRelocate team</p>
+          <p className="text-[12px] text-slate-500">A real person replies by email</p>
+        </div>
+      </div>
+      <input name="name" value={name} onChange={(e) => setName(e.target.value)} placeholder="Your name" aria-label="Your name" autoComplete="name" maxLength={80} required className={input} />
+      <input name="email" type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Your email" aria-label="Your email" autoComplete="email" maxLength={200} required className={input} />
+      <textarea name="message" value={message} onChange={(e) => setMessage(e.target.value)} placeholder="How can we help?" aria-label="Your message" rows={3} maxLength={3000} required className={`${input} resize-none`} />
+      <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+        <input name="website" tabIndex={-1} autoComplete="off" />
+      </div>
+      {error && <p role="alert" className="text-[12.5px] text-red-700">{error}</p>}
+      <div className="flex items-center gap-2 pt-0.5">
+        <button disabled={state === "sending"} className="rounded-full bg-navy-900 px-4 py-2 text-[13px] font-semibold text-white transition hover:bg-navy-700 disabled:opacity-60">
+          {state === "sending" ? "Sending…" : "Send message"}
+        </button>
+        <button type="button" onClick={() => onDone("dismissed")} className="rounded-full px-3 py-2 text-[13px] font-medium text-slate-500 hover:bg-slate-100">
+          Not now
+        </button>
+      </div>
+      <p className="text-[11px] leading-snug text-slate-400">
+        Used only to reply to you. <Link href="/privacy-policy/" className="underline hover:text-slate-600">Privacy policy</Link>
+      </p>
+    </form>
+  );
 }
 
 type Offer = "sent" | "dismissed";
@@ -129,7 +205,7 @@ function EmailCard({
       <div className="romi-pop mt-3 flex gap-2.5 rounded-2xl bg-emerald-50 p-3 text-[13px] leading-snug text-emerald-900 ring-1 ring-emerald-200">
         <Mail className="mt-0.5 h-4 w-4 shrink-0" />
         <p>
-          Done, {name.split(" ")[0]}! The team will send more on <strong>{place}</strong> to <strong>{email}</strong>. Keep an eye on your inbox (and spam folder, just in case).
+          Done, {name.split(" ")[0]}! More on <strong>{place}</strong> and your free checklist are on their way to <strong>{email}</strong>. Check your inbox (and spam folder, just in case).
         </p>
       </div>
     );
@@ -144,7 +220,7 @@ function EmailCard({
         </span>
         <div className="leading-tight">
           <p className="text-[13.5px] font-semibold text-navy-900">More on {place || "this place"}, by email</p>
-          <p className="text-[12px] text-slate-500">We&apos;ll send it to your inbox</p>
+          <p className="text-[12px] text-slate-500">Plus a free printable moving checklist 🎁</p>
         </div>
       </div>
       <input name="name" value={name} onChange={(e) => setName(e.target.value)} placeholder="Your name" aria-label="Your name" autoComplete="name" maxLength={80} required className={input} />
@@ -154,7 +230,7 @@ function EmailCard({
       <input name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
       <label className="flex items-center gap-2 pt-0.5 text-[12.5px] text-slate-600">
         <input type="checkbox" checked={updates} onChange={(e) => setUpdates(e.target.checked)} className="h-3.5 w-3.5 accent-orange-600" />
-        Also send me occasional guide updates
+        Also send me new guides and checklists
       </label>
       {error && <p className="text-[12.5px] text-red-700">{error}</p>}
       <div className="flex items-center gap-2 pt-1">
@@ -375,9 +451,15 @@ export function RomiChat() {
               <p className="text-[15px] font-semibold text-navy-900">Romi</p>
               <p className="truncate text-[12px] text-slate-500">{busy ? "Typing…" : "Online · replies in seconds"}</p>
             </div>
-            <button onClick={reset} title="New chat" aria-label="Start a new conversation" className="grid h-9 w-9 place-items-center rounded-full text-slate-500 transition hover:bg-slate-100 hover:text-navy-900">
-              <SquarePen className="h-[18px] w-[18px]" />
-            </button>
+            {msgs.length > 0 && (
+              <button
+                onClick={reset}
+                aria-label="Clear chat and start again"
+                className="inline-flex h-9 items-center gap-1.5 rounded-full px-3 text-[13px] font-medium text-slate-600 ring-1 ring-slate-200 transition hover:bg-slate-50 hover:text-navy-900"
+              >
+                <RotateCcw className="h-3.5 w-3.5" /> Clear chat
+              </button>
+            )}
             <button onClick={() => setOpen(false)} aria-label="Close chat" className="grid h-9 w-9 place-items-center rounded-full text-slate-500 transition hover:bg-slate-100 hover:text-navy-900">
               <X className="h-5 w-5" />
             </button>
@@ -412,6 +494,12 @@ export function RomiChat() {
                 >
                   <Shuffle className="h-3.5 w-3.5" /> Surprise me with a city
                 </button>
+                <button
+                  onClick={() => setMsgs([{ role: "assistant", content: "Happy to put you in touch with the humans behind the guides! 🙌 Leave your details and a short message, and the team will reply by email.\n[[contact]]" }])}
+                  className="mx-auto mt-1 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px] font-medium text-slate-600 transition hover:bg-white hover:text-orange-700 hover:shadow-sm"
+                >
+                  <Send className="h-3.5 w-3.5" /> Contact the team
+                </button>
               </div>
             ) : (
               <div className="space-y-4 px-4 py-5">
@@ -423,7 +511,7 @@ export function RomiChat() {
                   ) : m.content ? (
                     (() => {
                       const streaming = busy && i === msgs.length - 1;
-                      const { text, location } = splitOffer(m.content);
+                      const { text, location, contactUs } = splitOffer(m.content);
                       return (
                         <Bubble key={i} role="assistant">
                           <Rich text={text} />
@@ -440,6 +528,22 @@ export function RomiChat() {
                                 else setOffers((o) => ({ ...o, [i]: state }));
                               }}
                             />
+                          )}
+                          {!streaming && contactUs && !offers[i] && (
+                            <ContactCard
+                              conversationId={() => (convoId.current ??= newId())}
+                              contact={contact}
+                              onDone={(state, c) => {
+                                if (c) setContact(c);
+                                if (state === "sent") setTimeout(() => setOffers((o) => ({ ...o, [i]: state })), 6000);
+                                else setOffers((o) => ({ ...o, [i]: state }));
+                              }}
+                            />
+                          )}
+                          {offers[i] === "sent" && contactUs && (
+                            <p className="mt-2 flex items-center gap-1.5 text-[12.5px] font-medium text-emerald-700">
+                              <Send className="h-3.5 w-3.5" /> Your message is with the team
+                            </p>
                           )}
                           {offers[i] === "sent" && location && (
                             <p className="mt-2 flex items-center gap-1.5 text-[12.5px] font-medium text-emerald-700">

@@ -2,6 +2,8 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { LeadCta } from "@/components/lead-cta";
+import { ChecklistOffer } from "@/components/checklist-offer";
+import { magnetInfoFor } from "@/lib/magnet-info";
 import { CalculatorCta } from "@/components/calculator-cta";
 import { SeriesBadge, SeriesNav } from "@/components/article/series-nav";
 import { ArticleCard, Container, Disclaimer, LinkCard } from "@/components/ui";
@@ -90,6 +92,10 @@ export default async function ArticlePage({ params }: Props) {
   const url = absoluteUrl(path);
 
   const related = await relatedArticles(a);
+  const country = a.countries.length === 1 ? a.countries[0] : undefined;
+  const city = a.cities.length === 1 ? a.cities[0] : undefined;
+  const magnet = magnetInfoFor(`${a.title} ${a.metaDescription ?? ""}`);
+  const placeName = city?.name ?? country?.name;
 
   return (
     <Container>
@@ -136,6 +142,8 @@ export default async function ArticlePage({ params }: Props) {
           <Prose markdown={first} className="mt-8" />
           {second && (
             <>
+              <ChecklistOffer compact magnet={magnet} to={country?.slug} city={city?.name} className="my-10"
+                headline={placeName ? `Moving to ${placeName}? Get the free ${magnet.title}` : undefined} />
               <AdSlot position="article-mid" path={path} disabled={a.adsDisabled} />
               <Prose markdown={second} />
             </>
@@ -152,6 +160,9 @@ export default async function ArticlePage({ params }: Props) {
               ? "Immigration rules change often. This is a summary for general information: always check the official government source linked above before making plans."
               : "General information only. Not financial, tax, legal or immigration advice."}
           </Disclaimer>
+
+          <ChecklistOffer magnet={magnet} to={country?.slug} city={city?.name} className="mt-10"
+            headline={placeName ? `Planning your move to ${placeName}? Take the free ${magnet.title} with you` : undefined} />
 
           <LeadCta className="mt-10" to={a.countries.length === 1 ? a.countries[0].slug : undefined} toName={a.countries.length === 1 ? a.countries[0].name : undefined} />
 

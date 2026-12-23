@@ -7,6 +7,7 @@ import type { Rate } from "@/lib/tools/currency";
 import { CATEGORY_LABELS } from "@/lib/site";
 import { formatDate, formatMoney } from "@/lib/format";
 import { CurrencySelect } from "./fields";
+import { EmailResults } from "./email-results";
 import { CityPicker, type PickerCity } from "./city-picker";
 
 export type CityOption = { slug: string; name: string; currency: string; figures: Figure[] };
@@ -194,6 +195,19 @@ export function CityComparison({
         {missingRate && " Some prices can't be converted because an exchange rate is missing."} For costs, red means the second city is
         more expensive; earnings are shown without color.
       </p>
+
+      {ca && cb && both.length > 0 && (
+        <div className="max-w-md">
+          <EmailResults
+            tool="city-comparison"
+            heading={`${ca.name} vs ${cb.name} (${currency})`}
+            rows={both.slice(0, 38).map((r) => ({
+              label: r.label,
+              value: `${formatMoney(r.a!, currency)} vs ${formatMoney(r.b!, currency)}${r.diff === null ? "" : ` (${r.diff > 0 ? "+" : ""}${(r.diff * 100).toFixed(0)}%)`}`,
+            }))}
+          />
+        </div>
+      )}
 
       {ca && cb && (
         <section aria-labelledby="cmp-sources" className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">

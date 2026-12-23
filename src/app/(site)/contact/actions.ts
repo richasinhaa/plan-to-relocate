@@ -4,6 +4,7 @@ import { createHash } from "node:crypto";
 import { headers } from "next/headers";
 import { prisma } from "@/lib/db";
 import { CAPTCHA_FAILED, captchaOk } from "@/lib/captcha";
+import { notifyTeam } from "@/lib/enquiry";
 
 const TOPICS = ["General", "Correction", "Privacy request", "Editorial", "Advertising", "Listing request"] as const;
 
@@ -37,5 +38,6 @@ export async function sendContactMessage(_prev: ContactState, fd: FormData): Pro
   }
 
   await prisma.contactMessage.create({ data: { name, email, topic, pageUrl, message, ipHash } });
+  await notifyTeam({ name, email, topic, message, from: pageUrl ?? "the contact page" });
   return { ok: true };
 }

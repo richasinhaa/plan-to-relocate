@@ -597,6 +597,8 @@ enum LeadKind {
   MOVE_HELP // "Get help with your move" request
   UPDATES // email updates signup only
   CHAT // asked Romi, the chat assistant, to email more about a location (toCity holds the location)
+  DOWNLOAD // gave an email for a free checklist (magnet holds its slug)
+  RESULTS // asked for a calculator's results by email (magnet holds the tool slug)
 }
 
 enum LeadStatus {
@@ -632,6 +634,8 @@ model Lead {
   adminNote      String?
   referredTo     String?
   chatConversationId String? // the Romi conversation the request came from
+  magnet         String? // checklist or tool slug for DOWNLOAD and RESULTS leads
+  emailedAt      DateTime? // when the automatic email (checklist, results, Romi follow-up) was sent
 
   @@index([status, createdAt])
   @@index([kind, createdAt])

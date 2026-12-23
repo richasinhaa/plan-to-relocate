@@ -1,6 +1,10 @@
 import { prisma } from "@/lib/db";
 import { conversationId } from "@/lib/chat/log";
 import { ipHash } from "@/lib/visitor";
+import { loadGuides, search } from "@/lib/chat/guides";
+import { magnetFor } from "@/lib/magnets";
+import { sendEmail, syncContact } from "@/lib/email";
+import { romiEmail } from "@/lib/email-templates";
 
 export const dynamic = "force-dynamic";
 
@@ -46,7 +50,7 @@ export async function POST(req: Request) {
     select: { id: true },
   });
   if (!dup) {
-    await prisma.lead.create({
+    const lead = await prisma.lead.create({
       data: {
         kind: "CHAT",
         name,
@@ -59,6 +63,14 @@ export async function POST(req: Request) {
         ipHash: ip,
       },
     });
+    // Email the visitor straight away: guides that fit what they asked Romi, and the matching free checklist.
+    const asked = await prisma.chatMessage.findMany({ where: { conversationId: convo, role: "USER" }, orderBy: { createdAt: "desc" }, take: 6, select: { content: true } });
+    const context = `${location} ${asked.map((m) => m.content).join(" ")}`;
+    const guides = search(await loadGuides(), `${location} ${location} ${context}`, 3).map((h) => ({ title: h.guide.title, url: h.guide.url }));
+    const place = /^your move$/i.test(location) ? "your move" : location;
+    const sent = await sendEmail(romiEmail(email, name, place, guides, magnetFor(context)));
+    if (sent) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
+    if (b.updates === true) await syncContact(email, name);
   }
   await prisma.chatConversation.update({ where: { id: convo }, data: { read: false, lastMessageAt: new Date() } });
   return reply({ ok: true });

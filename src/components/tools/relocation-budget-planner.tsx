@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { EmailResults } from "./email-results";
 import { Plus, Trash2 } from "lucide-react";
 import { calculateRelocationBudget } from "@/lib/tools/relocation-budget";
 import { formatMoney } from "@/lib/format";
@@ -138,6 +139,21 @@ export function RelocationBudgetPlanner() {
         </div>
         {r.monthsToSave === null && r.shortfall > 0 && (
           <p className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">Add a monthly savings amount to see how long it will take.</p>
+        )}
+        {r.total > 0 && (
+          <EmailResults
+            tool="relocation-budget-planner"
+            heading={`Total you need: ${money(r.total)}`}
+            rows={[
+              ...costs.filter((c) => num(c.amount) > 0).map((c) => ({ label: c.label || "Other", value: money(num(c.amount)) })),
+              { label: "Contingency", value: money(r.contingency) },
+              { label: "Deposit and upfront rent", value: money(r.housingUpfront) },
+              { label: "Emergency fund", value: money(r.emergencyFund) },
+              { label: "Total you need", value: money(r.total) },
+              { label: "Still to save", value: money(r.shortfall) },
+              ...(r.monthsToSave === null ? [] : [{ label: "Months to save", value: String(r.monthsToSave) }]),
+            ]}
+          />
         )}
       </div>
     </div>

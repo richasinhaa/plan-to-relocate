@@ -12,6 +12,14 @@ import { formatDate } from "@/lib/format";
 import type { ToolInfo } from "@/lib/tools/registry";
 import { toolContent } from "@/lib/tools/content";
 import { pageMetadata } from "@/lib/seo";
+import { ChecklistOffer } from "@/components/checklist-offer";
+import { magnetInfo } from "@/lib/magnet-info";
+import { PLANNER, magnetBySlug } from "@/lib/magnets";
+
+const TOOL_MAGNET: Record<string, string> = {
+  "salary-living-expense-calculator": "job-offer-abroad-checklist",
+  "city-comparison": "renting-abroad-checklist",
+};
 
 /** Metadata for a calculator page: the fact-checked content file's title and description when there is one. */
 export function toolMetadata(tool: ToolInfo, fallbackTitle: string, noindex = false) {
@@ -37,6 +45,7 @@ export function ToolShell({ tool, children, how }: { tool: ToolInfo; children: R
         meta={c?.factCheck ? <>Free, no sign-up · Guide checked {formatDate(c.factCheck.checkedOn)}</> : null}
       />
       {children}
+      <ChecklistOffer magnet={magnetInfo(magnetBySlug(TOOL_MAGNET[tool.slug]) ?? PLANNER)} className="mt-12 max-w-3xl" />
       <section className="mt-14 max-w-3xl">
         <h2 className="text-2xl font-bold">How this is calculated</h2>
         <div className="prose-ptr mt-3 !text-base">{how}</div>

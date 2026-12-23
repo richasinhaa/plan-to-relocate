@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LeadCta } from "@/components/lead-cta";
+import { ChecklistOffer } from "@/components/checklist-offer";
+import { magnetInfo } from "@/lib/magnet-info";
+import { PLANNER } from "@/lib/magnets";
 import { ArrowRight } from "lucide-react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { ArticleCard, Badge, Card, Container, Notice, PageHeader, PrimaryButton } from "@/components/ui";
@@ -170,7 +173,10 @@ export default async function CityPage({ params }: Props) {
         </aside>
       </div>
 
-      <LeadCta className="mt-12" to={c.country.slug} toName={c.name} />
+      <ChecklistOffer magnet={magnetInfo(PLANNER)} to={c.country.slug} city={c.name} className="mt-12"
+        headline={`Moving to ${c.name}? Get the free Relocation Planner`} />
+
+      <LeadCta className="mt-8" to={c.country.slug} toName={c.name} />
 
       <JsonLd
         data={{
