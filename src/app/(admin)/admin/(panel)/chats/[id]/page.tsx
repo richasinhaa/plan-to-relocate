@@ -47,7 +47,9 @@ export default async function ChatTranscript({ params }: { params: Promise<{ id:
         <div className="space-y-4 text-[15px] leading-relaxed">
           {chat.messages.map((m) => {
             const offered = /\[\[email:([^\]]*)\]\]/.exec(m.content)?.[1];
-            const text = m.content.replace(/\[\[email:[^\]]*\]\]/g, "").trim();
+            const gaps = [...m.content.matchAll(/\[\[gap:([^\]]*)\]\]/g)].map((g) => g[1]);
+            const contactUs = m.content.includes("[[contact]]");
+            const text = m.content.replace(/\[\[(email|gap):[^\]]*\]\]|\[\[contact\]\]/g, "").trim();
             return m.role === "USER" ? (
               <div key={m.id} className="flex flex-col items-end">
                 <div className="max-w-[85%] whitespace-pre-wrap rounded-2xl rounded-br-sm bg-navy-900 px-3.5 py-2.5 text-white">{text}</div>
@@ -58,6 +60,8 @@ export default async function ChatTranscript({ params }: { params: Promise<{ id:
                 <div className="max-w-[85%] rounded-2xl rounded-tl-sm bg-slate-100 px-3.5 py-2.5 text-slate-800">
                   <Rich text={text} />
                   {offered && <p className="mt-2 text-xs font-semibold text-orange-700">📬 Offered to email more on {offered}</p>}
+                  {contactUs && <p className="mt-2 text-xs font-semibold text-navy-700">✉️ Offered the contact form</p>}
+                  {gaps.length > 0 && <p className="mt-2 text-xs font-semibold text-sky-800">🗺️ Not covered yet: {gaps.join(", ")} (team emailed)</p>}
                 </div>
                 <div className="mt-1 text-xs text-slate-500">Romi · {when(m.createdAt, now)}</div>
               </div>

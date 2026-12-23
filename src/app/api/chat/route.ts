@@ -2,13 +2,14 @@ import OpenAI from "openai";
 import { loadGuides, loadPlaces, search, terms } from "@/lib/chat/guides";
 import { excerptsBlock, systemPrompt } from "@/lib/chat/prompt";
 import { conversationId, logAssistantMessage, logUserMessage, pagePath } from "@/lib/chat/log";
+import { gapsIn, notifyGaps } from "@/lib/chat/gaps";
 import { ipHash } from "@/lib/visitor";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 
-// Fast, low-cost model for chat. Override with OPENAI_MODEL in the environment without a code change.
-const MODEL = process.env.OPENAI_MODEL || "gpt-5.4-mini";
+// The full model follows conversations and answers beyond the guides far better than mini. Override with OPENAI_MODEL.
+const MODEL = process.env.OPENAI_MODEL || "gpt-5.4";
 // "medium" lets Romi follow the conversation and pick the right guides; "low" is quicker. "off" for models without it.
 const EFFORT = (process.env.OPENAI_REASONING_EFFORT || "medium") as OpenAI.ReasoningEffort | "off";
 const MAX_HISTORY = 12; // messages kept from the conversation
@@ -135,7 +136,13 @@ export async function POST(req: Request) {
         }
       } finally {
         controller.close();
-        if (convo && reply.trim()) await logAssistantMessage(convo, reply);
+        if (convo && reply.trim()) {
+          await logAssistantMessage(convo, reply);
+          // Places Romi flagged as not covered, and not already flagged earlier in this chat: tell the team.
+          const before = new Set(msgs.filter((m) => m.role === "assistant").flatMap((m) => gapsIn(m.content).map((g) => g.toLowerCase())));
+          const fresh = gapsIn(reply).filter((g) => !before.has(g.toLowerCase()));
+          if (fresh.length) await notifyGaps(fresh, last.content, convo).catch((e) => console.error("gap email failed", e));
+        }
       }
     },
   });

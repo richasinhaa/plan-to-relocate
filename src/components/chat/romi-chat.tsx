@@ -73,6 +73,7 @@ function splitOffer(text: string): { text: string; location: string | null; cont
   let location: string | null = null;
   let contactUs = false;
   const out = text
+    .replace(/\[\[gap:[^\]\n]*\]\]/g, "")
     .replace(/\[\[contact\]\]/g, () => {
       contactUs = true;
       return "";
