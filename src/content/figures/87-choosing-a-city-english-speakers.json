@@ -1,0 +1,145 @@
+{
+  "article": "87-choosing-a-city-english-speakers",
+  "figures": [
+    {
+      "label": "Montréal Island French FOLS",
+      "quote": "French was the first official language spoken by 58.4% of residents",
+      "value": "58.4%",
+      "asOf": "2021-05-11",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/220817/dq220817a-eng.htm",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Census result; next Canadian census language data due from the 2026 Census"
+    },
+    {
+      "label": "Quebec English FOLS share",
+      "quote": "whose first official language is English made up 13.0%",
+      "value": "13.0%",
+      "asOf": "2021-05-11",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/220817/dq220817a-eng.htm",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Census result; next Canadian census language data due from the 2026 Census"
+    },
+    {
+      "label": "Australia top home language other than English",
+      "quote": "led by Mandarin at 2.7% of the population",
+      "value": "2.7%",
+      "asOf": "2021-08-10",
+      "sourceUrl": "https://www.abs.gov.au/statistics/people/people-and-communities/cultural-diversity-census/2021",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "ABS 2026 Census results expected from 2027"
+    },
+    {
+      "label": "Australia born overseas",
+      "quote": "27.6% of Australia's population was born overseas",
+      "value": "27.6%",
+      "asOf": "2021-08-10",
+      "sourceUrl": "https://www.abs.gov.au/statistics/people/people-and-communities/cultural-diversity-census/2021",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "ABS 2026 Census results expected from 2027"
+    },
+    {
+      "label": "NL/SE know a foreign language",
+      "quote": "92.9% of Dutch adults and 95.8% of Swedes",
+      "value": "92.9% / 95.8%",
+      "asOf": "2022-12-31",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Foreign_language_skills_statistics",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-23",
+      "why": "Eurostat AES; page lists next update 2030, check yearly for new extraction"
+    },
+    {
+      "label": "Proficiency LU/LV/SE",
+      "quote": "68.8% of working-age adults in Luxembourg said they were proficient",
+      "value": "68.8% / 51.5% / 51.0%",
+      "asOf": "2022-12-31",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Foreign_language_skills_statistics",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-23",
+      "why": "Eurostat AES 2022"
+    },
+    {
+      "label": "Proficiency CZ/IT",
+      "quote": "only about 15% in Czechia and Italy",
+      "value": "about 15%",
+      "asOf": "2022-12-31",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Foreign_language_skills_statistics",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-23",
+      "why": "Eurostat AES 2022"
+    },
+    {
+      "label": "EU proficiency share",
+      "quote": "27.6% of adults who knew a foreign language rated themselves proficient",
+      "value": "27.6%",
+      "asOf": "2022-12-31",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Foreign_language_skills_statistics",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-23",
+      "why": "Eurostat AES 2022"
+    },
+    {
+      "label": "AES next update",
+      "quote": "the survey's next scheduled update, according to the Eurostat page, is 2030",
+      "value": "2030",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Foreign_language_skills_statistics",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-23",
+      "why": "Eurostat may reschedule"
+    },
+    {
+      "label": "UK settlement English level",
+      "quote": "English qualification at B1, B2, C1 or C2 level",
+      "value": "B1 or above",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/english-language",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Home Office can change settlement rules"
+    },
+    {
+      "label": "UK English exemptions",
+      "quote": "including the USA, Canada, Australia and New Zealand (Ireland for citizenship only)",
+      "value": "exempt nationalities list",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/english-language/exemptions",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Home Office can change the list"
+    },
+    {
+      "label": "Singapore EP minimum salary",
+      "quote": "Employment Pass candidates need to earn at least S$5,600 a month",
+      "value": "SGD 5,600/month",
+      "asOf": "2026-12-07",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-02",
+      "why": "Superseded for new applications from January 1, 2027 (S$6,000); rewrite the sentence then"
+    },
+    {
+      "label": "Singapore EP minimum from 2027",
+      "quote": "the minimum rises to S$6,000 a month for new applications from January 1, 2027",
+      "value": "S$6,000/month",
+      "asOf": "2026-11-03",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Takes effect January 1, 2027; confirm MOM pages updated"
+    },
+    {
+      "label": "BC MSP wait period",
+      "quote": "starts only after the rest of the month you become resident plus two more months",
+      "value": "rest of month + 2 months",
+      "asOf": "2026-06-04",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol/coverage-wait-period",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial health rule; can change by regulation"
+    }
+  ]
+}

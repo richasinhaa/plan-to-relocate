@@ -1,0 +1,100 @@
+{
+  "n": 88,
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "how-to-choose-a-country-to-move-to",
+  "title": "Gates before scores: how to choose a country to move to with a weighted matrix you fill in yourself",
+  "primaryKeyword": "how to choose a country to move to",
+  "secondaryKeywords": [
+    "which country should i move to",
+    "decision matrix for moving abroad",
+    "how to decide where to move abroad",
+    "criteria for choosing a country to live in",
+    "relocation decision worksheet"
+  ],
+  "metaTitle": "Choosing a country to move to: a weighted scoring worksheet",
+  "metaDescription": "How to choose a country to move to: three pass-or-fail gates, a weighted matrix you can copy, official sources for each score and a test of the result.",
+  "summary": "- Start with pass-or-fail gates: a legal route for every adult in the household, health care from the first month, and your own non-negotiables.\n- Only countries that pass go into a weighted matrix: weights total 100, scores run 1 to 5, set the weights before scoring.\n- Each score should rest on an official source (tax authority, statistics office, immigration portal, government travel advice) with its date noted.\n- Stress-test the result by moving 10 points of weight; if the winner changes, gather more evidence on that criterion before deciding.",
+  "body": "In our reading, a move abroad that goes wrong rarely goes wrong on points. More often, people let a nice score on weather or food paper over a rule that was never going to bend: a work permit they could not get, a partner who could not work, a health condition that private insurance would not cover. So the method below has two stages. First, a short set of gates that a country passes or fails. Only the countries that pass every gate go into a weighted scoring matrix, where your own priorities decide the winner.\n\nThat is the whole answer to how to choose a country to move to: gates, then weights, then a test of how fragile the result is. The rest of this page shows how to run each stage with official sources rather than listicles. It is meant for adults planning a move of a year or more, alone or as a household. It does not tell you which visa you qualify for, and it does not rank countries; our framework for [choosing a city as an English speaker](/where-to-live/choosing-a-city-english-speakers/) picks up once the country is settled.\n\n## Three gates a country must pass before it gets a score\n\nEach gate is a yes or no. A \"no\" removes the country, however well it would score elsewhere.\n\n**Gate 1: a legal route for every adult in the household.** Use the immigration authority's own tools, not a forum. GOV.UK has a [visa checker](https://www.gov.uk/check-uk-visa) that tells you, depending on your nationality and whether you are coming to visit, study or work, if you need a visa. Australia's Department of Home Affairs runs a [Visa Finder](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder) (\"Explore visa options\") that shows visa options that might suit your needs. Singapore's Ministry of Manpower puts every [work pass on one page](https://www.mom.gov.sg/passes-and-permits), with who each pass is for and, for some, the minimum monthly salary. If a partner's right to work depends on your permit, check that too, because a single-income household changes every later number. Americans can start with our test of the [easiest countries for an American to move to](/where-to-live/easiest-countries-for-americans/), which compares published income bars and fees.\n\n**Gate 2: health care you can actually get from the first month.** New residents are not always covered straight away. British Columbia's [Medical Services Plan](https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol/coverage-wait-period) makes new and returning residents wait for the rest of the month they become resident plus two more months. The province tells people arriving from outside Canada to arrange private insurance before they arrive, and warns that most private insurers do not cover pre-existing conditions, including pregnancy. If anyone in the household needs ongoing treatment, find out what bridges that gap before the country gets a score. Our guide to [local versus international health insurance](/money/expat-health-insurance-local-vs-international/) covers how cover works in the main markets.\n\n**Gate 3: anything you will not compromise on.** This is personal: a child's special educational needs, a faith community, a same-sex partner's legal recognition, a pet. Write it down before you look at any data, so a strong score elsewhere cannot talk you out of it.\n\nRules change often. Check the official page before you apply; this is general information, not immigration advice.\n\n## Building the weighted decision matrix\n\nThe countries that pass the gates go into a table. Pick six to eight criteria (our rule of thumb, not an official standard), give each a weight so the weights add up to 100, then score each country from 1 (poor for you) to 5 (excellent for you) on each one. Multiply score by weight and add up the row.\n\nHere is a blank version you can copy into any spreadsheet. The criteria are suggestions; replace any that do not matter to you.\n\n| Criterion | Weight (total 100) | Country A (1–5) | Country B (1–5) | Country C (1–5) |\n|---|---|---|---|---|\n| Earnings after tax in your field | | | | |\n| Cost of living, housing first | | | | |\n| Path to long-term residence | | | | |\n| Language for daily life and paperwork | | | | |\n| Safety | | | | |\n| Climate | | | | |\n| Distance and flights home | | | | |\n| Schools (if moving with children) | | | | |\n\nSet the weights before you score anything. If you score first, you will be tempted to nudge the weights until your favorite wins, which defeats the point of the exercise. Our [relocation planner](/relocation-planner/) can hold the results alongside your moving timeline.\n\n### What the numbers mean, with made-up scores\n\nIllustrative scores only, not data about any country: suppose earnings carry a weight of 30, cost 25, residence path 20, language 15 and climate 10. Country A scores 4, 2, 3, 5 and 2 on those criteria; country B scores 3, 4, 4, 3 and 4. A totals 4×30 + 2×25 + 3×20 + 5×15 + 2×10 = 325. B totals 3×30 + 4×25 + 4×20 + 3×15 + 4×10 = 355. B wins by 30 points out of a possible 500, even though A pays better, because B is cheaper and easier to stay in.\n\n## Where each score should come from\n\nA matrix is only as good as the evidence behind the scores. For each criterion, use the official source type below, and keep a note of the source and its date next to every score so you can revisit it.\n\n| Criterion | Official evidence to use | Our guide that does the working |\n|---|---|---|\n| Earnings after tax | National tax authority rates, employer offers | [Comparing job offers across countries](/cost-of-living/compare-job-offers-across-countries/) |\n| Cost of living | Statistics-office price levels and rent surveys | [Comparing the cost of living between countries](/cost-of-living/compare-cost-of-living-between-countries/) |\n| Tax on income you keep at home | Your home tax authority and any tax treaty | [Tax-free salary countries](/where-to-live/tax-free-salary-countries-explained/) |\n| Safety | Police and statistics-office crime data; government travel advice | [Reading city crime statistics](/where-to-live/read-city-crime-statistics/) |\n| Language | Census language questions; Eurostat survey data | [Choosing a city as an English speaker](/where-to-live/choosing-a-city-english-speakers/) |\n| Work-life balance | Labor-force surveys on hours | [Work-life balance abroad](/where-to-live/work-life-balance-abroad/) |\n\nTwo official sources work across many countries at once. The UK Foreign, Commonwealth & Development Office keeps [foreign travel advice](https://www.gov.uk/foreign-travel-advice) for 226 countries or territories, each page covering safety and security, entry requirements, health and legal differences. It is written for travelers, so it flags risks rather than describing everyday life, but it is a quick way to spot a country that should not be on the list. For US citizens, the IRS publishes its list of [United States income tax treaties](https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z). The page explains that most treaties contain a \"saving clause\" that stops a US citizen or resident from using the treaty to avoid tax on US-source income, and that some states do not honor treaties. The list also flags treaties with caution notes, such as Hungary's (terminated) and Russia's (partially suspended). A country's presence on that list is a fact you can score; what it means for your own return is a question for a tax professional.\n\nComposite indexes are tempting because they seem to do all of this at once. Read our explainer on [what quality-of-life indexes measure](/where-to-live/quality-of-life-index-explained/) before you use one as a row in your matrix; in our reading, they are most useful as a source of criteria you had not thought of, not as a score.\n\n## How weights change for families, remote workers and retirees\n\nThe same three countries can produce different winners for different households. Some common shifts:\n\n- **Families with school-age children** usually raise schools and safety and lower nightlife and climate. Add a row for the cost of school if public schooling would not work for your children.\n- **Remote workers** often lower local earnings, since pay comes from abroad, and add a row for whether the visa and tax rules allow remote work at all. Our guide to [working remotely from another country](/career/working-remotely-from-abroad/) explains what to check with your employer.\n- **People living on a pension or savings** raise cost of living, health care and how pensions are taxed and paid abroad; our page on [pensions when you move abroad](/money/pensions-moving-abroad/) covers that last point.\n- **Couples** should each fill in the weights separately, then compare. In our reading, where the weights differ by more than 10 points, that criterion is worth talking through before anyone scores.\n\n## Stress-testing the winner before you commit\n\nA matrix produces a winner every time, even when the margin is meaningless. Before acting on it, run three checks.\n\n**Shift the heaviest weight.** As our own rule of thumb, move 10 points from your top criterion to your second and recalculate. If the winner changes, the decision rests on that one judgment, and more evidence on it is worth more than anything else you could gather.\n\n**Look for low scores hiding in a high total.** A country that scores 5 on earnings and 1 on language can still top the table. Ask yourself whether you would actually tolerate the 1 for three years.\n\n**Check the dates on your evidence.** Fees, salary thresholds and health rules change, often yearly. Any score based on a figure more than a year old deserves a second look.\n\nThen go and see the winner, ideally outside its best season. Our [relocation scouting trip checklist](/where-to-live/relocation-scouting-trip-checklist/) lists what to test in person, from commute times to the rental viewing process.\n\n## The limits of a decision matrix for a country move\n\nA spreadsheet treats criteria as independent, and they rarely are: high salaries and high rents tend to arrive together, which is why earnings and cost should both be measured after housing. It also cannot weigh how close you want to be to aging parents, or how you will feel in a place where you do not speak the language at the pharmacy. Use the matrix to narrow a long list to two, and to make your trade-offs explicit, then let the visit and the conversations with your household decide.\n\nWhen the list is down to one, the practical work begins; our [international relocation checklist](/relocation/international-relocation-checklist/) sets out the tasks in the order they need to start.",
+  "faqs": [
+    {
+      "q": "Which country should I move to?",
+      "a": "No official body answers that for you, and a ranking built on someone else's priorities will not either. List the countries where every adult in your household has a legal route and workable health cover, then score those on the criteria that matter to you, with weights you set before scoring. The country that wins on your weights, and survives a visit, is the answer."
+    },
+    {
+      "q": "How many criteria should a relocation decision matrix have?",
+      "a": "In our reading, six to eight is enough. Fewer than five tends to hide trade-offs, while more than ten spreads the weights so thin that no single criterion can change the result. Keep legal right to live and work out of the scored rows: treat it as a pass-or-fail gate instead, because a high score elsewhere cannot make up for not being allowed to stay."
+    },
+    {
+      "q": "Where can I check visa options for a country officially?",
+      "a": "Use the immigration authority's own website. Examples include GOV.UK's visa checker for the UK, the Department of Home Affairs Visa Finder for Australia and the Ministry of Manpower's work passes page for Singapore. Tools like these show which routes exist; they do not decide an application. Rules change often, so recheck close to applying; this is general information, not immigration advice."
+    },
+    {
+      "q": "Does public health care start as soon as I move?",
+      "a": "Not always. In British Columbia, for example, new residents wait for the rest of the month they become resident plus two more months before the Medical Services Plan covers them, and the province advises people arriving from abroad to buy private insurance before they arrive. Check the health ministry or insurer page for the place you are considering, especially if anyone in your household has ongoing treatment."
+    },
+    {
+      "q": "Should I use a quality-of-life index to choose a country?",
+      "a": "Use it with care. Composite indexes combine many measures with weights chosen by the publisher, so their ranking reflects their priorities rather than yours. They are useful for spotting criteria you had not considered and for checking a country is not an outlier on something important. Score the underlying measures yourself, from official data, rather than copying an index position into your matrix."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Check if you need a UK visa",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/check-uk-visa",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Explore visa options (Visa Finder)",
+      "publisher": "Department of Home Affairs, Australia",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Work passes",
+      "publisher": "Ministry of Manpower, Singapore",
+      "url": "https://www.mom.gov.sg/passes-and-permits",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Coverage wait period for the Medical Services Plan (MSP)",
+      "publisher": "Province of British Columbia",
+      "url": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol/coverage-wait-period",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Foreign travel advice",
+      "publisher": "Foreign, Commonwealth & Development Office (GOV.UK)",
+      "url": "https://www.gov.uk/foreign-travel-advice",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "United States income tax treaties - A to Z",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": true,
+  "factCheckNotes": [
+    "BC MSP wait period page (last updated June 4, 2026; opened December 23, 2026): rest of the month of becoming resident plus two more months; arrivals from outside Canada should arrange private insurance before arriving; most private insurers do not cover pre-existing conditions, including pregnancy.",
+    "FCDO foreign travel advice index showed 226 countries or territories on December 23, 2026; index describes advice including entry requirements, safety and security, health risks and legal differences.",
+    "IRS tax treaties A to Z page (last reviewed December 15, 2026): saving clause; some states do not honor treaty provisions; caution notes: Hungary treaty terminated, Russia and Belarus partially suspended.",
+    "Home Affairs Visa Finder content is script-loaded; described only as its readable text says ('visa options that might suit your needs'). MOM work passes page last updated December 7, 2026 (EP S$5,600 now, S$6,000 for new applications from January 1, 2027, see articles 46 and 87; no salary figure used here).",
+    "Matrix example uses invented scores and weights, labeled illustrative; own arithmetic: weights 30+25+20+15+10 = 100; A = 120+50+60+75+20 = 325, B = 90+100+80+45+40 = 355, maximum 5x100 = 500.",
+    "Editorial method, not official: the three gates, the 1-5 scale with weights totaling 100, 'six to eight criteria', the 10-point weight shift and the 10-point couples gap; each labeled as our rule of thumb or 'in our reading'.",
+    "OECD Better Life Index (roadmap source) returned 403 for the writer and is not cited; the quality-of-life index article is linked instead. IRCC's Come to Canada tool timed out and is not cited.",
+    "Roadmap angle mentions a downloadable worksheet; none exists, so the body offers a copyable table and a link to /relocation-planner/. Owner may want to attach a spreadsheet."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

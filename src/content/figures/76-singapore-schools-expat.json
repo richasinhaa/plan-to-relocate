@@ -1,0 +1,185 @@
+{
+  "article": "76-singapore-schools-expat",
+  "figures": [
+    {
+      "label": "Non-ASEAN primary fee 2027",
+      "quote": "S$1,049.17 (Singapore dollars) a month in 2027",
+      "value": "S$1,049.17/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/financial-matters/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "MOE sets fees per calendar year; check the checker for 2028"
+    },
+    {
+      "label": "PR primary fee 2027",
+      "quote": "| Primary school | S$343 |",
+      "value": "S$343/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/financial-matters/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "Annual MOE fee schedule"
+    },
+    {
+      "label": "ASEAN primary fee 2027",
+      "quote": "S$609.17",
+      "value": "S$609.17/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/financial-matters/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "Annual MOE fee schedule"
+    },
+    {
+      "label": "PR secondary fee 2027",
+      "quote": "| Secondary school | S$700 |",
+      "value": "S$700/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/financial-matters/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "Annual MOE fee schedule"
+    },
+    {
+      "label": "ASEAN secondary fee 2027",
+      "quote": "S$1,111.80",
+      "value": "S$1,111.80/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/financial-matters/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "Annual MOE fee schedule"
+    },
+    {
+      "label": "Non-ASEAN secondary fee 2027",
+      "quote": "S$2,211.80",
+      "value": "S$2,211.80/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/financial-matters/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "Annual MOE fee schedule"
+    },
+    {
+      "label": "AEIS fees",
+      "quote": "S$340 for AEIS Primary and S$630 for AEIS Secondary",
+      "value": "S$340 / S$630 + GST",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/international-students/aeis/apply",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "Confirmed when each year's AEIS opens (typically July)"
+    },
+    {
+      "label": "AEIS 2026 test dates",
+      "quote": "Primary 2 to 5 on September 3, 2026",
+      "value": "1-3 September 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/international-students/aeis/test-details",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "New dates each year"
+    },
+    {
+      "label": "AEIS 2026 outcome window",
+      "quote": "between December 10 and December 25, 2026",
+      "value": "10-25 December 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/international-students/aeis/outcome",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "New dates each year"
+    },
+    {
+      "label": "S-AEIS 2027 opening",
+      "quote": "applications for 2027 open in early January 2027",
+      "value": "early January 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/international-students/s-aeis",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Exact dates to be published by MOE"
+    },
+    {
+      "label": "P1 IS registration window 2026",
+      "quote": "between May 19 and May 25, 2026",
+      "value": "19-25 May 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/primary/p1-registration/international-students",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-15",
+      "why": "New window each year"
+    },
+    {
+      "label": "Passport validity for AEIS",
+      "quote": "a passport valid for at least 6 months",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/international-students/aeis/apply",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-15",
+      "why": "MOE application requirement"
+    },
+    {
+      "label": "Vaccination age threshold",
+      "quote": "Foreign-born children aged 12 and below",
+      "value": "12 and below",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ica.gov.sg/reside/STP/apply",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "ICA/health authority requirement; agency name recently changed"
+    },
+    {
+      "label": "Caregiver age",
+      "quote": "citizen or PR above 21",
+      "value": "above 21",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/international-students/studying-in-singapore",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "MOE policy"
+    },
+    {
+      "label": "GESS IB PYP tuition 2026/27",
+      "quote": "| Tuition | S$35,770 a year |",
+      "value": "S$35,770/year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gess.sg/en/admissions/school-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "School publishes new fees each academic year"
+    },
+    {
+      "label": "GESS entrance fee",
+      "quote": "fee) | S$3,950 |",
+      "value": "S$3,950 one-time",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gess.sg/en/admissions/school-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "School fee schedule"
+    },
+    {
+      "label": "GESS development levy",
+      "quote": "S$6,130 a year, 50% off from the second year",
+      "value": "S$6,130/year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gess.sg/en/admissions/school-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "School fee schedule"
+    },
+    {
+      "label": "GESS EAL regular",
+      "quote": "S$3,090 a semester",
+      "value": "S$3,090/semester",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gess.sg/en/admissions/school-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "School fee schedule"
+    }
+  ]
+}

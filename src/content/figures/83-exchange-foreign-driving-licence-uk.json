@@ -1,0 +1,175 @@
+{
+  "article": "83-exchange-foreign-driving-licence-uk",
+  "figures": [
+    {
+      "label": "Exchange fee",
+      "quote": "for £43 on a paper D1 form",
+      "value": "£43",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/driving-licence-fees",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "DVLA fees change by regulation, often from April"
+    },
+    {
+      "label": "Designated list size",
+      "quote": "One of the 23 designated countries or territories",
+      "value": "23 countries/territories",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/exchange-nongb-driving-licence/y/yes/car-or-motorcycle/european-union-or-european-economic-area",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Exchange agreements are added occasionally"
+    },
+    {
+      "label": "Driving period on non-exchangeable license",
+      "quote": "it works for 12 months after you become resident",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/exchange-nongb-driving-licence/y/yes/car-or-motorcycle/other",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in driving licence regulations"
+    },
+    {
+      "label": "EU license age rule",
+      "quote": "Until age 70 if you were under 67 when you became resident; 3 years if you were 67 or older",
+      "value": "70 / 67 / 3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/driving-nongb-licence/y/a-resident-of-great-britain/full-car-and-motorcycle/european-union-or-european-economic-area",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Post-Brexit rules; change only by legislation"
+    },
+    {
+      "label": "Crown Dependencies cut-off date",
+      "quote": "None if issued on or after April 1, 1991; 5 years if issued before",
+      "value": "1991-04-01 / 5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/exchange-nongb-driving-licence/y/yes/car-or-motorcycle/european-union-or-european-economic-area",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Fixed historical date"
+    },
+    {
+      "label": "Designated exchange window",
+      "quote": "5 years from becoming resident",
+      "value": "5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/exchange-nongb-driving-licence/y/yes/car-or-motorcycle/a-designated-country-or-territory-countries-or-territories-with-exchange-agreements-with-great-britain/australia",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in regulations"
+    },
+    {
+      "label": "Ukraine scheme driving period",
+      "quote": "can drive on a Ukrainian license for at least 3 years after becoming resident",
+      "value": "3 years + 1.5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/driving-nongb-licence/y/a-resident-of-great-britain/full-car-and-motorcycle/gibraltar-jersey-guernsey-isle-of-man-or-a-designated-country-or-territory",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Temporary arrangement that has been extended before"
+    },
+    {
+      "label": "Exchange delivery time",
+      "quote": "It usually arrives within 3 weeks",
+      "value": "3 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/exchange-nongb-driving-licence/y/yes/car-or-motorcycle/a-designated-country-or-territory-countries-or-territories-with-exchange-agreements-with-great-britain/australia",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Service standard can change"
+    },
+    {
+      "label": "Provisional licence fee",
+      "quote": "£34 online, £43 by post",
+      "value": "£34 / £43",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/apply-first-provisional-driving-licence",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "DVLA fees change by regulation"
+    },
+    {
+      "label": "Provisional residence condition",
+      "quote": "permission to live in Great Britain for at least 185 days",
+      "value": "185 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/apply-first-provisional-driving-licence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in regulations"
+    },
+    {
+      "label": "Theory test fee",
+      "quote": "both | £23 |",
+      "value": "£23",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/theory-test",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "DVSA fees can change"
+    },
+    {
+      "label": "Practical test fee",
+      "quote": "Bookable only after you pass the theory test | £62 to £75 |",
+      "value": "£62 to £75",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/driving-test",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "DVSA fees can change"
+    },
+    {
+      "label": "Different photo fee",
+      "quote": "Free (£17 to use a different photo)",
+      "value": "£17",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/driving-licence-fees",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "DVLA fees change by regulation"
+    },
+    {
+      "label": "Illustrative minimum test-route total",
+      "quote": "£34 + £23 + £62 = £119",
+      "value": "£119",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/driving-licence-fees",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "Own arithmetic from the fees above; recompute if any fee changes"
+    },
+    {
+      "label": "Practical resit wait",
+      "quote": "no sooner than 10 working days away",
+      "value": "10 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/driving-test",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "DVSA booking rule"
+    },
+    {
+      "label": "Theory resit wait",
+      "quote": "no sooner than 3 full working days away",
+      "value": "3 full working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/theory-test",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "DVSA booking rule"
+    },
+    {
+      "label": "Crown Dependencies window (driving tool wording)",
+      "quote": "simply says you have 5 years to exchange after becoming resident",
+      "value": "5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/driving-nongb-licence/y/a-resident-of-great-britain/full-car-and-motorcycle/gibraltar-jersey-guernsey-isle-of-man-or-a-designated-country-or-territory",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "The two GOV.UK tools differ; check whether they are aligned"
+    }
+  ]
+}

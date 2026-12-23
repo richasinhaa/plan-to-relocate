@@ -1,0 +1,125 @@
+{
+  "article": "84-culture-shock-settling-in",
+  "figures": [
+    {
+      "label": "QMUL low-point timing",
+      "quote": "The low point can come three weeks after you arrive, or not for several months",
+      "value": "3 weeks / several months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.qmul.ac.uk/welfare/wellbeing-support/wellbeing-resources/a-z-common-topics/transition-to-university/index.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "University guidance page; rarely changes"
+    },
+    {
+      "label": "IRCC eligibility change date",
+      "quote": "starting April 1, 2026, economic class permanent residents can use these services only for a limited time",
+      "value": "2026-04-01; limited period",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ircc.canada.ca/english/newcomers/services/index.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Settlement funding rules change with federal policy"
+    },
+    {
+      "label": "AMEP minimum age",
+      "quote": "Adults aged 18 or over can join if they speak little or no English",
+      "value": "18+",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/amep/about-the-program",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Program rules set by Home Affairs"
+    },
+    {
+      "label": "NHS talking therapies age",
+      "quote": "be 18 or over (16 in some areas)",
+      "value": "18 (16 in some areas)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/nhs-talking-therapies/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "NHS service rule"
+    },
+    {
+      "label": "NHS 111 and Samaritans",
+      "quote": "Samaritans on 116 123",
+      "value": "111 / 116 123 / 999",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "National numbers rarely change"
+    },
+    {
+      "label": "US 988 Lifeline",
+      "quote": "call, text or chat 988, free and confidential, 24/7",
+      "value": "988",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://988lifeline.org/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "National number; service details can change"
+    },
+    {
+      "label": "Canada 9-8-8",
+      "quote": "call or text 9-8-8, 24/7",
+      "value": "9-8-8",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://988.ca/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "National number"
+    },
+    {
+      "label": "Canada 9-8-8 partner lines",
+      "quote": "one of nearly 40 local, provincial, territorial and national crisis lines",
+      "value": "nearly 40",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://988.ca/about",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Partner network changes"
+    },
+    {
+      "label": "Medicare Mental Health hours",
+      "quote": "Medicare Mental Health on 1800 595 212, weekdays 8:30 am to 5:00 pm",
+      "value": "1800 595 212; weekdays 8:30-5:00",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.healthdirect.gov.au/mental-health-helplines",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Service hours can change"
+    },
+    {
+      "label": "Beyond Blue number",
+      "quote": "Beyond Blue on 1300 22 4636",
+      "value": "1300 22 4636",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.healthdirect.gov.au/mental-health-helplines",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Helpline number"
+    },
+    {
+      "label": "Lifeline number",
+      "quote": "Lifeline on 13 11 14",
+      "value": "13 11 14",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.healthdirect.gov.au/mental-health-helplines",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "National number"
+    },
+    {
+      "label": "TIS National number",
+      "quote": "Translating and Interpreting Service on 131 450",
+      "value": "131 450",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.healthdirect.gov.au/mental-health-helplines",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "National number"
+    }
+  ]
+}

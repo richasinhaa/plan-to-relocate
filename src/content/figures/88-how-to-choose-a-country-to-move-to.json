@@ -1,0 +1,35 @@
+{
+  "article": "88-how-to-choose-a-country-to-move-to",
+  "figures": [
+    {
+      "label": "BC MSP wait period",
+      "quote": "the rest of the month they become resident plus two more months",
+      "value": "rest of month + 2 months",
+      "asOf": "2026-06-04",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol/coverage-wait-period",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial health rule; can change by regulation"
+    },
+    {
+      "label": "FCDO travel advice country count",
+      "quote": "226 countries or territories",
+      "value": "226",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "FCDO can add or merge country pages"
+    },
+    {
+      "label": "US treaty caution notes",
+      "quote": "such as Hungary's (terminated) and Russia's (partially suspended)",
+      "value": "Hungary terminated; Russia partially suspended",
+      "asOf": "2026-12-15",
+      "sourceUrl": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Treaty status changes by diplomatic action"
+    }
+  ]
+}

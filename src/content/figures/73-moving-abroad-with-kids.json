@@ -1,0 +1,215 @@
+{
+  "article": "73-moving-abroad-with-kids",
+  "figures": [
+    {
+      "label": "UK funds main applicant",
+      "quote": "| Main applicant | £1,270 |",
+      "value": "£1,270",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-06",
+      "why": "Home Office can change maintenance amounts in Immigration Rules changes"
+    },
+    {
+      "label": "UK funds partner",
+      "quote": "| Partner | £285 |",
+      "value": "£285",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-06",
+      "why": "Immigration Rules change"
+    },
+    {
+      "label": "UK funds first child",
+      "quote": "| First child | £315 |",
+      "value": "£315",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-06",
+      "why": "Immigration Rules change"
+    },
+    {
+      "label": "UK funds additional child",
+      "quote": "| Each additional child | £200 |",
+      "value": "£200",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-06",
+      "why": "Immigration Rules change"
+    },
+    {
+      "label": "UK 28-day funds rule",
+      "quote": "held for 28 days in a row, with day 28 falling within 31 days",
+      "value": "28 days / 31 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Long-standing financial evidence rule"
+    },
+    {
+      "label": "IHS under-18 rate",
+      "quote": "£776 a year for applicants under 18",
+      "value": "£776 a year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Surcharge set by order; raised periodically"
+    },
+    {
+      "label": "IHS adult rate",
+      "quote": "against £1,035 for most adults",
+      "value": "£1,035 a year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Surcharge set by order; raised periodically"
+    },
+    {
+      "label": "UK care worker dependants cut-off",
+      "quote": "since before March 11, 2024 (care workers)",
+      "value": "March 11, 2024",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Dependant restrictions are policy-driven"
+    },
+    {
+      "label": "UK medium skilled dependants cut-off",
+      "quote": "July 22, 2025 (medium skilled)",
+      "value": "July 22, 2025",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Dependant restrictions are policy-driven"
+    },
+    {
+      "label": "Canada consent letter age",
+      "quote": "any child under 19 who is traveling without both parents",
+      "value": "under 19",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://travel.gc.ca/travelling/children/consent-letter",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Guidance rarely changes"
+    },
+    {
+      "label": "NSW 2027 Term 1",
+      "quote": "Term 1 runs February 3 to April 9, 2027",
+      "value": "Feb 3 - Apr 9, 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://education.nsw.gov.au/schooling/calendars/2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-10",
+      "why": "Calendar is for 2027 only; next year's dates replace it"
+    },
+    {
+      "label": "Ontario school days 2026-27",
+      "quote": "196 available school days in 2026-27",
+      "value": "196",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/school-year-calendars",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Changes each school year"
+    },
+    {
+      "label": "Ontario Labour Day 2026",
+      "quote": "Labour Day on September 7, 2026",
+      "value": "September 7, 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/school-year-calendars",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Changes each school year"
+    },
+    {
+      "label": "NSW TRP primary fee 2027",
+      "quote": "AUD 6,600 (Australian dollars) a year",
+      "value": "AUD 6,600",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/16402-education-fees.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Fees set annually by the NSW Department of Education"
+    },
+    {
+      "label": "NSW TRP junior high fee 2027",
+      "quote": "AUD 6,700 for years 7 to 10",
+      "value": "AUD 6,700",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/16402-education-fees.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Fees set annually"
+    },
+    {
+      "label": "NSW TRP senior high fee 2027",
+      "quote": "AUD 7,800 for years 11 and 12",
+      "value": "AUD 7,800",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/16402-education-fees.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Fees set annually"
+    },
+    {
+      "label": "NSW TRP application fee",
+      "quote": "non-refundable AUD 150 application fee",
+      "value": "AUD 150",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/16402-education-fees.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Fees set annually"
+    },
+    {
+      "label": "NSW two-child illustration",
+      "quote": "AUD 13,200 in tuition for 2027",
+      "value": "AUD 13,200 + AUD 300",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/16402-education-fees.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Own arithmetic from 2027 fee"
+    },
+    {
+      "label": "BC MSP wait",
+      "quote": "coverage for people new to Canada may start three months after arrival",
+      "value": "three months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial policy; Ontario removed its wait"
+    },
+    {
+      "label": "OHIP work permit rule",
+      "quote": "for at least six months",
+      "value": "6 months full-time work",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial eligibility rules"
+    },
+    {
+      "label": "NHS GP registration time",
+      "quote": "within five days of the surgery getting your details",
+      "value": "5 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Service guidance"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "article": "69-renting-in-vancouver-guide",
+  "figures": [
+    {
+      "label": "Security and pet deposit cap",
+      "quote": "must not require or accept a security deposit or a pet damage deposit greater than half of one month's rent",
+      "value": "1/2 month's rent each",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/02078_01",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in RTA s.19; changes only by legislation"
+    },
+    {
+      "label": "Deposit return deadline and penalty",
+      "quote": "the landlord must either return the deposit with interest or apply to the RTB",
+      "value": "15 days; double",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/02078_01",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in RTA s.38"
+    },
+    {
+      "label": "Deposit interest rates 2026 and 2025",
+      "quote": "the RTB rate was 0% for 2026 and 0.95% for 2025",
+      "value": "0% / 0.95%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/deposits-and-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "B.C. sets the deposit interest rate each calendar year; the 2027 rate should appear in January"
+    },
+    {
+      "label": "Application fee ban",
+      "quote": "Section 15 bans charging anything for accepting an application",
+      "value": "rule",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/02078_01",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in RTA s.15"
+    },
+    {
+      "label": "B.C. rent increase limits 2026 and 2027",
+      "quote": "the limit is **2.3% for 2026** and **2.2% for 2027**",
+      "value": "2.3% / 2.2%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/rent-rtb/rent-increases",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "B.C. announces the next year's limit each fall (the 2027 page was updated August 27, 2026)"
+    },
+    {
+      "label": "Historical limits 2025 and 2024",
+      "quote": "down from 3% in 2025 and 3.5% in 2024",
+      "value": "3% / 3.5%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/rent-rtb/rent-increases",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Past years; fixed"
+    },
+    {
+      "label": "Rent increase notice",
+      "quote": "the landlord must give three full months' notice on Form RTB-7",
+      "value": "3 months; RTB-7",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/rent-rtb/rent-increases",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Act and RTB forms"
+    },
+    {
+      "label": "CMHC average rents Vancouver CMA",
+      "quote": "| Vancouver CMA (Metro Vancouver) | CAD 1,841 | CAD 2,419 |",
+      "value": "CAD 1,841 / 2,419",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC publishes the next Rental Market Report each December"
+    },
+    {
+      "label": "CMHC average rents City of Vancouver",
+      "quote": "| City of Vancouver (zones 1–10) | CAD 1,931 | CAD 2,688 |",
+      "value": "CAD 1,931 / 2,688",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC annual Rental Market Report"
+    },
+    {
+      "label": "CMHC downtown and Burnaby one-bedroom",
+      "quote": "| West End/Downtown (zones 1–3) | CAD 2,055 | n/a |",
+      "value": "CAD 2,055; Burnaby CAD 1,659",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC annual Rental Market Report"
+    },
+    {
+      "label": "Vacant vs occupied one-bedroom rent",
+      "quote": "was listed at CAD 2,097, against CAD 1,926 for occupied units",
+      "value": "CAD 2,097 / 1,926",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC annual Rental Market Report, Table 1.1.9"
+    },
+    {
+      "label": "Rented condo one-bedroom rent",
+      "quote": "averaged CAD 2,201 in the City of Vancouver",
+      "value": "CAD 2,201",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC annual Rental Market Report, Table 4.1.2"
+    },
+    {
+      "label": "Vacancy rates October 2026",
+      "quote": "The purpose-built vacancy rate was 3.6% across Metro Vancouver and 2.8% in the City of Vancouver",
+      "value": "3.6% / 2.8%; condo 2.9%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC annual Rental Market Report"
+    },
+    {
+      "label": "Illustrative move-in cash",
+      "quote": "| Subtotal | **CAD 3,145.50** |",
+      "value": "CAD 3,145.50 / 4,194.00",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "Our arithmetic on the CMHC vacant-unit rent; recompute when CMHC updates"
+    },
+    {
+      "label": "Tenancy agreement copy deadline",
+      "quote": "The landlord must give you a copy within 21 days of signing",
+      "value": "21 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/tenancy-agreements",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Act"
+    },
+    {
+      "label": "Landlord's use notice period",
+      "quote": "puts the notice at two to four months for month-to-month tenants",
+      "value": "2-4 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/tenancy-agreements",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Prescribed periods can change by regulation"
+    },
+    {
+      "label": "Unpaid rent notice",
+      "quote": "effective no earlier than 10 days after you receive it (s.46)",
+      "value": "10 days; 5 days to pay",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/02078_01",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in RTA s.46"
+    },
+    {
+      "label": "RTB phone and hours",
+      "quote": "604-660-1020 in the Lower Mainland, Monday to Friday 9am to 4pm",
+      "value": "604-660-1020; 9am-4pm",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/contact-the-residential-tenancy-branch",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Contact details and hours can change without notice"
+    }
+  ]
+}

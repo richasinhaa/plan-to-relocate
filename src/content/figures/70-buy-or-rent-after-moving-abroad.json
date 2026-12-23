@@ -1,0 +1,235 @@
+{
+  "article": "70-buy-or-rent-after-moving-abroad",
+  "figures": [
+    {
+      "label": "SDLT on hypothetical £450,000 flat, three cases",
+      "quote": "Buying a £450,000 London flat costs £12,500 in Stamp Duty Land Tax",
+      "value": "£12,500 / £21,500 / £44,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "SDLT bands change at UK Budgets; recompute if rates move"
+    },
+    {
+      "label": "SDLT single-property bands",
+      "quote": "(0% to £125,000, 2% to £250,000, 5% to £925,000)",
+      "value": "0/2/5% bands",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "Set by UK Budget; last changed April 1, 2025"
+    },
+    {
+      "label": "Non-resident SDLT surcharge and 183-day test",
+      "quote": "a 2% surcharge if you spent fewer than 183 days in the UK in the 12 months before buying",
+      "value": "2%; 183 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/rates-of-stamp-duty-land-tax-for-non-uk-residents",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "Policy set by UK Budget"
+    },
+    {
+      "label": "SDLT higher rate for additional property",
+      "quote": "plus 5% on top if you will own another home anywhere in the world",
+      "value": "5%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/stamp-duty-land-tax-buying-an-additional-residential-property",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "Set by UK Budget; can change at any Budget"
+    },
+    {
+      "label": "Worldwide property threshold for higher rates",
+      "quote": "residential property worth £40,000 or more that you own anywhere in the world",
+      "value": "£40,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/stamp-duty-land-tax-buying-an-additional-residential-property",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in legislation"
+    },
+    {
+      "label": "Non-resident surcharge refund window",
+      "quote": "within two years of the purchase",
+      "value": "2 years; 183 of 365 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/rates-of-stamp-duty-land-tax-for-non-uk-residents",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in legislation"
+    },
+    {
+      "label": "London average two-bedroom rent",
+      "quote": "£2,253 a month in November 2026",
+      "value": "£2,253",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-28",
+      "why": "ONS publishes PIPR monthly; update when the illustration is refreshed"
+    },
+    {
+      "label": "B.C. property transfer tax rates",
+      "quote": "(1% on the first CAD 200,000 and 2% up to CAD 2 million)",
+      "value": "1% / 2% / 3%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-01",
+      "why": "Set in the B.C. budget (usually February)"
+    },
+    {
+      "label": "B.C. additional property transfer tax",
+      "quote": "plus a 20% additional tax for foreign nationals in Metro Vancouver and four other regions",
+      "value": "20%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/additional-property-transfer-tax",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-01",
+      "why": "Set in the B.C. budget"
+    },
+    {
+      "label": "Vancouver example tax totals",
+      "quote": "**CAD 16,000**, about 6.6 months of the CAD 2,419 average two-bedroom rent",
+      "value": "CAD 16,000 / 196,000; CAD 2,419",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-vancouver-2026-en.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "Our arithmetic; rent from CMHC annual Rental Market Report each December"
+    },
+    {
+      "label": "Ontario NRST rate",
+      "quote": "Non-Resident Speculation Tax of 25% for foreign nationals",
+      "value": "25%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/non-resident-speculation-tax",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-05-01",
+      "why": "Set in the Ontario budget"
+    },
+    {
+      "label": "Ontario NRST permanent resident rebate window",
+      "quote": "If you become a permanent resident within four years of the transfer being registered",
+      "value": "4 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/non-resident-speculation-tax",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-05-01",
+      "why": "Rebate rules set by Ontario"
+    },
+    {
+      "label": "Singapore ABSD for foreigners",
+      "quote": "Additional Buyer's Stamp Duty (ABSD) of 60% for foreigners on any home",
+      "value": "60%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-01",
+      "why": "Singapore adjusts ABSD as a property cooling measure, without fixed dates"
+    },
+    {
+      "label": "Singapore ABSD for permanent residents' first home",
+      "quote": "A permanent resident's first home attracts 5% ABSD rather than 60%",
+      "value": "5%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-01",
+      "why": "Cooling-measure changes are announced without notice"
+    },
+    {
+      "label": "Singapore FTA treatment for US nationals",
+      "quote": "US nationals are treated like citizens",
+      "value": "rule",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/appeals-refunds-reliefs-and-remissions/common-stamp-duty-remissions-and-reliefs-for-property/foreigners-eligible-for-absd-remission-under-free-trade-agreements-(ftas)",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Depends on free trade agreements"
+    },
+    {
+      "label": "Dubai DLD sale registration fees",
+      "quote": "lists a 2% registration fee for the buyer and 2% for the seller",
+      "value": "2% + 2%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://dubailand.gov.ae/en/eservices/property-sale-registration/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DLD fees change by decree"
+    },
+    {
+      "label": "Australia ban on established dwellings",
+      "quote": "from April 1, 2025 to June 30, 2029",
+      "value": "1 Apr 2025 to 30 Jun 2029",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://foreigninvestment.gov.au/guidance/types-investments/residential-land",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-30",
+      "why": "Government policy; the end date can be changed"
+    },
+    {
+      "label": "Australia vacancy fee trigger",
+      "quote": "for more than 183 days in a year owes an annual vacancy fee",
+      "value": "183 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://foreigninvestment.gov.au/guidance/types-investments/residential-land",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-30",
+      "why": "Set in foreign investment law"
+    },
+    {
+      "label": "BC home flipping tax rate and period",
+      "quote": "a tax of 20% of the profit within the first 365 days, falling to zero at 730 days",
+      "value": "20%; 365/730 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/bc-home-flipping-tax",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-01",
+      "why": "Set in B.C. legislation"
+    },
+    {
+      "label": "BC flipping tax return deadline",
+      "quote": "it is due within 90 days of the sale",
+      "value": "90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/bc-home-flipping-tax",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in legislation"
+    },
+    {
+      "label": "BC flipping tax relocation exemption distance",
+      "quote": "at least 40 km farther from your new job or school than your new home is",
+      "value": "40 km",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/bc-home-flipping-tax/exemptions/life-circumstance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in legislation"
+    },
+    {
+      "label": "FIRPTA withholding rates",
+      "quote": "withhold 15% of the amount realized",
+      "value": "15%; 10% / 0% thresholds US$1M / US$300,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/firpta-withholding",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Internal Revenue Code; changed only by Congress"
+    },
+    {
+      "label": "Federal prohibition on non-Canadian purchases (start date; current status unconfirmed)",
+      "quote": "which took effect on January 1, 2023",
+      "value": "January 1, 2023",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/non-resident-speculation-tax",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-04",
+      "why": "Reportedly extended to January 1, 2027 (not confirmed from an official page); canada.ca could not be opened on December 23, 2026 to confirm whether it lapsed or was extended"
+    }
+  ]
+}

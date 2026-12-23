@@ -1,0 +1,215 @@
+{
+  "article": "74-childcare-costs-abroad",
+  "figures": [
+    {
+      "label": "England mean fee under 2",
+      "quote": "**£7.18 for children under 2**",
+      "value": "£7.18/hour (2025)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://explore-education-statistics.service.gov.uk/find-statistics/childcare-and-early-years-provider-survey",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-28",
+      "why": "DfE survey; next release February 2027"
+    },
+    {
+      "label": "England mean fee age 2",
+      "quote": "**£7.09 for 2-year-olds**",
+      "value": "£7.09/hour (2025)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://explore-education-statistics.service.gov.uk/find-statistics/childcare-and-early-years-provider-survey",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-28",
+      "why": "DfE survey; next release February 2027"
+    },
+    {
+      "label": "England fee rise under-2s",
+      "quote": "between 5.1% for childminders and 10.3% for voluntary group-based providers",
+      "value": "5.1%-10.3%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://explore-education-statistics.service.gov.uk/find-statistics/childcare-and-early-years-provider-survey",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-28",
+      "why": "DfE survey; next release February 2027"
+    },
+    {
+      "label": "England illustration no help",
+      "quote": "about £1,418 a month at the national mean fee",
+      "value": "£1,418/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://explore-education-statistics.service.gov.uk/find-statistics/childcare-and-early-years-provider-survey",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-28",
+      "why": "Own arithmetic from DfE mean; next DfE release February 2027"
+    },
+    {
+      "label": "England illustration with help",
+      "quote": "| £7,146.72 | £595.56 |",
+      "value": "£7,146.72/yr",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://explore-education-statistics.service.gov.uk/find-statistics/childcare-and-early-years-provider-survey",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-28",
+      "why": "Own arithmetic from DfE mean and TFC rate; next DfE release February 2027"
+    },
+    {
+      "label": "30 hours minimum earnings",
+      "quote": "at least £2,643.68 over the next three months",
+      "value": "£2,643.68",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/free-childcare-if-working/check-youre-eligible",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-06",
+      "why": "Tied to National Living Wage, changes each April"
+    },
+    {
+      "label": "30 hours income ceiling",
+      "quote": "adjusted net income above £100,000",
+      "value": "£100,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/free-childcare-if-working/check-youre-eligible",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Policy threshold"
+    },
+    {
+      "label": "Tax-Free Childcare top-up",
+      "quote": "up to £2,000 a year per child",
+      "value": "£2 per £8, max £2,000/yr",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/tax-free-childcare",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Scheme limits set by government"
+    },
+    {
+      "label": "Ontario daily fee cap",
+      "quote": "**CAD 22 a day since January 1, 2025**",
+      "value": "CAD 22/day",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/canada-ontario-early-years-and-child-care-agreement",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-31",
+      "why": "CWELCC fee policy can change with federal-provincial agreement"
+    },
+    {
+      "label": "Ontario average fee",
+      "quote": "provincial average to CAD 19 a day",
+      "value": "CAD 19/day",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/canada-ontario-early-years-and-child-care-agreement",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-31",
+      "why": "CWELCC fee policy"
+    },
+    {
+      "label": "Ontario enrolled share",
+      "quote": "93% of licensed spaces for children aged 0 to 5",
+      "value": "93% (June 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/canada-ontario-early-years-and-child-care-agreement",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Updated in provincial reporting"
+    },
+    {
+      "label": "Ontario illustration",
+      "quote": "maximum at CAD 5,720 a year",
+      "value": "CAD 5,720/yr",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/canada-ontario-early-years-and-child-care-agreement",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-31",
+      "why": "Own arithmetic from the cap"
+    },
+    {
+      "label": "BC $10 a Day cap",
+      "quote": "**no more than CAD 200 a month per child**",
+      "value": "CAD 200/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/caring-for-young-children/childcarebc-programs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-31",
+      "why": "Provincial program; programs page dated Aug 13, 2024, consistent with the CCFRI $200 floor (Dec 15, 2026)"
+    },
+    {
+      "label": "Australia 3 Day Guarantee",
+      "quote": "at least 72 hours of subsidized care per fortnight",
+      "value": "72 hours/fortnight",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.startingblocks.gov.au/child-care-subsidy-calculator",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set in law; can be amended"
+    },
+    {
+      "label": "US credit expense limits",
+      "quote": "**$3,000 of expenses for one child or $6,000 for two or more**",
+      "value": "$3,000 / $6,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/taxtopics/tc602",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory limits; change by legislation"
+    },
+    {
+      "label": "US credit max rate 2026",
+      "quote": "maximum credit rate rises from 35% to 50%",
+      "value": "50% from tax year 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory; change by legislation"
+    },
+    {
+      "label": "US credit max one child",
+      "quote": "at most $1,500",
+      "value": "$1,500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-23",
+      "why": "Own arithmetic: 50% x $3,000"
+    },
+    {
+      "label": "US NDCP latest year",
+      "quote": "its latest data year is 2022",
+      "value": "2022",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.dol.gov/agencies/wb/topics/featured-childcare",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DOL releases new data years irregularly"
+    },
+    {
+      "label": "BC CCFRI max reduction under 36 months",
+      "quote": "by up to CAD 900 a month",
+      "value": "CAD 900/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/caring-for-young-children/childcarebc-programs/child-care-fee-reduction-initiative-provider-opt-in-status/information-for-families",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "CCFRI rates set per funding year (April-March)"
+    },
+    {
+      "label": "BC CCFRI fee floor",
+      "quote": "though not below CAD 200 a month",
+      "value": "CAD 200/month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/caring-for-young-children/childcarebc-programs/child-care-fee-reduction-initiative-provider-opt-in-status/information-for-families",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "CCFRI rates set per funding year"
+    },
+    {
+      "label": "BC ACCB income limit",
+      "quote": "Households earning up to CAD 111,000",
+      "value": "CAD 111,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/caring-for-young-children/childcarebc-programs/child-care-fee-reduction-initiative-provider-opt-in-status/information-for-families",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Benefit threshold set by province"
+    }
+  ]
+}

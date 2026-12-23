@@ -1,0 +1,165 @@
+{
+  "article": "75-uk-school-admissions-from-abroad",
+  "figures": [
+    {
+      "label": "In-year decision deadline",
+      "quote": "must do so within 15",
+      "value": "10 school days target / 15 school days maximum",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/school-admissions-code--2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set in the School Admissions Code 2021; can change with a new code"
+    },
+    {
+      "label": "Primary application deadline",
+      "quote": "15 January",
+      "value": "15 January",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/schools-admissions",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "National dates set in the Code; rarely change"
+    },
+    {
+      "label": "Secondary application deadline",
+      "quote": "31 October",
+      "value": "31 October",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/schools-admissions",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "National dates set in the Code; rarely change"
+    },
+    {
+      "label": "Primary offer day",
+      "quote": "16 April",
+      "value": "16 April",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/schools-admissions",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "National dates set in the Code; rarely change"
+    },
+    {
+      "label": "Secondary offer day",
+      "quote": "| 1 March |",
+      "value": "1 March",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/schools-admissions",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "National dates set in the Code; rarely change"
+    },
+    {
+      "label": "Infant class size cap",
+      "quote": "capped at 30 pupils per teacher",
+      "value": "30 pupils",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/school-admissions-code--2",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "School Admissions Code 2021 para 2.16 (also GOV.UK appeals page)"
+    },
+    {
+      "label": "Time to lodge an appeal",
+      "quote": "at least 20 school days to lodge an appeal",
+      "value": "20 school days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/schools-admissions/appealing-a-schools-decision",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set in the appeals code; can change with a new code"
+    },
+    {
+      "label": "Hearing notice",
+      "quote": "at least 10 school days' notice of the hearing",
+      "value": "10 school days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/schools-admissions/appealing-a-schools-decision",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set in the appeals code"
+    },
+    {
+      "label": "In-year appeal hearing deadline",
+      "quote": "heard within 30 school days of being lodged",
+      "value": "30 school days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/school-admissions-appeals-code",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "School Admission Appeals Code 2022"
+    },
+    {
+      "label": "Appeal decision time",
+      "quote": "within 5 school days",
+      "value": "5 school days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/schools-admissions/appealing-a-schools-decision",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "GOV.UK guidance"
+    },
+    {
+      "label": "Fair Access out-of-education trigger",
+      "quote": "out of education for four or more weeks",
+      "value": "4 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/school-admissions-code--2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Code para 3.17(l); may change in a new code"
+    },
+    {
+      "label": "Visitor route length",
+      "quote": "for up to 6 months, cannot enroll",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/schools-admissions-applications-from-overseas-children",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Immigration Rules change often"
+    },
+    {
+      "label": "Free state school ages",
+      "quote": "aged 5 to 16 are [entitled to a free place",
+      "value": "5 to 16",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/types-of-school",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory entitlement"
+    },
+    {
+      "label": "Education or training age",
+      "quote": "stay in education or training until 18",
+      "value": "18",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/know-when-you-can-leave-school",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory participation age; rarely changes"
+    },
+    {
+      "label": "CWSA s.61 commencement",
+      "quote": "in force since June 29, 2026",
+      "value": "29 June 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.uk/ukpga/2026/21/contents",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-23",
+      "why": "Commencement of ss.62-63 pending; check new regulations"
+    },
+    {
+      "label": "Waiting list minimum period",
+      "quote": "until at least December 31 of the school year of admission",
+      "value": "31 December",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/school-admissions-code--2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "School Admissions Code 2021 para 2.15; may change with a new code"
+    }
+  ]
+}
