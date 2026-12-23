@@ -275,6 +275,13 @@ export async function importUpdates(prisma) {
   if (!admin) return { ...counts, skipped: ["no admin account yet: updates wait until one exists"] };
   for (const f of listJson("updates/").sort()) {
     const u = readJson(`updates/${f}`);
+    if (u.comparison) {
+      const r = await applyComparisonUpdate(prisma, f, u, admin.id);
+      if (r === "applied") counts.applied++;
+      else if (r === "already") counts.alreadyApplied++;
+      else if (r) counts.skipped.push(r);
+      continue;
+    }
     if (!existsSync(new URL(`articles/${u.article}.json`, root))) { counts.skipped.push(`${f}: no article ${u.article}`); continue; }
     const a = readJson(`articles/${u.article}.json`);
     const row = await prisma.article.findFirst({ where: { pillar: a.pillar, slug: a.slug } });
@@ -303,6 +310,40 @@ export async function importUpdates(prisma) {
     counts.applied++;
   }
   return counts;
+}
+
+/**
+ * The same figure update for a city comparison ({ "comparison": "<slug>", ... } in src/content/updates/). Drafts nobody
+ * has saved in the admin take the comparison file's text instead, so only published or admin-saved pages are touched.
+ * Applied once (an audit entry records the file name), only if every "from" text is still on the page; it moves the
+ * page's "Last updated" date. If the owner changed one of those sentences, nothing is changed and it is reported.
+ */
+async function applyComparisonUpdate(prisma, f, u, adminId) {
+  const row = await prisma.comparison.findUnique({ where: { slug: u.comparison } });
+  if (!row) return `${f}: no comparison ${u.comparison} yet`;
+  const saved = await prisma.auditLog.count({ where: { action: "comparison.save", entityId: row.id } });
+  if (row.status === "DRAFT" && !saved) return null;
+  if (await prisma.auditLog.count({ where: { action: "comparison.figure-update", entityId: row.id, diff: { path: ["file"], equals: f } } })) return "already";
+  const sections = { ...(row.sections ?? {}) };
+  const fields = { verdict: row.verdict ?? "", metaDescription: row.metaDescription ?? "" };
+  const where = (text) => Object.keys(fields).find((k) => fields[k].includes(text)) ?? Object.keys(sections).find((k) => typeof sections[k] === "string" && sections[k].includes(text));
+  const reps = u.replacements ?? [];
+  const missing = reps.filter((r) => !where(r.from));
+  if (missing.length) return `${f}: text edited in admin, ${missing.length} change(s) not found`;
+  for (const r of reps) {
+    const k = where(r.from);
+    if (k in fields) fields[k] = fields[k].split(r.from).join(r.to);
+    else sections[k] = sections[k].split(r.from).join(r.to);
+  }
+  const date = new Date(u.date);
+  await prisma.$transaction(async (tx) => {
+    await tx.comparison.update({ where: { id: row.id }, data: { ...fields, sections, lastSubstantiveAt: date } });
+    const have = new Set((await tx.source.findMany({ where: { comparisonId: row.id }, select: { url: true } })).map((s) => s.url));
+    const add = sourceRows((u.addSources ?? []).filter((s) => !have.has(s.url)), { comparisonId: row.id });
+    if (add.length) await tx.source.createMany({ data: add });
+    await tx.auditLog.create({ data: { userId: adminId, action: "comparison.figure-update", entityType: "Comparison", entityId: row.id, diff: { file: f, note: u.note ?? "", before: { verdict: row.verdict, sections: row.sections, metaDescription: row.metaDescription } } } });
+  });
+  return "applied";
 }
 
 /**
