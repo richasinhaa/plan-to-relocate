@@ -41,10 +41,15 @@ const oneClickUrl = (email: string) => absoluteUrl(`/api/unsubscribe/${unsubQuer
 
 /** Sends one email; returns true if Resend accepted it. Never throws: a failed email must not fail the signup. */
 export async function sendEmail(m: { to: string; subject: string; html: string; text: string; replyTo?: string; internal?: boolean }): Promise<boolean> {
+  return (await trySend(m)) === null;
+}
+
+/** Sends one email; returns null on success, or why it failed in plain words. Never throws. */
+async function trySend(m: { to: string; subject: string; html: string; text: string; replyTo?: string; internal?: boolean }): Promise<string | null> {
   if (!emailReady()) {
     if (!warned) console.warn("RESEND_API_KEY or EMAIL_FROM is not set: signup emails are not sent.");
     warned = true;
-    return false;
+    return "RESEND_API_KEY or EMAIL_FROM is not set in Railway Variables.";
   }
   const unsub = oneClickUrl(m.to);
   try {
@@ -58,11 +63,51 @@ export async function sendEmail(m: { to: string; subject: string; html: string; 
       // Team notifications are not marketing: no unsubscribe header.
       headers: m.internal ? undefined : { "List-Unsubscribe": `<${unsub}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" },
     });
-    return true;
+    return null;
   } catch (e) {
-    console.error("Email not sent:", (e as Error).message);
-    return false;
+    const msg = (e as Error).message;
+    console.error("Email not sent:", msg);
+    return explainResendError(msg);
   }
+}
+
+/** Turns Resend's error text into what to change. Exported for tests. */
+export function explainResendError(msg: string): string {
+  const m = msg.toLowerCase();
+  if (m.includes("http 401") || m.includes("api key is invalid") || m.includes("missing api key"))
+    return "Resend rejected the API key: create a new key in Resend (Sending access) and paste it into RESEND_API_KEY in Railway.";
+  if (m.includes("testing emails") || m.includes("your own email"))
+    return "Resend is in test mode: EMAIL_FROM uses resend.dev or an unverified domain, so it only delivers to your Resend login address. Verify plantorelocate.com in Resend → Domains and use an address on it in EMAIL_FROM.";
+  if (m.includes("domain is not verified") || m.includes("not verified"))
+    return "The domain in EMAIL_FROM is not verified in Resend: open Resend → Domains, add the DNS records it shows in Cloudflare, and wait for Verified.";
+  if (m.includes("invalid `from`") || m.includes("from field"))
+    return 'EMAIL_FROM is not a valid sender: use the form PlanToRelocate <hello@plantorelocate.com>, with no extra quotes.';
+  if (m.includes("http 429")) return "Resend's sending limit was reached: wait and try again, or check your Resend plan.";
+  if (m.includes("timeout") || m.includes("aborted") || m.includes("fetch failed")) return "Resend could not be reached from the server just now: try again in a minute.";
+  return `Resend refused the email: ${msg}`;
+}
+
+/** What is configured, without revealing secrets. */
+export function emailConfig() {
+  const from = process.env.EMAIL_FROM?.trim() || null;
+  return {
+    apiKey: Boolean(process.env.RESEND_API_KEY),
+    from,
+    fromDomain: from?.match(/@([^>\s]+)/)?.[1]?.toLowerCase() ?? null,
+    teamInbox: process.env.ENQUIRY_EMAIL || process.env.ADMIN_EMAIL || null,
+    audience: Boolean(process.env.RESEND_AUDIENCE_ID),
+  };
+}
+
+/** Sends a test email for Admin → Settings; returns null on success or the reason it failed. */
+export function sendTestEmail(to: string) {
+  return trySend({
+    to,
+    subject: `${SITE_NAME}: test email`,
+    html: `<p>This is a test email from ${SITE_NAME} Admin → Settings. If you can read it, signup and enquiry emails can be sent.</p>`,
+    text: `This is a test email from ${SITE_NAME} Admin → Settings. If you can read it, signup and enquiry emails can be sent.`,
+    internal: true,
+  });
 }
 
 /** Adds (or re-subscribes) a newsletter contact in the Resend audience, if one is configured. */

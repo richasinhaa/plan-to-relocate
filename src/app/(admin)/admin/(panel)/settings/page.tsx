@@ -5,7 +5,8 @@ import { categoryLabel } from "@/lib/services";
 import { prisma } from "@/lib/db";
 import { currentUser, can } from "@/lib/auth";
 import { isIndexable } from "@/lib/site";
-import { saveSettings } from "../misc-actions";
+import { saveSettings, testEmail } from "../misc-actions";
+import { emailConfig } from "@/lib/email";
 
 const POSITIONS: [string, string][] = [
   ["article-top", "Article: after key takeaways"],
@@ -30,6 +31,7 @@ export default async function Settings({ searchParams }: { searchParams: Promise
   const home = (s?.homeImages ?? {}) as Record<string, string>;
   const mediaOptions = [{ value: "", label: "No photo (branded panel)" }, ...media.map((m) => ({ value: m.id, label: `${m.alt || m.key}`.slice(0, 80) }))];
   const slots = (ads?.templateSlots ?? {}) as Record<string, string>;
+  const mail = emailConfig();
   return (
     <AdminPage title="Settings & ads">
       <Flash message={ok} />
@@ -86,6 +88,25 @@ export default async function Settings({ searchParams }: { searchParams: Promise
           </div>
         </Panel>
         <Button>Save settings</Button>
+      </form>
+      <form action={testEmail} id="email" className="mt-6 max-w-3xl scroll-mt-24">
+        <Panel title="Email (Resend)">
+          <ul className="mb-4 space-y-1 text-sm text-slate-700">
+            <li>RESEND_API_KEY: <strong>{mail.apiKey ? "set" : "missing"}</strong></li>
+            <li>EMAIL_FROM: <strong>{mail.from ?? "missing"}</strong>{mail.fromDomain ? ` (domain ${mail.fromDomain}, must be verified in Resend → Domains)` : ""}</li>
+            <li>Enquiries go to: <strong>{mail.teamInbox ?? "nobody (set ENQUIRY_EMAIL or ADMIN_EMAIL)"}</strong></li>
+            <li>Newsletter audience: <strong>{mail.audience ? "set" : "not set (optional)"}</strong></li>
+          </ul>
+          {!mail.apiKey || !mail.from ? (
+            <p className="mb-4 rounded-lg bg-amber-50 p-3 text-sm text-amber-900">No email can be sent until both RESEND_API_KEY and EMAIL_FROM are set in Railway → Variables.</p>
+          ) : null}
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
+            <div className="flex-1">
+              <Field label="Send a test email to" name="to" type="email" defaultValue={mail.teamInbox ?? me.email} hint="Shows Resend's exact reason if the email is refused." />
+            </div>
+            <Button>Send test email</Button>
+          </div>
+        </Panel>
       </form>
     </AdminPage>
   );

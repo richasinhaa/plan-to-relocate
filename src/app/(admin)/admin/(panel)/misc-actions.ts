@@ -188,3 +188,14 @@ export async function saveSettings(fd: FormData) {
   await audit(user.id, "settings.save", "SiteSettings", "singleton");
   redirect("/admin/settings/?ok=Settings saved");
 }
+
+export async function testEmail(fd: FormData) {
+  const user = await requireUser(can.manageSettings);
+  const to = str(fd, "to");
+  if (!to.includes("@")) redirect("/admin/settings/?error=Enter an email address for the test#email");
+  const { sendTestEmail } = await import("@/lib/email");
+  const problem = await sendTestEmail(to);
+  await audit(user.id, "settings.testEmail", "SiteSettings", "singleton");
+  if (problem) redirect(`/admin/settings/?error=${encodeURIComponent(`Test email not sent. ${problem}`)}#email`);
+  redirect(`/admin/settings/?ok=${encodeURIComponent(`Test email accepted by Resend for ${to}. If it isn't in the inbox within a few minutes, check spam and Resend → Emails.`)}#email`);
+}
