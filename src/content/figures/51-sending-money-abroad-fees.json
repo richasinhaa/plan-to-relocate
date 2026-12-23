@@ -1,0 +1,155 @@
+{
+  "article": "51-sending-money-abroad-fees",
+  "figures": [
+    {
+      "label": "ECB EUR/USD reference rate",
+      "quote": "the ECB rate was €1 = $1.0690",
+      "value": "EUR 1 = USD 1.0690 (22 Dec 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-06-23",
+      "why": "Worked example is pinned to this dated rate; refresh the example if it is updated"
+    },
+    {
+      "label": "WB sending cost US 2025",
+      "quote": "| United States | 5.05% |",
+      "value": "5.05%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://api.worldbank.org/v2/country/WLD;USA;GBR;CAN;ARE;IND/indicator/SI.RMT.COST.OB.ZS?format=json&mrv=3&per_page=50",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "World Bank WDI annual update"
+    },
+    {
+      "label": "WB sending cost UK 2025",
+      "quote": "| United Kingdom | 4.61% |",
+      "value": "4.61%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://api.worldbank.org/v2/country/WLD;USA;GBR;CAN;ARE;IND/indicator/SI.RMT.COST.OB.ZS?format=json&mrv=3&per_page=50",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "World Bank WDI annual update"
+    },
+    {
+      "label": "WB sending cost Canada 2025",
+      "quote": "| Canada | 5.28% |",
+      "value": "5.28%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://api.worldbank.org/v2/country/WLD;USA;GBR;CAN;ARE;IND/indicator/SI.RMT.COST.OB.ZS?format=json&mrv=3&per_page=50",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "World Bank WDI annual update"
+    },
+    {
+      "label": "WB sending cost UAE 2025",
+      "quote": "| United Arab Emirates | 4.36% |",
+      "value": "4.36%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://api.worldbank.org/v2/country/WLD;USA;GBR;CAN;ARE;IND/indicator/SI.RMT.COST.OB.ZS?format=json&mrv=3&per_page=50",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "World Bank WDI annual update"
+    },
+    {
+      "label": "WB receiving cost India 2025",
+      "quote": "Sending to India cost 5.30% on average in 2025",
+      "value": "5.30%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://api.worldbank.org/v2/country/WLD;IND;PHL;MEX/indicator/SI.RMT.COST.IB.ZS?format=json&mrv=3&per_page=50",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "World Bank WDI annual update"
+    },
+    {
+      "label": "UN global average cost Q3 2025",
+      "quote": "a global average of 6.36% in the third quarter of 2025",
+      "value": "6.36%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://sdgs.un.org/goals/goal10",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "UN SDG progress report updated yearly"
+    },
+    {
+      "label": "UN digital remittance cost",
+      "quote": "digital services at 4.59%",
+      "value": "4.59% (digital), 7.3% non-digital, 3.54% digital-only MTOs",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://sdgs.un.org/goals/goal10",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "UN SDG progress report updated yearly"
+    },
+    {
+      "label": "SDG 10.c target",
+      "quote": "The Sustainable Development Goal target 10.c is below 3% by 2030",
+      "value": "<3% by 2030; no corridor >5%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://sdgs.un.org/goals/goal10",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "UN target text; rarely changes"
+    },
+    {
+      "label": "US remittance definition threshold",
+      "quote": "an electronic transfer of more than $15 sent by a consumer in the US",
+      "value": "$15",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-remittance-transfer-and-what-are-my-rights-en-1161/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "CFPB rule can be amended"
+    },
+    {
+      "label": "US remittance provider 500-transfer threshold",
+      "quote": "500 or fewer such transfers in the previous calendar year",
+      "value": "500 transfers",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-remittance-transfer-and-what-are-my-rights-en-1161/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "CFPB rule can be amended"
+    },
+    {
+      "label": "US cancellation window",
+      "quote": "You can [cancel within 30 minutes]",
+      "value": "30 minutes; 3 business days for scheduled",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/can-i-cancel-a-money-transfer-en-1737/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "CFPB rule can be amended"
+    },
+    {
+      "label": "US error reporting window",
+      "quote": "You have 180 days from the disclosed availability date to report an error",
+      "value": "180 days; 90 days to investigate",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-remittance-transfer-and-what-are-my-rights-en-1161/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "CFPB rule can be amended"
+    },
+    {
+      "label": "CFPB sample disclosure",
+      "quote": "a $100 transfer with $7 in fees and $3 in taxes, $110 in total",
+      "value": "$100 + $7 + $3 = $110; 12.27 MXN",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/consumer-tools/money-transfers/send-money-abroad-with-more-confidence/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Illustrative CFPB sample; changes only if page is revised"
+    },
+    {
+      "label": "US remittance excise tax",
+      "quote": "carry a 1% federal excise tax when the sender gives the remittance provider cash",
+      "value": "1% from transfers after 31 Dec 2025",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Statute can be amended; IRS guidance may add detail"
+    }
+  ]
+}

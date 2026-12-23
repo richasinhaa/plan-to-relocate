@@ -1,0 +1,205 @@
+{
+  "article": "61-salary-to-live-comfortably-manchester",
+  "figures": [
+    {
+      "label": "Manchester 1-bed average rent",
+      "quote": "rented for an average of £1,015 a month in November 2026",
+      "value": "£1,015 (Nov 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-21",
+      "why": "ONS publishes PIPR monthly; next edition January 20, 2027"
+    },
+    {
+      "label": "Rent table Manchester/Salford/Stockport",
+      "quote": "| One bedroom | £1,015 | £894 | £820 |",
+      "value": "1-bed £1,015 / £894 / £820; 2-bed £1,250 / £1,095 / £1,050; 3-bed £1,455 / £1,302 / £1,283; all £1,393 / £1,182 / £1,133",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-21",
+      "why": "ONS publishes PIPR monthly; next edition January 20, 2027"
+    },
+    {
+      "label": "Manchester annual rent change",
+      "quote": "The City of Manchester itself was up 4.7%.",
+      "value": "4.7%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-21",
+      "why": "ONS publishes PIPR monthly; next edition January 20, 2027"
+    },
+    {
+      "label": "UK average rent",
+      "quote": "close to the UK average of £1,415",
+      "value": "£1,415 (Nov 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-21",
+      "why": "ONS publishes PIPR monthly; next edition January 20, 2027"
+    },
+    {
+      "label": "North West rent inflation",
+      "quote": "North West rent inflation at 5.2%",
+      "value": "5.2% (12 months to Nov 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-21",
+      "why": "ONS publishes PIPR monthly; next edition January 20, 2027"
+    },
+    {
+      "label": "Income Tax bands 2026/27",
+      "quote": "a Personal Allowance of £12,570, a 20% basic rate on income from £12,571 to £50,270",
+      "value": "PA £12,570; 20% to £50,270; 40% to £125,140",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-06",
+      "why": "Bands set per tax year; new year starts 6 April 2027"
+    },
+    {
+      "label": "Employee NI rates",
+      "quote": "8% on earnings between £12,570 and £50,270 a year and 2% above that",
+      "value": "8% / 2%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-06",
+      "why": "NI rates and thresholds set per tax year"
+    },
+    {
+      "label": "Salary needed, one-bed alone",
+      "quote": "or about **£45,900** gross",
+      "value": "£45,900 (derived from rent and 2026/27 tax)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-21",
+      "why": "Derived from ONS rent; recompute when rent or tax rates change"
+    },
+    {
+      "label": "Salary needed, sharer",
+      "quote": "needs a gross salary of about **£26,400**",
+      "value": "£26,400 (derived)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-21",
+      "why": "Derived from ONS rent; recompute when rent or tax rates change"
+    },
+    {
+      "label": "Salary needed, family 3-bed",
+      "quote": "two earners need about £31,500 each and a single earner about **£72,100**",
+      "value": "£31,500 each / £72,100 (derived)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-21",
+      "why": "Derived from ONS rent; recompute when rent or tax rates change"
+    },
+    {
+      "label": "Manchester Council Tax bands",
+      "quote": "£1,541.36 for Band A, £1,798.25 for Band B and £2,312.04 for Band D",
+      "value": "A £1,541.36, B £1,798.25, D £2,312.04 (2026/27)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.publishing.service.gov.uk/media/69de1fa63e81003ae0422508/Tables_1-9_2026-27.ods",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "Council Tax is set each year from 1 April"
+    },
+    {
+      "label": "Single person discount",
+      "quote": "a 25% discount if you live on your own",
+      "value": "25%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/council-tax/who-has-to-pay",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in national legislation; rarely changes"
+    },
+    {
+      "label": "Ofgem North West cap charges",
+      "quote": "£987.75 for electricity and £1,085.55 for gas, excluding VAT",
+      "value": "£987.75 + £1,085.55 (Jan-Mar 2027)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ofgem.gov.uk/sites/default/files/2026-11/energy-price-cap-levels-1-January-to-31-March-2027.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "Ofgem resets the cap quarterly; next period starts 1 April 2027"
+    },
+    {
+      "label": "VAT on energy",
+      "quote": "5% VAT applies to gas and none to electricity until June 30, 2027",
+      "value": "5% gas / 0% electricity",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/get-energy-price-cap-standing-charges-and-unit-rates-region",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "Temporary VAT treatment ends 30 June 2027; check with each cap"
+    },
+    {
+      "label": "GB typical energy bill",
+      "quote": "The GB-wide typical bill under the same cap is £2,166",
+      "value": "£2,166 a year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "Ofgem resets the cap quarterly"
+    },
+    {
+      "label": "Bee Network bus fares",
+      "quote": "funds a £2 single Bee Network bus fare and an £80 bus ticket that the paper calls \"monthly\"",
+      "value": "£2 single / £80 monthly",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://democracy.greatermanchester-ca.gov.uk/documents/s42231/Paper%20D%20-%20GMCA%20Transport%20Revenue%20Budget%20202627%20Final.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "Fares funded for the financial year to 31 March 2027"
+    },
+    {
+      "label": "Nursery cost without funded hours",
+      "quote": "at £372.06 a week without the funded hours for working parents",
+      "value": "£372.06/week (England, under two, 50 hours)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.coramfamilyandchildcare.org.uk/wp-content/uploads/sites/4/2026/03/Childcare-Survey-2026-120326-compressed-final-1.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "Coram publishes its survey each spring"
+    },
+    {
+      "label": "Nursery cost with funded hours, North West",
+      "quote": "Coram's North West figure is £135.54 a week",
+      "value": "£135.54/week",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.coramfamilyandchildcare.org.uk/wp-content/uploads/sites/4/2026/03/Childcare-Survey-2026-120326-compressed-final-1.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "Coram publishes its survey each spring"
+    },
+    {
+      "label": "Manchester median full-time pay",
+      "quote": "gives a median gross annual pay of £42,553",
+      "value": "£42,553 (April 2026, provisional)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/placeofworkbylocalauthorityashetable7/2026provisional/ashetable72026provisional.zip",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "ASHE is published each autumn; 2026 figures are revised a year later"
+    },
+    {
+      "label": "National Living Wage",
+      "quote": "£12.71 an hour from April 1, 2026",
+      "value": "£12.71, rising to £13.21 in April 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/national-minimum-wage-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "Rate changes every 1 April"
+    }
+  ]
+}

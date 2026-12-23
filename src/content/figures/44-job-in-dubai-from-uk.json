@@ -1,0 +1,155 @@
+{
+  "article": "44-job-in-dubai-from-uk",
+  "figures": [
+    {
+      "label": "Work permit cost range",
+      "quote": "between AED 250 and AED 3,450",
+      "value": "AED 250 to AED 3,450",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by Cabinet resolution on MoHRE fees"
+    },
+    {
+      "label": "Recruit-from-abroad permit validity",
+      "quote": "valid for two years",
+      "value": "2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by MoHRE regulation"
+    },
+    {
+      "label": "UK visitor visa length",
+      "quote": "valid for up to 90 days in a 180-day period",
+      "value": "90 days in 180",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "UAE entry rules can change"
+    },
+    {
+      "label": "Jobseeker visa lengths",
+      "quote": "valid for 60, 90 or 120 days for one trip",
+      "value": "60/90/120 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Visit-visa/jobseeker-visit-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Visa products change by decision"
+    },
+    {
+      "label": "Skilled worker salary floor",
+      "quote": "Monthly salary of at least AED 4,000, excluding commission",
+      "value": "AED 4,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/skill-levels-of-jobs-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MoHRE can revise the threshold"
+    },
+    {
+      "label": "Emiratisation annual increase",
+      "quote": "by 2% a year, toward an overall target of 10% by the end of 2026",
+      "value": "2% a year / 10% by end-2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/emiratis-employment-in-private-sector",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-01",
+      "why": "Target period ends 2026; new targets expected"
+    },
+    {
+      "label": "Emiratisation contribution",
+      "quote": "now AED 10,000 for each position",
+      "value": "AED 10,000 per month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/emiratis-employment-in-private-sector",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-01",
+      "why": "Contribution has risen in steps"
+    },
+    {
+      "label": "FCDO legalisation standard fee",
+      "quote": "The standard paper service costs GBP 45 per document",
+      "value": "GBP 45",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/get-document-legalised",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "FCDO fee can change"
+    },
+    {
+      "label": "e-Apostille fee",
+      "quote": "an e-Apostille costs GBP 35",
+      "value": "GBP 35",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/get-document-legalised",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "FCDO fee can change"
+    },
+    {
+      "label": "Standard legalisation time",
+      "quote": "usually takes up to 25 working days",
+      "value": "up to 25 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/get-document-legalised",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Service times vary with demand"
+    },
+    {
+      "label": "Embassy digital attestation time",
+      "quote": "typically ready in 2 to 3 working days",
+      "value": "2-3 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mofa.gov.ae/en/Missions/London/Services/Services-for-Individuals/Attestation-Information",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Service times vary with demand"
+    },
+    {
+      "label": "Contract registration deadline",
+      "quote": "registered as your contract within 14 days",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Job-offers-and-the-employment-process",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by MoHRE regulation"
+    },
+    {
+      "label": "Probation maximum",
+      "quote": "Six months at most",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/employment-contracts-duration-and-models-in-the-private-sector",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Labour Law"
+    },
+    {
+      "label": "Notice period range",
+      "quote": "notice period of 30 to 90 days",
+      "value": "30 to 90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/terminating-employment-contracts",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Labour Law"
+    },
+    {
+      "label": "Expat retirement age",
+      "quote": "retirement age for expatriates in the UAE private sector is 60",
+      "value": "60, extensions to 65",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/living-in-the-united-arab-emirates",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "UAE policy can change"
+    }
+  ]
+}

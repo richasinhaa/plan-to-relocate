@@ -1,0 +1,165 @@
+{
+  "article": "62-salary-to-live-comfortably-abu-dhabi",
+  "figures": [
+    {
+      "label": "Hamdan Street 1-bed asking rent",
+      "quote": "advertised at an average of AED 74,000 a year in the first half of 2026",
+      "value": "AED 74,000/yr (H1 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bayut.com/mybayut/abu-dhabi-rental-market-report-h1-2026/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Bayut publishes this report twice a year (H1 and full year); asking rents move with the market"
+    },
+    {
+      "label": "Salary needed, Hamdan Street 1-bed",
+      "quote": "you need about AED 19,400 a month (roughly US$5,300)",
+      "value": "AED 19,400 (derived; exact 19,425)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bayut.com/mybayut/abu-dhabi-rental-market-report-h1-2026/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Derived from Bayut asking rent and the 5% fee; recompute when either changes"
+    },
+    {
+      "label": "Bayut rent table, Khalifa City row",
+      "quote": "| Khalifa City (affordable) | AED 39,000 | AED 59,000 | AED 104,000 | not listed |",
+      "value": "Studio 39,000 / 1-bed 59,000 / 2-bed 104,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bayut.com/mybayut/abu-dhabi-rental-market-report-h1-2026/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Bayut publishes this report twice a year (H1 and full year); asking rents move with the market"
+    },
+    {
+      "label": "Bayut rent table, Corniche row",
+      "quote": "| Corniche Area (luxury) | not listed | AED 104,000 | AED 132,000 | AED 145,000 |",
+      "value": "1-bed 104,000 / 2-bed 132,000 / 3-bed 145,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bayut.com/mybayut/abu-dhabi-rental-market-report-h1-2026/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Bayut publishes this report twice a year (H1 and full year); asking rents move with the market"
+    },
+    {
+      "label": "Bayut rent table, Al Reem row",
+      "quote": "| Al Reem Island (mid-tier) | AED 70,000 | AED 94,000 | AED 128,000 | not listed |",
+      "value": "Studio 70,000 / 1-bed 94,000 / 2-bed 128,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bayut.com/mybayut/abu-dhabi-rental-market-report-h1-2026/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Bayut publishes this report twice a year (H1 and full year); asking rents move with the market"
+    },
+    {
+      "label": "Family 3-bed Corniche salary needed",
+      "quote": "| Family: three-bedroom, Corniche Area | AED 145,000 | AED 152,250 | AED 38,063 |",
+      "value": "AED 38,063 (derived; exact 38,062.50)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bayut.com/mybayut/abu-dhabi-rental-market-report-h1-2026/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Derived from Bayut asking rent; recompute with each report"
+    },
+    {
+      "label": "Abu Dhabi municipality fee",
+      "quote": "a municipality fee of 5% is charged on the rent or the rental index, whichever is higher",
+      "value": "5% of rent or rental index",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Sources conflict (u.ae 5%, Khaleej Times 3%); recheck TAMM/DMT and switch to the Abu Dhabi figure when it can be opened"
+    },
+    {
+      "label": "Broker commission cap",
+      "quote": "charge a commission of up to 5% of the total rent",
+      "value": "up to 5%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Portal guidance; changes rarely"
+    },
+    {
+      "label": "ADREC rent freeze",
+      "quote": "Renewals of residential, commercial and industrial leases are processed at a 0% increase",
+      "value": "0% increase, from June 2, 2026, until further notice",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.khaleejtimes.com/property/abu-dhabi-temporarily-freezes-rent-for-residential-commercial-industrial-properties",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-02-23",
+      "why": "Temporary measure with no end date; could be lifted at any time"
+    },
+    {
+      "label": "AED-USD peg",
+      "quote": "fixed rate of AED 3.6725 to the US dollar",
+      "value": "AED 3.6725 = US$1",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.imf.org/-/media/files/publications/cr/2025/english/1areea2025001-source-pdf.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Peg held since 1997"
+    },
+    {
+      "label": "Hafilat 30-day pass",
+      "quote": "listed that pass at AED 95 on December 23, 2026",
+      "value": "AED 95",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://admobility.gov.ae/en/pb-bus-service/hafilat-passes-for-hc",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Fares change only by government decision"
+    },
+    {
+      "label": "Yasmina British Academy fees",
+      "quote": "AED 49,740 a year from FS1 to Year 1 and AED 51,180 from Year 2 to Year 6",
+      "value": "AED 49,740 / AED 51,180 (2026/2027)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.yasminabritishacademy.ae/wp-content/uploads/sites/16/2026/05/7.Fee-Policy_YBA.docx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-31",
+      "why": "Fees are approved by ADEK for each academic year; 2027/2028 policy expected before September 2027"
+    },
+    {
+      "label": "Abu Dhabi CPI September 2026",
+      "quote": "put consumer price inflation in the emirate at 1.52% in September 2026",
+      "value": "1.52% y/y; housing group +4.5%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://thenationalnews.com/business/economy/2026/11/10/abu-dhabis-cost-of-living-steady-despite-fallout-from-geopolitical-conflict",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "SCAD publishes CPI monthly"
+    },
+    {
+      "label": "No UAE personal income tax",
+      "quote": "the UAE does not levy income tax on individuals",
+      "value": "No personal income tax",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Long-standing federal policy"
+    },
+    {
+      "label": "Abu Dhabi housing fee as reported by Khaleej Times",
+      "quote": "described the housing fee as a standard 3% of annual rent under Abu Dhabi Council Resolution No. 13 of 2016",
+      "value": "3% of annual rent (news report)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.khaleejtimes.com/property/abu-dhabi-temporarily-freezes-rent-for-residential-commercial-industrial-properties",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Conflicts with the u.ae 5%; confirm on an official Abu Dhabi source"
+    },
+    {
+      "label": "Rent freeze ADGM exclusion",
+      "quote": "the freeze does not cover communities under the Abu Dhabi Global Market (ADGM), such as Al Maryah Island and Reem Island",
+      "value": "ADGM communities excluded",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://thenationalnews.com/news/uae/2026/06/02/abu-dhabi-freezes-rents-for-residential-commercial-and-industrial-properties/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-02-23",
+      "why": "Temporary measure with no end date; could be lifted or widened at any time"
+    }
+  ]
+}

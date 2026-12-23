@@ -1,0 +1,115 @@
+{
+  "article": "59-first-three-months-abroad-budget",
+  "figures": [
+    {
+      "label": "UAE wage due date",
+      "quote": "makes the first day of each Gregorian month the due date for the previous month's wages",
+      "value": "1st of each month for previous month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/payment-of-wages",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Ministerial resolution; MoHRE can replace it"
+    },
+    {
+      "label": "California pay frequency",
+      "quote": "California requiring pay at least twice each calendar month",
+      "value": "at least twice monthly",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/state/payday",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DOL table revised 2023; state law can change"
+    },
+    {
+      "label": "Texas exempt pay frequency",
+      "quote": "Texas lets employers pay overtime-exempt staff once a month",
+      "value": "at least monthly (FLSA-exempt)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/state/payday",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DOL table revised 2023; state law can change"
+    },
+    {
+      "label": "England holding deposit cap",
+      "quote": "caps a holding deposit at one week's rent",
+      "value": "1 week's rent",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Tenant Fees Act 2019; changes only by legislation"
+    },
+    {
+      "label": "England holding deposit return",
+      "quote": "A holding deposit must be returned within 7 days",
+      "value": "7 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Tenant Fees Act 2019; changes only by legislation"
+    },
+    {
+      "label": "England tenancy deposit cap",
+      "quote": "caps the tenancy deposit at five weeks' rent where annual rent is below £50,000",
+      "value": "5 weeks' rent (<£50,000/yr)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Tenant Fees Act 2019; changes only by legislation"
+    },
+    {
+      "label": "England rent in advance cap",
+      "quote": "at most one month's rent in advance once the agreement is signed",
+      "value": "1 month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Renters' Rights Act 2025 rules; changes only by legislation"
+    },
+    {
+      "label": "England average rent",
+      "quote": "£1,476 a month in November 2026",
+      "value": "£1,476/month (Nov 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-21",
+      "why": "ONS updates private rents monthly"
+    },
+    {
+      "label": "London average rent",
+      "quote": "London's average was £2,351 in the same ONS release",
+      "value": "£2,351/month (Nov 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-21",
+      "why": "ONS updates private rents monthly"
+    },
+    {
+      "label": "Illustration lease cash before payday",
+      "quote": "£4,655.08",
+      "value": "£4,655.08 (derived from ONS rent)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-21",
+      "why": "Recalculate when the ONS England average changes"
+    },
+    {
+      "label": "BC MSP wait period",
+      "quote": "the rest of the month you establish residence plus two months",
+      "value": "balance of month + 2 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial policy can change"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "article": "43-job-in-canada-from-abroad",
+  "figures": [
+    {
+      "label": "Work permit fee",
+      "quote": "charges CAD 155 (Canadian dollars) per person for a work permit",
+      "value": "CAD 155",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRCC fee list; fees are adjusted by regulation"
+    },
+    {
+      "label": "Open work permit holder fee",
+      "quote": "an extra CAD 100 open work permit holder fee",
+      "value": "CAD 100",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRCC fee list; fees are adjusted by regulation"
+    },
+    {
+      "label": "Biometrics fee",
+      "quote": "CAD 85 for biometrics",
+      "value": "CAD 85 per person",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRCC fee list; fees are adjusted by regulation"
+    },
+    {
+      "label": "IEC age range",
+      "quote": "which it mentions for people aged 18 to 35",
+      "value": "18 to 35",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/questions-answers-by-topic.asp?top=17",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IEC rules are set yearly with partner countries"
+    },
+    {
+      "label": "Job Bank Plus response time",
+      "quote": "within 30 days of applying",
+      "value": "30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.jobbank.gc.ca/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Service promise can change"
+    },
+    {
+      "label": "BC ICRA coverage",
+      "quote": "covers 18 regulatory authorities and 29 professions",
+      "value": "18 authorities / 29 professions",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.welcomebc.ca/start-your-life-in-b-c/working-in-b-c",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "More professions can be added by regulation"
+    },
+    {
+      "label": "Regulator fee range",
+      "quote": "hundreds or even thousands of dollars",
+      "value": "hundreds to thousands of dollars",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.welcomebc.ca/start-your-life-in-b-c/working-in-b-c",
+      "cadence": "MARKET",
+      "nextCheck": "2027-06-23",
+      "why": "Each regulator sets its own fees"
+    },
+    {
+      "label": "ACESC members",
+      "quote": "lists six assessment services",
+      "value": "6 services",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cicic.ca/1374/obtain-an-academic-credential-assessment-for-general-purposes/index.canada",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Membership rarely changes"
+    },
+    {
+      "label": "Ontario posting rules employer size",
+      "quote": "employers with 25 or more employees",
+      "value": "25+ employees",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/recent-changes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in O. Reg. 476/24"
+    },
+    {
+      "label": "Ontario pay range width",
+      "quote": "no wider than CAD 50,000 a year, unless pay goes above CAD 200,000",
+      "value": "CAD 50,000 / CAD 200,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/recent-changes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Regulation can be amended"
+    },
+    {
+      "label": "Ontario interview response deadline",
+      "quote": "Within 45 days of the last interview",
+      "value": "45 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/recent-changes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the ESA"
+    }
+  ]
+}

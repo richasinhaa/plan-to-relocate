@@ -1,0 +1,95 @@
+{
+  "article": "60-keep-home-bank-account-abroad",
+  "figures": [
+    {
+      "label": "DNB statement date",
+      "quote": "in a statement updated on February 8, 2021",
+      "value": "2021-02-08",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fca.org.uk/firms/considerations-firms-after-transition-period/uk-banking-payment-sectors",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DNB or FCA could update the position for UK banks"
+    },
+    {
+      "label": "Notice for accounts from April 28, 2026",
+      "quote": "At least 90 days (regulation 51B)",
+      "value": "90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2025/688/made",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory; changes only by new regulations"
+    },
+    {
+      "label": "Notice for older accounts",
+      "quote": "At least two months (regulation 51A)",
+      "value": "2 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2025/688/made",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory; changes only by new regulations"
+    },
+    {
+      "label": "Commencement date",
+      "quote": "since April 28, 2026 the notice is longer",
+      "value": "2026-04-28",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2025/688/made",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Fixed commencement date"
+    },
+    {
+      "label": "Basic account dormancy ground",
+      "quote": "no transactions for more than 24 consecutive months",
+      "value": "24 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2015/2038/regulation/26",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory"
+    },
+    {
+      "label": "Ombudsman award in DRN-4796903",
+      "quote": "pay £350 for distress and inconvenience",
+      "value": "£350 (2024 decision)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.financial-ombudsman.org.uk/decision/DRN-4796903.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Historic decision; fixed"
+    },
+    {
+      "label": "Paper Self Assessment deadline",
+      "quote": "The paper deadline is October 31",
+      "value": "October 31",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/tax-uk-income-live-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "HMRC deadline; rarely changes"
+    },
+    {
+      "label": "CRS record retention",
+      "quote": "keep that information for five years",
+      "value": "5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim400140",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in regulations"
+    },
+    {
+      "label": "FSCS deposit limit",
+      "quote": "protects deposits up to £120,000 per eligible person",
+      "value": "£120,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fscs.org.uk/check/check-your-money-is-protected/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "PRA reviews the limit periodically"
+    }
+  ]
+}

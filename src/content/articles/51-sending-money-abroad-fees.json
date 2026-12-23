@@ -1,0 +1,154 @@
+{
+  "n": 51,
+  "pillar": "MONEY",
+  "slug": "sending-money-abroad-fees",
+  "title": "The fee is only half the price: how international money transfer fees and exchange-rate margins add up on a $2,000 transfer",
+  "primaryKeyword": "how international money transfer fees work",
+  "secondaryKeywords": [
+    "exchange rate margin on international transfers",
+    "mid-market rate vs bank exchange rate",
+    "hidden fees when sending money abroad",
+    "how to compare money transfer quotes",
+    "international wire transfer fees"
+  ],
+  "metaTitle": "Money transfer fees vs exchange-rate margin: the real cost",
+  "metaDescription": "How international money transfer fees work with the exchange-rate margin: a worked $2,000 example, US, EU and UK rules, and 2025 World Bank cost data.",
+  "summary": "- A transfer has two prices: the fee you see and the exchange-rate margin built into the rate. Compare quotes on the amount delivered.\n- Total cost = what you pay − (amount delivered × benchmark rate). In our hypothetical $2,000 example, a \"no fee\" quote cost $50.14 and a $15-fee quote $24.52.\n- Flat fees hurt small transfers; margins hurt large ones. Receiving banks can deduct more along the way.\n- In the US, remittance providers must disclose fees, rate and amount delivered, with a 30-minute free cancellation window.\n- World Bank data put the 2025 average cost of sending USD 200 at 5.05% from the US and 4.61% from the UK.",
+  "body": "Send $2,000 to a euro account through a service that advertises \"no fee,\" and the person at the other end can still receive about $50 less than the money was worth that day. The fee is only one of the two prices in an international money transfer. The other is the exchange rate, and the gap between the rate you are given and the wholesale rate is where most of the cost of a \"free\" transfer sits. Once you see how international money transfer fees work alongside that margin, you can compare any two quotes in a minute with a single multiplication.\n\nThis page is for people moving money across borders while they relocate: paying a deposit abroad, moving savings, or sending part of a salary home. It covers the mechanics and the consumer rules in the US, the EU and the UK. It does not rank or recommend providers, and it is general information, not financial advice.\n\n## How international money transfer fees work: one charge you see, one you don't\n\nEvery quote for a cross-currency transfer bundles two prices:\n\n- **The transfer fee.** A flat amount, a percentage of the amount, or both. It appears as its own line on the quote.\n- **The exchange-rate margin.** The difference between the rate the provider applies and a mid-market benchmark. It never appears as a line; it is built into the rate.\n\nSome providers earn mostly from the fee, some mostly from the margin, and many from both. A low fee with a wide margin can cost more than a higher fee with a narrow one, and for small amounts the reverse can be true. A third group of charges, deducted along the way, is covered further down.\n\nThe World Bank measures cost the same way. Its [indicator definition](https://api.worldbank.org/v2/indicator/SI.RMT.COST.OB.ZS?format=json) averages the total transaction cost of sending USD 200, as a percentage of the amount sent, across the providers in its Remittance Prices Worldwide database, so it looks at the whole price rather than the fee line. Treat any quote the same way and the \"no fee\" label stops mattering.\n\n## The benchmark rate to measure a quote against\n\nYou need a reference rate to see the margin. The European Central Bank's [euro foreign exchange reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) are a free, official option for anything involving the euro. They are usually updated around 16:00 CET on working days, based on a concertation between central banks at about 14:10 CET. The ECB says the rates are published for information only and strongly discourages using them for transactions. Nobody will trade with you at that rate; it is a yardstick.\n\nOn December 22, 2026 the ECB rate was €1 = $1.0690, so $1 bought about €0.9355 (1 ÷ 1.0690). We use that rate for every number below.\n\nOne practical point: markets move during the day. Compare a quote with a benchmark taken at the same time, or a perfectly fair quote can look expensive against yesterday's rate.\n\n## Three quotes for the same $2,000, worked through\n\nThe quotes below are hypothetical, built only to show the arithmetic; they are not any real provider's prices. Each sends $2,000 to a euro account, with the fee paid on top.\n\n| | Quote A: \"no fee\" | Quote B: low fee | Quote C: bank wire |\n|---|---|---|---|\n| Transfer fee | $0 | $15 | $45 |\n| Rate offered (€ per $1) | 0.9120 | 0.9310 | 0.9050 |\n| Margin against 0.9355 | 2.5% | 0.5% | 3.3% |\n| Deducted on the way | none | none | €15 by the receiving bank |\n| You pay | $2,000 | $2,015 | $2,045 |\n| Recipient gets | €1,824.00 | €1,862.00 | €1,795.00 |\n| Value at the ECB rate | $1,949.86 | $1,990.48 | $1,918.86 |\n| **Total cost** | **$50.14 (2.5%)** | **$24.52 (1.2%)** | **$126.14 (6.2%)** |\n\nThe method is one line: **total cost = what you pay − (euros delivered × 1.0690)**. The margin is (0.9355 − rate offered) ÷ 0.9355. Quote A's headline is the most attractive and its result isn't. Quote C shows how a fee, a wide margin and a deduction you did not see in advance stack up.\n\n## Why a $15 fee beats \"no fee\" above about $740\n\nA flat fee weighs heavily on small sums. Send $200 with the same quotes and Quote A costs $5.01 (2.5%), while Quote B costs $15.95 (7.4%), because the $15 fee alone is 7% of what you pay. At $2,000 the order flips.\n\nFor these two quotes the break-even sits near $739: the $15 fee divided by the difference in margins (about 2.51% − 0.48%). The exact crossover only applies to these hypothetical numbers, but the pattern holds generally. For a small monthly transfer home, the fixed fee does most of the damage. For a rental deposit or a transfer of savings, the margin does. A percentage fee scales with the amount and behaves like extra margin.\n\n## Charges that show up after you've paid\n\n**Deductions by other banks.** The Consumer Financial Protection Bureau (CFPB) [explains](https://www.consumerfinance.gov/ask-cfpb/i-sent-money-to-a-friend-in-a-foreign-country-but-the-amount-received-was-less-than-what-i-sent-what-can-i-do-en-1745/) that a third party processing the transfer may take fees or taxes, and the recipient's bank may deduct its own fees and foreign taxes. A US provider has to tell you up front if such deductions may apply, but federal law doesn't require it to state their amount. If a landlord abroad needs an exact sum, ask them whether they have priced in their bank's charge.\n\n**A US tax on cash-funded transfers.** Section 70604 of [Public Law 119-21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm) (July 4, 2025) added 26 U.S.C. 4475: transfers made after December 31, 2025 carry a 1% federal excise tax when the sender gives the remittance provider cash, a money order, a cashier's check or a similar physical instrument. The provider collects it, and the IRS [page on the law's provisions](https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions) says providers have had to collect it since January 1, 2026. The statute excludes transfers funded from an account held at a financial institution that meets its definition, or with a debit or credit card issued in the United States. This is general information, not tax advice.\n\n**Card conversions abroad.** EU rules summarized on [Your Europe](https://europa.eu/youreurope/citizens/consumers/financial-products-and-services/payments-transfers-cheques/index_en.htm) say that when you pay in an EU currency other than the euro, your card provider may charge a currency conversion fee, but you must be told the amount before you agree. When a card machine abroad offers to charge you in your home currency, ask which rate it uses and check it against the benchmark before you accept; the formula below works the same way for a card payment.\n\n## Rules that make providers show the numbers, in the US, the EU and the UK\n\n**United States.** Federal law defines a [remittance transfer](https://www.consumerfinance.gov/ask-cfpb/what-is-a-remittance-transfer-and-what-are-my-rights-en-1161/) as an electronic transfer of more than $15 sent by a consumer in the US to a person or company abroad through a remittance transfer provider. A company that made 500 or fewer such transfers in the previous calendar year and makes 500 or fewer in the current one is not a provider, and the protections don't apply. Where they do, the provider must show you, before you pay, its fees and taxes, the exchange rate, fees charged by its agents abroad, the amount to be delivered and, where relevant, a warning that foreign fees and taxes may be deducted. The disclosure rules sit in [Regulation E, 12 CFR 1005.31](https://www.consumerfinance.gov/rules-policy/regulations/1005/31/).\n\nThe CFPB's [sample disclosure](https://www.consumerfinance.gov/consumer-tools/money-transfers/send-money-abroad-with-more-confidence/) lays out a $100 transfer with $7 in fees and $3 in taxes, $110 in total, at $1 = 12.27 MXN, delivering 1,227 MXN less 30 MXN of other fees, so 1,197 MXN to the recipient. Read your own receipt line by line in the same order.\n\nYou can [cancel within 30 minutes](https://www.consumerfinance.gov/ask-cfpb/can-i-cancel-a-money-transfer-en-1737/) at no cost, provided the money hasn't been picked up or deposited; a transfer scheduled in advance can be canceled up to three business days before it is made. You have 180 days from the disclosed availability date to report an error, and the provider generally has 90 days to investigate.\n\n**European Union.** Your Europe states that a bank must charge the same for a euro payment to another EU country as for the equivalent domestic payment, and banks in EU countries outside the euro area must apply this to euro payments too. The rule is about payments in euros; it does not set the price of converting dollars or pounds into euros first.\n\n**United Kingdom.** The Financial Conduct Authority's page on [using payment service providers](https://www.fca.org.uk/consumers/using-payment-service-providers) (updated January 8, 2026) says money remitters are a type of authorised payment institution, and every non-bank payment provider must be authorised or registered with the FCA. Money held with them is not covered by the Financial Services Compensation Scheme. Electronic money institutions and authorised payment institutions must safeguard customer funds; small payment institutions don't have to. Brand names may not appear on the FCA register, so look up the operating company named in the provider's terms.\n\n## How your quote compares with 2025 corridor averages\n\nWorld Bank data (World Development Indicators, last updated December 16, 2026) give the average total cost of sending USD 200 in 2025:\n\n| Sending country | Average cost, 2025 |\n|---|---|\n| United States | 5.05% |\n| United Kingdom | 4.61% |\n| Canada | 5.28% |\n| United Arab Emirates | 4.36% |\n\nSending to India cost 5.30% on average in 2025. Worldwide, the UN's [Goal 10 progress page](https://sdgs.un.org/goals/goal10) reports a global average of 6.36% in the third quarter of 2025, with digital services at 4.59%, non-digital services at 7.3% and digital-only money transfer operators at 3.54%. The Sustainable Development Goal target 10.c is below 3% by 2030, with no corridor above 5%.\n\nThese averages are for USD 200, where flat fees weigh heavily. For a larger transfer, in our reading, the percentage you pay should usually be lower than the corridor average, so a $5,000 quote costing 5% deserves a second look.\n\n## Five checks before you send a large transfer\n\n1. **Get the amount delivered in writing.** In the US the pre-payment disclosure gives it; elsewhere, ask for it.\n2. **Take a benchmark at the same moment.** The ECB rate for euro pairs, or a central bank or live mid-market rate for others.\n3. **Work out the total cost** with the formula above, and compare quotes on that figure alone.\n4. **Ask who else takes a cut.** For bank wires, ask whether intermediary or receiving banks will deduct anything.\n5. **Check the provider's license** on the regulator's register in the country it operates from.\n\nSending money repeatedly costs more than sending it once, which is one reason to [open a bank account before moving abroad](/relocation/open-bank-account-before-moving-abroad/) where the destination allows it. If you are converting a large sum, timing matters as much as the margin: our guide to [currency risk for expats](/money/currency-risk-expats/) covers that. Americans moving out should also read whether they can [keep a US bank account abroad](/money/keep-us-bank-account-abroad/), since the sending account shapes which providers you can use. To see what the converted money buys on arrival, run the two cities through our [city comparison tool](/tools/city-comparison/), and budget transfer costs into your [first three months abroad](/money/first-three-months-abroad-budget/) alongside deposits and bills.",
+  "faqs": [
+    {
+      "q": "Is a no-fee money transfer really free?",
+      "a": "Rarely. A provider that charges no fee usually earns from the exchange rate instead, by giving you fewer euros, pounds or rupees per dollar than the mid-market rate. In our hypothetical $2,000 example, a no-fee quote with a 2.5% margin cost $50.14, twice as much as a quote with a $15 fee and a 0.5% margin. Compare quotes on the amount delivered, not on the fee line."
+    },
+    {
+      "q": "What is the mid-market exchange rate, and can I get it?",
+      "a": "It is the midpoint between the rates at which banks buy and sell a currency on the wholesale market, and official reference rates such as the ECB's euro rates approximate it. The ECB publishes its rates for information only and discourages using them for transactions. As a consumer you will almost always pay something above it; the point of the benchmark is to measure how much."
+    },
+    {
+      "q": "Why did the recipient get less than the transfer receipt showed?",
+      "a": "Banks involved in the transfer, including the recipient's own bank, can deduct fees and foreign taxes. In the US, the CFPB says a remittance provider must warn you if such deductions may apply but does not have to give their amount. If you think there was an error, US rules give you 180 days from the disclosed availability date to report it to the provider."
+    },
+    {
+      "q": "Can I cancel an international money transfer sent from the US?",
+      "a": "For a remittance transfer under federal rules, you can cancel at no cost within 30 minutes of paying, as long as the money hasn't been picked up or deposited and you give enough detail for the provider to find the transfer. Transfers scheduled in advance can be canceled up to three business days before they are made. State law or the provider's own terms may allow longer."
+    },
+    {
+      "q": "Is my money protected if a UK money transfer company fails?",
+      "a": "Not by the Financial Services Compensation Scheme, which covers banks and building societies. The FCA says electronic money institutions and authorised payment institutions must safeguard customer money, either in a separate bank account or with insurance, so you should get most of it back, though it can take time. Small payment institutions don't have to safeguard, so ask what protection they offer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Average transaction cost of sending remittances from a specific country (%), SI.RMT.COST.OB.ZS, World Development Indicators (data for the US, UK, Canada, UAE and India, last updated 2026-12-16)",
+      "publisher": "World Bank",
+      "url": "https://api.worldbank.org/v2/country/WLD;USA;GBR;CAN;ARE;IND/indicator/SI.RMT.COST.OB.ZS?format=json&mrv=3&per_page=50",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Average transaction cost of sending remittances from a specific country (%), SI.RMT.COST.OB.ZS: indicator definition (sourceNote)",
+      "publisher": "World Bank",
+      "url": "https://api.worldbank.org/v2/indicator/SI.RMT.COST.OB.ZS?format=json",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Average transaction cost of sending remittances to a specific country (%), SI.RMT.COST.IB.ZS",
+      "publisher": "World Bank",
+      "url": "https://api.worldbank.org/v2/country/WLD;IND;PHL;MEX/indicator/SI.RMT.COST.IB.ZS?format=json&mrv=3&per_page=50",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Euro foreign exchange reference rates (rates of 22 December 2026)",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Goal 10: Reduce inequality within and among countries (target 10.c progress)",
+      "publisher": "United Nations, Department of Economic and Social Affairs",
+      "url": "https://sdgs.un.org/goals/goal10",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "What is a remittance transfer and what are my rights?",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-remittance-transfer-and-what-are-my-rights-en-1161/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Can I cancel an international money transfer?",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/can-i-cancel-a-money-transfer-en-1737/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "I sent money to someone in a foreign country, but the amount received was less than what I sent. What can I do?",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/i-sent-money-to-a-friend-in-a-foreign-country-but-the-amount-received-was-less-than-what-i-sent-what-can-i-do-en-1745/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Send money abroad with more confidence (sample disclosure)",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/consumer-tools/money-transfers/send-money-abroad-with-more-confidence/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Regulation E, 12 CFR 1005.31 Disclosures",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/31/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Payments, transfers and cheques in the EU (last checked 28/04/2026)",
+      "publisher": "Your Europe, European Union",
+      "url": "https://europa.eu/youreurope/citizens/consumers/financial-products-and-services/payments-transfers-cheques/index_en.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Using payment service providers (last updated 08/01/2026)",
+      "publisher": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/consumers/using-payment-service-providers",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Public Law 119-21, section 70604: Excise tax on certain remittance transfers (26 U.S.C. 4475), 139 Stat. 285",
+      "publisher": "U.S. Government Publishing Office (govinfo)",
+      "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Working Families Tax Cuts provisions: Excise tax on certain remittance transfers (Section 70604)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Independent check December 23, 2026: ECB page shows 22 December 2026, USD 1.0690. WDI API (lastupdated 2026-12-16) 2025 values: sending FROM US 5.0469, UK 4.6136, Canada 5.2766, UAE 4.3638 (SI.RMT.COST.OB.ZS); sending TO India 5.3019 (SI.RMT.COST.IB.ZS). Indicator definitions from the API indicator endpoint sourceNote (total transaction cost, % of USD 200). remittanceprices.worldbank.org returns 403.",
+    "Quotes A, B, C, the €15 receiving-bank deduction and the $200 comparison are hypothetical illustrations. Own arithmetic at EUR 1 = USD 1.0690 (USD 1 = EUR 0.9355): A 2,000×0.9120 = €1,824.00 → $1,949.86, cost $50.14 (2.5%); B 2,000×0.9310 = €1,862.00 → $1,990.48, paid $2,015, cost $24.52 (1.2%); C 2,000×0.9050 − 15 = €1,795.00 → $1,918.86, paid $2,045, cost $126.14 (6.2%). Margins vs 1/1.0690: A 2.507%, B 0.476%, C 3.26%. Break-even 15 / (0.02507 − 0.00476) = $738.5. At $200: A $5.01, B $15.95 (7.4% of $215).",
+    "26 U.S.C. 4475 now cited from the official enacted text (govinfo, Pub. L. 119-21 s.70604, 139 Stat. 285-286): 1%, cash/money order/cashier's check/similar instrument, (d)(1) account at a financial institution described in 31 U.S.C. 5312(a)(2)(A)-(H) subject to BSA rules, (d)(2) US-issued debit or credit card; applies to transfers after December 31, 2025. IRS provisions page confirms collection from Jan. 1, 2026. Cornell LII source removed. uscode.house.gov returned 404.",
+    "Removed at check: unsourced claim that a card terminal's home-currency conversion is set by the merchant's side; now practical advice only. Reworded the World Bank definition (the sourceNote does not itemize fee and margin) and the EU euro-payments sentence.",
+    "CFPB pages last reviewed October 3, 2024; FCA page updated January 8, 2026; Your Europe last checked April 28, 2026. EU Regulation 2019/518 (EUR-Lex challenge) and Canada's FCAC pages could not be opened, so not covered.",
+    "'In our reading' sentence on larger transfers costing a lower percentage is our inference from flat-fee arithmetic. Next update: WDI remittance costs around mid-December 2027; UN SDG Goal 10 progress text yearly; refresh the worked example if the ECB rate is updated."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "article": "52-emergency-fund-moving-abroad",
+  "figures": [
+    {
+      "label": "London one-bed average rent",
+      "quote": "was £1,774 in November 2026",
+      "value": "£1,774 (Nov 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "ONS PIPR updates monthly"
+    },
+    {
+      "label": "England deposit cap",
+      "quote": "caps the deposit at five weeks' rent where annual rent is below £50,000",
+      "value": "5 weeks' rent (<£50,000/yr)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/fees-you-can-charge-as-part-of-a-tenancy",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by the Tenant Fees Act 2019"
+    },
+    {
+      "label": "TfL Zones 1-2 monthly Travelcard",
+      "quote": "list a Zones 1–2 monthly Travelcard at £171.70",
+      "value": "£171.70",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://content.tfl.gov.uk/adult-fares.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "TfL fares change each March"
+    },
+    {
+      "label": "ONS one-adult food spend",
+      "quote": "£38.30 a week on food and non-alcoholic drinks",
+      "value": "£38.30/week (FYE2023–25 avg)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/expenditure/datasets/familyspendingworkbook2expenditurebyincome/fye2025/workbook2expenditurebyincome.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Family Spending released yearly (next date to be announced)"
+    },
+    {
+      "label": "ONS one-adult communication spend",
+      "quote": "£15.00 a week on communication",
+      "value": "£15.00/week",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/expenditure/datasets/familyspendingworkbook2expenditurebyincome/fye2025/workbook2expenditurebyincome.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Family Spending released yearly"
+    },
+    {
+      "label": "ONS average household weekly spend",
+      "quote": "£676.60 for April 2024 to March 2025",
+      "value": "£676.60/week (FYE 2025)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/expenditure/bulletins/familyspendingintheuk/latest",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Family Spending released yearly"
+    },
+    {
+      "label": "UK Skilled Worker maintenance",
+      "quote": "at least £1,270 available, held for 28 days in a row",
+      "value": "£1,270; 28 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Home Office can change maintenance rules"
+    },
+    {
+      "label": "UK dependant maintenance",
+      "quote": "need £285 for a partner, £315 for one child and £200 for each additional child",
+      "value": "£285 / £315 / £200",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Home Office can change maintenance rules"
+    },
+    {
+      "label": "StatCan one-person food from stores",
+      "quote": "CAD 4,595 a year on food from stores",
+      "value": "CAD 4,595/yr (2023)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/tbl/csv/11100224-eng.zip",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-23",
+      "why": "Survey of Household Spending is biennial; 2025 data may be released in 2027"
+    },
+    {
+      "label": "StatCan one-person communications",
+      "quote": "CAD 2,258 on communications",
+      "value": "CAD 2,258/yr (2023)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/tbl/csv/11100224-eng.zip",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-23",
+      "why": "Survey of Household Spending is biennial"
+    },
+    {
+      "label": "Toronto CMA one-bed average rent",
+      "quote": "average one-bedroom rent of CAD 1,748",
+      "value": "CAD 1,748 (Oct 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC Rental Market Survey is annual"
+    },
+    {
+      "label": "Ontario rent deposit limit",
+      "quote": "limits the rent deposit to one month's rent",
+      "value": "1 month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/06r17",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statute; rarely changes"
+    },
+    {
+      "label": "TTC monthly fare cap",
+      "quote": "caps adult fares at 47 a month; at CAD 3.30 each that is CAD 155.10",
+      "value": "47 fares × CAD 3.30 = CAD 155.10",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "TTC fares are set in the annual budget"
+    },
+    {
+      "label": "USDA moderate plan man 20-50",
+      "quote": "$400.20 a month for a man aged 20 to 50",
+      "value": "$400.20 (Nov 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fns.usda.gov/cnpp/usda-food-plans-cost-food-monthly-reports",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "USDA updates food plan costs monthly"
+    },
+    {
+      "label": "USDA moderate plan woman 20-50",
+      "quote": "$338.80 for a woman of the same age",
+      "value": "$338.80 (Nov 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fns.usda.gov/cnpp/usda-food-plans-cost-food-monthly-reports",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "USDA updates food plan costs monthly"
+    },
+    {
+      "label": "NYC recent-mover median gross rent",
+      "quote": "median gross rent of $2,538 in 2024 for households that moved in during 2023 or later",
+      "value": "$2,538 (2024)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "RGB Income and Affordability Study published each spring"
+    },
+    {
+      "label": "NYC all-renter median gross rent",
+      "quote": "against $1,811 for all renters",
+      "value": "$1,811 (2024)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "RGB Income and Affordability Study published each spring"
+    },
+    {
+      "label": "NY security deposit cap",
+      "quote": "limits the security deposit to one month's rent",
+      "value": "1 month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ag.ny.gov/publications/residential-tenants-rights-guide",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in NY General Obligations Law"
+    },
+    {
+      "label": "MTA 7-day fare cap",
+      "quote": "caps subway and local bus fares at $35 in a 7-day period",
+      "value": "$35 per 7 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mta.info/fares-tolls/subway-bus",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MTA fare changes are periodic"
+    },
+    {
+      "label": "US work-visa grace period",
+      "quote": "for up to 60 consecutive days or until their authorized stay ends",
+      "value": "60 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-8.xml?part=214&section=214.1",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DHS regulation can be amended"
+    },
+    {
+      "label": "London three-month cushion",
+      "quote": "**£8,577.10**",
+      "value": "£8,577.10 (derived)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Derived from rent, fares and ONS spending; recompute when inputs change"
+    },
+    {
+      "label": "Toronto three-month cushion",
+      "quote": "**CAD 9,170.30**",
+      "value": "CAD 9,170.30 (derived)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Derived; recompute when inputs change"
+    },
+    {
+      "label": "New York three-month cushion",
+      "quote": "**$12,048.72**",
+      "value": "$12,048.72 (derived)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://rentguidelinesboard.cityofnewyork.us/wp-content/uploads/2026/04/2026-IA.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Derived; recompute when inputs change"
+    },
+    {
+      "label": "USDA one-person adjustment",
+      "quote": "which takes the higher figure to $480.24",
+      "value": "$400.20 × 1.2 = $480.24 (Nov 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fns.usda.gov/cnpp/usda-food-plans-cost-food-monthly-reports",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "USDA updates food plan costs monthly; 20% one-person adjustment from the page footnote"
+    }
+  ]
+}

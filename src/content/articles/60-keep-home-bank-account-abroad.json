@@ -1,0 +1,122 @@
+{
+  "n": 60,
+  "pillar": "MONEY",
+  "slug": "keep-home-bank-account-abroad",
+  "title": "Will your UK bank let you keep your account if you move abroad? Closures, the 90-day notice rule and ISAs",
+  "primaryKeyword": "can i keep my uk bank account if i move abroad",
+  "secondaryKeywords": [
+    "uk bank account while living abroad",
+    "uk bank closing account because I live abroad",
+    "how much notice must a uk bank give to close an account",
+    "isa after moving abroad",
+    "uk bank account overseas address"
+  ],
+  "metaTitle": "Keeping a UK bank account after moving abroad: 2026 rules",
+  "metaDescription": "Can I keep my UK bank account if I move abroad? Often, but banks set policy. The 90-day notice rule, basic accounts, ISAs, tax and FSCS cover.",
+  "summary": "- No UK law gives you a right to keep a UK bank account after you move abroad; each bank sets its own policy, and the FCA's 2023 review found UK ex-pats were the group reported as facing the most closures and declines.\n- For accounts opened on or after April 28, 2026, a bank must give at least 90 days' notice and explain its reasons (SI 2025/688); older accounts keep a two-month minimum.\n- A basic bank account can be closed once you're no longer legally resident in the UK (Payment Accounts Regulations 2015, regulation 26).\n- You can keep an ISA but can't pay into it while non-resident, and UK savings interest may still need a Self Assessment return.\n- FSCS protects up to £120,000 per person per bank, but only money held in UK branches of authorized banks.",
+  "body": "Usually you can, at least for a while, but no UK law gives you a right to keep a UK bank account once you live abroad. Each bank sets its own policy on customers with overseas addresses, and the Financial Conduct Authority's September 2023 review of [UK payment accounts](https://www.fca.org.uk/publication/corporate/uk-payment-accounts-access-and-closures.pdf) found UK ex-pats living overseas were the group firms reported as facing the most personal account suspensions, terminations and declines, though the FCA added that other groups are likely to be under-reported. What the law does give you is notice, reasons and a route to complain, and since April 28, 2026 the notice is longer.\n\nSo the honest answer to \"can I keep my UK bank account if I move abroad?\" is: ask your bank before you go, and plan for a no. This guide is for people leaving the UK who want to keep a current or savings account for a UK pension, rent from a let property, card payments or a future return. It covers the rules on closure and notice, basic bank accounts, ISAs, tax and deposit protection, using official sources read on December 23, 2026. It doesn't compare banks and isn't financial or tax advice. If you're an American with a US account, our guide to [keeping a US bank account abroad](/money/keep-us-bank-account-abroad/) covers the US rules instead.\n\n## Why UK banks treat an overseas address differently\n\nA UK bank isn't banned from serving customers who live abroad. It's choosing whether the extra work and risk are worth it, and that answer can differ by country.\n\nThe FCA's 2023 review gives two strands of the reason. Inactive or dormant accounts and concerns about financial crime were by far the most common reasons firms gave for declining, suspending or closing accounts of any kind. For ex-pats specifically, the FCA pointed to Brexit, which \"affected certain banks' willingness or ability\" to keep serving UK ex-pats living in the EU or in particular member states. The same report notes that ex-pats don't have a right to a basic bank account.\n\nSome countries' own rules go further. The FCA's Brexit page for banks records that the Dutch central bank (DNB) confirmed, in a statement updated on February 8, 2021 to allow possible exceptions for groups such as military personnel and diplomats, that UK credit institutions cannot provide current or savings accounts to retail customers in the Netherlands after the end of the transition period ([FCA](https://www.fca.org.uk/firms/considerations-firms-after-transition-period/uk-banking-payment-sectors)). Our reading: if you're moving within the EU, the rules of your new country can matter as much as your bank's appetite.\n\n## How much notice a UK bank must give before closing your account\n\nThis is where UK law protects you most, and it changed in 2026. [The Payment Services and Payment Accounts (Contract Termination) (Amendment) Regulations 2025](https://www.legislation.gov.uk/uksi/2025/688/made) (SI 2025/688, made June 12, 2025) rewrote the termination rules in the Payment Services Regulations 2017:\n\n| Account opened | Minimum notice from the bank | Reasons |\n|---|---|---|\n| Before April 28, 2026 | At least two months (regulation 51A), if the contract allows termination | No new duty to explain |\n| On or after April 28, 2026 | At least 90 days (regulation 51B) | Notice must explain the reasons in enough detail for you to understand why, and say how to complain to the bank and to the Financial Ombudsman Service |\n\nThere are exceptions. Under regulation 51C no notice is needed where, among other cases, the bank can't complete customer due diligence under the money laundering regulations, section 40G of the Immigration Act 2014 requires closure, the bank has reasonable grounds to suspect the account is linked to serious crime, or the FCA, the Treasury or the Secretary of State requires termination. Under regulation 51D the 90-day minimum falls away, replaced by notice without delay, if you gave incorrect information when opening the account or behaved toward bank staff in ways that amount to certain public order or harassment offenses. Another legal requirement on the bank also overrides the 90-day rules where they conflict.\n\nThese rules apply to payment accounts, such as current accounts, held on open-ended contracts. In our reading, a fixed-term or savings-only account that can't make everyday payments may fall outside them, so ask what notice its terms give.\n\nThe practical point: notice is only useful if it reaches you. Before you leave, make sure the bank has your current email address and a phone number you'll keep, and that you can still log in to the app from abroad. Our guide to [keeping your US phone number for bank codes](/money/keep-us-phone-number-abroad-bank-codes/) explains the security-code problem from the American side; the same issue applies to UK banks that send one-time passcodes by text.\n\n## Basic bank accounts end when UK residence does\n\nIf you hold a basic bank account (the account that designated banks must offer under the Payment Accounts Regulations 2015), the rules are stricter. Regulation 26(2) of the [Payment Accounts Regulations 2015](https://www.legislation.gov.uk/uksi/2015/2038/regulation/26) lists the only grounds on which a bank may close one. Ground (d) is that \"the consumer is no longer legally resident in the United Kingdom\". Another ground is no transactions for more than 24 consecutive months.\n\nWhen a bank closes a basic account on the residence ground, it must tell you the grounds and justification in writing, free of charge, with the same notice periods as above: two months for accounts opened before April 28, 2026 and 90 days for later ones. If you only hold a basic account, our reading is that you should expect to need another way to bank in the UK once you leave.\n\n## What the Financial Ombudsman decides when a bank closes an ex-pat's account\n\nPublished ombudsman decisions show where a complaint can and can't help. In a final decision from 2024 ([DRN-4796903](https://www.financial-ombudsman.org.uk/decision/DRN-4796903.pdf)), a customer who had lived abroad for years had their accounts closed under a bank's policy of no longer serving customers with addresses abroad. The ombudsman said it couldn't tell a bank not to use its commercial discretion over who it serves, and found the account terms allowed the closure.\n\nWhat it could judge was how the closure was handled. The bank had sent three closure letters to the overseas address, but the ombudsman was satisfied the customer hadn't received them, said the bank could have phoned or emailed, partly upheld the complaint and required the bank to reopen the accounts temporarily for at least six months and pay £350 for distress and inconvenience. One decision isn't a rule, but the pattern is useful. A complaint is more likely to succeed on notice, communication and access to your money than on the decision itself.\n\n## ISAs, savings interest and HMRC after you leave\n\nYour bank account isn't the only UK product affected by a move. GOV.UK's page on [ISAs if you move abroad](https://www.gov.uk/individual-savings-accounts/if-you-move-abroad) says that once you become non-UK resident you can't pay into an ISA (unless you're a Crown employee overseas or their spouse or civil partner). You must tell the ISA provider as soon as you stop being UK resident. You can keep the ISA open with its UK tax relief, transfer it to another provider, and pay in again if you return and become resident.\n\nSavings interest on ordinary accounts is different. GOV.UK's guidance on [tax on UK income if you live abroad](https://www.gov.uk/tax-uk-income-live-abroad) says you usually still pay UK tax on UK income, including savings interest, and that tax is no longer taken automatically from interest. You usually have to file a Self Assessment return if you have taxable savings interest from UK banks or building societies, unless you've already claimed relief under a double-taxation agreement. Non-residents can't use HMRC's online service for this: the return and the SA109 residence pages go by post, or through commercial software that supports SA109, or through a tax professional. The paper deadline is October 31.\n\nWhen you stop being UK resident is a separate question, answered by the [statutory residence test](/money/uk-statutory-residence-test/). If you also have pensions to sort out, see [what happens to your pension if you move abroad](/money/pensions-moving-abroad/).\n\n## Your new tax residence gets recorded, and may be reported\n\nUnder the international rules for automatic exchange of financial account information, UK financial institutions must identify the territory where each account holder is tax resident and keep that information for five years, as HMRC's [International Exchange of Information Manual (IEIM400140)](https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim400140) explains. HMRC calls this the \"wider approach\": banks record tax residence for all account holders, whether or not that country is currently one the UK exchanges data with.\n\nThe same manual notes that banks may collect tax identification numbers too. In our reading, expect your bank to ask which country you're now tax resident in, and possibly for a foreign tax identification number, after you move; the question is routine and doesn't by itself mean the bank plans to close the account. Answer it accurately.\n\n## Deposit protection when the account stays open\n\nThe Financial Services Compensation Scheme ([FSCS](https://www.fscs.org.uk/check/check-your-money-is-protected/)) protects deposits up to £120,000 per eligible person, per bank, building society or credit union, with banks that share a banking license counted as one. The FSCS adds an important limit: it protects only money held by UK branches of authorized banks, building societies and credit unions, and it can't protect e-money or payment services firms. If a bank suggests moving you to an offshore or international arm when you leave, check whether that arm is covered by the FSCS before you agree. The checker on the FSCS page lets you test each provider.\n\n## What to ask before you move abroad and try to keep your UK bank account\n\nCall while you're still in the UK and note who you spoke to:\n\n1. Does your policy allow customers living in [destination country] to keep this account? Is there a list of countries you don't serve?\n2. Will you close the account if I give you an overseas address, and is there an exception for UK property owners, pensioners or Crown employees?\n3. Can I keep using the app and online banking from abroad, and how will I receive security codes?\n4. Will my debit card be replaced while I'm abroad, and where will you send it?\n5. What do international payments cost, in and out, and what exchange rate do you use?\n6. When was my account opened? (This decides whether two months' or 90 days' notice applies.)\n7. Does a separate account of mine count as a basic bank account?\n\nIf the answers don't work for you, open the replacement before you leave rather than after a closure letter. Our guide to [opening a bank account before moving abroad](/relocation/open-bank-account-before-moving-abroad/) explains what's possible from the UK, and [building a credit history in a new country](/money/build-credit-history-new-country/) explains why a long-standing account at home won't carry over. For moving money between the two accounts, see [how international money transfer fees work](/money/sending-money-abroad-fees/). The account sits in the \"before you leave\" stage of our series on [moving abroad from the UK](/guides/moving-abroad-from-the-uk/), alongside the [international relocation checklist](/relocation/international-relocation-checklist/).",
+  "faqs": [
+    {
+      "q": "Can a UK bank close my account just because I've moved abroad?",
+      "a": "Yes, if its account terms allow it. Banks decide commercially which customers they serve, and the Financial Ombudsman has said it can't overrule that decision. What the bank must do is follow the notice rules: at least two months for accounts opened before April 28, 2026 and 90 days, with reasons, for accounts opened after that, unless an exception such as a financial crime concern applies."
+    },
+    {
+      "q": "Should I keep a UK address on my bank account after I emigrate?",
+      "a": "Tell your bank where you actually live and ask what its policy allows. Leaving an old UK address on file can mean closure letters go somewhere you never see them, and the bank needs your tax residence for international reporting. If the bank's policy won't cover your new country, it's better to know before you leave and open an alternative in time."
+    },
+    {
+      "q": "What happens to my ISA if I become non-resident?",
+      "a": "You can keep it open, and the money and investments in it keep their UK tax relief, according to GOV.UK. You can't add new money while you're non-resident, unless you're a Crown employee working overseas or their spouse or civil partner. Tell the ISA provider as soon as you stop being UK resident. You can transfer the ISA to another provider, and pay in again if you return."
+    },
+    {
+      "q": "Do I pay UK tax on interest from my UK savings after moving abroad?",
+      "a": "Usually yes. GOV.UK says non-residents usually still pay UK tax on UK income, including savings interest, and tax isn't taken automatically from interest any more. You may need to file a Self Assessment return with the SA109 residence pages, by post or through compatible software, unless you've claimed relief under a double-taxation agreement. A tax adviser can confirm your own position."
+    },
+    {
+      "q": "Is my money still FSCS protected if I live abroad?",
+      "a": "The FSCS limit of £120,000 per eligible person, per bank, applies to money held in UK branches of authorized banks, building societies and credit unions. It doesn't cover e-money or payment services firms. If your bank offers to move you to an offshore or international arm when you emigrate, check on the FSCS website whether that firm is covered before agreeing."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UK Payment Accounts: access and closures (September 2023)",
+      "publisher": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/publication/corporate/uk-payment-accounts-access-and-closures.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Brexit: information for the banking and payment sectors in the UK",
+      "publisher": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/firms/considerations-firms-after-transition-period/uk-banking-payment-sectors",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "The Payment Services and Payment Accounts (Contract Termination) (Amendment) Regulations 2025 (SI 2025/688)",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/uksi/2025/688/made",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "The Payment Accounts Regulations 2015, regulation 26",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/uksi/2015/2038/regulation/26",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Final decision DRN-4796903",
+      "publisher": "Financial Ombudsman Service",
+      "url": "https://www.financial-ombudsman.org.uk/decision/DRN-4796903.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Individual Savings Accounts (ISAs): If you move abroad",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/individual-savings-accounts/if-you-move-abroad",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Tax on your UK income if you live abroad",
+      "publisher": "GOV.UK (HMRC)",
+      "url": "https://www.gov.uk/tax-uk-income-live-abroad",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "IEIM400140 - Background: The Wider Approach",
+      "publisher": "HMRC International Exchange of Information Manual",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim400140",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Check your money is protected",
+      "publisher": "Financial Services Compensation Scheme",
+      "url": "https://www.fscs.org.uk/check/check-your-money-is-protected/",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Independent verification pass December 23, 2026: all 9 sources reopened and confirmed. MoneyHelper returned a 403 challenge and the FCA consumer page bank-account-closed returned 404 at drafting, so neither is cited.",
+    "FCA 'UK Payment Accounts: access and closures' (September 2023): para 1.23 most common reasons inactive/dormant or financial crime; paras 4.12/4.47 UK ex-pats living overseas reported as the group facing the most personal account suspensions, terminations and declines, 'although other groups are likely to be under-reported' (caveat now in text); Brexit 'affected certain banks' willingness or ability'; para 2.65 ex-pats have no right to a basic bank account.",
+    "FCA Brexit page for banking/payment sectors (last updated December 2, 2026): DNB statement updated February 8, 2021 with possible exceptions (military personnel, diplomats); UK credit institutions cannot provide current or savings accounts to retail customers in the Netherlands after the transition period.",
+    "SI 2025/688 on legislation.gov.uk: made June 12, 2025, in force April 28, 2026. New PSR reg 51A (contracts before April 28, 2026: at least two months' notice if contract so provides), 51B (on/after: reasons sufficiently detailed, complaint routes incl. ombudsman, at least 90 days; 51B(4) other legal requirement prevails), 51C (no notice: CDD failure under MLR regs 27/28, Immigration Act 2014 s40G, serious crime suspicion, FCA/Treasury/Secretary of State requirement, third-party offense), 51D (90-day minimum replaced by notice without delay: public order/harassment offenses toward staff, incorrect information at opening). PAR reg 26(3A) mirrors two months/90 days for basic accounts. 'May fall outside' for savings-only accounts is labeled our reading (rules apply to framework contracts for payment services).",
+    "PAR 2015 reg 26(2): closure only on listed grounds; (b) no transaction for more than 24 consecutive months; (d) 'no longer legally resident in the United Kingdom'; (3) grounds and justification in writing, free of charge, for (b), (d), (e).",
+    "FOS DRN-4796903 (final decision; acceptance deadline June 18, 2024): bank's commercial decision to stop serving customers with addresses abroad not reviewable; terms allowed closure; three letters to overseas address, ombudsman satisfied not received; could have rung or emailed; partly upheld: reopen accounts temporarily for at least six months, £350 for distress and inconvenience. Bank and ombudsman deliberately not named.",
+    "GOV.UK ISA 'If you move abroad' and 'Tax on your UK income if you live abroad' (savings interest taxable; no automatic deduction; Self Assessment if taxable savings interest unless DTA relief claimed; no HMRC online services for non-residents; post with SA109, compatible software or tax professional; paper deadline October 31).",
+    "HMRC IEIM400140: financial institutions identify each account holder's tax residence and keep it 5 years ('wider approach'); may collect TINs. That banks will ask after a move is labeled our reading.",
+    "FSCS checker page: £120,000 per eligible person per bank/building society/credit union; shared banking license counted as one; only UK branches of authorized firms; not e-money or payment firms. Check the limit if the PRA reviews it."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

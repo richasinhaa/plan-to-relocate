@@ -1,0 +1,145 @@
+{
+  "article": "58-expat-health-insurance-local-vs-international",
+  "figures": [
+    {
+      "label": "NL deadline to insure",
+      "quote": "no later than 4 months after arriving",
+      "value": "4 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.government.nl/themes/family-health-and-care/health-insurance/question-and-answer/health-insurance/when-do-i-need-to-take-out-health-insurance-if-i-come-to-live-in-the-netherlands",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Dutch Healthcare Insurance Act; rarely changes"
+    },
+    {
+      "label": "NL compulsory deductible",
+      "quote": "€385 in 2026, rising to €400 from 2027",
+      "value": "€385 (2026) / €400 (2027)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/eigen-risico-zorgverzekering",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Set each autumn for the following year in the Dutch budget"
+    },
+    {
+      "label": "Dubai insurance law",
+      "quote": "Dubai Health Insurance Law No. 11 of 2013",
+      "value": "Law No. 11 of 2013",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.isahd.ae/Home/FAQ",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Law and DHA rules can be amended"
+    },
+    {
+      "label": "Abu Dhabi family definition",
+      "quote": "one spouse and three children under 18",
+      "value": "1 spouse, 3 children under 18",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Department of Health rules can change"
+    },
+    {
+      "label": "UAE residency insurance mandate start",
+      "quote": "from January 1, 2025, employers must buy a health insurance policy",
+      "value": "January 1, 2025",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Rollout to other emirates is ongoing"
+    },
+    {
+      "label": "UAE basic package premium",
+      "quote": "basic insurance package costing AED 320 a year, valid for two years",
+      "value": "AED 320 a year; 20% inpatient (max AED 500/visit, AED 1,000/year) and 25% outpatient (max AED 100/visit) co-payment",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Package pricing set by government; may be revised"
+    },
+    {
+      "label": "UK IHS rates",
+      "quote": "£1,035 a year for most applicants, and £776 a year for students",
+      "value": "£1,035 / £776 a year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Changed by statutory instrument; last rise was announced at a fiscal event"
+    },
+    {
+      "label": "Australia Medicare enrolment timing",
+      "quote": "7 to 10 days after arrival",
+      "value": "7-10 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/health-and-wellbeing",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Agency guidance"
+    },
+    {
+      "label": "Australian visas requiring OVHC",
+      "quote": "including subclasses 482 and 485, and holders of visas with condition 8501",
+      "value": "482, 485, condition 8501",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/overseas/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Visa program changes (e.g. 482 stream reforms) can change the list"
+    },
+    {
+      "label": "Australia RHCA countries",
+      "quote": "the UK, Ireland, New Zealand, Sweden, the Netherlands, Finland, Belgium, Norway, Slovenia, Malta and Italy",
+      "value": "11 countries",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/overseas/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "New agreements are signed occasionally"
+    },
+    {
+      "label": "Pre-existing waiting period",
+      "quote": "most insurers impose a 12-month waiting period on pre-existing conditions",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/overseas/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Market practice described by the government site"
+    },
+    {
+      "label": "Visitor hospital costs",
+      "quote": "generally higher than AUD 1,000 a day",
+      "value": "over AUD 1,000 a day",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/overseas/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-06-23",
+      "why": "Hospital charges rise over time"
+    },
+    {
+      "label": "BC MSP wait",
+      "quote": "wait made up of the rest of the arrival month plus two months",
+      "value": "balance of month + 2 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial regulation; other provinces removed waits"
+    },
+    {
+      "label": "Ontario presence rule",
+      "quote": "153 days in Ontario out of the first 183",
+      "value": "153 of first 183 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Ontario regulation"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "article": "101-salary-to-live-comfortably-new-york",
+  "date": "2026-12-23",
+  "note": "USDA age group corrected to 20 to 50",
+  "replacements": [
+    {
+      "from": "Food is the USDA [moderate-cost food plan](https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf) for a man aged 19 to 50 in November 2026, $400.20 a month, plus the 20% USDA suggests for a one-person household.",
+      "to": "Food is the USDA [moderate-cost food plan](https://www.fns.usda.gov/sites/default/files/resource-files/CostofFoodNov2026LowModLib.pdf) for a man aged 20 to 50 in November 2026, $400.20 a month, plus the 20% USDA suggests for a one-person household."
+    }
+  ]
+}

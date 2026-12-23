@@ -1,0 +1,145 @@
+{
+  "n": 57,
+  "pillar": "MONEY",
+  "slug": "currency-risk-expats",
+  "title": "Paid in dirhams, paying a mortgage in pounds: currency risk for expats, measured with ten years of ECB rates",
+  "primaryKeyword": "currency risk expats",
+  "secondaryKeywords": [
+    "currency risk for expats",
+    "exchange rate risk when living abroad",
+    "salary and expenses in different currencies",
+    "how to reduce currency risk as an expat",
+    "pegged currency salary risk"
+  ],
+  "metaTitle": "Expat currency risk: ECB rates since 2015 and how to cut it",
+  "metaDescription": "Currency risk for expats paid in one currency with costs in another: ECB rates 2015-2025, the dirham peg, a worked example and ways to reduce exposure.",
+  "summary": "- Currency risk for expats comes from the mismatched share of your budget: costs priced in a currency other than your salary's.\n- On ECB annual averages from 2015 to 2025, the gap between a currency's weakest and strongest year against the euro ran from 12.3% (US dollar) to 38.4% (Indian rupee).\n- The dirham's peg of AED 3.6725 per US dollar fixes it to the dollar only; converted into pounds, an AED 25,000 salary was worth about £351 a month less at 2025 average rates than at 2022's.\n- Matching the currency of income and costs, holding each emergency fund in the currency it covers, converting on a schedule and stress-testing at a 10% and 20% worse rate all reduce exposure without a financial product.\n- Exchange gains can be taxable; the UK and US both exempt most personal spending money, under different rules.",
+  "body": "On June 23, 2016, the day of the UK's EU referendum, one euro cost £0.76595 at the European Central Bank's reference rate. On October 7, 2016, it cost [£0.90353](https://data-api.ecb.europa.eu/service/data/EXR/D.GBP.EUR.SP00.A?format=csvdata&startPeriod=2016-06-20&endPeriod=2016-10-10). Someone paid in pounds sterling (GBP) with a €1,500 monthly rent in the euro area watched that rent go from about £1,149 to £1,355 in three and a half months without the landlord changing a thing. That is currency risk for expats at its plainest: the salary lands in one currency, some of the bills leave in another, and the rate between them is set by markets nobody in the household controls.\n\nYou don't need a volatile currency to be exposed. Below we use ten years of official ECB reference rates to show how far the currencies our readers earn and spend in have drifted, where the mismatch tends to hide in an expat budget, and the practical ways people shrink it without buying a financial product. This is general information for people who live on one currency and owe money in another; it is not financial or tax advice, and it doesn't cover investing or currency trading.\n\n## Finding the mismatch in your own budget\n\nCurrency risk only exists where money crosses a border between currencies. The quickest way to size yours is to list every regular outflow and write next to it the currency it is priced in. For most people who move abroad, the list falls into four groups:\n\n- **Day-to-day costs where you live.** Rent, food, transport and utilities. If your salary is paid locally, these are matched and carry little currency risk.\n- **Commitments left at home.** A mortgage on a house you kept, a car loan, life insurance, support for parents. Priced in your home currency, paid from foreign income.\n- **Large future bills.** University fees in a third country, a deposit you are saving for a home back home, a wedding.\n- **The long-term pot.** Pension and savings you will spend in whichever country you retire to. Our guide to [what happens to your pension when you move abroad](/money/pensions-moving-abroad/) covers the rules; the currency question sits on top of them.\n\nWhat matters is the size of the mismatched share, not the size of the salary. A nurse in Toronto paid in Canadian dollars (CAD) with nothing owed at home has almost no exposure. A contractor in Dubai paid in dirhams who sends half of every payslip to a sterling mortgage has a great deal, even though the dirham itself barely moves.\n\n## Ten years of ECB rates: how far expat currencies drift\n\nThe ECB sets a daily euro reference rate for each of a list of major currencies, quoted as units of each currency per euro, and its data portal publishes monthly and annual averages. The bank says the rates are [published for information purposes only](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) and strongly discourages using them for transactions. That makes them a clean official record of where currencies stood, not the rate your bank will give you.\n\nAnnual averages, 2015 to 2025, from the ECB data portal:\n\n| Currency per €1 | 2015 average | 2025 average | Lowest year | Highest year | Low-to-high gap |\n|---|---|---|---|---|---|\n| [US dollar (USD)](https://data-api.ecb.europa.eu/service/data/EXR/A.USD.EUR.SP00.A?format=csvdata&startPeriod=2014) | 1.1095 | 1.1300 | 1.0530 (2022) | 1.1827 (2021) | 12.3% |\n| [Pound sterling (GBP)](https://data-api.ecb.europa.eu/service/data/EXR/A.GBP.EUR.SP00.A?format=csvdata&startPeriod=2014) | 0.7258 | 0.8568 | 0.7258 (2015) | 0.8897 (2020) | 22.6% |\n| [Canadian dollar (CAD)](https://data-api.ecb.europa.eu/service/data/EXR/A.CAD.EUR.SP00.A?format=csvdata&startPeriod=2014) | 1.4186 | 1.5787 | 1.3695 (2022) | 1.5787 (2025) | 15.3% |\n| [Australian dollar (AUD)](https://data-api.ecb.europa.eu/service/data/EXR/A.AUD.EUR.SP00.A?format=csvdata&startPeriod=2014) | 1.4777 | 1.7518 | 1.4732 (2017) | 1.7518 (2025) | 18.9% |\n| [Indian rupee (INR)](https://data-api.ecb.europa.eu/service/data/EXR/A.INR.EUR.SP00.A?format=csvdata&startPeriod=2014) | 71.1956 | 98.5239 | 71.1956 (2015) | 98.5239 (2025) | 38.4% |\n\nThe gap column is our arithmetic: the highest annual average divided by the lowest, minus one. Annual averages iron out the worst days, so real swings were larger.\n\nTwo things stand out. Even the dollar, the steadiest pair in the table, moved 12% between its weakest and strongest years against the euro. And the rupee moved mostly in one direction. An Indian family paying €20,000 a year of tuition in Europe needed about ₹14.24 lakh at the 2015 average rate and about ₹19.70 lakh at the 2025 average, for exactly the same fees (our arithmetic from the ECB's annual INR series).\n\nShort windows can be just as rough. The ECB's [monthly average for the rupee](https://data-api.ecb.europa.eu/service/data/EXR/M.INR.EUR.SP00.A?format=csvdata&startPeriod=2025-01) was ₹89.34 per euro in January 2025 and ₹111.54 in May 2026, roughly 25% higher 16 months later, before easing to ₹103.54 in November 2026.\n\n## Why a pegged currency still leaves expats exposed\n\nSome currencies hardly move against one anchor. The UAE dirham (AED) has been pegged to the US dollar at AED 3.6725 since November 1997, according to the [IMF's 2025 Article IV report on the UAE](https://www.imf.org/-/media/files/publications/cr/2025/english/1areea2025001-source-pdf.pdf). For an American in Dubai who saves and spends in dollars, the peg removes most of the risk. For anyone whose home currency is not the dollar, it moves the risk rather than removing it: a dirham salary behaves like a dollar salary the moment you convert it into pounds, euros or rupees.\n\n**Illustrative example (our arithmetic).** Dividing the ECB's annual pound rate by its annual dollar rate gives a cross rate of about £0.8098 per dollar for 2022 and £0.7582 for 2025. Assume a salary of AED 25,000 a month, which converts at the peg to $6,807.\n\n| | 2022 average | 2025 average |\n|---|---|---|\n| Salary in pounds | £5,513 | £5,162 |\n| £1,500 UK mortgage as a share of salary | 27.2% | 29.1% |\n\nSame job, same payslip, about £351 a month less once it reached a UK account. Before signing a Gulf offer, our breakdown of [a UAE salary package](/career/uae-salary-package-explained/) shows which parts of the total are guaranteed; when you are choosing between offers in two currencies, our guide on [how to compare salaries between countries](/cost-of-living/compare-job-offers-across-countries/) treats the exchange rate as the last adjustment.\n\n## Practical ways to reduce currency risk as an expat\n\nNothing here removes the risk. Each step either shrinks the mismatched share or buys time, and none depends on choosing a particular provider.\n\n### Line up the currency you earn with the currency you owe\n\nThe biggest lever is structural. If a large fixed cost sits in your home currency, ask whether it has to. Some people rent out a home they kept so the rent covers the mortgage in the same currency; others repay or refinance before leaving. Some employers will pay part of a salary into a home-country account; ask how that is handled for payroll and tax in both countries before agreeing, and raise it when you [negotiate a relocation package](/career/negotiate-relocation-package/), not after.\n\n### Hold each emergency fund in the currency of its emergency\n\nA cushion for losing your job abroad is spent on local rent, so it belongs in local currency. A cushion for a home-country mortgage belongs in home currency. Our guide to [how much to save before moving abroad](/money/emergency-fund-moving-abroad/) covers how big each should be.\n\n### Convert on a schedule rather than a hunch\n\nNobody reliably calls the top of a currency. Moving a large sum in equal monthly slices gives you roughly the average rate over the period, which spares you from converting everything on the worst day. It also means you won't convert everything on the best day; that is the trade.\n\n### Check the rate you are actually given\n\nTransfer providers build a margin into the rate as well as charging a stated fee, and on regular transfers the margin can cost more than the fee. Compare the rate you are quoted with that day's ECB reference rate (published at around 16:00 CET on working days) to see the gap. On December 22, 2026, the reference rates were $1.0690, £0.83609 and ₹99.1975 per euro. How the fees work is covered in [international money transfer fees](/money/sending-money-abroad-fees/).\n\n### Understand fixed-rate contracts before using one\n\nSome banks and payment firms will fix a rate today for a transfer you make later. The contract cuts both ways: you pay the agreed rate even if the market then moves in your favor. Check that any firm offering one is authorized by the financial regulator where it operates, and read what happens if you cancel.\n\n### Stress-test your budget at a worse rate\n\nRun your monthly budget at today's rate, then at a rate 10% and 20% worse for the currency you convert into. The table above shows the pound's annual average moved more than 20% from its weakest to its strongest year within a decade, so a 20% test is not far-fetched. Our [salary and living expense calculator](/tools/salary-living-expense-calculator/) and [city comparison tool](/tools/city-comparison/) let you rerun the numbers with a different salary or city.\n\n## Exchange-rate gains on the tax return\n\nCurrency moves can also create a taxable gain, though personal spending money usually falls outside it. Two examples, both general information rather than tax advice:\n\n- **United Kingdom.** HMRC's Capital Gains Manual says a gain on foreign currency an individual acquires for [personal spending outside the UK](https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg78315), including running a home abroad, is not a chargeable gain (section 269 of the Taxation of Chargeable Gains Act 1992). It also says currency received as salary or interest is not covered by that exemption. Separately, [from April 6, 2012](https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg78320), foreign currency bank accounts held by individuals are treated as simple debts, which do not produce chargeable gains for the original creditor.\n- **United States.** Under [26 U.S.C. 988(e)(2)](https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapN-partIII-subpartJ-sec988.htm), when an individual disposes of foreign currency in a personal transaction, no gain from exchange-rate changes is recognized unless the gain exceeds $200. Americans abroad have other filing duties too, set out in our guide to [US taxes for Americans living abroad](/money/us-taxes-americans-abroad/).\n\nOther countries have their own rules. If you hold large balances in several currencies, ask the tax authority where you are resident or a regulated adviser how gains are treated.\n\n## Limits of these figures\n\nAll rates in this article are ECB reference rates or averages of them, chosen because they are official and anyone can check them. The rate you get from a bank or transfer firm will differ. Past movements show the scale of risk; they don't predict the next move. Rates were checked on December 22–23, 2026.\n",
+  "faqs": [
+    {
+      "q": "Is currency risk worse for expats paid in a pegged currency like the UAE dirham?",
+      "a": "Not worse, but easy to underestimate. The dirham has been fixed at AED 3.6725 per US dollar since November 1997, so it is steady against the dollar. Against the pound, euro or rupee it moves as the dollar does. If your mortgage, savings or family support are in one of those currencies, your exposure is the same as if you were paid in dollars."
+    },
+    {
+      "q": "Which exchange rate should I use to plan my budget abroad?",
+      "a": "Use an official reference rate, such as the ECB's daily euro rates, as a neutral benchmark, then plan with a rate 10% and 20% worse than today's for the currency you convert into. The ECB itself says its rates are for information and not for transactions, so expect the rate a bank or transfer firm gives you to be less favorable."
+    },
+    {
+      "q": "Should I keep my savings in my home currency or my new country's currency?",
+      "a": "There is no single answer, and this is not advice. A common approach is to hold money in the currency you expect to spend it in: an emergency fund for local rent in local currency, money for a home-country mortgage or a future move back in home currency. Tax treatment of currency gains differs by country, so check that too."
+    },
+    {
+      "q": "Do I pay tax on exchange-rate gains when I move money home?",
+      "a": "It depends on the country and the type of money. In the UK, HMRC treats gains on currency bought for personal spending abroad as not chargeable, and individuals' foreign currency bank accounts have not produced chargeable gains since April 6, 2012. In the US, gains of $200 or less on foreign currency an individual disposes of in a personal transaction are not recognized under 26 U.S.C. 988(e)(2). Check with your tax authority."
+    },
+    {
+      "q": "How much have major currencies moved against the euro in the past decade?",
+      "a": "On ECB annual averages from 2015 to 2025, the gap between each currency's weakest and strongest year was 12.3% for the US dollar, 22.6% for the pound, 15.3% for the Canadian dollar, 18.9% for the Australian dollar and 38.4% for the Indian rupee. Daily and monthly moves were larger than these yearly averages suggest."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Euro foreign exchange reference rates (reference rates for December 22, 2026)",
+      "publisher": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "ECB Data Portal: US dollar/euro exchange rate, annual averages (EXR.A.USD.EUR.SP00.A)",
+      "publisher": "European Central Bank",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.USD.EUR.SP00.A?format=csvdata&startPeriod=2014",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "ECB Data Portal: pound sterling/euro exchange rate, annual averages (EXR.A.GBP.EUR.SP00.A)",
+      "publisher": "European Central Bank",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.GBP.EUR.SP00.A?format=csvdata&startPeriod=2014",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "ECB Data Portal: Canadian dollar/euro exchange rate, annual averages (EXR.A.CAD.EUR.SP00.A)",
+      "publisher": "European Central Bank",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.CAD.EUR.SP00.A?format=csvdata&startPeriod=2014",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "ECB Data Portal: Australian dollar/euro exchange rate, annual averages (EXR.A.AUD.EUR.SP00.A)",
+      "publisher": "European Central Bank",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.AUD.EUR.SP00.A?format=csvdata&startPeriod=2014",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "ECB Data Portal: Indian rupee/euro exchange rate, annual averages (EXR.A.INR.EUR.SP00.A)",
+      "publisher": "European Central Bank",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.INR.EUR.SP00.A?format=csvdata&startPeriod=2014",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "ECB Data Portal: Indian rupee/euro exchange rate, monthly averages from January 2025 (EXR.M.INR.EUR.SP00.A)",
+      "publisher": "European Central Bank",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/M.INR.EUR.SP00.A?format=csvdata&startPeriod=2025-01",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "ECB Data Portal: pound sterling/euro daily reference rates, June 20 to October 10, 2016",
+      "publisher": "European Central Bank",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.GBP.EUR.SP00.A?format=csvdata&startPeriod=2016-06-20&endPeriod=2016-10-10",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "United Arab Emirates: 2025 Article IV Consultation, IMF Country Report No. 25/327",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1areea2025001-source-pdf.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Capital Gains Manual CG78315: foreign currency for personal expenditure outside the UK",
+      "publisher": "HM Revenue & Customs",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg78315",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Capital Gains Manual CG78320: foreign currency bank accounts, Capital Gains Tax treatment",
+      "publisher": "HM Revenue & Customs",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual/cg78320",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "26 U.S.C. 988: Treatment of certain foreign currency transactions (United States Code, 2024 edition)",
+      "publisher": "U.S. Government Publishing Office (govinfo)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapN-partIII-subpartJ-sec988.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "All ECB series opened on December 23, 2026 through the ECB Data Portal API (CSV). Values are ECB annual or monthly averages of daily reference rates, quoted as units of foreign currency per euro; figures in the table are rounded to four decimals from the CSV.",
+    "Brexit example: ECB daily GBP rates 0.76595 (June 23, 2016) and 0.90353 (October 7, 2016). £1,149 and £1,355 are our arithmetic (1,500 x rate), rounded.",
+    "Low-to-high gaps (12.3%, 22.6%, 15.3%, 18.9%, 38.4%) and the ₹14.24 lakh / ₹19.70 lakh tuition figures are our arithmetic from the annual series (20,000 x 71.1956 and 20,000 x 98.5239).",
+    "Monthly INR: 89.34 (January 2025), 111.54 (May 2026, the highest month in the series), 103.54 (November 2026). '~25% higher' is our arithmetic (111.54/89.34 - 1 = 24.8%).",
+    "December 22, 2026 reference rates (USD 1.0690, GBP 0.83609, INR 99.1975) were read from the ECB daily XML (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml), which the cited reference-rates page links to and dates December 22, 2026. The '16:00 CET' publication time and the 'information purposes only' wording are on the reference-rates page. These rates change daily: refresh before publishing.",
+    "Dirham peg AED 3.6725 per USD since November 1997: IMF Country Report 25/327 (December 2025), Annex III and the exchange-rate regime section. The Central Bank of the UAE site returned 403 to our fetch tool, so the IMF report is used instead.",
+    "Pegged-salary example is our arithmetic: GBP per USD cross rate = ECB GBP annual average / ECB USD annual average (2022: 0.85276/1.05305 = 0.8098; 2025: 0.85679/1.12998 = 0.7582). AED 25,000 / 3.6725 = $6,807.35; x 0.8098 = £5,512.61; x 0.7582 = £5,161.57; difference £351. Mortgage shares 1,500/5,512.61 = 27.2% and 1,500/5,161.57 = 29.1%. Salary and mortgage amounts are assumptions, not data.",
+    "UK tax: HMRC CG78315 (TCGA 1992 s269 exemption for currency acquired for personal expenditure outside the UK; not for salary/interest received in foreign currency) and CG78320 (from April 6, 2012 foreign currency bank accounts of individuals treated as simple debts under TCGA92/S252). US: 26 U.S.C. 988(e)(2) $200 threshold, read on govinfo (USCODE-2024 edition, official); replaced the earlier Cornell LII citation.",
+    "The roadmap lists the Bank of England as a source; its explainer pages returned 404 to our fetch tool, so no Bank of England figure is used. ECB rates are used throughout.",
+    "Practical section (forward contracts, transfer margins, scheduled conversion) is general description with no figures and names no provider.",
+    "Independent verification pass December 23, 2026: every ECB series re-downloaded and every figure recomputed (annual table, gaps, tuition, monthly INR 24.8%, Brexit rent £1,148.93/£1,355.30, cross rates 0.80980/0.75823, salary £5,512.61/£5,161.57, difference £351.04, mortgage shares 27.2%/29.1%); all matched. December 22, 2026 rates confirmed on the ECB reference-rates page itself. CBUAE (centralbank.ae) tried once: 403, so the IMF report remains the peg source. Next data: ECB 2026 annual averages in early January 2027."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}
