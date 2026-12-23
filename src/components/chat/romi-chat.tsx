@@ -124,7 +124,7 @@ function ContactCard({ conversationId, contact, onDone }: { conversationId: () =
       </div>
     );
 
-  const input = "romi-field w-full rounded-xl border-0 bg-slate-50 px-3 py-2 text-[14px] text-navy-900 ring-1 ring-slate-200 outline-none transition placeholder:text-slate-400 focus:bg-white focus:ring-2 focus:ring-navy-900/20 focus-visible:outline-none";
+  const input = "romi-field w-full rounded-xl border-0 bg-slate-50 px-3 py-2 text-base text-navy-900 ring-1 ring-slate-200 sm:text-[14px] outline-none transition placeholder:text-slate-400 focus:bg-white focus:ring-2 focus:ring-navy-900/20 focus-visible:outline-none";
   return (
     <form onSubmit={submit} className="romi-pop mt-3 space-y-2 rounded-2xl bg-white p-3.5 shadow-sm ring-1 ring-slate-200">
       <div className="flex items-center gap-2.5 pb-1">
@@ -212,7 +212,7 @@ function EmailCard({
     );
   }
 
-  const input = "romi-field w-full rounded-xl border-0 bg-slate-50 px-3 py-2 text-[14px] text-navy-900 ring-1 ring-slate-200 outline-none transition placeholder:text-slate-400 focus:bg-white focus:ring-2 focus:ring-navy-900/20 focus-visible:outline-none";
+  const input = "romi-field w-full rounded-xl border-0 bg-slate-50 px-3 py-2 text-base text-navy-900 ring-1 ring-slate-200 sm:text-[14px] outline-none transition placeholder:text-slate-400 focus:bg-white focus:ring-2 focus:ring-navy-900/20 focus-visible:outline-none";
   return (
     <form onSubmit={submit} className="romi-pop mt-3 space-y-2 rounded-2xl bg-white p-3.5 shadow-sm ring-1 ring-slate-200">
       <div className="flex items-center gap-2.5 pb-1">
@@ -281,6 +281,29 @@ function GuideCards({ text }: { text: string }) {
 
 export function RomiChat() {
   const [open, setOpen] = useState(false);
+  // On phones the chat is a full-screen sheet sized to the visible area, so the keyboard never pushes it around.
+  const [sheet, setSheet] = useState<{ top: number; height: number } | null>(null);
+  useEffect(() => {
+    if (!open) return;
+    const mq = window.matchMedia("(max-width: 639px)");
+    const vv = window.visualViewport;
+    const update = () => setSheet(mq.matches ? { top: vv?.offsetTop ?? 0, height: vv?.height ?? window.innerHeight } : null);
+    const frame = requestAnimationFrame(update);
+    vv?.addEventListener("resize", update);
+    vv?.addEventListener("scroll", update);
+    mq.addEventListener("change", update);
+    // Stop the page behind scrolling on phones while the chat is open.
+    const html = document.documentElement;
+    const prev = html.style.overflow;
+    if (mq.matches) html.style.overflow = "hidden";
+    return () => {
+      cancelAnimationFrame(frame);
+      vv?.removeEventListener("resize", update);
+      vv?.removeEventListener("scroll", update);
+      mq.removeEventListener("change", update);
+      html.style.overflow = prev;
+    };
+  }, [open]);
   const [greeting, setGreeting] = useState(GREETINGS[0]);
   const [chips, setChips] = useState(SUGGESTIONS.slice(0, 4));
   const [msgs, setMsgs] = useState<Msg[]>([]);
@@ -401,7 +424,7 @@ export function RomiChat() {
   return (
     <>
       {/* Launcher */}
-      <div className="fixed bottom-4 right-4 z-40 flex flex-col items-end gap-3 sm:bottom-6 sm:right-6 print:hidden">
+      <div className={`fixed bottom-4 right-4 z-40 flex flex-col items-end gap-3 sm:bottom-6 sm:right-6 print:hidden ${open ? "max-sm:hidden" : ""}`}>
         {nudge && !open && (
           <div className="romi-pop relative hidden w-64 rounded-2xl bg-white p-3.5 pr-8 text-[13.5px] leading-snug text-slate-700 shadow-[0_12px_40px_-8px_rgba(2,30,57,0.25)] ring-1 ring-black/5 sm:block">
             <button onClick={() => setNudge(false)} aria-label="Dismiss" className="absolute right-2 top-2 rounded-full p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-600">
@@ -441,7 +464,8 @@ export function RomiChat() {
         <section
           role="dialog"
           aria-label="Chat with Romi"
-          className="romi-pop fixed inset-x-2 bottom-20 top-14 z-40 flex flex-col overflow-hidden rounded-[28px] bg-white shadow-[0_24px_80px_-12px_rgba(2,30,57,0.4)] ring-1 ring-black/5 sm:inset-x-auto sm:bottom-24 sm:right-6 sm:top-auto sm:h-[min(680px,calc(100vh-8rem))] sm:w-[410px] print:hidden"
+          style={sheet ? { top: sheet.top, height: sheet.height } : undefined}
+          className="fixed inset-x-0 top-0 z-50 romi-pop flex h-dvh flex-col overflow-hidden bg-white sm:inset-x-auto sm:bottom-24 sm:right-6 sm:top-auto sm:z-40 sm:h-[min(680px,calc(100vh-8rem))] sm:w-[410px] sm:rounded-[28px] sm:shadow-[0_24px_80px_-12px_rgba(2,30,57,0.4)] sm:ring-1 sm:ring-black/5 print:hidden"
         >
           <header className="flex items-center gap-3 border-b border-slate-100 px-4 py-3">
             <span className="relative">
@@ -466,7 +490,7 @@ export function RomiChat() {
             </button>
           </header>
 
-          <div ref={scroller} className="flex-1 overflow-y-auto text-[14.5px] leading-relaxed" aria-live="polite">
+          <div ref={scroller} className="flex-1 overflow-y-auto overscroll-contain text-[14.5px] leading-relaxed" aria-live="polite">
             {msgs.length === 0 ? (
               <div className="flex min-h-full flex-col bg-[radial-gradient(120%_60%_at_50%_0%,rgb(255_237_213/0.7),transparent_70%)] px-5 pb-5 pt-8">
                 <div className="flex flex-col items-center text-center">
@@ -598,7 +622,7 @@ export function RomiChat() {
                 rows={1}
                 placeholder="Ask about a city, costs, visas…"
                 aria-label="Your question for Romi"
-                className="romi-field max-h-[120px] flex-1 resize-none bg-transparent py-2 text-[15px] text-navy-900 outline-none placeholder:text-slate-400 focus-visible:outline-none"
+                className="romi-field max-h-[120px] flex-1 resize-none bg-transparent py-2 text-base text-navy-900 sm:text-[15px] outline-none placeholder:text-slate-400 focus-visible:outline-none"
               />
               <button
                 type="submit"
