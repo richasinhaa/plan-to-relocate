@@ -334,9 +334,17 @@ export function RomiChat() {
     } catch {}
   }, [msgs, offers, contact]);
 
+  // Keep the start of Romi's reply in view: follow the reply as it streams in, but once it is taller than the
+  // chat, stop with its first line at the top so the visitor reads it from the beginning.
   useEffect(() => {
-    scroller.current?.scrollTo({ top: scroller.current.scrollHeight, behavior: "smooth" });
-  }, [msgs, busy]);
+    const box = scroller.current;
+    if (!box) return;
+    const lastIdx = msgs.length - 1;
+    const bottom = box.scrollHeight - box.clientHeight;
+    const reply = msgs[lastIdx]?.role === "assistant" ? box.querySelector<HTMLElement>(`[data-msg="${lastIdx}"]`) : null;
+    const target = reply ? Math.min(bottom, reply.offsetTop - 12) : bottom;
+    if (box.scrollTop < target - 2) box.scrollTo({ top: target, behavior: "smooth" });
+  }, [msgs, busy, offers]);
 
   useEffect(() => {
     if (!busy) return;
@@ -490,7 +498,7 @@ export function RomiChat() {
             </button>
           </header>
 
-          <div ref={scroller} className="flex-1 overflow-y-auto overscroll-contain text-[14.5px] leading-relaxed" aria-live="polite">
+          <div ref={scroller} className="relative flex-1 overflow-y-auto overscroll-contain text-[14.5px] leading-relaxed" aria-live="polite">
             {msgs.length === 0 ? (
               <div className="flex min-h-full flex-col bg-[radial-gradient(120%_60%_at_50%_0%,rgb(255_237_213/0.7),transparent_70%)] px-5 pb-5 pt-8">
                 <div className="flex flex-col items-center text-center">
@@ -530,7 +538,7 @@ export function RomiChat() {
               <div className="space-y-4 px-4 py-5">
                 {msgs.map((m, i) =>
                   m.role === "user" ? (
-                    <Bubble key={i} role="user">
+                    <Bubble key={i} idx={i} role="user">
                       {m.content}
                     </Bubble>
                   ) : m.content ? (
@@ -538,7 +546,7 @@ export function RomiChat() {
                       const streaming = busy && i === msgs.length - 1;
                       const { text, location, contactUs } = splitOffer(m.content);
                       return (
-                        <Bubble key={i} role="assistant">
+                        <Bubble key={i} idx={i} role="assistant">
                           <Rich text={text} />
                           {!streaming && <GuideCards text={text} />}
                           {!streaming && location && !offers[i] && (
@@ -646,16 +654,16 @@ export function RomiChat() {
   );
 }
 
-function Bubble({ role, children }: { role: "user" | "assistant"; children: ReactNode }) {
+function Bubble({ role, idx, children }: { role: "user" | "assistant"; idx?: number; children: ReactNode }) {
   if (role === "user") {
     return (
-      <div className="flex justify-end">
+      <div data-msg={idx} className="flex justify-end">
         <div className="max-w-[82%] whitespace-pre-wrap rounded-[20px] rounded-br-md bg-navy-900 px-4 py-2.5 text-white">{children}</div>
       </div>
     );
   }
   return (
-    <div className="flex items-end gap-2">
+    <div data-msg={idx} className="flex items-end gap-2">
       <Avatar size={28} className="mb-0.5" />
       <div className="min-w-0 max-w-[85%] rounded-[20px] rounded-bl-md bg-slate-100 px-4 py-2.5 text-slate-800">{children}</div>
     </div>
