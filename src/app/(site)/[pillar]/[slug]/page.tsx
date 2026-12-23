@@ -20,6 +20,7 @@ import { MessageCircle } from "lucide-react";
 import { formatDate } from "@/lib/format";
 import { prisma } from "@/lib/db";
 import { articleInclude, notFoundOrRedirect, relatedArticles } from "@/lib/data";
+import { linkPlaces, placeTargets } from "@/lib/place-links";
 import { headingsFromMarkdown, readingMinutes } from "@/lib/markdown";
 import { pageMetadata } from "@/lib/seo";
 import { absoluteUrl, pillarBySlug, pillarInfo } from "@/lib/site";
@@ -71,7 +72,8 @@ export default async function ArticlePage({ params }: Props) {
   const path = `/${pillar}/${slug}/`;
   const toc = headingsFromMarkdown(a.body);
   const words = a.body.split(/\s+/).length;
-  const [first, second] = splitBody(a.body);
+  const places = await placeTargets();
+  const [first, second] = splitBody(linkPlaces(a.body, places));
   const faqs = (Array.isArray(a.faqs) ? a.faqs : []) as { q: string; a: string }[];
   const updated = a.lastSubstantiveAt ?? a.publishedAt;
   const due = dueDate(a.reviewBy, a.figures);

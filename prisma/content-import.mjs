@@ -263,7 +263,7 @@ export async function importFigures(prisma) {
 /**
  * Corrections to published articles from the monthly figure refresh (src/content/updates/*.json):
  *   { "article": "<n>-<slug>", "date": "YYYY-MM-DD", "note": "...", "replacements": [{ "from": "...", "to": "..." }],
- *     "addSources": [ { title, publisher, url, sourceType, accessedOn } ] }
+ *     "addSources": [ { title, publisher, url, sourceType, accessedOn } ], "linksOnly"?: true }
  * Drafts take fixes from their article JSON instead, so only articles past draft are touched. An update is applied
  * once (recorded as a revision), only if every "from" text is still in the article exactly; if the owner has edited one of those sentences,
  * nothing is changed and the update is reported as skipped (the figures stay due on the dashboard).
@@ -292,6 +292,8 @@ export async function importUpdates(prisma) {
     const where = (text) => Object.keys(fields).find((k) => fields[k].includes(text)) ?? (JSON.stringify(faqs).includes(JSON.stringify(text).slice(1, -1)) ? "faqs" : null);
     // Each applied update leaves a revision whose note starts with its file name, so it is never applied twice.
     if (await prisma.revision.count({ where: { articleId: row.id, note: { startsWith: `Figure update ${f}` } } })) { counts.alreadyApplied++; continue; }
+    // Already in the text (e.g. the draft took the same change from its article file before it was published).
+    if (reps.length && reps.every((r) => !where(r.from) && where(r.to))) { counts.alreadyApplied++; continue; }
     const missing = reps.filter((r) => !where(r.from));
     if (missing.length) { counts.skipped.push(`${f}: text edited in admin, ${missing.length} change(s) not found`); continue; }
     for (const r of reps) {
@@ -301,8 +303,10 @@ export async function importUpdates(prisma) {
     }
     const date = new Date(u.date);
     await prisma.$transaction(async (tx) => {
-      await tx.revision.create({ data: { articleId: row.id, body: row.body, title: row.title, substantive: true, createdById: admin.id, note: `Figure update ${f} (text before the change): ${u.note ?? ""}` } });
-      await tx.article.update({ where: { id: row.id }, data: { ...fields, faqs, lastSubstantiveAt: date, factCheckedAt: date } });
+      // "linksOnly" updates (new internal links, no facts changed) keep the article's Last updated and fact-checked dates.
+      const linksOnly = u.linksOnly === true;
+      await tx.revision.create({ data: { articleId: row.id, body: row.body, title: row.title, substantive: !linksOnly, createdById: admin.id, note: `Figure update ${f} (text before the change): ${u.note ?? ""}` } });
+      await tx.article.update({ where: { id: row.id }, data: { ...fields, faqs, ...(linksOnly ? {} : { lastSubstantiveAt: date, factCheckedAt: date }) } });
       const have = new Set((await tx.source.findMany({ where: { articleId: row.id }, select: { url: true } })).map((s) => s.url));
       const add = sourceRows((u.addSources ?? []).filter((s) => !have.has(s.url)), { articleId: row.id });
       if (add.length) await tx.source.createMany({ data: add });
