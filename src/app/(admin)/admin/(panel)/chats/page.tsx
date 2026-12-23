@@ -6,7 +6,7 @@ import { when } from "@/lib/chat/when";
 import { deleteOldChats, markAllChatsRead } from "./actions";
 
 const PAGE = 50;
-const strip = (s: string) => s.replace(/\[\[email:[^\]]*\]\]/g, "").trim();
+const strip = (s: string) => s.replace(/\[\[(email|gap):[^\]]*\]\]|\[\[contact\]\]/g, "").trim();
 
 export default async function Chats({ searchParams }: { searchParams: Promise<{ ok?: string; filter?: string; page?: string }> }) {
   await requireUser(can.publish);
