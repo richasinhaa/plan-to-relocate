@@ -1,0 +1,205 @@
+{
+  "article": "86-climate-choosing-where-to-live",
+  "figures": [
+    {
+      "label": "Heathrow January high/low",
+      "quote": "| January | 8.4°C / 47.2°F | 2.7°C / 36.8°F |",
+      "value": "8.4°C / 2.7°C",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsveqyg",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "1991–2020 normals; fixed until the next 30-year period is published"
+    },
+    {
+      "label": "Heathrow annual mean max",
+      "quote": "15.7°C (60.2°F)",
+      "value": "15.7°C",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsveqyg",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "1991–2020 normals; fixed until the next 30-year period is published"
+    },
+    {
+      "label": "Heathrow sunshine Dec vs Jul",
+      "quote": "54.96 hours of sunshine in the whole of December, against 217.81 hours in July",
+      "value": "54.96 h / 217.81 h",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsveqyg",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "1991–2020 normals; fixed until the next 30-year period is published"
+    },
+    {
+      "label": "Heathrow rain days and total",
+      "quote": "614.98 mm a year",
+      "value": "614.98 mm; 111.66 days ≥1 mm",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsveqyg",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "1991–2020 normals; fixed until the next 30-year period is published"
+    },
+    {
+      "label": "Toronto January daily average",
+      "quote": "Toronto's average daily temperature in January is −3.5°C",
+      "value": "−3.5°C",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=toronto&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6158350&dispBack=0",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "1991–2020 normals; fixed until the next 30-year period is published"
+    },
+    {
+      "label": "Toronto January high/low",
+      "quote": "| January | −0.3°C / 31.5°F | −6.7°C / 19.9°F |",
+      "value": "−0.3°C / −6.7°C",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=toronto&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6158350&dispBack=0",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "1991–2020 normals; fixed until the next 30-year period is published"
+    },
+    {
+      "label": "Toronto days at or below freezing",
+      "quote": "43.9 days a year when the temperature never rises above 0°C",
+      "value": "43.9 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=toronto&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6158350&dispBack=0",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "1991–2020 normals; fixed until the next 30-year period is published"
+    },
+    {
+      "label": "Toronto January snowfall",
+      "quote": "snowfall of 34.7 cm in January alone",
+      "value": "34.7 cm",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=toronto&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6158350&dispBack=0",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "1991–2020 normals; fixed until the next 30-year period is published"
+    },
+    {
+      "label": "Toronto degree days",
+      "quote": "3,434 heating degree days below 18°C a year against 405.9 cooling degree days",
+      "value": "3,434 / 405.9",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=toronto&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6158350&dispBack=0",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "1991–2020 normals; fixed until the next 30-year period is published"
+    },
+    {
+      "label": "Central Park January high/low",
+      "quote": "| January | 39.5°F / 4.2°C | 27.9°F / −2.3°C |",
+      "value": "39.5°F / 27.9°F",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.weather.gov/media/okx/Climate/CentralPark/nycnormals.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "NWS updates this PDF each January (records); 1991–2020 averages fixed"
+    },
+    {
+      "label": "Central Park snowfall",
+      "quote": "29.8 inches of snow a season, with 10.1 inches in February",
+      "value": "29.8 in / 10.1 in",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.weather.gov/media/okx/Climate/CentralPark/nycnormals.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "NWS updates this PDF each January"
+    },
+    {
+      "label": "Dubai July high",
+      "quote": "Dubai's average daily high in July is 40.6°C (105.1°F)",
+      "value": "40.6°C",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=1190",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Older averages shown via WMO; may be replaced by 1991–2020 figures"
+    },
+    {
+      "label": "Dubai summer high range",
+      "quote": "between 38.7°C and 40.6°C from June to September",
+      "value": "38.7–40.6°C",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=1190",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Older averages shown via WMO; may be replaced by 1991–2020 figures"
+    },
+    {
+      "label": "Dubai annual rainfall sum",
+      "quote": "about 94 mm a year by our arithmetic",
+      "value": "~94 mm",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=1190",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Older averages shown via WMO; may be replaced by 1991–2020 figures"
+    },
+    {
+      "label": "Sydney July high/low",
+      "quote": "| July | 17.4°C / 63.3°F | 8.7°C / 47.7°F |",
+      "value": "17.4°C / 8.7°C",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://worldweather.wmo.int/en/city.html?cityId=300",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Older averages shown via WMO; may be replaced by 1991–2020 figures"
+    },
+    {
+      "label": "Singapore April high/low",
+      "quote": "| April (highest maximum) | 32.4°C / 90.3°F | 25.3°C / 77.5°F |",
+      "value": "32.4°C / 25.3°C",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.weather.gov.sg/climate-climate-of-singapore/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "1991–2020 normals; fixed until the next 30-year period is published"
+    },
+    {
+      "label": "Singapore humidity",
+      "quote": "mean annual relative humidity around 82%",
+      "value": "~82%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.weather.gov.sg/climate-climate-of-singapore/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "1991–2020 normals; fixed until the next 30-year period is published"
+    },
+    {
+      "label": "Singapore rainfall and rain days",
+      "quote": "Singapore gets 2,113.3 mm a year (1991–2020) and it rains on an average of 171 days",
+      "value": "2,113.3 mm; 171 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.weather.gov.sg/climate-climate-of-singapore/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "1991–2020 normals; fixed until the next 30-year period is published"
+    },
+    {
+      "label": "UAE midday break",
+      "quote": "from June 15 to September 15, banning work in direct sun between 12:30pm and 3:00pm",
+      "value": "Jun 15–Sep 15, 12:30–3:00pm",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-31",
+      "why": "MOHRE confirms the dates each year before June 15"
+    },
+    {
+      "label": "EIA heating and cooling share",
+      "quote": "52% of an average household's annual energy consumption",
+      "value": "52% (2020)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.eia.gov/energyexplained/use-of-energy/homes.php",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Next RECS release will update the share"
+    }
+  ]
+}

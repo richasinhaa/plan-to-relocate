@@ -1,0 +1,225 @@
+{
+  "article": "92-work-life-balance-abroad",
+  "figures": [
+    {
+      "label": "OECD annual hours table 2025",
+      "quote": "| United States | 1,800 |",
+      "value": "US 1,800 ... Germany 1,332",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD,1.0/all?startPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "OECD updates annual hours each year (2026 data expected mid-2027)"
+    },
+    {
+      "label": "US hours trend",
+      "quote": "US hours per worker were 1,805 in 2023 and 1,800 in 2025",
+      "value": "1,805 / 1,800",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD,1.0/all?startPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "OECD updates annual hours each year (2026 data expected mid-2027)"
+    },
+    {
+      "label": "Germany hours trend",
+      "quote": "Germany's went from 1,339 to 1,332",
+      "value": "1,339 / 1,332",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD,1.0/all?startPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "OECD updates annual hours each year (2026 data expected mid-2027)"
+    },
+    {
+      "label": "Share of employees 50+ hours",
+      "quote": "| Australia | 9.7% |",
+      "value": "AU 9.7% ... NL 1.8% (own arithmetic)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_LNG_WK_HRS,1.0/all?startPeriod=2024&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "OECD updates annual hours each year (2026 data expected mid-2027)"
+    },
+    {
+      "label": "US federal paid leave",
+      "quote": "| United States (federal) | None required |",
+      "value": "none",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Would need a change to federal law"
+    },
+    {
+      "label": "Ontario vacation",
+      "quote": "2 weeks; 3 weeks after 5 years",
+      "value": "2 / 3 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/vacation",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial law can change"
+    },
+    {
+      "label": "UK statutory holiday",
+      "quote": "5.6 weeks (28 days for a 5-day week)",
+      "value": "5.6 weeks / 28 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/holiday-entitlement-rights",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set by Working Time Regulations; Employment Rights reforms in progress"
+    },
+    {
+      "label": "EU minimum leave",
+      "quote": "| European Union (floor for all member states) | 4 weeks |",
+      "value": "4 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/labour-law/working-conditions/working-time-directive_en",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Directive rarely changes"
+    },
+    {
+      "label": "Australia annual leave",
+      "quote": "4 weeks (5 for some shiftworkers)",
+      "value": "4 / 5 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-01-15",
+      "why": "Compilation No. 73 ends January 1, 2027; check the next compilation"
+    },
+    {
+      "label": "Singapore annual leave",
+      "quote": "7 days in year one, rising to 14 from year eight",
+      "value": "7 to 14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/employment-practices/leave/annual-leave/eligibility-and-entitlement",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Employment Act can be amended"
+    },
+    {
+      "label": "UAE annual leave",
+      "quote": "30 days after one year of service",
+      "value": "30 days; 2 days/month for 6-12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/types-of-leaves",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Labour law and executive regulations can change"
+    },
+    {
+      "label": "US overtime threshold",
+      "quote": "time and a half for hours over 40 in a workweek",
+      "value": "40 hours, 1.5x",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.dol.gov/agencies/whd/overtime",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "FLSA"
+    },
+    {
+      "label": "Ontario hour limits",
+      "quote": "at most 8 hours a day (or a longer established regular workday) and 48 a week",
+      "value": "8/day, 48/week",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/hours-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial law can change"
+    },
+    {
+      "label": "Ontario overtime",
+      "quote": "starts after 44 hours a week",
+      "value": "44 hours, 1.5x",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial law can change"
+    },
+    {
+      "label": "UK 48-hour average",
+      "quote": "more than 48 hours a week on average, normally over 17 weeks",
+      "value": "48 hours / 17 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/maximum-weekly-working-hours",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Working Time Regulations"
+    },
+    {
+      "label": "EU 48-hour and rest rules",
+      "quote": "11 consecutive hours of rest in every 24 hours",
+      "value": "48h avg; 4/6/12-month reference; 11h daily, 24h weekly rest",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/labour-law/working-conditions/working-time-directive_en",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Directive rarely changes"
+    },
+    {
+      "label": "Australia 38-hour test",
+      "quote": "more than 38 hours a week unless the extra hours are reasonable",
+      "value": "38 hours",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-01-15",
+      "why": "Compilation No. 73 ends January 1, 2027; check the next compilation"
+    },
+    {
+      "label": "Singapore hours",
+      "quote": "contractual hours are up to 44 a week",
+      "value": "44/week; 12/day max",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/employment-practices/hours-of-work-overtime-and-rest-days",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Employment Act can be amended"
+    },
+    {
+      "label": "UAE hours and overtime",
+      "quote": "Overtime can't exceed two hours a day",
+      "value": "8/day, 48/week; OT max 2h/day; +25% / +50%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/working-hours",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Labour law and executive regulations can change"
+    },
+    {
+      "label": "EU Quality Jobs Act proposal",
+      "quote": "with proposal documents dated December 15, 2026",
+      "value": "proposal, documents dated 2026-12-15; with Parliament and Council",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Legislative proposal; status will change"
+    },
+    {
+      "label": "Australia right to disconnect start dates",
+      "quote": "so in our reading it has reached them since August 26, 2025",
+      "value": "2024-08-26 (commencement); 2025-08-26 small business (own arithmetic, cl 111D)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_4/document_4.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-01-15",
+      "why": "Transitional dates fixed; confirm s 333M unchanged in the compilation from January 1, 2027"
+    },
+    {
+      "label": "Australia s 333M wording",
+      "quote": "lets an employee refuse to monitor, read or respond to contact from their employer outside working hours",
+      "value": "s 333M(1)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_2/document_2.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-15",
+      "why": "Act is amended often; new compilation due from January 1, 2027"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "article": "91-quality-of-life-index-explained",
+  "figures": [
+    {
+      "label": "US HDI 2025",
+      "quote": "The United States scored 0.940",
+      "value": "0.940, rank 18",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "New HDI values each Human Development Report (2026 edition published December 1, 2026)"
+    },
+    {
+      "label": "Canada HDI 2025",
+      "quote": "Canada scored 0.938 and placed 19th",
+      "value": "0.938, rank 19",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "New HDI values each Human Development Report (2026 edition published December 1, 2026)"
+    },
+    {
+      "label": "Germany HDI gap",
+      "quote": "just 0.023 ahead of the US and 0.025 ahead of Canada",
+      "value": "0.023 / 0.025 (own arithmetic)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "New HDI values each Human Development Report (2026 edition published December 1, 2026)"
+    },
+    {
+      "label": "HDR 2026 publication date",
+      "quote": "published by the UN Development Programme (UNDP) on December 1, 2026",
+      "value": "2026-12-01",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://hdr.undp.org/content/human-development-report-2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "Next report replaces it"
+    },
+    {
+      "label": "HDI goalposts",
+      "quote": "| Health | Life expectancy at birth | 20 years | 85 years |",
+      "value": "20/85 years; 0/18; 0/15; $100/$75,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Technical_Notes.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-01",
+      "why": "UNDP can revise goalposts in a new technical note"
+    },
+    {
+      "label": "HDI income ceiling",
+      "quote": "The income ceiling of $75,000",
+      "value": "$75,000 (2021 PPP)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Technical_Notes.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-01",
+      "why": "UNDP can revise goalposts"
+    },
+    {
+      "label": "US HDI inputs",
+      "quote": "life expectancy 79.614 years",
+      "value": "LE 79.614; EYS 15.78; MYS 13.98; GNI $76,815",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "New HDI values each Human Development Report (2026 edition published December 1, 2026)"
+    },
+    {
+      "label": "UK HDI recalculation",
+      "quote": "life expectancy 81.6, GNI $52,860",
+      "value": "0.948",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "New HDI values each Human Development Report (2026 edition published December 1, 2026)"
+    },
+    {
+      "label": "HDI table for covered countries",
+      "quote": "| Germany | 0.963 | 6 | 12 |",
+      "value": "Germany 0.963 ... Portugal 0.892",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "New HDI values each Human Development Report (2026 edition published December 1, 2026)"
+    },
+    {
+      "label": "OECD dashboard indicators",
+      "quote": "holds the 80-plus indicators of the OECD Well-being Dashboard",
+      "value": "80+ indicators, 11 dimensions",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://sdmx.oecd.org/public/rest/dataflow/OECD.WISE.WDP/DSD_HSL@DF_HSL_CWB/1.2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-23",
+      "why": "OECD can revise the framework or dataset"
+    },
+    {
+      "label": "Eurostat module years",
+      "quote": "collected in 2006 and 2015",
+      "value": "2006, 2015; 2013, 2018; yearly from 2021",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Quality_of_life_indicators_-_measuring_quality_of_life",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Article updated as new data releases"
+    },
+    {
+      "label": "ONS APS sample",
+      "quote": "has a sample of roughly 90,000 people a year",
+      "value": "~90,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/personalwellbeingintheukqmi",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "QMI revised when survey changes"
+    },
+    {
+      "label": "ONS dashboard measures and cadence",
+      "quote": "from June 2026, is updated once a year instead of quarterly",
+      "value": "10 topic areas; annual updates from June 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/articles/measuresofnationalwellbeingdashboard/2018-04-25",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Annual update due around June 2027"
+    }
+  ]
+}

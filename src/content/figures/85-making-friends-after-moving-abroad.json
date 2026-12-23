@@ -1,0 +1,135 @@
+{
+  "article": "85-making-friends-after-moving-abroad",
+  "figures": [
+    {
+      "label": "WHO loneliness prevalence",
+      "quote": "1 in 6 people worldwide is affected by loneliness",
+      "value": "1 in 6",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "WHO Commission report (June 2025); updates when the Commission publishes new estimates"
+    },
+    {
+      "label": "WHO loneliness deaths",
+      "quote": "more than 871,000 deaths a year",
+      "value": "871,000+",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "WHO Commission estimate; may be revised"
+    },
+    {
+      "label": "WHO high-income loneliness rate",
+      "quote": "about 11% of people reported feeling lonely",
+      "value": "about 11%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "WHO Commission estimate; may be revised"
+    },
+    {
+      "label": "WHO low-income loneliness rate",
+      "quote": "against about 24% in low-income countries",
+      "value": "about 24%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "WHO Commission estimate; may be revised"
+    },
+    {
+      "label": "StatCan recent immigrant belonging",
+      "quote": "50% of recent immigrants",
+      "value": "50% vs 46% Canadian-born",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/220819/dq220819b-eng.htm",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Canadian Social Survey; newer waves may replace the 2021-22 pooled figure"
+    },
+    {
+      "label": "BC NSP eligibility",
+      "quote": "Temporary workers with a valid work permit, post-secondary students on a study permit",
+      "value": "Eligibility list (updated Aug 24, 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.welcomebc.ca/start-your-life-in-b-c/find-newcomer-services/services-for-newcomers-on-a-temporary-work-or-study-permit-and-new-citizens%C2%A0%28bc-nsp%29",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial program rules change with funding decisions"
+    },
+    {
+      "label": "SETS grant period",
+      "quote": "current grant period runs from July 1, 2024 to June 30, 2027",
+      "value": "July 1, 2024 to June 30, 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/sets-program/overview",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Grant period ends June 30, 2027; check for renewal or changes"
+    },
+    {
+      "label": "SETS eligibility",
+      "quote": "Humanitarian entrants; family-stream migrants with low English",
+      "value": "Eligible groups (fact sheet 06/26)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settlement-services-subsite/files/fact-sheet-sets.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Fact sheet is versioned; eligibility can change"
+    },
+    {
+      "label": "BAMF integration course hours",
+      "quote": "700 lesson units in the general course (600 language, 100 orientation)",
+      "value": "700 / 600 / 100",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/InhaltAblauf/inhaltablauf-node.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by the Integration Course Ordinance; amended from time to time"
+    },
+    {
+      "label": "BAMF special and fast-track courses",
+      "quote": "up to 1,000 in special courses, or 500 in the fast-track version",
+      "value": "1,000 / 500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/InhaltAblauf/inhaltablauf-node.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by the Integration Course Ordinance; amended from time to time"
+    },
+    {
+      "label": "US formal volunteering rate",
+      "quote": "28.3% of people aged 16 and over volunteered formally",
+      "value": "28.3% (Sep 2022-Sep 2023)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.census.gov/library/stories/2024/11/civic-engagement-and-volunteerism.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-23",
+      "why": "Biennial CEV; 2025 results released Dec 1, 2026: replace with 2025 figure once confirmed"
+    },
+    {
+      "label": "US informal helping rate",
+      "quote": "54.2% helped or exchanged favors with neighbors",
+      "value": "54.2%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.census.gov/library/stories/2024/11/civic-engagement-and-volunteerism.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-23",
+      "why": "Biennial CEV; 2025 results released Dec 1, 2026"
+    },
+    {
+      "label": "CALM helpline hours",
+      "quote": "0800 58 58 58, is open every day from 5pm to midnight",
+      "value": "5pm to midnight daily",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/every-mind-matters/lifes-challenges/loneliness/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Charity can change opening hours or number"
+    }
+  ]
+}

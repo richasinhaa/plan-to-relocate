@@ -1,0 +1,185 @@
+{
+  "article": "95-moving-uk-to-singapore",
+  "figures": [
+    {
+      "label": "EP qualifying salary now",
+      "quote": "SGD 5,600 a month (S$5,600) now",
+      "value": "S$5,600",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Replaced for new applications on January 1, 2027"
+    },
+    {
+      "label": "EP qualifying salary 2027",
+      "quote": "S$6,000 for new applications from January 1, 2027",
+      "value": "S$6,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "MOM raises the EP floor periodically, usually announced at Budget"
+    },
+    {
+      "label": "S Pass qualifying salary now",
+      "quote": "S$3,300 now; S$3,600 for new applications from January 1, 2027 and renewals expiring from January 1, 2028",
+      "value": "S$3,300 / S$3,600",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/s-pass/key-facts",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Floor rises for new applications on January 1, 2027"
+    },
+    {
+      "label": "EP 2027 age range",
+      "quote": "from S$6,000 at 23 or below to S$11,500 at 45 and above",
+      "value": "S$6,000 to S$11,500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Age-linked table revised by MOM"
+    },
+    {
+      "label": "EP duration",
+      "quote": "first-time passes up to two years and renewals up to three",
+      "value": "2 years / 3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/key-facts",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MOM can change pass terms"
+    },
+    {
+      "label": "Work Holiday age range",
+      "quote": "at ages 18 to 25, for up to six months of work and holiday",
+      "value": "18 to 25; 6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/work-holiday-programme/eligibility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Programme terms set by MOM"
+    },
+    {
+      "label": "Work Holiday capacity",
+      "quote": "room for 2,000 pass holders at any one time",
+      "value": "2,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/work-holiday-programme/key-facts",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Quota set by MOM"
+    },
+    {
+      "label": "Dependant's Pass salary",
+      "quote": "a fixed monthly salary of at least S$6,000",
+      "value": "S$6,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/dependants-pass/eligibility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-31",
+      "why": "MOM revises family-pass salary criteria from time to time"
+    },
+    {
+      "label": "EP processing time",
+      "quote": "Online: processed or updated within 10 business days",
+      "value": "10 business days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Service standard can change"
+    },
+    {
+      "label": "EP sponsor processing",
+      "quote": "within 6 weeks for most cases",
+      "value": "6 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Service standard can change"
+    },
+    {
+      "label": "EP application fee",
+      "quote": "EP application, S$105 fee",
+      "value": "S$105",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MOM fees change occasionally"
+    },
+    {
+      "label": "EP issuance fee",
+      "quote": "Pass issued, S$225 per pass",
+      "value": "S$225",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MOM fees change occasionally"
+    },
+    {
+      "label": "IPA validity",
+      "quote": "6 months to enter and get the pass issued",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Long-standing MOM rule"
+    },
+    {
+      "label": "Card delivery",
+      "quote": "Within 5 working days of registration",
+      "value": "5 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Service standard can change"
+    },
+    {
+      "label": "SG Arrival Card window",
+      "quote": "Within 3 days before arrival",
+      "value": "3 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "ICA entry rule, rarely changes"
+    },
+    {
+      "label": "Voluntary NI abroad",
+      "quote": "for the 2026 to 2027 tax year onward you cannot pay voluntary Class 2 for time abroad",
+      "value": "No Class 2; Class 3 needs 10 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/voluntary-national-insurance-contributions/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-06",
+      "why": "Changed April 6, 2026; HMRC may adjust from the next tax year"
+    },
+    {
+      "label": "State Pension uprating",
+      "quote": "Singapore is not on it",
+      "value": "No yearly increase",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/government/publications/state-pensions-annual-increases-if-you-live-abroad/countries-where-we-pay-an-annual-increase-in-the-state-pension",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Changes only with a new social security agreement"
+    },
+    {
+      "label": "UK NI for postings to non-agreement countries",
+      "quote": "you keep paying UK National Insurance for the first 52 weeks",
+      "value": "52 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/national-insurance-if-you-go-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Long-standing HMRC rule"
+    }
+  ]
+}

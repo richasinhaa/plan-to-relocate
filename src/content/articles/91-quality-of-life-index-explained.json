@@ -1,0 +1,127 @@
+{
+  "n": 91,
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "quality-of-life-index-explained",
+  "title": "Does a high quality of life index score mean a country will suit you? How the HDI, OECD and Eurostat measures are built",
+  "primaryKeyword": "quality of life index explained",
+  "secondaryKeywords": [
+    "how is the human development index calculated",
+    "what does the OECD Better Life Index measure",
+    "Eurostat quality of life indicators",
+    "quality of life rankings by country methodology",
+    "HDI ranking 2026"
+  ],
+  "metaTitle": "Quality of life index scores: what the HDI and OECD count",
+  "metaDescription": "The US scores 0.940 and Canada 0.938 on the 2026 HDI. How the UN, OECD, Eurostat and ONS build quality of life scores, and what they leave out.",
+  "summary": "- The UN's Human Development Index uses just four statistics: life expectancy, two schooling measures and income per person, combined with a geometric mean and an income cap of $75,000.\n- Near the top the gaps are tiny: Germany (0.963, 6th) and Canada (0.938, 19th) are 0.025 apart in the 2026 report's figures for 2025.\n- The OECD's well-being framework uses 80-plus indicators across 11 dimensions; Eurostat publishes 8+1 dimensions as a scoreboard, with no single score.\n- The UK's well-being statistics rest on four 0-to-10 survey questions; subjective data like this describes residents, not newcomers.\n- For commercial rankings, look for published weights, sources, data dates and whose life is being measured before giving them weight.",
+  "body": "The United States scored 0.940 on the UN's Human Development Index for 2025 and placed 18th. Canada scored 0.938 and placed 19th. Germany, in 6th place, was just 0.023 ahead of the US and 0.025 ahead of Canada. Those numbers come from the statistical annex to the [Human Development Report 2026](https://hdr.undp.org/content/human-development-report-2026), published by the UN Development Programme (UNDP) on December 1, 2026, and they show the first thing to know about any quality of life index: near the top, the gaps between countries are tiny and the rank order exaggerates them.\n\nThis is for people shortlisting countries before a move who keep meeting \"quality of life\" scores and want to know what sits underneath them. We take three official measures apart (the UNDP's Human Development Index, the OECD's well-being framework and Eurostat's quality of life indicators) plus the UK's national well-being statistics, then give you questions to put to any commercial ranking. We don't rate commercial indexes, and we don't cover city cost-of-living data, which has [its own method](/methodology/).\n\n## Three numbers inside the Human Development Index\n\nThe HDI is the simplest of the official measures, and it is open about how it works. The [UNDP's HDI page](https://hdr.undp.org/data-center/human-development-index) describes it as a summary of three things: a long and healthy life, being knowledgeable, and a decent standard of living. Each is measured by one or two statistics.\n\n| Dimension | Indicator | Minimum (\"goalpost\") | Maximum |\n|---|---|---|---|\n| Health | Life expectancy at birth | 20 years | 85 years |\n| Education | Expected years of schooling for children | 0 | 18 years |\n| Education | Mean years of schooling, adults 25+ | 0 | 15 years |\n| Standard of living | Gross national income (GNI) per person, 2021 PPP dollars | $100 | $75,000 |\n\nSource: goalposts from the [UNDP technical notes](https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Technical_Notes.pdf), 2025 edition. When we checked on December 23, 2026, the UNDP's downloads page had no file posted under its 2026 technical note heading, but the 2026 figures below recalculate exactly with these goalposts.\n\nEach indicator is turned into a score between 0 and 1 by placing it between its minimum and maximum. The two education scores are averaged. Income goes in as a logarithm, because each extra dollar is assumed to buy less additional capability than the one before. The three dimension scores are then combined with a geometric mean, which means a weak score in one dimension can't be fully offset by a strong one elsewhere.\n\nTwo design choices matter for movers. The income ceiling of $75,000 means that, in the technical notes' words, income above it \"does not directly contribute\" to a country's score; the notes list nine countries, Singapore and Ireland among them, that were above it in 2023. And the income measure is in purchasing power parity terms, the same adjustment we walk through in our guide to [purchasing power parity](/cost-of-living/purchasing-power-parity-explained/), so it is not the salary you would be paid.\n\nThe UNDP is also plain about the limits: the HDI page says it does not reflect inequality, poverty, human security or empowerment, and points to separate indices for those.\n\n## Rebuilding the US score of 0.940 by hand\n\nYou can check the method yourself, which is one reason the HDI deserves more trust than a black-box score. This is an illustration using the US figures in the [2026 HDI table](https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.xlsx) for 2025:\n\n1. **Health:** life expectancy 79.614 years. (79.614 − 20) ÷ (85 − 20) = 0.917.\n2. **Education:** expected schooling 15.78 years ÷ 18 = 0.877; mean schooling 13.98 years ÷ 15 = 0.932. Average: 0.904.\n3. **Income:** GNI per person of $76,815 is above the $75,000 ceiling, so the income score is 1.\n4. **Combine:** the cube root of (0.917 × 0.904 × 1) = 0.940.\n\nThat matches the published value. Run the same steps for the UK (life expectancy 81.6, GNI $52,860) and you get 0.948, again matching. Our arithmetic, rounded at each step; the UNDP also publishes a [calculation workbook](https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_calculating_indices.xlsx) that does it with formulas.\n\nThe exercise shows why the US sits below the UK despite much higher income: the cap removes most of the income advantage, and lower life expectancy pulls the health score down.\n\n## Why 6th and 19th place are closer than they look\n\nHere are the 2025 HDI values for the countries this site covers, from the same table:\n\n| Country | HDI value (2025) | HDI rank | GNI rank minus HDI rank |\n|---|---|---|---|\n| Germany | 0.963 | 6 | 12 |\n| Australia | 0.961 | 8 | 16 |\n| Netherlands | 0.960 | 9 | 4 |\n| Ireland | 0.956 | 10 | −5 |\n| United Arab Emirates | 0.950 | 12 | −6 |\n| Singapore | 0.949 | 14 | −12 |\n| United Kingdom | 0.948 | 15 | 17 |\n| United States | 0.940 | 18 | −8 |\n| Canada | 0.938 | 19 | 9 |\n| Portugal | 0.892 | 43 | 0 |\n\nThirteen places separate Germany and Canada, and 0.025 points. A small revision to one country's life expectancy can move it several places. The table also recalculates the previous year's ranks with the latest revised data, so, in our reading, a rank printed in last year's report shouldn't be set against this year's.\n\nThe last column is more useful than the rank. A negative number means a country ranks higher on income than on the HDI as a whole: Singapore (−12) and the US (−8) are richer than their health and schooling results would suggest. A positive number means the reverse: the UK (17) and Australia (16) do better on health and education than their income rank. In our reading, that column tells a mover more about a country than its position in the league table.\n\n## What the OECD's quality of life index framework counts\n\nThe OECD measures well-being with many more indicators. Its How's Life? database holds the 80-plus indicators of the OECD Well-being Dashboard, according to the [OECD's own dataset description](https://sdmx.oecd.org/public/rest/dataflow/OECD.WISE.WDP/DSD_HSL@DF_HSL_CWB/1.2), and sorts current well-being into 11 dimensions under three headings:\n\n- **Material conditions:** income and wealth, housing, work and job quality\n- **Quality of life:** health, knowledge and skills, environmental quality, subjective well-being, safety\n- **Community relationships:** work-life balance, social connections, civic engagement\n\nThat breadth is the point: the framework treats housing, time off and trust in others as part of quality of life, not side issues. If one dimension matters most to you, the hours and leave data behind the work-life balance heading are set out in our guide to [work-life balance abroad](/where-to-live/work-life-balance-abroad/).\n\nThe OECD's interactive Better Life Index site, which lets users weight dimensions themselves, did not open for us during research on December 23, 2026, so we don't describe its weighting or country results here. Check it directly before relying on it.\n\n## Eurostat's 8+1 dimensions, and why there's no single EU score\n\nEurostat takes a different route: it does not add everything into one number. Its [Quality of life indicators publication](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Quality_of_life_indicators) presents \"8+1\" dimensions. The eight cover what people have available to them (material living conditions, productive or main activity, health, education, leisure and social interactions, economic security and physical safety, governance and basic rights, and the natural and living environment). The ninth is the overall experience of life: satisfaction, feelings and a sense of purpose.\n\nEurostat's [background article](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Quality_of_life_indicators_-_measuring_quality_of_life) says the dimensions should ideally be read together because of trade-offs between them, and describes a scoreboard of indicators rather than a composite. Its own example, using figures from around 2018 and 2019, is useful: Spain and Italy had GDP per person below the EU average yet the highest life expectancy in the EU. A single index would hide that contrast.\n\nTwo cautions come straight from the same article. Several indicators are subjective, drawn from surveys of how people rate their own lives. And some data are refreshed only every few years: the leisure and social interaction figures come from special survey modules collected in 2006 and 2015, and the subjective well-being modules in 2013 and 2018, with yearly subjective data collection starting in 2021. Check the year on any chart before you compare.\n\n## Four survey questions behind the UK's well-being figures\n\nNational statistics offices measure well-being too, and their methods show how much rests on a few survey questions. The UK's Office for National Statistics (ONS) asks four, each on a 0-to-10 scale, according to its [quality and methodology information](https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/personalwellbeingintheukqmi):\n\n- How satisfied are you with your life nowadays?\n- To what extent do you feel the things you do in your life are worthwhile?\n- How happy did you feel yesterday?\n- How anxious did you feel yesterday?\n\nThe ONS reports average scores and also the share of people in bands: on the first three questions, 0 to 4 counts as low and 9 to 10 as very high. Its main source, the Annual Population Survey, has a sample of roughly 90,000 people a year. The ONS also runs a wider [UK Measures of National Well-being dashboard](https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/articles/measuresofnationalwellbeingdashboard/2018-04-25), which groups its measures into 10 topic areas and, from June 2026, is updated once a year instead of quarterly.\n\nThe ONS itself warns that its sources have different coverage and collection periods. For a mover, the bigger caution is that \"how happy did you feel yesterday\" answered by people who already live somewhere says little about how a newcomer on a work visa will feel in their first year.\n\n## Questions to ask of a commercial liveability ranking\n\nConsultancies and publishers also produce city and country rankings, often aimed at employers setting expatriate allowances. We don't rank or endorse them. If one appears in your research, read its published method and look for answers to these:\n\n1. **Whose life is measured?** A score built for a relocated executive on a housing allowance may not match a local salary.\n2. **Which places are included?** Many cover a fixed list of cities; a country you're considering may simply be missing.\n3. **Are the weights published?** If you can't see how much safety counts against cost of living, you can't adjust for your priorities.\n4. **Where do the inputs come from?** Official statistics, the firm's own price surveys, or opinion surveys of residents or analysts?\n5. **When was the data collected?** A ranking released this year may use prices or survey answers from last year.\n6. **Who pays for the full results?** Paid reports often publish only the top of the list for free.\n\nIf those answers aren't on the publisher's methodology page, treat the ranking as a headline, not as evidence.\n\n## Turning index scores into a shortlist you can use\n\nA quality of life index explained at the level of its inputs becomes much more useful than its rank. In practice:\n\n- **Go to the components.** If healthcare matters most, compare life expectancy or the OECD's health indicators directly instead of a blended score.\n- **Check the year and the population.** National averages hide large gaps between regions and between residents and newcomers.\n- **Add the things indexes leave out.** None of these measures checks whether you can get a visa, what rent costs in the city you'd work in, or how long a commute is. Our guide to [how to choose a country to move to](/where-to-live/how-to-choose-a-country-to-move-to/) covers those practical filters, and [how to compare the cost of living between countries](/cost-of-living/compare-cost-of-living-between-countries/) covers prices.\n- **Test the result against city data.** Once you have two or three countries, our [city comparison tool](/tools/city-comparison/) and the guide to [choosing a city as an English speaker](/where-to-live/choosing-a-city-english-speakers/) bring it down to the places you would actually live.\n\nAn index can tell you that two countries are both very good places to live on average. Whether either suits you comes down to the details underneath.",
+  "faqs": [
+    {
+      "q": "Which quality of life index is the most reliable?",
+      "a": "There is no single best one, because they measure different things. The UN's Human Development Index is the most transparent: its four inputs, goalposts and formula are published and you can recalculate a country's score. The OECD and Eurostat frameworks are broader, covering housing, work-life balance, safety and trust, but they work best when you read individual indicators rather than a blended total."
+    },
+    {
+      "q": "Why does the US rank below the UK on the Human Development Index?",
+      "a": "Mostly because of the income cap and life expectancy. The HDI stops counting income above $75,000 per person in 2021 PPP dollars, so the US gets the maximum income score but no extra credit. Its life expectancy of 79.6 years in the 2026 report's 2025 data is lower than the UK's 81.6, which pulls its health score down. The result was 0.940 against 0.948."
+    },
+    {
+      "q": "Does the HDI tell me what life is like for an expat?",
+      "a": "Not directly. It describes national averages for the whole population: how long people live, how long they spend in school and average income adjusted for prices. It says nothing about visas, rents, the job market for foreigners or how newcomers are treated. Use it as a broad filter, then look at city-level costs and the immigration rules that apply to you."
+    },
+    {
+      "q": "How often are these quality of life figures updated?",
+      "a": "The UNDP updates HDI values with each Human Development Report; the 2026 edition was published on December 1, 2026, with values for 2025. The ONS moved its national well-being dashboard to annual updates from June 2026. Some Eurostat inputs, such as the leisure and social interaction modules, are collected only every few years, so always check the reference year on a chart."
+    },
+    {
+      "q": "Can I trust a commercial city liveability ranking?",
+      "a": "Treat it as one input. Read the published method and check whose life is measured, which cities are covered, whether the weights are disclosed, where the data comes from and when it was collected. A ranking built to set allowances for relocated executives can rank cities quite differently from how a person on a local salary would experience them."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Human Development Index (HDI)",
+      "publisher": "United Nations Development Programme",
+      "url": "https://hdr.undp.org/data-center/human-development-index",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Human Development Report 2026",
+      "publisher": "United Nations Development Programme",
+      "url": "https://hdr.undp.org/content/human-development-report-2026",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "HDR 2026 Statistical Annex, Table 1: Human Development Index and its components",
+      "publisher": "United Nations Development Programme",
+      "url": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.xlsx",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Human Development Report 2025 technical notes",
+      "publisher": "United Nations Development Programme",
+      "url": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Technical_Notes.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Calculating the indices (HDR 2026 workbook)",
+      "publisher": "United Nations Development Programme",
+      "url": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_calculating_indices.xlsx",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "How's Life? database: Current well-being (dataset description)",
+      "publisher": "OECD",
+      "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.WISE.WDP/DSD_HSL@DF_HSL_CWB/1.2",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Quality of life indicators",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Quality_of_life_indicators",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Quality of life indicators - measuring quality of life",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Quality_of_life_indicators_-_measuring_quality_of_life",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Personal well-being in the UK QMI",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/methodologies/personalwellbeingintheukqmi",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "UK Measures of National Well-being Dashboard",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/articles/measuresofnationalwellbeingdashboard/2018-04-25",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Independent check December 23, 2026: every HDI value, rank and 'GNI rank minus HDI rank' in the table re-read from HDR 2026 Statistical Annex Table 1 (values for 2025). The sheet's last column is the 2024 rank recalculated with revised data (sheet definition), not used. Next HDR expected late 2027.",
+    "Own arithmetic, re-run: US health 0.917, education 0.904, income 1 (GNI $76,815 above cap), HDI 0.9396 = 0.940; UK health 0.948, education 0.948, income 0.947, HDI 0.9477 = 0.948. Gaps: 0.963 - 0.940 = 0.023; 0.963 - 0.938 = 0.025; ranks 6 to 19 = 13 places.",
+    "Technical notes: the downloads page's 2026 technical note heading had no linked file on December 23, 2026 (the sheet's link to hdr2026_technical_notes.pdf returns 404); the page's 'technical notes' link points to HDR25_Technical_Notes.pdf (identical to hdr2025_technical_notes.pdf). Goalposts, the 'does not directly contribute' wording and the nine countries above $75,000 in 2023 are from that file. Swap in the 2026 notes once posted.",
+    "OECD: oecdbetterlifeindex.org returned a 403 bot check on December 23, 2026; framework (80+ indicators, 11 dimensions under three headings) taken from the How's Life? dataflow description on the OECD SDMX API. No BLI weights or results given.",
+    "Eurostat Statistics Explained pages opened December 23, 2026 (site notice: unavailable 23 December to 4 January). Spain/Italy example uses Eurostat's older data (GDP 2019 map, other figures 2018); cited without figures.",
+    "ONS: dashboard page (June 8, 2026) says 59 measures in 10 topic areas while the linked June 2026 bulletin says 60 measures, so no measure count is given. ~90,000 is the QMI's figure for valid personal well-being responses on the annual APS. APS-based estimates are 'official statistics in development'.",
+    "No commercial index is named, ranked or described with figures."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

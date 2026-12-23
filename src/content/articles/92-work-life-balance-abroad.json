@@ -1,0 +1,198 @@
+{
+  "n": 92,
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "work-life-balance-abroad",
+  "title": "Which countries have the best work-life balance on paper? OECD hours data and the leave laws in seven places compared",
+  "primaryKeyword": "countries with best work life balance",
+  "secondaryKeywords": [
+    "minimum annual leave by country",
+    "average hours worked per year by country",
+    "countries with the most paid vacation days",
+    "48-hour working week rules",
+    "moving abroad for better work-life balance"
+  ],
+  "metaTitle": "Best work-life balance by country: hours and leave laws",
+  "metaDescription": "From no federal leave in the US to 30 days in the UAE: OECD hours data for 2025 and the statutory leave and hour limits in seven places, with caveats.",
+  "summary": "- The OECD's average annual hours (1,800 in the US, 1,332 in Germany in 2025) come with an OECD warning that they are unsuitable for comparing levels of hours in a given year.\n- Statutory paid leave ranges from no federal requirement in the US to 5.6 weeks in the UK and 30 days in the UAE after a year; the EU and Australia set 4 weeks.\n- Weekly limits vary: 48 hours on average in the UK and EU, a 38-hour reasonableness test in Australia, no cap in US federal law.\n- Senior and exempt staff often fall outside hours rules, as with managers and executives under Singapore's Employment Act Part 4.\n- Australia's right to disconnect has applied since August 26, 2024 (August 26, 2025 for small businesses); the EU's version is only a proposal, published in December 2026.",
+  "body": "The OECD publishes a figure for how many hours the average worker puts in each year, and then tells you not to rank countries by it. Its dataset notes say the numbers suit comparisons of trends over time but are \"unsuitable for comparisons of the level of average annual hours of work for a given year, because of differences in their sources.\" So any list of the countries with the best work life balance that leans on one hours table is on shaky ground.\n\nWhat does compare cleanly is the law: how much paid leave an employer must give you, how many hours you can be asked to work, and when overtime pay starts. Below we set out the OECD data with its caveats, then the statutory floors in the US, Ontario, the UK, the EU, Australia, Singapore and the UAE, from each government's own pages. This is for people weighing a move partly for more time off. It doesn't cover parental or sick leave, public holiday calendars, or tax.\n\n## The hours table the OECD says not to rank\n\nHere are average annual hours actually worked per worker in 2025, from the [OECD's hours worked dataset](https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD,1.0/all?startPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels), for countries on this site plus a few reference points. The figure is total hours worked in the year divided by the average number of people in work, and it includes part-time workers.\n\n| Country | Hours per worker, 2025 |\n|---|---|\n| United States | 1,800 |\n| Portugal | 1,764 |\n| OECD total | 1,736 |\n| Canada | 1,687 |\n| Ireland | 1,639 |\n| Australia | 1,633 |\n| Spain | 1,633 |\n| United Kingdom | 1,533 |\n| France | 1,498 |\n| Netherlands | 1,436 |\n| Denmark | 1,369 |\n| Germany | 1,332 |\n\nRead it as a rough picture, not a league table. The [OECD's own description](https://sdmx.oecd.org/public/rest/dataflow/OECD.ELS.SAE/DSD_HW@DF_AVG_ANN_HRS_WKD/1.0) carries the warning quoted above, and because part-timers are included, a country where many people work short weeks will show a low average even if full-time jobs are long. In our reading, the honest use is to watch direction: US hours per worker were 1,805 in 2023 and 1,800 in 2025; Germany's went from 1,339 to 1,332 over the same years.\n\nSingapore and the UAE are not OECD members and are not in this dataset.\n\n## How many employees work 50-hour weeks\n\nA second OECD dataset counts people by the hours they usually work in their main job, and it gets closer to what most movers worry about: very long weeks. We worked out the share of employees usually working 50 hours or more in 2025 from the [OECD long-hours data](https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_LNG_WK_HRS,1.0/all?startPeriod=2024&dimensionAtObservation=AllDimensions&format=csvfilewithlabels) (employees of all ages; our arithmetic, dividing the 50-plus count by the 1-to-49 and 50-plus counts combined).\n\n| Country | Employees usually working 50+ hours, 2025 |\n|---|---|\n| Australia | 9.7% |\n| United Kingdom | 9.1% |\n| OECD total | 9.0% |\n| United States | 8.9% |\n| Portugal | 6.5% |\n| France | 5.9% |\n| Ireland | 3.9% |\n| Canada | 3.1% |\n| Germany | 2.8% |\n| Denmark | 2.4% |\n| Spain | 2.2% |\n| Netherlands | 1.8% |\n\nThis tells a different story from the annual totals: the US has the longest average year in the first table, yet Australia and the UK have a slightly larger share of employees on very long weeks. National surveys still differ in how they ask about usual hours, so small gaps mean little. Long weeks also cluster in particular jobs, which is why your own role and employer matter more than the national figure.\n\n## Statutory leave: the floor each country sets\n\nPaid leave is where the law differs most. These are minimums for a full-time employee; contracts can give more.\n\n| Where | Minimum paid annual leave | Source |\n|---|---|---|\n| United States (federal) | None required | [US Department of Labor](https://www.dol.gov/general/topic/workhours/vacation_leave) |\n| Ontario, Canada | 2 weeks; 3 weeks after 5 years | [Ontario ESA guide](https://www.ontario.ca/document/your-guide-employment-standards-act-0/vacation) |\n| United Kingdom | 5.6 weeks (28 days for a 5-day week) | [GOV.UK](https://www.gov.uk/holiday-entitlement-rights) |\n| European Union (floor for all member states) | 4 weeks | [European Commission](https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/labour-law/working-conditions/working-time-directive_en) |\n| Australia | 4 weeks (5 for some shiftworkers) | [Fair Work Act 2009, section 87](https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_1/document_1.html) |\n| Singapore | 7 days in year one, rising to 14 from year eight | [Ministry of Manpower](https://www.mom.gov.sg/employment-practices/leave/annual-leave/eligibility-and-entitlement) |\n| United Arab Emirates (private sector) | 30 days after one year of service | [u.ae](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/types-of-leaves) |\n\nThe fine print changes the comparison:\n\n- **United States:** the Department of Labor says the Fair Labor Standards Act (FLSA) does not require pay for time not worked, including vacations and holidays; these are a matter of agreement with the employer.\n- **UK:** an employer can count bank holidays as part of the 28 days, and statutory paid holiday is capped at 28 days even for six-day weeks.\n- **Singapore:** you qualify after three months with the employer, under the Employment Act.\n- **UAE:** with six to twelve months of service, the entitlement is two days for each month worked, under Federal Decree Law No. 33 of 2021.\n- **EU:** four weeks is the minimum every member state must guarantee under the Working Time Directive; national law can set more.\n\n## Weekly hour limits, overtime and who is exempt\n\nThe second half of the picture is how long you can be asked to work.\n\n**United States.** Under the FLSA, covered employees who are not exempt get at least time and a half for hours over 40 in a workweek, and the Act sets no limit on weekly hours for workers aged 16 and over, according to the [Department of Labor's overtime page](https://www.dol.gov/agencies/whd/overtime). Many salaried professional roles fall under exemptions.\n\n**Ontario.** Most employees can be required to work at most 8 hours a day (or a longer established regular workday) and 48 a week unless they agree in writing or electronically to more ([hours of work guide](https://www.ontario.ca/document/your-guide-employment-standards-act-0/hours-work)). Overtime at 1.5 times the regular rate starts after 44 hours a week ([overtime guide](https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay)). These are Ontario's rules; we haven't checked other provinces or federally regulated employers.\n\n**United Kingdom.** Workers can't be made to work more than 48 hours a week on average, normally over 17 weeks, but can choose to opt out ([GOV.UK](https://www.gov.uk/maximum-weekly-working-hours)).\n\n**European Union.** The directive caps average working time at 48 hours per seven days including overtime, averaged over up to 4, 6 or 12 months depending on national rules. It also guarantees 11 consecutive hours of rest in every 24 hours and 24 uninterrupted hours each week on top of that. Member states may allow individual opt-outs under strict conditions.\n\n**Australia.** Section 62 of the Fair Work Act says an employer must not ask a full-time employee to work more than 38 hours a week unless the extra hours are reasonable, and the employee may refuse unreasonable ones. Health and safety risks and family responsibilities are among the factors that decide what is reasonable.\n\n**Singapore.** For those covered by Part 4 of the Employment Act, contractual hours are up to 44 a week, and no one may work more than 12 hours a day except in circumstances MOM lists, such as accidents or urgent work ([MOM](https://www.mom.gov.sg/employment-practices/hours-of-work-overtime-and-rest-days)). Part 4 does not cover managers and executives, whose hours follow their contract, which matters if you'd be hired into a managerial or executive role.\n\n**UAE.** Article 17 of the UAE Labour Law sets normal private-sector hours at 8 a day or 48 a week. Overtime can't exceed two hours a day and is paid at the basic-salary hourly rate plus 25%, or plus 50% between 10 pm and 4 am ([u.ae](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/working-hours)). If you ask to work remotely, the employer must set specific working hours.\n\n## Which countries come out best for balance on hours and leave\n\nOn the law alone, and in our reading, the picture is this. The UAE's 30 days and the UK's 28 days are the largest day counts here, with caveats on both: UK bank holidays can be absorbed into the 28 days, and u.ae says public holidays that fall within a UAE worker's annual leave count as part of it. The EU and Australia guarantee four weeks. Ontario and Singapore start low and rise with service, so a newcomer starts at the bottom of the scale. The US sets no federal minimum at all.\n\nOn hours, the EU, UK and Ontario cap the week at around 48 with opt-outs or written agreements; Australia's 38-hour test leans on what is \"reasonable\"; the US caps nothing and relies on overtime pay to discourage long weeks; Singapore leaves senior staff to their contracts.\n\nNo single answer comes out of that, and we don't offer one. A 48-hour normal week in the UAE, with up to two hours a day of overtime allowed on top, and a 48-hour average in the UK are not the same thing, and statutory floors say nothing about workplace culture. If balance is a top reason for a move, set it alongside the broader measures in our guide to [what quality of life indexes measure](/where-to-live/quality-of-life-index-explained/), where work-life balance is one of the OECD's 11 well-being dimensions.\n\n## Australia's right to disconnect and the EU's December 2026 proposal\n\nNewer laws aim at the evening email rather than the working week. [Section 333M of Australia's Fair Work Act](https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_2/document_2.html) lets an employee refuse to monitor, read or respond to contact from their employer outside working hours unless the refusal is unreasonable, with the employee's role, the reason for the contact and any pay for being available among the factors. It began on August 26, 2024, the [commencement date for that part of the amending Act](https://www.legislation.gov.au/C2024A00002/asmade/2024-02-26/text/original/epub/OEBPS/document_1/document_1.html). A [transitional clause](https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_4/document_4.html) (clause 111D of Schedule 1) held it back for 12 months for employers that were small businesses on that day, so in our reading it has reached them since August 26, 2025.\n\nIn the EU, the European Commission proposed a [Quality Jobs Act](https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en) in December 2026, with proposal documents dated December 15, 2026; the Commission says the proposed directive would establish a right to disconnect. That is a proposal, not law: the Commission's page says it will be discussed by the European Parliament and the Council, and only after adoption would EU countries write it into national law.\n\n## Seven questions to settle before signing a contract abroad\n\nStatutory minimums are only the floor; your contract decides the rest. Before you accept an offer:\n\n1. **How many days of paid leave, and do public holidays count towards them?** In the UK they can.\n2. **When does leave start?** Singapore requires three months' service, and in the UAE the full 30 days applies after a year.\n3. **Can unused leave carry over?** In the UAE that needs the employer's consent under company rules.\n4. **Is the role exempt from overtime rules?** Check the FLSA exemptions in the US, or whether a Singapore role falls outside Part 4.\n5. **Have you been asked to opt out of the 48-hour limit?** In the UK, that is your choice.\n6. **Over what period are hours averaged?** EU rules allow up to 12 months in some countries.\n7. **If you will work remotely, what hours are set?** See our guide to [working remotely from another country](/career/working-remotely-from-abroad/).\n\nOur guide to [how employment contracts differ abroad](/career/employment-contracts-abroad-differences/) covers notice periods and probation, and [comparing job offers across countries](/cost-of-living/compare-job-offers-across-countries/) shows how to put a value on extra leave alongside salary. To see what a lower-hours job would leave you to live on, try the [salary and living expense calculator](/tools/salary-living-expense-calculator/), and the guide to [choosing a city as an English speaker](/where-to-live/choosing-a-city-english-speakers/) helps once the country is settled.",
+  "faqs": [
+    {
+      "q": "Which country has the most paid annual leave by law?",
+      "a": "Of the places we compared, the UAE gives the largest number of days for private-sector staff: 30 days of fully paid leave after one year of service, under Federal Decree Law No. 33 of 2021, though public holidays falling within the leave count as part of it. The UK's 5.6 weeks, or 28 days for a five-day week, comes next, and employers can count bank holidays within it. Contracts in any country can give more than the legal minimum."
+    },
+    {
+      "q": "Do US employers have to give paid vacation?",
+      "a": "Not under federal law. The Department of Labor says the Fair Labor Standards Act does not require payment for time not worked, such as vacations or holidays; these are agreed between employer and employee. Federal government contract rules add requirements for some workers, so check the rules where you would work and read your offer letter."
+    },
+    {
+      "q": "Can I use OECD hours data to rank countries for work-life balance?",
+      "a": "The OECD advises against it for average annual hours. Its dataset notes say the figures are intended for comparing trends over time and are unsuitable for comparing the level of annual hours for a given year, because of differences in their sources. They also include part-time workers, which lowers the average in countries where part-time work is common."
+    },
+    {
+      "q": "Is the 48-hour week a hard limit in the UK?",
+      "a": "No. GOV.UK says you can't be made to work more than 48 hours a week on average, normally averaged over 17 weeks, but you can choose to opt out. Some jobs, such as those needing 24-hour staffing or where you control your own working time as a managing executive, are exceptions."
+    },
+    {
+      "q": "What is the right to disconnect?",
+      "a": "It's a rule that limits an employer's ability to expect contact outside working hours. Australia's Fair Work Act gives employees a right to disconnect in section 333M: they can refuse out-of-hours contact unless refusing is unreasonable. In the EU, the European Commission proposed a Quality Jobs Act in December 2026 that would establish such a right; it is a proposal that the European Parliament and the Council still have to discuss and adopt."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Average annual hours actually worked per worker (data, 2022-2025)",
+      "publisher": "OECD",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD,1.0/all?startPeriod=2022&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Average annual hours actually worked per worker (dataset description)",
+      "publisher": "OECD",
+      "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ELS.SAE/DSD_HW@DF_AVG_ANN_HRS_WKD/1.0",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Long usual weekly working hours (data, 2024-2025)",
+      "publisher": "OECD",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_LNG_WK_HRS,1.0/all?startPeriod=2024&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Vacation Leave",
+      "publisher": "US Department of Labor",
+      "url": "https://www.dol.gov/general/topic/workhours/vacation_leave",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Overtime Pay",
+      "publisher": "US Department of Labor, Wage and Hour Division",
+      "url": "https://www.dol.gov/agencies/whd/overtime",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Your guide to the Employment Standards Act: Vacation",
+      "publisher": "Government of Ontario",
+      "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/vacation",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Your guide to the Employment Standards Act: Hours of work",
+      "publisher": "Government of Ontario",
+      "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/hours-work",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Your guide to the Employment Standards Act: Overtime pay",
+      "publisher": "Government of Ontario",
+      "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Holiday entitlement",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/holiday-entitlement-rights",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Maximum weekly working hours",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/maximum-weekly-working-hours",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Working Time Directive",
+      "publisher": "European Commission",
+      "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/labour-law/working-conditions/working-time-directive_en",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Quality jobs for companies and workers in Europe (Quality Jobs Act)",
+      "publisher": "European Commission",
+      "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Fair Work Act 2009 (Compilation No. 73, in force July 7, 2026), Volume 1",
+      "publisher": "Federal Register of Legislation, Australian Government",
+      "url": "https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_1/document_1.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Fair Work Act 2009 (Compilation No. 73, in force July 7, 2026), Volume 2",
+      "publisher": "Federal Register of Legislation, Australian Government",
+      "url": "https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_2/document_2.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Fair Work Act 2009 (Compilation No. 73, in force July 7, 2026), Volume 4: Schedule 1 transitional provisions",
+      "publisher": "Federal Register of Legislation, Australian Government",
+      "url": "https://www.legislation.gov.au/C2009A00028/2026-07-07/2026-07-07/text/original/epub/OEBPS/document_4/document_4.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Fair Work Legislation Amendment (Closing Loopholes No. 2) Act 2024, as made (commencement table)",
+      "publisher": "Federal Register of Legislation, Australian Government",
+      "url": "https://www.legislation.gov.au/C2024A00002/asmade/2024-02-26/text/original/epub/OEBPS/document_1/document_1.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Annual leave eligibility and entitlement",
+      "publisher": "Ministry of Manpower, Singapore",
+      "url": "https://www.mom.gov.sg/employment-practices/leave/annual-leave/eligibility-and-entitlement",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Hours of work, overtime and rest day",
+      "publisher": "Ministry of Manpower, Singapore",
+      "url": "https://www.mom.gov.sg/employment-practices/hours-of-work-overtime-and-rest-days",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Working hours and overtime",
+      "publisher": "The Official Platform of the UAE Government (u.ae)",
+      "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/working-hours",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Types of leaves",
+      "publisher": "The Official Platform of the UAE Government (u.ae)",
+      "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/types-of-leaves",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Independent check December 23, 2026: OECD SDMX data re-downloaded; every hours figure matches ('Total' worker status, 2025, rounded): US 1800.232, PRT 1764.278, OECD 1736.129, CAN 1687, IRL 1638.974, AUS 1633, ESP 1632.7, GBR 1532.915, FRA 1498.293, NLD 1436.037, DNK 1369.337, DEU 1332.2; US 2023 1804.95, DEU 2023 1338.8. OECD comparability warning quoted verbatim from the dataflow description. Next OECD annual hours update expected mid-2027.",
+    "Own arithmetic, re-run: 50+ hour share = H_GE50 / (H1T49 + H_GE50), employees (ICSE93_1), all ages, both sexes, main job, 2025. All 12 rows match (e.g. US 13,046 / 146,541 = 8.9%; AUS 1,293.98 / 13,366.75 = 9.7%). Bands cross-check: H1T49 + H_GE50 = H1T59 + H_GE60.",
+    "Australia: ss 62 and 87 in Volume 1 and s 333M in Volume 2 of Compilation No. 73 (in force July 7, 2026). Register shows this compilation ends January 1, 2027, so a new compilation is due; recheck the sections then. Right to disconnect start: Part 8 of Sch 1 to the Closing Loopholes No. 2 Act commenced August 26, 2024 (commencement table); cl 111D of Sch 1 to the FW Act excludes employers that were small business employers on that day for 12 months, so August 26, 2025 is our arithmetic. fairwork.gov.au and fwc.gov.au were not reachable through the fetch tool.",
+    "Canada is represented by Ontario's ESA guide only (canada.ca and laws-lois.justice.gc.ca not reachable); the text says other provinces and federal employers were not checked. Ontario daily limit is 8 hours or a longer established regular workday.",
+    "EU Quality Jobs Act: Commission page says proposed in December 2026, proposal documents dated December 15, 2026, 'will be discussed by the European Parliament and the Council'. Check status at each review.",
+    "UAE leave page updated December 23, 2026; working hours page updated August 12, 2026. u.ae does not say whether the 30 days are calendar or working days, so the article compares day counts only, with the public-holiday caveat.",
+    "US: removed an unsourced line about state law differing; DOL page supports only the FLSA statement and the federal-contract exceptions.",
+    "'In our reading' sections (comparison of leave and hours law; using OECD totals for trends; small-business date) are our interpretation, not an official ranking."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "article": "96-moving-uk-to-netherlands",
+  "figures": [
+    {
+      "label": "HSM income 30+ (2027)",
+      "quote": "EUR 6,168 (€6,168) at 30 or over",
+      "value": "€6,168",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-30",
+      "why": "IND sets new amounts every January 1; 2028 amounts usually announced in December"
+    },
+    {
+      "label": "HSM income 30+ (2026)",
+      "quote": "The 2026 figure for the over-30s was €5,942",
+      "value": "€5,942",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ind.nl/en/required-amounts-income-requirements",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Historical comparison figure; drop when 2028 amounts are added"
+    },
+    {
+      "label": "HSM income under 30 (2027)",
+      "quote": "€4,523 under 30",
+      "value": "€4,523",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-30",
+      "why": "IND sets new amounts every January 1"
+    },
+    {
+      "label": "HSM reduced criterion (2027)",
+      "quote": "€3,241 under the reduced criterion",
+      "value": "€3,241",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-30",
+      "why": "IND sets new amounts every January 1"
+    },
+    {
+      "label": "IND fee rise 2027",
+      "quote": "application fees rise by 3.6% from January 1, 2027",
+      "value": "3.6%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Replace with the actual 2027 fees once the IND fees page updates"
+    },
+    {
+      "label": "HSM fee",
+      "quote": "an application fee of €423 for 2026",
+      "value": "€423",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND indexes fees every January 1; 2027 fee published on its fees page from January 1, 2027"
+    },
+    {
+      "label": "HSM decision period",
+      "quote": "a 90-day decision period",
+      "value": "90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory decision period"
+    },
+    {
+      "label": "HSM max permit length",
+      "quote": "up to five years",
+      "value": "5 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in IND policy"
+    },
+    {
+      "label": "HSM apply after arrival",
+      "quote": "within three months of your arrival",
+      "value": "3 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in IND policy"
+    },
+    {
+      "label": "TCA permit fee",
+      "quote": "cost €423 in 2026 (before the January fee rise)",
+      "value": "€423",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ind.nl/en/residence-permits/eu-eea-or-swiss-citizens/residence-permit-under-eu-uk-trade-agreement",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND fees are usually indexed on January 1"
+    },
+    {
+      "label": "TCA contract length",
+      "quote": "The service contract can run for up to 12 months",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ind.nl/en/residence-permits/eu-eea-or-swiss-citizens/residence-permit-under-eu-uk-trade-agreement",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by the EU-UK Trade and Cooperation Agreement"
+    },
+    {
+      "label": "BRP deadline",
+      "quote": "must register at their home address within five days",
+      "value": "5 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.government.nl/themes/government-and-democracy/personal-data/question-and-answer/when-should-i-register-with-the-personal-records-database-as-a-resident",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the BRP Act"
+    },
+    {
+      "label": "Health insurance deadline",
+      "quote": "you have four months to take it out",
+      "value": "4 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.government.nl/themes/family-health-and-care/health-insurance/question-and-answer/health-insurance/when-do-i-need-to-take-out-health-insurance-if-i-come-to-live-in-the-netherlands",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in health insurance law"
+    },
+    {
+      "label": "Compulsory excess",
+      "quote": "€385 for 2026 and €400 from 2027",
+      "value": "€385 / €400",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/eigen-risico-zorgverzekering",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Government sets the excess for the next year each autumn"
+    },
+    {
+      "label": "Expat scheme threshold 2026",
+      "quote": "must be over €48,013",
+      "value": "€48,013",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Indexed every January 1; higher norm for 2025+ starters from 2027"
+    },
+    {
+      "label": "Expat scheme threshold under 30",
+      "quote": "over €36,497 if you are under 30",
+      "value": "€36,497",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Indexed every January 1"
+    },
+    {
+      "label": "Expat scheme 150 km test",
+      "quote": "more than 150 kilometers, as the crow flies, from the Dutch border",
+      "value": "150 km; 16 of 24 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in wage tax rules"
+    },
+    {
+      "label": "Expat scheme cut to 27%",
+      "quote": "falls from 30% to 27% from 2027",
+      "value": "27% from 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Takes effect January 1, 2027; confirm the new salary norm"
+    },
+    {
+      "label": "UK license validity",
+      "quote": "up to 185 days on a UK license",
+      "value": "185 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/living-in-the-netherlands",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Dutch driving license rules"
+    },
+    {
+      "label": "RDW exchange timing",
+      "quote": "The RDW writes within 15 working days",
+      "value": "15 + 5 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rdw.nl/en/driving-licence/foreign-driving-licence/exchanging-a-foreign-driving-licence",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RDW service standard can change"
+    },
+    {
+      "label": "UK NI posting limit",
+      "quote": "temporarily for up to two years",
+      "value": "2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/national-insurance-for-workers-from-the-uk-working-in-the-eea-or-switzerland",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the UK-EU social security protocol"
+    },
+    {
+      "label": "RDW 185-day limit",
+      "quote": "after day 185 you may not drive without a Dutch license even if your application is still being processed",
+      "value": "185 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rdw.nl/en/driving-licence/foreign-driving-licence/driving-with-a-foreign-driving-licence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Dutch driving license rules"
+    },
+    {
+      "label": "RDW minimum processing",
+      "quote": "needs at least 15 working days to process an exchange",
+      "value": "15 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rdw.nl/en/driving-licence/foreign-driving-licence/driving-with-a-foreign-driving-licence",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "RDW service standard can change"
+    }
+  ]
+}

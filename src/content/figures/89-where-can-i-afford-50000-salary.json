@@ -1,0 +1,265 @@
+{
+  "article": "89-where-can-i-afford-50000-salary",
+  "figures": [
+    {
+      "label": "England take-home on £50,000",
+      "quote": "A £50,000 salary in England leaves £39,520 a year",
+      "value": "£39,520 a year (£3,293/month)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-06",
+      "why": "Own arithmetic on 2026/27 bands; new tax year from April 6, 2027"
+    },
+    {
+      "label": "UK tax bands 2026/27",
+      "quote": "a Personal Allowance of £12,570, 20% on income up to £50,270 and 40% above",
+      "value": "£12,570 / 20% / 40%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-06",
+      "why": "Bands set each tax year"
+    },
+    {
+      "label": "UK employee NI 2026/27",
+      "quote": "show employees paying 8% National Insurance between £12,570 and £50,270",
+      "value": "8%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-06",
+      "why": "HMRC publishes new rates each April"
+    },
+    {
+      "label": "ECB GBP rate",
+      "quote": "€1 = £0.83743 and €1 = US$1.0707",
+      "value": "0.83743 GBP / 1.0707 USD per EUR (Dec 21, 2026)",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-gbp.en.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Exchange rates move daily; refresh all converted figures"
+    },
+    {
+      "label": "AED peg",
+      "quote": "fixed peg of AED 3.6725 to the US dollar",
+      "value": "AED 3.6725 = US$1",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.imf.org/-/media/files/publications/cr/2025/english/1areea2025001-source-pdf.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Peg in place since 1997"
+    },
+    {
+      "label": "Irish tax band 2026",
+      "quote": "gives a single person €44,000 at 20% and the rest at 40%",
+      "value": "€44,000 at 20%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Budget 2027 rates apply from January 2027"
+    },
+    {
+      "label": "Irish tax credits 2026",
+      "quote": "less a €2,000 Personal Tax Credit and a €2,000 Employee (PAYE) Tax Credit",
+      "value": "€2,000 + €2,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Budget 2027 rates apply from January 2027"
+    },
+    {
+      "label": "USC 2026 bands",
+      "quote": "is 0.5% on the first €12,012, 2% on the next €16,688 and 3% on the next €41,344",
+      "value": "0.5%/2%/3% bands",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/usc/standard-rates-thresholds.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "USC bands change with each Budget"
+    },
+    {
+      "label": "PRSI employee rate",
+      "quote": "For PRSI we applied 4.35%",
+      "value": "4.35% from Oct 1, 2026 (4.5% from Oct 1, 2027)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irishstatutebook.ie/eli/2024/act/24/section/3/enacted/en/html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Legislated step-ups each October 1 under the 2024 Act"
+    },
+    {
+      "label": "Dublin take-home",
+      "quote": "€59,706 | €44,703 | €3,725",
+      "value": "€44,703 a year (€3,725/month)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Own arithmetic on 2026 Irish rates; redo with 2027 rates"
+    },
+    {
+      "label": "Dutch box 1 rates 2027",
+      "quote": "charge 35.84% up to €39,337 and 38.02% from there to €80,819",
+      "value": "35.84% / 38.02%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Provisional-assessment rates; check final 2027 law"
+    },
+    {
+      "label": "Dutch general tax credit 2027",
+      "quote": "the general tax credit of €3,164, reduced by 6.34% of income above €30,910",
+      "value": "€3,164",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Credits indexed each year"
+    },
+    {
+      "label": "Dutch labor tax credit 2027",
+      "quote": "peaks at €5,791 and falls by 6.51% of work income above €47,784",
+      "value": "€5,791",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Credits indexed each year"
+    },
+    {
+      "label": "Amsterdam take-home",
+      "quote": "€59,706 | €44,217 | €3,685",
+      "value": "€44,217 a year (€3,685/month)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Own arithmetic on 2027 rates"
+    },
+    {
+      "label": "UAE no income tax",
+      "quote": "the UAE does not levy income tax on individuals",
+      "value": "No personal income tax",
+      "asOf": "2026-10-28",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-28",
+      "why": "Federal policy; check the portal for changes"
+    },
+    {
+      "label": "Dubai AED salary",
+      "quote": "So £50,000 becomes AED 234,775 a year",
+      "value": "AED 234,775",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-gbp.en.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-21",
+      "why": "Depends on the GBP/USD rate"
+    },
+    {
+      "label": "Manchester rents Nov 2026",
+      "quote": "put the City of Manchester's average one-bedroom rent at £1,015 in November 2026 and a two-bedroom at £1,250",
+      "value": "£1,015 / £1,250",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "ONS publishes monthly"
+    },
+    {
+      "label": "London rents Nov 2026",
+      "quote": "gives Greater London £1,774 for a one-bedroom and £2,253 for a two-bedroom in November 2026",
+      "value": "£1,774 / £2,253",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "ONS publishes monthly"
+    },
+    {
+      "label": "Outer London one-bed rents",
+      "quote": "Croydon's one-bedroom average was £1,278 (39% of take-home) and Havering's £1,224 (37%)",
+      "value": "£1,278 / £1,224",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "ONS publishes monthly"
+    },
+    {
+      "label": "Dublin new-tenancy rents Q2 2026",
+      "quote": "a one-bedroom averaged €2,030 and a two-bedroom €2,510",
+      "value": "€2,030 / €2,510",
+      "asOf": "2026-12-03",
+      "sourceUrl": "https://rtb.ie/wp-content/uploads/2026/12/RTBRIQ226-Figure-13.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-31",
+      "why": "RTB index published quarterly"
+    },
+    {
+      "label": "Dublin existing-tenancy rents Q2 2026",
+      "quote": "Tenants in existing tenancies of at least a year paid €1,705 and €2,095",
+      "value": "€1,705 / €2,095",
+      "asOf": "2026-12-03",
+      "sourceUrl": "https://rtb.ie/wp-content/uploads/2026/12/RTBRIQ226-Figure-13.xlsx",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-31",
+      "why": "RTB index published quarterly"
+    },
+    {
+      "label": "Amsterdam rents 2025 survey",
+      "quote": "puts average basic rent at €1,787 in the expensive segment (€1,185 and over), €1,039 in mid-rent and €1,213",
+      "value": "€1,787 / €1,039 / €1,213",
+      "asOf": "2026-06-01",
+      "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-01",
+      "why": "Survey every two years; rents have risen since"
+    },
+    {
+      "label": "Dubai one-bed asking rents H1 2026",
+      "quote": "Annual one-bedroom rents ranged from AED 56,000 in Al Nahda and AED 61,000 in International City",
+      "value": "AED 56,000–103,000 a year",
+      "asOf": "2026-11-16",
+      "sourceUrl": "https://www.bayut.com/mybayut/dubai-rental-market-report-h1-2026/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-16",
+      "why": "Bayut publishes half-year reports"
+    },
+    {
+      "label": "Dubai housing fee",
+      "quote": "a housing fee of 5% of the yearly rent",
+      "value": "5%",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Municipal fee; can change by decree"
+    },
+    {
+      "label": "Dutch expat ruling 2027",
+      "quote": "the tax-free allowance falls to a maximum of 27% from 2027",
+      "value": "27%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Legislated change from 2027"
+    },
+    {
+      "label": "Irish Rent Tax Credit 2026",
+      "quote": "up to €1,000 a year for a single person in 2026",
+      "value": "€1,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Budget 2027 may change it"
+    }
+  ]
+}

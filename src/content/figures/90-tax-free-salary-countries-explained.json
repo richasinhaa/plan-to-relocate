@@ -1,0 +1,165 @@
+{
+  "article": "90-tax-free-salary-countries-explained",
+  "figures": [
+    {
+      "label": "UAE no income tax",
+      "quote": "The UAE does not levy income tax on individuals",
+      "value": "No personal income tax",
+      "asOf": "2026-10-28",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-28",
+      "why": "Federal policy; check for changes"
+    },
+    {
+      "label": "Qatar salaries not taxed",
+      "quote": "are not subject to any tax",
+      "value": "Salaries not taxed",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://dhareeba.gov.qa/en/faq/income-tax",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Tax law could be amended"
+    },
+    {
+      "label": "Qatar business profits rate",
+      "quote": "lists a flat 10% tax on most business profits",
+      "value": "10%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://gta.gov.qa/en/investors",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Corporate rate set in law"
+    },
+    {
+      "label": "Saudi income tax scope",
+      "quote": "a non-Saudi resident person who practices a commercial activity in the Kingdom",
+      "value": "Employees not listed",
+      "asOf": "2026-05-01",
+      "sourceUrl": "https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/Simplified-Guideline-for-Income-Tax.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "ZATCA reissues guidelines; law amendments were proposed in 2023"
+    },
+    {
+      "label": "Saudi VAT rate",
+      "quote": "rose from 5% to 15% on July 1, 2020",
+      "value": "15%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://zatca.gov.sa/en/RulesRegulations/VAT/Pages/About-Vat.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set by Royal Order; rarely changes"
+    },
+    {
+      "label": "UAE VAT rate",
+      "quote": "5% in the UAE and 15% in Saudi Arabia",
+      "value": "5% / 15%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Rates set by law"
+    },
+    {
+      "label": "Dubai housing fee",
+      "quote": "a housing fee of 5% of the yearly rent",
+      "value": "5%",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Municipal fee; can change by decree"
+    },
+    {
+      "label": "Oman PIT start date",
+      "quote": "says it comes into force on January 1, 2028",
+      "value": "January 1, 2028",
+      "asOf": "2025-06-22",
+      "sourceUrl": "https://tms.taxoman.gov.om/portal/documents/d/taxportal/-56_2025-1?download=true",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Executive regulation and any amendment before start"
+    },
+    {
+      "label": "Oman PIT threshold and rate",
+      "quote": "exceeds OMR 42,000 (Omani rial) a year, and a rate of 5% of taxable income",
+      "value": "OMR 42,000 / 5%",
+      "asOf": "2025-06-22",
+      "sourceUrl": "https://tms.taxoman.gov.om/portal/w/issuance-of-personal-income-tax-pit-law",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Executive regulation may clarify calculation"
+    },
+    {
+      "label": "Oman population share",
+      "quote": "about 99% of Oman's population would not be subject to it",
+      "value": "99%",
+      "asOf": "2025-06-22",
+      "sourceUrl": "https://tms.taxoman.gov.om/portal/w/issuance-of-personal-income-tax-pit-law",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-31",
+      "why": "Authority estimate at announcement"
+    },
+    {
+      "label": "Oman residence test",
+      "quote": "more than 183 days in the year",
+      "value": "183 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://tms.taxoman.gov.om/portal/personal-income-tax-faqs",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Executive regulation may add detail"
+    },
+    {
+      "label": "Bermuda employee payroll tax from Jan 2027",
+      "quote": "| Above $48,000 to $96,000 | 7.75% | 4.50% |",
+      "value": "4.50% band, January 1 to March 31, 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.bm/articles/calculating-payroll-tax-for-the-period-january-1-2027-march-31-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "New rates with the 2027/28 budget from April 1, 2027"
+    },
+    {
+      "label": "Bermuda first band",
+      "quote": "| First $48,000 | 0.25% | 0.25% |",
+      "value": "0.25%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.bm/articles/calculating-payroll-tax-for-the-period-january-1-2027-march-31-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "New rates with each budget"
+    },
+    {
+      "label": "Bermuda payroll tax cap",
+      "quote": "remuneration above $1,000,000 a year is not taxed",
+      "value": "$1,000,000",
+      "asOf": "2026-03-25",
+      "sourceUrl": "https://www.gov.bm/calculating-payroll-tax-2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "Cap set in budget"
+    },
+    {
+      "label": "Monaco convention date",
+      "quote": "signed on May 18, 1963",
+      "value": "1963 convention, Article 7-1",
+      "asOf": "2021-06-02",
+      "sourceUrl": "https://bofip.impots.gouv.fr/bofip/12995-PGP.html/identifiant=BOI-INT-CVB-MCO-10-20210602",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Treaty-based; changes only by amendment"
+    },
+    {
+      "label": "US filing extension abroad",
+      "quote": "automatic two-month filing extension to June 15",
+      "value": "June 15",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by regulation"
+    }
+  ]
+}

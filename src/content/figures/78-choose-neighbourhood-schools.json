@@ -1,0 +1,145 @@
+{
+  "article": "78-choose-neighbourhood-schools",
+  "figures": [
+    {
+      "label": "England catchment rule",
+      "quote": "must be \"reasonable and clearly defined,\"",
+      "value": "Code para 1.14",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.publishing.service.gov.uk/media/60ebfeb08fa8f50c76838685/School_admissions_code_2021.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "DfE can issue a new Admissions Code"
+    },
+    {
+      "label": "England application deadlines",
+      "quote": "October 31 for secondary school and January 15 for primary",
+      "value": "Oct 31 / Jan 15",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.publishing.service.gov.uk/media/60ebfeb08fa8f50c76838685/School_admissions_code_2021.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Set in the Admissions Code"
+    },
+    {
+      "label": "England offer days",
+      "quote": "March 1 and April 16",
+      "value": "Mar 1 / Apr 16",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.publishing.service.gov.uk/media/60ebfeb08fa8f50c76838685/School_admissions_code_2021.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Set in the Admissions Code"
+    },
+    {
+      "label": "England in-year decision time",
+      "quote": "within 10 school days and must do so within 15",
+      "value": "10 / 15 school days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://assets.publishing.service.gov.uk/media/60ebfeb08fa8f50c76838685/School_admissions_code_2021.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Set in the Admissions Code"
+    },
+    {
+      "label": "England free transport distances",
+      "quote": "more than 2 miles away for under-8s, or more than 3 miles for those aged 8 and over",
+      "value": "2 miles / 3 miles",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/free-school-transport",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Statutory walking distances; rarely change"
+    },
+    {
+      "label": "Singapore distance bands",
+      "quote": "within 1km, 1km to 2km and beyond 2km",
+      "value": "1km / 2km",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/primary/p1-registration/distance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "MOE is changing the P1 framework from the 2027 exercise"
+    },
+    {
+      "label": "Singapore 30-month stay",
+      "quote": "at least 30 months",
+      "value": "30 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.moe.gov.sg/primary/p1-registration/distance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "MOE P1 rules reviewed each exercise"
+    },
+    {
+      "label": "UAE public school fee for expatriates",
+      "quote": "AED 6,000 in tuition",
+      "value": "AED 6,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/admission-to-uae-government-schools",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Ministry of Education policy"
+    },
+    {
+      "label": "UAE expatriate grade threshold",
+      "quote": "at least 85% in Arabic, English and math",
+      "value": "85%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/admission-to-uae-government-schools",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Ministry of Education policy"
+    },
+    {
+      "label": "UAE expatriate cap",
+      "quote": "capped at 20% of each school and class",
+      "value": "20%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/education/school-education-k-12/admission-to-uae-government-schools",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Ministry of Education policy"
+    },
+    {
+      "label": "NSW Temporary Residents Program phone",
+      "quote": "1300 300 229",
+      "value": "1300 300 229",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://education.nsw.gov.au/content/dam/main-education/policy-library/public/implementation-documents/pd-2002-0006-01-01.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Contact details on enrolment form"
+    },
+    {
+      "label": "NYC school districts",
+      "quote": "The city has 32 school districts",
+      "value": "32",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/kindergarten",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-22",
+      "why": "Set by law; rarely changes"
+    },
+    {
+      "label": "NYC non-zoned districts",
+      "quote": "Districts 1 (Lower East Side), 7 (South Bronx) and 23 (Brownsville) have no zoned schools",
+      "value": "Districts 1, 7, 23",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/kindergarten",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "DOE can rezone"
+    },
+    {
+      "label": "BC School Act currency",
+      "quote": "as current to December 15, 2026",
+      "value": "Act current to 2026-12-15",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96412_06",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Legislature can amend the School Act"
+    }
+  ]
+}

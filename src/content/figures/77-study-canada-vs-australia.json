@@ -1,0 +1,245 @@
+{
+  "article": "77-study-canada-vs-australia",
+  "figures": [
+    {
+      "label": "AU student visa fee",
+      "quote": "A student visa (subclass 500) costs from **AUD 2,500**",
+      "value": "AUD 2,500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Visa charges are usually indexed on July 1"
+    },
+    {
+      "label": "CA study permit fee",
+      "quote": "Canada's study permit fee is **CAD 150**",
+      "value": "CAD 150",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ircc.canada.ca/english/helpcentre/questions-answers-by-topic.asp?top=15",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "IRCC fees change by regulation"
+    },
+    {
+      "label": "AU living cost evidence",
+      "quote": "AUD 29,710 for the student, AUD 10,394 for a partner and AUD 4,449 for each child",
+      "value": "AUD 29,710 / 10,394 / 4,449",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Home Affairs has raised this figure several times; one-month review"
+    },
+    {
+      "label": "AU school cost evidence",
+      "quote": "AUD 13,502 a year in school costs",
+      "value": "AUD 13,502",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set with the living-cost figures"
+    },
+    {
+      "label": "AU travel funds",
+      "quote": "AUD 2,000 for travel",
+      "value": "AUD 2,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set with the living-cost figures"
+    },
+    {
+      "label": "AU income alternative",
+      "quote": "earned at least AUD 87,856 in the 12 months before you apply, or AUD 102,500",
+      "value": "AUD 87,856 / 102,500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Set with the living-cost figures"
+    },
+    {
+      "label": "CA living cost guidance",
+      "quote": "budget a minimum of $23,000 per year",
+      "value": "CAD 23,000 minimum (EduCanada, citing IRCC 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.educanada.ca/programs-programmes/education_cost-cout_education.aspx?lang=eng",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-22",
+      "why": "IRCC updates the amount yearly; IRCC page did not open on 2026-12-23, EduCanada wording used"
+    },
+    {
+      "label": "CA average tuition undergraduate",
+      "quote": "CAD 41,746 a year for undergraduates",
+      "value": "CAD 41,746",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.educanada.ca/programs-programmes/education_cost-cout_education.aspx?lang=eng",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Statistics Canada releases tuition data each September"
+    },
+    {
+      "label": "CA average tuition graduate",
+      "quote": "CAD 24,028 for graduate students",
+      "value": "CAD 24,028",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.educanada.ca/programs-programmes/education_cost-cout_education.aspx?lang=eng",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Statistics Canada releases tuition data each September"
+    },
+    {
+      "label": "CA college tuition range",
+      "quote": "roughly CAD 16,000 to CAD 25,000 a year",
+      "value": "CAD 16,000-25,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.educanada.ca/programs-programmes/education_cost-cout_education.aspx?lang=eng",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "EduCanada estimate, updated irregularly"
+    },
+    {
+      "label": "CA off-campus work cap",
+      "quote": "can work up to 24 hours per week while classes are in session",
+      "value": "24 hours/week",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ircc.canada.ca/english/helpcentre/questions-answers-by-topic.asp?top=15",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Policy set by IRCC; changed in 2024"
+    },
+    {
+      "label": "CA unlimited break cap",
+      "quote": "unlimited hours are capped at 180 days per calendar year",
+      "value": "180 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ircc.canada.ca/english/helpcentre/questions-answers-by-topic.asp?top=15",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "IRCC policy"
+    },
+    {
+      "label": "AU work cap",
+      "quote": "work up to 48 hours a fortnight while the course is in session",
+      "value": "48 hours/fortnight",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Visa condition set by government"
+    },
+    {
+      "label": "Ontario minimum wage",
+      "quote": "CAD 17.95 general minimum wage in force from October 1, 2026",
+      "value": "CAD 17.95/hour",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "Ontario indexes the minimum wage each October 1"
+    },
+    {
+      "label": "PGWP length",
+      "quote": "valid from 8 months up to 3 years",
+      "value": "8 months-3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ircc.canada.ca/english/helpcentre/questions-answers-by-topic.asp?top=15",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "IRCC policy"
+    },
+    {
+      "label": "PGWP application window",
+      "quote": "You have 180 days after your school issues final marks to apply",
+      "value": "180 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ircc.canada.ca/english/helpcentre/questions-answers-by-topic.asp?top=15",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-22",
+      "why": "Long-standing IRCC rule"
+    },
+    {
+      "label": "PGWP fee",
+      "quote": "CAD 155 plus a CAD 100 open work permit holder fee",
+      "value": "CAD 155 + CAD 100",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://ircc.canada.ca/english/helpcentre/questions-answers-by-topic.asp?top=15",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "IRCC fees change by regulation"
+    },
+    {
+      "label": "PGWP language levels",
+      "quote": "at least Canadian Language Benchmark (CLB) 7 for university graduates and CLB 5 for college graduates",
+      "value": "CLB 7 / CLB 5",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.educanada.ca/live-work-vivre-travailler/work-travail/after-apres.aspx?lang=eng",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "IRCC policy, reported by EduCanada"
+    },
+    {
+      "label": "485 fee",
+      "quote": "From AUD 5,750",
+      "value": "AUD 5,750",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Visa charges are usually indexed on July 1"
+    },
+    {
+      "label": "485 age limit",
+      "quote": "You must be 35 or under",
+      "value": "35 or under",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Changed in 2024; policy can change"
+    },
+    {
+      "label": "485 stay lengths",
+      "quote": "usually gives 2 years after a bachelor's or coursework master's, and 3 years after a research master's or doctorate",
+      "value": "2 / 3 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Changed in 2024; policy can change"
+    },
+    {
+      "label": "485 AI-ECTA stays",
+      "quote": "3 years after any master's and 4 after a PhD",
+      "value": "3 / 4 years (Indian nationals)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Set by trade agreement"
+    },
+    {
+      "label": "485 vocational stream length",
+      "quote": "lasts up to 18 months",
+      "value": "18 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-vocational-education-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-22",
+      "why": "Policy can change"
+    },
+    {
+      "label": "Genuine Student word limit",
+      "quote": "each capped at 150 words",
+      "value": "150 words",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-22",
+      "why": "Application form detail"
+    }
+  ]
+}
