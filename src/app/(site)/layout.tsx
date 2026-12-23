@@ -6,6 +6,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { AdsScript } from "@/components/ads";
 import { Analytics } from "@/components/analytics";
 import { JsonLd } from "@/components/json-ld";
+import { AtlasChat } from "@/components/chat/atlas-chat";
 import { SITE_NAME, absoluteUrl } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
@@ -32,6 +33,8 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <SiteFooter />
       <AdsScript path={path} />
       <Analytics />
+      {/* The chat assistant appears only when an Anthropic API key is configured. */}
+      {process.env.ANTHROPIC_API_KEY && <AtlasChat />}
       <JsonLd
         data={{
           "@context": "https://schema.org",
