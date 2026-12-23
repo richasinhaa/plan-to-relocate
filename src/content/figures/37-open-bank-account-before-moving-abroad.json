@@ -1,0 +1,145 @@
+{
+  "article": "37-open-bank-account-before-moving-abroad",
+  "figures": [
+    {
+      "label": "TD pre-arrival activation window",
+      "quote": "then has 365 days to visit a branch",
+      "value": "365 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.td.com/ca/en/personal-banking/products/banking-offers-for-newcomers",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Bank promotional terms change without notice"
+    },
+    {
+      "label": "CommBank pre-arrival opening window",
+      "quote": "up to 14 days before you land",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.commbank.com.au/moving-to-australia/checklist.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Bank's own process; can change any time"
+    },
+    {
+      "label": "CFPB typical opening deposit",
+      "quote": "usually between $25 and $100",
+      "value": "$25–$100",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://files.consumerfinance.gov/f/documents/cfpb_adult-fin-ed_checklist-for-opening-an-account.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Guidance document; rarely revised"
+    },
+    {
+      "label": "UK designated basic account providers",
+      "quote": "the nine largest standard personal current account providers must offer them",
+      "value": "9 providers",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fca.org.uk/publications/good-and-poor-practice/basic-bank-accounts-problems-industry-committing-change",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by the Payment Accounts Regulations; changes only by designation"
+    },
+    {
+      "label": "FCA mystery shop non-standard ID result",
+      "quote": "69% of interactions risked rejection or delay",
+      "value": "69%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fca.org.uk/publications/good-and-poor-practice/basic-bank-accounts-problems-industry-committing-change",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-02-01",
+      "why": "UK Finance progress review due six months after the July 7, 2026 review"
+    },
+    {
+      "label": "UAE account approval time",
+      "quote": "a few hours to a few days",
+      "value": "a few hours to a few days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/banking-in-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Government guidance page; updated irregularly"
+    },
+    {
+      "label": "CFPB remittance cancellation window",
+      "quote": "up to 30 minutes to cancel at no charge",
+      "value": "30 minutes",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-remittance-transfer-and-what-are-my-rights-en-1161/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by federal Remittance Rule"
+    },
+    {
+      "label": "CFPB remittance error reporting window",
+      "quote": "180 days to report an error",
+      "value": "180 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-remittance-transfer-and-what-are-my-rights-en-1161/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by federal Remittance Rule"
+    },
+    {
+      "label": "FDIC insurance limit",
+      "quote": "US$250,000 per depositor, per bank, per ownership category",
+      "value": "US$250,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by statute; changes rarely"
+    },
+    {
+      "label": "CDIC insurance limit",
+      "quote": "CAD 100,000 per category, per member institution",
+      "value": "CAD 100,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-23",
+      "why": "Limit set by law; recheck for any announced increase"
+    },
+    {
+      "label": "FSCS deposit limit",
+      "quote": "GBP 120,000 per eligible person, per bank",
+      "value": "GBP 120,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fscs.org.uk/check/check-your-money-is-protected/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by PRA rules; reviewed periodically"
+    },
+    {
+      "label": "Australian FCS limit",
+      "quote": "AUD 250,000 per account holder, per bank (AUD deposits only)",
+      "value": "AUD 250,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.apra.gov.au/financial-claims-scheme-fcs",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by government; changes rarely"
+    },
+    {
+      "label": "SDIC deposit insurance limit",
+      "quote": "SGD 100,000, aggregated per member bank or finance company",
+      "value": "SGD 100,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.sdic.org.sg/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by law; changes rarely"
+    },
+    {
+      "label": "EU deposit protection limit",
+      "quote": "EUR 100,000 per person, per bank, or the local-currency equivalent",
+      "value": "EUR 100,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://europa.eu/youreurope/citizens/consumers/financial-products-and-services/bank-accounts-eu/index_en.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by the EU Deposit Guarantee Schemes Directive; changes rarely"
+    }
+  ]
+}

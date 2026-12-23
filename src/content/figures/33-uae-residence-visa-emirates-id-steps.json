@@ -1,0 +1,205 @@
+{
+  "article": "33-uae-residence-visa-emirates-id-steps",
+  "figures": [
+    {
+      "label": "Entry permit validity",
+      "quote": "valid for two months from the day it is issued",
+      "value": "2 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/preparing-to-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Residency rules set by ICP/GDRFA; can change by decision"
+    },
+    {
+      "label": "Residence procedures window",
+      "quote": "once you have landed you have one month to finish the steps",
+      "value": "1 month after entry",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/preparing-to-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Residency rules can change by decision"
+    },
+    {
+      "label": "Work visa validity",
+      "quote": "which is valid for two years and renewable",
+      "value": "2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-working-in-the-uae",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Visa durations change by cabinet decision"
+    },
+    {
+      "label": "Contract registration deadline",
+      "quote": "within 14 days of your arrival",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Job-offers-and-the-employment-process",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MoHRE procedure"
+    },
+    {
+      "label": "Work Bundle processing time",
+      "quote": "with processing down from 30 working days to 5",
+      "value": "5 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Government programme figures; platform evolving"
+    },
+    {
+      "label": "Work Bundle visits",
+      "quote": "in-person visits from 7 to 2",
+      "value": "2 visits",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Government programme figures; platform evolving"
+    },
+    {
+      "label": "Medical test age",
+      "quote": "Everyone aged 18 or over needs a medical fitness certificate",
+      "value": "18+",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Cabinet resolution can be amended"
+    },
+    {
+      "label": "Dubai Health center count",
+      "quote": "25 of them when we checked",
+      "value": "25 centers",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://dubaihealth.ae/medical-fitness-centers",
+      "cadence": "MARKET",
+      "nextCheck": "2027-03-23",
+      "why": "Centers open and close"
+    },
+    {
+      "label": "Dubai Health premium turnaround",
+      "quote": "Its premium service returns results in 6 to 24 hours",
+      "value": "6-24 hours",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://dubaihealth.ae/medical-fitness-centers",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Provider service level"
+    },
+    {
+      "label": "Smart Salem VIP turnaround",
+      "quote": "VIP service with results in 30 minutes",
+      "value": "30 minutes",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://dubaihealth.ae/medical-fitness-centers",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Provider service level"
+    },
+    {
+      "label": "Emirates ID number length",
+      "quote": "15-digit identity number",
+      "value": "15 digits",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Card design rarely changes"
+    },
+    {
+      "label": "Health insurance prerequisite date",
+      "quote": "from January 1, 2025 private-sector employers must buy a policy",
+      "value": "1 Jan 2025",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Rollout to other emirates pending"
+    },
+    {
+      "label": "Lost card reporting deadline",
+      "quote": "report the loss to ICP within 7 days",
+      "value": "7 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "ICP rule"
+    },
+    {
+      "label": "Change of details deadline",
+      "quote": "tell ICP within one month of the change",
+      "value": "1 month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "ICP rule"
+    },
+    {
+      "label": "Early renewal window",
+      "quote": "possible up to six months before expiry",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "ICP rule"
+    },
+    {
+      "label": "Late renewal fee",
+      "quote": "a late fee of AED 20 (UAE dirhams) a day, up to AED 1,000",
+      "value": "AED 20/day, max AED 1,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-23",
+      "why": "ICP fees revised by cabinet decision"
+    },
+    {
+      "label": "Biometrics age on renewal",
+      "quote": "Anyone 15 or older gives fingerprints",
+      "value": "15+",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "ICP rule"
+    },
+    {
+      "label": "Outside-UAE limit",
+      "quote": "more than 180 days in a row",
+      "value": "180 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Residency rule; exceptions change"
+    },
+    {
+      "label": "Overstay fine",
+      "quote": "overstaying fines are standardized at AED 50 a day",
+      "value": "AED 50/day",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-23",
+      "why": "ICP fines revised by decision"
+    },
+    {
+      "label": "Grace period",
+      "quote": "grace periods of up to six months",
+      "value": "up to 6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Residency rule by category"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "article": "38-moving-abroad-with-pets",
+  "figures": [
+    {
+      "label": "GB wait after first rabies vaccination",
+      "quote": "at least 21 full days between a first rabies vaccination and arrival",
+      "value": "21 full days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/bring-pet-to-great-britain/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in GB pet travel rules"
+    },
+    {
+      "label": "GB wait after rabies blood sample",
+      "quote": "then a wait of 3 months from the sample date",
+      "value": "3 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/bring-pet-to-great-britain/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in GB pet travel rules"
+    },
+    {
+      "label": "GB health certificate entry window",
+      "quote": "must be used to enter within 10 days of being issued",
+      "value": "10 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/bring-pet-to-great-britain/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Defra can change certificate rules"
+    },
+    {
+      "label": "GB tapeworm treatment window",
+      "quote": "tapeworm treatment between 24 hours and 5 days before arrival",
+      "value": "24 hours to 5 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/bring-pet-to-great-britain/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in GB pet travel rules"
+    },
+    {
+      "label": "GB quarantine for non-compliance",
+      "quote": "quarantined for up to 4 months at your expense",
+      "value": "up to 4 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/bring-pet-to-great-britain/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in GB pet travel rules"
+    },
+    {
+      "label": "US titer timing for high-risk dogs",
+      "quote": "at least 28 days before entry",
+      "value": "28 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cdc.gov/importation/dogs/foreign-vaccinated-high-risk-countries.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "CDC rule in force since August 1, 2024; can be amended"
+    },
+    {
+      "label": "US quarantine without titer",
+      "quote": "the dog stays 28 days in quarantine",
+      "value": "28 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cdc.gov/importation/dogs/foreign-vaccinated-high-risk-countries.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "CDC rule; can be amended"
+    },
+    {
+      "label": "CDC vaccination form validity",
+      "quote": "valid for 30 days after the vet signs it",
+      "value": "30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cdc.gov/importation/dogs/foreign-vaccinated-high-risk-countries.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "CDC rule; can be amended"
+    },
+    {
+      "label": "CDC minimum dog age",
+      "quote": "an age of at least six months",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cdc.gov/importation/dogs/rabies-free-low-risk-countries.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "CDC rule; can be amended"
+    },
+    {
+      "label": "EU certificate validity",
+      "quote": "valid for 10 days from the vet's signature",
+      "value": "10 days (5 for FI, MT, IE, NI)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/exports/pets/eu-non-commercial",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "EU rules updated in 2026"
+    },
+    {
+      "label": "UAE import permit validity",
+      "quote": "an import permit valid for 30 days",
+      "value": "30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-arab-emirates",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Destination rules relayed by USDA; change without notice"
+    },
+    {
+      "label": "UAE annual pet limit",
+      "quote": "a limit of two pets a year",
+      "value": "2 pets a year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-arab-emirates",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Destination rules relayed by USDA; change without notice"
+    },
+    {
+      "label": "UAE minimum pet age",
+      "quote": "a minimum age of 15 weeks",
+      "value": "15 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-arab-emirates",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Destination rules relayed by USDA; change without notice"
+    },
+    {
+      "label": "Australia wait after RNATT sample",
+      "quote": "at least 180 days after its rabies antibody blood sample arrives at the lab",
+      "value": "180 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-australia",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Destination rules relayed by USDA; recheck against DAFF"
+    },
+    {
+      "label": "Australia post-entry quarantine",
+      "quote": "cuts post-entry quarantine from 30 days to 10",
+      "value": "10 or 30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-australia",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-23",
+      "why": "Destination rules relayed by USDA; recheck against DAFF"
+    },
+    {
+      "label": "USDA endorsement fee, no tests",
+      "quote": "$101 if no lab tests are needed",
+      "value": "$101",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-foreign-country/cost-to-endorse",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-23",
+      "why": "APHIS user fees set in 9 CFR 130 and revised periodically"
+    },
+    {
+      "label": "USDA endorsement fee, 1-2 tests",
+      "quote": "$160 for one pet with 1 to 2 tests",
+      "value": "$160",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-foreign-country/cost-to-endorse",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-23",
+      "why": "APHIS user fees revised periodically"
+    },
+    {
+      "label": "USDA endorsement fee, 3-6 tests",
+      "quote": "$206 with 3 to 6 tests",
+      "value": "$206",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-foreign-country/cost-to-endorse",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-23",
+      "why": "APHIS user fees revised periodically"
+    },
+    {
+      "label": "USDA endorsement fee, 7+ tests",
+      "quote": "$275 with 7 or more",
+      "value": "$275",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-foreign-country/cost-to-endorse",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-23",
+      "why": "APHIS user fees revised periodically"
+    }
+  ]
+}

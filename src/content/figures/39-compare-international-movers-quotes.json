@@ -1,0 +1,75 @@
+{
+  "article": "39-compare-international-movers-quotes",
+  "figures": [
+    {
+      "label": "FMC cancellation red flag",
+      "quote": "a cancellation penalty above 30%",
+      "value": "over 30%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fmc.gov/?p=5990",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Agency guidance can be revised"
+    },
+    {
+      "label": "FMC cancellation fees seen",
+      "quote": "demand half or more of the quoted price if you cancel",
+      "value": "half or more of quote",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.fmc.gov/moving-dos-and-donts/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Agency guidance can be revised"
+    },
+    {
+      "label": "Ontario written contract threshold",
+      "quote": "moving contracts over CAD 50 must be in writing",
+      "value": "CAD 50",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/hiring-mover",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "O. Reg. 17/05 prescribed amount; may change when the Consumer Protection Act, 2023 takes effect"
+    },
+    {
+      "label": "Ontario estimate overrun cap",
+      "quote": "can't charge more than 10% above the estimate in your contract",
+      "value": "10%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/02c30",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "CPA 2002 ss. 10 and 43; Act to be replaced by the Consumer Protection Act, 2023 on a date to be proclaimed"
+    },
+    {
+      "label": "Ontario cooling-off period",
+      "quote": "carries a 10-day cooling-off period",
+      "value": "10 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/02c30",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "CPA 2002 ss. 10 and 43; Act to be replaced by the Consumer Protection Act, 2023 on a date to be proclaimed"
+    },
+    {
+      "label": "Ontario estimates to get",
+      "quote": "get at least three written estimates",
+      "value": "3 estimates",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/hiring-mover",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Guidance page can be revised"
+    },
+    {
+      "label": "Citizens Advice helpline",
+      "quote": "Citizens Advice on 0808 223 1133",
+      "value": "0808 223 1133",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/consumer-protection-rights/services",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Helpline numbers can change"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "article": "40-ship-car-abroad-or-buy",
+  "figures": [
+    {
+      "label": "Canada age-exempt line",
+      "quote": "Once a vehicle is 15 years old or more",
+      "value": "15 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Motor Vehicle Safety Act; rarely changes"
+    },
+    {
+      "label": "Canada A/C excise tax",
+      "quote": "CAD 100 excise tax on vehicles with air conditioning",
+      "value": "CAD 100",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Excise Tax Act amount; CBSA memo revised from time to time"
+    },
+    {
+      "label": "Canada settler disposal restriction",
+      "quote": "for up to 12 months after arrival",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "CBSA memo revised from time to time"
+    },
+    {
+      "label": "US 25-year exemption",
+      "quote": "\"at least 25 years old.\"",
+      "value": "25 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2023-title49/html/USCODE-2023-title49-subtitleVI-partA-chap301-subchapII.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory; changes only by Act of Congress"
+    },
+    {
+      "label": "UK HMRC notification deadline",
+      "quote": "within 14 days that the car has arrived",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/importing-vehicles-into-the-uk/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in HMRC process; rarely changes"
+    },
+    {
+      "label": "UK ToR residence abroad",
+      "quote": "at least 12 consecutive months of residence outside the UK",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in relief regulations; rarely changes"
+    },
+    {
+      "label": "UK ToR possession period",
+      "quote": "possession of the goods for at least 6 months before moving",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in relief regulations; rarely changes"
+    },
+    {
+      "label": "UK GB conversion IVA fee",
+      "quote": "GB conversion IVA, which costs £100 (GBP)",
+      "value": "£100",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/importing-vehicles-into-the-uk/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DVSA/VCA fee can change"
+    },
+    {
+      "label": "UK first registration fee",
+      "quote": "Registration costs £55 plus vehicle tax",
+      "value": "£55",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/importing-vehicles-into-the-uk/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DVLA fee can change"
+    },
+    {
+      "label": "UK V5C wait",
+      "quote": "can take up to 6 weeks to arrive",
+      "value": "6 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/importing-vehicles-into-the-uk/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Service time; can change"
+    },
+    {
+      "label": "UK approval age exemption",
+      "quote": "more than 10 years ago may be exempt",
+      "value": "10 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/importing-vehicles-into-the-uk/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Rule rarely changes"
+    },
+    {
+      "label": "AU import approval assessment",
+      "quote": "assessed within 30 working days",
+      "value": "30 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.abf.gov.au/imports/Pages/How-to-import/Importing-a-motor-vehicle.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Service standard can change"
+    },
+    {
+      "label": "AU GST on import",
+      "quote": "GST at 10% of the value of the taxable importation",
+      "value": "10%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.abf.gov.au/imports/Pages/How-to-import/Importing-a-motor-vehicle.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "GST rate set in law; rarely changes"
+    },
+    {
+      "label": "AU luxury car tax rate",
+      "quote": "luxury car tax at 33% of the amount above the threshold",
+      "value": "33%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.abf.gov.au/imports/Pages/How-to-import/Importing-a-motor-vehicle.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "LCT threshold is indexed each financial year; rate set in law"
+    },
+    {
+      "label": "WA personal-effect ownership period",
+      "quote": "owned and used it overseas for at least 12 months",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.transport.wa.gov.au/licensing/import-a-car-from-overseas.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Federal/State rules can change"
+    },
+    {
+      "label": "WA LHD conditional licensing",
+      "quote": "conditionally for up to 12 months",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.transport.wa.gov.au/licensing/import-a-car-from-overseas.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "State rules can change"
+    },
+    {
+      "label": "Dubai customs tariff",
+      "quote": "5% of the CIF (cost, insurance and freight) value",
+      "value": "5% of CIF",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/clearing-the-customs-and-paying-customs-duty",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "GCC common tariff; rarely changes"
+    }
+  ]
+}

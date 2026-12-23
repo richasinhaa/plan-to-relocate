@@ -1,0 +1,135 @@
+{
+  "article": "41-uae-salary-package-explained",
+  "figures": [
+    {
+      "label": "Overtime premium",
+      "quote": "Basic wage plus at least 25% (at least 50% between 10 pm and 4 am)",
+      "value": "+25% / +50% of basic",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal law; changes only by decree-law amendment"
+    },
+    {
+      "label": "Weekend work premium",
+      "quote": "Day's wage plus at least 50% of the basic wage",
+      "value": "+50% of basic",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal law; changes only by decree-law amendment"
+    },
+    {
+      "label": "Fatal work-injury compensation",
+      "quote": "24 months' basic wage, minimum AED 18,000, maximum AED 200,000",
+      "value": "24 months basic; AED 18,000-200,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal law; changes only by decree-law amendment"
+    },
+    {
+      "label": "Notice period range",
+      "quote": "the notice period must be 30 to 90 days",
+      "value": "30-90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/terminating-employment-contracts",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal law; changes only by decree-law amendment"
+    },
+    {
+      "label": "Annual leave",
+      "quote": "with at least 30 days for each year of service",
+      "value": "30 days/year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal law; changes only by decree-law amendment"
+    },
+    {
+      "label": "Contract registration deadline",
+      "quote": "registered with MoHRE as the employment contract within 14 days of arrival",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Job-offers-and-the-employment-process",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "MoHRE procedure; can change by resolution"
+    },
+    {
+      "label": "Family sponsor salary",
+      "quote": "minimum salary of AED 4,000, or AED 3,000 plus accommodation",
+      "value": "AED 4,000 or AED 3,000 + accommodation",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-family-members",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "ICP condition; portal says conditions change"
+    },
+    {
+      "label": "Abu Dhabi family cover",
+      "quote": "defined as one spouse and three children under 18",
+      "value": "1 spouse + 3 children under 18",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Emirate health insurance rules"
+    },
+    {
+      "label": "WPS due date",
+      "quote": "salary due on the first day of each Gregorian month",
+      "value": "1st of month",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/payment-of-wages",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by Ministerial Resolution No. 340 of 2026"
+    },
+    {
+      "label": "WPS minimum on-time share",
+      "quote": "Employers must transfer at least 85% of the wages due on time",
+      "value": "85%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/payment-of-wages",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by Ministerial Resolution No. 340 of 2026"
+    },
+    {
+      "label": "WPS permit suspension",
+      "quote": "suspends new work permits for the company on the fifth day",
+      "value": "day 5",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/payment-of-wages",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by Ministerial Resolution No. 340 of 2026"
+    },
+    {
+      "label": "MoHRE call centre",
+      "quote": "Labour Claims and Advisory Call Centre on 80084",
+      "value": "80084",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-dispute",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Contact number; check it still works"
+    },
+    {
+      "label": "Gratuity rates (illustration basis)",
+      "quote": "21 days' basic pay for each of the first five years, 30 days for each year after",
+      "value": "21 / 30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal law; changes only by decree-law amendment"
+    }
+  ]
+}

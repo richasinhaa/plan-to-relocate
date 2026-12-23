@@ -1,0 +1,145 @@
+{
+  "article": "35-first-week-in-canada-checklist",
+  "figures": [
+    {
+      "label": "SIN fee",
+      "quote": "there is no fee for a first SIN",
+      "value": "CAD 0 for first SIN",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://settlement.org/ontario/employment/social-insurance-number/your-social-insurance-number-sin/how-do-i-get-a-social-insurance-number-sin/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal policy; rarely changes"
+    },
+    {
+      "label": "OHIP waiting period",
+      "quote": "no longer a waiting period for OHIP",
+      "value": "None",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial policy can change"
+    },
+    {
+      "label": "OHIP presence rule",
+      "quote": "at least 153 of the first 183 days",
+      "value": "153 of first 183 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in provincial rules; rarely changes"
+    },
+    {
+      "label": "OHIP work permit condition",
+      "quote": "for an Ontario employer for at least six months",
+      "value": "6 months full-time",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in provincial rules"
+    },
+    {
+      "label": "MSP wait period",
+      "quote": "the rest of the month in which you establish residence, plus two months",
+      "value": "Balance of month + 2 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Provincial policy could change (Ontario dropped its wait)"
+    },
+    {
+      "label": "Alberta application window",
+      "quote": "provided they apply within three months",
+      "value": "3 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.alberta.ca/ahcip-moving-to-alberta",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Provincial rule; rarely changes"
+    },
+    {
+      "label": "Prepaid SIM cost",
+      "quote": "most cost CAD 10 or less",
+      "value": "CAD 10 or less",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.welcomebc.ca/start-your-life-in-b-c/first-few-days",
+      "cadence": "MARKET",
+      "nextCheck": "2027-06-23",
+      "why": "Retail price set by carriers"
+    },
+    {
+      "label": "Phone contract cancellation",
+      "quote": "cancel a contract after two years with no cancellation fee",
+      "value": "2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.welcomebc.ca/start-your-life-in-b-c/first-few-days",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "National telecom rule; rarely changes"
+    },
+    {
+      "label": "Ontario foreign licence period",
+      "quote": "[60 days](https://www.ontario.ca/page/exchange-out-province-drivers-licence)",
+      "value": "60 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/exchange-out-province-drivers-licence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in provincial rules; rarely changes"
+    },
+    {
+      "label": "Ontario experience credit",
+      "quote": "credit for up to 12 months of past experience",
+      "value": "Up to 12 months, from July 1, 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/exchange-out-province-drivers-licence",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "New 2026 policy; may be revised"
+    },
+    {
+      "label": "Ontario G road test wait",
+      "quote": "a wait of at least 12 months before the G road test",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ontario.ca/page/exchange-out-province-drivers-licence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Graduated licensing rule"
+    },
+    {
+      "label": "TTC adult fare",
+      "quote": "adult fare of CAD 3.30 by PRESTO card, debit or credit card tap and CAD 3.35 in cash",
+      "value": "CAD 3.30 / CAD 3.35",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "TTC fares set in the annual city budget"
+    },
+    {
+      "label": "TTC fare cap",
+      "quote": "after 47 eligible fares in a calendar month",
+      "value": "47 fares",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Set with annual fares"
+    },
+    {
+      "label": "YVR AddFare",
+      "quote": "CAD 6.50 YVR AddFare",
+      "value": "CAD 6.50",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.translink.ca/transit-fares/pricing-and-fare-zones",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-23",
+      "why": "Transit fares are reviewed periodically"
+    }
+  ]
+}

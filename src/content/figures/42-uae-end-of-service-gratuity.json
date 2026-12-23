@@ -1,0 +1,125 @@
+{
+  "article": "42-uae-end-of-service-gratuity",
+  "figures": [
+    {
+      "label": "Qualifying service",
+      "quote": "Below one year, no gratuity is due",
+      "value": "1 year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal law; changes only by decree-law amendment"
+    },
+    {
+      "label": "Gratuity rates",
+      "quote": "21 days of basic pay for each of the first five years, 30 days for each year after that",
+      "value": "21 / 30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal law; changes only by decree-law amendment"
+    },
+    {
+      "label": "Gratuity cap",
+      "quote": "The total \"does not exceed two years' wage.\"",
+      "value": "2 years' wage",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal law; changes only by decree-law amendment"
+    },
+    {
+      "label": "Payment deadline",
+      "quote": "within 14 days of the end of the contract",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal law; changes only by decree-law amendment"
+    },
+    {
+      "label": "MoHRE final-decision limit",
+      "quote": "the ministry can issue a final decision on claims of AED 50,000 or less",
+      "value": "AED 50,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Amended by Decree-Law 9 of 2024; may be amended again"
+    },
+    {
+      "label": "Appeal window",
+      "quote": "within 15 working days",
+      "value": "15 working days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Amended by Decree-Law 9 of 2024"
+    },
+    {
+      "label": "Judicial fee exemption",
+      "quote": "exempts labour claims of up to AED 100,000 from judicial fees",
+      "value": "AED 100,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Cabinet may change the amount (Art 55(2))"
+    },
+    {
+      "label": "Claim time limit",
+      "quote": "claims are not heard after two years from the end of the employment relationship",
+      "value": "2 years (portal says 1 year)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/3bde4984/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Law and portal disagree; recheck both"
+    },
+    {
+      "label": "Savings Scheme contribution rates",
+      "quote": "5.83% of monthly basic salary before five years of service and 8.33% after",
+      "value": "5.83% / 8.33%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by Ministerial Resolution No. 668 of 2023"
+    },
+    {
+      "label": "Savings Scheme payout deadline",
+      "quote": "within 14 days of the job ending",
+      "value": "14 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Set by Cabinet Resolution No. 96 of 2023"
+    },
+    {
+      "label": "DIFC qualifying scheme rates",
+      "quote": "at least 5.83% of an employee's monthly basic wage for the first five years of service and 8.33% for each additional year",
+      "value": "5.83% / 8.33%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.difc.com/business/laws-and-regulations/legal-database/difc-laws/employment-law-difc-law-no-2-of-2019",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DIFC Employment Law Art 66(7); consolidated version July 2025"
+    },
+    {
+      "label": "MoHRE call centre",
+      "quote": "call its Labour Claims and Advisory Call Centre on 80084",
+      "value": "80084",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-dispute",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Contact number; check it still works"
+    }
+  ]
+}

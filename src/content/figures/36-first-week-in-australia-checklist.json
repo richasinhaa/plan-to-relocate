@@ -1,0 +1,145 @@
+{
+  "article": "36-first-week-in-australia-checklist",
+  "figures": [
+    {
+      "label": "Passport-only bank ID window",
+      "quote": "if you open it within six weeks of arrival",
+      "value": "6 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/managing-your-finances",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Undated Home Affairs guidance; bank ID requirements can change"
+    },
+    {
+      "label": "TFN delivery time",
+      "quote": "the number arrives by mail within 28 days",
+      "value": "28 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/managing-your-finances",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "ATO processing standard can change"
+    },
+    {
+      "label": "TFN helpline",
+      "quote": "the TFN helpline on 13 28 61",
+      "value": "13 28 61",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/managing-your-finances",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Phone number rarely changes"
+    },
+    {
+      "label": "Tax return due date",
+      "quote": "tax returns are due by October 31",
+      "value": "October 31",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/managing-your-finances",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in tax law"
+    },
+    {
+      "label": "Medicare enrollment timing",
+      "quote": "Visit seven to 10 days after arrival",
+      "value": "7–10 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/health-and-wellbeing",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Agency guidance can change"
+    },
+    {
+      "label": "Medicare Levy Surcharge age",
+      "quote": "applies to people aged 31 or over",
+      "value": "31 or over",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/health-and-wellbeing",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in tax law"
+    },
+    {
+      "label": "Student address notice (8533)",
+      "quote": "within seven days of arriving",
+      "value": "7 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.studyaustralia.gov.au/en/plan-your-move/your-first-week-in-australia",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Visa condition"
+    },
+    {
+      "label": "Opal daily cap Mon-Thu",
+      "quote": "AUD 19.30 a day",
+      "value": "AUD 19.30",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "NSW fares usually change in July"
+    },
+    {
+      "label": "Opal daily cap Fri-Sun",
+      "quote": "AUD 9.65 a day",
+      "value": "AUD 9.65",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "NSW fares usually change in July"
+    },
+    {
+      "label": "Opal weekly cap",
+      "quote": "AUD 50 a week",
+      "value": "AUD 50",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-15",
+      "why": "NSW fares usually change in July"
+    },
+    {
+      "label": "Opal off-peak discount",
+      "quote": "get a 30% discount on metro, train, bus and light rail",
+      "value": "30%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-15",
+      "why": "Fare policy can change"
+    },
+    {
+      "label": "NSW PR licence period",
+      "quote": "up to three months from the date they arrive",
+      "value": "3 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-moving-nsw/visiting-from-overseas-or-interstate",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in NSW licensing rules"
+    },
+    {
+      "label": "NSW temporary visitor licence period",
+      "quote": "need a NSW licence within six months",
+      "value": "6 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-moving-nsw/visiting-from-overseas-or-interstate",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in NSW licensing rules"
+    },
+    {
+      "label": "Hong Kong non-recognised date",
+      "quote": "Hong Kong was added from February 1, 2026",
+      "value": "February 1, 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-moving-nsw/visiting-from-overseas-or-interstate",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Recognised-country list can change"
+    }
+  ]
+}

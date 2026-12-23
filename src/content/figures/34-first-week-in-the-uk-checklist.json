@@ -1,0 +1,135 @@
+{
+  "article": "34-first-week-in-the-uk-checklist",
+  "figures": [
+    {
+      "label": "eVisa linking time",
+      "quote": "linking can take up to 24 hours",
+      "value": "24 hours",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/evisa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Home Office service level"
+    },
+    {
+      "label": "Share code validity",
+      "quote": "A share code lasts 90 days",
+      "value": "90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/view-prove-immigration-status",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Home Office service rule"
+    },
+    {
+      "label": "NI number wait",
+      "quote": "can take up to 4 weeks to arrive",
+      "value": "up to 4 weeks",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/apply-national-insurance-number/how-to-apply",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "DWP processing time"
+    },
+    {
+      "label": "NI helpline number and hours",
+      "quote": "0800 141 2079 (England, Scotland and Wales, Monday to Friday, 8am to 5pm)",
+      "value": "0800 141 2079, Mon-Fri 8am-5pm",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/apply-national-insurance-number/how-to-apply",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Contact details change"
+    },
+    {
+      "label": "GP online form time",
+      "quote": "takes about 15 minutes per person",
+      "value": "15 minutes",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "NHS service guidance"
+    },
+    {
+      "label": "GP registration turnaround",
+      "quote": "usually within 5 days of the surgery receiving your details",
+      "value": "5 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "NHS service guidance"
+    },
+    {
+      "label": "TV Licence fee",
+      "quote": "It costs £180 (December 2026)",
+      "value": "£180",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/tv-licence",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-01",
+      "why": "Fee usually changes on 1 April"
+    },
+    {
+      "label": "TV Licence fine",
+      "quote": "a fine of up to £1,000",
+      "value": "£1,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/tv-licence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in legislation"
+    },
+    {
+      "label": "Electoral register fine",
+      "quote": "refusing can mean a fine of up to £1,000",
+      "value": "£1,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/electoral-register",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in legislation"
+    },
+    {
+      "label": "EU voting cut-off date",
+      "quote": "on or before December 31, 2020",
+      "value": "31 Dec 2020",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/register-to-vote",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Post-Brexit eligibility rule"
+    },
+    {
+      "label": "Foreign licence driving period",
+      "quote": "for 12 months from when you became resident",
+      "value": "12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/driving-nongb-licence/y/a-resident-of-great-britain/full-car-and-motorcycle/any-other-country",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "DVLA rule; rarely changes"
+    },
+    {
+      "label": "Designated countries list",
+      "quote": "the list includes Australia, Canada, Japan, South Africa and the United Arab Emirates, but not the US or India",
+      "value": "list of designated countries",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.gov.uk/driving-nongb-licence/y/a-resident-of-great-britain/full-car-and-motorcycle",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Countries added by order"
+    },
+    {
+      "label": "Basic bank account duty",
+      "quote": "designated banks must offer a \"payment account with basic features\"",
+      "value": "statutory duty",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2015/2038/regulation/22",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Law; check for amendments"
+    }
+  ]
+}
