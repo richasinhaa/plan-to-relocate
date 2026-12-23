@@ -1,12 +1,15 @@
+import { LocalTime } from "@/components/local-time";
 import Link from "next/link";
 import { AdminPage, Button, Flash, Panel } from "@/components/admin/ui";
 import { prisma } from "@/lib/db";
 import { can, requireUser } from "@/lib/auth";
-import { when } from "@/lib/chat/when";
 import { deleteOldChats, markAllChatsRead } from "./actions";
 
 const PAGE = 50;
 const strip = (s: string) => s.replace(/\[\[(email|gap):[^\]]*\]\]|\[\[contact\]\]/g, "").trim();
+
+/** 24 hours before now (a request-time value, kept out of render for the React purity lint). */
+const dayAgo = () => new Date(Date.now() - 86400_000);
 
 export default async function Chats({ searchParams }: { searchParams: Promise<{ ok?: string; filter?: string; page?: string }> }) {
   await requireUser(can.publish);
@@ -30,19 +33,18 @@ export default async function Chats({ searchParams }: { searchParams: Promise<{ 
     }),
     prisma.chatConversation.count({ where }),
     prisma.chatConversation.count({ where: { read: false } }),
-    prisma.chatConversation.count({ where: { createdAt: { gte: new Date(new Date().toISOString().slice(0, 10)) } } }),
+    prisma.chatConversation.count({ where: { createdAt: { gte: dayAgo() } } }),
   ]);
   const tabs = [
     { key: "", label: "All" },
     { key: "unread", label: `Unread (${unread})` },
     { key: "email", label: `Asked for email (${leadByConvo.size})` },
   ];
-  const now = new Date();
 
   return (
     <AdminPage
       title="Chats"
-      intro={<>Conversations with Romi, the chat assistant. {unread} unread · {today} started today. A chat turns unread again when the visitor writes more. Email requests are also in <Link href="/admin/leads/?tab=chat" className="underline">Leads</Link>. Delete chats after 12 months (privacy policy).</>}
+      intro={<>Conversations with Romi, the chat assistant. {unread} unread · {today} started in the last 24 hours. A chat turns unread again when the visitor writes more. Email requests are also in <Link href="/admin/leads/?tab=chat" className="underline">Leads</Link>. Delete chats after 12 months (privacy policy).</>}
       actions={
         <>
           {unread > 0 && <form action={markAllChatsRead}><Button variant="secondary">Mark all read</Button></form>}
@@ -72,7 +74,7 @@ export default async function Chats({ searchParams }: { searchParams: Promise<{ 
               <div className="min-w-0 flex-1">
                 <div className={`line-clamp-2 ${c.read ? "text-slate-700" : "font-semibold text-slate-900"}`}>{strip(c.messages[0]?.content ?? "(no message)")}</div>
                 <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs text-slate-500">
-                  <span>{when(c.lastMessageAt, now)}</span>
+                  <span><LocalTime date={c.lastMessageAt} /></span>
                   <span>{c.messageCount} message{c.messageCount === 1 ? "" : "s"}</span>
                   {c.pagePath && <span className="break-all">started on {c.pagePath}</span>}
                   {emails && <span className="rounded-full bg-emerald-50 px-2 font-semibold text-emerald-700">📬 wants email: {emails.join(", ")}</span>}

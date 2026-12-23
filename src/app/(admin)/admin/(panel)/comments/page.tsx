@@ -1,3 +1,4 @@
+import { LocalTime } from "@/components/local-time";
 import Link from "next/link";
 import { AdminPage, Button, Flash, Panel } from "@/components/admin/ui";
 import { prisma } from "@/lib/db";
@@ -51,7 +52,7 @@ export default async function Comments({ searchParams }: { searchParams: Promise
             <Panel key={c.id} className={tab === "PENDING" ? "border-l-4 border-l-orange-500" : ""}>
               <div className="text-sm text-slate-500">
                 On <a href={href} target="_blank" rel="noreferrer" className="font-medium text-navy-700 underline">{c.article.title}</a>
-                <span> · {c.createdAt.toLocaleString("en-US", { timeZone: "UTC", dateStyle: "medium", timeStyle: "short" })} UTC</span>
+                <span> · <LocalTime date={c.createdAt} style="datetime" /></span>
               </div>
               <div className="mt-2 font-semibold text-slate-900">{c.name}</div>
               <p className="mt-1 whitespace-pre-wrap break-words text-slate-800">{c.body}</p>
