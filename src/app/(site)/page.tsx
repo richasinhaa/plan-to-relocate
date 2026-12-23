@@ -61,7 +61,7 @@ const CALCULATORS = 3;
 const plural = (n: number, word: string, many = `${word}s`) => `${n.toLocaleString("en-US")} ${n === 1 ? word : many}`;
 
 export default async function HomePage() {
-  const [countriesRaw, articles, sections, images, providerGroups, counts, series] = await Promise.all([
+  const [countriesRaw, articles, sections, images, providerGroups, counts, series, byPillar, hubs] = await Promise.all([
     prisma.country.findMany({
       where: { status: "PUBLISHED" },
       select: { slug: true, name: true, cities: { where: { status: "PUBLISHED" }, select: { name: true }, orderBy: { name: "asc" } } },
@@ -76,6 +76,8 @@ export default async function HomePage() {
       prisma.serviceProvider.count({ where: { published: true } }),
     ]),
     liveJourneys(),
+    prisma.article.groupBy({ by: ["pillar"], where: { status: "PUBLISHED" }, _count: true }),
+    prisma.pillarHub.findMany({ where: { published: true }, select: { pillar: true } }),
   ]);
   const [guideCount, cityCount, providerCount] = counts;
 
@@ -108,7 +110,12 @@ export default async function HomePage() {
     const p = pillarInfo(a.pillar);
     return { id: a.id, href: `/${p.slug}/${a.slug}/`, title: a.title, pillar: a.pillar, pillarLabel: p.short, date: shortDate(a.lastSubstantiveAt ?? a.publishedAt), image: a.featuredImage };
   });
-  const tabs = PILLARS.filter((p) => guides.some((g) => g.pillar === p.pillar)).map((p) => ({ pillar: p.pillar, label: p.short }));
+  const tabs = PILLARS.filter((p) => guides.some((g) => g.pillar === p.pillar)).map((p) => ({
+    pillar: p.pillar,
+    label: p.short,
+    total: byPillar.find((b) => b.pillar === p.pillar)?._count ?? 0,
+    href: hubs.some((h) => h.pillar === p.pillar) ? `/${p.slug}/` : null, // a section page exists only when switched on
+  }));
 
   const stats = [
     { icon: ClipboardCheck, value: guideCount, label: "Relocation guides" },
@@ -314,8 +321,8 @@ export default async function HomePage() {
       {/* LATEST GUIDES */}
       {guides.length > 0 && (
         <Container className="pt-14 sm:pt-20">
-          <Heading title="Latest relocation guides" href="/search/" link="" />
-          <GuideTabs guides={guides} tabs={tabs} />
+          <Heading title="Latest relocation guides" href="/all-guides/" link="All guides" />
+          <GuideTabs guides={guides} tabs={tabs} total={guideCount} />
         </Container>
       )}
 

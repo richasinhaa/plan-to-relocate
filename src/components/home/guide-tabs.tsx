@@ -3,13 +3,18 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { CalendarDays } from "lucide-react";
+import { ArrowRight, CalendarDays } from "lucide-react";
 import type { CardImage } from "@/components/ui";
 
 export type GuideItem = { id: string; href: string; title: string; pillar: string; pillarLabel: string; date: string | null; image: CardImage };
 
-/** Latest guides with topic tabs; the tabs only filter what is already on the page. */
-export function GuideTabs({ guides, tabs }: { guides: GuideItem[]; tabs: { pillar: string; label: string }[] }) {
+export type GuideTab = { pillar: string; label: string; total: number; href: string | null };
+
+/**
+ * Latest guides with topic tabs; the tabs only filter what is already on the page. A "See all" button under the grid
+ * leads to every guide (or every guide on the chosen topic), so nothing is out of reach on a phone.
+ */
+export function GuideTabs({ guides, tabs, total }: { guides: GuideItem[]; tabs: GuideTab[]; total: number }) {
   const [tab, setTab] = useState("ALL");
   // Guides with a photo first, so the grid never opens with empty boxes; phones show four.
   const list = tab === "ALL" ? guides : guides.filter((g) => g.pillar === tab);
@@ -61,6 +66,17 @@ export function GuideTabs({ guides, tabs }: { guides: GuideItem[]; tabs: { pilla
           </Link>
         ))}
       </div>
+      {(() => {
+        const t = tabs.find((x) => x.pillar === tab);
+        const more = t?.href ? { href: t.href, label: `See all ${t.total} ${t.label.toLowerCase()} guides` } : { href: "/all-guides/", label: `See all ${total} guides` };
+        return (
+          <div className="mt-8 flex justify-center">
+            <Link href={more.href} className="inline-flex items-center gap-2 rounded-full bg-navy-900 px-5 py-3 text-sm font-semibold text-white transition hover:bg-orange-600">
+              {more.label} <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+          </div>
+        );
+      })()}
     </>
   );
 }

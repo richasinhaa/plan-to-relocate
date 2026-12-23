@@ -25,7 +25,7 @@ export async function SiteHeader() {
   ]);
   const clusters = await liveClusters();
   const seriesColumn = clusters.length
-    ? [{ heading: "Start here: guide series", links: [...clusters.map((c) => ({ label: c.name, href: `/guides/${c.slug}/` })), { label: "All guide series →", href: "/guides/" }] }]
+    ? [{ heading: "Start here: guide series", links: [...clusters.map((c) => ({ label: c.name, href: `/guides/${c.slug}/` })), { label: "All guide series →", href: "/guides/" }, { label: "Every guide, newest first →", href: "/all-guides/" }] }]
     : [];
   const published = new Set(hubs.map((h) => h.pillar));
 

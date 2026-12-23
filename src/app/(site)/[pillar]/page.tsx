@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { ArticleCard, Container, PageHeader } from "@/components/ui";
+import { Pagination } from "@/components/pagination";
 import { Prose } from "@/components/prose";
 import { AdSlot } from "@/components/ads";
 import { prisma } from "@/lib/db";
@@ -69,20 +70,7 @@ export default async function PillarPage({ params, searchParams }: Props) {
           </ArticleCard>
         ))}
       </div>
-      {pages > 1 && (
-        <nav aria-label="Pagination" className="mt-8 flex gap-2">
-          {Array.from({ length: pages }, (_, i) => i + 1).map((n) => (
-            <a
-              key={n}
-              href={n === 1 ? `/${pillar}/` : `/${pillar}/?page=${n}`}
-              aria-current={n === page ? "page" : undefined}
-              className={`rounded-lg border px-3 py-1.5 text-sm ${n === page ? "border-navy-900 bg-navy-900 text-white" : "border-slate-300 bg-white"}`}
-            >
-              {n}
-            </a>
-          ))}
-        </nav>
-      )}
+      <Pagination page={page} pages={pages} href={(n) => (n === 1 ? `/${pillar}/` : `/${pillar}/?page=${n}`)} />
       <AdSlot position="hub-mid" path={`/${pillar}/`} />
     </Container>
   );
