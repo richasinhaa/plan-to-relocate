@@ -1,0 +1,135 @@
+{
+  "article": "136-working-remotely-for-us-company-abroad-taxes",
+  "figures": [
+    {
+      "label": "FEIE cap 2026",
+      "quote": "The cap is $132,900 per qualifying person for tax year 2026",
+      "value": "$132,900",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Tax year 2026 amount is fixed; kept for readers filing 2026 returns"
+    },
+    {
+      "label": "FEIE cap 2025",
+      "quote": "up from $130,000 for 2025",
+      "value": "$130,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Past tax year; fixed"
+    },
+    {
+      "label": "FEIE cap 2027",
+      "quote": "For tax year 2027 it rises to $137,300",
+      "value": "$137,300",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Inflation-adjusted each year; the 2028 amount is usually announced in the autumn Revenue Procedure"
+    },
+    {
+      "label": "Physical presence days",
+      "quote": "at least 330 full days in a foreign country or countries during any 12 consecutive months",
+      "value": "330 days in 12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p54",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in IRC section 911; rarely changes"
+    },
+    {
+      "label": "Form 673 revision",
+      "quote": "current revision August 2019",
+      "value": "Rev. August 2019",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/f673.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Form can be revised at any time"
+    },
+    {
+      "label": "SE tax rate",
+      "quote": "puts the rate at 15.3%: 12.4% for Social Security and 2.9% for Medicare",
+      "value": "15.3% (12.4% + 2.9%)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set by statute"
+    },
+    {
+      "label": "Social Security wage base 2026",
+      "quote": "For 2026 the Social Security part applies to the first $184,500",
+      "value": "$184,500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Wage base changes every January; update to the 2027 figure"
+    },
+    {
+      "label": "SE tax filing threshold",
+      "quote": "you owe the tax once net earnings reach $400",
+      "value": "$400",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory threshold, not indexed"
+    },
+    {
+      "label": "Backup withholding rate",
+      "quote": "[backup withholding](https://www.irs.gov/businesses/small-businesses-self-employed/backup-withholding) at 24%",
+      "value": "24%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/backup-withholding",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory rate; changes only with law"
+    },
+    {
+      "label": "IRS SE tax example",
+      "quote": "still has $14,130 of self-employment tax",
+      "value": "$14,130 on $100,000 net profit (2025)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "IRS example may be updated to a newer tax year"
+    },
+    {
+      "label": "Estimated tax threshold",
+      "quote": "generally aren't needed if you expect to owe less than $1,000",
+      "value": "$1,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p54",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Long-standing rule; recheck with each new Pub 54"
+    },
+    {
+      "label": "W-9 revision",
+      "quote": "(March 2024 revision)",
+      "value": "Rev. March 2024",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Form can be revised at any time"
+    },
+    {
+      "label": "Time-basis example",
+      "quote": "giving $77,700 of foreign earned income",
+      "value": "$77,700 (210/240 x $88,800)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-what-is-foreign-earned-income",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "IRS worked example; method is long-standing"
+    }
+  ]
+}

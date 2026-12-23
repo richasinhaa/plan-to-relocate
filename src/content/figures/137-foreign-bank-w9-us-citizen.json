@@ -1,0 +1,125 @@
+{
+  "article": "137-foreign-bank-w9-us-citizen",
+  "figures": [
+    {
+      "label": "FFI withholding rate",
+      "quote": "puts that withholding at 30% on certain US-source payments",
+      "value": "30%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/businesses/corporations/information-for-foreign-financial-institutions",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory (IRC 1471); changes only with law"
+    },
+    {
+      "label": "Form 8966 deposit account exception",
+      "quote": "individual deposit accounts with a balance under $50,000",
+      "value": "$50,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/instructions/i8966",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulatory exception; recheck with each Form 8966 instructions revision"
+    },
+    {
+      "label": "Jurisdictions in Treasury FATCA table",
+      "quote": "Treasury's table lists 114 jurisdictions",
+      "value": "114",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Total changes when agreements are added or superseded"
+    },
+    {
+      "label": "IGA model by country",
+      "quote": "as listed on December 23, 2026",
+      "value": "Model 1 / Model 2 list",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Treasury updates the table when agreements are signed or enter into force (e.g. Switzerland Model 1)"
+    },
+    {
+      "label": "Model 1 exchange window",
+      "quote": "within nine months after the end of the calendar year",
+      "value": "9 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://home.treasury.gov/system/files/131/FATCA-Agreement-Portugal-8-6-2015.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the bilateral agreement"
+    },
+    {
+      "label": "Form 8966 due date",
+      "quote": "file Form 8966 by March 31 of the following year",
+      "value": "March 31",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/instructions/i8966",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-23",
+      "why": "Check each new revision of the Form 8966 instructions"
+    },
+    {
+      "label": "W-9 revision",
+      "quote": "(March 2024 revision)",
+      "value": "Rev. March 2024",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Form can be revised at any time"
+    },
+    {
+      "label": "W-8BEN instructions revision",
+      "quote": "(October 2021 revision)",
+      "value": "Rev. October 2021",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/instructions/iw8ben",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Instructions can be revised at any time"
+    },
+    {
+      "label": "W-9 false statement penalty",
+      "quote": "$500 civil penalty for a false statement",
+      "value": "$500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory penalty"
+    },
+    {
+      "label": "De minimis depository threshold",
+      "quote": "a depository account opened from July 1, 2014 unless its balance exceeds $50,000 at the end of a calendar year",
+      "value": "$50,000 (Portugal IGA Annex I; June 30, 2014 test for pre-existing accounts, year-end test for new depository accounts)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://home.treasury.gov/system/files/131/FATCA-Agreement-Portugal-8-6-2015.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the US-Portugal agreement; other IGAs may differ"
+    },
+    {
+      "label": "Recalcitrant holder withholding",
+      "quote": "must withhold 30% on US withholdable payments",
+      "value": "30%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/instructions/iw9",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory (chapter 4)"
+    },
+    {
+      "label": "Form 8966 instructions revision",
+      "quote": "(December 2026 revision)",
+      "value": "Rev. December 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/instructions/i8966",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-23",
+      "why": "Instructions are revised periodically"
+    }
+  ]
+}

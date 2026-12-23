@@ -1,0 +1,115 @@
+{
+  "article": "138-state-income-tax-after-moving-abroad",
+  "figures": [
+    {
+      "label": "CA safe harbor length",
+      "quote": "at least 546 consecutive days",
+      "value": "546 consecutive days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in California law; recheck when the 2026 Pub 1031 is published"
+    },
+    {
+      "label": "CA safe harbor return visits",
+      "quote": "no more than 45 days in a tax year",
+      "value": "45 days per tax year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Set in California law; recheck with new Pub 1031 edition"
+    },
+    {
+      "label": "CA safe harbor intangible income cap",
+      "quote": "intangible income of more than $200,000",
+      "value": "$200,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Fixed dollar amount in law; not indexed per Pub 1031"
+    },
+    {
+      "label": "CA filing threshold single under 65",
+      "quote": "$22,941 for a single filer under 65 with no dependents",
+      "value": "$22,941 (tax year 2025, California gross income)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ftb.ca.gov/file/personal/residency-status/index.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-15",
+      "why": "Indexed yearly; FTB posts the 2026 table for the 2027 filing season"
+    },
+    {
+      "label": "CA nonresident pension/IRA exemption date",
+      "quote": "received after December 31, 1995",
+      "value": "After Dec 31, 1995",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal law date; rarely changes"
+    },
+    {
+      "label": "FTB private courier address",
+      "quote": "Sacramento CA 95827-1500",
+      "value": "Franchise Tax Board, Sacramento CA 95827-1500",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ftb.ca.gov/help/contact/mailing-addresses.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "Agency can change its mailing addresses"
+    },
+    {
+      "label": "NY Group B foreign days",
+      "quote": "at least 450 days during any period of 548 consecutive days",
+      "value": "450 of 548 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.tax.ny.gov/pdf/current_forms/it/it201i.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in NY Tax Law; recheck with each year's IT-201 instructions"
+    },
+    {
+      "label": "NY Group B New York day cap",
+      "quote": "90 days or less in New York State",
+      "value": "90 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.tax.ny.gov/pdf/current_forms/it/it201i.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in NY Tax Law"
+    },
+    {
+      "label": "NY Group A day cap",
+      "quote": "30 days or less in New York State",
+      "value": "30 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.tax.ny.gov/pdf/current_forms/it/it201i.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in NY Tax Law"
+    },
+    {
+      "label": "VA overseas filing date",
+      "quote": "your return isn't due until July 1",
+      "value": "July 1",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.tax.virginia.gov/residency-status",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in Virginia law; rarely changes"
+    },
+    {
+      "label": "NM presence test",
+      "quote": "185 days or more",
+      "value": "185 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.tax.newmexico.gov/individuals/personal-income-tax-information-overview/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory definition (Section 7-2-2 NMSA 1978)"
+    }
+  ]
+}

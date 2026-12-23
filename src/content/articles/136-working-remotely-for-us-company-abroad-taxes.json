@@ -1,0 +1,158 @@
+{
+  "n": 136,
+  "pillar": "MONEY",
+  "slug": "working-remotely-for-us-company-abroad-taxes",
+  "title": "Working remotely for a US company while living abroad: who withholds what, and when the FEIE covers your pay",
+  "primaryKeyword": "working remotely for us company while living abroad taxes",
+  "secondaryKeywords": [
+    "us employer withholding while living abroad",
+    "do i qualify for feie working for us company",
+    "w-9 working for us company living abroad",
+    "us citizen independent contractor abroad self-employment tax",
+    "form 673 exemption from withholding",
+    "totalization agreement certificate of coverage remote worker"
+  ],
+  "metaTitle": "Remote job for a US employer abroad: W-4, FEIE and SE tax",
+  "metaDescription": "Taxes when working remotely for a US company while living abroad: Form 673 withholding, the $132,900 FEIE for 2026, FICA and 15.3% self-employment tax.",
+  "summary": "- Pay for work you physically do abroad is foreign earned income even when a US company pays it into a US account, so the FEIE ($132,900 per person for tax year 2026, $137,300 for 2027) can apply if you meet the tax home and residence tests.\n- US employers generally keep withholding US income tax from citizens abroad; they can stop for pay you're expected to exclude once you give a signed statement such as Form 673.\n- Working for an American employer keeps you on US Social Security and Medicare tax unless a totalization agreement with your new country assigns coverage there; a certificate of coverage or foreign agency statement documents which system applies.\n- Contractors give a W-9, not a W-8BEN, and owe 15.3% self-employment tax that the exclusion doesn't reduce.",
+  "body": "Where you sit while you work decides where the income comes from. The IRS says pay for work done in France is [foreign-source income](https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-what-is-foreign-earned-income) even when the employer is in New York City and the money lands in a US bank account. That single rule is why working remotely for a US company while living abroad can qualify for the foreign earned income exclusion, and why the taxes on that paycheck depend less on who pays you than on where your tax home is, how many days you spend outside the US and whether you are an employee or a contractor.\n\nThis page is for US citizens (and, where noted, green card holders) who keep a US employer or US clients after moving overseas. It covers the federal side only: withholding, Form 2555, Social Security and self-employment tax. Your destination country's tax and work permits are a separate question, covered in our page on [working remotely from another country](/career/working-remotely-from-abroad/), and state tax has [its own page](/money/state-income-tax-after-moving-abroad/). The basics of filing from abroad are in our [guide to US taxes for Americans living abroad](/money/us-taxes-americans-abroad/). Everything here comes from IRS pages we read on December 23, 2026. It is general information, not tax advice.\n\n## A US paycheck can still be foreign earned income\n\nThe IRS page on [what counts as foreign earned income](https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-what-is-foreign-earned-income) (last reviewed March 14, 2026) defines it as pay for personal services you perform in a foreign country while your tax home is abroad and you meet one of two residence tests. It then adds that where or how you are paid has no effect on the source. A US employer, US payroll and a US bank account don't turn work done in Lisbon into US income.\n\nThe reverse also holds. Days you work during a visit home are US-source, and the exclusion can't touch them. When your pay doesn't say which part was for which place, the IRS uses a time basis: your total pay multiplied by the days worked abroad over the total days worked. Its own example has an engineer with total pay of $88,800 who works 210 of 240 workdays abroad, giving $77,700 of foreign earned income.\n\n## Do you qualify for the FEIE working for a US company? The tests ignore your employer\n\nNone of the conditions on the IRS [foreign earned income exclusion page](https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion) asks who your employer is. You need foreign earned income, a tax home in a foreign country, and one of these:\n\n- **Bona fide residence:** a US citizen who is a bona fide resident of a foreign country for an uninterrupted period that includes an entire tax year. [Publication 54](https://www.irs.gov/publications/p54) (December 2025) adds that living abroad for a year doesn't make you a bona fide resident automatically. Green card holders can use this test only if they are citizens or nationals of a country with a US income tax treaty in effect.\n- **Physical presence:** at least 330 full days in a foreign country or countries during any 12 consecutive months, which need not be consecutive days.\n\nFor remote workers the tax home rule deserves more attention than the day count. The IRS [tax home page](https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-tax-home-in-foreign-country) (reviewed December 15, 2026) says you don't have a foreign tax home for any period when your abode is in the United States, and that abode follows your family, economic and personal ties. It also treats a work stint away from home that is expected to last, and does last, a year or less as temporary. Someone who rents out their US home, moves their life to Spain and works from there indefinitely looks very different from someone spending a long winter abroad on a laptop while the household stays in Ohio.\n\nThe cap is $132,900 per qualifying person for tax year 2026, up from $130,000 for 2025, according to the IRS [figuring the exclusion](https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion) page (reviewed March 14, 2026). For tax year 2027 it rises to $137,300 under [Revenue Procedure 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf), announced in IRS news release IR-2026-133 on November 5, 2026. You claim the exclusion on Form 2555 attached to your Form 1040, and it is pro-rated in a part year. The main IRS exclusion page also notes that the income you don't exclude is taxed at the rates that would have applied without the exclusion.\n\n## What payroll at a US company should withhold while you are living abroad\n\nPublication 54's withholding chapter, in our summary:\n\n1. **The default is to keep withholding.** US employers generally must withhold US income tax from the pay of US citizens working abroad, unless foreign law requires the employer to withhold foreign income tax.\n2. **The exception is a reasonable belief you'll exclude the pay.** An employer doesn't have to withhold from wages earned abroad if it is reasonable to believe you will exclude them under the foreign earned income or housing exclusion.\n3. **You trigger that with a signed statement.** [Form 673](https://www.irs.gov/forms-pubs/about-form-673) (current revision August 2019) is the IRS version: you state which test you expect to meet and estimate your housing costs, under penalties of perjury, and promise to tell the employer if you stop qualifying. Only US citizens can use Form 673, though you can write your own statement instead.\n4. **Payroll can say no.** If the employer has reason to believe you won't qualify, it must keep withholding. It must also look at pay you get from other sources abroad when judging whether you'll go over the cap.\n5. **US workdays stay taxable.** The employer should withhold on wages for work you do in the United States.\n\nIf you'd rather rely on the foreign tax credit than the exclusion, Publication 54 says you may be able to adjust withholding on Form W-4 (Step 3) for credits tied to taxable wages. Either way your employer still issues a Form W-2: the IRS [Form W-2 page](https://www.irs.gov/forms-pubs/about-form-w-2) requires one for each employee paid for services, including where no tax was withheld but pay meets the reporting threshold. Publication 54 tells you to check the withholding on your W-2 against your own pay records before claiming it.\n\nA common complaint is a US employer reporting your wages to a state you no longer live in. Whether that state can still tax you depends on its residency rules, covered in our [state income tax page](/money/state-income-tax-after-moving-abroad/).\n\n## Social Security and Medicare don't follow the exclusion\n\nPublication 54 says US Social Security and Medicare taxes generally don't apply to wages for work done outside the US, with exceptions. The one that matters here is working for an **American employer**, which includes a corporation organized under US, state or DC law, a US-resident individual, a partnership in which at least two-thirds of the partners are US residents, and the US government. In our reading, a remote employee of a Delaware company therefore stays on US Social Security and Medicare tax even while the income tax is excluded, because the exclusion is an income tax rule and Publication 54 sets out payroll tax coverage separately. That holds unless a totalization agreement with your new country moves your coverage there, which, as the next paragraphs show, is the general rule under those agreements for someone working abroad permanently.\n\nYour new country may want its own contributions too. The United States has [totalization agreements](https://www.irs.gov/individuals/international-taxpayers/totalization-agreements) with some countries to prevent paying into two systems for the same work. Under them, Publication 54 says you are generally covered only where you work, but a worker temporarily sent abroad can usually stay in US Social Security alone. Paperwork decides which way it goes:\n\n- **US coverage only:** the employer gets a certificate of coverage from the Social Security Administration's Office of Earnings and International Operations.\n- **Foreign coverage only:** you or the employer get a statement from the foreign social security agency, which the employer keeps on file to support not withholding US Social Security tax.\n\nWhere no agreement exists, we found nothing in Publication 54 that switches off the American-employer rule, so in our reading you can end up paying into both systems. The IRS page points to the Social Security Administration for the current list of agreements, so check your country there.\n\n## Signed on as a contractor: W-9, Schedule C and 15.3%\n\nPlenty of US companies keep overseas Americans as independent contractors rather than employees. The tax picture changes in three ways.\n\n**A W-9, not a W-8.** A US company paying a US citizen contractor asks for [Form W-9](https://www.irs.gov/pub/irs-pdf/fw9.pdf) (March 2024 revision). The form's instructions say to use it only if you are a US person, which includes any US citizen, wherever you live. Line 5 asks for your address and explains it is where the requester will mail your information returns, so give an address where those will reach you. Without a correct taxpayer identification number, contractor payments reported on Form 1099-NEC can face [backup withholding](https://www.irs.gov/businesses/small-businesses-self-employed/backup-withholding) at 24%. The same form comes up when a bank overseas asks about your status; that situation has [its own page](/money/foreign-bank-w9-us-citizen/).\n\n**Self-employment tax is not excluded.** The IRS [self-employment tax page](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes) (reviewed November 27, 2026) puts the rate at 15.3%: 12.4% for Social Security and 2.9% for Medicare. For 2026 the Social Security part applies to the first $184,500 of combined wages and net self-employment earnings, and you owe the tax once net earnings reach $400. Publication 54 is explicit that excluded foreign income still counts when you work out net earnings. The IRS figuring page shows it in an example: a self-employed person abroad with $100,000 of net profit for 2025 claims the exclusion and still has $14,130 of self-employment tax.\n\n**Totalization works differently for the self-employed.** Publication 54 says that, as a general rule, self-employed people covered by an agreement are covered only by the system of the country where they live. If your earnings should be covered only by the US, you request a certificate of coverage from the Social Security Administration to show the foreign agency.\n\nContractors also have no employer withholding to lean on. Publication 54 says estimated tax payments generally aren't needed if you expect to owe less than $1,000 on your return; above that, check Form 1040-ES.\n\n## Paid into a US account, a foreign one, or both\n\nBecause the source rule ignores how you are paid, depositing your salary into a US checking account doesn't hurt an exclusion claim, and sending it to a local bank doesn't help one. What changes is your reporting. Once your accounts abroad together pass $10,000, the FBAR applies; our [tax guide](/money/us-taxes-americans-abroad/) covers it alongside Form 8938. If you want to keep your US account for payroll, the rules banks apply to customers who move are in our page on [keeping a US bank account abroad](/money/keep-us-bank-account-abroad/).\n\n## Before the first paycheck abroad: what to settle with HR or your client\n\n- **Your classification.** Employee or contractor decides whether FICA is withheld or you pay self-employment tax yourself.\n- **Withholding.** If you expect to qualify for the exclusion, give payroll Form 673 or your own statement, and update your W-4 if you plan to use foreign tax credits instead.\n- **Social security coverage.** Ask whether a totalization agreement covers your new country and who applies for the certificate or statement.\n- **A day log.** Note travel days and any days worked in the US; you need them for the physical presence test and for splitting US-source pay.\n- **Your filing calendar.** The automatic June 15 extension for people abroad, and the interest that still runs from April 15, are set out in our tax guide.\n\nRetirement accounts raise their own questions once you live overseas; see our page on [your 401(k) and IRA after moving abroad](/money/401k-ira-after-moving-abroad/). For the wider list of tasks before leaving, start with our [moving abroad from the USA checklist](/relocation/moving-abroad-from-usa-checklist/) or the [Americans moving abroad guide](/guides/americans-moving-abroad/). To see what a US salary buys in a new city once local costs are counted, try the [salary and living expense calculator](/tools/salary-living-expense-calculator/).",
+  "faqs": [
+    {
+      "q": "Can I claim the FEIE if my employer is a US company?",
+      "a": "Yes, the employer's location isn't one of the tests. The IRS treats pay for work you physically do in a foreign country as foreign earned income even if a US company pays it into a US account. You still need a foreign tax home, with no US abode, and must meet the bona fide residence or 330-day physical presence test, then claim the exclusion on Form 2555."
+    },
+    {
+      "q": "Will my US employer stop withholding federal income tax if I move abroad?",
+      "a": "Only if it has reason to believe you'll exclude the pay. Publication 54 says US employers generally keep withholding from citizens abroad, but can stop for wages you're expected to exclude once you give a signed statement such as Form 673. Payroll must keep withholding if it doubts you'll qualify, and it still withholds on pay for days worked in the US."
+    },
+    {
+      "q": "Do I still pay Social Security tax as a remote employee overseas?",
+      "a": "Usually, if you work for an American employer such as a US corporation. Publication 54 lists that as an exception to the general rule that wages for work abroad escape US Social Security and Medicare tax. A totalization agreement with your new country can change that: under those agreements you are generally covered where you work, unless you were temporarily sent abroad. A certificate of coverage or a foreign agency statement documents the result."
+    },
+    {
+      "q": "Does the foreign earned income exclusion reduce self-employment tax?",
+      "a": "No. The IRS says self-employed people must count all their self-employment income, including income excluded under the FEIE, when they work out net earnings. The rate is 15.3% and applies once net earnings reach $400. The way out of double contributions is a totalization agreement, not the exclusion."
+    },
+    {
+      "q": "Should a US citizen contractor abroad give a US client a W-9 or a W-8BEN?",
+      "a": "A W-9. The form is for US persons, and every US citizen is one, wherever they live. The W-8 series is for foreign persons. Give a correct taxpayer identification number, usually your Social Security number, so the client can file Form 1099-NEC without having to start 24% backup withholding."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Publication 54 (12/2025), Tax Guide for U.S. Citizens and Resident Aliens Abroad",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/publications/p54",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Foreign earned income exclusion - what is foreign earned income",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-what-is-foreign-earned-income",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Foreign earned income exclusion",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Foreign earned income exclusion - tax home in foreign country",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion-tax-home-in-foreign-country",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Figuring the foreign earned income exclusion",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Revenue Procedure 2026-35 (2027 inflation adjustments), section 3.41 Foreign Earned Income Exclusion",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "IR-2026-133: IRS releases tax inflation adjustments for tax year 2027 (November 5, 2026)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "About Form 673, Statement for Claiming Exemption from Withholding on Foreign Earned Income",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/forms-pubs/about-form-673",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Form 673 (Rev. August 2019)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/pub/irs-pdf/f673.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "About Form W-2, Wage and Tax Statement",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/forms-pubs/about-form-w-2",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Totalization agreements",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/totalization-agreements",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Self-employment tax (Social Security and Medicare taxes)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Form W-9 (Rev. March 2024), Request for Taxpayer Identification Number and Certification",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Backup withholding",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/backup-withholding",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Independent verification December 23, 2026: all sources reopened (HTTP 200). General information, not tax advice. Stack Exchange questions were read only for reader concerns; no facts come from them.",
+    "Source rule and time-basis example ($88,800 x 210/240 = $77,700, arithmetic rechecked): IRS 'What is foreign earned income' page, reviewed 14-Mar-2026.",
+    "FEIE $130,000 (2025) and $132,900 (2026): IRS 'Figuring the FEIE' page (reviewed 14-Mar-2026). FEIE $137,300 for tax year 2027: Rev. Proc. 2026-35 section 3.41 and IR-2026-133 (November 5, 2026) - added in verification; the draft wrongly said no 2027 figure existed. Next: 2028 amount in the autumn 2027 inflation Rev. Proc.",
+    "IRS SE tax example ($100,000 net profit for 2025, SE tax $14,130): 'Figuring the FEIE' page; own check 100,000 x 0.9235 x 15.3% = $14,129.55. Non-excluded income taxed at rates without the exclusion: main IRS FEIE page (reviewed 15-Dec-2026).",
+    "Tax home/abode and 1-year temporary rule: IRS tax home page, reviewed 15-Dec-2026. Bona fide residence (treaty-country condition for resident aliens; not automatic after 1 year) and 330 full days: IRS FEIE page and Pub 54 (12/2025).",
+    "Withholding (default, reasonable-belief exception, Form 673 for US citizens only or own statement, employer must continue if reason to believe not qualifying, other-source pay, US workdays, W-4 Step 3 for FTC, check W-2): Pub 54 (12/2025) ch. 2. Form 673 Rev. August 2019 and contents (test, housing estimate, perjury, notify employer): Form 673 PDF. W-2 requirement: IRS About Form W-2 (reviewed 11-Sep-2026).",
+    "Social Security: Pub 54 ch. 2 American employer definition (partnership wording corrected to 'at least two-thirds of the partners are US residents'), totalization general rule (covered where working; temporarily sent abroad can stay US-only), certificate of coverage from SSA OEIO, foreign statement kept by employer; ch. 3 self-employed covered where they reside. 'In our reading' statements (FICA continues while income tax is excluded; no agreement = possible double contributions) now explicitly qualified by totalization agreements. ssa.gov returned 403 again, so no country list and no 2027 wage base.",
+    "SE tax 15.3% (12.4% + 2.9%), 2026 wage base $184,500, $400 threshold: IRS SE tax page reviewed 27-Nov-2026. Update the wage base to 2027 once an IRS page shows it (nextCheck 2027-01-31).",
+    "W-9 (Rev. March 2024): US person definition, line 5 address. Backup withholding 24%, Form 1099-NEC contractor payments: IRS backup withholding page reviewed 10-Oct-2026. Estimated tax under $1,000 and June 15 extension / interest from April 15: Pub 54 (12/2025)."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

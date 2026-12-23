@@ -107,6 +107,16 @@
             "money/keep-us-phone-number-abroad-bank-codes",
             "money/us-credit-card-foreign-billing-address"
           ]
+        },
+        {
+          "name": "Tax, retirement and residency status",
+          "articles": [
+            "money/working-remotely-for-us-company-abroad-taxes",
+            "money/foreign-bank-w9-us-citizen",
+            "money/state-income-tax-after-moving-abroad",
+            "money/401k-ira-after-moving-abroad",
+            "relocation/green-card-holder-living-abroad"
+          ]
         }
       ],
       "links": [

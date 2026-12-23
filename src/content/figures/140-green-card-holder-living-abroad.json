@@ -1,0 +1,185 @@
+{
+  "article": "140-green-card-holder-living-abroad",
+  "figures": [
+    {
+      "label": "Green card valid entry document limit",
+      "quote": "after a temporary absence of less than 1 year",
+      "value": "less than 1 year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-8/part-211",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by rulemaking"
+    },
+    {
+      "label": "180-day absence rule",
+      "quote": "continuous period in excess of 180 days",
+      "value": "180 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/link/uscode/8/1101?link-type=html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statute (INA 101(a)(13)(C)); changes only by legislation"
+    },
+    {
+      "label": "Re-entry permit validity",
+      "quote": "The permit is valid for two years from issue",
+      "value": "2 years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-8/part-223",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by rulemaking"
+    },
+    {
+      "label": "Re-entry permit one-year limit",
+      "quote": "more than four years in total abroad since becoming a resident or in the last five years",
+      "value": "1-year permit if >4 years abroad in aggregate",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-8/part-223",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by rulemaking"
+    },
+    {
+      "label": "Form I-131 re-entry permit fee",
+      "quote": "sets the Form I-131 re-entry permit fee at $630",
+      "value": "$630",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-8/section-106.2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "USCIS fee rule; fees can be adjusted by rulemaking or inflation adjustment"
+    },
+    {
+      "label": "Form N-470 fee",
+      "quote": "8 CFR 106.2 sets the fee at $420",
+      "value": "$420",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-8/section-106.2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "USCIS fee rule; fees can be adjusted"
+    },
+    {
+      "label": "Form I-407 fee",
+      "quote": "8 CFR 106.2 lists it with \"No fee.\"",
+      "value": "No fee",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-8/section-106.2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-23",
+      "why": "USCIS fee rule; fees can be adjusted"
+    },
+    {
+      "label": "Naturalization continuous residence",
+      "quote": "generally requires five years of continuous residence as a permanent resident, with physical presence for at least half that time",
+      "value": "5 years; half physically present",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/link/uscode/8/1427?link-type=html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statute; changes only by legislation"
+    },
+    {
+      "label": "Naturalization absence thresholds",
+      "quote": "An absence of more than six months but less than a year breaks continuity",
+      "value": "6 months / 1 year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/link/uscode/8/1427?link-type=html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statute; changes only by legislation"
+    },
+    {
+      "label": "Refiling after a year-plus break",
+      "quote": "four years and one day after returning",
+      "value": "4 years + 1 day (5-yr track); 2 years + 1 day (3-yr track)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ecfr.gov/current/title-8/section-316.5",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Regulation; changes only by rulemaking"
+    },
+    {
+      "label": "FEIE physical presence test",
+      "quote": "330 full days abroad in 12 consecutive months",
+      "value": "330 days in 12 months",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Internal Revenue Code"
+    },
+    {
+      "label": "Automatic extension for residents abroad",
+      "quote": "the same automatic extension to June 15 as citizens",
+      "value": "June 15",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Date moves if June 15 falls on a weekend or holiday"
+    },
+    {
+      "label": "Long-term resident test",
+      "quote": "at least 8 taxable years during the 15 ending with the year residency ends",
+      "value": "8 of 15 tax years",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.govinfo.gov/link/uscode/26/877?link-type=html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statute (IRC 877(e)); changes only by legislation"
+    },
+    {
+      "label": "Covered expatriate tax liability threshold 2026",
+      "quote": "More than $211,000",
+      "value": "$211,000 (2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/i8854.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-01",
+      "why": "Inflation-adjusted each year; new figure in the 2027 Form 8854 instructions"
+    },
+    {
+      "label": "Covered expatriate net worth test",
+      "quote": "$2 million or more",
+      "value": "$2 million",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/i8854.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "The IRS states it with no inflation adjustment; recheck yearly"
+    },
+    {
+      "label": "Mark-to-market exclusion 2026",
+      "quote": "with the gain reduced by $910,000 for 2026",
+      "value": "$910,000 (2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/i8854.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-01",
+      "why": "Inflation-adjusted each year"
+    },
+    {
+      "label": "2025 thresholds",
+      "quote": "the IRS page gives $206,000 and $890,000 for 2025",
+      "value": "$206,000 / $890,000 (2025)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "IRS page will add 2026 and later figures"
+    },
+    {
+      "label": "Form 8854 penalty",
+      "quote": "can bring a $10,000 penalty",
+      "value": "$10,000",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Statutory penalty"
+    }
+  ]
+}

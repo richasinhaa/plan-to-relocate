@@ -993,7 +993,7 @@
     "market": "GLOBAL",
     "intent": "informational",
     "immigration": true,
-    "angle": "Employer permission, right to work, tax and social security questions; signpost official sources.",
+    "angle": "The destination side: employer permission, whether you need a work permit or digital-nomad visa where you'll be, local tax and social security questions; signpost official sources. The US payroll and tax side for Americans is article 136 (link it, don't repeat it).",
     "sources": [
       "GOV.UK working abroad",
       "OECD guidance on remote work and tax residence"
@@ -2975,6 +2975,172 @@
     "research": "Stack Exchange question view counts (all-time, 2026-12-22); see the topic's evidence list. No search-volume data.",
     "evidence": [
       "https://money.stackexchange.com/questions/7655 (26,455 views)"
+    ]
+  },
+  {
+    "n": 136,
+    "wave": 9,
+    "pillar": "MONEY",
+    "title": "Working remotely for a US company while living abroad: taxes, withholding and the FEIE",
+    "slug": "working-remotely-for-us-company-abroad-taxes",
+    "keyword": "working remotely for us company while living abroad taxes",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "The US payroll and tax side only: what a US employer should do about withholding (W-4, W-2) when an employee lives abroad, whether wages paid by a US company can qualify for the foreign earned income exclusion (Form 2555, bona fide residence and physical presence tests), contractors and self-employment tax, Social Security and totalization agreements. Not the destination country's work permits or tax (roadmap 48 and country pages).",
+    "sources": [
+      "IRS Pub 54 (current year); IRS foreign earned income exclusion pages; IRS self-employment tax for US citizens abroad; IRS totalization agreements page; Form W-4/W-9 instructions"
+    ],
+    "links": [
+      "/money/us-taxes-americans-abroad/",
+      "/relocation/moving-abroad-from-usa-checklist/"
+    ],
+    "secondary": [
+      "us employer withholding while living abroad",
+      "do i qualify for feie working for us company",
+      "w-9 working for us company living abroad",
+      "us citizen independent contractor abroad self-employment tax"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-22); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://money.stackexchange.com/questions/22797 (31,559 views)",
+      "https://expatriates.stackexchange.com/questions/2730 (14,410 views)",
+      "https://expatriates.stackexchange.com/questions/2507 (8,721 views)",
+      "https://money.stackexchange.com/questions/57256 (8,718 views)",
+      "https://money.stackexchange.com/questions/108871 (330 views)"
+    ]
+  },
+  {
+    "n": 137,
+    "wave": 9,
+    "pillar": "MONEY",
+    "title": "Why a foreign bank asks Americans for a W-9, and what happens if you don't send it",
+    "slug": "foreign-bank-w9-us-citizen",
+    "keyword": "foreign bank asking for w-9 us citizen",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "The foreign bank's side of FATCA: why banks abroad must identify US persons, what the W-9 (or the bank's own self-certification) asks for and why it's W-9 not W-8BEN for a citizen, joint accounts with a non-American spouse, what the bank reports and to whom, and what happens if you refuse. Not the US bank's side (122) or FBAR/Form 8938 detail (106).",
+    "sources": [
+      "IRS FATCA pages and FAQs; Form W-9 and W-8BEN instructions (current revisions); Treasury FATCA intergovernmental agreements list"
+    ],
+    "links": [
+      "/money/keep-us-bank-account-abroad/",
+      "/money/us-taxes-americans-abroad/"
+    ],
+    "secondary": [
+      "why does my bank need a w9 fatca",
+      "bank abroad refused account because american",
+      "w-9 vs w-8ben for us citizen abroad",
+      "joint account with non-american spouse w-9"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-22); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://expatriates.stackexchange.com/questions/5615 (10,487 views)",
+      "https://expatriates.stackexchange.com/questions/13368 (3,115 views)",
+      "https://expatriates.stackexchange.com/questions/1244 (2,508 views)",
+      "https://expatriates.stackexchange.com/questions/6004 (913 views)",
+      "https://expatriates.stackexchange.com/questions/9927 (433 views)"
+    ]
+  },
+  {
+    "n": 138,
+    "wave": 9,
+    "pillar": "MONEY",
+    "title": "Do you still owe state income tax after you move abroad? How California, New York, Virginia and other states decide",
+    "slug": "state-income-tax-after-moving-abroad",
+    "keyword": "do i have to pay state taxes if i live abroad",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "The multi-state deep page: how domicile and statutory residency work, what California (FTB Pub 1031 and the safe harbor), New York, Virginia, New Mexico and South Carolina say about people living abroad, how to show you've left (the facts states look at), foreign income and state returns, part-year returns, and moving to a no-income-tax state first. 121 keeps a short paragraph and links here.",
+    "sources": [
+      "California FTB Pub 1031 and residency pages; New York DTF residency pages; Virginia Tax residency pages; New Mexico and South Carolina revenue department residency pages (all dated)"
+    ],
+    "links": [
+      "/relocation/moving-abroad-from-usa-checklist/",
+      "/money/us-taxes-americans-abroad/"
+    ],
+    "secondary": [
+      "california tax residency after moving abroad",
+      "how to prove you left california ftb",
+      "is foreign income subject to state tax",
+      "move to no-income-tax state before moving abroad"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-22); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://money.stackexchange.com/questions/84383 (17,850 views)",
+      "https://money.stackexchange.com/questions/19046 (4,159 views)",
+      "https://expatriates.stackexchange.com/questions/771 (2,731 views)",
+      "https://money.stackexchange.com/questions/13552 (2,738 views)",
+      "https://money.stackexchange.com/questions/108209 (1,503 views)"
+    ]
+  },
+  {
+    "n": 139,
+    "wave": 9,
+    "pillar": "MONEY",
+    "title": "What happens to your 401(k) and IRA when you move abroad: keep it, contribute, roll over or cash out",
+    "slug": "401k-ira-after-moving-abroad",
+    "keyword": "what happens to my 401k if i move abroad",
+    "market": "US",
+    "intent": "informational",
+    "immigration": false,
+    "angle": "US retirement accounts for people leaving the US (citizens and departing visa holders): keeping a 401(k) with a foreign address, IRA contributions and the compensation rule when you exclude income with the FEIE, early-withdrawal tax and its exceptions, withholding on distributions to nonresidents, whether a 401(k) can be moved to another country, and what tax treaties (Canada, UK) say about pensions. Not UK pensions (roadmap 56).",
+    "sources": [
+      "IRS retirement topics pages (early distributions, rollovers, IRA contribution limits); IRS Pub 590-A and 590-B; IRS Pub 54; US-Canada and US-UK tax treaty pension articles (treaty texts on irs.gov or treasury.gov)"
+    ],
+    "links": [
+      "/money/us-taxes-americans-abroad/",
+      "/money/pensions-moving-abroad/"
+    ],
+    "secondary": [
+      "can i contribute to ira while living abroad",
+      "withdraw 401k after leaving us non resident",
+      "move 401k to another country",
+      "should i contribute to 401k if i plan to move abroad"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-22); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://money.stackexchange.com/questions/2303 (13,640 views)",
+      "https://expatriates.stackexchange.com/questions/591 (7,085 views)",
+      "https://money.stackexchange.com/questions/108669 (1,819 views)",
+      "https://money.stackexchange.com/questions/56312 (1,181 views)",
+      "https://money.stackexchange.com/questions/6290 (807 views)",
+      "https://money.stackexchange.com/questions/86134 (635 views)",
+      "https://money.stackexchange.com/questions/107207 (419 views)"
+    ]
+  },
+  {
+    "n": 140,
+    "wave": 9,
+    "pillar": "RELOCATION",
+    "title": "How long can a green card holder stay outside the US? Re-entry permits, absences and your tax status",
+    "slug": "green-card-holder-living-abroad",
+    "keyword": "how long can a green card holder stay outside the us",
+    "market": "US",
+    "intent": "informational",
+    "immigration": true,
+    "angle": "For permanent residents moving abroad: what USCIS says about absences (under a year, a year or more, the re-entry permit and Form I-131, the returning resident visa), how long absences affect naturalization continuity, giving up status (Form I-407), and the tax side (still a US tax resident until status ends, long-term resident rules and Form 8854). Facts from USCIS, State Department and IRS only; no advice on individual cases.",
+    "sources": [
+      "USCIS International travel as a permanent resident; USCIS Form I-131 and I-407 pages; State Department returning resident (SB-1) page; IRS pages on green card holders, expatriation and Form 8854"
+    ],
+    "links": [
+      "/relocation/moving-abroad-from-usa-checklist/",
+      "/money/us-taxes-americans-abroad/",
+      "/money/first-year-green-card-tax-return/"
+    ],
+    "secondary": [
+      "green card holder living abroad taxes",
+      "re-entry permit before moving abroad",
+      "can green card be denied after 6 months abroad",
+      "surrender green card at border"
+    ],
+    "research": "Stack Exchange question view counts (all-time, 2026-12-22); see the topic's evidence list. No search-volume data.",
+    "evidence": [
+      "https://expatriates.stackexchange.com/questions/8411 (4,246 views)",
+      "https://expatriates.stackexchange.com/questions/27416 (3,008 views)",
+      "https://expatriates.stackexchange.com/questions/19586 (5,185 views)"
     ]
   }
 ]

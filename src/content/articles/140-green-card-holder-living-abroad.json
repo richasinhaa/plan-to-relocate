@@ -1,0 +1,162 @@
+{
+  "n": 140,
+  "pillar": "RELOCATION",
+  "slug": "green-card-holder-living-abroad",
+  "title": "180 days, one year, two years: how long a green card holder can stay outside the US, and when the IRS still counts you as resident",
+  "primaryKeyword": "how long can a green card holder stay outside the us",
+  "secondaryKeywords": [
+    "green card holder living abroad taxes",
+    "re-entry permit before moving abroad",
+    "can green card be denied after 6 months abroad",
+    "surrender green card at border",
+    "returning resident visa SB-1",
+    "Form I-407 abandonment tax"
+  ],
+  "metaTitle": "Green card absences: 180-day, 1-year and re-entry rules",
+  "metaDescription": "How long can a green card holder stay outside the US? The 180-day and one-year rules, the re-entry permit, Form I-407 and the tax side.",
+  "summary": "- A green card works as a re-entry document only after an absence of less than one year (8 CFR 211.1); after 180 days away you are treated as seeking admission again.\n- A re-entry permit (Form I-131, filed from inside the US) lasts up to two years and stops a long absence alone counting as abandonment; in our reading it does not protect your naturalization clock.\n- Absences of more than six months can break continuity for citizenship; a year or more breaks it unless Form N-470 applies.\n- You stay a US tax resident while you hold the card, and long-term residents who give it up may owe the expatriation tax and must file Form 8854.",
+  "body": "A green card works as your ticket back into the country only after an absence of less than one year. That limit sits in federal regulation, [8 CFR 211.1(a)(2)](https://www.ecfr.gov/current/title-8/part-211), and it is the hard edge behind the question of how long a green card holder can stay outside the US. Two softer lines come earlier: after 180 days away the law treats you as seeking admission again, and after more than six months the clock toward citizenship can break. None of these dates is, by itself, the same as abandoning permanent residence, which the statute lists as a separate matter.\n\nThis page is for lawful permanent residents moving abroad. It does not cover refugee travel documents, advance parole, removing conditions on residence, or your new country's rules. US citizens will find more in our [Americans moving abroad series](/guides/americans-moving-abroad/).\n\nWe read the regulations on eCFR, the Immigration and Nationality Act on govinfo.gov, and IRS pages on December 23, 2026. USCIS and State Department pages refused our requests that day, so the immigration rules below come from the law itself. Check USCIS's current travel guidance for permanent residents before you book anything.\n\n## Under 180 days, over 180 days, a year or more\n\n| Length of one trip | Document the law expects on return | What else changes |\n|---|---|---|\n| Up to 180 days | Your green card (Form I-551) | Generally not treated as \"seeking an admission\" |\n| 181 days to just under a year | Your green card still works | Treated as an applicant for admission; over six months can break naturalization continuity |\n| One year or more | A valid re-entry permit (Form I-327) or a returning resident visa | The card alone is no longer an accepted entry document; naturalization continuity breaks unless Form N-470 applies |\n\nThe 180-day line comes from section 101(a)(13)(C) of the Immigration and Nationality Act, [8 U.S.C. 1101(a)(13)(C)](https://www.govinfo.gov/link/uscode/8/1101?link-type=html). A returning permanent resident is not regarded as seeking an admission unless one of six conditions applies, and one is having \"been absent from the United States for a continuous period in excess of 180 days.\"\n\nAbandoning status is a separate item on that same list. In our reading, the statute does not end your status at 180 days or at six months: a long trip changes whether you are treated as seeking admission, not whether you are still a resident.\n\n## How long a green card holder can stay outside the US on the card alone\n\nUnder 8 CFR 211.1(a)(2), an unexpired green card is an accepted entry document for a returning resident \"after a temporary absence of less than 1 year.\" Section 211.3 treats the card as unexpired if you board before the first anniversary of the day you left, on a trip that comes to the US without a break.\n\nTwo words carry weight: \"temporary,\" and the regulation's phrase \"unrelinquished lawful permanent residence.\" The rule covers a temporary absence from a residence you have not given up, so an unexpired card does not by itself settle whether a trip was temporary.\n\nSo can a green card be denied after 6 months abroad? The card does not stop being an entry document at six months. After 180 days you are treated as seeking admission, as above, and abandonment is a separate question. IRS [Publication 519](https://www.irs.gov/publications/p519) (2025 edition) describes abandonment as either initiated by you or by USCIS or a consular officer, in which case it takes effect with a final administrative order, or a court order if appealed.\n\n## Form I-131 and a re-entry permit before moving abroad\n\nA re-entry permit lets a permanent resident apply for admission on return \"without the necessity of obtaining a returning resident visa,\" under 223.1(a) of [8 CFR part 223](https://www.ecfr.gov/current/title-8/part-223). You apply on Form I-131, Application for Travel Document.\n\n- **File from inside the US.** Section 223.2(b)(1) requires you to be in the United States, in resident status, when you file. Leaving before a decision \"will not affect the application\" (223.2(d)), but read the Form I-131 instructions for any appointment USCIS schedules after filing.\n- **Two years, at most.** The permit is valid for two years from issue (223.3(a)(1)). If you have spent more than four years in total abroad since becoming a resident or in the last five years, whichever is less, it is generally limited to one year (223.2(c)(2)).\n- **No extensions, no stacking.** A permit \"may not be extended\" (223.3(c)), and a new one is refused while an earlier one is valid unless you returned it or it was lost (223.2(c)(1)).\n- **What it protects.** With a valid permit you are not \"deemed to have abandoned status based solely on the duration\" of the absence (223.3(d)(1)). Other evidence that you have moved for good still counts.\n- **What it costs.** 8 CFR 106.2(a)(7)(iii), as shown on eCFR on December 23, 2026, sets the Form I-131 re-entry permit fee at $630. Confirm on USCIS's fee page before filing.\n\n## Past a year without a permit: the returning resident visa\n\nIf you stay out a year or more without a valid permit, the State Department's route back is the returning resident special immigrant visa, listed as symbol SB1 in [22 CFR 42.11](https://www.ecfr.gov/current/title-22/section-42.11). Under [22 CFR 42.22](https://www.ecfr.gov/current/title-22/section-42.22), the consular officer must be satisfied that you were a permanent resident when you left, that you left intending to return and have not abandoned that intention, and that any \"protracted\" stay on a temporary visit was caused by reasons beyond your control and for which you were not responsible.\n\nThe third condition is the hard one. In our reading, a stay you extended by choice, such as for a job you decided to take abroad, is difficult to describe as beyond your control.\n\n8 CFR 211.1(b)(3) also lets a returning resident with \"good cause\" for lacking a valid document ask the port-of-entry officer for a discretionary waiver, on the designated form with a fee.\n\n## Six months away and the citizenship clock\n\n[8 U.S.C. 1427](https://www.govinfo.gov/link/uscode/8/1427?link-type=html) generally requires five years of continuous residence as a permanent resident, with physical presence for at least half that time. An absence of more than six months but less than a year breaks continuity unless you show you did not abandon your US residence; one of a year or more breaks it.\n\n[8 CFR 316.5](https://www.ecfr.gov/current/title-8/section-316.5) lists evidence that can rebut the six-to-twelve-month presumption: you kept your US job, your immediate family stayed, you kept full access to your US home, or you did not work abroad. After a break of a year or more, someone on the five-year track can file four years and one day after returning; on the three-year track, two years and one day.\n\nIn our reading, a re-entry permit does not protect this clock: part 223 speaks only to abandonment, and neither section 1427 nor 316.5 mentions it. The naturalization tool is Form N-470, Application to Preserve Residence for Naturalization Purposes. Under section 1427(b) it covers people working abroad for the US government, a recognized American research institution, certain American firms or their majority-owned subsidiaries, or certain international organizations, after at least one uninterrupted year living in the US. It must be filed before a continuous year abroad, and 8 CFR 106.2 sets the fee at $420.\n\n## Green card holder living abroad: taxes follow the card\n\nUnder the IRS [green card test](https://www.irs.gov/individuals/international-taxpayers/alien-residency-green-card-test), holding a green card at any time in a calendar year makes you a resident for federal tax, and you stay one until you give up status in writing to USCIS, or USCIS or a federal court ends it. The IRS page on [US citizens and resident aliens abroad](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad) says resident aliens living abroad, which includes green card holders, are taxed on worldwide income and get the same automatic extension to June 15 as citizens.\n\nOur guide to [US taxes for Americans abroad](/money/us-taxes-americans-abroad/) covers filing thresholds, the FBAR and Form 8938, which apply to resident aliens too. Two points are specific to green card holders:\n\n- **The foreign earned income exclusion has a narrower door.** The IRS [exclusion page](https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion) lets a resident alien use the physical presence test (330 full days abroad in 12 consecutive months), but the bona fide residence test only if they are a citizen or national of a country with a US income tax treaty.\n- **A treaty tie-breaker has side effects.** Publication 519 says a dual resident treated as a resident of another country under a treaty tie-breaker is treated as a nonresident alien in figuring US income tax. But 8 CFR 316.5(c)(2) says a permanent resident who claims nonresident status for tax exemptions raises a rebuttable presumption of having \"relinquished the privileges of permanent resident status,\" and Publication 519 warns that a resident who fails to file as one \"may be regarded as having abandoned status.\" For long-term residents, the tie-breaker can also trigger the exit rules below.\n\nNew residents should see our [first-year green card tax return](/money/first-year-green-card-tax-return/) guide; for state ties and retirement accounts, see [state income tax after moving abroad](/money/state-income-tax-after-moving-abroad/) and [a 401(k) or IRA after moving abroad](/money/401k-ira-after-moving-abroad/).\n\n## Can you surrender a green card at the border? Form I-407 and the tax date\n\nForm I-407, Record of Abandonment of Lawful Permanent Resident Status, ends permanent residence on purpose; 8 CFR 106.2 lists it with \"No fee.\" Publication 519 says status is abandoned for tax purposes when you file Form I-407, or a letter stating your intent, with your green card attached, with USCIS or a US consular officer. The [2026 Instructions for Form 8854](https://www.irs.gov/pub/irs-pdf/i8854.pdf), dated August 18, 2026, give a long-term resident's termination date as the day they filed Form I-407 \"with a U.S. consular or immigration officer.\" Neither describes a border procedure; check USCIS's Form I-407 page before handing in a card.\n\nBy mail, Publication 519 asks for certified mail with return receipt (or the foreign equivalent) and proof of mailing and receipt. Until you have that proof, the IRS still treats you as a resident alien, even if USCIS would not accept a card that is over 10 years old or after a long absence.\n\n## The 8-in-15 count and Form 8854\n\nUnder 26 U.S.C. 877(e), a \"long-term resident\" was a lawful permanent resident in at least 8 taxable years during the 15 ending with the year residency ends. Count tax years, not anniversaries; years spent as a treaty resident elsewhere without waiving treaty benefits don't count. The IRS [expatriation tax page](https://www.irs.gov/individuals/international-taxpayers/expatriation-tax) says sections 877 and 877A apply to long-term residents who end US resident status.\n\nA long-term resident who ends residency attaches Form 8854 to that year's return. Under the 2026 instructions, you are a \"covered expatriate\" for a 2026 expatriation if any one of these applies:\n\n| Test | 2026 figure (Form 8854 instructions) |\n|---|---|\n| Average annual net income tax, 5 prior tax years | More than $211,000 |\n| Net worth on the expatriation date | $2 million or more |\n| Certification of 5 years of tax compliance | Not made on Form 8854 |\n\nCovered expatriates are taxed as if they sold their property the day before expatriating, with the gain reduced by $910,000 for 2026; the IRS page gives $206,000 and $890,000 for 2025. We found no 2027 figures from the IRS on December 23, 2026. Not filing Form 8854 when required can bring a $10,000 penalty.\n\n## Four decisions to make before the flight out\n\n1. Will any single trip pass 180 days, or one year?\n2. If it might pass a year, have you filed Form I-131 while still in the US?\n3. Do you care about your naturalization date, and do you qualify for Form N-470?\n4. Will you keep filing as a US resident, or end status in writing with Form I-407?\n\nOur [moving abroad from the USA checklist](/relocation/moving-abroad-from-usa-checklist/) and [keeping a US bank account abroad](/money/keep-us-bank-account-abroad/) cover the rest.\n\n*Rules change often. Check the official page before you apply; this is general information, not immigration advice.*",
+  "faqs": [
+    {
+      "q": "Does a green card expire if I live abroad for more than a year?",
+      "a": "The card's printed date doesn't change, but under 8 CFR 211.1 it is only an accepted entry document after an absence of less than one year. Past that point you would generally need a valid re-entry permit or a returning resident (SB1) visa from a US consulate. Whether you still hold permanent resident status is a separate question: 8 U.S.C. 1101(a)(13)(C) lists abandonment apart from length of absence, and the returning resident rule asks whether you left intending to return."
+    },
+    {
+      "q": "Can I apply for a re-entry permit from outside the US?",
+      "a": "No. 8 CFR 223.2(b)(1) says you must be in the United States, in permanent resident status, when you file Form I-131 for a re-entry permit. The same regulation says leaving before USCIS decides does not affect the application. Read the current Form I-131 instructions for any appointment you must attend after filing, and plan your departure around it."
+    },
+    {
+      "q": "Do I have to file US taxes as a green card holder living abroad?",
+      "a": "Under the IRS green card test you are a resident for federal tax in any year you hold the card, wherever you live, and resident aliens are taxed on worldwide income. That lasts until you give up status in writing or it is terminated. Claiming nonresident status instead can, under 8 CFR 316.5(c)(2), raise a presumption that you have given up permanent residence. This is general information; a tax professional can apply it to your case."
+    },
+    {
+      "q": "Does a re-entry permit keep my path to citizenship on track?",
+      "a": "In our reading, no. The re-entry permit regulation (8 CFR 223.3(d)(1)) only says an absence won't count as abandonment solely because of its length. Naturalization continuity is governed by 8 U.S.C. 1427(b): more than six months away can break it, and a year or more breaks it. Form N-470 preserves residence only for certain employees of the US government, research institutions, American firms and international organizations."
+    },
+    {
+      "q": "Is surrendering a green card the same as the exit tax?",
+      "a": "No, but one can trigger the other. Filing Form I-407 ends permanent residence. If you were a permanent resident in at least 8 of the last 15 tax years, the IRS treats you as a long-term resident who has expatriated, so you file Form 8854 with that year's return. You owe the mark-to-market tax only if you are a covered expatriate under the income, net worth or compliance tests."
+    }
+  ],
+  "sources": [
+    {
+      "title": "8 CFR part 211, Documentary requirements: immigrants; waivers",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "url": "https://www.ecfr.gov/current/title-8/part-211",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "8 CFR part 223, Reentry permits, refugee travel documents, and advance parole documents",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "url": "https://www.ecfr.gov/current/title-8/part-223",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "8 CFR 316.5, Residence in the United States",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "url": "https://www.ecfr.gov/current/title-8/section-316.5",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "8 CFR 106.2, Fees",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "url": "https://www.ecfr.gov/current/title-8/section-106.2",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "22 CFR 42.22, Returning resident aliens",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "url": "https://www.ecfr.gov/current/title-22/section-42.22",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "22 CFR 42.11, Classification symbols",
+      "publisher": "eCFR (Office of the Federal Register)",
+      "url": "https://www.ecfr.gov/current/title-22/section-42.11",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "8 U.S.C. 1101, Definitions (United States Code, 2025 edition)",
+      "publisher": "govinfo, US Government Publishing Office",
+      "url": "https://www.govinfo.gov/link/uscode/8/1101?link-type=html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "8 U.S.C. 1427, Requirements of naturalization (United States Code, 2025 edition)",
+      "publisher": "govinfo, US Government Publishing Office",
+      "url": "https://www.govinfo.gov/link/uscode/8/1427?link-type=html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "26 U.S.C. 877, Expatriation to avoid tax (United States Code, 2025 edition)",
+      "publisher": "govinfo, US Government Publishing Office",
+      "url": "https://www.govinfo.gov/link/uscode/26/877?link-type=html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "U.S. tax residency: green card test",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/alien-residency-green-card-test",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Publication 519 (2025), U.S. Tax Guide for Aliens",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/publications/p519",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "U.S. citizens and resident aliens abroad",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Foreign earned income exclusion",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Expatriation tax",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/expatriation-tax",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Instructions for Form 8854 (2026)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/pub/irs-pdf/i8854.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": true,
+  "factCheckNotes": [
+    "Verification pass 2026-12-23: uscis.gov (travel page, G-1055) returned HTTP 403 and travel.state.gov (returning resident page) a Cloudflare block; not used. All immigration facts are from eCFR and govinfo (US Code 2025 edition) text; the article names no USCIS page title it could not open.",
+    "eCFR text read via the renderer API (public pages load text by script): https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-8?part=211, ?part=223, ?section=316.5, ?section=106.2; title-22?section=42.22 and ?section=42.11 (SB1 = Returning Resident, INA 101(a)(27)(A)).",
+    "Fees confirmed in current 8 CFR 106.2 on 2026-12-23: (a)(7)(iii) Advance Parole, Reentry Permit and other travel documents $630; (a)(20) Form I-407 No fee; N-470 $420 (Form N-470 entry under the N forms). Recheck 106.2 and the USCIS fee page when it opens; fees change by rule.",
+    "IRS: 2026 Form 8854 instructions (dated Aug 18, 2026): >$211,000 average tax, $2 million net worth, $910,000 exclusion, $10,000 penalty, I-407 'with a U.S. consular or immigration officer'. Expatriation tax page (reviewed Oct 4, 2026): $206,000 and $890,000 for 2025. No 2027 figures yet; expect 2027 Form 8854 instructions around August 2027. Green card test page reviewed Dec 15, 2026.",
+    "'In our reading' statements (kept, softened): 180+ days changes whether you are treated as seeking admission, not status (abandonment is a separate item in 1101(a)(13)(C)); a re-entry permit does not protect the naturalization clock (part 223 speaks only to abandonment; 1427 and 316.5 don't mention it); a stay extended by choice, e.g. a chosen job abroad, is difficult to describe as beyond your control under 22 CFR 42.22(a)(3). Removed the unsupported 'serious illness' example and statements about what officers will look at.",
+    "Pub 519 tie-breaker passage applies to dual-resident taxpayers generally; worded that way. Removed unused source 'About Form 8854'; added 22 CFR 42.11 for the SB1 symbol."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

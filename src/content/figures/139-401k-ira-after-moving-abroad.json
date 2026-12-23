@@ -1,0 +1,145 @@
+{
+  "article": "139-401k-ira-after-moving-abroad",
+  "figures": [
+    {
+      "label": "IRA limit 2026",
+      "quote": "gives $7,500 for 2026, or $8,600 if you're 50 or older",
+      "value": "$7,500 / $8,600 (50+), 2026",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Inflation-adjusted yearly; IRS announces next year's limits each fall"
+    },
+    {
+      "label": "IRA limit and catch-up 2027",
+      "quote": "the limit stays at $7,500 and the age-50 catch-up stays at $1,100",
+      "value": "$7,500 + $1,100, 2027",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Inflation-adjusted yearly; 2028 figures expected fall 2027"
+    },
+    {
+      "label": "401(k) deferral limit 2026/2027",
+      "quote": "$24,500 for 2026 and $25,500 for 2027",
+      "value": "$24,500 (2026) / $25,500 (2027)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Inflation-adjusted yearly"
+    },
+    {
+      "label": "FEIE cap 2026",
+      "quote": "at $132,900 per person",
+      "value": "$132,900 (tax year 2026)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Inflation-adjusted yearly; the 2027 amount is tracked separately"
+    },
+    {
+      "label": "FEIE cap 2027",
+      "quote": "for 2027 the cap is $137,300",
+      "value": "$137,300 (tax year 2027)",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Inflation-adjusted yearly; 2028 amount due in the IRS fall 2027 release"
+    },
+    {
+      "label": "Excess IRA contribution tax",
+      "quote": "taxed at 6% a year while they stay in the account",
+      "value": "6% a year",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p590a",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Internal Revenue Code"
+    },
+    {
+      "label": "Early distribution additional tax",
+      "quote": "10% additional tax on early distributions, generally those taken before age 59½",
+      "value": "10% before 59½",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/taxtopics/tc558",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in IRC section 72(t)"
+    },
+    {
+      "label": "Separation-from-service age",
+      "quote": "after reaching age 55",
+      "value": "Age 55",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/taxtopics/tc558",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in IRC section 72(t)"
+    },
+    {
+      "label": "Withholding nonperiodic default",
+      "quote": "| Nonperiodic payment, such as an IRA withdrawal on demand | 10% |",
+      "value": "10% default; generally not below 10% if delivered abroad",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/fw4r.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "Form W-4R is revised each year; check the 2028 revision"
+    },
+    {
+      "label": "Withholding eligible rollover distribution",
+      "quote": "| Eligible rollover distribution from a 401(k), paid to you | 20% | No |",
+      "value": "20%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-pdf/fw4r.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-01",
+      "why": "Set in the Internal Revenue Code; recheck with next W-4R"
+    },
+    {
+      "label": "Nonresident alien pension withholding",
+      "quote": "generally subject to 30% withholding, or a lower treaty rate",
+      "value": "30% or treaty rate",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/publications/p519",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-23",
+      "why": "Statutory rate; recheck with the 2026 Pub 519"
+    },
+    {
+      "label": "Rollover window",
+      "quote": "must go back in within 60 days",
+      "value": "60 days",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Set in the Internal Revenue Code"
+    },
+    {
+      "label": "Canada treaty cap on periodic pensions",
+      "quote": "no more than 15% of the gross amount",
+      "value": "15%",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.irs.gov/pub/irs-trty/canada.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Treaty text; changes only by protocol"
+    },
+    {
+      "label": "CA nonresident retirement income date",
+      "quote": "received after December 31, 1995",
+      "value": "After Dec 31, 1995",
+      "asOf": "2026-12-23",
+      "sourceUrl": "https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-23",
+      "why": "Federal law date; rarely changes"
+    }
+  ]
+}

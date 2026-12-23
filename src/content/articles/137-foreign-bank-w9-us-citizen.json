@@ -1,0 +1,114 @@
+{
+  "n": 137,
+  "pillar": "MONEY",
+  "slug": "foreign-bank-w9-us-citizen",
+  "title": "Why is a foreign bank asking a US citizen for a W-9? What FATCA makes it collect, and what refusing costs",
+  "primaryKeyword": "foreign bank asking for w-9 us citizen",
+  "secondaryKeywords": [
+    "why does my bank need a w9 fatca",
+    "bank abroad refused account because american",
+    "w-9 vs w-8ben for us citizen abroad",
+    "joint account with non-american spouse w-9",
+    "fatca model 1 vs model 2 reporting"
+  ],
+  "metaTitle": "W-9 letter from your bank abroad: FATCA, spouses, refusals",
+  "metaDescription": "A foreign bank asking a US citizen for a W-9 is meeting FATCA rules. What the form covers, W-9 vs W-8BEN, joint accounts and what happens if you refuse.",
+  "summary": "- FATCA requires banks outside the US to identify and report US account holders or face 30% withholding on certain US-source payments; the W-9 is how they document you.\n- US citizens, including dual citizens who have never lived in the US, use a W-9, not a W-8BEN; under agreements such as the US–Portugal one, a US birthplace is one of the indicia a bank searches for.\n- At a foreign bank, every US holder of a joint account gives a W-9, and each is attributed the full balance; a non-American spouse documents their own status separately.\n- Refusing doesn't stop reporting: under the US–Portugal agreement, for example, an account with uncured US indicia is treated as US reportable, and closing or refusing accounts is the bank's own decision.",
+  "body": "Your bank in Buenos Aires, Lyon or Toronto wants a signed IRS Form W-9, and the letter cites FATCA. It isn't the IRS contacting you, and it isn't an accusation. A foreign bank asking a US citizen for a W-9 is collecting the proof it needs to report your account to the US, because under the Foreign Account Tax Compliance Act that reporting is how a bank avoids a US withholding tax on payments it receives from the US.\n\nThis page explains the bank's side: what FATCA asks of banks outside the US, what the W-9 (or the bank's own form) asks for, why a citizen gets a W-9 rather than a W-8BEN, how joint accounts with a non-American spouse are handled, what the bank reports, and what happens if you say no. It is written for US citizens abroad and for green card holders, who count as US persons for these forms. It doesn't cover your own reporting, the FBAR and Form 8938, which are in our [guide to US taxes for Americans living abroad](/money/us-taxes-americans-abroad/), or the US bank you left behind, which is the subject of our page on [keeping a US bank account abroad](/money/keep-us-bank-account-abroad/). Sources are IRS and Treasury pages we read on December 23, 2026. This is general information, not tax or legal advice.\n\n## What FATCA asks a bank outside the US to do\n\nFATCA was passed in 2010 as part of the HIRE Act. The [IRS FATCA page](https://www.irs.gov/businesses/corporations/foreign-account-tax-compliance-act-fatca) (reviewed September 24, 2026) says it generally requires foreign financial institutions to report on assets held by their US account holders or face withholding on certain payments. The [IRS page for foreign financial institutions](https://www.irs.gov/businesses/corporations/information-for-foreign-financial-institutions) (reviewed December 1, 2026) puts that withholding at 30% on certain US-source payments to institutions that neither register nor agree to report, unless they are exempt. Banks, custodians, investment funds and some insurers all count as foreign financial institutions.\n\nSo the pressure runs from the US to your bank, not from your bank to you. A bank that wants to receive US-source payments without that withholding has to find its American customers. The W-9 is how it documents them.\n\n## Model 1 or Model 2: who your bank reports to\n\nTreasury's table lists 114 jurisdictions, from agreements in force to ones only signed or agreed in substance, and the model each chose decides where your data goes first. The [Treasury FATCA page](https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act) lists every jurisdiction and its status. A few examples from that table, as listed on December 23, 2026:\n\n| Model | How reporting works | Examples from Treasury's list |\n|---|---|---|\n| Model 1 | Bank reports to its own country's tax authority, which passes the data to the IRS | Canada, Mexico, United Kingdom, Germany, France, Spain, Portugal, Australia, United Arab Emirates, Argentina |\n| Model 2 | Bank reports directly to the IRS on Form 8966 | Japan, Austria, Hong Kong, Bermuda; Switzerland's Model 2 agreement is in force, and a Model 1 agreement is listed as signed |\n\nTiming is set agreement by agreement. The US–Portugal Model 1 agreement, which we use as our example text throughout, has the two governments exchange the information annually, [within nine months after the end of the calendar year](https://home.treasury.gov/system/files/131/FATCA-Agreement-Portugal-8-6-2015.pdf) it relates to. Banks reporting straight to the IRS file Form 8966 by March 31 of the following year unless their Model 2 agreement sets another date, according to the [Form 8966 instructions](https://www.irs.gov/instructions/i8966) (December 2026 revision).\n\nYou can check whether your bank is registered using the FFI list search tool linked from the IRS FATCA page. A Global Intermediary Identification Number (GIIN) on that list tells you the institution has registered with the IRS and been approved.\n\n## Why does my bank need a W-9? What the form actually asks for\n\n[Form W-9](https://www.irs.gov/pub/irs-pdf/fw9.pdf) (March 2024 revision) asks for your name, address and taxpayer identification number, which for most people is a Social Security number. By signing, you certify under penalties of perjury that the number is correct and that you are a US citizen or other US person. The form's own instructions say FATCA requires a participating foreign financial institution to report all US account holders that are specified US persons.\n\nA few points that trip people up:\n\n- **The bank's own form counts.** Many banks send a self-certification of their own instead of the IRS form. The W-9 instructions say a US person must use the requester's form if it is substantially similar to the W-9.\n- **The FATCA exemption code box is mostly for organizations.** The codes listed (A through M) cover tax-exempt organizations and retirement plans, governments, banks, brokers and other entities. If you are unsure whether the institution is subject to these requirements, the form says to consult whoever is requesting it.\n- **No Social Security number yet?** The W-9 instructions say to apply for one, write \"Applied For\" in the number box, sign and return the form.\n\n## W-9 vs W-8BEN at a foreign bank for a US citizen, dual nationals included\n\nThe W-8BEN is the form foreign individuals use to show they are not US persons. Its [instructions](https://www.irs.gov/instructions/iw8ben) (October 2021 revision) are blunt: don't use it if you are a US citizen, even if you live outside the United States, or another US person such as a resident alien; use a W-9 instead. A later line on citizenship adds that a US citizen should not complete the W-8BEN even if they hold citizenship in another country as well.\n\nThat is why dual citizens get the W-9 letter even when they have never lived in the US. Banks look for US indicia in their records. The US–Portugal agreement lists them (other countries' agreements can differ in detail, so check yours on Treasury's page): identification as a US citizen or resident, an unambiguous US place of birth, a current US mailing or residence address, a US phone number, standing transfers to a US account, a power of attorney to someone with a US address, or a sole \"in care of\" or \"hold mail\" address. Under that agreement a Portuguese passport alone doesn't clear a US birthplace; the bank needs a self-certification of non-US status, a non-US passport, and either a certificate of loss of US nationality or a reasonable explanation of why the person has none or never acquired US citizenship at birth.\n\nTicking the wrong box isn't a way out. The W-9 carries a $500 civil penalty for a false statement with no reasonable basis that avoids backup withholding, and willful falsification can bring criminal penalties.\n\n## A joint account with a non-American spouse\n\nThis is where foreign banks and US banks genuinely differ. For a joint account that isn't held at a foreign financial institution, the W-9 instructions ask for one form, with the TIN of one owner. For a joint account held at a foreign financial institution, they say each holder who is a US person must provide a W-9. The [requester instructions](https://www.irs.gov/instructions/iw9) (March 2024) tell foreign banks the same thing. Two American spouses opening a joint account in Canada should expect two forms; that is the instruction being followed, not broken.\n\nYour non-American spouse documents their own status, on the bank's own form or a W-8BEN, which the W-8BEN instructions say a foreign bank may request. The account is only treated as foreign-owned if every owner provides a W-8; once any joint owner gives a W-9, the W-8BEN instructions say the account is treated as a US account.\n\nThe Form 8966 instructions say each holder of a jointly held account is attributed the entire balance, with a separate form for each US holder. The Portugal agreement applies the same full-balance rule when adding up accounts against its thresholds. In our reading, the W-9 identifies you as a US holder but doesn't by itself decide whose income the account's interest is for your US return; that follows the normal US tax rules on ownership. If your spouse's money sits in a joint account, get advice on how to report it; our tax guide covers the FBAR, which includes joint accounts.\n\n## What the bank sends, and the $50,000 people read about\n\nFor each US reportable account, Article 2 of the US–Portugal agreement lists what is collected for the exchange: your name, address and US TIN, the account number, the bank's name and identifying number, the balance or value at year-end (or just before closure), and, depending on the account type, gross interest, dividends, other income and sale proceeds credited during the year. The Form 8966 instructions ask for the same core items.\n\nThe $50,000 figure is real but narrower than it sounds. Annex I of the Portugal agreement says that, unless the bank elects otherwise, it need not review, identify or report an individual account that already existed on June 30, 2014 with a balance of $50,000 or less on that date, a pre-existing depository account of $50,000 or less, or a depository account opened from July 1, 2014 unless its balance exceeds $50,000 at the end of a calendar year. For banks filing with the IRS, the Form 8966 instructions describe an exception for individual deposit accounts with a balance under $50,000, unless an election is made to forgo it. Because both let a bank choose not to use the exception, a small salary account can still produce the letter.\n\nNone of this sends you a tax bill. The report is information; whether you owe anything is still settled on your own return.\n\n## If you don't send it: from \"U.S. reportable account\" to a closed account\n\nRefusing doesn't make the account invisible. The consequences depend on the agreement your country signed and the bank's own policy.\n\n- **New accounts under the Portugal agreement.** It requires a self-certification at account opening for accounts outside the small-account exception, and treats a US citizen as US resident for this purpose even if they are tax resident elsewhere. If the self-certification shows you are a US person, the bank must also get one that includes your US TIN, which may be a W-9.\n- **When something changes.** If a change of circumstances gives the bank reason to doubt your original self-certification and it can't get a valid new one, the agreement says it must treat the account as a US reportable account.\n- **Existing accounts with US indicia.** Under the same agreement, an account with US indicia is treated as US reportable unless the bank gets the documents that cure them.\n- **Banks under an IRS agreement directly.** The W-9 requester instructions say a participating foreign financial institution must withhold 30% on US withholdable payments to a \"recalcitrant account holder,\" meaning someone who ignores its documentation requests.\n\nBeyond those rules sits the bank's commercial choice. Nothing in the agreements and IRS instructions we read requires a bank to keep or reject American customers, so whether it accepts US persons is a matter for its own terms.\n\n## Bank abroad refused an account because you're American\n\nIf a bank turns you down, ask for its policy in writing and whether it would open the account once you supply a W-9. Another institution's policy may differ. Keep a working US account in the meantime, if your US bank allows it, so salary and bills aren't stuck. If you are paid by a US employer or US clients, the W-9 they ask for is a different request with different consequences, covered in our page on [working remotely for a US company while abroad](/money/working-remotely-for-us-company-abroad-taxes/).\n\nGreen card holders living overseas face the same bank paperwork plus a separate question about keeping their status; see our page on [green card holders living abroad](/relocation/green-card-holder-living-abroad/). The rest of the pre-departure list is in our [moving abroad from the USA checklist](/relocation/moving-abroad-from-usa-checklist/) and the [Americans moving abroad guide](/guides/americans-moving-abroad/).",
+  "faqs": [
+    {
+      "q": "Is it safe to give a foreign bank my Social Security number on a W-9?",
+      "a": "It is what the form is designed for. FATCA requires the bank to report US account holders with their US taxpayer identification number, and the US–Portugal Model 1 agreement, for example, says the bank must collect it once you are identified as a US person. Hand the form over through the bank's normal secure channels, keep a copy, and check the request is really from your bank before sending anything."
+    },
+    {
+      "q": "Do I need to fill out a W-9 if I'm a dual citizen who has never lived in the US?",
+      "a": "Yes, if you are a US citizen. The W-8BEN instructions say a US citizen should not complete that form even if they live abroad or hold another citizenship, and should use a W-9 instead. A US birthplace in the bank's records is one of the indicia that triggers the request in the first place."
+    },
+    {
+      "q": "My spouse isn't American. Will the bank report our whole joint account?",
+      "a": "Yes. Once any joint owner gives a W-9, the W-8BEN instructions say the account is treated as a US account, and the Form 8966 instructions attribute the entire balance to each US holder. Your spouse documents their own non-US status separately. How the account's income is split on your own US return is a separate question."
+    },
+    {
+      "q": "Can my foreign bank close my account if I refuse to send a W-9?",
+      "a": "The agreements and IRS instructions we read don't require banks to keep or reject US customers, so closure is the bank's own decision under its terms. What the rules do say is that refusing doesn't stop reporting: under the US–Portugal agreement, for example, an account with uncured US indicia is treated as US reportable, and banks under an IRS agreement must withhold 30% on certain US payments to recalcitrant account holders."
+    },
+    {
+      "q": "Does sending the W-9 mean I owe US tax on my foreign account?",
+      "a": "No. The W-9 only documents that you are a US person so the bank can report the account. Whether you owe tax depends on your own return, where foreign tax credits and the foreign earned income exclusion can reduce the bill. Your separate duty to file an FBAR or Form 8938 exists whether or not the bank ever asks for a W-9."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Foreign Account Tax Compliance Act (FATCA)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/businesses/corporations/foreign-account-tax-compliance-act-fatca",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Information for foreign financial institutions",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/businesses/corporations/information-for-foreign-financial-institutions",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Foreign Account Tax Compliance Act: FATCA agreements and understandings by jurisdiction",
+      "publisher": "U.S. Department of the Treasury",
+      "url": "https://home.treasury.gov/policy-issues/tax-policy/foreign-account-tax-compliance-act",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Agreement between the United States of America and the Portuguese Republic to Improve International Tax Compliance and to Implement FATCA",
+      "publisher": "U.S. Department of the Treasury",
+      "url": "https://home.treasury.gov/system/files/131/FATCA-Agreement-Portugal-8-6-2015.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Form W-9 (Rev. March 2024), Request for Taxpayer Identification Number and Certification",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Instructions for the Requester of Form W-9 (03/2024)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/instructions/iw9",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Instructions for Form W-8BEN (10/2021)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/instructions/iw8ben",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Instructions for Form 8966 (12/2026)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/instructions/i8966",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Independent verification December 23, 2026: all 8 sources reopened (HTTP 200). General information, not tax or legal advice. Stack Exchange questions were read only for reader concerns; no facts come from them.",
+    "FATCA basics (2010, HIRE Act): IRS FATCA page (reviewed 24-Sep-2026) and Treasury page. 30% withholding on FFIs that neither register nor agree to report; FFI types; GIIN = registered and approved: IRS FFI page (reviewed 01-Dec-2026).",
+    "Treasury table as of 2026-12-23: total 114 jurisdictions (includes signed and agreement-in-substance). Model 1 in force: Canada, Mexico, UK, Germany, France, Spain, Portugal, Australia, UAE, Argentina. Model 2: Japan (in effect), Austria, Hong Kong, Bermuda (in force). Switzerland: Model 2 in force 6-2-2014, Model 1 'Signed'. Update the table when Switzerland's Model 1 enters into force.",
+    "US-Portugal IGA (Treasury PDF) is used only as an example; every detail from it is attributed to that agreement in the text: Art. 2 information list and annual exchange; Art. 3(5) nine months; Annex I II.A $50,000 (pre-existing accounts as of June 30, 2014; pre-existing depository <= $50,000) and III.A (new depository accounts unless > $50,000 at year-end), each 'unless the bank elects otherwise'; II.B.1 indicia list; II.B.4(a) US-birthplace cure; III.B self-certification at opening, US citizen deemed US resident, change of circumstances; VI.C.1 joint holder attributed entire balance for aggregation.",
+    "Form 8966 instructions (Revised 12/2026, page reviewed 03-Dec-2026): Model 1 FFIs report to their own authority, Model 2 FFIs file Form 8966 with the IRS; due March 31 unless Model 2 IGA sets another date; deposit-account exception under $50,000 unless election to forgo; joint account: separate form per US holder, entire balance attributed to each.",
+    "W-9 (Rev. March 2024): FATCA reporting statement, substantially similar requester form, FATCA codes A-M (consult requester if unsure whether the FFI is subject), 'Applied For', $500 civil penalty, criminal penalty, joint account at FFI = W-9 from each US holder. Requester instructions (03/2024, reviewed 30-Apr-2026): PFFI requests W-9 from each US joint holder; 30% withholding on recalcitrant account holders. W-8BEN instructions (10/2021, reviewed 30-Apr-2026): not for US citizens even if residing abroad or holding another citizenship; FFI may request it; joint account is US account if any owner gives W-9.",
+    "Corrected in verification: opening no longer generalizes bank behavior; 'most countries' replaced by Treasury's count; Model 1 details (indicia, $50,000, refusal consequences) now attributed to the Portugal agreement rather than all Model 1 agreements; $50,000 rule restated with its dates and election; joint-account full-balance attribution sourced to Form 8966 instructions (the IGA rule is for aggregation); W-9 FATCA-code advice matched to the form's wording; removed unsourced claims about how banks behave ('many banks document every customer', 'some close accounts', 'banks with many US customers').",
+    "'In our reading' statements: whose income a joint account's interest is for a US return. Statement that no agreement or IRS instruction we read requires banks to keep or reject US customers is limited to the documents listed."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

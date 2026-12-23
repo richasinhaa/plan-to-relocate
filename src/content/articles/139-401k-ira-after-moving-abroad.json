@@ -1,0 +1,181 @@
+{
+  "n": 139,
+  "pillar": "MONEY",
+  "slug": "401k-ira-after-moving-abroad",
+  "title": "What happens to my 401(k) if I move abroad? Keeping it, IRA contributions, withholding and the Canada and UK treaties",
+  "primaryKeyword": "what happens to my 401k if i move abroad",
+  "secondaryKeywords": [
+    "can i contribute to ira while living abroad",
+    "withdraw 401k after leaving us non resident",
+    "move 401k to another country",
+    "should i contribute to 401k if i plan to move abroad",
+    "ira contribution limit 2027",
+    "401k withholding foreign address"
+  ],
+  "metaTitle": "Your 401(k) and IRA after moving abroad: rules for 2026-27",
+  "metaDescription": "What happens to my 401(k) if I move abroad? Keeping it, the $7,500 IRA limit and the FEIE catch, 10% and 30% withholding, and Canada and UK treaty rules.",
+  "summary": "- Moving abroad doesn't force you to cash out: a 401(k) can usually stay in the plan or roll into an IRA, though the plan's own rules on small balances and foreign addresses apply.\n- The IRA limit is $7,500 for 2026 and 2027 (IRS, IR-2026-136), but foreign wages you exclude with the FEIE don't count as compensation, so excluding everything can mean no IRA contribution.\n- Early withdrawals generally carry a 10% additional tax before 59½ (55 after leaving a job, for workplace plans); living abroad isn't an exception.\n- Payments to a foreign address generally have at least 10% withheld for US citizens (Form W-4R, 2027); nonresident aliens face 30% or a treaty rate (Publication 519).\n- There is no tax-free rollover to a foreign pension; the US-UK and US-Canada treaties limit how the other country taxes US plans and Roth IRAs.",
+  "body": "No federal rule makes you empty a 401(k) or IRA because you move overseas. In most cases the account can stay where it is, keep growing tax-deferred and be drawn on later from abroad. What changes is everything around it: whether you can still pay in, how much is withheld when money goes to a foreign address, whether your new country taxes it, and the 10% additional tax if you cash out early. So what happens to your 401(k) if you move abroad? Often nothing, until you make a choice.\n\nThis page is for US citizens and green-card holders leaving the US, and for visa holders going home with a 401(k) built up here. It covers federal rules from IRS publications and forms read on December 23, 2026, plus what the US treaties with Canada and the UK say. It doesn't cover foreign pensions (see [what happens to your pension when you move abroad](/money/pensions-moving-abroad/)) or your destination's own tax rules, and it isn't tax or investment advice. Federal filing basics are in our guide to [US taxes for Americans living abroad](/money/us-taxes-americans-abroad/).\n\n## What happens to my 401(k) if I move abroad and leave it alone\n\nWhen you leave a job, the IRS page on [retirement plans and termination of employment](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-termination-of-employment) lists four options: leave the money in the plan, roll it into a new employer's plan, take a lump sum, or roll it into an IRA. Moving abroad doesn't take any of them away. The same page warns that an employer may require you to move a small balance out, so a small account may not be allowed to stay.\n\nThe practical limits come from the plan and its provider, not the tax code. Vesting of employer contributions, whether former employees can keep a foreign mailing address, and how payments are made are all set by the plan's own rules. In our reading, three things are worth settling before you fly: the plan's rules for former employees living abroad, online access that will work from overseas, and a US account that can receive payments. Our guide to [keeping a US bank account after you move abroad](/money/keep-us-bank-account-abroad/) explains why some banks restrict them.\n\nIf you're a visa holder and part of an employer match vests after your last day, ask the administrator before you leave how a former employee abroad requests payment.\n\n## Can you contribute to an IRA while living abroad? The compensation test\n\nIRA contributions are capped at the smaller of the annual limit and your taxable compensation. The [IRS contribution limits page](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) gives $7,500 for 2026, or $8,600 if you're 50 or older. For 2027, the IRS announced on November 12, 2026 ([IR-2026-136](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500)) that the limit stays at $7,500 and the age-50 catch-up stays at $1,100.\n\nThe catch for people abroad is the word \"taxable.\" [Publication 590-A](https://www.irs.gov/publications/p590a) (for 2025 returns) says compensation doesn't include amounts you exclude from income, such as foreign earned income and housing costs, nor pension or investment income. Exclude all your foreign wages with the foreign earned income exclusion and you have no compensation for IRA purposes that year. Contributions above your limit are excess contributions, taxed at 6% a year while they stay in the account, according to the same publication.\n\n**Illustrative example (our arithmetic).** The IRS [caps the 2026 exclusion](https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion) at $132,900 per person; for 2027 the cap is $137,300 ([IR-2026-133](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts), November 5, 2026, and Rev. Proc. 2026-35, section 3.41). A single filer under 50 who earns $140,000 abroad in 2026 and excludes the full $132,900 has $7,100 of taxable compensation left, so their 2026 IRA limit is $7,100, not $7,500. Had they earned $120,000 and excluded all of it, the limit would be zero. In our reading, wages you don't exclude, for example because you claim the foreign tax credit on them instead, still count. Which route suits you is a question for a tax professional.\n\nTwo more points. A spouse with no compensation can still contribute on a joint return, based on the other spouse's taxable compensation, according to the contribution limits page. And the income tests for Roth eligibility and the traditional IRA deduction use modified AGI, which Publication 590-A's worksheets build by adding the foreign earned income exclusion back. If you stay on a US payroll abroad, the 401(k) deferral limit is $24,500 for 2026 and $25,500 for 2027 (IR-2026-136), as long as your employer keeps you in the plan.\n\nDeparting visa holders: [Publication 519](https://www.irs.gov/publications/p519) says a nonresident alien needs taxable compensation effectively connected with a US trade or business to take an IRA deduction, so deductible contributions usually end with the US job.\n\n## Cashing out from overseas: income tax, the 10% additional tax and age 55\n\nA distribution from a traditional 401(k) or IRA is generally taxable income, wherever you live. IRS [Topic no. 558](https://www.irs.gov/taxtopics/tc558) (updated November 9, 2026) adds a 10% additional tax on early distributions, generally those taken before age 59½, charged on the taxable part. Exceptions include total and permanent disability, terminal illness and a series of substantially equal periodic payments. For workplace plans, but not IRAs, there's also an exception for distributions after you separate from service with your employer after reaching age 55. Money rolled over to another plan or IRA isn't taxable and escapes the additional tax.\n\nLiving abroad isn't on the exception list. In our reading, a US citizen who cashes out a 401(k) at 40 while living in Spain faces the same federal income tax and 10% additional tax as someone in Ohio, and Spain may want its share too.\n\n## How much is withheld when the payment goes to a foreign address\n\nThe 2027 [Form W-4R](https://www.irs.gov/pub/irs-pdf/fw4r.pdf) sets federal withholding for lump sums and other nonperiodic payments:\n\n| Payment | Default withholding | Can you choose less? |\n|---|---|---|\n| Nonperiodic payment, such as an IRA withdrawal on demand | 10% | Yes, down to 0%, but generally not below 10% if it's delivered outside the US and its territories |\n| Eligible rollover distribution from a 401(k), paid to you | 20% | No |\n\nSo a US citizen abroad generally can't switch off withholding on an IRA withdrawal sent to a foreign address. Withholding isn't the final bill; you settle up on your Form 1040.\n\nNonresident aliens follow different rules, and W-4R tells them not to use the form. Publication 519 says pension distributions to nonresident aliens are generally subject to 30% withholding, or a lower treaty rate, and the payer needs a Form W-8BEN or Form 8233 first. It also answers a common question from people who held work visas: nonresident aliens are taxed only on US-source income and certain income connected with a US business, not on worldwide income. Distributions attributable to contributions for work done in the US after 1986 count as effectively connected income even if you no longer work here, and the payer may withhold at graduated rates on that part.\n\n## Can you move a 401(k) to another country?\n\nNot without it counting as a withdrawal, in our reading. The IRS [rollover chart](https://www.irs.gov/pub/irs-tege/rollover_chart.pdf) lists where a 401(k) can go tax-free: a traditional or Roth IRA, a SIMPLE IRA (after two years), a SEP-IRA, a governmental 457(b), another qualified plan, a 403(b) or a designated Roth account. Every destination is a US arrangement. A Canadian, British or other foreign plan isn't on it, so sending the money abroad means taking a distribution, with income tax, 20% withholding and possibly the 10% additional tax.\n\nWhat you can do from abroad is consolidate inside the US system. The IRS [rollovers page](https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions) says a direct rollover from a plan to an IRA has no tax withheld, while a payment made to you must go back in within 60 days, and you'd have to replace the 20% withheld from other money to roll over the full amount. IRA-to-IRA rollovers are limited to one per 12 months; direct trustee-to-trustee transfers aren't. Ask a provider whether it opens accounts for customers with foreign addresses; in our reading it's simpler to open any rollover IRA before you move.\n\n## Canada and the UK: what the treaties say about US retirement accounts\n\nYour new country may tax what comes out of a US plan, and possibly the growth inside it. Treaties can limit that. The two most common destinations for Americans have detailed rules:\n\n**United Kingdom.** Under the [2001 US-UK treaty](https://home.treasury.gov/system/files/131/Treaty-UK-7-24-2001.pdf), Article 18(1) says income earned inside a pension scheme established in the other country can be taxed as the member's income only when it's paid out, and not when it's transferred to another scheme. Article 17(1)(b) says a payment from a US scheme that would be exempt in the US for a US resident is exempt in the UK too; in our reading, that is the article a UK-resident Roth holder would look at. Article 17(2) gives lump sums from a US scheme to the US alone. Article 1(4), the saving clause, lets the US tax its citizens as if the treaty didn't exist, but Article 1(5), as replaced by the [2002 protocol](https://home.treasury.gov/system/files/131/Treaty-UK-Protocol-7-19-2002.pdf), keeps 17(1)(b) and 18(1) working for them.\n\n**Canada.** The [US-Canada treaty](https://www.irs.gov/pub/irs-trty/canada.pdf) (Article XVIII, paragraph 1 as replaced by the 1983 protocol) lets Canada tax US pensions paid to its residents but exempts any amount the US would exclude for its own residents. For a Canadian resident the US may tax a periodic pension payment at no more than 15% of the gross amount; in our reading, that cap doesn't protect US citizens, because the saving clause's exceptions in Article XXIX(3)(a), as last replaced in 2007, list other paragraphs of Article XVIII but not paragraph 2. The [2007 protocol](https://home.treasury.gov/system/files/131/Treaty-Canada-Pr2-9-21-2007.pdf) brought Roth IRAs into the definition of pensions, but growth following new contributions made while you're resident in Canada, other than rollovers from a Roth, loses that status. It also lets a beneficiary elect to defer tax on income building up inside a pension plan of the other country until it's paid out.\n\nTreaty claims usually need forms and sometimes an election in the other country. Ask a cross-border tax professional before relying on one, and for any other country, read that treaty's pension article.\n\n## Should you keep contributing to a 401(k) if you plan to move abroad?\n\nWe don't give personal advice, and there's no single answer. The rules above point to what to check first:\n\n- **Vesting.** If an employer match vests on a schedule, find the date unvested money would be lost by leaving.\n- **Destination tax.** Whether your new country taxes the growth, the withdrawals or both, and whether a treaty limits it.\n- **The way out.** Withdrawals before 59½, or before 55 after leaving the employer for workplace plans, generally cost an extra 10%, and money sent abroad has at least 10% withheld for citizens or 30% (or a treaty rate) for nonresident aliens.\n- **Your old state.** California, for one, doesn't tax nonresidents on pensions or IRA distributions received after December 31, 1995 ([FTB Publication 1031](https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf), 2025); see [state income tax after moving abroad](/money/state-income-tax-after-moving-abroad/).\n\nThe wider leaving list is in our [moving abroad from the USA checklist](/relocation/moving-abroad-from-usa-checklist/), part of the [Americans moving abroad series](/guides/americans-moving-abroad/).",
+  "faqs": [
+    {
+      "q": "Can I roll my 401(k) into an IRA after I've already moved abroad?",
+      "a": "The IRS rules don't depend on where you live: a direct rollover from a plan to a traditional IRA has no tax withheld, and a payment made to you can still be rolled over within 60 days. The practical question is the provider: ask whether it opens accounts for customers with foreign addresses, or open the IRA before you leave. Check the plan's distribution forms too."
+    },
+    {
+      "q": "I left the US on a work visa. Is my 401(k) withdrawal taxed on my worldwide income?",
+      "a": "Publication 519 says nonresident aliens are taxed only on US-source income and certain income connected with a US business. Distributions attributable to contributions for US work after 1986 are treated as effectively connected income, and pension payments are generally subject to 30% withholding or a lower treaty rate unless the payer withholds at graduated rates on that part. Your home country may tax the payment too."
+    },
+    {
+      "q": "I contributed to a Roth IRA and then excluded all my income abroad. What now?",
+      "a": "If you had no taxable compensation, the contribution is likely an excess contribution, which Publication 590-A taxes at 6% a year while it stays in the account. The publication explains that contributions withdrawn by the due date of the return, including extensions, along with any earnings on them, avoid that tax; the earnings are taxable. Check the conditions in Publication 590-A or with a tax professional before acting."
+    },
+    {
+      "q": "Will my new country tax my Roth IRA withdrawals?",
+      "a": "It depends on its law and any treaty. The US-UK treaty exempts in the UK a pension payment that would be exempt in the US for a US resident, and the US-Canada treaty treats a Roth IRA as a pension, with limits once you contribute while living in Canada. Countries without a treaty article like these may treat the withdrawal as ordinary taxable income, so check before you move."
+    },
+    {
+      "q": "Can my 401(k) be closed because I have a foreign address?",
+      "a": "Tax law doesn't require it, but plans set their own administrative rules. The IRS notes an employer may require a small balance to be moved out of the plan after you leave. For larger balances, ask the plan administrator whether it accepts foreign addresses for former employees, how it sends payments abroad, and whether it needs a US bank account on file."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Retirement topics: Termination of employment",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-termination-of-employment",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Retirement topics: IRA contribution limits (updated September 23, 2026)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "IR-2026-136: 401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500 (November 12, 2026)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "IR-2026-133: IRS releases tax inflation adjustments for tax year 2027 (November 5, 2026)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Revenue Procedure 2026-35 (tax year 2027 inflation adjustments)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Publication 590-A, Contributions to Individual Retirement Arrangements (for 2025 returns)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/publications/p590a",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Figuring the foreign earned income exclusion",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Publication 519, U.S. Tax Guide for Aliens (for 2025 returns)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/publications/p519",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Topic no. 558, Additional tax on early distributions from retirement plans other than IRAs (updated November 9, 2026)",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/taxtopics/tc558",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Form W-4R (2027), Withholding Certificate for Nonperiodic Payments and Eligible Rollover Distributions",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/pub/irs-pdf/fw4r.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Rollover chart",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/pub/irs-tege/rollover_chart.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Rollovers of retirement plan and IRA distributions",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "United States-United Kingdom income tax convention (signed July 24, 2001)",
+      "publisher": "US Department of the Treasury",
+      "url": "https://home.treasury.gov/system/files/131/Treaty-UK-7-24-2001.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Protocol amending the US-UK convention (signed July 19, 2002)",
+      "publisher": "US Department of the Treasury",
+      "url": "https://home.treasury.gov/system/files/131/Treaty-UK-Protocol-7-19-2002.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "United States-Canada income tax convention, with protocols to 1997",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/pub/irs-trty/canada.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "Protocol amending the US-Canada convention (signed September 21, 2007)",
+      "publisher": "US Department of the Treasury",
+      "url": "https://home.treasury.gov/system/files/131/Treaty-Canada-Pr2-9-21-2007.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    },
+    {
+      "title": "FTB Publication 1031: Guidelines for Determining Resident Status (2025)",
+      "publisher": "California Franchise Tax Board",
+      "url": "https://www.ftb.ca.gov/forms/2025/2025-1031-publication.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-23"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "IRA limits: $7,500 / $8,600 (50+) for 2026 from the IRS contribution limits page (updated September 23, 2026); 2027 limit $7,500 and catch-up $1,100 from IR-2026-136 (November 12, 2026). 401(k) deferral $24,500 (2026) and $25,500 (2027) from IR-2026-136.",
+    "FEIE cap $132,900 for tax year 2026 from the IRS 'Figuring the foreign earned income exclusion' page; 2027 cap $137,300 from IR-2026-133 (November 5, 2026) and Rev. Proc. 2026-35 section 3.41 (the FEIE page itself did not yet show 2027 on December 23, 2026). The $140,000/$7,100 and $120,000/zero example is our own arithmetic for 2026, labeled.",
+    "Publication 590-A (2025 returns): compensation excludes FEIE/housing exclusion amounts, pensions and investment income; 6% excess contribution tax; Worksheet 1-1 and Worksheet 2-1 add the FEIE back for modified AGI. Spousal IRA statement from the IRS contribution limits page. A 2026 edition of Pub 590-A is due in early 2027.",
+    "Early distributions: Topic 558 (updated November 9, 2026). The 'Retirement topics - Exceptions to tax on early distributions' page was marked 'historical content' on December 23, 2026, so we did not cite it. Age-55 point also on the termination-of-employment page.",
+    "Small-balance cash-out: the IRS termination-of-employment page still says 'less than $5,000'; SECURE 2.0 is generally understood to have raised the involuntary cash-out limit, but we did not open an official page confirming the current figure, so the article gives no number.",
+    "Form W-4R is the 2027 revision: 10% default on nonperiodic payments, generally can't elect below 10% for delivery outside the US and territories; 20% on eligible rollover distributions; nonresident aliens told not to use it.",
+    "Publication 519 (2025 returns): 30% or treaty-rate withholding on pensions to nonresident aliens; W-8BEN/8233; ECI treatment of distributions attributable to post-1986 US services; nonresident aliens taxed only on US-source and effectively connected income.",
+    "Treaty readings are ours and labeled: UK Art. 1(4)-(5), 17(1)(b), 17(2), 18(1) from the 2001 treaty text; the 2002 protocol replaced Art. 1(5) but still preserves 17(1)(b) and 18(1) for citizens; it does not amend Articles 17 or 18; Canada Art. XVIII(1) as replaced by the June 14, 1983 protocol (corrected from '1995' on verification), XVIII(2)(a) 15% cap, Roth IRA definition and para 7 deferral election from the 2007 protocol. Verified December 23, 2026: Art. XXIX(3)(a) as replaced by successive protocols (latest September 21, 2007) lists XVIII paras 1, 3, 4, 5, 6(b), 7, 8, 10, 13 but never para 2, so the 15% cap is subject to the saving clause for US citizens (still labeled 'in our reading').",
+    "California nonresident exemption for pensions/IRA distributions after December 31, 1995 from FTB Pub 1031 (2025).",
+    "Reader questions in the roadmap evidence were used only to choose sub-topics; no facts taken from them.",
+    "Independent verification December 23, 2026: all sources reopened (HTTP 200). Corrections: added 2027 FEIE $137,300 with IR-2026-133 and Rev. Proc. 2026-35 as sources; age-55 exception reworded to Topic 558's 'separated from service ... after attainment of age 55'; removed unsourced generalization that providers may refuse foreign-address accounts (now 'ask the provider'). IRS rollovers page also mentions $1,000/$5,000 involuntary cash-out amounts; article still gives no number. Next updates: 2026 Pub 590-A and Pub 519 (early 2027); 2028 limits (fall 2027)."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-23",
+    "result": "PASS",
+    "unresolved": []
+  }
+}
