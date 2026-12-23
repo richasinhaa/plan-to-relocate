@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Dropdown } from "@/components/dropdown";
 import type { ContentStatus, Pillar } from "@prisma/client";
 import { AdminPage, LinkButton, StatusPill, Table } from "@/components/admin/ui";
 import { CopyButton } from "@/components/admin/copy-button";
@@ -35,18 +36,9 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
     <AdminPage title="Articles" actions={<LinkButton href="/admin/articles/new/">New article</LinkButton>}>
       <form className="mb-4 grid grid-cols-2 gap-2 text-sm sm:flex sm:flex-wrap">
         <input name="q" defaultValue={q} placeholder="Search titles" className="col-span-2 rounded-lg border border-slate-300 bg-white px-3 py-2.5 sm:py-2" />
-        <select name="status" defaultValue={status ?? ""} className="min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2.5 sm:py-2">
-          <option value="">All (excl. archived)</option>
-          {STATUSES.map((s) => <option key={s} value={s}>{s.replace("_", " ").toLowerCase()}</option>)}
-        </select>
-        <select name="pillar" defaultValue={pillar ?? ""} className="min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2.5 sm:py-2">
-          <option value="">All sections</option>
-          {PILLARS.map((p) => <option key={p.pillar} value={p.pillar}>{p.title}</option>)}
-        </select>
-        <select name="sort" defaultValue={sort ?? ""} className="min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2.5 sm:py-2">
-          <option value="">Recently updated</option>
-          <option value="views">Most viewed (30 days)</option>
-        </select>
+        <Dropdown name="status" ariaLabel="Status" defaultValue={status ?? ""} options={[{ value: "", label: "All (excl. archived)" }, ...STATUSES.map((s) => ({ value: s, label: s.replace("_", " ").toLowerCase() }))]} className="rounded-lg px-3 py-2.5 sm:py-2" />
+        <Dropdown name="pillar" ariaLabel="Section" defaultValue={pillar ?? ""} options={[{ value: "", label: "All sections" }, ...PILLARS.map((p) => ({ value: p.pillar, label: p.title }))]} className="rounded-lg px-3 py-2.5 sm:py-2" />
+        <Dropdown name="sort" ariaLabel="Sort" defaultValue={sort ?? ""} options={[{ value: "", label: "Recently updated" }, { value: "views", label: "Most viewed (30 days)" }]} className="rounded-lg px-3 py-2.5 sm:py-2" />
         <button className="col-span-2 rounded-lg border border-slate-300 bg-white px-3 py-2.5 font-medium sm:py-2">Filter</button>
       </form>
       <Table head={["Title", "Section", "Keyword", "Author", "Status", "Views", "Updated"]}>

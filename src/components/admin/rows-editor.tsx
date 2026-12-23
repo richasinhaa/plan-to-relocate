@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Plus, Trash2 } from "lucide-react";
 import clsx from "clsx";
+import { Dropdown } from "@/components/dropdown";
 
 type Col = { key: string; label: string; type?: "text" | "url" | "date" | "select" | "textarea"; options?: { value: string; label: string }[]; width?: string };
 
@@ -22,9 +23,7 @@ export function RowsEditor({ name, columns, initial, addLabel }: { name: string;
               <label key={c.key} className={clsx(c.width ?? "min-w-40 flex-1", "max-sm:w-full max-sm:min-w-0 max-sm:flex-none")}>
                 <span className="text-xs text-slate-500">{c.label}</span>
                 {c.type === "select" ? (
-                  <select value={row[c.key] ?? ""} onChange={(e) => set(i, c.key, e.target.value)} className={cls}>
-                    {c.options?.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
-                  </select>
+                  <Dropdown ariaLabel={c.label} value={row[c.key] ?? ""} onChange={(v) => set(i, c.key, v)} options={c.options ?? []} className="mt-1 rounded-lg px-3 py-2 text-sm" />
                 ) : c.type === "textarea" ? (
                   <textarea value={row[c.key] ?? ""} onChange={(e) => set(i, c.key, e.target.value)} rows={3} className={cls} />
                 ) : (

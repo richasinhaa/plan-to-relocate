@@ -5,6 +5,7 @@ import Link from "next/link";
 import { UpdatesForm } from "@/components/leads";
 import { ArrowRight } from "lucide-react";
 import { TOOLS } from "@/lib/tools/registry";
+import { liveClusters } from "@/lib/clusters";
 
 export async function SiteFooter() {
   const [nCountries, nCities, nComparisons, nAuthors] = await Promise.all([
@@ -22,7 +23,11 @@ export async function SiteFooter() {
   const services = await liveServiceCountries();
   if (services.length) destinations.push({ label: "Find relocation services", href: "/services/" });
   const year = new Date().getUTCFullYear();
+  const journeys = await liveClusters();
   const cols: { heading: string; links: { label: string; href: string }[] }[] = [
+    ...(journeys.length
+      ? [{ heading: "Journeys", links: [...journeys.filter((j) => j.kind === "destination").map((j) => ({ label: j.name, href: `/guides/${j.slug}/` })), { label: "All journeys", href: "/guides/" }] }]
+      : []),
     ...(destinations.length > 0 ? [{ heading: "Destinations", links: destinations }] : []),
     { heading: "Tools", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/` })), { label: "Printable relocation planner (PDF)", href: "/relocation-planner/" }, { label: "Free moving checklists", href: "/free-checklists/" }, { label: "Get help with your move", href: "/get-relocation-help/" }, { label: "Methodology", href: "/methodology/" }] },
     {
@@ -49,17 +54,17 @@ export async function SiteFooter() {
             Your world. <span className="text-gradient">Your next move.</span>
           </p>
           <Link
-            href="/tools/salary-living-expense-calculator/"
+            href={journeys.length ? "/guides/" : "/tools/salary-living-expense-calculator/"}
             className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 font-semibold text-navy-900 transition hover:bg-slate-100"
           >
-            Start planning <ArrowRight className="h-4 w-4" />
+            {journeys.length ? "Find your journey" : "Start planning"} <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div>
             <LogoReversed />
             <p className="mt-3 text-sm leading-relaxed text-slate-400">
-              Sourced, dated information to help you decide where to live, work and build your future.
+              Step-by-step journeys for moving abroad, with sourced, dated information at every step.
             </p>
             <Link href="/contact/" className="mt-4 inline-flex rounded-full border border-white/15 px-4 py-2 text-sm text-white transition hover:bg-white/5">
               Contact us

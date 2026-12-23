@@ -5,6 +5,8 @@ import { PILLARS } from "@/lib/site";
 export type Cluster = {
   slug: string;
   name: string;
+  /** destination: moving to one country; situation: a kind of move, wherever you go. */
+  kind: "destination" | "situation";
   h1: string;
   keyword: string;
   metaTitle: string;
@@ -40,7 +42,11 @@ export async function publishedClusterRefs(): Promise<Map<string, string[]>> {
 /** Clusters with enough published guides to have a public hub page. */
 export async function liveClusters() {
   const refs = await publishedClusterRefs();
-  return CLUSTERS.filter((c) => (refs.get(c.slug)?.length ?? 0) >= MIN_ARTICLES_FOR_CLUSTER).map((c) => ({ ...c, count: refs.get(c.slug)!.length }));
+  return CLUSTERS.filter((c) => (refs.get(c.slug)?.length ?? 0) >= MIN_ARTICLES_FOR_CLUSTER).map((c) => {
+    const live = new Set(refs.get(c.slug));
+    // Only steps with at least one published guide.
+    return { ...c, count: live.size, stages: c.stages.map((s) => ({ ...s, articles: s.articles.filter((r) => live.has(r)) })).filter((s) => s.articles.length) };
+  });
 }
 
 /** The published articles of one cluster, with what a hub page shows. */
@@ -58,6 +64,7 @@ export async function clusterArticles(c: Cluster) {
 export type Journey = {
   slug: string;
   name: string;
+  kind: Cluster["kind"];
   total: number;
   firstHref: string;
   /** Published steps only, in order, each with how many guides it holds and where it starts. */
@@ -74,7 +81,7 @@ export async function liveJourneys(): Promise<Journey[]> {
       .map((s) => ({ name: s.name, refs: s.articles.filter((r) => live.has(r)) }))
       .filter((s) => s.refs.length)
       .map((s) => ({ name: s.name, count: s.refs.length, firstHref: `/${s.refs[0]}/` }));
-    return [{ slug: c.slug, name: c.name, total: live.size, firstHref: stages[0].firstHref, stages }];
+    return [{ slug: c.slug, name: c.name, kind: c.kind, total: live.size, firstHref: stages[0].firstHref, stages }];
   });
 }
 
@@ -116,3 +123,4 @@ export async function seriesPositions(ref: string): Promise<SeriesPosition[]> {
     }];
   });
 }
+

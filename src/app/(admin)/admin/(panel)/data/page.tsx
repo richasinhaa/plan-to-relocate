@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Dropdown } from "@/components/dropdown";
 import { AdminPage, Button, Field, Flash, LinkButton, Panel, Select, StatusPill, Table, TextArea } from "@/components/admin/ui";
 import { prisma } from "@/lib/db";
 import { currentUser, can } from "@/lib/auth";
@@ -39,16 +40,10 @@ export default async function DataAdmin({ searchParams }: Props) {
       <Flash message={ok} />
       <Flash message={error} tone="error" />
       <form className="mb-6 flex flex-wrap gap-2 text-sm">
-        <select name="city" defaultValue={city ?? ""} className="rounded-lg border border-slate-300 px-3 py-2">
-          <option value="">Choose a city…</option>
-          {cities.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
-        </select>
+        <div className="w-56"><Dropdown name="city" ariaLabel="City" defaultValue={city ?? ""} options={[{ value: "", label: "Choose a city…" }, ...cities.map((c) => ({ value: c.id, label: c.name }))]} className="rounded-lg px-3 py-2" /></div>
         <button className="rounded-lg border border-slate-300 bg-white px-3 py-2 font-medium">Open</button>
         <span className="self-center text-slate-400">or</span>
-        <select name="country" defaultValue={country ?? ""} className="rounded-lg border border-slate-300 px-3 py-2">
-          <option value="">Country-level data…</option>
-          {countries.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
-        </select>
+        <div className="w-56"><Dropdown name="country" ariaLabel="Country" defaultValue={country ?? ""} options={[{ value: "", label: "Country-level data…" }, ...countries.map((c) => ({ value: c.id, label: c.name }))]} className="rounded-lg px-3 py-2" /></div>
       </form>
 
       {(selectedCity || selectedCountry) && (

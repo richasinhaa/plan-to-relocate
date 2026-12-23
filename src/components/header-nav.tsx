@@ -13,6 +13,7 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
   const [drawer, setDrawer] = useState(false);
   const pathname = usePathname();
   const navRef = useRef<HTMLElement>(null);
+  const hasJourneys = menus.some((m) => m.href === "/guides/");
 
   // Close menus when the route changes (adjust state during render, not in an effect).
   const [lastPath, setLastPath] = useState(pathname);
@@ -141,10 +142,10 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
             <Search className="h-5 w-5" />
           </Link>
           <Link
-            href="/tools/city-comparison/"
-            className="hidden whitespace-nowrap rounded-full bg-navy-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-navy-700 sm:inline-flex"
+            href={hasJourneys ? "/guides/" : "/tools/city-comparison/"}
+            className="hidden whitespace-nowrap rounded-full bg-navy-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-600 sm:inline-flex"
           >
-            Compare cities
+            {hasJourneys ? "Find your journey" : "Compare cities"}
           </Link>
           <button type="button" aria-label="Open menu" onClick={() => setDrawer(true)} className="rounded-full p-2 text-navy-900 hover:bg-slate-100 xl:hidden">
             <Menu className="h-6 w-6" />
@@ -189,8 +190,8 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
               ))}
             </div>
             <div className="border-t border-slate-200 p-4">
-              <Link href="/tools/city-comparison/" className="flex w-full justify-center rounded-full bg-orange-600 px-4 py-3.5 font-bold text-white">
-                Compare cities
+              <Link href={hasJourneys ? "/guides/" : "/tools/city-comparison/"} className="flex w-full justify-center rounded-full bg-orange-600 px-4 py-3.5 font-bold text-white">
+                {hasJourneys ? "Find your journey" : "Compare cities"}
               </Link>
             </div>
           </div>

@@ -36,9 +36,9 @@ export default async function ClusterHub({ params }: Props) {
 
   return (
     <Container>
-      <Breadcrumbs items={[{ name: "Guide series", path: "/guides/" }, { name: c.name, path }]} />
+      <Breadcrumbs items={[{ name: "Journeys", path: "/guides/" }, { name: c.name, path }]} />
       <div className="max-w-3xl">
-        <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Guide series · {total} guides</div>
+        <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Journey · {total} guides in {stages.length} steps</div>
         <h1 className="mt-2 text-[2.3rem] font-bold leading-[1.06] tracking-tight text-navy-950 sm:text-5xl">{c.h1}</h1>
         <Prose markdown={c.intro} className="mt-5" />
         <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -103,7 +103,7 @@ export default async function ClusterHub({ params }: Props) {
         <aside className="space-y-6">
           {c.links.length > 0 && (
             <div className="rounded-2xl border border-slate-200/80 bg-white p-5">
-              <div className="font-semibold text-navy-900">Useful for this series</div>
+              <div className="font-semibold text-navy-900">Useful for this journey</div>
               <ul className="mt-3 space-y-2 text-sm">
                 {c.links.map((l) => (
                   <li key={l.href}>
@@ -117,7 +117,7 @@ export default async function ClusterHub({ params }: Props) {
           )}
           {others.length > 0 && (
             <div className="rounded-2xl border border-slate-200/80 bg-white p-5">
-              <div className="font-semibold text-navy-900">Other guide series</div>
+              <div className="font-semibold text-navy-900">Other journeys</div>
               <ul className="mt-3 space-y-2 text-sm">
                 {others.map((o) => (
                   <li key={o.slug}>

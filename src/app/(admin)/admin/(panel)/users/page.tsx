@@ -1,4 +1,5 @@
 import { AdminPage, Button, Field, Flash, Panel, Select, Table } from "@/components/admin/ui";
+import { Dropdown } from "@/components/dropdown";
 import { prisma } from "@/lib/db";
 import { currentUser, can } from "@/lib/auth";
 import { createUser, updateUser } from "../misc-actions";
@@ -29,9 +30,7 @@ export default async function Users({ searchParams }: { searchParams: Promise<{ 
               ) : (
                 <form action={updateUser} className="flex flex-wrap items-center gap-3">
                   <input type="hidden" name="id" value={u.id} />
-                  <select name="role" defaultValue={u.role} className="rounded-lg border border-slate-300 px-2 py-1.5 text-sm">
-                    {ROLES.map((r) => <option key={r.value} value={r.value}>{r.value.toLowerCase().replace("_", " ")}</option>)}
-                  </select>
+                  <div className="w-40"><Dropdown name="role" ariaLabel="Role" defaultValue={u.role} options={ROLES.map((r) => ({ value: r.value, label: r.value.toLowerCase().replace("_", " ") }))} className="rounded-lg px-2 py-1.5 text-sm" /></div>
                   <label className="flex items-center gap-1 text-sm"><input type="checkbox" name="active" defaultChecked={u.active} /> active</label>
                   <Button variant="secondary">Update</Button>
                 </form>

@@ -1,9 +1,10 @@
 {
-  "_note": "Topic clusters. Hub pages live at /guides/{slug}/ and only appear once 3+ listed articles are published. Article refs are {pillar-slug}/{article-slug}. Order matters: destinations first (owner priority: USA, Canada, UK/Europe, Middle East, then others), then series in the order a move happens.",
+  "_note": "Topic clusters. Hub pages live at /guides/{slug}/ and only appear once 3+ listed articles are published. Article refs are {pillar-slug}/{article-slug}. Order matters: destinations first (owner priority: USA, Canada, UK/Europe, Middle East, then others), then series in the order a move happens. \"kind\": destination journeys (moving to one country) or situation journeys (a kind of move, whatever the country).",
   "clusters": [
     {
       "slug": "moving-to-the-usa",
       "name": "Moving to the USA",
+      "kind": "destination",
       "h1": "How to move to the US from another country",
       "keyword": "how to move to the us from another country",
       "metaTitle": "How to Move to the US from Another Country, Step by Step",
@@ -67,6 +68,7 @@
     {
       "slug": "moving-to-canada",
       "name": "Moving to Canada",
+      "kind": "destination",
       "h1": "Newcomer to Canada: your first year, in order",
       "keyword": "newcomer to canada",
       "metaTitle": "Newcomer to Canada: Guides for Your First Year, in Order",
@@ -116,6 +118,7 @@
     {
       "slug": "moving-to-the-uk",
       "name": "Moving to the UK",
+      "kind": "destination",
       "h1": "How to move to the UK from another country",
       "keyword": "how to move to the uk",
       "metaTitle": "How to Move to the UK: Visa, First Week, Renting and Costs",
@@ -166,6 +169,7 @@
     {
       "slug": "moving-to-dubai",
       "name": "Moving to Dubai and the UAE",
+      "kind": "destination",
       "h1": "Moving to Dubai for work",
       "keyword": "moving to dubai for work",
       "metaTitle": "Moving to Dubai for Work: Visa, Salary, Rent and Costs",
@@ -218,6 +222,7 @@
     {
       "slug": "moving-to-australia",
       "name": "Moving to Australia",
+      "kind": "destination",
       "h1": "How to move to Australia and settle in",
       "keyword": "how to move to australia",
       "metaTitle": "How to Move to Australia: First Steps, Medicare and Costs",
@@ -265,6 +270,7 @@
     {
       "slug": "moving-to-singapore",
       "name": "Moving to Singapore",
+      "kind": "destination",
       "h1": "How to move to Singapore for work",
       "keyword": "how to move to singapore for work",
       "metaTitle": "How to Move to Singapore for Work: Pass, Housing and Costs",
@@ -311,6 +317,7 @@
     {
       "slug": "choosing-where-to-move",
       "name": "Choosing where to move",
+      "kind": "situation",
       "h1": "How to decide where to move abroad",
       "keyword": "deciding where to move abroad",
       "metaTitle": "Deciding Where to Move Abroad: Costs, Tax, Safety and Climate",
@@ -363,6 +370,7 @@
     {
       "slug": "planning-an-international-move",
       "name": "Planning an international move",
+      "kind": "situation",
       "h1": "How to plan an international move",
       "keyword": "how to plan an international move",
       "metaTitle": "How to Plan an International Move: Budget and Checklist",
@@ -413,6 +421,7 @@
     {
       "slug": "working-abroad",
       "name": "Working abroad",
+      "kind": "situation",
       "h1": "How to get a job abroad and compare the offer",
       "keyword": "how to get a job abroad",
       "metaTitle": "How to Get a Job Abroad: CVs, Visas, Offers and Remote Work",
@@ -469,6 +478,7 @@
     {
       "slug": "salary-to-live-comfortably",
       "name": "Salary to live comfortably",
+      "kind": "situation",
       "h1": "Salary needed to live comfortably, city by city",
       "keyword": "salary needed to live comfortably by city",
       "metaTitle": "Salary Needed to Live Comfortably, City by City",
@@ -540,6 +550,7 @@
     {
       "slug": "money-when-moving-abroad",
       "name": "Money when you move abroad",
+      "kind": "situation",
       "h1": "Managing money when you move abroad",
       "keyword": "managing money when moving abroad",
       "metaTitle": "Managing Money When Moving Abroad: Savings, Transfers, Credit",
@@ -588,6 +599,7 @@
     {
       "slug": "renting-abroad",
       "name": "Renting abroad",
+      "kind": "situation",
       "h1": "How to rent an apartment abroad",
       "keyword": "how to rent an apartment abroad",
       "metaTitle": "How to Rent an Apartment Abroad: Renting Guides by City",
@@ -633,6 +645,7 @@
     {
       "slug": "moving-abroad-with-a-family",
       "name": "Moving abroad with a family",
+      "kind": "situation",
       "h1": "Relocating abroad with your family: schools, childcare and costs",
       "keyword": "relocating abroad with family",
       "metaTitle": "Relocating Abroad With Family: Schools, Childcare and Budgets",
@@ -683,6 +696,7 @@
     {
       "slug": "americans-moving-abroad",
       "name": "Americans moving abroad",
+      "kind": "situation",
       "h1": "How to move abroad from the US",
       "keyword": "how to move abroad from the us",
       "metaTitle": "How to Move Abroad from the US: Guides for Americans",
@@ -754,6 +768,7 @@
     {
       "slug": "moving-abroad-from-the-uk",
       "name": "Moving abroad from the UK",
+      "kind": "situation",
       "h1": "Moving abroad from the UK",
       "keyword": "moving abroad from uk checklist",
       "metaTitle": "Moving Abroad from the UK: Checklist, Tax and Pensions",
@@ -792,6 +807,7 @@
     {
       "slug": "settling-in-abroad",
       "name": "Settling in abroad",
+      "kind": "situation",
       "h1": "Settling in after moving abroad, and moving back",
       "keyword": "settling in after moving abroad",
       "metaTitle": "Settling In After Moving Abroad: Friends, Culture Shock, Home",

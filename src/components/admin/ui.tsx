@@ -1,3 +1,4 @@
+import { Dropdown } from "@/components/dropdown";
 import Link from "next/link";
 import clsx from "clsx";
 import { Children, cloneElement, isValidElement, type ReactElement, type ReactNode } from "react";
@@ -52,15 +53,11 @@ export function TextArea({ label, name, defaultValue, rows = 6, hint, mono }: { 
 
 export function Select({ label, name, defaultValue, options, hint, form }: { label: string; name: string; defaultValue?: string | null; options: { value: string; label: string }[]; hint?: ReactNode; form?: string }) {
   return (
-    <label className="block">
+    <div className="block">
       <span className="text-sm font-medium">{label}</span>
-      <select name={name} form={form} defaultValue={defaultValue ?? ""} className={inputCls}>
-        {options.map((o) => (
-          <option key={o.value} value={o.value}>{o.label}</option>
-        ))}
-      </select>
+      <Dropdown name={name} form={form} ariaLabel={label} defaultValue={defaultValue ?? ""} options={options} className="mt-1 rounded-lg px-3 py-2.5 text-base sm:py-2 sm:text-sm" />
       {hint && <span className="mt-1 block text-xs text-slate-500">{hint}</span>}
-    </label>
+    </div>
   );
 }
 

@@ -34,6 +34,7 @@ import { prisma } from "@/lib/db";
 import { latestArticles, liveSections } from "@/lib/data";
 import { liveJourneys } from "@/lib/clusters";
 import { JourneyPicker } from "@/components/home/journey-picker";
+import { journeyShort } from "@/lib/journey-label";
 import { COUNTRY_PRIORITY, COUNTRY_SHORT, HOME_SERVICE_CATEGORIES, homeImages } from "@/lib/home-images";
 import { pageMetadata } from "@/lib/seo";
 import { SERVICE_CATEGORIES } from "@/lib/services";
@@ -57,6 +58,12 @@ const SERVICE_ICONS: Partial<Record<ServiceCategory, LucideIcon>> = {
 const shortDate = (d: Date | null) => (d ? new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }).format(d) : null);
 /** The cost, salary and city-vs-city calculators under /tools/. */
 const CALCULATORS = 3;
+
+const HOW = [
+  { title: "Pick your journey", text: "By where you're moving, or by your situation: a job offer, a family, money, renting." },
+  { title: "Follow the steps in order", text: "Each guide covers one step and links to the next, from before you go to settling in." },
+  { title: "Use the tools at each step", text: "Free calculators, printable checklists and checked relocation services, where you need them." },
+];
 
 const plural = (n: number, word: string, many = `${word}s`) => `${n.toLocaleString("en-US")} ${n === 1 ? word : many}`;
 
@@ -125,6 +132,7 @@ export default async function HomePage() {
   ].filter((s) => s.value > 0);
 
   const hero = images.hero;
+  const destinationJourneys = series.filter((j) => j.kind === "destination");
   const coverage = countries.map((c) => COUNTRY_SHORT[c.slug] ?? c.name);
 
   return (
@@ -187,11 +195,23 @@ export default async function HomePage() {
 
         <Container className="pb-10 pt-12 sm:pb-14 sm:pt-20">
           <div className="max-w-2xl">
-            <div className="text-xs font-bold uppercase tracking-[0.14em] text-navy-700 sm:text-sm">The international relocation platform</div>
-            <h1 className="mt-3 text-[2.5rem] font-bold leading-[1.04] tracking-tight text-navy-950 sm:text-6xl">Plan, move and settle abroad with confidence</h1>
+            <div className="text-xs font-bold uppercase tracking-[0.14em] text-navy-700 sm:text-sm">{series.length ? "Step-by-step relocation journeys" : "The international relocation platform"}</div>
+            <h1 className="mt-3 text-[2.5rem] font-bold leading-[1.04] tracking-tight text-navy-950 sm:text-6xl">{series.length ? "Your move abroad, one step at a time" : "Plan, move and settle abroad with confidence"}</h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-700">
-              Practical guides, official cost figures, free calculators and checked services for your move to {coverage.length > 1 ? `${coverage.slice(0, -1).join(", ")} and ${coverage.at(-1)}` : "your next country"}.
+              {series.length
+                ? "Pick the journey that matches your move and follow it in order, from choosing where to go to settling in. Every guide is researched from official sources, with dated figures and the tools you need at each step."
+                : `Practical guides, official cost figures, free calculators and checked services for your move to ${coverage.length > 1 ? `${coverage.slice(0, -1).join(", ")} and ${coverage.at(-1)}` : "your next country"}.`}
             </p>
+            {series.length > 0 && (
+              <div className="mt-7 flex flex-wrap items-center gap-3">
+                <a href="#journeys" className="inline-flex items-center gap-2 rounded-xl bg-orange-600 px-6 py-3.5 font-semibold text-white shadow-[0_12px_30px_-12px_rgb(234_88_12/0.7)] transition hover:bg-orange-700">
+                  Find your journey <ArrowRight className="h-4 w-4" aria-hidden />
+                </a>
+                <Link href="/relocation-planner/" className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white/90 px-5 py-3.5 font-semibold text-navy-900 transition hover:border-slate-400">
+                  Free printable planner
+                </Link>
+              </div>
+            )}
 
             <form action="/search/" method="get" role="search" className="mt-7 flex items-center gap-2 rounded-2xl border border-slate-200 bg-white p-1.5 pl-4 shadow-[0_12px_40px_-16px_rgb(2_30_57/0.35)]">
               <Search className="h-5 w-5 shrink-0 text-slate-400" aria-hidden />
@@ -200,7 +220,16 @@ export default async function HomePage() {
               <button className="rounded-xl bg-orange-600 px-4 py-2.5 font-semibold text-white transition hover:bg-orange-700 sm:px-6">Search</button>
             </form>
 
-            {countries.length > 0 && (
+            {destinationJourneys.length > 0 ? (
+              <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
+                <span className="font-semibold text-navy-900">Popular journeys:</span>
+                {destinationJourneys.slice(0, 6).map((j) => (
+                  <Link key={j.slug} href={`/guides/${j.slug}/`} className="rounded-full border border-slate-200 bg-white/90 px-3 py-1 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
+                    {journeyShort(j.name)}
+                  </Link>
+                ))}
+              </div>
+            ) : countries.length > 0 && (
               <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
                 <span className="font-semibold text-navy-900">Popular:</span>
                 {countries.slice(0, 6).map((c) => (
@@ -222,10 +251,21 @@ export default async function HomePage() {
         </Container>
       </section>
 
-      {/* JOURNEYS: each guide series as numbered steps, with one obvious place to start */}
+      {/* HOW IT WORKS + JOURNEYS: the site's main idea, then the picker */}
       {series.length > 0 && (
-        <Container className="pt-14 sm:pt-20">
-          <Heading title="Follow a journey, step by step" href="/guides/" link="All journeys" />
+        <Container id="journeys" className="scroll-mt-24 pt-14 sm:pt-20">
+          <ol className="mb-10 grid grid-cols-1 gap-2 sm:grid-cols-3 sm:gap-3">
+            {HOW.map((h, i) => (
+              <li key={h.title} className="flex gap-3 rounded-2xl border border-slate-200/80 bg-white p-3.5 sm:gap-4 sm:p-5">
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-orange-600 text-sm font-bold text-white sm:h-9 sm:w-9 sm:text-base">{i + 1}</span>
+                <span>
+                  <span className="block font-display font-bold text-navy-950">{h.title}</span>
+                  <span className="mt-0.5 block text-[13px] leading-snug text-slate-600 sm:text-sm">{h.text}</span>
+                </span>
+              </li>
+            ))}
+          </ol>
+          <Heading title="Choose your journey" href="/guides/" link={`All ${series.length} journeys`} />
           <JourneyPicker journeys={series} />
         </Container>
       )}

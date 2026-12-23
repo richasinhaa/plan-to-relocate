@@ -1,4 +1,5 @@
 import { LocalTime } from "@/components/local-time";
+import { Dropdown } from "@/components/dropdown";
 import Link from "next/link";
 import type { Prisma } from "@prisma/client";
 import { AdminPage, Button, Flash, Panel } from "@/components/admin/ui";
@@ -93,9 +94,7 @@ export default async function Leads({ searchParams }: { searchParams: Promise<{ 
               <input type="hidden" name="id" value={l.id} />
               <input type="hidden" name="tab" value={tab.key} />
               <label className="text-xs font-medium text-slate-600">Status
-                <select name="status" defaultValue={l.status} className="mt-1 block w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm">
-                  {STATUS_OPTIONS.map((s) => <option key={s} value={s}>{s.toLowerCase()}</option>)}
-                </select>
+                <Dropdown name="status" ariaLabel="Status" defaultValue={l.status} options={STATUS_OPTIONS.map((s) => ({ value: s, label: s.toLowerCase() }))} className="mt-1 rounded-xl px-3 py-2 text-sm" />
               </label>
               <label className="text-xs font-medium text-slate-600">Referred to
                 <input name="referredTo" defaultValue={l.referredTo ?? ""} maxLength={300} placeholder="Provider names" className="mt-1 block w-full rounded-xl border border-slate-200 px-3 py-2 text-sm" />

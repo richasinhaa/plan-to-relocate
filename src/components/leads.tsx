@@ -1,6 +1,7 @@
 "use client";
 
 import { Captcha } from "@/components/captcha";
+import { Dropdown } from "@/components/dropdown";
 import Link from "next/link";
 import { useActionState, useState } from "react";
 import { usePathname } from "next/navigation";
@@ -52,27 +53,20 @@ export function MoveHelpForm({ destinations, to, service, compact }: { destinati
         <label className="text-sm font-medium text-slate-700">Moving from
           <input name="from" maxLength={60} placeholder="Country" autoComplete="country-name" className={input} />
         </label>
-        <label className="text-sm font-medium text-slate-700">Moving to
-          <select name="to" required defaultValue={known ? to : ""} className={input}>
-            <option value="" disabled>Choose a country</option>
-            {destinations.map((d) => <option key={d.slug} value={d.slug}>{d.name}</option>)}
-            <option value="other">Somewhere else</option>
-          </select>
-        </label>
+        <div className="text-sm font-medium text-slate-700">
+          <span id="lead-to">Moving to</span>
+          <Dropdown name="to" required ariaLabelledBy="lead-to" placeholder="Choose a country" defaultValue={known ? to : ""} options={[...destinations.map((d) => ({ value: d.slug, label: d.name })), { value: "other", label: "Somewhere else" }]} />
+        </div>
       </div>
       <div className="grid gap-5 sm:grid-cols-2">
-        <label className="text-sm font-medium text-slate-700">When are you moving?
-          <select name="when" defaultValue="" className={input}>
-            <option value="">Choose one</option>
-            {MOVE_WINDOWS.map((w) => <option key={w}>{w}</option>)}
-          </select>
-        </label>
-        <label className="text-sm font-medium text-slate-700">Who is moving?
-          <select name="household" defaultValue="" className={input}>
-            <option value="">Choose one</option>
-            {HOUSEHOLDS.map((w) => <option key={w}>{w}</option>)}
-          </select>
-        </label>
+        <div className="text-sm font-medium text-slate-700">
+          <span id="lead-when">When are you moving?</span>
+          <Dropdown name="when" ariaLabelledBy="lead-when" options={MOVE_WINDOWS.map((w) => ({ value: w, label: w }))} />
+        </div>
+        <div className="text-sm font-medium text-slate-700">
+          <span id="lead-household">Who is moving?</span>
+          <Dropdown name="household" ariaLabelledBy="lead-household" options={HOUSEHOLDS.map((w) => ({ value: w, label: w }))} />
+        </div>
       </div>
       <fieldset>
         <legend className="text-sm font-medium text-slate-700">What do you need help with?</legend>

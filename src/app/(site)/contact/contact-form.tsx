@@ -1,6 +1,7 @@
 "use client";
 
 import { Captcha } from "@/components/captcha";
+import { Dropdown } from "@/components/dropdown";
 import Link from "next/link";
 import { useActionState, useState } from "react";
 import { CheckCircle2, Send } from "lucide-react";
@@ -36,11 +37,10 @@ export function ContactForm({ topic, page }: { topic?: string; page?: string }) 
         </label>
       </div>
       <div className="grid gap-5 sm:grid-cols-2">
-        <label className="text-sm font-medium text-slate-700">What is it about?
-          <select name="topic" defaultValue={TOPICS.includes(topic ?? "") ? topic : "General"} className={input}>
-            {TOPICS.map((t) => <option key={t}>{t}</option>)}
-          </select>
-        </label>
+        <div className="text-sm font-medium text-slate-700">
+          <span id="contact-topic">What is it about?</span>
+          <Dropdown name="topic" ariaLabelledBy="contact-topic" defaultValue={TOPICS.includes(topic ?? "") ? topic : "General"} options={TOPICS.map((t) => ({ value: t, label: t }))} />
+        </div>
         <label className="text-sm font-medium text-slate-700">Page link (optional)
           <input name="pageUrl" type="text" defaultValue={page ?? ""} maxLength={500} placeholder="https://plantorelocate.com/…" className={input} />
         </label>

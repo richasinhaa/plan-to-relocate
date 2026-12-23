@@ -24,17 +24,35 @@ export async function SiteHeader() {
     prisma.comparison.count({ where: { status: "PUBLISHED" } }),
   ]);
   const clusters = await liveClusters();
-  const seriesColumn = clusters.length
-    ? [{ heading: "Start here: guide series", links: [...clusters.map((c) => ({ label: c.name, href: `/guides/${c.slug}/` })), { label: "All guide series →", href: "/guides/" }, { label: "Every guide, newest first →", href: "/all-guides/" }] }]
-    : [];
+  const journeyLink = (c: (typeof clusters)[number]) => ({ label: c.name, href: `/guides/${c.slug}/` });
+  const byKind = (k: "destination" | "situation") => clusters.filter((c) => c.kind === k);
   const published = new Set(hubs.map((h) => h.pillar));
 
   const menus: NavMenu[] = [];
+  // The site's main idea comes first: journeys you follow step by step, by destination or by situation.
+  if (clusters.length) {
+    menus.push({
+      label: "Journeys",
+      href: "/guides/",
+      wide: true,
+      columns: [
+        { heading: "Where you're moving", links: byKind("destination").map(journeyLink) },
+        { heading: "Your situation", links: byKind("situation").map(journeyLink) },
+        {
+          heading: "Start here",
+          links: [
+            { label: "All journeys →", href: "/guides/", note: "Pick the one that matches your move" },
+            { label: "Every guide, newest first →", href: "/all-guides/" },
+            { label: "Printable relocation planner", href: "/relocation-planner/", note: "Free PDF workbook" },
+          ],
+        },
+      ],
+    });
+  }
   const live = PILLARS.filter((p) => published.has(p.pillar) && articles.some((a) => a.pillar === p.pillar));
-  // At most 3 guide menus (series + sections) get their own entry; with more, they share one "Guides" menu,
-  // so the bar holds 6 menus at most and fits beside the search and "Compare cities" buttons.
-  if (live.length + (seriesColumn.length ? 1 : 0) <= 3) {
-    if (seriesColumn.length) menus.push({ label: "Series", href: "/guides/", columns: seriesColumn });
+  // At most 2 sections get their own entry; with more, they share one "Guides" menu,
+  // so the bar holds 6 menus at most and fits beside the search and "Find your journey" buttons.
+  if (live.length <= 2) {
     for (const p of live) {
       const latest = articles.filter((a) => a.pillar === p.pillar).slice(0, 6);
       menus.push({
@@ -50,7 +68,7 @@ export async function SiteHeader() {
       label: "Guides",
       href: `/${live[0].slug}/`,
       wide: true,
-      columns: [...seriesColumn, ...live.map((p) => ({
+      columns: [...live.map((p) => ({
         heading: p.title,
         links: [
           ...articles.filter((a) => a.pillar === p.pillar).slice(0, 3).map((a) => ({ label: a.title, href: `/${p.slug}/${a.slug}/` })),

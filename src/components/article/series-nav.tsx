@@ -53,7 +53,7 @@ export async function SeriesBadge({ pillar, slug }: { pillar: string; slug: stri
       <p className="mt-2 text-xs font-medium text-navy-900 sm:hidden">Step {s.stageIndex + 1}: {s.stages[s.stageIndex]?.name}</p>
       <details className="group/all mt-3 rounded-xl border border-orange-200/70 bg-white/70 open:bg-white">
         <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 px-3 py-2 text-sm font-semibold text-navy-900 hover:text-orange-700 [&::-webkit-details-marker]:hidden">
-          See all {s.total} guides in this series
+          See all {s.total} guides in this journey
           <ChevronDown className="h-4 w-4 shrink-0 transition-transform group-open/all:rotate-180" aria-hidden />
         </summary>
         <div className="space-y-4 border-t border-orange-100 px-3 pb-3 pt-3">
@@ -111,14 +111,14 @@ export async function SeriesNav({ pillar, slug, className = "" }: { pillar: stri
   return (
     <div className={`space-y-4 ${className}`}>
       {series.map((s) => (
-        <nav key={s.slug} aria-label={`${s.name} series`} className="rounded-3xl border border-slate-200/80 bg-white p-5 sm:p-6">
+        <nav key={s.slug} aria-label={`${s.name} journey`} className="rounded-3xl border border-slate-200/80 bg-white p-5 sm:p-6">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div className="font-semibold text-navy-900">
               {s.name} <span className="font-normal text-slate-500">· guide {s.position} of {s.total}</span>
             </div>
             {s.hub && (
               <Link href={`/guides/${s.slug}/`} className="text-sm font-semibold text-orange-700 hover:underline">
-                See the whole series
+                See the whole journey
               </Link>
             )}
           </div>
