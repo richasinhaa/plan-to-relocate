@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import { ExternalLink } from "lucide-react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { LeadCta } from "@/components/lead-cta";
+import { ChecklistOffer } from "@/components/checklist-offer";
+import { magnetInfo } from "@/lib/magnet-info";
+import { PLANNER } from "@/lib/magnets";
+
 import { Badge, Card, Container, Disclaimer, LinkCard, Notice, PageHeader } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { prisma } from "@/lib/db";
@@ -87,7 +91,8 @@ export default async function CountryPage({ params }: Props) {
               </div>
             </section>
           )}
-          <LeadCta className="mt-10" to={c.slug} toName={c.name} />
+          <ChecklistOffer magnet={magnetInfo(PLANNER)} to={c.slug} className="mt-10" headline={`Moving to ${c.name}? Get the free Relocation Planner`} />
+          <LeadCta className="mt-8" to={c.slug} toName={c.name} />
           <Disclaimer>
             Visa and residency rules change often. Always check the official government website before making plans. General information only, not
             legal or immigration advice.

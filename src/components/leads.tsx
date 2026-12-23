@@ -4,14 +4,14 @@ import { Captcha } from "@/components/captcha";
 import Link from "next/link";
 import { useActionState, useState } from "react";
 import { usePathname } from "next/navigation";
-import { CheckCircle2, Mail, Send } from "lucide-react";
+import { CheckCircle2, Download, Mail, Send } from "lucide-react";
 import { submitMoveHelp, subscribeUpdates, type LeadState } from "@/lib/lead-actions";
 import { HOUSEHOLDS, LEAD_SERVICES, MOVE_WINDOWS, type Destination } from "@/lib/lead-options";
 
 const input =
   "mt-1.5 block w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-slate-900 shadow-sm outline-none transition focus:border-navy-700 focus:ring-2 focus:ring-navy-700/15";
 
-function Traps({ started }: { started: number }) {
+export function Traps({ started }: { started: number }) {
   return (
     <>
       <input type="hidden" name="t" value={started} />
@@ -121,12 +121,19 @@ export function MoveHelpForm({ destinations, to, service, compact }: { destinati
 }
 
 /** One-field email signup. */
-export function UpdatesForm({ to, dark, label = "Get new guides and checklists by email", formId = "updates" }: { to?: string; dark?: boolean; label?: string; formId?: string }) {
+export function UpdatesForm({ to, dark, label = "Get our free Relocation Planner and new guides by email", formId = "updates" }: { to?: string; dark?: boolean; label?: string; formId?: string }) {
   const [state, action, pending] = useActionState<LeadState, FormData>(subscribeUpdates, {});
   const [started] = useState(() => Date.now());
   const path = usePathname();
   if (state.ok)
-    return <p className={`flex items-center gap-2 text-sm font-medium ${dark ? "text-emerald-300" : "text-emerald-700"}`}><CheckCircle2 className="h-4 w-4" /> You&apos;re on the list. Thank you.</p>;
+    return (
+      <div className={`text-sm ${dark ? "text-emerald-300" : "text-emerald-700"}`}>
+        <p className="flex items-center gap-2 font-medium"><CheckCircle2 className="h-4 w-4" /> You&apos;re on the list. Your welcome gift:</p>
+        <a href={state.file ?? "/downloads/plantorelocate-relocation-planner.pdf"} download className={`mt-2 inline-flex items-center gap-2 rounded-full px-4 py-2 font-semibold ${dark ? "bg-white text-navy-900" : "bg-navy-900 text-white"}`}>
+          <Download className="h-4 w-4" /> The Relocation Planner (PDF)
+        </a>
+      </div>
+    );
   return (
     <form action={action} className="relative">
       <Traps started={started} />

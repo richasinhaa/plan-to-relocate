@@ -77,6 +77,24 @@ export async function loadGuides(): Promise<ChatGuide[]> {
   return guides;
 }
 
+export type ChatPlace = { kind: "city" | "country"; slug: string; name: string; country?: string };
+let placeCache: { at: number; places: ChatPlace[] } | null = null;
+
+/** Published city and country pages, so Romi knows which places the site covers (and can build comparison links). */
+export async function loadPlaces(): Promise<ChatPlace[]> {
+  if (placeCache && Date.now() - placeCache.at < TTL_MS) return placeCache.places;
+  const [cities, countries] = await Promise.all([
+    prisma.city.findMany({ where: { status: "PUBLISHED" }, orderBy: { slug: "asc" }, select: { slug: true, name: true, country: { select: { name: true } } } }),
+    prisma.country.findMany({ where: { status: "PUBLISHED" }, orderBy: { slug: "asc" }, select: { slug: true, name: true } }),
+  ]);
+  const places: ChatPlace[] = [
+    ...cities.map((c) => ({ kind: "city" as const, slug: c.slug, name: c.name, country: c.country.name })),
+    ...countries.map((c) => ({ kind: "country" as const, slug: c.slug, name: c.name })),
+  ];
+  placeCache = { at: Date.now(), places };
+  return places;
+}
+
 const STOP = new Set(
   "a an the and or but if of to in on at for from by with about as is are was were be been it its this that these those i me my we our you your they them what which who how when where why can could should would do does did have has had will just so than then there here into over under any some more most much many very not no yes get got want need like move moving live living".split(" "),
 );

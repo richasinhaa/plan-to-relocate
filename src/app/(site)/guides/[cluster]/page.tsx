@@ -8,6 +8,8 @@ import { Container } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { JsonLd } from "@/components/json-ld";
 import { LeadCta } from "@/components/lead-cta";
+import { ChecklistOffer } from "@/components/checklist-offer";
+import { magnetInfoFor } from "@/lib/magnet-info";
 import { MIN_ARTICLES_FOR_CLUSTER, clusterArticles, getCluster, liveClusters } from "@/lib/clusters";
 import { pageMetadata } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site";
@@ -128,7 +130,8 @@ export default async function ClusterHub({ params }: Props) {
         </aside>
       </div>
 
-      <LeadCta className="mt-14" />
+      <ChecklistOffer magnet={magnetInfoFor(c.name)} className="mt-14" />
+      <LeadCta className="mt-8" />
 
       <JsonLd
         data={{

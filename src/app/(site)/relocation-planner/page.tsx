@@ -1,14 +1,14 @@
 import Link from "next/link";
-import { UpdatesForm } from "@/components/leads";
+import { ChecklistOffer } from "@/components/checklist-offer";
+import { magnetInfo } from "@/lib/magnet-info";
+import { PLANNER } from "@/lib/magnets";
 import { LeadCta } from "@/components/lead-cta";
-import { CalendarCheck, Download, FileCheck2, Home, ListChecks, Phone, Wallet } from "lucide-react";
+import { CalendarCheck, FileCheck2, Home, ListChecks, Phone, Wallet } from "lucide-react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Container, PageHeader } from "@/components/ui";
 import { JsonLd } from "@/components/json-ld";
 import { pageMetadata } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site";
-
-const PLANNER_PDF = "/downloads/plantorelocate-relocation-planner.pdf";
 
 export const metadata = pageMetadata({
   title: "Free printable relocation planner (PDF): moving abroad checklist",
@@ -32,22 +32,9 @@ export default function RelocationPlannerPage() {
       <PageHeader
         title="The Relocation Planner"
         intro="A free, printable workbook for moving abroad. Fill it in by hand or on a tablet, and keep every deadline, document and cost for your move in one place."
-      >
-        <div className="mt-8 flex flex-wrap items-center gap-3">
-          <a
-            href={PLANNER_PDF}
-            download
-            className="inline-flex min-h-12 items-center gap-2 rounded-full bg-orange-500 px-7 py-3 font-semibold text-white shadow-[0_12px_30px_-12px_rgb(234_88_12/0.8)] transition hover:bg-orange-600"
-          >
-            <Download className="h-5 w-5" /> Download the free PDF
-          </a>
-          <span className="text-sm text-slate-500">11 pages · US Letter, prints fine on A4 · no sign-up</span>
-        </div>
-      </PageHeader>
+      />
 
-      <div className="mb-12 max-w-xl rounded-3xl border border-slate-200 bg-white/70 p-5">
-        <UpdatesForm label="Want the next edition and new checklists by email? (optional)" />
-      </div>
+      <ChecklistOffer magnet={magnetInfo(PLANNER)} headline="Get the free Relocation Planner by email" className="mb-12 max-w-3xl" />
 
       <h2 className="text-2xl font-bold">What&apos;s inside</h2>
       <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -69,7 +56,7 @@ export default function RelocationPlannerPage() {
           </p>
           <p>
             For the budget, our <Link href="/tools/relocation-budget-planner/">Relocation Budget Planner</Link> does the sums online, and the{" "}
-            <Link href="/tools/salary-living-expense-calculator/">Salary &amp; Living-Expense Calculator</Link> shows what an offer leaves you each month. The planner is
+            <Link href="/tools/salary-living-expense-calculator/">Salary &amp; Living-Expense Calculator</Link> shows what an offer leaves you each month. Looking for something shorter? See all our <Link href="/free-checklists/">free checklists</Link>. The planner is
             general: always check visa, tax and healthcare rules on the official government site for your destination, and note where and when you checked.
           </p>
         </div>

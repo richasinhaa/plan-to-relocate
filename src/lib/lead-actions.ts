@@ -4,8 +4,12 @@ import { prisma } from "@/lib/db";
 import { ipHash } from "@/lib/visitor";
 import { CAPTCHA_FAILED, captchaOk } from "@/lib/captcha";
 import { HOUSEHOLDS, LEAD_SERVICES, MOVE_WINDOWS } from "@/lib/lead-options";
+import { PLANNER, magnetBySlug, magnetFile, magnetFor } from "@/lib/magnets";
+import { TOOLS } from "@/lib/tools/registry";
+import { sendEmail, syncContact } from "@/lib/email";
+import { checklistEmail, resultsEmail } from "@/lib/email-templates";
 
-export type LeadState = { ok?: boolean; error?: string };
+export type LeadState = { ok?: boolean; error?: string; file?: string; emailed?: boolean };
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const clean = (s: string, max: number) => s.replace(/\s+/g, " ").trim().slice(0, max);
@@ -83,9 +87,84 @@ export async function subscribeUpdates(_prev: LeadState, fd: FormData): Promise<
   const toCountry = clean(get("to"), 60) || null;
 
   const existing = await prisma.lead.findFirst({ where: { email, updatesConsent: true }, select: { id: true } });
-  if (existing) return { ok: true };
-  await prisma.lead.create({
-    data: { kind: "UPDATES", email, toCountry, updatesConsent: true, sourcePath: sourcePath(fd), ipHash: s.ip },
+  if (existing) return { ok: true, file: magnetFile(PLANNER) };
+  const lead = await prisma.lead.create({
+    data: { kind: "UPDATES", email, toCountry, updatesConsent: true, magnet: PLANNER.slug, sourcePath: sourcePath(fd), ipHash: s.ip },
   });
-  return { ok: true };
+  // Welcome email with the free planner.
+  const emailed = await sendEmail(checklistEmail(email, PLANNER));
+  if (emailed) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
+  await syncContact(email);
+  return { ok: true, file: magnetFile(PLANNER), emailed };
+}
+
+/** Free checklist in exchange for an email address (and newsletter signup, as the form says). */
+export async function getChecklist(_prev: LeadState, fd: FormData): Promise<LeadState> {
+  const get = (k: string) => String(fd.get(k) ?? "").trim();
+  const s = await screen(fd, 1500);
+  const m = magnetBySlug(get("magnet")) ?? PLANNER;
+  if (s.silent) return { ok: true, file: magnetFile(m) };
+  if (s.error) return { error: s.error };
+  const email = clean(get("email"), 200).toLowerCase();
+  if (!EMAIL_RE.test(email)) return { error: "Please enter a valid email address." };
+  const name = clean(get("name"), 80) || null;
+  if (name && /https?:\/\/|www\./i.test(name)) return { error: "Please leave out links." };
+
+  // Same checklist asked for again today: show the download, don't email twice.
+  const dup = await prisma.lead.findFirst({
+    where: { kind: "DOWNLOAD", email, magnet: m.slug, createdAt: { gte: new Date(Date.now() - 86400_000) } },
+    select: { id: true },
+  });
+  if (dup) return { ok: true, file: magnetFile(m) };
+
+  const lead = await prisma.lead.create({
+    data: {
+      kind: "DOWNLOAD", email, name, magnet: m.slug, updatesConsent: true,
+      toCountry: clean(get("to"), 60) || null, toCity: clean(get("city"), 60) || null,
+      sourcePath: sourcePath(fd), ipHash: s.ip,
+    },
+  });
+  const emailed = await sendEmail(checklistEmail(email, m, name));
+  if (emailed) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
+  await syncContact(email, name);
+  return { ok: true, file: magnetFile(m), emailed };
+}
+
+/** Emails a calculator's results. Rows come from the visitor's browser, so they are short plain text only. */
+export async function emailResults(_prev: LeadState, fd: FormData): Promise<LeadState> {
+  const get = (k: string) => String(fd.get(k) ?? "").trim();
+  const s = await screen(fd, 1500);
+  if (s.silent) return { ok: true };
+  if (s.error) return { error: s.error };
+  const tool = TOOLS.find((t) => t.slug === get("tool"));
+  if (!tool) return { error: "Something went wrong. Please refresh the page and try again." };
+  const email = clean(get("email"), 200).toLowerCase();
+  if (!EMAIL_RE.test(email)) return { error: "Please enter a valid email address." };
+
+  let rows: { label: string; value: string }[] = [];
+  try {
+    const raw = JSON.parse(get("rows")) as unknown;
+    if (Array.isArray(raw))
+      rows = raw
+        .slice(0, 40)
+        .map((r) => ({ label: clean(String((r as { label?: unknown })?.label ?? ""), 80), value: clean(String((r as { value?: unknown })?.value ?? ""), 60) }))
+        .filter((r) => r.label && r.value);
+  } catch {}
+  const heading = clean(get("heading"), 120) || tool.name;
+  if (!rows.length) return { error: "Fill in the calculator first, then send your results." };
+  if (/https?:\/\/|www\.|<|>/i.test(JSON.stringify(rows) + heading)) return { error: "Please leave out links." };
+
+  const m = magnetFor(`${tool.name} ${tool.description}`);
+  const lead = await prisma.lead.create({
+    data: {
+      kind: "RESULTS", email, magnet: tool.slug, updatesConsent: get("updates") === "1",
+      notes: `${heading}\n${rows.map((r) => `${r.label}: ${r.value}`).join("\n")}`.slice(0, 1500),
+      sourcePath: sourcePath(fd), ipHash: s.ip,
+    },
+  });
+  const emailed = await sendEmail(resultsEmail(email, { title: tool.name, path: `/tools/${tool.slug}/` }, heading, rows, m));
+  if (emailed) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
+  if (get("updates") === "1") await syncContact(email);
+  if (!emailed) return { error: "We couldn't send the email just now. Please try again later." };
+  return { ok: true, emailed };
 }

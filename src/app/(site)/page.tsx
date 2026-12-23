@@ -335,14 +335,14 @@ export default async function HomePage() {
           </div>
           <div className="grid grid-cols-1 gap-8 px-5 py-12 sm:px-10 md:grid-cols-[1.4fr_1fr] md:items-center lg:px-14">
             <div>
-              <h2 className="text-3xl font-bold leading-tight">Get the best relocation insights</h2>
-              <p className="mt-2 text-slate-300">New guides, country updates and changes to the costs we track, sent now and then. Never daily.</p>
+              <h2 className="text-3xl font-bold leading-tight">Get the free Relocation Planner</h2>
+              <p className="mt-2 text-slate-300">Sign up and get our 11-page printable moving workbook straight away, then new guides, country updates and changes to the costs we track, now and then. Never daily.</p>
               <div className="mt-6 max-w-lg">
                 <UpdatesForm dark formId="home-updates" label="Your email address" />
               </div>
             </div>
             <ul className="space-y-3 text-sm text-slate-200">
-              {["New relocation guides", "Country and policy updates", "Changes to cost figures", "New tools and checklists"].map((t) => (
+              {["Free 11-page Relocation Planner (PDF)", "New relocation guides", "Country and policy updates", "New tools and checklists"].map((t) => (
                 <li key={t} className="flex items-center gap-2.5">
                   <CheckCircle2 className="h-4 w-4 shrink-0 text-amber-400" aria-hidden /> {t}
                 </li>

@@ -107,7 +107,7 @@ export async function SiteHeader() {
     label: "Tools",
     href: "/tools/",
     columns: [
-      { heading: "Plan your move", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/`, note: t.short })), { label: "Relocation Planner (PDF)", href: "/relocation-planner/", note: "Free printable moving checklist and workbook" }, { label: "Get help with your move", href: "/get-relocation-help/", note: "Tell us what you need and we reply by email" }] },
+      { heading: "Plan your move", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/`, note: t.short })), { label: "Relocation Planner (PDF)", href: "/relocation-planner/", note: "Free printable moving checklist and workbook" }, { label: "Free checklists (PDF)", href: "/free-checklists/", note: "Documents, renting, kids, pets, packing and more" }, { label: "Get help with your move", href: "/get-relocation-help/", note: "Tell us what you need and we reply by email" }] },
       { heading: "How it works", links: [{ label: "Our methodology", href: "/methodology/" }, { label: "All tools", href: "/tools/" }] },
     ],
   });
