@@ -87,7 +87,7 @@ export type SeriesPosition = {
   prev?: string;
   next?: string;
   stageIndex: number;
-  stages: { name: string; count: number; firstHref: string }[];
+  stages: { name: string; count: number; firstHref: string; refs: string[] }[];
 };
 
 /** Where one article ("pillar/slug") sits in each series it belongs to: published guides only. */
@@ -112,7 +112,7 @@ export async function seriesPositions(ref: string): Promise<SeriesPosition[]> {
       prev: list[i - 1],
       next: list[i + 1],
       stageIndex: stages.findIndex((s) => s.refs.includes(ref)),
-      stages: stages.map((s) => ({ name: s.name, count: s.refs.length, firstHref: `/${s.refs[0]}/` })),
+      stages: stages.map((s) => ({ name: s.name, count: s.refs.length, firstHref: `/${s.refs[0]}/`, refs: s.refs })),
     }];
   });
 }

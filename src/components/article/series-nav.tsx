@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, Check, ListOrdered } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, ChevronDown, ListOrdered } from "lucide-react";
 import { prisma } from "@/lib/db";
 import { seriesPositions } from "@/lib/clusters";
 import { PILLARS } from "@/lib/site";
@@ -21,7 +21,9 @@ async function titles(refs: string[]) {
 export async function SeriesBadge({ pillar, slug }: { pillar: string; slug: string }) {
   const s = (await seriesFor(`${pillar}/${slug}`)).find((x) => x.hub);
   if (!s) return null;
-  const t = await titles([s.prev, s.next].filter((x): x is string => Boolean(x)));
+  const t = await titles(s.stages.flatMap((st) => st.refs));
+  const here = `${pillar}/${slug}`;
+  const start = s.stages.map((_, k) => s.stages.slice(0, k).reduce((sum, st) => sum + st.refs.length, 0));
   return (
     <nav aria-label={`${s.name}: your place in the series`} className="mt-5 rounded-2xl border border-orange-200/70 bg-linear-to-br from-orange-50 to-white p-4 sm:p-5">
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
@@ -49,6 +51,40 @@ export async function SeriesBadge({ pillar, slug }: { pillar: string; slug: stri
         })}
       </ol>
       <p className="mt-2 text-xs font-medium text-navy-900 sm:hidden">Step {s.stageIndex + 1}: {s.stages[s.stageIndex]?.name}</p>
+      <details className="group/all mt-3 rounded-xl border border-orange-200/70 bg-white/70 open:bg-white">
+        <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 px-3 py-2 text-sm font-semibold text-navy-900 hover:text-orange-700 [&::-webkit-details-marker]:hidden">
+          See all {s.total} guides in this series
+          <ChevronDown className="h-4 w-4 shrink-0 transition-transform group-open/all:rotate-180" aria-hidden />
+        </summary>
+        <div className="space-y-4 border-t border-orange-100 px-3 pb-3 pt-3">
+          {s.stages.map((st, k) => (
+            <div key={st.name}>
+              <div className="text-xs font-semibold uppercase tracking-wide text-orange-800">Step {k + 1}: {st.name}</div>
+              <ol className="mt-1.5 space-y-0.5">
+                {st.refs.map((r, j) => {
+                  const n = start[k] + j + 1;
+                  const current = r === here;
+                  return (
+                    <li key={r}>
+                      {current ? (
+                        <span aria-current="page" className="flex gap-2 rounded-lg bg-orange-50 px-2 py-1.5 text-sm font-semibold text-navy-900">
+                          <span className="w-5 shrink-0 text-right tabular-nums text-orange-700">{n}.</span>
+                          <span>{t.get(r)} <span className="font-normal text-orange-700">(you are here)</span></span>
+                        </span>
+                      ) : (
+                        <Link href={`/${r}/`} className="flex gap-2 rounded-lg px-2 py-1.5 text-sm text-slate-700 hover:bg-slate-50 hover:text-orange-700">
+                          <span className="w-5 shrink-0 text-right tabular-nums text-slate-400">{n}.</span>
+                          <span>{t.get(r) ?? r}</span>
+                        </Link>
+                      )}
+                    </li>
+                  );
+                })}
+              </ol>
+            </div>
+          ))}
+        </div>
+      </details>
       {(s.prev || s.next) && (
         <div className="mt-3 flex flex-wrap gap-2 text-sm">
           {s.prev && t.get(s.prev) && (
