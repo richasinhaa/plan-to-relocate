@@ -1,0 +1,12 @@
+{
+  "article": "135-us-credit-card-foreign-billing-address",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "For someone who won't apply for US credit for a while, that is a cheap guard against identity theft.",
+      "to": "For someone who won't apply for US credit for a while, that is a cheap guard against identity theft. Our guide to [freezing your US credit from abroad](/money/freeze-us-credit-while-living-abroad/) covers doing it without a US address."
+    }
+  ]
+}

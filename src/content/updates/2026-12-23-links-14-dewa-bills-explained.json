@@ -1,0 +1,12 @@
+{
+  "article": "14-dewa-bills-explained",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "and the [Dubai guide](/cities/dubai/) covers the rest of the city.",
+      "to": "and the [Dubai guide](/cities/dubai/) covers the rest of the city. Relocating from India with family? Our guide to [moving to Dubai from India](/relocation/moving-to-dubai-from-india/) sets out the paperwork order."
+    }
+  ]
+}

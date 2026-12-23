@@ -1,0 +1,24 @@
+{
+  "article": "4-salary-to-live-comfortably-sydney",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "which takes a gross salary of about **AUD 76,700**.",
+      "to": "which takes a gross salary of about **AUD 76,700**. Our guide to [a comfortable salary in Singapore](/cost-of-living/salary-to-live-comfortably-singapore/) applies the same rule to a shared HDB flat."
+    },
+    {
+      "from": "Sharing roughly halves the rent each person carries, which does more than most pay rises.",
+      "to": "Sharing roughly halves the rent each person carries, which does more than most pay rises. Our guide to [earning enough for a London flatshare](/cost-of-living/salary-to-live-comfortably-london/) runs the same numbers there."
+    },
+    {
+      "from": "our guide to [moving abroad with kids](/education/moving-abroad-with-kids/) covers them.",
+      "to": "our guide to [moving abroad with kids](/education/moving-abroad-with-kids/) covers them. For a US comparison, our [Seattle salary guide for families](/cost-of-living/salary-to-live-comfortably-seattle/) uses a wider test that also counts groceries and health premiums."
+    },
+    {
+      "from": "our guide to the [salary needed in Melbourne](/cost-of-living/salary-to-live-comfortably-melbourne/) use the same rule.",
+      "to": "our guides to the [salary needed in Melbourne](/cost-of-living/salary-to-live-comfortably-melbourne/) and [take-home pay needed in Toronto](/cost-of-living/salary-to-live-comfortably-toronto/) use the same rule."
+    }
+  ]
+}

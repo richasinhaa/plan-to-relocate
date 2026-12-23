@@ -1,0 +1,12 @@
+{
+  "article": "5-salary-to-live-comfortably-singapore",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "apply the same method elsewhere.",
+      "to": "apply the same method elsewhere. Our guides to [the salary needed in Seattle](/cost-of-living/salary-to-live-comfortably-seattle/), [Austin with no state income tax](/cost-of-living/salary-to-live-comfortably-austin/) and [San Francisco after California tax](/cost-of-living/salary-to-live-comfortably-san-francisco/) use a different, 60% test."
+    }
+  ]
+}

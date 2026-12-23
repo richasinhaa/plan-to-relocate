@@ -1,0 +1,12 @@
+{
+  "article": "119-salary-to-live-comfortably-austin",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "The [salary to live comfortably series](/guides/salary-to-live-comfortably/) lists other cities,",
+      "to": "The [salary to live comfortably series](/guides/salary-to-live-comfortably/) lists other cities, among them [Amsterdam on a free-sector rent](/cost-of-living/salary-to-live-comfortably-amsterdam/),"
+    }
+  ]
+}

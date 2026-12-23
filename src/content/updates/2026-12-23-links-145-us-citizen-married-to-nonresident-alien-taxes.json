@@ -1,0 +1,12 @@
+{
+  "article": "145-us-citizen-married-to-nonresident-alien-taxes",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "You then need another qualifying person, such as a child or other relative, and must meet the other tests, including paying more than half the cost of keeping up the household.",
+      "to": "You then need another qualifying person, such as a child or other relative, and must meet the other tests, including paying more than half the cost of keeping up the household. Children born overseas? See [registering a US citizen's birth abroad](/relocation/register-birth-abroad-us-citizen/)."
+    }
+  ]
+}

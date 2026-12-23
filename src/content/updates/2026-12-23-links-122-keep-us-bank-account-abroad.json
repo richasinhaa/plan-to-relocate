@@ -1,0 +1,16 @@
+{
+  "article": "122-keep-us-bank-account-abroad",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "alongside mail forwarding, your phone number and benefits.",
+      "to": "alongside mail forwarding, your phone number, [what happens to your driver's license](/lifestyle/us-drivers-license-after-moving-abroad/) and benefits. If you also hold a health savings account, our guide to [keeping an HSA after moving abroad](/money/hsa-after-moving-abroad/) explains the contribution rules."
+    },
+    {
+      "from": "Clear pending payments and fees before any closure.",
+      "to": "Clear pending payments and fees before any closure. While you're away, consider [freezing your US credit reports](/money/freeze-us-credit-while-living-abroad/) too."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "article": "104-us-health-insurance-newcomers",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "Only the green card holder can be assessed for the premium tax credit; the work-visa holder pays the full listed premium.",
+      "to": "Only the green card holder can be assessed for the premium tax credit; the work-visa holder pays the full listed premium. Any credit is reconciled at tax time, so it belongs on your [first green card tax return](/money/first-year-green-card-tax-return/)."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "article": "117-salary-to-live-comfortably-seattle",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "uses a different yardstick, rent at no more than 30% of gross pay, so compare the two with that in mind.",
+      "to": "uses a different yardstick, rent at no more than 30% of gross pay, so compare the two with that in mind. Our guides to [Austin with no state income tax](/cost-of-living/salary-to-live-comfortably-austin/) and [San Francisco after California tax](/cost-of-living/salary-to-live-comfortably-san-francisco/) apply this same 60% test."
+    },
+    {
+      "from": "compares other cities, the [Moving to the USA series]",
+      "to": "compares other cities, including [what foreigners need in Singapore](/cost-of-living/salary-to-live-comfortably-singapore/), the [Moving to the USA series]"
+    },
+    {
+      "from": "prices the first month, from the City's deposit cap to ORCA fares.",
+      "to": "prices the first month, from the City's deposit cap to ORCA fares. Coming on an H-1B from India? Our [Seattle budget for Indian households](/cost-of-living/cost-of-living-seattle-for-indians/) also converts costs into rupees."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "article": "16-renting-in-dubai-guide",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "an Emirates ID and post-dated cheques for the lease period.",
+      "to": "an Emirates ID and post-dated cheques for the lease period. Moving from India? Our [India-to-Dubai family guide](/relocation/moving-to-dubai-from-india/) prices a JVC lease in rupees."
+    }
+  ]
+}

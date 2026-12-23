@@ -1,0 +1,12 @@
+{
+  "article": "7-salary-to-live-comfortably-amsterdam",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "and our guide to the [salary needed in Dublin](/cost-of-living/salary-to-live-comfortably-dublin/) let you compare on the same basis.",
+      "to": "and our guides to the [salary needed in Dublin](/cost-of-living/salary-to-live-comfortably-dublin/) and [a comfortable salary in Singapore](/cost-of-living/salary-to-live-comfortably-singapore/) let you compare on the same basis. For US offers, our guides to [what San Francisco demands after California tax](/cost-of-living/salary-to-live-comfortably-san-francisco/) and [living comfortably in Austin](/cost-of-living/salary-to-live-comfortably-austin/) do the same."
+    }
+  ]
+}

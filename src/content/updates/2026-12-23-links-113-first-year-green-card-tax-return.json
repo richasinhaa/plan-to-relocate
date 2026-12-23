@@ -1,0 +1,16 @@
+{
+  "article": "113-first-year-green-card-tax-return",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "That status continues until you give it up in writing to USCIS or it is terminated administratively or by a federal court.",
+      "to": "That status continues until you give it up in writing to USCIS or it is terminated administratively or by a federal court. Long spells outside the US raise their own questions; see [how long a green card holder can stay abroad](/relocation/green-card-holder-living-abroad/)."
+    },
+    {
+      "from": "helps you see what your US pay leaves after tax and rent.",
+      "to": "helps you see what your US pay leaves after tax and rent. Health cover is a separate task: read [how health insurance works for new immigrants](/lifestyle/us-health-insurance-newcomers/)."
+    }
+  ]
+}

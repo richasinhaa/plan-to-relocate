@@ -1,0 +1,12 @@
+{
+  "article": "20-renting-in-amsterdam-guide",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "see our [Amsterdam city guide](/cities/amsterdam/) and [Netherlands country guide](/countries/netherlands/).",
+      "to": "see our [Amsterdam city guide](/cities/amsterdam/) and [Netherlands country guide](/countries/netherlands/). If other cities are on your shortlist, compare [renting in Dubai as an expat](/housing/renting-in-dubai-guide/) and [HDB flats versus condos in Singapore](/housing/hdb-vs-condo-expats/)."
+    }
+  ]
+}

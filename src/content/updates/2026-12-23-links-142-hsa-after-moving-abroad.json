@@ -1,0 +1,12 @@
+{
+  "article": "142-hsa-after-moving-abroad",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "Our guide to [keeping a US bank account abroad](/money/keep-us-bank-account-abroad/) explains why that last link can be fragile.",
+      "to": "Our guide to [keeping a US bank account abroad](/money/keep-us-bank-account-abroad/) explains why that last link can be fragile. Cards raise the same address question; see whether you can [keep a US card with a foreign address](/money/us-credit-card-foreign-billing-address/)."
+    }
+  ]
+}

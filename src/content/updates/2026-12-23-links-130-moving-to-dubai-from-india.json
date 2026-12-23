@@ -1,0 +1,16 @@
+{
+  "article": "130-moving-to-dubai-from-india",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "is added to the monthly electricity and water bills.",
+      "to": "is added to the [monthly electricity and water bills](/cost-of-living/dewa-bills-explained/)."
+    },
+    {
+      "from": "For a monthly budget, see our [family budget for Dubai](/cost-of-living/family-budget-dubai/),",
+      "to": "For monthly costs, see our [family budget for Dubai](/cost-of-living/family-budget-dubai/) or [a single person's budget](/cost-of-living/monthly-budget-single-person-dubai/),"
+    }
+  ]
+}

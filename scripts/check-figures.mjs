@@ -14,7 +14,9 @@ for (const f of files) {
   if (!existsSync(new URL(`articles/${f}`, dir))) { console.log(`${f}: no article with this file name`); bad++; continue; }
   const a = read(`articles/${f}`);
   const r = read(`figures/${f}`);
-  const text = [a.body, ...(a.faqs ?? []).map((q) => `${q.question ?? q.q ?? ""}\n${q.answer ?? q.a ?? ""}`)].join("\n");
+  const raw = [a.body, ...(a.faqs ?? []).map((q) => `${q.question ?? q.q ?? ""}\n${q.answer ?? q.a ?? ""}`)].join("\n");
+  // Internal links added later don't change the figure: compare against the text without link syntax.
+  const text = `${raw}\n${raw.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")}`;
   const urls = new Set((a.sources ?? []).map((s) => s.url));
   if (r.article !== f.replace(/\.json$/, "")) errs.push(`"article" should be ${f.replace(/\.json$/, "")}`);
   if (!Array.isArray(r.figures) || !r.figures.length) errs.push("no figures");

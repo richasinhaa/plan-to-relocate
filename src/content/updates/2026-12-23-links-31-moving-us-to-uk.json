@@ -1,0 +1,16 @@
+{
+  "article": "31-moving-us-to-uk",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "and usually a [combined income of at least £29,000](https://www.gov.uk/uk-family-visa/proof-income-partner) a year.",
+      "to": "and usually a [combined income of at least £29,000](https://www.gov.uk/uk-family-visa/proof-income-partner) a year. A British spouse also shapes your [US tax filing status](/money/us-citizen-married-to-nonresident-alien-taxes/)."
+    },
+    {
+      "from": "The Youth Mobility Scheme is not open to US citizens. Check GOV.UK for current rules.",
+      "to": "The Youth Mobility Scheme is not open to US citizens. Check GOV.UK for current rules. If no UK route fits, our ranking of the [easiest countries for Americans](/where-to-live/easiest-countries-for-americans/) scores five alternatives."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "article": "141-freeze-us-credit-while-living-abroad",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "It doesn't cover building a credit history (see [building credit in a new country](/money/build-credit-history-new-country/)) or keeping US cards open, which our guide to [a US credit card with a foreign billing address](/money/us-credit-card-foreign-billing-address/) handles.",
+      "to": "It doesn't cover building a credit history (see [building credit in a new country](/money/build-credit-history-new-country/)), keeping US cards open, which our guide to [a US credit card with a foreign billing address](/money/us-credit-card-foreign-billing-address/) handles, or [keeping a US bank account abroad](/money/keep-us-bank-account-abroad/)."
+    }
+  ]
+}

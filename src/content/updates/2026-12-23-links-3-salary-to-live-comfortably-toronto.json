@@ -1,0 +1,24 @@
+{
+  "article": "3-salary-to-live-comfortably-toronto",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "That cushion is what the one-third rule is designed to protect.",
+      "to": "That cushion is what the one-third rule is designed to protect. Coming on a study permit instead of a job? See our [monthly Toronto budget for international students](/cost-of-living/cost-of-living-toronto-international-students/)."
+    },
+    {
+      "from": "Sharing roughly halves the rent each person carries.",
+      "to": "Sharing roughly halves the rent each person carries. Our guide to [what you need to earn in London when sharing](/cost-of-living/salary-to-live-comfortably-london/) shows the same effect there."
+    },
+    {
+      "from": "and our guide to the [salary needed in Vancouver](/cost-of-living/salary-to-live-comfortably-vancouver/) apply the same rule elsewhere.",
+      "to": "and our guides to the [salary needed in Vancouver](/cost-of-living/salary-to-live-comfortably-vancouver/) and [living comfortably in Sydney](/cost-of-living/salary-to-live-comfortably-sydney/) apply the same rule elsewhere."
+    },
+    {
+      "from": "living alone in a one-bedroom condo, which needs about CAD 82,300 after tax, would not.",
+      "to": "living alone in a one-bedroom condo, which needs about CAD 82,300 after tax, would not. For the same question in Ireland, see [what counts as a good Dublin salary](/cost-of-living/salary-to-live-comfortably-dublin/)."
+    }
+  ]
+}

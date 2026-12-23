@@ -1,0 +1,16 @@
+{
+  "article": "97-moving-us-to-canada",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "As a US citizen or green card holder you stay taxable on [worldwide income](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad) after moving.",
+      "to": "As a US citizen or green card holder you stay taxable on [worldwide income](https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad) after moving. Green card holders should also check [how long they can stay outside the US](/relocation/green-card-holder-living-abroad/) before they go."
+    },
+    {
+      "from": "work through local rents and provincial tax.",
+      "to": "work through local rents and provincial tax. If you're also weighing Europe, our breakdown of [what moving to Europe costs](/relocation/cost-to-move-to-europe-from-usa/) compares permit fees and rent cash in five countries."
+    }
+  ]
+}

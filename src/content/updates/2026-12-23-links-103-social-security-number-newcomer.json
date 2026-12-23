@@ -1,0 +1,12 @@
+{
+  "article": "103-social-security-number-newcomer",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "includes federal and state tax, a driver's license or state ID, and banking.",
+      "to": "includes federal and state tax, [a driver's license or state ID](/lifestyle/us-drivers-license-foreigner/), and banking."
+    }
+  ]
+}

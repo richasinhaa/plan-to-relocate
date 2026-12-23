@@ -1,0 +1,12 @@
+{
+  "article": "120-family-budget-new-york",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "Your rent and childcare decide which end you sit at.",
+      "to": "Your rent and childcare decide which end you sit at. If you're also weighing a job in Seattle, our guide to [the upfront cost of moving to Seattle](/relocation/moving-to-seattle-for-a-job/) prices the first month."
+    }
+  ]
+}

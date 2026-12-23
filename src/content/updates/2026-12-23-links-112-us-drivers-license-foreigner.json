@@ -1,0 +1,12 @@
+{
+  "article": "112-us-drivers-license-foreigner",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "See our [New York City guide](/cities/new-york/) for the city itself.",
+      "to": "See our [New York City guide](/cities/new-york/) for the city itself and [a family's monthly budget there](/cost-of-living/family-budget-new-york/)."
+    }
+  ]
+}

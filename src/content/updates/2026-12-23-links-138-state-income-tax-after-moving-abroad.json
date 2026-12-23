@@ -1,0 +1,16 @@
+{
+  "article": "138-state-income-tax-after-moving-abroad",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "Using one in a different state doesn't make that state your domicile, because domicile needs a real move and intent to stay.",
+      "to": "Using one in a different state doesn't make that state your domicile, because domicile needs a real move and intent to stay. If an account such as an HSA is why you want a US address, our guide to [keeping an HSA after moving abroad](/money/hsa-after-moving-abroad/) covers what to ask the custodian."
+    },
+    {
+      "from": "so a clear move of home, family and finances matters even more.",
+      "to": "so a clear move of home, family and finances matters even more. If you rent, our guide to [ending a US lease before you move abroad](/housing/breaking-lease-to-move-abroad/) covers California's rules among others."
+    }
+  ]
+}

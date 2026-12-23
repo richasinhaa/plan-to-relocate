@@ -1,0 +1,12 @@
+{
+  "article": "6-salary-to-live-comfortably-dublin",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "our guide to the [salary needed in London](/cost-of-living/salary-to-live-comfortably-london/) use the same method.",
+      "to": "our guide to the [salary needed in London](/cost-of-living/salary-to-live-comfortably-london/) use the same method. Offers from North America? See [the take-home Toronto condo renters need](/cost-of-living/salary-to-live-comfortably-toronto/) and [the salary for a first New York lease](/cost-of-living/salary-to-live-comfortably-new-york/). To compare pay across currencies, read our explainer on [purchasing power parity for movers](/cost-of-living/purchasing-power-parity-explained/)."
+    }
+  ]
+}

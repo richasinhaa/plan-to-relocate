@@ -1,0 +1,16 @@
+{
+  "article": "137-foreign-bank-w9-us-citizen",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "That is why dual citizens get the W-9 letter even when they have never lived in the US.",
+      "to": "That is why dual citizens get the W-9 letter even when they have never lived in the US. Children born abroad to American parents may be citizens too; see [registering a US citizen's birth abroad](/relocation/register-birth-abroad-us-citizen/)."
+    },
+    {
+      "from": "If your spouse's money sits in a joint account, get advice on how to report it; our tax guide covers the FBAR, which includes joint accounts.",
+      "to": "If your spouse's money sits in a joint account, get advice on how to report it; our tax guide covers the FBAR, which includes joint accounts. Our guide to [filing as an American with a nonresident spouse](/money/us-citizen-married-to-nonresident-alien-taxes/) covers filing status and the joint-return election."
+    }
+  ]
+}

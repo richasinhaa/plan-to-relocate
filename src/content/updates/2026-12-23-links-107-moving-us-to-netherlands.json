@@ -1,0 +1,12 @@
+{
+  "article": "107-moving-us-to-netherlands",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "compare this with our plan for [moving from the US to Portugal](/relocation/moving-us-to-portugal/), where the order of tasks is very different.",
+      "to": "compare this with our plan for [moving from the US to Portugal](/relocation/moving-us-to-portugal/), where the order of tasks is very different. Weighing London too? Our plan for [an American moving to the UK](/relocation/moving-us-to-uk/) covers the visa bill and NHS surcharge."
+    }
+  ]
+}

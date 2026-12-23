@@ -1,0 +1,20 @@
+{
+  "article": "134-keep-us-phone-number-abroad-bank-codes",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "1. List every account that texts you a code: banks, cards, brokerages, the IRS,",
+      "to": "1. List every account that texts you a code: banks, cards, brokerages, [an HSA you keep after moving](/money/hsa-after-moving-abroad/), the IRS,"
+    },
+    {
+      "from": "5. Update the phone number and foreign address with each bank, and note its collect-call or overseas number.",
+      "to": "5. Update the phone number and foreign address with each bank, and note its collect-call or overseas number. Card issuers set their own rules on [keeping a card with a foreign billing address](/money/us-credit-card-foreign-billing-address/)."
+    },
+    {
+      "from": "start to apply.",
+      "to": "start to apply, and your foreign bank may [ask you for a W-9](/money/foreign-bank-w9-us-citizen/) because of FATCA."
+    }
+  ]
+}

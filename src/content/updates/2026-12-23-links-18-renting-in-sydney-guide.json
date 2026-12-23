@@ -1,0 +1,16 @@
+{
+  "article": "18-renting-in-sydney-guide",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "You do not have to give an agent your consumer credit report, and agents cannot get one from a credit reporting body because they are not credit providers.",
+      "to": "You do not have to give an agent your consumer credit report, and agents cannot get one from a credit reporting body because they are not credit providers. US landlords routinely check credit, which is why [renting in the US with no credit history](/housing/renting-apartment-us-no-credit-history/) is harder."
+    },
+    {
+      "from": "pick up where this leaves off.",
+      "to": "pick up where this leaves off. If you're weighing Sydney against other cities, our guides to [renting in the UK as a newcomer](/housing/renting-in-the-uk-newcomers/) and [finding a Toronto rental](/housing/renting-in-toronto-newcomer/) cover those markets."
+    }
+  ]
+}

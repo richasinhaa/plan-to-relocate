@@ -1,0 +1,16 @@
+{
+  "article": "128-newcomer-bank-account-canada",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "Employment is not on the list of conditions.",
+      "to": "Employment is not on the list of conditions. If you're arriving on a study permit, our [monthly costs for students in Toronto](/cost-of-living/cost-of-living-toronto-international-students/) shows what else to budget."
+    },
+    {
+      "from": "with up to 24 months of waived fees under conditions.",
+      "to": "with up to 24 months of waived fees under conditions. Our checklists for moving [from India to Canada](/relocation/moving-to-canada-from-india/) and [from the UK to Canada](/relocation/moving-uk-to-canada/) show where the bank fits in your first weeks."
+    }
+  ]
+}

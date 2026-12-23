@@ -1,0 +1,12 @@
+{
+  "article": "139-401k-ira-after-moving-abroad",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "The wider leaving list is in our [moving abroad from the USA checklist]",
+      "to": "The wider leaving list, down to [renewing your US driver's license abroad](/lifestyle/renew-us-drivers-license-abroad/), is in our [moving abroad from the USA checklist]"
+    }
+  ]
+}

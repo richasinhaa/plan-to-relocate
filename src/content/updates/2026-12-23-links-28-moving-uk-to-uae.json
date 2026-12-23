@@ -1,0 +1,12 @@
+{
+  "article": "28-moving-uk-to-uae",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "and add the one-off costs above to the [relocation budget planner](/tools/relocation-budget-planner/).",
+      "to": "and add the one-off costs above to the [relocation budget planner](/tools/relocation-budget-planner/). Still choosing a destination? Compare our guides to [moving from the UK to Canada](/relocation/moving-uk-to-canada/) and [a UK move to Australia](/relocation/moving-uk-to-australia/)."
+    }
+  ]
+}

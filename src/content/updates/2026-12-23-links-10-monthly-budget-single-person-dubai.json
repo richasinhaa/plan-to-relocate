@@ -1,0 +1,12 @@
+{
+  "article": "10-monthly-budget-single-person-dubai",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "Our guide to [UAE income tax](/money/uae-income-tax-explained/) has the detail.",
+      "to": "Our guide to [UAE income tax](/money/uae-income-tax-explained/) has the detail. Comparing Dubai with Singapore? Our guide to [the salary needed in Singapore](/cost-of-living/salary-to-live-comfortably-singapore/) works through the same question there."
+    }
+  ]
+}

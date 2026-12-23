@@ -1,0 +1,20 @@
+{
+  "article": "2-salary-to-live-comfortably-dubai",
+  "date": "2026-12-23",
+  "note": "Internal links; salary-rule wording clarified",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "and our [family budget for Dubai](/cost-of-living/family-budget-dubai/).",
+      "to": "and our [family budget for Dubai](/cost-of-living/family-budget-dubai/). Moving from India with family? Our [guide to moving from India to Dubai](/relocation/moving-to-dubai-from-india/) covers the AED 4,000 sponsor salary."
+    },
+    {
+      "from": "or read about the [salary needed in Abu Dhabi](/cost-of-living/salary-to-live-comfortably-abu-dhabi/).",
+      "to": "or read about the [salary needed in Abu Dhabi](/cost-of-living/salary-to-live-comfortably-abu-dhabi/) and [comfortable salaries in Seattle](/cost-of-living/salary-to-live-comfortably-seattle/)."
+    },
+    {
+      "from": "Nobody officially defines a \"comfortable\" income, so we use one rule throughout our salary guides: **housing should take no more than a third of your take-home pay**.",
+      "to": "Nobody officially defines a \"comfortable\" income, so this guide uses the same rule as our London and Singapore salary guides: **housing should take no more than a third of your take-home pay**."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "article": "29-moving-uk-to-canada",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "our [UK to Australia plan](/relocation/moving-uk-to-australia/) covers the other common long-haul route.",
+      "to": "our [UK to Australia plan](/relocation/moving-uk-to-australia/) covers the other common long-haul route, and our guide to [moving from the UK to the UAE](/relocation/moving-uk-to-uae/) covers the Gulf option."
+    }
+  ]
+}

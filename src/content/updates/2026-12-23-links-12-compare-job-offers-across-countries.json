@@ -1,0 +1,12 @@
+{
+  "article": "12-compare-job-offers-across-countries",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "In most countries rates rise with income, and children, a working partner or local deductions change them.",
+      "to": "In most countries rates rise with income, and children, a working partner or local deductions change them. In the US, state tax shifts the picture too, as our salary guides for [Austin with no state income tax](/cost-of-living/salary-to-live-comfortably-austin/) and [San Francisco after California tax](/cost-of-living/salary-to-live-comfortably-san-francisco/) show."
+    }
+  ]
+}

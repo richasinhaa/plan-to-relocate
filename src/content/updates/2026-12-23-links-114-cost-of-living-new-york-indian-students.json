@@ -1,0 +1,12 @@
+{
+  "article": "114-cost-of-living-new-york-indian-students",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "works through rent-to-income ratios and take-home pay for workers.",
+      "to": "works through rent-to-income ratios and take-home pay for workers. If an H-1B offer in Seattle is on the table, our [Seattle cost of living for Indian households](/cost-of-living/cost-of-living-seattle-for-indians/) breaks it down for singles, couples and families."
+    }
+  ]
+}

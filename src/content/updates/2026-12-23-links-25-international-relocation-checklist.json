@@ -1,0 +1,12 @@
+{
+  "article": "25-international-relocation-checklist",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "that list the local bodies for visas, healthcare and driving.",
+      "to": "that list the local bodies for visas, healthcare and driving. If Canada is your destination, our guide to [moving from the UK to Canada](/relocation/moving-uk-to-canada/) covers the first weeks there."
+    }
+  ]
+}

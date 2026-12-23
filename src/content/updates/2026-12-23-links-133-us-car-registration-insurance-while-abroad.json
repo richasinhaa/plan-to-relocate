@@ -1,0 +1,20 @@
+{
+  "article": "133-us-car-registration-insurance-while-abroad",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "Our [moving abroad from the USA checklist](/relocation/moving-abroad-from-usa-checklist/) covers mail forwarding, which these notices depend on.",
+      "to": "Our [moving abroad from the USA checklist](/relocation/moving-abroad-from-usa-checklist/) covers mail forwarding, which these notices depend on. If you rent your home, our guide to [breaking an apartment lease to move abroad](/housing/breaking-lease-to-move-abroad/) covers the same four states."
+    },
+    {
+      "from": "You then pay to register it again when you come back.",
+      "to": "You then pay to register it again when you come back. A car left registered can also count as a tie to your old state; see [state income tax after moving abroad](/money/state-income-tax-after-moving-abroad/)."
+    },
+    {
+      "from": "and the answer depends on the car's value and who can look after it.",
+      "to": "and the answer depends on the car's value and who can look after it. If you'll drive overseas, check how long your new country lets you [drive on a US license after moving](/lifestyle/us-drivers-license-after-moving-abroad/)."
+    }
+  ]
+}

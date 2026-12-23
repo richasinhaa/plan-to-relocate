@@ -1,0 +1,12 @@
+{
+  "article": "108-moving-uk-to-usa",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "Check your National Insurance record first and get advice if you're unsure whether the payments are worth it for you.",
+      "to": "Check your National Insurance record first and get advice if you're unsure whether the payments are worth it for you. If you're also weighing Australia, our guide to [UK pensions after a move to Australia](/relocation/moving-uk-to-australia/) covers that route."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "article": "11-family-budget-london",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "a two-earner family needs at least the same salary per adult as a couple, and childcare pushes it higher.",
+      "to": "a two-earner family needs at least the same salary per adult as a couple, and childcare pushes it higher. Families weighing an offer abroad can compare [what a Seattle family of four needs](/cost-of-living/salary-to-live-comfortably-seattle/) and [the Singapore salary for a family](/cost-of-living/salary-to-live-comfortably-singapore/)."
+    },
+    {
+      "from": "compare them with our [London city guide](/cities/london/) and [London cost of living data](/cities/london/cost-of-living/).",
+      "to": "compare them with our [London city guide](/cities/london/) and [London cost of living data](/cities/london/cost-of-living/). If New York is also on your list, our [New York budget for a family of four](/cost-of-living/family-budget-new-york/) runs the same household through American prices."
+    }
+  ]
+}

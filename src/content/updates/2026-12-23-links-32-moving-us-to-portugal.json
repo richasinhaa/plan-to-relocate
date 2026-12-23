@@ -1,0 +1,16 @@
+{
+  "article": "32-moving-us-to-portugal",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "The tools that prevent double taxation, the foreign earned income exclusion and the foreign tax credit, apply only if you file a return that claims them.",
+      "to": "The tools that prevent double taxation, the foreign earned income exclusion and the foreign tax credit, apply only if you file a return that claims them. Holding a green card instead? Our guide for [green card holders living abroad](/relocation/green-card-holder-living-abroad/) covers what the move means for your status."
+    },
+    {
+      "from": "covers a country with a treaty-based permit route open only to Americans.",
+      "to": "covers a country with a treaty-based permit route open only to Americans. For Britain, our guide to [an American's move to the UK](/relocation/moving-us-to-uk/) prices the visa and NHS surcharge."
+    }
+  ]
+}

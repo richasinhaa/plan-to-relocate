@@ -1,0 +1,12 @@
+{
+  "article": "15-renting-in-the-uk-newcomers",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "bank statements and a reference from an overseas landlord are all commonly used, so ask the agent what they accept.",
+      "to": "bank statements and a reference from an overseas landlord are all commonly used, so ask the agent what they accept. Canada poses the same hurdle; our guide to [renting in Toronto without Canadian credit](/housing/renting-in-toronto-newcomer/) covers it."
+    }
+  ]
+}

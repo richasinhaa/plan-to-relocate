@@ -1,0 +1,12 @@
+{
+  "article": "105-moving-india-to-usa",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "Your Indian credit record doesn't transfer.",
+      "to": "Your Indian credit record doesn't transfer, and British arrivals face the same reset, as our guide to [moving from the UK to the USA](/relocation/moving-uk-to-usa/) explains."
+    }
+  ]
+}

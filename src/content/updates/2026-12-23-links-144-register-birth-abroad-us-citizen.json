@@ -1,0 +1,12 @@
+{
+  "article": "144-register-birth-abroad-us-citizen",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "so your child will have US filing questions of their own once they have income.",
+      "to": "so your child faces filing questions once they earn, and [foreign banks may ask for a W-9](/money/foreign-bank-w9-us-citizen/)."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "article": "17-renting-in-toronto-newcomer",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "A Canadian credit file, held by bureaus such as Equifax Canada, builds over time once you have Canadian credit products.",
+      "to": "A Canadian credit file, held by bureaus such as Equifax Canada, builds over time once you have Canadian credit products. Our guide to [building credit in Canada as a newcomer](/money/build-credit-canada-newcomer/) explains how long that takes."
+    },
+    {
+      "from": "and the [Toronto cost of living data](/cities/toronto/cost-of-living/).",
+      "to": "and the [Toronto cost of living data](/cities/toronto/cost-of-living/). Renting on a study permit? See [student living costs in Toronto](/cost-of-living/cost-of-living-toronto-international-students/)."
+    }
+  ]
+}

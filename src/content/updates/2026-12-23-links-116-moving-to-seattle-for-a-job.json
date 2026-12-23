@@ -1,0 +1,16 @@
+{
+  "article": "116-moving-to-seattle-for-a-job",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "they leave out furniture, a phone plan, internet and anything you spend on the way.",
+      "to": "they leave out furniture, a phone plan, internet and anything you spend on the way. For the months that follow, our [monthly Seattle budget for Indian H-1B households](/cost-of-living/cost-of-living-seattle-for-indians/) covers singles, couples and families of four."
+    },
+    {
+      "from": "or read our [Seattle city guide](/cities/seattle/) for neighborhoods and the climate.",
+      "to": "or read our [Seattle city guide](/cities/seattle/) for neighborhoods and the climate. Weighing an offer on the East Coast too? Compare our [New York budget for a family of four](/cost-of-living/family-budget-new-york/)."
+    }
+  ]
+}

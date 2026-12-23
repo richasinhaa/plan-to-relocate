@@ -1,0 +1,12 @@
+{
+  "article": "1-salary-to-live-comfortably-london",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "Our [city comparison tool](/tools/city-comparison/) and the guide to the [salary needed in Manchester](/cost-of-living/salary-to-live-comfortably-manchester/) use exactly the same method.",
+      "to": "Our [city comparison tool](/tools/city-comparison/) and the guide to the [salary needed in Manchester](/cost-of-living/salary-to-live-comfortably-manchester/) use exactly the same method. Also weighing an offer abroad? Compare [a comfortable salary in Dublin](/cost-of-living/salary-to-live-comfortably-dublin/), [what Sydney renters need to earn](/cost-of-living/salary-to-live-comfortably-sydney/) and [the Singapore salary for foreigners](/cost-of-living/salary-to-live-comfortably-singapore/)."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "article": "9-purchasing-power-parity-explained",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "which is why our method guide on [how to compare the cost of living between countries](/cost-of-living/compare-cost-of-living-between-countries/) treats them separately.",
+      "to": "which is why our method guide on [how to compare the cost of living between countries](/cost-of-living/compare-cost-of-living-between-countries/) treats them separately. For Ireland's capital, our guide to [a good salary in Dublin](/cost-of-living/salary-to-live-comfortably-dublin/) works through Irish tax and rent."
+    },
+    {
+      "from": "in England but £849 in Wales](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026) in November 2026.",
+      "to": "in England but £849 in Wales](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026) in November 2026. Our guide to [the salary you need in London](/cost-of-living/salary-to-live-comfortably-london/) works from London's own average rent instead."
+    },
+    {
+      "from": "which changes take-home pay without appearing in any price index.",
+      "to": "which changes take-home pay without appearing in any price index. Washington state doesn't tax wages either, as our guide to [a comfortable salary in Seattle](/cost-of-living/salary-to-live-comfortably-seattle/) shows."
+    }
+  ]
+}

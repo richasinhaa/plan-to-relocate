@@ -1,0 +1,16 @@
+{
+  "article": "126-moving-to-canada-from-india",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "A bank account usually comes next.",
+      "to": "A [newcomer bank account](/money/newcomer-bank-account-canada/) usually comes next."
+    },
+    {
+      "from": "EduCanada rounds it to CAD 23,000 a year.",
+      "to": "EduCanada rounds it to CAD 23,000 a year. Our [Toronto budget for international students](/cost-of-living/cost-of-living-toronto-international-students/) shows what a month costs on a study permit."
+    }
+  ]
+}

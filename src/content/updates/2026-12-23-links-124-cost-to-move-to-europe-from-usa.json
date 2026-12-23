@@ -1,0 +1,12 @@
+{
+  "article": "124-cost-to-move-to-europe-from-usa",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "the €75 national visa in [section 46](https://www.gesetze-im-internet.de/aufenthv/__46.html) is only paid if you choose to get a visa before you fly.",
+      "to": "the €75 national visa in [section 46](https://www.gesetze-im-internet.de/aufenthv/__46.html) is only paid if you choose to get a visa before you fly. Our [Germany moving checklist for Americans](/relocation/moving-to-germany-from-usa/) puts the 90-day permit rule and the Anmeldung in order."
+    }
+  ]
+}

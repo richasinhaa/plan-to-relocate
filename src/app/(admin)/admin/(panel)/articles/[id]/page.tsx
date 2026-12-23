@@ -140,7 +140,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
                     <td className="py-2 pr-3">
                       {f.sourceUrl ? <a href={f.sourceUrl} target="_blank" rel="noopener noreferrer" className="font-medium hover:underline">{f.label}</a> : <span className="font-medium">{f.label}</span>}
                       <div className="text-xs text-slate-500">{f.why}</div>
-                      {!a.body.includes(f.quote) && <div className="text-xs font-medium text-amber-700">Text changed</div>}
+                      {!a.body.includes(f.quote) && !a.body.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").includes(f.quote) && <div className="text-xs font-medium text-amber-700">Text changed</div>}
                     </td>
                     <td className="pr-3">{f.value}</td>
                     <td className="whitespace-nowrap pr-3">{formatDate(f.asOf)}</td>

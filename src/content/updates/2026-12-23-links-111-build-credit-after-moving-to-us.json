@@ -1,0 +1,12 @@
+{
+  "article": "111-build-credit-after-moving-to-us",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "Keep recent statements from your old bank and lenders in case one does.",
+      "to": "Keep recent statements from your old bank and lenders in case one does. Our guide to [moving to the US from the UK](/relocation/moving-uk-to-usa/) covers this for British movers."
+    }
+  ]
+}

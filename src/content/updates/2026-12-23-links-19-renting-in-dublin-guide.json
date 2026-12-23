@@ -1,0 +1,16 @@
+{
+  "article": "19-renting-in-dublin-guide",
+  "date": "2026-12-23",
+  "note": "Internal links",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "which can order overpaid rent to be repaid and award damages of up to €20,000.",
+      "to": "which can order overpaid rent to be repaid and award damages of up to €20,000. If you're also weighing the Netherlands, our guide to [checking whether an Amsterdam rent is legal](/housing/renting-in-amsterdam-guide/) covers the Dutch equivalent."
+    },
+    {
+      "from": "lets you see whether a tenancy is registered at an address by Eircode.",
+      "to": "lets you see whether a tenancy is registered at an address by Eircode. Dubai has its own registration system, Ejari, explained in our guide to [renting a flat in Dubai as an expat](/housing/renting-in-dubai-guide/)."
+    }
+  ]
+}
