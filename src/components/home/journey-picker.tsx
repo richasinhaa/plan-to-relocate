@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ChevronDown } from "lucide-react";
 import clsx from "clsx";
 import type { Journey } from "@/lib/clusters";
 
@@ -13,7 +13,23 @@ export function JourneyPicker({ journeys }: { journeys: Journey[] }) {
   if (!j) return null;
   return (
     <div className="rounded-3xl border border-slate-200/80 bg-white p-4 sm:p-6">
-      <div role="tablist" aria-label="Journeys" className="flex flex-wrap gap-2">
+      {/* Phones: one dropdown, so 16 journeys don't become a wall of buttons. */}
+      <label className="relative block sm:hidden">
+        <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-slate-500">Your move</span>
+        <select
+          value={j.slug}
+          onChange={(e) => setActive(e.target.value)}
+          className="w-full appearance-none rounded-xl border border-slate-300 bg-white py-3 pl-4 pr-10 text-base font-semibold text-navy-900"
+        >
+          {journeys.map((x) => (
+            <option key={x.slug} value={x.slug}>
+              {x.name}
+            </option>
+          ))}
+        </select>
+        <ChevronDown className="pointer-events-none absolute bottom-3.5 right-3 h-5 w-5 text-slate-500" aria-hidden />
+      </label>
+      <div role="tablist" aria-label="Journeys" className="hidden flex-wrap gap-2 sm:flex">
         {journeys.map((x) => (
           <button
             key={x.slug}

@@ -1,5 +1,5 @@
 {
-  "_note": "Topic clusters. Hub pages live at /guides/{slug}/ and only appear once 3+ listed articles are published. Article refs are {pillar-slug}/{article-slug}.",
+  "_note": "Topic clusters. Hub pages live at /guides/{slug}/ and only appear once 3+ listed articles are published. Article refs are {pillar-slug}/{article-slug}. Order matters: destinations first (owner priority: USA, Canada, UK/Europe, Middle East, then others), then series in the order a move happens.",
   "clusters": [
     {
       "slug": "moving-to-the-usa",
@@ -65,77 +65,6 @@
       ]
     },
     {
-      "slug": "americans-moving-abroad",
-      "name": "Americans moving abroad",
-      "h1": "How to move abroad from the US",
-      "keyword": "how to move abroad from the us",
-      "metaTitle": "How to Move Abroad from the US: Guides for Americans",
-      "metaDescription": "For Americans leaving the US: where you can realistically move, what it costs, the country-by-country moves, and the tax and banking ties that follow you.",
-      "intro": "Leaving the US is unusual in one way: some ties follow you. You still file a US tax return, US banks may treat a foreign address differently, and state tax residency doesn't always end when you leave. These guides cover choosing a country, budgeting the move, the main country-by-country routes, and the paperwork that stays with you after you go.\n\nEach guide links to the official sources it uses. Nothing here is tax, legal or immigration advice.",
-      "stages": [
-        {
-          "name": "Choosing where to go",
-          "articles": [
-            "where-to-live/easiest-countries-for-americans",
-            "relocation/cost-to-move-to-europe-from-usa"
-          ]
-        },
-        {
-          "name": "Country by country",
-          "articles": [
-            "relocation/moving-us-to-canada",
-            "relocation/moving-us-to-uk",
-            "relocation/moving-us-to-portugal",
-            "relocation/moving-us-to-netherlands",
-            "relocation/moving-to-germany-from-usa"
-          ]
-        },
-        {
-          "name": "What follows you",
-          "articles": [
-            "relocation/moving-abroad-from-usa-checklist",
-            "money/us-taxes-americans-abroad",
-            "money/keep-us-bank-account-abroad"
-          ]
-        },
-        {
-          "name": "Keeping your US life running",
-          "articles": [
-            "lifestyle/renew-us-drivers-license-abroad",
-            "lifestyle/us-drivers-license-after-moving-abroad",
-            "lifestyle/us-car-registration-insurance-while-abroad",
-            "money/keep-us-phone-number-abroad-bank-codes",
-            "money/us-credit-card-foreign-billing-address",
-            "money/freeze-us-credit-while-living-abroad",
-            "housing/breaking-lease-to-move-abroad",
-            "relocation/register-birth-abroad-us-citizen"
-          ]
-        },
-        {
-          "name": "Tax, retirement and residency status",
-          "articles": [
-            "money/working-remotely-for-us-company-abroad-taxes",
-            "money/foreign-bank-w9-us-citizen",
-            "money/state-income-tax-after-moving-abroad",
-            "money/401k-ira-after-moving-abroad",
-            "relocation/green-card-holder-living-abroad",
-            "money/hsa-after-moving-abroad",
-            "money/us-citizen-married-to-nonresident-alien-taxes"
-          ]
-        }
-      ],
-      "links": [
-        {
-          "href": "/tools/salary-living-expense-calculator/",
-          "label": "Relocation salary calculator"
-        },
-        {
-          "href": "/tools/city-comparison/",
-          "label": "City vs City"
-        }
-      ]
-    },
-    {
       "slug": "moving-to-canada",
       "name": "Moving to Canada",
       "h1": "Newcomer to Canada: your first year, in order",
@@ -185,47 +114,355 @@
       ]
     },
     {
-      "slug": "renting-abroad",
-      "name": "Renting abroad",
-      "h1": "How to rent an apartment abroad",
-      "keyword": "how to rent an apartment abroad",
-      "metaTitle": "How to Rent an Apartment Abroad: Renting Guides by City",
-      "metaDescription": "How renting works when you're new to a country: no local credit history, upfront costs, scams, furnished or not, and city-by-city rules.",
-      "intro": "Renting is usually the first big hurdle after a move. Landlords want local references and a credit history you don't have yet, deposits and advance rent can be large, and scams target people who can't view a home in person. Start with the guides on upfront costs, scams and furnished homes, which apply anywhere. Then read the guide for your city, which covers its local rules, registration and what agents ask for.",
+      "slug": "moving-to-the-uk",
+      "name": "Moving to the UK",
+      "h1": "How to move to the UK from another country",
+      "keyword": "how to move to the uk",
+      "metaTitle": "How to Move to the UK: Visa, First Week, Renting and Costs",
+      "metaDescription": "Move to the UK step by step: the Skilled Worker salary threshold, your first week, registering with a GP, renting, school places and London and Manchester costs.",
+      "intro": "These guides follow a move to the UK in the order you'll face it. Start with the visa and the job: the Skilled Worker salary rules decide whether an offer works at all. Then come the first-week tasks, from the eVisa share code and National Insurance number to registering with a GP and swapping your driving license. The last guides cover renting as a newcomer, school places and what it really costs to live in London or Manchester.",
       "stages": [
         {
-          "name": "Wherever you're moving",
+          "name": "The visa and the job",
           "articles": [
-            "housing/upfront-rent-costs-moving-abroad",
-            "housing/rental-scams-moving-abroad",
-            "housing/furnished-vs-unfurnished-relocation",
-            "housing/buy-or-rent-after-moving-abroad"
+            "career/uk-skilled-worker-salary-threshold",
+            "relocation/moving-us-to-uk"
           ]
         },
         {
-          "name": "City by city",
+          "name": "Your first weeks",
           "articles": [
-            "housing/renting-apartment-us-no-credit-history",
-            "housing/renting-in-toronto-newcomer",
-            "housing/renting-in-vancouver-guide",
+            "relocation/first-week-in-the-uk-checklist",
+            "lifestyle/register-gp-uk-newcomer",
+            "lifestyle/exchange-foreign-driving-licence-uk"
+          ]
+        },
+        {
+          "name": "Renting, schools and costs",
+          "articles": [
             "housing/renting-in-the-uk-newcomers",
-            "housing/renting-in-dublin-guide",
-            "housing/renting-in-amsterdam-guide",
-            "housing/renting-in-lisbon-guide",
-            "housing/renting-in-dubai-guide",
-            "housing/renting-in-sydney-guide",
-            "housing/hdb-vs-condo-expats"
+            "education/uk-school-admissions-from-abroad",
+            "cost-of-living/salary-to-live-comfortably-london",
+            "cost-of-living/family-budget-london",
+            "cost-of-living/salary-to-live-comfortably-manchester"
           ]
         }
       ],
       "links": [
         {
+          "href": "/tools/salary-living-expense-calculator/",
+          "label": "Salary calculator"
+        },
+        {
+          "href": "/tools/city-comparison/",
+          "label": "City vs City"
+        },
+        {
+          "href": "/get-relocation-help/",
+          "label": "Get help with your move"
+        }
+      ]
+    },
+    {
+      "slug": "moving-to-dubai",
+      "name": "Moving to Dubai and the UAE",
+      "h1": "Moving to Dubai for work",
+      "keyword": "moving to dubai for work",
+      "metaTitle": "Moving to Dubai for Work: Visa, Salary, Rent and Costs",
+      "metaDescription": "Guides for moving to Dubai and the UAE for work: residence visa and Emirates ID steps, salary packages, gratuity, renting, DEWA bills and budgets.",
+      "intro": "Most people move to the UAE for a job, so these guides start with the job offer: how UAE salary packages are structured, what end-of-service gratuity is, and how the residence visa and Emirates ID steps usually run. Then they cover renting with Ejari, utility bills and what a comfortable life costs in Dubai and Abu Dhabi, using official UAE sources and dated figures.",
+      "stages": [
+        {
+          "name": "The job and the visa",
+          "articles": [
+            "relocation/moving-uk-to-uae",
+            "relocation/moving-to-dubai-from-india",
+            "career/job-in-dubai-from-uk",
+            "career/uae-salary-package-explained",
+            "career/uae-end-of-service-gratuity",
+            "relocation/uae-residence-visa-emirates-id-steps",
+            "money/uae-income-tax-explained"
+          ]
+        },
+        {
+          "name": "Renting and living costs",
+          "articles": [
+            "housing/renting-in-dubai-guide",
+            "cost-of-living/dewa-bills-explained",
+            "cost-of-living/salary-to-live-comfortably-dubai",
+            "cost-of-living/monthly-budget-single-person-dubai",
+            "cost-of-living/family-budget-dubai",
+            "cost-of-living/salary-to-live-comfortably-abu-dhabi"
+          ]
+        },
+        {
+          "name": "Health, driving and schools",
+          "articles": [
+            "lifestyle/uae-healthcare-explained",
+            "lifestyle/uae-driving-licence-exchange",
+            "education/international-schools-dubai-fees-ratings"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/countries/united-arab-emirates/",
+          "label": "UAE country guide"
+        },
+        {
+          "href": "/services/united-arab-emirates/",
+          "label": "Relocation services in the UAE"
+        }
+      ]
+    },
+    {
+      "slug": "moving-to-australia",
+      "name": "Moving to Australia",
+      "h1": "How to move to Australia and settle in",
+      "keyword": "how to move to australia",
+      "metaTitle": "How to Move to Australia: First Steps, Medicare and Costs",
+      "metaDescription": "Move to Australia step by step: planning the move, studying there, your first days, Medicare eligibility, renting in Sydney and what Sydney and Melbourne cost.",
+      "intro": "These guides take you through a move to Australia from planning to settling in. Start with the move itself, or the study route if you're going as a student. Then work through your first days: bank account, tax file number and Medicare, which not every new arrival can use. The last guides cover renting in Sydney with no local history and the salary you need in Sydney or Melbourne.",
+      "stages": [
+        {
+          "name": "Before you go",
+          "articles": [
+            "relocation/moving-uk-to-australia",
+            "education/study-canada-vs-australia"
+          ]
+        },
+        {
+          "name": "Your first weeks",
+          "articles": [
+            "relocation/first-week-in-australia-checklist",
+            "lifestyle/medicare-newcomers-australia"
+          ]
+        },
+        {
+          "name": "Renting and living costs",
+          "articles": [
+            "housing/renting-in-sydney-guide",
+            "cost-of-living/salary-to-live-comfortably-sydney",
+            "cost-of-living/salary-to-live-comfortably-melbourne"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/tools/salary-living-expense-calculator/",
+          "label": "Salary calculator"
+        },
+        {
+          "href": "/tools/city-comparison/",
+          "label": "City vs City"
+        },
+        {
+          "href": "/get-relocation-help/",
+          "label": "Get help with your move"
+        }
+      ]
+    },
+    {
+      "slug": "moving-to-singapore",
+      "name": "Moving to Singapore",
+      "h1": "How to move to Singapore for work",
+      "keyword": "how to move to singapore for work",
+      "metaTitle": "How to Move to Singapore for Work: Pass, Housing and Costs",
+      "metaDescription": "Move to Singapore for work: COMPASS points for the Employment Pass, the move from the UK, HDB vs condo, schools, and what a single person needs to live there.",
+      "intro": "Most moves to Singapore start with a job and an Employment Pass, so the series opens with how COMPASS points work and what a move from the UK involves. Then it covers housing, where the choice between an HDB flat and a condo shapes your budget, and schools if you're moving with children. The last guides set out what a single person spends and the salary you need to live comfortably.",
+      "stages": [
+        {
+          "name": "The job and the pass",
+          "articles": [
+            "career/singapore-compass-framework",
+            "relocation/moving-uk-to-singapore"
+          ]
+        },
+        {
+          "name": "Housing and schools",
+          "articles": [
+            "housing/hdb-vs-condo-expats",
+            "education/singapore-schools-expat"
+          ]
+        },
+        {
+          "name": "What it costs",
+          "articles": [
+            "cost-of-living/monthly-budget-single-person-singapore",
+            "cost-of-living/salary-to-live-comfortably-singapore"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/tools/salary-living-expense-calculator/",
+          "label": "Salary calculator"
+        },
+        {
+          "href": "/tools/city-comparison/",
+          "label": "City vs City"
+        },
+        {
+          "href": "/get-relocation-help/",
+          "label": "Get help with your move"
+        }
+      ]
+    },
+    {
+      "slug": "choosing-where-to-move",
+      "name": "Choosing where to move",
+      "h1": "How to decide where to move abroad",
+      "keyword": "deciding where to move abroad",
+      "metaTitle": "Deciding Where to Move Abroad: Costs, Tax, Safety and Climate",
+      "metaDescription": "Decide where to move abroad: a scoring method, fair cost comparisons, tax-free countries, quality of life, work hours, crime data, climate and a scouting trip.",
+      "intro": "Start with the scoring method, then use the next two guides to compare costs between countries fairly. The middle of the series takes one factor at a time: language, what a salary buys, income tax, quality-of-life rankings, working hours, crime figures and climate. Each explains what the numbers measure and where to find them. Finish with the easiest options for Americans and a checklist for a scouting trip before you commit.",
+      "stages": [
+        {
+          "name": "A method for comparing",
+          "articles": [
+            "where-to-live/how-to-choose-a-country-to-move-to",
+            "cost-of-living/compare-cost-of-living-between-countries",
+            "cost-of-living/purchasing-power-parity-explained"
+          ]
+        },
+        {
+          "name": "One factor at a time",
+          "articles": [
+            "where-to-live/choosing-a-city-english-speakers",
+            "where-to-live/where-can-i-afford-50000-salary",
+            "where-to-live/tax-free-salary-countries-explained",
+            "where-to-live/quality-of-life-index-explained",
+            "where-to-live/work-life-balance-abroad",
+            "where-to-live/read-city-crime-statistics",
+            "lifestyle/climate-choosing-where-to-live"
+          ]
+        },
+        {
+          "name": "Before you decide",
+          "articles": [
+            "where-to-live/easiest-countries-for-americans",
+            "where-to-live/relocation-scouting-trip-checklist"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/tools/city-comparison/",
+          "label": "City vs City"
+        },
+        {
+          "href": "/tools/salary-living-expense-calculator/",
+          "label": "Salary calculator"
+        },
+        {
+          "href": "/tools/relocation-budget-planner/",
+          "label": "Relocation cost calculator"
+        }
+      ]
+    },
+    {
+      "slug": "planning-an-international-move",
+      "name": "Planning an international move",
+      "h1": "How to plan an international move",
+      "keyword": "how to plan an international move",
+      "metaTitle": "How to Plan an International Move: Budget and Checklist",
+      "metaDescription": "Plan an international move step by step: the checklist, what moving abroad costs, hidden costs, shipping furniture, pets, cars, movers' quotes and your first months.",
+      "intro": "These guides apply whichever country you're moving to. Start with the checklist and the cost guide to see the whole move and what it's likely to cost. Then work through the logistics: what to ship or sell, moving pets and cars, and getting comparable quotes from movers. The last guides cover money for the first few months, before your first paycheck arrives.",
+      "stages": [
+        {
+          "name": "The plan and the budget",
+          "articles": [
+            "relocation/international-relocation-checklist",
+            "relocation/cost-to-move-abroad",
+            "cost-of-living/hidden-costs-living-abroad"
+          ]
+        },
+        {
+          "name": "Getting your things there",
+          "articles": [
+            "relocation/ship-or-sell-furniture-moving-abroad",
+            "relocation/compare-international-movers-quotes",
+            "relocation/moving-abroad-with-pets",
+            "relocation/ship-car-abroad-or-buy"
+          ]
+        },
+        {
+          "name": "Money for the first months",
+          "articles": [
+            "relocation/open-bank-account-before-moving-abroad",
+            "money/emergency-fund-moving-abroad",
+            "money/first-three-months-abroad-budget"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/relocation-planner/",
+          "label": "Printable relocation planner"
+        },
+        {
           "href": "/tools/relocation-budget-planner/",
           "label": "Relocation cost calculator"
         },
         {
-          "href": "/services/",
-          "label": "Find relocation services"
+          "href": "/get-relocation-help/",
+          "label": "Get help with your move"
+        }
+      ]
+    },
+    {
+      "slug": "working-abroad",
+      "name": "Working abroad",
+      "h1": "How to get a job abroad and compare the offer",
+      "keyword": "how to get a job abroad",
+      "metaTitle": "How to Get a Job Abroad: CVs, Visas, Offers and Remote Work",
+      "metaDescription": "Get a job abroad: CV format by country, hiring from abroad, visa salary rules, relocation packages, contracts, comparing offers and working remotely.",
+      "intro": "This series follows a job move from application to signed contract. Start with the CV format each country expects and how employers in Canada and Dubai hire from abroad. Then check the visa rules that set minimum salaries in the UK and Singapore. Once there's an offer, the next guides help you negotiate the relocation package, read the contract and compare the offer with what you earn now. The last two cover working remotely from another country.",
+      "stages": [
+        {
+          "name": "Getting hired",
+          "articles": [
+            "career/cv-format-by-country",
+            "career/job-in-canada-from-abroad",
+            "career/job-in-dubai-from-uk"
+          ]
+        },
+        {
+          "name": "Visa salary rules",
+          "articles": [
+            "career/uk-skilled-worker-salary-threshold",
+            "career/singapore-compass-framework"
+          ]
+        },
+        {
+          "name": "The offer and the contract",
+          "articles": [
+            "career/negotiate-relocation-package",
+            "career/employment-contracts-abroad-differences",
+            "career/uae-salary-package-explained",
+            "cost-of-living/compare-job-offers-across-countries"
+          ]
+        },
+        {
+          "name": "Working remotely",
+          "articles": [
+            "career/working-remotely-from-abroad",
+            "money/working-remotely-for-us-company-abroad-taxes"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/tools/salary-living-expense-calculator/",
+          "label": "Salary calculator"
+        },
+        {
+          "href": "/tools/city-comparison/",
+          "label": "City vs City"
+        },
+        {
+          "href": "/get-relocation-help/",
+          "label": "Get help with your move"
         }
       ]
     },
@@ -301,44 +538,137 @@
       ]
     },
     {
-      "slug": "planning-an-international-move",
-      "name": "Planning an international move",
-      "h1": "How to plan an international move",
-      "keyword": "how to plan an international move",
-      "metaTitle": "How to Plan an International Move: Budget and Checklist",
-      "metaDescription": "Plan an international move step by step: the checklist, what moving abroad costs, hidden costs, shipping furniture, pets, cars, movers' quotes and your first months.",
-      "intro": "These guides apply whichever country you're moving to. Start with the checklist and the cost guide to see the whole move and what it's likely to cost. Then work through the logistics: what to ship or sell, moving pets and cars, and getting comparable quotes from movers. The last guides cover money for the first few months, before your first paycheck arrives.",
+      "slug": "money-when-moving-abroad",
+      "name": "Money when you move abroad",
+      "h1": "Managing money when you move abroad",
+      "keyword": "managing money when moving abroad",
+      "metaTitle": "Managing Money When Moving Abroad: Savings, Transfers, Credit",
+      "metaDescription": "Manage money through a move abroad: how much to save, banking before you go, pensions, transfer fees, currency risk, health insurance and building credit.",
+      "intro": "Money questions run through the whole move, so this series takes them in order. Before you go: how much to save, opening a bank account in advance and what happens to your pension. While you move money: what transfers really cost and how to handle earning in one currency and paying in another. Once you've arrived: health insurance, building a credit history from nothing and budgeting for the first three months.",
       "stages": [
         {
-          "name": "The plan and the budget",
+          "name": "Before you go",
           "articles": [
-            "relocation/international-relocation-checklist",
-            "relocation/cost-to-move-abroad",
-            "cost-of-living/hidden-costs-living-abroad"
-          ]
-        },
-        {
-          "name": "Getting your things there",
-          "articles": [
-            "relocation/ship-or-sell-furniture-moving-abroad",
-            "relocation/compare-international-movers-quotes",
-            "relocation/moving-abroad-with-pets",
-            "relocation/ship-car-abroad-or-buy"
-          ]
-        },
-        {
-          "name": "Money for the first months",
-          "articles": [
-            "relocation/open-bank-account-before-moving-abroad",
             "money/emergency-fund-moving-abroad",
+            "relocation/open-bank-account-before-moving-abroad",
+            "money/pensions-moving-abroad"
+          ]
+        },
+        {
+          "name": "Moving your money",
+          "articles": [
+            "money/sending-money-abroad-fees",
+            "money/currency-risk-expats"
+          ]
+        },
+        {
+          "name": "After you arrive",
+          "articles": [
+            "money/expat-health-insurance-local-vs-international",
+            "money/build-credit-history-new-country",
             "money/first-three-months-abroad-budget"
           ]
         }
       ],
       "links": [
         {
+          "href": "/tools/relocation-budget-planner/",
+          "label": "Relocation cost calculator"
+        },
+        {
+          "href": "/tools/salary-living-expense-calculator/",
+          "label": "Salary calculator"
+        },
+        {
           "href": "/relocation-planner/",
           "label": "Printable relocation planner"
+        }
+      ]
+    },
+    {
+      "slug": "renting-abroad",
+      "name": "Renting abroad",
+      "h1": "How to rent an apartment abroad",
+      "keyword": "how to rent an apartment abroad",
+      "metaTitle": "How to Rent an Apartment Abroad: Renting Guides by City",
+      "metaDescription": "How renting works when you're new to a country: no local credit history, upfront costs, scams, furnished or not, and city-by-city rules.",
+      "intro": "Renting is usually the first big hurdle after a move. Landlords want local references and a credit history you don't have yet, deposits and advance rent can be large, and scams target people who can't view a home in person. Start with the guides on upfront costs, scams and furnished homes, which apply anywhere. Then read the guide for your city, which covers its local rules, registration and what agents ask for.",
+      "stages": [
+        {
+          "name": "Wherever you're moving",
+          "articles": [
+            "housing/upfront-rent-costs-moving-abroad",
+            "housing/rental-scams-moving-abroad",
+            "housing/furnished-vs-unfurnished-relocation",
+            "housing/buy-or-rent-after-moving-abroad"
+          ]
+        },
+        {
+          "name": "City by city",
+          "articles": [
+            "housing/renting-apartment-us-no-credit-history",
+            "housing/renting-in-toronto-newcomer",
+            "housing/renting-in-vancouver-guide",
+            "housing/renting-in-the-uk-newcomers",
+            "housing/renting-in-dublin-guide",
+            "housing/renting-in-amsterdam-guide",
+            "housing/renting-in-lisbon-guide",
+            "housing/renting-in-dubai-guide",
+            "housing/renting-in-sydney-guide",
+            "housing/hdb-vs-condo-expats"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/tools/relocation-budget-planner/",
+          "label": "Relocation cost calculator"
+        },
+        {
+          "href": "/services/",
+          "label": "Find relocation services"
+        }
+      ]
+    },
+    {
+      "slug": "moving-abroad-with-a-family",
+      "name": "Moving abroad with a family",
+      "h1": "Relocating abroad with your family: schools, childcare and costs",
+      "keyword": "relocating abroad with family",
+      "metaTitle": "Relocating Abroad With Family: Schools, Childcare and Budgets",
+      "metaDescription": "Relocate abroad with your family: children's paperwork and health cover, international or local school, childcare costs, school places and family budgets.",
+      "intro": "Moving with children adds a second set of deadlines: school places, records and health cover all need to line up with your move date. Start with the overview, then decide between international and local schools and whether to choose the home or the school first. The middle guides cover getting a school place in the UK, Dubai and Singapore. The last ones set out what a family of four spends in London, Dubai and New York.",
+      "stages": [
+        {
+          "name": "Planning with children",
+          "articles": [
+            "education/moving-abroad-with-kids",
+            "education/international-vs-local-schools",
+            "education/choose-neighbourhood-schools",
+            "education/childcare-costs-abroad"
+          ]
+        },
+        {
+          "name": "School places by country",
+          "articles": [
+            "education/uk-school-admissions-from-abroad",
+            "education/international-schools-dubai-fees-ratings",
+            "education/singapore-schools-expat"
+          ]
+        },
+        {
+          "name": "Family budgets",
+          "articles": [
+            "cost-of-living/family-budget-london",
+            "cost-of-living/family-budget-dubai",
+            "cost-of-living/family-budget-new-york"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/free-checklists/",
+          "label": "Free checklists (PDF)"
         },
         {
           "href": "/tools/relocation-budget-planner/",
@@ -351,46 +681,73 @@
       ]
     },
     {
-      "slug": "moving-to-dubai",
-      "name": "Moving to Dubai and the UAE",
-      "h1": "Moving to Dubai for work",
-      "keyword": "moving to dubai for work",
-      "metaTitle": "Moving to Dubai for Work: Visa, Salary, Rent and Costs",
-      "metaDescription": "Guides for moving to Dubai and the UAE for work: residence visa and Emirates ID steps, salary packages, gratuity, renting, DEWA bills and budgets.",
-      "intro": "Most people move to the UAE for a job, so these guides start with the job offer: how UAE salary packages are structured, what end-of-service gratuity is, and how the residence visa and Emirates ID steps usually run. Then they cover renting with Ejari, utility bills and what a comfortable life costs in Dubai and Abu Dhabi, using official UAE sources and dated figures.",
+      "slug": "americans-moving-abroad",
+      "name": "Americans moving abroad",
+      "h1": "How to move abroad from the US",
+      "keyword": "how to move abroad from the us",
+      "metaTitle": "How to Move Abroad from the US: Guides for Americans",
+      "metaDescription": "For Americans leaving the US: where you can realistically move, what it costs, the country-by-country moves, and the tax and banking ties that follow you.",
+      "intro": "Leaving the US is unusual in one way: some ties follow you. You still file a US tax return, US banks may treat a foreign address differently, and state tax residency doesn't always end when you leave. These guides cover choosing a country, budgeting the move, the main country-by-country routes, and the paperwork that stays with you after you go.\n\nEach guide links to the official sources it uses. Nothing here is tax, legal or immigration advice.",
       "stages": [
         {
-          "name": "The job and the visa",
+          "name": "Choosing where to go",
           "articles": [
-            "relocation/moving-uk-to-uae",
-            "relocation/moving-to-dubai-from-india",
-            "career/job-in-dubai-from-uk",
-            "career/uae-salary-package-explained",
-            "career/uae-end-of-service-gratuity",
-            "relocation/uae-residence-visa-emirates-id-steps",
-            "money/uae-income-tax-explained"
+            "where-to-live/easiest-countries-for-americans",
+            "relocation/cost-to-move-to-europe-from-usa"
           ]
         },
         {
-          "name": "Renting and living costs",
+          "name": "Country by country",
           "articles": [
-            "housing/renting-in-dubai-guide",
-            "cost-of-living/dewa-bills-explained",
-            "cost-of-living/salary-to-live-comfortably-dubai",
-            "cost-of-living/monthly-budget-single-person-dubai",
-            "cost-of-living/family-budget-dubai",
-            "cost-of-living/salary-to-live-comfortably-abu-dhabi"
+            "relocation/moving-us-to-canada",
+            "relocation/moving-us-to-uk",
+            "relocation/moving-us-to-portugal",
+            "relocation/moving-us-to-netherlands",
+            "relocation/moving-to-germany-from-usa"
+          ]
+        },
+        {
+          "name": "What follows you",
+          "articles": [
+            "relocation/moving-abroad-from-usa-checklist",
+            "money/us-taxes-americans-abroad",
+            "money/keep-us-bank-account-abroad"
+          ]
+        },
+        {
+          "name": "Keeping your US life running",
+          "articles": [
+            "lifestyle/renew-us-drivers-license-abroad",
+            "lifestyle/us-drivers-license-after-moving-abroad",
+            "lifestyle/us-car-registration-insurance-while-abroad",
+            "money/keep-us-phone-number-abroad-bank-codes",
+            "money/us-credit-card-foreign-billing-address",
+            "money/freeze-us-credit-while-living-abroad",
+            "housing/breaking-lease-to-move-abroad",
+            "relocation/register-birth-abroad-us-citizen"
+          ]
+        },
+        {
+          "name": "Tax, retirement and residency status",
+          "articles": [
+            "money/working-remotely-for-us-company-abroad-taxes",
+            "money/foreign-bank-w9-us-citizen",
+            "money/state-income-tax-after-moving-abroad",
+            "money/401k-ira-after-moving-abroad",
+            "relocation/green-card-holder-living-abroad",
+            "money/hsa-after-moving-abroad",
+            "money/us-citizen-married-to-nonresident-alien-taxes"
           ]
         }
       ],
       "links": [
         {
-          "href": "/countries/united-arab-emirates/",
-          "label": "UAE country guide"
+          "href": "/tools/salary-living-expense-calculator/",
+          "label": "Relocation salary calculator"
         },
         {
-          "href": "/services/united-arab-emirates/",
-          "label": "Relocation services in the UAE"
+          "href": "/tools/city-comparison/",
+          "label": "City vs City"
         }
       ]
     },
@@ -429,6 +786,45 @@
         {
           "href": "/tools/salary-living-expense-calculator/",
           "label": "Relocation salary calculator"
+        }
+      ]
+    },
+    {
+      "slug": "settling-in-abroad",
+      "name": "Settling in abroad",
+      "h1": "Settling in after moving abroad, and moving back",
+      "keyword": "settling in after moving abroad",
+      "metaTitle": "Settling In After Moving Abroad: Friends, Culture Shock, Home",
+      "metaDescription": "Settle in after moving abroad: what culture shock looks like, where newcomers make friends, whether to buy or rent once you know the city, and moving back home.",
+      "intro": "The paperwork usually settles within a few weeks; feeling at home takes longer. These guides cover what comes after the first month: the stages of culture shock and where to find support, the newcomer programs and groups where people actually make friends, and whether to buy once you know the city. The series ends with moving back home, which has its own tax, health cover and customs steps.",
+      "stages": [
+        {
+          "name": "The first months",
+          "articles": [
+            "lifestyle/culture-shock-settling-in",
+            "lifestyle/making-friends-after-moving-abroad"
+          ]
+        },
+        {
+          "name": "Staying or going home",
+          "articles": [
+            "housing/buy-or-rent-after-moving-abroad",
+            "relocation/repatriation-moving-back-home"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/free-checklists/",
+          "label": "Free checklists (PDF)"
+        },
+        {
+          "href": "/relocation-planner/",
+          "label": "Printable relocation planner"
+        },
+        {
+          "href": "/get-relocation-help/",
+          "label": "Get help with your move"
         }
       ]
     }

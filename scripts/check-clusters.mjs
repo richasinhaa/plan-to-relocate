@@ -1,5 +1,5 @@
-// Checks the content plan: one keyword → one URL across the roadmap and the guide-series hubs,
-// and every article a series lists exists in the roadmap. Run: node scripts/check-clusters.mjs
+// Checks the content plan: one keyword → one URL across the roadmap and the guide-series hubs, every article a series lists
+// exists in the roadmap, and every article belongs to at least one series. Run: node scripts/check-clusters.mjs
 import { readFileSync } from "node:fs";
 const road = JSON.parse(readFileSync("src/content/roadmap.json", "utf8"));
 const { clusters } = JSON.parse(readFileSync("src/content/clusters.json", "utf8"));
@@ -23,6 +23,10 @@ for (const c of clusters) {
   claim(c.keyword, `/guides/${c.slug}/`);
   for (const s of c.stages) for (const a of s.articles) if (!refs.has(`/${a}/`)) errors.push(`${c.slug} lists ${a}, which is not in the roadmap`);
 }
+// The site is organised as journeys: every article must belong to at least one guide series.
+const inSeries = new Set(clusters.flatMap((c) => c.stages.flatMap((s) => s.articles.map((a) => `/${a}/`))));
+for (const url of refs) if (!inSeries.has(url)) errors.push(`${url} is not in any guide series`);
+for (const c of clusters) for (const s of c.stages) if (new Set(s.articles).size !== s.articles.length) errors.push(`${c.slug} lists an article twice in "${s.name}"`);
 console.log(`${road.length} articles, ${clusters.length} series, ${owner.size} keywords`);
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
 console.log("OK: every keyword has one URL");
