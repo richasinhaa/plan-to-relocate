@@ -1,0 +1,585 @@
+{
+  "_note": "Title rewrites for articles not yet published. On deploy, a draft (or article in review) whose title is still exactly \"from\" gets \"to\"; a title changed in the admin, and every published article, is left alone.",
+  "titles": {
+    "1-salary-to-live-comfortably-london": {
+      "from": "How much do you need to earn to live in London when you share a flat?",
+      "to": "London salary guide: what you need to live comfortably, sharing or alone"
+    },
+    "2-salary-to-live-comfortably-dubai": {
+      "from": "AED 12,300 to AED 37,000 a month: a comfortable salary in Dubai, community by community",
+      "to": "What salary do you need to live comfortably in Dubai? A breakdown by area"
+    },
+    "3-salary-to-live-comfortably-toronto": {
+      "from": "New to Toronto and renting a condo? The take-home pay you need to live comfortably in 2026",
+      "to": "How much you need to earn to live comfortably in Toronto while renting"
+    },
+    "4-salary-to-live-comfortably-sydney": {
+      "from": "Sharing or renting alone: how much you need to earn to live comfortably in Sydney",
+      "to": "Sydney salary guide: how much you need to live comfortably, sharing or alone"
+    },
+    "5-salary-to-live-comfortably-singapore": {
+      "from": "The salary a foreigner needs to live comfortably in Singapore, from a shared HDB flat to a family four-room",
+      "to": "The salary a foreigner needs to live comfortably in Singapore"
+    },
+    "6-salary-to-live-comfortably-dublin": {
+      "from": "What counts as a good salary in Dublin when you are signing a new tenancy in 2026",
+      "to": "Is your salary enough to live comfortably in Dublin? What new tenants need"
+    },
+    "7-salary-to-live-comfortably-amsterdam": {
+      "from": "Free-sector rent in Amsterdam and the salary that covers it comfortably in 2027",
+      "to": "Amsterdam: the salary needed to live comfortably in a free-sector rental"
+    },
+    "8-compare-cost-of-living-between-countries": {
+      "from": "Netherlands or Portugal? How to compare the cost of living between two countries before you move",
+      "to": "How to compare the cost of living between countries before you move"
+    },
+    "9-purchasing-power-parity-explained": {
+      "from": "EUR 50,000 in Ireland, EUR 31,150 in Portugal: what purchasing power parity means when you move abroad",
+      "to": "Purchasing power parity: what your salary is really worth in another country"
+    },
+    "10-monthly-budget-single-person-dubai": {
+      "from": "A single person's monthly budget in Dubai: a studio versus a room in a shared flat",
+      "to": "Single person's monthly budget in Dubai: a studio vs a room in a shared flat"
+    },
+    "11-family-budget-london": {
+      "from": "£5,550 a month: the cost of a family of four in London with one child in nursery",
+      "to": "Monthly cost for a family of four in London, with a child in nursery"
+    },
+    "12-compare-job-offers-across-countries": {
+      "from": "Two job offers in two currencies? How to compare salaries between countries after tax and benefits",
+      "to": "How to compare salaries between countries after tax and benefits"
+    },
+    "13-hidden-costs-living-abroad": {
+      "from": "Nine hidden costs of living abroad that first-year moving budgets leave out",
+      "to": "Hidden costs of living abroad that moving budgets often miss"
+    },
+    "14-dewa-bills-explained": {
+      "from": "Why there's no average DEWA bill for a Dubai flat, and how to work out yours",
+      "to": "Average DEWA bill in Dubai: how to estimate yours"
+    },
+    "15-renting-in-the-uk-newcomers": {
+      "from": "Arriving without a UK credit history: how renting in the UK as a newcomer works after the May 2026 reforms",
+      "to": "Renting in the UK as a newcomer with no UK credit history"
+    },
+    "16-renting-in-dubai-guide": {
+      "from": "How to rent a flat in Dubai as an expat, from Ejari registration to the rent cap on renewal",
+      "to": "Renting in Dubai: a guide for expats, from Ejari to rent increases"
+    },
+    "17-renting-in-toronto-newcomer": {
+      "from": "Can you rent an apartment in Toronto with no Canadian credit history?",
+      "to": "Renting in Toronto as a newcomer with no Canadian credit history"
+    },
+    "18-renting-in-sydney-guide": {
+      "from": "What Sydney agents ask for on a rental application when you have no Australian rental history",
+      "to": "Renting in Sydney with no Australian rental history: what agents ask for"
+    },
+    "19-renting-in-dublin-guide": {
+      "from": "How much can a Dublin landlord charge a new tenant now that Rent Pressure Zones are gone?",
+      "to": "Renting in Dublin: what a landlord can charge a new tenant"
+    },
+    "20-renting-in-amsterdam-guide": {
+      "from": "What makes an Amsterdam flat free-sector, and how expats can check the rent is legal",
+      "to": "Renting in Amsterdam: how to check your rent is legal"
+    },
+    "21-hdb-vs-condo-expats": {
+      "from": "Can a foreigner rent a whole HDB flat? HDB vs condo for expats in Singapore, with Q3 2026 rents",
+      "to": "HDB vs condo for expats in Singapore: what foreigners can rent"
+    },
+    "22-rental-scams-moving-abroad": {
+      "from": "How to spot rental scams abroad before you pay a deposit on a flat you haven't seen",
+      "to": "Rental scams abroad: how to spot one before you pay"
+    },
+    "23-upfront-rent-costs-moving-abroad": {
+      "from": "How much cash do you need to rent a flat abroad? Deposit and advance-rent limits in seven countries",
+      "to": "Upfront costs of renting abroad: deposits and advance rent by country"
+    },
+    "24-furnished-vs-unfurnished-relocation": {
+      "from": "Furnished or unfurnished rental on a two-year move abroad? Work out your break-even month",
+      "to": "Furnished vs unfurnished rental abroad: which works out cheaper"
+    },
+    "25-international-relocation-checklist": {
+      "from": "Twelve weeks out from leaving the UK: an international relocation checklist in the order tasks must start",
+      "to": "International relocation checklist: the 12 weeks before leaving the UK"
+    },
+    "26-cost-to-move-abroad": {
+      "from": "Before the first payslip: what it costs to move abroad on a work visa, bill by bill",
+      "to": "What it costs to move abroad: every bill before your first paycheck"
+    },
+    "27-ship-or-sell-furniture-moving-abroad": {
+      "from": "Should I ship my furniture abroad or sell it? Five tests and the customs rules that decide it",
+      "to": "Should I ship my furniture abroad or sell it?"
+    },
+    "28-moving-uk-to-uae": {
+      "from": "Moving from the UK to the UAE for a job: what to do, in order, from offer letter to first month",
+      "to": "Moving from the UK to the UAE for a job: what to do and when"
+    },
+    "29-moving-uk-to-canada": {
+      "from": "What to do before moving from the UK to Canada, and in your first weeks there",
+      "to": "Planning a move from the UK to Canada: what to do before and after you land"
+    },
+    "30-moving-uk-to-australia": {
+      "from": "What happens to your UK pension when you move from the UK to Australia, and which visa gets you there",
+      "to": "UK to Australia: visas, your UK pension and the first things to sort out"
+    },
+    "31-moving-us-to-uk": {
+      "from": "An American moving from the US to the UK: the visa bill, the NHS surcharge and the IRS return you still file",
+      "to": "Moving from the US to the UK as an American: visa costs, NHS surcharge and US taxes"
+    },
+    "32-moving-us-to-portugal": {
+      "from": "How to get a NIF, a residence visa and your IRS filings in order when moving from the US to Portugal",
+      "to": "US to Portugal: NIF, residence visa and IRS filing in the right order"
+    },
+    "33-uae-residence-visa-emirates-id-steps": {
+      "from": "The Emirates ID process in your first 30 days in the UAE: medical test, biometrics and the residence visa deadline",
+      "to": "Emirates ID process: steps and deadlines in your first 30 days"
+    },
+    "34-first-week-in-the-uk-checklist": {
+      "from": "Share code, GP or bank first? Things to do after moving to the UK in your first week",
+      "to": "Things to do after moving to the UK: your first week"
+    },
+    "35-first-week-in-canada-checklist": {
+      "from": "Things to do after arriving in Canada, in the order that works: SIN first, health card once you have an address",
+      "to": "Just arrived in Canada? Things to do first, from SIN to health card"
+    },
+    "36-first-week-in-australia-checklist": {
+      "from": "Landed in Australia? Things to do after arriving, from your first bank account to a tax file number and Medicare",
+      "to": "First things to do after arriving in Australia"
+    },
+    "37-open-bank-account-before-moving-abroad": {
+      "from": "Can you open a bank account before moving abroad? What banks in Canada, the US, the UK, the EU, the UAE and Australia allow before you land",
+      "to": "Can you open a bank account before moving abroad?"
+    },
+    "38-moving-abroad-with-pets": {
+      "from": "From 21 days to more than six months: how far ahead to start moving abroad with pets, destination by destination",
+      "to": "Moving abroad with pets: how early to start, by destination"
+    },
+    "39-compare-international-movers-quotes": {
+      "from": "How to get international movers quotes you can actually compare: the survey, the excluded port charges and the red flags",
+      "to": "International movers quotes: how to compare them fairly"
+    },
+    "40-ship-car-abroad-or-buy": {
+      "from": "Is shipping a car abroad worth it? The 15-year Canada rule, UK and Australian import approvals and a Dubai duty sum",
+      "to": "Is shipping a car abroad worth it?"
+    },
+    "41-uae-salary-package-explained": {
+      "from": "Same AED total, different payout: reading a UAE salary package breakdown before you sign",
+      "to": "UAE salary package breakdown: what to check before you sign"
+    },
+    "42-uae-end-of-service-gratuity": {
+      "from": "Leaving a UAE job after 3 or 7 years: the gratuity calculation, the two-year cap and the 14-day deadline",
+      "to": "UAE gratuity calculation: how end-of-service pay works"
+    },
+    "43-job-in-canada-from-abroad": {
+      "from": "Getting a job in Canada from abroad starts with the employer's paperwork: the LMIA or offer number, Job Bank's filter and a Canadian-style resume",
+      "to": "How to get a job in Canada from abroad: LMIA, job offers and resumes"
+    },
+    "44-job-in-dubai-from-uk": {
+      "from": "Applying for Dubai jobs from Britain: how to get a job in Dubai from the UK with an attested degree, a MoHRE offer and no recruitment fees",
+      "to": "Getting a job in Dubai from the UK: degree attestation, offers and recruiters"
+    },
+    "45-uk-skilled-worker-salary-threshold": {
+      "from": "Skilled Worker visa salary threshold for 2027: when your job's going rate beats £41,700",
+      "to": "Skilled Worker visa salary threshold in 2027: what you need to earn"
+    },
+    "46-singapore-compass-framework": {
+      "from": "How many COMPASS points does a Singapore Employment Pass need, and what changes on January 1, 2027?",
+      "to": "COMPASS framework in Singapore: how Employment Pass points work"
+    },
+    "47-negotiate-relocation-package": {
+      "from": "Negotiating a relocation package for a job abroad: eight items to ask for, and who pays the tax on them",
+      "to": "Relocation package negotiation: what to ask for when moving abroad for work"
+    },
+    "48-working-remotely-from-abroad": {
+      "from": "Before working remotely from another country: employer sign-off, the right visa, and where your tax and social security go",
+      "to": "Working remotely from another country: visas, tax and employer approval"
+    },
+    "49-cv-format-by-country": {
+      "from": "Photo, date of birth or neither? The CV format by country for jobs in the UK, US, Canada, Australia and the UAE",
+      "to": "CV format by country: the UK, US, Canada, Australia and the UAE"
+    },
+    "50-employment-contracts-abroad-differences": {
+      "from": "One week in London, 30 days in Dubai, usually none in Washington state: how notice periods, probation and employment contracts differ abroad",
+      "to": "Employment contract differences by country: notice periods, probation and more"
+    },
+    "51-sending-money-abroad-fees": {
+      "from": "The fee is only half the price: how international money transfer fees and exchange-rate margins add up on a $2,000 transfer",
+      "to": "How international money transfer fees work, including the exchange-rate markup"
+    },
+    "52-emergency-fund-moving-abroad": {
+      "from": "How much to save before moving abroad alone: about £8,600 for London, CAD 9,200 for Toronto and $12,000 for New York",
+      "to": "How much to save before moving abroad alone"
+    },
+    "53-build-credit-history-new-country": {
+      "from": "Starting from zero in London, Sydney or Dubai: how to build a credit history in a new country when your old score stays behind",
+      "to": "How to build a credit history in a new country"
+    },
+    "54-uae-income-tax-explained": {
+      "from": "Does the UAE have income tax? Not on your salary, but VAT, corporate tax and your home country's rules still reach you",
+      "to": "Does the UAE have income tax? What expats still pay"
+    },
+    "55-uk-statutory-residence-test": {
+      "from": "Leaving the UK partway through the tax year: the statutory residence test day counts, ties and split-year rules HMRC uses",
+      "to": "Statutory residence test: are you still UK tax resident after moving abroad?"
+    },
+    "56-pensions-moving-abroad": {
+      "from": "Frozen in Canada, uprated in Spain: what happens to your pension if you move abroad from the UK, from State Pension to QROPS transfers",
+      "to": "Your UK pension if you move abroad: State Pension, private pensions and QROPS"
+    },
+    "57-currency-risk-expats": {
+      "from": "Paid in dirhams, paying a mortgage in pounds: currency risk for expats, measured with ten years of ECB rates",
+      "to": "Currency risk for expats: earning in one currency, paying in another"
+    },
+    "58-expat-health-insurance-local-vs-international": {
+      "from": "International health insurance vs local cover: where a global plan can't replace the mandatory one, from Dubai to the Netherlands",
+      "to": "International health insurance vs local cover: do you need both?"
+    },
+    "59-first-three-months-abroad-budget": {
+      "from": "Rent due in week two, salary in week eight: a cash-flow budget for your first three months abroad",
+      "to": "Budget for your first months abroad: covering costs until your first paycheck"
+    },
+    "60-keep-home-bank-account-abroad": {
+      "from": "Will your UK bank let you keep your account if you move abroad? Closures, the 90-day notice rule and ISAs",
+      "to": "Keeping your UK bank account after moving abroad: will your bank let you?"
+    },
+    "61-salary-to-live-comfortably-manchester": {
+      "from": "Manchester on £26,400 sharing or £45,900 alone: the salary needed to live comfortably in the city in 2026/27",
+      "to": "Can you live comfortably in Manchester on your salary? Sharing vs renting alone"
+    },
+    "62-salary-to-live-comfortably-abu-dhabi": {
+      "from": "From a Khalifa City studio to a Corniche three-bed: the salary needed to live comfortably in Abu Dhabi, area by area",
+      "to": "Salary needed to live comfortably in Abu Dhabi, area by area"
+    },
+    "63-salary-to-live-comfortably-vancouver": {
+      "from": "Renting alone in Vancouver on a new lease: the take-home pay and salary needed to live comfortably in 2027",
+      "to": "Vancouver on a new lease: the salary needed to live comfortably"
+    },
+    "64-salary-to-live-comfortably-melbourne": {
+      "from": "AUD 641 a week: the salary needed to live comfortably in Melbourne, sharing, alone or as a family",
+      "to": "What you need to earn to live comfortably in Melbourne, alone or as a family"
+    },
+    "65-salary-to-live-comfortably-lisbon": {
+      "from": "Lisbon on €33,500 sharing or €93,400 for a family: the salary needed to live comfortably after IRS and social security",
+      "to": "Lisbon salary guide: how much you need to live comfortably after tax"
+    },
+    "66-monthly-budget-single-person-singapore": {
+      "from": "S$1,450 for a room, S$2,280 for a flat alone: a monthly budget for a single person in Singapore, from HDB rents to hawker meals",
+      "to": "Living alone in Singapore: a monthly budget for a single person"
+    },
+    "67-monthly-budget-single-person-toronto": {
+      "from": "Rent, the TTC and groceries for one: a single person's Toronto month, priced line by line",
+      "to": "Monthly budget for a single person in Toronto, line by line"
+    },
+    "68-renting-in-lisbon-guide": {
+      "from": "What renting in Lisbon costs up front when the law caps deposits at two months' rent",
+      "to": "Renting in Lisbon: deposits and upfront costs"
+    },
+    "69-renting-in-vancouver-guide": {
+      "from": "What can a landlord ask for when you're renting in Vancouver? Half a month's deposit, no application fee and a 2.2% cap for 2027",
+      "to": "Renting in Vancouver: deposits, fees and rent increase limits"
+    },
+    "70-buy-or-rent-after-moving-abroad": {
+      "from": "£12,500 or £44,000 in stamp duty on the same flat: should I buy or rent after moving abroad?",
+      "to": "Should I buy or rent after moving abroad?"
+    },
+    "71-international-schools-dubai-fees-ratings": {
+      "from": "International school fees in Dubai are frozen for 2026-27: how to read KHDA ratings and fee sheets before you apply",
+      "to": "International schools in Dubai: fees, KHDA ratings and how to compare them"
+    },
+    "72-international-vs-local-schools": {
+      "from": "Free in Toronto, fee-paying in Sydney, Arabic-only in Dubai: international vs local schools for relocating families",
+      "to": "International vs local schools: which suits your child when you relocate"
+    },
+    "73-moving-abroad-with-kids": {
+      "from": "Which school term will your child start in? Moving abroad with children, from consent forms to health cards",
+      "to": "Moving abroad with children: schools, paperwork and health cover"
+    },
+    "74-childcare-costs-abroad": {
+      "from": "CAD 200 a month or £1,418? Childcare costs abroad for under-3s, and the subsidies a new arrival may not get",
+      "to": "Childcare costs abroad: what under-3s cost and which subsidies newcomers get"
+    },
+    "75-uk-school-admissions-from-abroad": {
+      "from": "Moving to the UK mid-school-year? How school admissions in England work for children arriving from abroad, and the 15-school-day rule",
+      "to": "School admissions in the UK when moving from abroad: how it works in England"
+    },
+    "76-singapore-schools-expat": {
+      "from": "Local school or international? Schools in Singapore for expats, from the AEIS test to the S$2,211.80 monthly secondary fee",
+      "to": "Schools in Singapore for expats: local vs international, fees and entry tests"
+    },
+    "77-study-canada-vs-australia": {
+      "from": "Should you study in Canada vs Australia? Visa fees, proof of funds, work hours and post-study permits compared for 2027",
+      "to": "Study in Canada vs Australia: visas, costs, work hours and post-study permits"
+    },
+    "78-choose-neighbourhood-schools": {
+      "from": "Rent first or school first? Choosing a neighborhood for schools in England, Singapore, Dubai, Vancouver, Sydney and New York",
+      "to": "Choosing a neighborhood for schools: rent first or school first?"
+    },
+    "79-uae-healthcare-explained": {
+      "from": "Does your UAE employer have to pay your health insurance? The UAE healthcare system for expats, emirate by emirate",
+      "to": "UAE healthcare system for expats: who pays for insurance, emirate by emirate"
+    },
+    "80-register-gp-uk-newcomer": {
+      "from": "How to register with a GP in the UK in your first weeks: no passport, no NHS number, about 15 minutes",
+      "to": "How to register with a GP in the UK as a newcomer"
+    },
+    "81-medicare-newcomers-australia": {
+      "from": "Which new migrants get Medicare in Australia, and which visa holders must buy private cover instead",
+      "to": "Medicare for new migrants to Australia: who's eligible and who needs private cover"
+    },
+    "82-uae-driving-licence-exchange": {
+      "from": "UAE driving license exchange in Dubai: the 60-country list, the AED 1,050 bill and the test route for Indian and other licenses",
+      "to": "UAE driving license exchange in Dubai: which countries qualify and what it costs"
+    },
+    "83-exchange-foreign-driving-licence-uk": {
+      "from": "Which foreign driving licenses can be swapped for a British one? The 23 designated countries, the £43 D1 form and the five-year window",
+      "to": "Exchanging a foreign driving license in the UK: which countries qualify"
+    },
+    "84-culture-shock-settling-in": {
+      "from": "Homesick three weeks or three months after landing? Culture shock after moving abroad, and where to find support in your first year",
+      "to": "Culture shock after moving abroad: what's normal and where to find support"
+    },
+    "85-making-friends-after-moving-abroad": {
+      "from": "Making friends after moving abroad usually starts with a free newcomer program, if you qualify for one",
+      "to": "Making friends after moving abroad: where newcomers can start"
+    },
+    "86-climate-choosing-where-to-live": {
+      "from": "Hot Julys, dark Decembers and heating bills: using climate when choosing where to live",
+      "to": "How climate should factor into choosing where to live"
+    },
+    "87-choosing-a-city-english-speakers": {
+      "from": "Is Montréal an English-speaking city? Five official-data checks for picking the best cities for English speakers to move to",
+      "to": "Best cities for English speakers to move to: how to check before you choose"
+    },
+    "88-how-to-choose-a-country-to-move-to": {
+      "from": "Gates before scores: how to choose a country to move to with a weighted matrix you fill in yourself",
+      "to": "How to choose a country to move to: a simple scoring method"
+    },
+    "89-where-can-i-afford-50000-salary": {
+      "from": "Where can you live on a 50k salary alone? £50,000 after tax against rent in London, Manchester, Dublin, Amsterdam and Dubai",
+      "to": "Where can I live on a 50k salary? London, Manchester, Dublin, Amsterdam and Dubai compared"
+    },
+    "90-tax-free-salary-countries-explained": {
+      "from": "No income tax on your pay, still a bill somewhere: tax free salary countries from Qatar to Monaco, and what each one leaves out",
+      "to": "Tax-free salary countries: what \"no income tax\" really means"
+    },
+    "91-quality-of-life-index-explained": {
+      "from": "Does a high quality of life index score mean a country will suit you? How the HDI, OECD and Eurostat measures are built",
+      "to": "Quality of life index: what the HDI and other rankings actually measure"
+    },
+    "92-work-life-balance-abroad": {
+      "from": "Which countries have the best work-life balance on paper? OECD hours data and the leave laws in seven places compared",
+      "to": "Countries with the best work-life balance: hours and leave laws compared"
+    },
+    "93-read-city-crime-statistics": {
+      "from": "Is that city really dangerous? How to read crime statistics from police records and victim surveys before you move",
+      "to": "How to read crime statistics before you move to a new city"
+    },
+    "94-relocation-scouting-trip-checklist": {
+      "from": "Seven days on the ground before you sign a lease: a relocation scouting trip checklist for commutes, schools and rent",
+      "to": "Relocation scouting trip checklist: what to check before you sign a lease"
+    },
+    "95-moving-uk-to-singapore": {
+      "from": "Which pass, which flat, which school: moving from the UK to Singapore as a British professional in 2027",
+      "to": "British professionals moving to Singapore: work passes, housing and schools"
+    },
+    "96-moving-uk-to-netherlands": {
+      "from": "No MVV, but a permit for everything: moving from the UK to the Netherlands after Brexit, with the 185-day license deadline",
+      "to": "Moving to the Netherlands from the UK after Brexit: permits, tax and driving"
+    },
+    "97-moving-us-to-canada": {
+      "from": "Planning a move from the US to Canada: CUSMA work permits, provincial health waits and taxes in two countries",
+      "to": "Americans moving to Canada: work permits, health cover and taxes in two countries"
+    },
+    "98-moving-uk-to-ireland": {
+      "from": "No visa, no work permit: moving from the UK to Ireland as a British citizen, from your PPS number to the car on the ferry",
+      "to": "British citizens moving to Ireland: no visa needed, but here's what to set up"
+    },
+    "99-repatriation-moving-back-home": {
+      "from": "Moving back home after living abroad? The tax, health-cover and customs clocks that restart in the US, UK, Canada, India and Australia",
+      "to": "Moving back home after living abroad: tax, health cover and customs"
+    },
+    "100-family-budget-dubai": {
+      "from": "Two children, one JVC two-bedroom: the cost of living for a family in Dubai comes to about AED 18,145 a month before groceries",
+      "to": "Family cost of living in Dubai: a monthly budget with two children"
+    },
+    "101-salary-to-live-comfortably-new-york": {
+      "from": "Signing your first NYC lease: the salary to live comfortably in New York City on a $2,538 rent",
+      "to": "Signing your first NYC lease? The salary needed to live comfortably in New York"
+    },
+    "102-renting-apartment-us-no-credit-history": {
+      "from": "Renting your first US apartment with no credit history: what to offer landlords, and the deposit caps in five states",
+      "to": "How to rent an apartment with no credit history in the US"
+    },
+    "103-social-security-number-newcomer": {
+      "from": "Applying for a Social Security number after you land: the immigrant visa shortcut, the SS-5 office visit and what to do while you wait",
+      "to": "Getting a Social Security number as a new immigrant: steps and wait times"
+    },
+    "104-us-health-insurance-newcomers": {
+      "from": "H-1B, green card or student visa: how health insurance for new immigrants in the US works from 2027",
+      "to": "Health insurance for new immigrants in the US: your options by visa"
+    },
+    "105-moving-india-to-usa": {
+      "from": "From apostille to SSN: what to do when moving from India to the USA, in the right order",
+      "to": "Moving from India to the USA: what to do, in the right order"
+    },
+    "106-us-taxes-americans-abroad": {
+      "from": "Do you still file a US tax return after moving abroad? What Americans owe for 2026",
+      "to": "US taxes for Americans living abroad: do you still need to file?"
+    },
+    "107-moving-us-to-netherlands": {
+      "from": "Can an American move to the Netherlands on DAFT or a highly skilled permit? BSN, insurance and IRS steps after you land",
+      "to": "Americans moving to the Netherlands: DAFT or highly skilled permit, and what comes next"
+    },
+    "108-moving-uk-to-usa": {
+      "from": "ESTA won't cover it: moving from the UK to the USA as a British citizen, from visa fees to a credit score that starts at zero",
+      "to": "UK to USA move for British citizens: visas, costs and building credit"
+    },
+    "109-moving-to-usa-checklist": {
+      "from": "From visa stamp to day 90: a moving to the USA checklist built around the official deadlines",
+      "to": "Moving to the USA checklist: the deadlines that matter after you arrive"
+    },
+    "110-open-us-bank-account-without-ssn": {
+      "from": "No SSN yet? How to open a bank account in the US with a passport, an ITIN or from abroad",
+      "to": "How to open a bank account in the US without an SSN"
+    },
+    "111-build-credit-after-moving-to-us": {
+      "from": "Your foreign credit record won't follow you: how to build credit after moving to the US from a blank file",
+      "to": "How to build credit after moving to the US from scratch"
+    },
+    "112-us-drivers-license-foreigner": {
+      "from": "Getting a US driver's license as a foreigner: what New York, California, Texas and Washington ask for",
+      "to": "US driver's license as a foreigner: what New York, California, Texas and Washington require"
+    },
+    "113-first-year-green-card-tax-return": {
+      "from": "Got your green card in 2026? The first-year green card holder tax return, dual status and FBAR",
+      "to": "First-year green card holder tax return: dual status and FBAR"
+    },
+    "114-cost-of-living-new-york-indian-students": {
+      "from": "Rent, subway fares and a 20-hour campus job: the cost of living in New York for Indian students per month, in dollars and rupees",
+      "to": "Indian students in New York: monthly cost of living in dollars and rupees"
+    },
+    "115-cost-of-living-seattle-for-indians": {
+      "from": "On one H-1B salary: the cost of living in Seattle per month for Indian singles, couples and families of four",
+      "to": "Living in Seattle on one H-1B salary: monthly costs for Indian singles and families"
+    },
+    "116-moving-to-seattle-for-a-job": {
+      "from": "What does moving to Seattle for a job cost up front? About $4,800 for your first month on a new lease",
+      "to": "Moving to Seattle for a job: what the first month costs"
+    },
+    "117-salary-to-live-comfortably-seattle": {
+      "from": "Why the salary needed to live comfortably in Seattle runs from $45,500 sharing to $120,000 for a family of four",
+      "to": "Seattle salary guide: what you need to live comfortably, from sharing to a family of four"
+    },
+    "118-salary-to-live-comfortably-san-francisco": {
+      "from": "Is $100k enough? The salary needed to live comfortably in San Francisco after California tax in 2027",
+      "to": "Is $100k enough in San Francisco? The salary needed to live comfortably after tax"
+    },
+    "119-salary-to-live-comfortably-austin": {
+      "from": "Austin, TX without a state income tax: the salary needed to live comfortably as a newcomer in 2027",
+      "to": "Austin, TX salary guide: living comfortably as a newcomer with no state income tax"
+    },
+    "120-family-budget-new-york": {
+      "from": "With a free Pre-K seat, the cost of living in New York for a family of 4 comes to about $6,138 a month",
+      "to": "Cost of living in New York for a family of four, month by month"
+    },
+    "121-moving-abroad-from-usa-checklist": {
+      "from": "Leaving the US for good? A moving abroad from the USA checklist for the IRS, your ballot, Medicare and mail",
+      "to": "Moving abroad from the USA checklist: IRS, voting, Medicare and mail"
+    },
+    "122-keep-us-bank-account-abroad": {
+      "from": "Can I keep my US bank account if I move abroad? What federal rules ask banks to check, and why some close accounts",
+      "to": "Can I keep my US bank account if I move abroad?"
+    },
+    "123-easiest-countries-for-americans": {
+      "from": "The easiest countries for an American to move to, tested against six checks on official visa pages",
+      "to": "Easiest countries for Americans to move to, based on official visa rules"
+    },
+    "124-cost-to-move-to-europe-from-usa": {
+      "from": "How much does it cost to move to Europe from America? Permit fees, apostilles and rent cash in five countries",
+      "to": "How much does it cost to move to Europe from America?"
+    },
+    "125-moving-to-germany-from-usa": {
+      "from": "Moving to Germany from the USA? A checklist built around the 90-day permit rule, the 14-day Anmeldung and health cover",
+      "to": "Moving to Germany from the USA: a checklist for permits, Anmeldung and health cover"
+    },
+    "126-moving-to-canada-from-india": {
+      "from": "What to carry, pay and set up first when moving to Canada from India, with a family checklist and the first month in rupees",
+      "to": "Moving to Canada from India: what to bring, pay and set up first"
+    },
+    "127-build-credit-canada-newcomer": {
+      "from": "Your Canadian credit file starts empty: how to build a credit score in Canada as a newcomer, and how long it takes",
+      "to": "Building a credit score in Canada as a newcomer: how long it takes"
+    },
+    "128-newcomer-bank-account-canada": {
+      "from": "Best bank account for newcomers to Canada? What RBC, TD, Scotiabank and CIBC charge once the free months end",
+      "to": "Best bank account for newcomers to Canada: fees after the free period"
+    },
+    "129-cost-of-living-toronto-international-students": {
+      "from": "Toronto on a study permit: the cost of living for international students per month, from CAD 2,553 (₹1.64 lakh) before tuition",
+      "to": "Toronto cost of living for international students per month, before tuition"
+    },
+    "130-moving-to-dubai-from-india": {
+      "from": "The paperwork order for moving to Dubai from India with family: AED 4,000 sponsor salary, attested certificates, rent in rupees",
+      "to": "Moving to Dubai from India with family: paperwork, sponsor salary and rent"
+    },
+    "131-renew-us-drivers-license-abroad": {
+      "from": "How to renew your US driver's license while living abroad, and what happens when you have no US address left",
+      "to": "How to renew your US driver's license while living abroad"
+    },
+    "132-us-drivers-license-after-moving-abroad": {
+      "from": "Can you use your US driver's license after moving abroad? The residency clocks and exchange rules in Germany, the Netherlands, Portugal, Ireland and the UK",
+      "to": "Using your US driver's license after moving abroad: rules in five countries"
+    },
+    "133-us-car-registration-insurance-while-abroad": {
+      "from": "Need to renew car registration while out of the country? California, New York, Texas and Florida rules for the car you left behind",
+      "to": "How to renew car registration while out of the country"
+    },
+    "134-keep-us-phone-number-abroad-bank-codes": {
+      "from": "Keeping your US phone number abroad for bank 2FA: what works when codes won't reach a foreign SIM",
+      "to": "Keeping your US phone number abroad for bank 2FA codes"
+    },
+    "135-us-credit-card-foreign-billing-address": {
+      "from": "Will your issuer let you keep a US credit card with a foreign billing address? The agreement, Regulation B and the 45-day rule",
+      "to": "Keeping a US credit card with a foreign billing address"
+    },
+    "136-working-remotely-for-us-company-abroad-taxes": {
+      "from": "Working remotely for a US company while living abroad: who withholds what, and when the FEIE covers your pay",
+      "to": "Working remotely for a US company while living abroad: how taxes work"
+    },
+    "137-foreign-bank-w9-us-citizen": {
+      "from": "Why is a foreign bank asking a US citizen for a W-9? What FATCA makes it collect, and what refusing costs",
+      "to": "Why a foreign bank is asking for your W-9 as a US citizen"
+    },
+    "138-state-income-tax-after-moving-abroad": {
+      "from": "Do you have to pay state taxes if you live abroad? How California, New York, Virginia and South Carolina keep their claim",
+      "to": "Do you have to pay state taxes if you live abroad?"
+    },
+    "139-401k-ira-after-moving-abroad": {
+      "from": "What happens to my 401(k) if I move abroad? Keeping it, IRA contributions, withholding and the Canada and UK treaties",
+      "to": "What happens to my 401(k) if I move abroad?"
+    },
+    "140-green-card-holder-living-abroad": {
+      "from": "180 days, one year, two years: how long a green card holder can stay outside the US, and when the IRS still counts you as resident",
+      "to": "How long can a green card holder stay outside the US?"
+    },
+    "141-freeze-us-credit-while-living-abroad": {
+      "from": "No US address, no ZIP code: how to freeze your US credit while living abroad and still check your reports",
+      "to": "How to freeze your credit while living abroad"
+    },
+    "142-hsa-after-moving-abroad": {
+      "from": "Moving abroad with an HSA: you can keep the account, but foreign health coverage can stop new contributions",
+      "to": "Moving abroad with an HSA: can you keep it and still contribute?"
+    },
+    "143-breaking-lease-to-move-abroad": {
+      "from": "Moving overseas mid-lease: what breaking a lease to move abroad can cost in California, New York, Texas and Florida, and whether the debt follows you",
+      "to": "Breaking a lease to move abroad: costs and rules in four US states"
+    },
+    "144-register-birth-abroad-us-citizen": {
+      "from": "Had a baby overseas? How to register a birth abroad as a US citizen parent, from the $100 CRBA to a first passport and SSN",
+      "to": "How to register a birth abroad as a US citizen parent"
+    },
+    "145-us-citizen-married-to-nonresident-alien-taxes": {
+      "from": "Married to a non-American: your US filing status as a citizen with a nonresident alien spouse, the ITIN question and the 6013(g) election",
+      "to": "US citizen married to a nonresident alien: your filing status options"
+    }
+  }
+}

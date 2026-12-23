@@ -381,3 +381,25 @@ export async function importComparisons(prisma) {
   }
   return counts;
 }
+
+/**
+ * Title rewrites for articles not yet published (src/content/titles.json: { titles: { "<n>-<slug>": { from, to } } }).
+ * Drafts nobody has edited already take the new title from their article file; this covers drafts the owner has
+ * edited (e.g. added images). A title is changed only while it is still exactly "from", so a title the owner
+ * rewrote in the admin is kept, and published or archived articles are never touched.
+ */
+export async function importTitles(prisma) {
+  const counts = { renamed: 0, kept: 0 };
+  if (!existsSync(new URL("titles.json", root))) return counts;
+  const { titles = {} } = readJson("titles.json");
+  for (const [file, { from, to }] of Object.entries(titles)) {
+    if (!existsSync(new URL(`articles/${file}.json`, root))) continue;
+    const a = readJson(`articles/${file}.json`);
+    const row = await prisma.article.findFirst({ where: { pillar: a.pillar, slug: a.slug }, select: { id: true, title: true, status: true } });
+    if (!row || row.status === "PUBLISHED" || row.status === "ARCHIVED" || row.title === to) continue;
+    if (row.title !== from) { counts.kept++; continue; }
+    await prisma.article.update({ where: { id: row.id }, data: { title: to } });
+    counts.renamed++;
+  }
+  return counts;
+}
