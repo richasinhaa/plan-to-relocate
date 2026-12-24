@@ -94,6 +94,7 @@ model Article {
   comments           Comment[]
   likes              ArticleLike[]
   dailyStats         ArticleDailyStat[]
+  pinterestPins      PinterestPin[]
   pillar             Pillar
   slug               String // unique within pillar → URL /{pillar}/{slug}/
   title              String
@@ -706,4 +707,28 @@ model CourseEnrollment {
 
   @@unique([email, journey])
   @@index([active, nextSendAt])
+}
+
+/// The Pinterest account the admin connected (one), for pinning guides straight from the admin.
+model PinterestConnection {
+  id               String    @id @default("main")
+  accessToken      String
+  refreshToken     String
+  expiresAt        DateTime
+  refreshExpiresAt DateTime?
+  username         String?
+  updatedAt        DateTime  @updatedAt
+}
+
+/// Each time a guide was pinned from the admin: "api" (pinned directly), "link" (Save link opened) or "csv" (in a bulk file).
+model PinterestPin {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now())
+  articleId String
+  article   Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  via       String
+  board     String?
+  pinId     String?
+
+  @@index([articleId])
 }

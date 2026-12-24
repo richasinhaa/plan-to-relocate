@@ -11,6 +11,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   // Google Search Console: set GOOGLE_SITE_VERIFICATION in Railway to the "content" value of the HTML tag method.
   ...(process.env.GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } } : {}),
+  // Pinterest: claims plantorelocate.com for the Pinterest business account (Settings → Claimed accounts).
+  other: { "p:domain_verify": "d7386424cf1006288f532691da627a72" },
   title: { default: `${SITE_NAME}: ${SITE_TAGLINE}`, template: `%s | ${SITE_NAME}` },
   description: SITE_DESCRIPTION,
   robots: isIndexable() ? { index: true, follow: true } : { index: false, follow: false },

@@ -1,12 +1,22 @@
 import { AdminPage, Panel } from "@/components/admin/ui";
 import { PinterestIcon } from "@/components/article/engage";
 import { prisma } from "@/lib/db";
-import { pinPath, pinterestSaveUrl } from "@/lib/pin-links";
-import { absoluteUrl, pillarInfo, PILLARS } from "@/lib/site";
+import { pinPath } from "@/lib/pin-links";
+import { connection, pinterestConfigured } from "@/lib/pinterest";
+import { pillarInfo, PILLARS } from "@/lib/site";
+import { formatDate } from "@/lib/format";
+import { disconnectPinterest, pinGuide, pinMissing } from "../pinterest-actions";
 
 const field = "mt-1 block w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-base sm:text-sm";
 
-export default async function PinterestPage() {
+export default async function PinterestPage({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
+  const sp = await searchParams;
+  const [conn, pinned] = await Promise.all([
+    connection(),
+    prisma.pinterestPin.groupBy({ by: ["articleId"], _count: { _all: true }, _max: { createdAt: true } }),
+  ]);
+  const counts = new Map(pinned.map((r) => [r.articleId, { n: r._count._all, last: r._max.createdAt }]));
+  const configured = pinterestConfigured();
   const articles = await prisma.article.findMany({
     where: { status: "PUBLISHED", noindex: false },
     orderBy: { publishedAt: "desc" },
@@ -14,11 +24,53 @@ export default async function PinterestPage() {
   });
   const withImage = articles.filter((a) => a.featuredImageId).length;
   const parts = Math.ceil(articles.length / 200);
+  const notPinned = articles.filter((a) => !counts.has(a.id)).length;
+  const btn = "inline-flex items-center justify-center gap-1.5 rounded-full bg-[#E60023] px-4 py-2 text-sm font-semibold text-white hover:bg-[#ad081b]";
   return (
     <AdminPage
       title="Pinterest"
-      intro="Every published guide has a tall Pinterest pin made automatically: its photo, its category and its title. The pin title is the guide title and the description is the meta description. Readers can save pins from each guide too."
+      intro="Every published guide has a tall Pinterest pin made automatically: its photo, its category and its title. Pinned from here, the pin title is the guide title, the description is the meta description and the board is the guide's category."
     >
+      {sp.error && <p className="mb-4 rounded-xl bg-red-50 px-4 py-3 text-sm text-red-800">{sp.error}</p>}
+      {sp.pinned && !sp.error && <p className="mb-4 rounded-xl bg-emerald-50 px-4 py-3 text-sm text-emerald-800">{sp.pinned === "1" ? "Pinned." : `${sp.pinned} guides pinned.`}</p>}
+      {sp.connected && <p className="mb-4 rounded-xl bg-emerald-50 px-4 py-3 text-sm text-emerald-800">Pinterest connected.</p>}
+
+      <Panel title="Pin straight to Pinterest" className="mb-8">
+        {conn ? (
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p className="text-sm text-slate-700">
+              Connected{conn.username ? <> as <strong>@{conn.username}</strong></> : ""}. <strong>Pin</strong> on a guide below makes the pin with its title, description and category board (the board is made if it doesn&apos;t exist). {notPinned} of {articles.length} guides not pinned yet.
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {notPinned > 0 && (
+                <form action={pinMissing}>
+                  <button className={btn}><PinterestIcon className="h-4 w-4 [&_path]:fill-white" /> Pin the next {Math.min(10, notPinned)} not pinned</button>
+                </form>
+              )}
+              <form action={disconnectPinterest}>
+                <button className="rounded-full border border-slate-300 px-4 py-2 text-sm font-semibold">Disconnect</button>
+              </form>
+            </div>
+          </div>
+        ) : configured ? (
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p className="text-sm text-slate-700">Connect your Pinterest business account once, then pin any guide in one click with the right title, description and board.</p>
+            {/* A full page load: this route sends the browser on to Pinterest. */}
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+            <a href="/admin/pinterest-connect/" className={btn}><PinterestIcon className="h-4 w-4 [&_path]:fill-white" /> Connect Pinterest</a>
+          </div>
+        ) : (
+          <div className="text-sm text-slate-700">
+            <p className="mb-2">Pinterest&apos;s Save link can&apos;t set the title, description or board. To pin with all three in one click, connect Pinterest (one-time setup):</p>
+            <ol className="list-decimal space-y-1 pl-5">
+              <li>At developers.pinterest.com, sign in with the business account and create an app (My apps → Connect app).</li>
+              <li>Add the redirect URI <code className="rounded bg-slate-100 px-1">https://www.plantorelocate.com/admin/pinterest-callback/</code>.</li>
+              <li>In Railway Variables add <code className="rounded bg-slate-100 px-1">PINTEREST_APP_ID</code> and <code className="rounded bg-slate-100 px-1">PINTEREST_APP_SECRET</code>, then click Connect here.</li>
+            </ol>
+            <p className="mt-2 text-slate-500">Until then, use Save below (counted here) or the bulk file, which does set title, description and board.</p>
+          </div>
+        )}
+      </Panel>
       <Panel title="Add all guides to Pinterest at once" className="mb-8">
         <ol className="mb-5 list-decimal space-y-1.5 pl-5 text-sm text-slate-700">
           <li>On Pinterest, switch to a free business account and create the board (or one board per category, named as below).</li>
@@ -61,15 +113,25 @@ export default async function PinterestPage() {
         {articles.map((a) => {
           const p = pillarInfo(a.pillar);
           const img = pinPath(p.slug, a.slug);
-          const page = absoluteUrl(`/${p.slug}/${a.slug}/`);
+          const c = counts.get(a.id);
           return (
-            <div key={a.id} className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+            <div key={a.id} id={`g-${a.id}`} className="scroll-mt-24 overflow-hidden rounded-2xl border border-slate-200 bg-white">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={img} alt={a.title} loading="lazy" width={1000} height={1500} className="aspect-[2/3] w-full bg-slate-100 object-cover" />
               <div className="flex gap-2 p-2.5">
-                <a href={pinterestSaveUrl(page, absoluteUrl(img), a.metaDescription ?? a.title)} target="_blank" rel="noopener noreferrer" className="flex-1 rounded-full bg-[#E60023] px-3 py-2 text-center text-xs font-semibold text-white">Save</a>
+                {conn ? (
+                  <form action={pinGuide} className="flex-1">
+                    <input type="hidden" name="id" value={a.id} />
+                    <button className="w-full rounded-full bg-[#E60023] px-3 py-2 text-center text-xs font-semibold text-white">{c ? "Pin again" : "Pin"}</button>
+                  </form>
+                ) : (
+                  <a href={`/admin/pinterest-save/?id=${a.id}`} target="_blank" rel="noopener noreferrer" className="flex-1 rounded-full bg-[#E60023] px-3 py-2 text-center text-xs font-semibold text-white">Save</a>
+                )}
                 <a href={img} download className="flex-1 rounded-full border border-slate-300 px-3 py-2 text-center text-xs font-semibold">Download</a>
               </div>
+              <p className={`px-2.5 pb-2 text-[11px] ${c ? "font-semibold text-emerald-700" : "text-slate-400"}`}>
+                {c ? `Pinned ${c.n}× · last ${c.last ? formatDate(c.last) : ""}` : "Not pinned yet"} · {p.title}
+              </p>
               {!a.featuredImageId && <p className="px-2.5 pb-2.5 text-[11px] text-amber-700">No photo yet: add one for a better pin.</p>}
             </div>
           );
