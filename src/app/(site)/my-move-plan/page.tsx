@@ -16,7 +16,7 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   // A built plan is one visitor's page: keep it out of search, and point to the main page.
   return pageMetadata({
     title: "My move plan: a step-by-step checklist for your move abroad",
-    description: "Answer four questions and get your own step-by-step plan for moving abroad: the guides to read before you go, in your first weeks and as you settle in, with progress you can tick off.",
+    description: "Answer four questions and get a dated to-do list for moving abroad: visa, budget, documents, housing, banking and your first weeks, each with a guide that explains how.",
     path: "/my-move-plan/",
     noindex: Boolean(personal),
   });
@@ -34,8 +34,8 @@ export default async function MyMovePlan({ searchParams }: Props) {
         <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Free · no sign-up</div>
         <h1 className="mt-2 text-[2.3rem] font-bold leading-[1.06] tracking-tight text-navy-950 sm:text-5xl">My move plan</h1>
         <p className="mt-4 text-lg leading-relaxed text-slate-700">
-          Answer four questions and we&apos;ll put the right journeys together into one plan: what to read before you go, in your first weeks and as you settle in. Tick
-          guides off as you go.
+          Answer four questions and get a dated to-do list for your move: what to do, and when, from choosing a visa to your first months there. Each task links
+          the guide that explains how. Tick things off, add the dates to your calendar, or print it.
         </p>
       </div>
 
@@ -56,9 +56,9 @@ export default async function MyMovePlan({ searchParams }: Props) {
         <div id="plan" className="mt-10 grid scroll-mt-24 grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">
           <div className="min-w-0">
             {built.total ? (
-              <PlanList phases={built.phases} />
+              <PlanList phases={built.phases} more={built.more} dated={Boolean(plan!.when)} />
             ) : (
-              <p className="rounded-2xl bg-amber-50 p-4 text-amber-900">We don&apos;t have published guides for this plan yet. Try another destination, or see <Link href="/guides/" className="underline">all journeys</Link>.</p>
+              <p className="rounded-2xl bg-amber-50 p-4 text-amber-900">We couldn&apos;t build a plan for this choice yet. Try another destination, or see <Link href="/guides/" className="underline">all journeys</Link>.</p>
             )}
           </div>
           <aside className="space-y-6 print:hidden">
@@ -67,7 +67,7 @@ export default async function MyMovePlan({ searchParams }: Props) {
             </div>
             {built.journeys.length > 0 && (
               <div className="rounded-2xl border border-slate-200 bg-white p-5">
-                <div className="font-semibold text-navy-900">Built from these journeys and series</div>
+                <div className="font-semibold text-navy-900">Read the full journeys</div>
                 <ul className="mt-3 space-y-2 text-sm">
                   {built.journeys.map((j) => (
                     <li key={j.href}>
@@ -80,7 +80,7 @@ export default async function MyMovePlan({ searchParams }: Props) {
               </div>
             )}
             <p className="text-xs leading-relaxed text-slate-500">
-              Your ticks are saved in this browser only. Guides are general information, not legal, tax or immigration advice: check the official sources each guide links to.
+              Your ticks are saved in this browser only. Dates are a guide: visa processing times vary, so check the official source for your route. Guides are general information, not legal, tax or immigration advice: check the official sources each guide links to.
             </p>
           </aside>
         </div>

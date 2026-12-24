@@ -182,7 +182,7 @@ export async function emailPlan(_prev: LeadState, fd: FormData): Promise<LeadSta
   if (!plan) return { error: "Something went wrong. Please refresh the page and try again." };
   const q = planQuery(plan);
   const built = await buildPlan(plan);
-  if (!built.total) return { error: "Your plan has no guides yet. Please try another choice." };
+  if (!built.total) return { error: "We couldn't build a plan for this choice yet. Please try another." };
   const dup = await prisma.lead.findFirst({ where: { kind: "PLAN", email, magnet: q, createdAt: { gte: new Date(Date.now() - 86400_000) } }, select: { id: true } });
   if (dup) return { ok: true, emailed: true };
   const lead = await prisma.lead.create({
@@ -190,7 +190,7 @@ export async function emailPlan(_prev: LeadState, fd: FormData): Promise<LeadSta
   });
   const { planEmail } = await import("@/lib/email-templates");
   const { absoluteUrl } = await import("@/lib/site");
-  const emailed = await sendEmail(planEmail(email, absoluteUrl(`/my-move-plan/?${q}`), built.phases.map((p) => ({ title: p.title, when: p.when, items: p.items.map((i) => ({ title: i.title, url: i.href })) }))));
+  const emailed = await sendEmail(planEmail(email, absoluteUrl(`/my-move-plan/?${q}`), built.phases.map((p) => ({ title: p.title, when: p.when, items: p.tasks.map((t) => ({ title: `${t.title} (${t.due.toLowerCase()})`, url: t.guides[0]?.href ?? t.tool?.href ?? `/my-move-plan/?${q}` })) }))));
   if (emailed) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
   await syncContact(email);
   return { ok: true, emailed };

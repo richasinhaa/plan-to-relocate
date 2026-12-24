@@ -127,7 +127,7 @@ export function planEmail(to: string, planUrl: string, phases: { title: string; 
     to,
     subject: "Your move plan, step by step",
     html: layout(to, `<p style="margin-top:0">Hi there,</p>
-<p>Here's the move plan you built on PlanToRelocate: ${total} guides in the order you'll need them. Open it any time to tick off what you've done (your ticks are kept on the device you use).</p>
+<p>Here's the move plan you built on PlanToRelocate: ${total} things to do, in order, each linked to the guide that explains how. Open it any time to tick off what you've done (your ticks are kept on the device you use).</p>
 <p style="margin:22px 0">${button(planUrl, "Open my plan")}</p>
 ${blocks}
 <p style="margin-top:24px">Rules and costs change, so every guide shows when it was last checked. Got a question? Just reply to this email.</p>

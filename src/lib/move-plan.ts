@@ -34,8 +34,8 @@ export const planQuery = (p: PlanInput) =>
 
 /** Guides written for people leaving one particular country, by slug. A plan keeps only those for the visitor's own origin. */
 const ORIGIN_SPECIFIC: Record<string, RegExp> = {
-  uk: /(^|\/)moving-uk-to-|-from-uk(-|\/|$)|\/uk-statutory-residence-test$|\/keep-home-bank-account-abroad$/,
-  us: /(^|\/)moving-us-to-|-from-usa(-|$)|\/moving-abroad-from-usa-checklist$|americans|\/keep-us-|\/us-taxes-americans-abroad$/,
+  uk: /(^|\/)moving-uk-to-|-from-uk(-|\/|$)|\/uk-statutory-residence-test$|\/keep-home-bank-account-abroad$|\/international-relocation-checklist$|\/pensions-moving-abroad$/,
+  us: /(^|\/)moving-us-to-|-from-usa(-|$)|\/moving-abroad-from-usa-checklist$|americans|\/keep-us-|\/us-taxes-americans-abroad$|\/working-remotely-for-us-company|\/401k-|\/hsa-after|\/state-income-tax-after|\/freeze-us-credit|\/us-credit-card-foreign|\/foreign-bank-w9|\/renew-us-drivers|\/us-drivers-license-after|\/us-car-registration|\/register-birth-abroad-us|\/green-card-holder-living-abroad|\/us-citizen-married/,
   india: /india|indian/,
 };
 const fitsOrigin = (ref: string, from: string) => Object.entries(ORIGIN_SPECIFIC).every(([o, re]) => o === from || !re.test(ref));
@@ -78,7 +78,46 @@ function sources(p: PlanInput): Source[] {
   return list.filter((x): x is Source => Boolean(x));
 }
 
-export type PlanPhase = { key: Phase; title: string; when: string; items: { href: string; title: string; journey: string }[]; help: HelpLink[] };
+/** Guides only for families with children, left out of a plan without kids. */
+const KIDS_ONLY = /^education\/(?!study-)|family-budget|childcare|with-kids|neighbourhood-schools|school/;
+
+type Cond = (p: PlanInput) => boolean;
+/**
+ * The plan is a list of things to do, each due a set number of months before or after the move. A task links the
+ * guides that explain how to do it, drawn from the visitor's journeys; each guide is used once.
+ */
+type TaskDef = { id: string; phase: Phase; month: number; title: string; detail: string; guides?: RegExp; when?: Cond; optional?: string; tool?: HelpLink };
+const kids: Cond = (p) => p.kids;
+const decided: Cond = (p) => p.to !== "undecided";
+const TASKS: TaskDef[] = [
+  { id: "shortlist", phase: "decide", month: -12, when: (p) => p.to === "undecided", title: "Shortlist two or three countries", detail: "Compare living costs, the visas you could realistically get and work in your field before settling on one place.", guides: /how-to-choose-a-country|easiest-countries|choosing-a-city|where-can-i-afford|quality-of-life|tax-free-salary|compare-cost-of-living|climate|work-life/ },
+  { id: "visa-route", phase: "decide", month: -12, title: "Find the visa route you qualify for", detail: "Read the destination's official immigration website: who qualifies, what it costs and how long it takes. Everything else in your plan depends on this.", guides: /visa|express-entry|skilled-worker|points-test|compass|(^|\/)moving-[a-z-]+-to-|moving-to-[a-z-]+-from|moving-india-to/ },
+  { id: "salary", phase: "decide", month: -11, title: "Work out the salary you'll need there", detail: "Check rent, tax and everyday costs in the city you're aiming for, then test your numbers in the salary calculator.", guides: /salary-to-live-comfortably|monthly-budget|family-budget|cost-of-living-[a-z]|purchasing-power/, tool: { href: "/tools/salary-living-expense-calculator/", label: "Salary calculator", kind: "tool" } },
+  { id: "job", phase: "decide", month: -10, when: (p) => p.work, title: "Line up a job offer or a remote-work arrangement", detail: "Most work visas need an offer first. If you'll keep working for an employer back home, get their agreement in writing.", guides: /^career\/|compare-job-offers|negotiate|working-remotely|moving-to-[a-z]+-for-a-job/ },
+  { id: "scout", phase: "decide", month: -9, when: decided, optional: "If you can", title: "Visit before you commit", detail: "A short trip to see neighborhoods, commutes and prices in person can save an expensive mistake.", guides: /scouting/ },
+  { id: "budget", phase: "before", month: -8, title: "Set your moving budget and start saving", detail: "Add up the move itself, deposits, and living costs until your first paycheck, plus a cushion for surprises.", guides: /cost-to-move|hidden-costs|emergency-fund|save-before|upfront-rent|currency-risk/, tool: { href: "/tools/relocation-budget-planner/", label: "Relocation budget planner", kind: "tool" } },
+  { id: "documents", phase: "before", month: -7, title: "Gather and check your documents", detail: "Make sure your passport stays valid well beyond your planned visa dates, and find birth, marriage and degree certificates. Ask the immigration authority whether any need an official translation or an apostille." },
+  { id: "apply-visa", phase: "before", month: -6, title: "Apply for your visa", detail: "Apply as soon as you're eligible: processing can take weeks or months. Hold off on non-refundable flights and handing in notice until it's approved.", guides: /visa|express-entry|emirates-id/ },
+  { id: "schools", phase: "before", month: -6, when: kids, title: "Choose schools and check application deadlines", detail: "School places and deadlines often decide where you can live, so look at them before you pick a home.", guides: /^education\/(?!study-)|childcare/ },
+  { id: "tax", phase: "before", month: -4, title: "Check what leaving means for your tax and pension", detail: "Find out how your home country taxes you once you leave, and what happens to pensions and savings accounts. A tax professional can confirm your own position.", guides: /tax|pension|401k|hsa|residence-test|183-day/ },
+  { id: "pets", phase: "before", month: -6, optional: "If you're bringing a pet", title: "Start your pet's travel paperwork", detail: "Vaccinations, microchips and blood tests can take months for some countries.", guides: /pets/ },
+  { id: "movers", phase: "before", month: -3, title: "Get mover quotes and decide what to take", detail: "Compare like-for-like quotes, and decide what to ship, sell or store.", guides: /movers|ship-or-sell|ship-car|furniture/ },
+  { id: "health", phase: "before", month: -2, title: "Arrange health cover for the move", detail: "Find out when the local system will cover you, and insure the gap until then.", guides: /expat-health-insurance|health-insurance-local/ },
+  { id: "money", phase: "before", month: -2, title: "Set up banking and money transfers", detail: "Keep a home account open, compare transfer fees, and see whether you can open a local account before you arrive.", guides: /bank|sending-money|keep-[a-z-]*phone|credit-card|freeze-us-credit|w9/ },
+  { id: "home", phase: "before", month: -2, title: "Give notice on your home and cancel contracts", detail: "Check your lease or sale timeline, and plan to stop or transfer utilities, phone plans and subscriptions.", guides: /breaking-lease|relocation-checklist|moving-abroad-from-usa-checklist|moving-to-usa-checklist/ },
+  { id: "housing", phase: "before", month: -1, title: "Book your first weeks' stay and plan the home search", detail: "Short-term housing lets you view places in person. Never pay a deposit for a home you haven't seen or verified.", guides: /renting|scam|furnished|buy-or-rent|hdb/ },
+  { id: "register", phase: "arrive", month: 0, title: "Do your first official registrations", detail: "Register your address and get your local ID or tax numbers in the order the country requires.", guides: /first-week|social-security-number|emirates-id|residence-visa/ },
+  { id: "bank-local", phase: "arrive", month: 0, title: "Open a local bank account and get a local phone number", detail: "Many other steps, from renting to getting paid, need both.", guides: /newcomer-bank|open-us-bank|bank-account/ },
+  { id: "healthcare", phase: "arrive", month: 0, title: "Sign up for health care", detail: "Register with the public system or your insurer, and find a doctor before you need one.", guides: /register-gp|medicare|healthcare|health-insurance-newcomers/ },
+  { id: "enrol", phase: "arrive", month: 0, when: kids, title: "Enroll your children in school", detail: "Bring vaccination records and school reports; some schools also ask for proof of address." },
+  { id: "licence", phase: "settle", month: 1, title: "Exchange or get your driving license", detail: "Many countries let you drive on a foreign license only for a limited time after you become resident.", guides: /driv|licen|car-registration/ },
+  { id: "credit", phase: "settle", month: 2, title: "Start building a local credit history", detail: "A local credit record makes renting, phone contracts and loans easier later.", guides: /credit/ },
+  { id: "people", phase: "settle", month: 2, title: "Meet people and settle into local life", detail: "Language classes, clubs and newcomer groups are the quickest way to build a life outside work.", guides: /friends|culture-shock|language/ },
+  { id: "review", phase: "settle", month: 3, title: "Review your budget after three months", detail: "Compare what you actually spend with your plan, and adjust.", guides: /first-three-months|budget/ },
+];
+
+export type PlanTask = { id: string; title: string; detail: string; due: string; dueDate?: string; optional?: string; guides: { href: string; title: string }[]; tool?: HelpLink };
+export type PlanPhase = { key: Phase; title: string; when: string; tasks: PlanTask[]; help: HelpLink[] };
 
 const PHASES: { key: Phase; title: string }[] = [
   { key: "decide", title: "Decide" },
@@ -87,16 +126,32 @@ const PHASES: { key: Phase; title: string }[] = [
   { key: "settle", title: "Settling in" },
 ];
 
+const fmtMonth = (d: Date) => new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric", timeZone: "UTC" }).format(d);
+
 function phaseDates(when: string): Record<Phase, string> {
   if (!when) return { decide: "Start here", before: "In the months before you leave", arrive: "The month you arrive", settle: "Your first months" };
   const [y, m] = when.split("-").map(Number);
-  const fmt = (d: Date) => new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric", timeZone: "UTC" }).format(d);
   const move = new Date(Date.UTC(y, m - 1, 1));
-  return { decide: "Now", before: `Now until ${fmt(move)}`, arrive: fmt(move), settle: `From ${fmt(new Date(Date.UTC(y, m, 1)))}` };
+  return { decide: "Now", before: `Now until ${fmtMonth(move)}`, arrive: fmtMonth(move), settle: `From ${fmtMonth(new Date(Date.UTC(y, m, 1)))}` };
 }
 
-/** Builds a plan from the journeys and topic series that fit, using published guides only; each guide appears once. */
-export async function buildPlan(p: PlanInput): Promise<{ phases: PlanPhase[]; total: number; journeys: { href: string; name: string }[] }> {
+/** When a task is due: a month if we know the move date ("as soon as you can" once that month has passed), else relative. */
+function due(month: number, when: string): { label: string; date?: string } {
+  if (!when) {
+    if (month < 0) return { label: `${-month} month${month === -1 ? "" : "s"} before you move` };
+    if (month === 0) return { label: "The month you arrive" };
+    return { label: `${month} month${month === 1 ? "" : "s"} after you arrive` };
+  }
+  const [y, m] = when.split("-").map(Number);
+  const d = new Date(Date.UTC(y, m - 1 + month, 1));
+  const now = new Date();
+  const thisMonth = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1));
+  if (d < thisMonth) return { label: "As soon as you can", date: thisMonth.toISOString().slice(0, 10) };
+  return { label: month < 0 ? `By ${fmtMonth(d)}` : fmtMonth(d), date: d.toISOString().slice(0, 10) };
+}
+
+/** Builds the plan: dated tasks for this move, each with the guides that explain it; leftover guides are listed after. */
+export async function buildPlan(p: PlanInput): Promise<{ phases: PlanPhase[]; total: number; more: { href: string; title: string }[]; journeys: { href: string; name: string }[] }> {
   const live = await publishedRefs();
   const picked = sources(p);
   // Guides that belong to another country's journey (a Canada job guide in the Jobs series, say) are left out of a
@@ -104,34 +159,45 @@ export async function buildPlan(p: PlanInput): Promise<{ phases: PlanPhase[]; to
   const own = new Set(CLUSTERS.find((c) => c.slug === p.to)?.stages.flatMap((s) => s.articles) ?? []);
   const elsewhere = new Set(CLUSTERS.filter((c) => c.kind === "destination" && c.slug !== p.to).flatMap((c) => c.stages.flatMap((s) => s.articles)));
   const fitsDestination = (r: string) => p.to === "undecided" || own.has(r) || !elsewhere.has(r);
-  const fits = (r: string) => live.has(r) && fitsOrigin(r, p.from) && fitsDestination(r);
-  const refs = [...new Set(picked.flatMap((src) => src.stages.flatMap((s) => s.refs.filter(fits))))];
-  const rows = refs.length
+  const fits = (r: string) => live.has(r) && fitsOrigin(r, p.from) && fitsDestination(r) && (p.kids || !KIDS_ONLY.test(r));
+  // Reading order: the destination's own guides first, then the series.
+  const pool = [...new Set(picked.flatMap((src) => src.stages.flatMap((s) => s.refs.filter(fits))))].sort((a, b) => Number(own.has(b)) - Number(own.has(a)));
+  const rows = pool.length
     ? await prisma.article.findMany({
-        where: { status: "PUBLISHED", OR: refs.map((r) => ({ pillar: PILLARS.find((x) => x.slug === r.split("/")[0])!.pillar, slug: r.split("/")[1] })) },
+        where: { status: "PUBLISHED", OR: pool.map((r) => ({ pillar: PILLARS.find((x) => x.slug === r.split("/")[0])!.pillar, slug: r.split("/")[1] })) },
         select: { slug: true, pillar: true, title: true },
       })
     : [];
   const title = new Map(rows.map((r) => [refOf(r), r.title]));
+  const used = new Set<string>();
   const dates = phaseDates(p.when);
-  const seen = new Set<string>();
-  const phases: PlanPhase[] = [];
-  for (const ph of PHASES) {
-    const items: PlanPhase["items"] = [];
-    const helps: HelpLink[] = [];
+
+  // Help links (tools, checklists, services) for each phase, from the stages that feed it.
+  const helpFor = async (ph: Phase) => {
+    const out: HelpLink[] = [];
     for (const src of picked)
-      for (const s of src.stages.filter((x) => x.when === ph.key)) {
-        let added = false;
-        for (const r of s.refs)
-          if (title.has(r) && fits(r) && !seen.has(r)) {
-            seen.add(r);
-            added = true;
-            items.push({ href: `/${r}/`, title: title.get(r)!, journey: src.name });
-          }
-        if (added) for (const h of await stageHelp({ countries: src.countries }, s.help)) if (!helps.some((x) => x.href === h.href)) helps.push(h);
-      }
-    if (items.length) phases.push({ ...ph, when: dates[ph.key], items, help: helps.slice(0, 5) });
+      for (const s of src.stages.filter((x) => x.when === ph))
+        for (const h of await stageHelp({ countries: src.countries }, s.help)) if (!out.some((x) => x.href === h.href) && (p.kids || !/kids|school/.test(h.href)) && (p.work || !/job/.test(h.href))) out.push(h);
+    return out.slice(0, 4);
+  };
+
+  const phases: PlanPhase[] = [];
+  let total = 0;
+  for (const ph of PHASES) {
+    const tasks: PlanTask[] = [];
+    for (const t of TASKS.filter((x) => x.phase === ph.key && (!x.when || x.when(p))).sort((a, b) => a.month - b.month)) {
+      // One guide per task: the plan is a to-do list, not a reading list. The rest go in "More guides" below.
+      const guides = t.guides ? pool.filter((r) => title.has(r) && !used.has(r) && t.guides!.test(r)).slice(0, 1) : [];
+      guides.forEach((r) => used.add(r));
+      // A pet or scouting task with nothing to read is still worth listing; an optional one is skipped if nothing backs it.
+      if (t.optional && t.guides && !guides.length) continue;
+      const d = due(t.month, p.when);
+      tasks.push({ id: t.id, title: t.title, detail: t.detail, due: d.label, dueDate: d.date, optional: t.optional, tool: t.tool, guides: guides.map((r) => ({ href: `/${r}/`, title: title.get(r)! })) });
+    }
+    total += tasks.length;
+    if (tasks.length) phases.push({ ...ph, when: dates[ph.key], tasks, help: await helpFor(ph.key) });
   }
-  const used = picked.filter((src) => phases.some((ph) => ph.items.some((i) => i.journey === src.name))).map((src) => ({ href: src.href, name: src.name }));
-  return { phases, total: seen.size, journeys: used };
+  const more = pool.filter((r) => title.has(r) && !used.has(r)).map((r) => ({ href: `/${r}/`, title: title.get(r)! }));
+  const journeys = picked.map((src) => ({ href: src.href, name: src.name }));
+  return { phases, total, more, journeys };
 }

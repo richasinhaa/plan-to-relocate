@@ -127,7 +127,7 @@ export default async function ClusterHub({ params }: Props) {
           </div>
           <Link href="/my-move-plan/" className="block rounded-2xl border border-slate-200/80 bg-white p-5 transition hover:border-slate-300">
             <span className="block font-semibold text-navy-900">Build your own move plan</span>
-            <span className="mt-1 block text-sm text-slate-600">Four questions turn this journey into your own plan, by month, with progress you can tick off.</span>
+            <span className="mt-1 block text-sm text-slate-600">Four questions turn this journey into a dated to-do list for your move, with a guide for each task.</span>
           </Link>
           {c.links.length > 0 && (
             <div className="rounded-2xl border border-slate-200/80 bg-white p-5">
