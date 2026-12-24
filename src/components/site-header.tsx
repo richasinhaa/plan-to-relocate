@@ -141,7 +141,7 @@ export async function SiteHeader() {
   for (const m of menus) if (m.columns) m.columns = m.columns.filter((c) => c.links.length > 0);
   // The phone menu also carries every company and legal page from the footer, so nothing is out of reach there.
   const about = [
-    { label: "About us", href: "/about/" },
+    { label: "About PlanToRelocate", href: "/about/" },
     { label: "Contact", href: "/contact/" },
     { label: "Get help with your move", href: "/get-relocation-help/" },
     { label: "How we research", href: "/methodology/" },
@@ -150,10 +150,12 @@ export async function SiteHeader() {
     { label: "Corrections", href: "/corrections/" },
     { label: "How we make money", href: "/how-we-make-money/" },
     ...(nAuthors > 0 ? [{ label: "Authors", href: "/authors/" }] : []),
-    { label: "Privacy policy", href: "/privacy-policy/" },
-    { label: "Cookie policy", href: "/cookie-policy/" },
+  ];
+  const legal = [
+    { label: "Privacy", href: "/privacy-policy/" },
+    { label: "Cookies", href: "/cookie-policy/" },
     { label: "Terms", href: "/terms/" },
     { label: "Disclaimer", href: "/disclaimer/" },
   ];
-  return <HeaderNav menus={menus} about={about} />;
+  return <HeaderNav menus={menus} about={about} legal={legal} />;
 }

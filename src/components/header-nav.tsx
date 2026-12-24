@@ -8,7 +8,7 @@ import { ArrowRight, ChevronDown, ClipboardCheck, FileDown, Mail, Menu, Search, 
 import clsx from "clsx";
 import type { NavLink, NavMenu } from "./nav-types";
 
-export function HeaderNav({ menus, about = [] }: { menus: NavMenu[]; about?: NavLink[] }) {
+export function HeaderNav({ menus, about = [], legal = [] }: { menus: NavMenu[]; about?: NavLink[]; legal?: NavLink[] }) {
   const [open, setOpen] = useState<string | null>(null);
   const [drawer, setDrawer] = useState(false);
   const pathname = usePathname();
@@ -233,7 +233,7 @@ export function HeaderNav({ menus, about = [] }: { menus: NavMenu[]; about?: Nav
               {about.length > 0 && (
                 <details className="group border-b border-slate-100">
                   <summary className="flex cursor-pointer list-none items-center justify-between py-3.5 text-base font-semibold text-navy-900 [&::-webkit-details-marker]:hidden">
-                    About and policies
+                    About us
                     <ChevronDown aria-hidden className="h-4 w-4 text-slate-500 transition group-open:rotate-180" />
                   </summary>
                   <ul className="grid grid-cols-2 gap-x-4 pb-4">
@@ -246,6 +246,19 @@ export function HeaderNav({ menus, about = [] }: { menus: NavMenu[]; about?: Nav
                     ))}
                   </ul>
                 </details>
+              )}
+              {legal.length > 0 && (
+                <nav aria-label="Legal" className="mt-4 flex flex-wrap items-center gap-x-1.5 text-xs text-slate-500">
+                  <span className="font-semibold uppercase tracking-wide">Legal:</span>
+                  {legal.map((l, i) => (
+                    <span key={l.href}>
+                      <Link href={l.href} className="hover:text-navy-900">
+                        {l.label}
+                      </Link>
+                      {i < legal.length - 1 && <span aria-hidden> ·</span>}
+                    </span>
+                  ))}
+                </nav>
               )}
             </div>
             <div className="border-t border-slate-200 p-4">
