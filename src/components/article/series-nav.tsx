@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, ChevronDown, ListOrdered } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, ChevronDown, ListOrdered } from "lucide-react";
 import { prisma } from "@/lib/db";
 import { generalJourneys, getCluster, seriesPositions, topicPosition } from "@/lib/clusters";
 import { stageHelp } from "@/lib/journey-help";
@@ -32,28 +32,66 @@ export async function SeriesBadge({ pillar, slug }: { pillar: string; slug: stri
   const here = ref;
   const start = s ? s.stages.map((_, k) => s.stages.slice(0, k).reduce((sum, st) => sum + st.refs.length, 0)) : [];
   const link = "font-semibold text-navy-900 underline decoration-orange-300 underline-offset-2 hover:text-orange-700";
+  const topicLine = section && topic && (
+    <>
+      In the <Link href={`/${topic.pillar}/#${topic.id}`} className={link}>{section.short}</Link> topic series: {topic.group}.
+    </>
+  );
+  if (!s)
+    return (
+      <nav aria-label="Where this guide belongs" className="mt-5 rounded-2xl border border-slate-200 bg-white/70 px-4 py-3">
+        <p className="flex items-start gap-2 text-sm text-slate-600">
+          <ListOrdered className="mt-0.5 h-4 w-4 shrink-0 text-orange-600" aria-hidden />
+          <span>
+            {general && <>Useful at the <span className="font-medium text-navy-900">{general.stage}</span> stage of every <Link href="/guides/" className={link}>country journey</Link>.{" "}</>}
+            {topicLine}
+          </span>
+        </p>
+      </nav>
+    );
+  // Step tracker: the journey, every stage with this one highlighted, previous / next guide and the full list.
   return (
-    <nav aria-label={s ? `Part of the ${s.name} journey` : "Where this guide belongs"} className="mt-5 rounded-2xl border border-slate-200 bg-white/70 px-4 py-3">
-      <p className="flex items-start gap-2 text-sm text-slate-600">
-        <ListOrdered className="mt-0.5 h-4 w-4 shrink-0 text-orange-600" aria-hidden />
-        <span>
-          {s ? (
-            <>
-              Part of the <Link href={`/guides/${s.slug}/`} className={link}>{s.name}</Link> journey
-              {s.stages[s.stageIndex] ? <>, under <span className="font-medium text-navy-900">{s.stages[s.stageIndex].name}</span></> : null}.{" "}
-            </>
-          ) : general ? (
-            <>Useful at the <span className="font-medium text-navy-900">{general.stage}</span> stage of every <Link href="/guides/" className={link}>country journey</Link>.{" "}</>
-          ) : null}
-          {section && topic && (
-            <>
-              In the <Link href={`/${topic.pillar}/#${topic.id}`} className={link}>{section.short}</Link> topic series: {topic.group}.
-            </>
-          )}
+    <nav aria-label={`${s.name}: your place in the journey`} className="mt-5 rounded-2xl border border-orange-200/70 bg-linear-to-br from-orange-50 to-white p-4 sm:p-5">
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+        <Link href={`/guides/${s.slug}/`} className="inline-flex items-center gap-2 text-sm font-semibold text-orange-800 hover:underline">
+          <ListOrdered className="h-4 w-4" aria-hidden /> {s.name}
+        </Link>
+        <span className="text-xs font-medium text-slate-600">
+          Step {s.stageIndex + 1} of {s.stages.length} · guide {s.position} of {s.total}
         </span>
-      </p>
-      {s && (
-      <details className="group/all mt-2 rounded-xl open:border open:border-slate-200 open:bg-white">
+      </div>
+      <ol className="mt-3 flex gap-1.5" aria-label="Steps">
+        {s.stages.map((st, k) => {
+          const state = k < s.stageIndex ? "done" : k === s.stageIndex ? "now" : "next";
+          return (
+            <li key={st.name} className="min-w-0 flex-1">
+              <Link href={st.firstHref} aria-current={state === "now" ? "step" : undefined} className="group block" title={`Step ${k + 1}: ${st.name}`}>
+                <span className={`block h-1.5 rounded-full ${state === "next" ? "bg-slate-200 group-hover:bg-slate-300" : "bg-orange-500"}`} />
+                <span className={`mt-1.5 hidden items-center gap-1 truncate text-xs sm:flex ${state === "now" ? "font-semibold text-navy-900" : "text-slate-500 group-hover:text-navy-900"}`}>
+                  {state === "done" ? <Check className="h-3 w-3 shrink-0 text-orange-600" aria-hidden /> : <span className="shrink-0">{k + 1}.</span>}
+                  <span className="truncate">{st.name}</span>
+                </span>
+              </Link>
+            </li>
+          );
+        })}
+      </ol>
+      <p className="mt-2 text-xs font-medium text-navy-900 sm:hidden">Step {s.stageIndex + 1}: {s.stages[s.stageIndex]?.name}</p>
+      {(s.prev || s.next) && (
+        <div className="mt-3 grid grid-cols-2 gap-2 text-sm">
+          {s.prev && t.get(s.prev) ? (
+            <Link href={`/${s.prev}/`} title={t.get(s.prev)} className="inline-flex min-h-11 items-center justify-center gap-1 rounded-full border border-slate-200 bg-white px-3 py-1.5 font-medium text-navy-900 hover:border-orange-300 hover:text-orange-700">
+              <ArrowLeft className="h-3.5 w-3.5" aria-hidden /> Previous guide
+            </Link>
+          ) : <span />}
+          {s.next && t.get(s.next) && (
+            <Link href={`/${s.next}/`} title={t.get(s.next)} className="inline-flex min-h-11 items-center justify-center gap-1 rounded-full bg-navy-900 px-3 py-1.5 font-semibold text-white hover:bg-navy-700">
+              Next guide <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+            </Link>
+          )}
+        </div>
+      )}
+      <details className="group/all mt-3 rounded-xl border border-orange-200/70 bg-white/70 open:bg-white">
         <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 px-3 py-2 text-sm font-semibold text-navy-900 hover:text-orange-700 [&::-webkit-details-marker]:hidden">
           See all {s.total} guides in this journey
           <ChevronDown className="h-4 w-4 shrink-0 transition-transform group-open/all:rotate-180" aria-hidden />
@@ -87,7 +125,7 @@ export async function SeriesBadge({ pillar, slug }: { pillar: string; slug: stri
           ))}
         </div>
       </details>
-      )}
+      {topicLine && <p className="mt-3 text-xs text-slate-600">{topicLine}</p>}
     </nav>
   );
 }
@@ -118,7 +156,7 @@ export async function SeriesNav({ pillar, slug, className = "" }: { pillar: stri
         <nav key={s.slug} aria-label={`${s.name} journey`} className="rounded-3xl border border-slate-200/80 bg-white p-5 sm:p-6">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div className="font-semibold text-navy-900">
-              {s.name} <span className="font-normal text-slate-500">· {s.stages[s.stageIndex]?.name}</span>
+              {s.name} <span className="font-normal text-slate-500">· guide {s.position} of {s.total} · {s.stages[s.stageIndex]?.name}</span>
             </div>
             {s.hub && (
               <Link href={`/guides/${s.slug}/`} className="text-sm font-semibold text-orange-700 hover:underline">
