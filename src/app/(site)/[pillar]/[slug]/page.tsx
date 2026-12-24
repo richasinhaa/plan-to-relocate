@@ -13,7 +13,7 @@ import { JsonLd } from "@/components/json-ld";
 import { AdSlot } from "@/components/ads";
 import { AuthorBox, Byline, CheckedPanel, Faqs, SourcesList, StaleNotice } from "@/components/article/parts";
 import { dueDate, isOverdue } from "@/lib/freshness";
-import { CommentForm, LikeButton, PinterestIcon, ShareButtons } from "@/components/article/engage";
+import { CommentForm, LikeButton, PinterestSave, ShareButtons } from "@/components/article/engage";
 import { pinPath, pinterestSaveUrl } from "@/lib/pin-links";
 import { guideCountry } from "@/lib/guide-country";
 import { ArticleTracker } from "@/components/article/tracker";
@@ -154,16 +154,12 @@ export default async function ArticlePage({ params }: Props) {
                   <MapPin className="h-4 w-4 text-orange-600" aria-hidden /> {photoCountry}
                 </span>
               )}
-              <a
+              <PinterestSave
                 href={pinSave}
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-                data-track="share"
-                aria-label="Save this guide to Pinterest"
+                title={a.title}
+                url={url}
                 className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-[#E60023] py-1.5 pl-1.5 pr-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-[#ad081b] sm:right-4 sm:top-4"
-              >
-                <PinterestIcon className="h-6 w-6 [&_path]:fill-white" /> Save
-              </a>
+              />
               {a.featuredImage.credit && <figcaption className="mt-2 text-xs text-slate-500">Image: {a.featuredImage.credit}</figcaption>}
             </figure>
           )}

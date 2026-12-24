@@ -71,6 +71,40 @@ export function PinterestIcon({ className }: { className?: string }) {
   );
 }
 
+/**
+ * Pinterest's web "create pin" link works on computers, but on phones it opens the Pinterest app without the image.
+ * On phones we open the phone's own share sheet with the guide's address instead: choosing Pinterest there lets the
+ * app pick the pin image from the page (the photo carries data-pin-media), and the pin keeps the link to the guide.
+ */
+function savePin(e: React.MouseEvent<HTMLAnchorElement>, title: string, url: string) {
+  const phone = typeof window !== "undefined" && window.matchMedia("(pointer: coarse)").matches;
+  if (!phone) return;
+  e.preventDefault();
+  const href = e.currentTarget.href;
+  if (typeof navigator.share === "function") {
+    navigator.share({ title, url }).catch((err: unknown) => {
+      if ((err as { name?: string })?.name !== "AbortError") window.location.href = href;
+    });
+  } else window.location.href = href;
+}
+
+/** The red Pinterest "Save" button on a guide's photo. */
+export function PinterestSave({ href, title, url, className }: { href: string; title: string; url: string; className?: string }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer nofollow"
+      data-track="share"
+      aria-label="Save this guide to Pinterest"
+      onClick={(e) => savePin(e, title, url)}
+      className={className}
+    >
+      <PinterestIcon className="h-6 w-6 [&_path]:fill-white" /> Save
+    </a>
+  );
+}
+
 const noop = () => () => {};
 const canNativeShare = () => typeof navigator !== "undefined" && typeof navigator.share === "function";
 
@@ -95,7 +129,16 @@ export function ShareButtons({ url, title, pinterest }: { url: string; title: st
         </button>
       )}
       {links.map((l) => (
-        <a key={l.label} data-track="share" href={l.href} target="_blank" rel="noopener noreferrer nofollow" className={pill} aria-label={`Share on ${l.label}`}>
+        <a
+          key={l.label}
+          data-track="share"
+          href={l.href}
+          target="_blank"
+          rel="noopener noreferrer nofollow"
+          className={pill}
+          aria-label={`Share on ${l.label}`}
+          onClick={l.label === "Pinterest" ? (e) => savePin(e, title, url) : undefined}
+        >
           {l.icon}
           <span className="max-sm:sr-only">{l.label}</span>
         </a>

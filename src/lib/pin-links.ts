@@ -1,5 +1,5 @@
 /** Public URL of a guide's pin image. */
-export const pinPath = (pillarSlug: string, slug: string) => `/pin/${pillarSlug}/${slug}.png`;
+export const pinPath = (pillarSlug: string, slug: string) => `/pin/${pillarSlug}/${slug}.jpg`;
 
 /** Pinterest's "save" link: Pinterest takes the pin title from the page, the description from here. */
 export function pinterestSaveUrl(pageUrl: string, imageUrl: string, description: string) {
