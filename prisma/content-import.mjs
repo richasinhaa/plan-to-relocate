@@ -383,7 +383,8 @@ export async function importComparisons(prisma) {
 }
 
 /**
- * Title rewrites (src/content/titles.json: { titles: { "<n>-<slug>": { from, to } } }). Drafts nobody has edited
+ * Title rewrites (src/content/titles.json: { titles: { "<n>-<slug>": { from, to, draftsOnly? } } }; from may list
+ * several earlier titles; draftsOnly leaves published articles alone). Drafts nobody has edited
  * already take the new title from their article file; this covers drafts the owner has edited (e.g. added images)
  * and published articles. A title is changed only while it is still exactly "from", so a title the owner rewrote in
  * the admin is kept. The URL never changes. For a published article the old title is kept as a revision; its
@@ -394,12 +395,13 @@ export async function importTitles(prisma) {
   if (!existsSync(new URL("titles.json", root))) return counts;
   const { titles = {} } = readJson("titles.json");
   const admin = await prisma.user.findFirst({ where: { role: "ADMIN" }, orderBy: { createdAt: "asc" }, select: { id: true } });
-  for (const [file, { from, to }] of Object.entries(titles)) {
+  for (const [file, { from, to, draftsOnly }] of Object.entries(titles)) {
     if (!existsSync(new URL(`articles/${file}.json`, root))) continue;
     const a = readJson(`articles/${file}.json`);
     const row = await prisma.article.findFirst({ where: { pillar: a.pillar, slug: a.slug }, select: { id: true, title: true, status: true, body: true } });
     if (!row || row.status === "ARCHIVED" || row.title === to) continue;
-    if (row.title !== from) { counts.kept++; continue; }
+    if (draftsOnly && row.status === "PUBLISHED") continue; // a draft-only rewrite leaves live titles alone
+    if (![from].flat().includes(row.title)) { counts.kept++; continue; }
     if (row.status === "PUBLISHED" && !admin) continue; // the revision needs an author: wait until an admin exists
     await prisma.$transaction(async (tx) => {
       if (row.status === "PUBLISHED")
