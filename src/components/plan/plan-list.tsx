@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ArrowRight, BookOpen, Calculator, CalendarPlus, Check, Printer } from "lucide-react";
+import { ArrowRight, BookOpen, Calculator, CalendarPlus, Check, FileDown, Printer } from "lucide-react";
 import type { PlanPhase } from "@/lib/move-plan";
 
 const KEY = "ptr-plan-tasks";
@@ -31,7 +31,7 @@ function calendarFile(phases: PlanPhase[], planUrl: string) {
 }
 
 /** The plan: things to do, in order and dated, each with the guides that explain how. Ticks are kept on this device. */
-export function PlanList({ phases, more, dated }: { phases: PlanPhase[]; more: { href: string; title: string }[]; dated: boolean }) {
+export function PlanList({ phases, more, dated, pdfHref }: { phases: PlanPhase[]; more: { href: string; title: string }[]; dated: boolean; pdfHref: string }) {
   const [done, setDone] = useState<Set<string>>(new Set());
   useEffect(() => {
     try {
@@ -65,12 +65,15 @@ export function PlanList({ phases, more, dated }: { phases: PlanPhase[]; more: {
 
   return (
     <div>
-      <div className="sticky top-20 z-10 mb-6 rounded-2xl border border-slate-200 bg-white/95 px-4 py-3 backdrop-blur print:static print:border-0 print:px-0">
+      <div className="z-10 mb-6 rounded-2xl sm:sticky sm:top-20 border border-slate-200 bg-white/95 px-4 py-3 backdrop-blur print:static print:border-0 print:px-0">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="text-sm font-semibold text-navy-900">
             {count} of {all.length} tasks done <span className="font-normal text-slate-500">· {pct}%</span>
           </div>
-          <div className="flex gap-2 print:hidden">
+          <div className="flex flex-wrap gap-2 print:hidden">
+            <a href={pdfHref} download className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-orange-600 px-3.5 py-1.5 text-sm font-semibold text-white hover:bg-orange-700">
+              <FileDown className="h-4 w-4" aria-hidden /> Download PDF
+            </a>
             {dated && (
               <button type="button" onClick={downloadCalendar} className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-slate-300 px-3 py-1.5 text-sm font-medium text-navy-900 hover:bg-slate-50">
                 <CalendarPlus className="h-4 w-4" aria-hidden /> Add to calendar
@@ -118,6 +121,24 @@ export function PlanList({ phases, more, dated }: { phases: PlanPhase[]; more: {
                         {t.optional && <span className="rounded-full bg-sky-50 px-2 py-0.5 text-xs font-medium text-sky-800">{t.optional}</span>}
                       </div>
                       {!on && <p className="mt-1 text-sm leading-relaxed text-slate-600">{t.detail}</p>}
+                      {!on && t.steps.length > 0 && (
+                        <ul className="mt-3 space-y-1.5 border-l-2 border-slate-100 pl-3">
+                          {t.steps.map((step, k) => {
+                            const sid = `${t.id}:${k}`;
+                            const sOn = done.has(sid);
+                            return (
+                              <li key={sid}>
+                                <button type="button" role="checkbox" aria-checked={sOn} onClick={() => toggle(sid)} className="flex w-full items-start gap-2.5 text-left text-sm">
+                                  <span className={`mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded border-[1.5px] transition ${sOn ? "border-emerald-600 bg-emerald-600 text-white" : "border-slate-300 bg-white"}`}>
+                                    {sOn && <Check className="h-3 w-3" aria-hidden />}
+                                  </span>
+                                  <span className={sOn ? "text-slate-400 line-through decoration-slate-300" : "text-slate-700"}>{step}</span>
+                                </button>
+                              </li>
+                            );
+                          })}
+                        </ul>
+                      )}
                       {!on && (t.guides.length > 0 || t.tool) && (
                         <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm print:hidden">
                           {t.guides.map((g) => (

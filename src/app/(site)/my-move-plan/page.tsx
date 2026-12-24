@@ -56,7 +56,7 @@ export default async function MyMovePlan({ searchParams }: Props) {
         <div id="plan" className="mt-10 grid scroll-mt-24 grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">
           <div className="min-w-0">
             {built.total ? (
-              <PlanList phases={built.phases} more={built.more} dated={Boolean(plan!.when)} />
+              <PlanList phases={built.phases} more={built.more} dated={Boolean(plan!.when)} pdfHref={`/my-move-plan/download/?${planQuery(plan!)}`} />
             ) : (
               <p className="rounded-2xl bg-amber-50 p-4 text-amber-900">We couldn&apos;t build a plan for this choice yet. Try another destination, or see <Link href="/guides/" className="underline">all journeys</Link>.</p>
             )}
