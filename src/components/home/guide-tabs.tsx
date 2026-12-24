@@ -3,10 +3,10 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, CalendarDays } from "lucide-react";
+import { ArrowRight, CalendarDays, MapPin } from "lucide-react";
 import type { CardImage } from "@/components/ui";
 
-export type GuideItem = { id: string; href: string; title: string; pillar: string; pillarLabel: string; date: string | null; image: CardImage };
+export type GuideItem = { id: string; href: string; title: string; pillar: string; pillarLabel: string; country?: string | null; date: string | null; image: CardImage };
 
 export type GuideTab = { pillar: string; label: string; total: number; href: string | null };
 
@@ -53,7 +53,17 @@ export function GuideTabs({ guides, tabs, total }: { guides: GuideItem[]; tabs: 
                   <Image src="/brand/plantorelocate-emblem.svg" alt="" width={70} height={58} className="absolute left-1/2 top-1/2 w-10 -translate-x-1/2 sm:w-16 -translate-y-1/2 opacity-80" />
                 </div>
               )}
-              <span className="absolute bottom-3 left-3 hidden rounded-md bg-orange-600 px-2 py-0.5 text-xs font-semibold text-white sm:block">{g.pillarLabel}</span>
+              <div className="absolute bottom-3 left-3 hidden gap-1.5 sm:flex">
+                <span className="rounded-md bg-orange-600 px-2 py-0.5 text-xs font-semibold text-white">{g.pillarLabel}</span>
+                {g.country && (
+                  <span className="inline-flex items-center gap-1 rounded-md bg-white/95 px-2 py-0.5 text-xs font-semibold text-navy-900">
+                    <MapPin className="h-3 w-3 text-orange-600" aria-hidden /> {g.country}
+                  </span>
+                )}
+              </div>
+              {g.country && (
+                <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-navy-950/85 to-transparent px-1.5 pb-1 pt-4 text-center text-[0.62rem] font-bold uppercase tracking-wider text-white sm:hidden">{g.country}</div>
+              )}
             </div>
             <div className="flex min-w-0 flex-1 flex-col p-3.5 sm:p-4">
               <div className="mb-1 text-[0.68rem] font-semibold uppercase tracking-wider text-orange-700 sm:hidden">{g.pillarLabel}</div>

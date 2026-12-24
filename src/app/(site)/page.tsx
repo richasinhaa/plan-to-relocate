@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { guideCountry } from "@/lib/guide-country";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -113,7 +114,7 @@ export default async function HomePage() {
 
   const guides: GuideItem[] = articles.map((a) => {
     const p = pillarInfo(a.pillar);
-    return { id: a.id, href: `/${p.slug}/${a.slug}/`, title: a.title, pillar: a.pillar, pillarLabel: p.short, date: shortDate(a.lastSubstantiveAt ?? a.publishedAt), image: a.featuredImage };
+    return { id: a.id, href: `/${p.slug}/${a.slug}/`, title: a.title, pillar: a.pillar, pillarLabel: p.short, country: guideCountry(`${p.slug}/${a.slug}`), date: shortDate(a.lastSubstantiveAt ?? a.publishedAt), image: a.featuredImage };
   });
   const tabs = PILLARS.filter((p) => guides.some((g) => g.pillar === p.pillar)).map((p) => ({
     pillar: p.pillar,
