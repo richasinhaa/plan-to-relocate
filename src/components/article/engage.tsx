@@ -58,15 +58,26 @@ function XIcon({ className }: { className?: string }) {
   );
 }
 
+/** Pinterest's mark, drawn simply: a red disc with a white "p". */
+export function PinterestIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className={className}>
+      <circle cx="12" cy="12" r="12" fill="#E60023" />
+      <text x="12" y="17.6" textAnchor="middle" fontSize="17" fontWeight="800" fontFamily="Georgia, serif" fill="#fff">p</text>
+    </svg>
+  );
+}
+
 const noop = () => () => {};
 const canNativeShare = () => typeof navigator !== "undefined" && typeof navigator.share === "function";
 
-export function ShareButtons({ url, title }: { url: string; title: string }) {
+export function ShareButtons({ url, title, pinterest }: { url: string; title: string; pinterest?: string }) {
   const [copied, setCopied] = useState(false);
   const native = useSyncExternalStore(noop, canNativeShare, () => false);
   const u = encodeURIComponent(url);
   const t = encodeURIComponent(title);
   const links = [
+    ...(pinterest ? [{ label: "Pinterest", href: pinterest, icon: <PinterestIcon className="h-4 w-4" /> }] : []),
     { label: "WhatsApp", href: `https://wa.me/?text=${encodeURIComponent(`${title} ${url}`)}`, icon: <MessageCircle className="h-4 w-4" /> },
     { label: "LinkedIn", href: `https://www.linkedin.com/sharing/share-offsite/?url=${u}`, icon: <Linkedin className="h-4 w-4" /> },
     { label: "X", href: `https://x.com/intent/post?url=${u}&text=${t}`, icon: <XIcon className="h-3.5 w-3.5" /> },

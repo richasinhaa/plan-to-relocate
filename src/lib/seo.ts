@@ -3,6 +3,8 @@ import { SITE_NAME, absoluteUrl, isIndexable } from "@/lib/site";
 
 export function pageMetadata(opts: {
   title: string;
+  /** Title for social cards and Pinterest when it should differ from the search title. */
+  socialTitle?: string | null;
   description?: string | null;
   path: string;
   noindex?: boolean;
@@ -22,17 +24,17 @@ export function pageMetadata(opts: {
     alternates: { canonical: url },
     robots: index ? { index: true, follow: true } : { index: false, follow: !opts.noindex },
     openGraph: {
-      title: opts.title,
+      title: opts.socialTitle || opts.title,
       description: opts.description ?? undefined,
       url,
       siteName: SITE_NAME,
       type: opts.type ?? "website",
-      locale: "en_GB",
+      locale: "en_US",
       ...(opts.publishedTime ? { publishedTime: opts.publishedTime.toISOString() } : {}),
       ...(opts.modifiedTime ? { modifiedTime: opts.modifiedTime.toISOString() } : {}),
       ...(images ? { images } : {}),
     },
-    twitter: { card: "summary_large_image", title: opts.title, description: opts.description ?? undefined, ...(images ? { images: images.map((i) => i.url) } : {}) },
+    twitter: { card: "summary_large_image", title: opts.socialTitle || opts.title, description: opts.description ?? undefined, ...(images ? { images: images.map((i) => i.url) } : {}) },
   };
 }
 

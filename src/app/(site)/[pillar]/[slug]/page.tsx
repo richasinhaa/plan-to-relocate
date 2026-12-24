@@ -13,7 +13,8 @@ import { JsonLd } from "@/components/json-ld";
 import { AdSlot } from "@/components/ads";
 import { AuthorBox, Byline, CheckedPanel, Faqs, SourcesList, StaleNotice } from "@/components/article/parts";
 import { dueDate, isOverdue } from "@/lib/freshness";
-import { CommentForm, LikeButton, ShareButtons } from "@/components/article/engage";
+import { CommentForm, LikeButton, PinterestIcon, ShareButtons } from "@/components/article/engage";
+import { pinPath, pinterestSaveUrl } from "@/lib/pin-links";
 import { ArticleTracker } from "@/components/article/tracker";
 import { AdminArticleStats } from "@/components/article/admin-stats";
 import { currentUser } from "@/lib/auth";
@@ -48,6 +49,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const a = d.article;
   return pageMetadata({
     title: a.metaTitle || a.title,
+    socialTitle: a.title,
     description: a.metaDescription,
     path: `/${pillar}/${slug}/`,
     noindex: a.noindex,
@@ -103,6 +105,10 @@ export default async function ArticlePage({ params }: Props) {
     currentUser().catch(() => null),
   ]);
   const url = absoluteUrl(path);
+  // Pinterest: a tall 2:3 pin with the guide's photo, category and title; the pin description is the meta description.
+  const pinImage = absoluteUrl(pinPath(pillar, slug));
+  const pinDescription = a.metaDescription ?? a.title;
+  const pinSave = pinterestSaveUrl(url, pinImage, pinDescription);
 
   const related = await relatedArticles(a);
   const country = a.countries.length === 1 ? a.countries[0] : undefined;
@@ -129,8 +135,10 @@ export default async function ArticlePage({ params }: Props) {
           <SeriesBadge pillar={pillar} slug={slug} />
 
           {a.featuredImage && (
-            <figure className="mt-8">
+            <figure className="relative mt-8">
               <Image
+                data-pin-media={pinImage}
+                data-pin-description={pinDescription}
                 src={a.featuredImage.url}
                 alt={a.featuredImage.alt}
                 width={a.featuredImage.width}
@@ -139,6 +147,15 @@ export default async function ArticlePage({ params }: Props) {
                 sizes="(min-width: 1024px) 760px, 100vw"
                 className="aspect-[16/9] w-full rounded-3xl object-cover shadow-[0_24px_60px_-30px_rgb(2_30_57/0.5)]"
               />
+              <a
+                href={pinSave}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                data-track="share"
+                className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-[#E60023] px-3.5 py-2 text-sm font-bold text-white shadow-lg transition hover:bg-[#ad081b] sm:right-4 sm:top-4"
+              >
+                <PinterestIcon className="h-4 w-4 [&_circle]:fill-white [&_text]:fill-[#E60023]" /> Save
+              </a>
               {a.featuredImage.credit && <figcaption className="mt-2 text-xs text-slate-500">Image: {a.featuredImage.credit}</figcaption>}
             </figure>
           )}
@@ -186,7 +203,7 @@ export default async function ArticlePage({ params }: Props) {
             </div>
             <p className="mt-4 text-sm text-slate-600">Share it with someone planning a move:</p>
             <div className="mt-2">
-              <ShareButtons url={url} title={a.title} />
+              <ShareButtons url={url} title={a.title} pinterest={pinSave} />
             </div>
           </section>
 

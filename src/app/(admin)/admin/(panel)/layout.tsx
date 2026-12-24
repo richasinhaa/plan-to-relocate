@@ -22,6 +22,7 @@ const NAV = [
   { href: "/admin/journeys/", label: "Journeys" },
   { href: "/admin/roadmap/", label: "Content roadmap" },
   { href: "/admin/media/", label: "Media" },
+  { href: "/admin/pinterest/", label: "Pinterest" },
   { href: "/admin/countries/", label: "Countries" },
   { href: "/admin/cities/", label: "Cities" },
   { href: "/admin/data/", label: "Cost data" },
