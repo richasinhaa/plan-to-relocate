@@ -22,10 +22,6 @@ PlanToRelocate helps people make better-informed decisions about where to live, 
 - We don't give individual financial, tax, legal or immigration advice. For decisions that depend on your circumstances, speak to a qualified professional and check official government sources.
 - We don't sell your personal data, let anyone pay to change what our guides say, or publish paid content disguised as editorial.
 
-## How we make money
-
-PlanToRelocate is supported by advertising (Google AdSense). We may also earn affiliate commissions and fees for labelled listings in our [relocation services directory](/services/). None of these has any say over what we write. Read [how we make money](/how-we-make-money/) and our [editorial policy](/editorial-policy/).
-
 ## Contact
 
 Write to us using our [contact form](/contact/). We read every message.
