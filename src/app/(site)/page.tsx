@@ -194,38 +194,45 @@ export default async function HomePage() {
           </div>
         )}
 
-        <Container className="pb-10 pt-12 sm:pb-14 sm:pt-20">
+        <Container className="pb-8 pt-7 sm:pb-14 sm:pt-20">
           <div className="max-w-2xl">
             <div className="text-xs font-bold uppercase tracking-[0.14em] text-navy-700 sm:text-sm">{series.length ? "Plan · Prepare · Move · Build a life" : "The international relocation platform"}</div>
-            <h1 className="mt-3 text-[2.5rem] font-bold leading-[1.04] tracking-tight text-navy-950 sm:text-6xl">{series.length ? "Your guided path to a new life abroad" : "Plan, move and settle abroad with confidence"}</h1>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-700">
-              {series.length
-                ? "Choose your country and follow its journey through seven clear stages, from deciding if it's right for you to building a life there. Every guide is researched from official sources, with dated figures, and answers its own question if you only need one."
+            <h1 className="mt-3 text-[2.35rem] font-bold leading-[1.04] tracking-tight text-navy-950 sm:text-6xl">{series.length ? "Your guided path to a new life abroad" : "Plan, move and settle abroad with confidence"}</h1>
+            <p className="mt-4 max-w-xl text-[1.05rem] leading-relaxed text-slate-700 sm:mt-5 sm:text-lg">
+              {series.length ? (
+                <>
+                  <span className="sm:hidden">Pick your country and follow its seven stages, from deciding to settling in. Every guide is sourced and dated.</span>
+                  <span className="max-sm:hidden">Choose your country and follow its journey through seven clear stages, from deciding if it&apos;s right for you to building a life there. Every guide is researched from official sources, with dated figures, and answers its own question if you only need one.</span>
+                </>
+              )
                 : `Practical guides, official cost figures, free calculators and checked services for your move to ${coverage.length > 1 ? `${coverage.slice(0, -1).join(", ")} and ${coverage.at(-1)}` : "your next country"}.`}
             </p>
             {series.length > 0 && (
-              <div className="mt-7 flex flex-wrap items-center gap-3">
-                <a href="#journeys" className="inline-flex items-center gap-2 rounded-xl bg-orange-600 px-6 py-3.5 font-semibold text-white shadow-[0_12px_30px_-12px_rgb(234_88_12/0.7)] transition hover:bg-orange-700">
-                  Choose your country <ArrowRight className="h-4 w-4" aria-hidden />
+              <div className="mt-6 grid grid-cols-2 gap-2.5 sm:mt-7 sm:flex sm:flex-wrap sm:items-center sm:gap-3">
+                <a href="#journeys" className="inline-flex items-center justify-center gap-2 rounded-xl bg-orange-600 px-3 py-3.5 font-semibold sm:px-6 text-white shadow-[0_12px_30px_-12px_rgb(234_88_12/0.7)] transition hover:bg-orange-700">
+                  <span className="sm:hidden">Pick a country</span>
+                  <span className="max-sm:hidden">Choose your country</span>
+                  <ArrowRight className="h-4 w-4 max-sm:hidden" aria-hidden />
                 </a>
-                <Link href="/my-move-plan/" className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white/90 px-5 py-3.5 font-semibold text-navy-900 transition hover:border-slate-400">
-                  Build my move plan
+                <Link href="/my-move-plan/" className="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white/90 px-3 py-3.5 font-semibold text-navy-900 transition hover:border-slate-400 sm:px-5">
+                  <span className="sm:hidden">My move plan</span>
+                  <span className="max-sm:hidden">Build my move plan</span>
                 </Link>
               </div>
             )}
 
-            <form action="/search/" method="get" role="search" className="mt-7 flex items-center gap-2 rounded-2xl border border-slate-200 bg-white p-1.5 pl-4 shadow-[0_12px_40px_-16px_rgb(2_30_57/0.35)]">
+            <form action="/search/" method="get" role="search" className="mt-4 flex sm:mt-7 items-center gap-2 rounded-2xl border border-slate-200 bg-white p-1.5 pl-4 shadow-[0_12px_40px_-16px_rgb(2_30_57/0.35)]">
               <Search className="h-5 w-5 shrink-0 text-slate-400" aria-hidden />
               <label htmlFor="home-search" className="sr-only">Search guides</label>
-              <input id="home-search" name="q" type="search" minLength={2} maxLength={100} placeholder="Search guides, costs, housing…" className="min-w-0 flex-1 bg-transparent py-2.5 text-base outline-none placeholder:text-slate-400" />
+              <input id="home-search" name="q" type="search" minLength={2} maxLength={100} placeholder="Search guides and costs…" className="min-w-0 flex-1 bg-transparent py-2.5 text-base outline-none placeholder:text-slate-400" />
               <button className="rounded-xl bg-orange-600 px-4 py-2.5 font-semibold text-white transition hover:bg-orange-700 sm:px-6">Search</button>
             </form>
 
             {destinationJourneys.length > 0 ? (
-              <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
-                <span className="font-semibold text-navy-900">Country journeys:</span>
+              <div className="no-scrollbar -mx-4 mt-4 flex items-center gap-2 overflow-x-auto px-4 text-sm sm:mx-0 sm:flex-wrap sm:px-0">
+                <span className="shrink-0 font-semibold text-navy-900">Country journeys:</span>
                 {destinationJourneys.slice(0, 7).map((j) => (
-                  <Link key={j.slug} href={`/guides/${j.slug}/`} className="rounded-full border border-slate-200 bg-white/90 px-3 py-1 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
+                  <Link key={j.slug} href={`/guides/${j.slug}/`} className="shrink-0 rounded-full border border-slate-200 bg-white/90 px-3 py-1.5 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
                     {journeyShort(j.name)}
                   </Link>
                 ))}
@@ -242,7 +249,7 @@ export default async function HomePage() {
             )}
           </div>
 
-          <nav aria-label="Start here" className="mt-10 grid grid-cols-2 gap-2 rounded-2xl border border-white/70 bg-white/95 p-2 shadow-[0_10px_30px_-18px_rgb(2_30_57/0.35)] sm:grid-cols-3 lg:max-w-4xl lg:grid-cols-5">
+          <nav aria-label="Start here" className="mt-10 grid max-sm:hidden grid-cols-2 gap-2 rounded-2xl border border-white/70 bg-white/95 p-2 shadow-[0_10px_30px_-18px_rgb(2_30_57/0.35)] sm:grid-cols-3 lg:max-w-4xl lg:grid-cols-5">
             {quick.map(({ href, icon: Icon, label }) => (
               <Link key={href} href={href} className="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold leading-tight text-navy-900 transition hover:bg-orange-50">
                 <Icon className="h-6 w-6 shrink-0 text-navy-700" aria-hidden /> {label}
@@ -254,22 +261,23 @@ export default async function HomePage() {
 
       {/* COUNTRY JOURNEYS: the heart of the site. Every journey has the same four phases and seven stages. */}
       {series.length > 0 && (
-        <section id="journeys" className="scroll-mt-24 pt-16 sm:pt-24">
+        <section id="journeys" className="scroll-mt-24 pt-10 sm:pt-24">
           <Container>
             <div className="max-w-3xl">
               <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Explore relocation journeys</div>
-              <h2 className="mt-2 text-3xl font-bold leading-tight text-navy-950 sm:text-[2.6rem]">Country-based pathways, from first idea to settled in</h2>
-              <p className="mt-3 text-lg text-slate-700">Every country journey follows the same seven stages, so you always know where you are and what comes next. Start at the beginning, or jump straight to the stage you&apos;re at.</p>
+              <h2 className="mt-2 text-[1.75rem] font-bold leading-tight text-navy-950 sm:text-[2.6rem]">Country-based pathways, from first idea to settled in</h2>
+              <p className="mt-3 text-slate-700 sm:text-lg">Every country journey follows the same seven stages, so you always know where you are and what comes next.<span className="max-sm:hidden"> Start at the beginning, or jump straight to the stage you&apos;re at.</span></p>
             </div>
-            <div className="mt-8">
+            <div className="mt-6 sm:mt-8">
               <PhaseTrack stages={STANDARD_STAGES.map((s) => s.name)} />
             </div>
             {journeyCards.length > 0 && (
               <div className="mt-6">
                 <JourneyCards journeys={journeyCards} />
+                {journeyCards.length > 1 && <p className="mt-1 text-center text-xs font-medium text-slate-500 sm:hidden">Swipe for all {journeyCards.length} country journeys →</p>}
               </div>
             )}
-            <div className="mt-6 flex flex-col gap-3 rounded-3xl border border-slate-200/80 bg-white p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5">
+            <div className="mt-4 flex flex-col gap-3 rounded-3xl border border-slate-200/80 bg-white p-4 sm:mt-6 sm:flex-row sm:items-center sm:justify-between sm:p-5">
               <div className="flex flex-wrap items-center gap-2 text-sm">
                 {otherJourneys.length > 0 && <span className="font-semibold text-navy-900">Still deciding, or leaving home?</span>}
                 {otherJourneys.map((j) => (
@@ -288,13 +296,13 @@ export default async function HomePage() {
 
       {/* TOPIC SERIES: the same guides by subject, whatever the country */}
       {topics.length > 0 && (
-        <section id="topics" className="mt-16 scroll-mt-24 bg-linear-to-b from-sky-50/70 to-transparent pb-2 pt-14 sm:mt-24 sm:pt-20">
+        <section id="topics" className="mt-12 scroll-mt-24 bg-linear-to-b from-sky-50/70 to-transparent pb-2 pt-10 sm:mt-24 sm:pt-20">
           <Container>
-            <div className="mb-8 flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
+            <div className="mb-5 flex flex-wrap items-end justify-between gap-x-6 gap-y-3 sm:mb-8">
               <div className="max-w-2xl">
                 <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Explore topic series</div>
-                <h2 className="mt-2 text-3xl font-bold leading-tight text-navy-950 sm:text-[2.6rem]">Go deep on one subject</h2>
-                <p className="mt-3 text-slate-700">Costs, housing, jobs, money, schools and daily life, compared across countries and grouped into series you can read in order.</p>
+                <h2 className="mt-2 text-[1.75rem] font-bold leading-tight text-navy-950 sm:text-[2.6rem]">Go deep on one subject</h2>
+                <p className="mt-3 text-slate-700">Costs, housing, jobs, money, schools and daily life, compared across countries<span className="max-sm:hidden"> and grouped into series you can read in order</span>.</p>
               </div>
               <Link href="/guides/#topics" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-700 hover:text-orange-700">
                 All topic series <ArrowRight className="h-4 w-4" aria-hidden />
@@ -302,14 +310,14 @@ export default async function HomePage() {
             </div>
             <TopicTiles topics={topics} />
             {countries.length > 0 && (
-              <div className="mt-8 flex flex-wrap items-center gap-2 text-sm">
-                <span className="font-semibold text-navy-900">Country and city cost data:</span>
+              <div className="no-scrollbar -mx-4 mt-6 flex items-center gap-2 overflow-x-auto px-4 text-sm sm:mx-0 sm:mt-8 sm:flex-wrap sm:px-0">
+                <span className="shrink-0 font-semibold text-navy-900">Cost data:</span>
                 {countries.slice(0, 8).map((c) => (
-                  <Link key={c.slug} href={`/countries/${c.slug}/`} className="rounded-full border border-slate-200 bg-white px-3 py-1.5 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
+                  <Link key={c.slug} href={`/countries/${c.slug}/`} className="shrink-0 rounded-full border border-slate-200 bg-white px-3 py-1.5 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
                     {COUNTRY_SHORT[c.slug] ?? c.name}
                   </Link>
                 ))}
-                <Link href="/countries/" className="px-2 font-semibold text-navy-700 hover:text-orange-700">All destinations →</Link>
+                <Link href="/countries/" className="shrink-0 px-2 font-semibold text-navy-700 hover:text-orange-700">All destinations →</Link>
               </div>
             )}
           </Container>
@@ -334,9 +342,9 @@ export default async function HomePage() {
       )}
 
       {/* TOOLS */}
-      <Container className="pt-14 sm:pt-20">
+      <Container className="pt-10 sm:pt-20">
         <div className="grid grid-cols-1 items-center gap-8 overflow-hidden rounded-[2rem] bg-linear-to-br from-orange-50 via-amber-50/60 to-sky-50 p-5 sm:p-8 lg:grid-cols-[1fr_1.15fr] lg:p-10">
-          <Link href="/tools/relocation-budget-planner/" className="group order-last block rounded-2xl lg:order-first border border-slate-200/80 bg-white p-5 shadow-[0_24px_60px_-28px_rgb(2_30_57/0.45)] sm:p-6">
+          <Link href="/tools/relocation-budget-planner/" className="group order-last block rounded-2xl max-sm:hidden lg:order-first border border-slate-200/80 bg-white p-5 shadow-[0_24px_60px_-28px_rgb(2_30_57/0.45)] sm:p-6">
             <div className="flex items-center gap-2 text-sm font-semibold text-orange-700">
               <PiggyBank className="h-4 w-4" aria-hidden /> Relocation cost calculator
             </div>
@@ -355,9 +363,9 @@ export default async function HomePage() {
           </Link>
           <div>
             <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Free relocation tools</div>
-            <h2 className="mt-2 text-3xl font-bold leading-tight text-navy-950 sm:text-4xl">Plan your move with real numbers</h2>
+            <h2 className="mt-2 text-[1.75rem] font-bold leading-tight text-navy-950 sm:text-4xl">Plan your move with real numbers</h2>
             <p className="mt-3 text-slate-700">Work out costs, check a salary and compare cities. No sign-up, and every assumption is shown.</p>
-            <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
+            <div className="mt-5 grid grid-cols-2 gap-2.5 sm:mt-6 sm:grid-cols-3 sm:gap-3 max-sm:[&>*:last-child:nth-child(odd)]:col-span-2">
               {tools.map(({ href, icon: Icon, label }) => (
                 <Link key={href} href={href} className="flex flex-col items-center gap-2 rounded-2xl border border-white bg-white/90 px-2 py-4 text-center text-sm font-semibold leading-tight text-navy-900 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-200">
                   <Icon className="h-7 w-7 text-orange-600" aria-hidden /> {label}
@@ -370,13 +378,13 @@ export default async function HomePage() {
 
       {/* SERVICES */}
       {services.length > 0 && (
-        <Container className="pt-14 sm:pt-20">
+        <Container className="pt-10 sm:pt-20">
           <Heading title="Find trusted relocation services" href="/services/" link="View all services" />
-          <div className={`grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 ${services.length === 6 ? "lg:grid-cols-6" : services.length === 5 ? "lg:grid-cols-5" : "lg:grid-cols-4"}`}>
+          <div className={`no-scrollbar -mx-4 flex snap-x snap-mandatory scroll-px-4 gap-3 overflow-x-auto px-4 pb-1 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0 ${services.length === 6 ? "lg:grid-cols-6" : services.length === 5 ? "lg:grid-cols-5" : "lg:grid-cols-4"}`}>
             {services.map((s) => {
               const Icon = SERVICE_ICONS[s.key] ?? Truck;
               return (
-                <Link key={s.key} href="/services/" className="group overflow-hidden rounded-2xl border border-slate-200/80 bg-white transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.3)]">
+                <Link key={s.key} href="/services/" className="group w-[42%] shrink-0 snap-start overflow-hidden rounded-2xl border sm:w-auto border-slate-200/80 bg-white transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.3)]">
                   <Photo image={s.image} icon={Icon} className="aspect-[16/10]" sizes="(min-width: 1024px) 190px, (min-width: 640px) 33vw, 50vw" />
                   <div className="p-3 sm:p-4">
                     <div className="flex items-center gap-2 font-display font-bold leading-tight text-navy-950">
@@ -398,8 +406,8 @@ export default async function HomePage() {
 
       {/* LATEST GUIDES */}
       {guides.length > 0 && (
-        <Container className="pt-14 sm:pt-20">
-          <div className="mb-6 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+        <Container className="pt-10 sm:pt-20">
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-x-6 gap-y-2 sm:mb-6">
             <div className="max-w-2xl">
               <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Individual guides</div>
               <h2 className="mt-2 text-2xl font-bold text-navy-950 sm:text-3xl">One question, answered properly</h2>
@@ -414,7 +422,7 @@ export default async function HomePage() {
       )}
 
       {/* EMAIL SIGN-UP */}
-      <section className="mt-14 sm:mt-20">
+      <section className="mt-12 sm:mt-20">
         <div className="grid grid-cols-1 overflow-hidden bg-navy-950 text-white lg:grid-cols-[minmax(0,28rem)_1fr]">
           <div className="relative hidden min-h-64 lg:block">
             {images.newsletter ? (
@@ -427,15 +435,15 @@ export default async function HomePage() {
               </div>
             )}
           </div>
-          <div className="grid grid-cols-1 gap-8 px-5 py-12 sm:px-10 md:grid-cols-[1.4fr_1fr] md:items-center lg:px-14">
+          <div className="grid grid-cols-1 gap-8 px-5 py-10 sm:px-10 sm:py-12 md:grid-cols-[1.4fr_1fr] md:items-center lg:px-14">
             <div>
-              <h2 className="text-3xl font-bold leading-tight">Get the free Relocation Planner</h2>
+              <h2 className="text-[1.75rem] font-bold leading-tight sm:text-3xl">Get the free Relocation Planner</h2>
               <p className="mt-2 text-slate-300">Sign up and get our 11-page printable moving workbook straight away, then new guides, country updates and changes to the costs we track, now and then. Never daily.</p>
               <div className="mt-6 max-w-lg">
                 <UpdatesForm dark formId="home-updates" label="Your email address" />
               </div>
             </div>
-            <ul className="space-y-3 text-sm text-slate-200">
+            <ul className="space-y-3 text-sm text-slate-200 max-sm:hidden">
               {["Free 11-page Relocation Planner (PDF)", "New relocation guides", "Country and policy updates", "New tools and checklists"].map((t) => (
                 <li key={t} className="flex items-center gap-2.5">
                   <CheckCircle2 className="h-4 w-4 shrink-0 text-amber-400" aria-hidden /> {t}
@@ -449,10 +457,10 @@ export default async function HomePage() {
       {/* NUMBERS: live counts from the database, never targets */}
       {stats.length > 0 && (
         <Container className="py-10 sm:py-12">
-          <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-x-4 gap-y-5 sm:gap-6 lg:grid-cols-4">
             {stats.map(({ icon: Icon, value, label }) => (
               <div key={label} className="flex items-center gap-3">
-                <Icon className="h-9 w-9 shrink-0 text-navy-700" strokeWidth={1.5} aria-hidden />
+                <Icon className="h-7 w-7 shrink-0 text-navy-700 sm:h-9 sm:w-9" strokeWidth={1.5} aria-hidden />
                 <div>
                   <div className="font-display text-2xl font-bold text-navy-950">{value.toLocaleString("en-US")}</div>
                   <div className="text-sm leading-snug text-slate-600">{label}</div>

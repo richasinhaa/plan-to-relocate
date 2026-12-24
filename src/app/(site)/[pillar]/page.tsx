@@ -5,6 +5,7 @@ import { ArrowRight, Route } from "lucide-react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { ArticleCard, Container, PageHeader } from "@/components/ui";
 import { Prose } from "@/components/prose";
+import { ReadMore } from "@/components/read-more";
 import { AdSlot } from "@/components/ads";
 import { JsonLd } from "@/components/json-ld";
 import { prisma } from "@/lib/db";
@@ -63,7 +64,7 @@ export default async function PillarPage({ params, searchParams }: Props) {
         Topic series · {total} guides{groups.length > 1 ? ` in ${groups.length} series` : ""}
       </div>
       <PageHeader title={d.hub.title} />
-      {d.hub.intro && <Prose markdown={d.hub.intro} className="mb-8 max-w-3xl" />}
+      {d.hub.intro && <ReadMore className="mb-8 max-w-3xl"><Prose markdown={d.hub.intro} /></ReadMore>}
 
       {groups.length > 1 && (
         <nav aria-label="Series in this topic" className="mb-10 flex flex-wrap gap-2">

@@ -14,6 +14,7 @@ import { FOLDED, MIN_ARTICLES_FOR_CLUSTER, clusterArticles, getCluster, liveClus
 import { pageMetadata } from "@/lib/seo";
 import { stageHelp } from "@/lib/journey-help";
 import { StepHelp } from "@/components/step-help";
+import { ReadMore } from "@/components/read-more";
 import { JourneyCourseForm } from "@/components/plan/email-forms";
 import { absoluteUrl } from "@/lib/site";
 
@@ -49,7 +50,7 @@ export default async function ClusterHub({ params }: Props) {
       <div className="max-w-3xl">
         <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">{label} · {stages.length} stages · {total} guides</div>
         <h1 className="mt-2 text-[2.3rem] font-bold leading-[1.06] tracking-tight text-navy-950 sm:text-5xl">{c.h1}</h1>
-        <Prose markdown={c.intro} className="mt-5" />
+        <ReadMore className="mt-5"><Prose markdown={c.intro} /></ReadMore>
         <div className="mt-6 flex flex-wrap items-center gap-3">
           <a href="#step-1" className="inline-flex items-center gap-1.5 rounded-xl bg-orange-600 px-5 py-3 font-semibold text-white transition hover:bg-orange-700">
             Start at the beginning <ArrowRight className="h-4 w-4" aria-hidden />
@@ -59,11 +60,11 @@ export default async function ClusterHub({ params }: Props) {
       </div>
 
       {/* The journey at a glance: jump to any step */}
-      <ol className="mt-8 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4" aria-label="Stages of this journey">
+      <ol className="mt-6 grid grid-cols-2 gap-2 sm:mt-8 lg:grid-cols-4" aria-label="Stages of this journey">
         {stages.map((st, si) => (
           <li key={st.name}>
-            <a href={`#step-${si + 1}`} className="group flex h-full items-center gap-3 rounded-2xl border border-slate-200/80 bg-white p-3 transition hover:border-orange-200">
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-navy-900 text-sm font-bold text-white group-hover:bg-orange-600">{si + 1}</span>
+            <a href={`#step-${si + 1}`} className="group flex h-full items-center gap-2.5 rounded-2xl border border-slate-200/80 bg-white p-2.5 transition hover:border-orange-200 sm:gap-3 sm:p-3">
+              <span className="flex h-7 w-7 shrink-0 sm:h-8 sm:w-8 items-center justify-center rounded-full bg-navy-900 text-sm font-bold text-white group-hover:bg-orange-600">{si + 1}</span>
               <span className="min-w-0">
                 <span className="block text-sm font-semibold leading-snug text-navy-900">{st.name}</span>
                 <span className="block text-xs text-slate-500">{st.articles.length + st.general.length} guide{st.articles.length + st.general.length === 1 ? "" : "s"}</span>

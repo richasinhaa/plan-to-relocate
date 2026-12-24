@@ -188,3 +188,11 @@ h1, h2, h3, .font-display {
     background: #fff !important;
   }
 }
+
+/* Sideways-swipe rows on phones: no visible scrollbar, snaps card by card. */
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

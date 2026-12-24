@@ -44,12 +44,12 @@ export async function SiteFooter() {
     },
   ];
   return (
-    <footer data-print-hide className="relative isolate mt-24 overflow-hidden bg-navy-950 text-slate-300">
+    <footer data-print-hide className="relative isolate mt-16 overflow-hidden sm:mt-24 bg-navy-950 text-slate-300">
       <div aria-hidden className="absolute inset-0 -z-10">
         <div className="absolute -top-72 left-1/2 h-[40rem] w-[64rem] -translate-x-1/2 bg-[radial-gradient(closest-side,rgb(234_88_12/0.15),transparent)]" />
       </div>
-      <div className="mx-auto max-w-6xl px-4 pb-10 pt-16 sm:px-6">
-        <div className="mb-14 flex flex-col items-start justify-between gap-6 border-b border-white/10 pb-12 md:flex-row md:items-end">
+      <div className="mx-auto max-w-6xl px-4 pb-8 pt-10 sm:px-6 sm:pb-10 sm:pt-16">
+        <div className="mb-8 flex flex-col items-start justify-between gap-5 border-b border-white/10 pb-8 sm:mb-14 sm:gap-6 sm:pb-12 md:flex-row md:items-end">
           <p className="font-display max-w-xl text-3xl font-semibold leading-tight text-white sm:text-4xl">
             Your world. <span className="text-gradient">Your next move.</span>
           </p>
@@ -60,8 +60,8 @@ export async function SiteFooter() {
             {journeys.length ? "Find your journey" : "Start planning"} <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5">
-          <div>
+        <div className="grid grid-cols-2 gap-x-6 gap-y-8 sm:gap-10 lg:grid-cols-5">
+          <div className="col-span-2 lg:col-span-1">
             <LogoReversed />
             <p className="mt-3 text-sm leading-relaxed text-slate-400">
               Step-by-step journeys for moving abroad, with sourced, dated information at every step.
@@ -88,7 +88,7 @@ export async function SiteFooter() {
             </div>
           ))}
         </div>
-        <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 flex flex-col gap-3 border-t sm:mt-10 border-white/10 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
           <div>
             © {year} PlanToRelocate ·{" "}
             <Link href="/privacy-policy/" className="hover:text-white">Privacy</Link> ·{" "}

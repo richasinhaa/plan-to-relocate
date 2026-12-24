@@ -33,20 +33,24 @@ export function LinkCard({ href, title, children, eyebrow }: { href: string; tit
 
 export type CardImage = { url: string; alt: string; width: number; height: number } | null | undefined;
 
-/** Article card with the featured image on top; a branded panel stands in until an image is added. */
+/**
+ * Article card with the featured image on top; a branded panel stands in until an image is added.
+ * On phones it becomes a compact row (small thumbnail beside the title), so a list of guides doesn't turn into a
+ * long scroll of big pictures.
+ */
 export function ArticleCard({ href, title, children, eyebrow, image }: { href: string; title: string; children?: ReactNode; eyebrow?: string; image?: CardImage }) {
   return (
     <Link
       href={href}
-      className="group flex flex-col overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgb(2_30_57/0.04)] transition duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.25)]"
+      className="group flex overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgb(2_30_57/0.04)] transition duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.25)] sm:flex-col sm:rounded-3xl"
     >
-      <div className="relative aspect-[16/9] overflow-hidden bg-navy-950">
+      <div className="relative w-24 shrink-0 overflow-hidden bg-navy-950 max-sm:min-h-24 sm:aspect-[16/9] sm:w-auto">
         {image ? (
           <Image
             src={image.url}
             alt={image.alt}
             fill
-            sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw"
+            sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 96px"
             className="object-cover transition duration-500 group-hover:scale-[1.03]"
           />
         ) : (
@@ -54,16 +58,17 @@ export function ArticleCard({ href, title, children, eyebrow, image }: { href: s
             <div className="bg-grid absolute inset-0 opacity-60" />
             <div className="absolute -right-24 -top-24 h-72 w-72 bg-[radial-gradient(closest-side,rgb(234_88_12/0.4),transparent)]" />
             <div className="absolute -bottom-24 -left-24 h-72 w-72 bg-[radial-gradient(closest-side,rgb(14_165_233/0.3),transparent)]" />
-            <Image src="/brand/plantorelocate-emblem.svg" alt="" width={84} height={70} className="absolute left-1/2 top-1/2 w-20 -translate-x-1/2 -translate-y-1/2 opacity-90" />
+            <Image src="/brand/plantorelocate-emblem.svg" alt="" width={84} height={70} className="absolute left-1/2 top-1/2 w-11 -translate-x-1/2 -translate-y-1/2 opacity-90 sm:w-20" />
           </div>
         )}
         {eyebrow && (
-          <div className="absolute left-4 top-4 rounded-full bg-white/95 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-navy-900">{eyebrow}</div>
+          <div className="absolute left-4 top-4 hidden rounded-full bg-white/95 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-navy-900 sm:block">{eyebrow}</div>
         )}
       </div>
-      <div className="flex flex-1 flex-col p-6">
-        <div className="font-display text-lg font-semibold leading-snug text-navy-900 group-hover:text-orange-700 sm:text-xl">{title}</div>
-        {children && <div className="mt-2 line-clamp-3 text-[0.95rem] leading-relaxed text-slate-600">{children}</div>}
+      <div className="flex min-w-0 flex-1 flex-col p-3.5 sm:p-6">
+        {eyebrow && <div className="mb-1 text-[0.68rem] font-semibold uppercase tracking-wider text-orange-700 sm:hidden">{eyebrow}</div>}
+        <div className="font-display text-[0.98rem] font-semibold leading-snug text-navy-900 group-hover:text-orange-700 sm:text-xl">{title}</div>
+        {children && <div className="mt-1 line-clamp-2 text-[0.85rem] leading-snug text-slate-600 sm:mt-2 sm:line-clamp-3 sm:text-[0.95rem] sm:leading-relaxed">{children}</div>}
       </div>
     </Link>
   );
