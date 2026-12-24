@@ -154,12 +154,17 @@ export default async function ArticlePage({ params }: Props) {
                   <MapPin className="h-4 w-4 text-orange-600" aria-hidden /> {photoCountry}
                 </span>
               )}
-              <figcaption className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-xs text-slate-500">
-                <a href={pinSave} target="_blank" rel="noopener noreferrer nofollow" data-track="share" className="group/pin inline-flex items-center gap-2 rounded-full border border-[#E60023]/25 bg-white py-1 pl-1 pr-3.5 text-[0.8rem] font-semibold text-[#c8001e] transition hover:border-[#E60023] hover:bg-[#E60023] hover:text-white">
-                  <PinterestIcon className="h-5 w-5 group-hover/pin:[&_circle]:fill-white group-hover/pin:[&_text]:fill-[#E60023]" /> Pin this guide
-                </a>
-                {a.featuredImage.credit && <span>Image: {a.featuredImage.credit}</span>}
-              </figcaption>
+              <a
+                href={pinSave}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                data-track="share"
+                aria-label="Save this guide to Pinterest"
+                className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-[#E60023] py-1.5 pl-1.5 pr-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-[#ad081b] sm:right-4 sm:top-4"
+              >
+                <PinterestIcon className="h-6 w-6 [&_path]:fill-white" /> Save
+              </a>
+              {a.featuredImage.credit && <figcaption className="mt-2 text-xs text-slate-500">Image: {a.featuredImage.credit}</figcaption>}
             </figure>
           )}
 

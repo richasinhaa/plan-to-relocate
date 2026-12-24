@@ -49,7 +49,7 @@ export default async function PinterestPage() {
           <div className="flex flex-wrap gap-2 sm:col-span-2 sm:justify-end">
             {Array.from({ length: Math.max(1, parts) }, (_, i) => (
               <button key={i} name="part" value={i + 1} className="inline-flex items-center gap-2 rounded-full bg-[#E60023] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#ad081b]">
-                <PinterestIcon className="h-4 w-4 [&_circle]:fill-white [&_text]:fill-[#E60023]" /> Download pins file{parts > 1 ? ` (part ${i + 1})` : ""}
+                <PinterestIcon className="h-4 w-4 [&_path]:fill-white" /> Download pins file{parts > 1 ? ` (part ${i + 1})` : ""}
               </button>
             ))}
           </div>
