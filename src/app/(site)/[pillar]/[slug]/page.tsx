@@ -155,10 +155,10 @@ export default async function ArticlePage({ params }: Props) {
                 </span>
               )}
               <figcaption className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-xs text-slate-500">
-                <span>{a.featuredImage.credit ? `Image: ${a.featuredImage.credit}` : ""}</span>
-                <a href={pinSave} target="_blank" rel="noopener noreferrer nofollow" data-track="share" className="inline-flex items-center gap-1.5 font-medium text-slate-600 hover:text-navy-900 hover:underline">
-                  <PinterestIcon className="h-3.5 w-3.5" /> Save to Pinterest
+                <a href={pinSave} target="_blank" rel="noopener noreferrer nofollow" data-track="share" className="group/pin inline-flex items-center gap-2 rounded-full border border-[#E60023]/25 bg-white py-1 pl-1 pr-3.5 text-[0.8rem] font-semibold text-[#c8001e] transition hover:border-[#E60023] hover:bg-[#E60023] hover:text-white">
+                  <PinterestIcon className="h-5 w-5 group-hover/pin:[&_circle]:fill-white group-hover/pin:[&_text]:fill-[#E60023]" /> Pin this guide
                 </a>
+                {a.featuredImage.credit && <span>Image: {a.featuredImage.credit}</span>}
               </figcaption>
             </figure>
           )}
