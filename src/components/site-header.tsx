@@ -8,7 +8,7 @@ import { HeaderNav } from "./header-nav";
 import type { NavMenu } from "./nav-types";
 
 export async function SiteHeader() {
-  const [hubs, articles, countries, cities, nComparisons] = await Promise.all([
+  const [hubs, articles, countries, cities, nComparisons, nAuthors] = await Promise.all([
     prisma.pillarHub.findMany({ where: { published: true } }),
     prisma.article.findMany({
       where: { status: "PUBLISHED" },
@@ -22,6 +22,7 @@ export async function SiteHeader() {
       select: { slug: true, name: true, country: { select: { region: true, slug: true } } },
     }),
     prisma.comparison.count({ where: { status: "PUBLISHED" } }),
+    prisma.author.count(),
   ]);
   const clusters = await liveClusters();
   const journeyLink = (c: (typeof clusters)[number]) => ({ label: c.name, href: `/guides/${c.slug}/` });
@@ -138,5 +139,21 @@ export async function SiteHeader() {
 
   // Drop any column left empty.
   for (const m of menus) if (m.columns) m.columns = m.columns.filter((c) => c.links.length > 0);
-  return <HeaderNav menus={menus} />;
+  // The phone menu also carries every company and legal page from the footer, so nothing is out of reach there.
+  const about = [
+    { label: "About us", href: "/about/" },
+    { label: "Contact", href: "/contact/" },
+    { label: "Get help with your move", href: "/get-relocation-help/" },
+    { label: "How we research", href: "/methodology/" },
+    { label: "Editorial policy", href: "/editorial-policy/" },
+    { label: "Fact-checking policy", href: "/fact-checking-policy/" },
+    { label: "Corrections", href: "/corrections/" },
+    { label: "How we make money", href: "/how-we-make-money/" },
+    ...(nAuthors > 0 ? [{ label: "Authors", href: "/authors/" }] : []),
+    { label: "Privacy policy", href: "/privacy-policy/" },
+    { label: "Cookie policy", href: "/cookie-policy/" },
+    { label: "Terms", href: "/terms/" },
+    { label: "Disclaimer", href: "/disclaimer/" },
+  ];
+  return <HeaderNav menus={menus} about={about} />;
 }

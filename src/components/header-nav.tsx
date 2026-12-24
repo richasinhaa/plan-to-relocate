@@ -6,9 +6,9 @@ import { usePathname } from "next/navigation";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { ArrowRight, ChevronDown, ClipboardCheck, FileDown, Mail, Menu, Search, X } from "lucide-react";
 import clsx from "clsx";
-import type { NavMenu } from "./nav-types";
+import type { NavLink, NavMenu } from "./nav-types";
 
-export function HeaderNav({ menus }: { menus: NavMenu[] }) {
+export function HeaderNav({ menus, about = [] }: { menus: NavMenu[]; about?: NavLink[] }) {
   const [open, setOpen] = useState<string | null>(null);
   const [drawer, setDrawer] = useState(false);
   const pathname = usePathname();
@@ -230,20 +230,23 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
                 })}
               </div>
 
-              <div className="mt-5 grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm text-slate-600">
-                {[
-                  ["About us", "/about/"],
-                  ["Contact", "/contact/"],
-                  ["Get help with your move", "/get-relocation-help/"],
-                  ["How we research", "/methodology/"],
-                  ["Editorial policy", "/editorial-policy/"],
-                  ["How we make money", "/how-we-make-money/"],
-                ].map(([label, href]) => (
-                  <Link key={href} href={href} className="hover:text-navy-900">
-                    {label}
-                  </Link>
-                ))}
-              </div>
+              {about.length > 0 && (
+                <details className="group border-b border-slate-100">
+                  <summary className="flex cursor-pointer list-none items-center justify-between py-3.5 text-base font-semibold text-navy-900 [&::-webkit-details-marker]:hidden">
+                    About and policies
+                    <ChevronDown aria-hidden className="h-4 w-4 text-slate-500 transition group-open:rotate-180" />
+                  </summary>
+                  <ul className="grid grid-cols-2 gap-x-4 pb-4">
+                    {about.map((l) => (
+                      <li key={l.href}>
+                        <Link href={l.href} className="block py-1.5 text-navy-900">
+                          {l.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              )}
             </div>
             <div className="border-t border-slate-200 p-4">
               <Link href={hasJourneys ? "/guides/" : "/tools/city-comparison/"} className="flex w-full justify-center rounded-full bg-orange-600 px-4 py-3.5 font-bold text-white">
