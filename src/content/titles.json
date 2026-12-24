@@ -6,7 +6,7 @@
         "How much do you need to earn to live in London when you share a flat?",
         "London salary guide: what you need to live comfortably, sharing or alone"
       ],
-      "to": "How much salary you need to live comfortably in London, sharing or alone",
+      "to": "Living comfortably in London on your salary, sharing a flat or renting alone",
       "draftsOnly": true
     },
     "2-salary-to-live-comfortably-dubai": {
@@ -22,7 +22,7 @@
         "Sharing or renting alone: how much you need to earn to live comfortably in Sydney",
         "Sydney salary guide: how much you need to live comfortably, sharing or alone"
       ],
-      "to": "How much salary you need to live comfortably in Sydney, sharing or alone",
+      "to": "Sydney salary needed to live comfortably, sharing or renting alone",
       "draftsOnly": true
     },
     "5-salary-to-live-comfortably-singapore": {
@@ -38,7 +38,7 @@
         "Free-sector rent in Amsterdam and the salary that covers it comfortably in 2027",
         "Amsterdam: the salary needed to live comfortably in a free-sector rental"
       ],
-      "to": "The salary needed to live comfortably in Amsterdam in a free-sector rental",
+      "to": "Amsterdam's free-sector rents and the salary needed to live comfortably",
       "draftsOnly": true
     },
     "8-compare-cost-of-living-between-countries": {
@@ -50,7 +50,7 @@
         "EUR 50,000 in Ireland, EUR 31,150 in Portugal: what purchasing power parity means when you move abroad",
         "Purchasing power parity: what your salary is really worth in another country"
       ],
-      "to": "Purchasing power parity explained, and what your salary is really worth abroad",
+      "to": "Purchasing power parity and what your salary is really worth in another country",
       "draftsOnly": true
     },
     "10-monthly-budget-single-person-dubai": {
@@ -178,7 +178,7 @@
         "Moving from the UK to the UAE for a job: what to do, in order, from offer letter to first month",
         "Moving from the UK to the UAE for a job: what to do and when"
       ],
-      "to": "Moving from the UK to the UAE for a job and what to do when",
+      "to": "Taking a job in the UAE after moving from the UK, and what to do when",
       "draftsOnly": true
     },
     "29-moving-uk-to-canada": {
@@ -186,7 +186,7 @@
         "What to do before moving from the UK to Canada, and in your first weeks there",
         "Planning a move from the UK to Canada: what to do before and after you land"
       ],
-      "to": "Moving from the UK to Canada and what to sort out before and after you land",
+      "to": "Planning your move from the UK to Canada, before and after you land",
       "draftsOnly": true
     },
     "30-moving-uk-to-australia": {
@@ -194,7 +194,7 @@
         "What happens to your UK pension when you move from the UK to Australia, and which visa gets you there",
         "UK to Australia: visas, your UK pension and the first things to sort out"
       ],
-      "to": "Moving from the UK to Australia with the right visa, your UK pension and a first-week plan",
+      "to": "UK to Australia moves, with visas, your UK pension and the first things to sort out",
       "draftsOnly": true
     },
     "31-moving-us-to-uk": {
@@ -202,7 +202,7 @@
         "An American moving from the US to the UK: the visa bill, the NHS surcharge and the IRS return you still file",
         "Moving from the US to the UK as an American: visa costs, NHS surcharge and US taxes"
       ],
-      "to": "Moving from the US to the UK as an American, with visa costs, the NHS surcharge and US taxes",
+      "to": "Americans moving from the US to the UK, with visa costs, the NHS surcharge and US taxes",
       "draftsOnly": true
     },
     "32-moving-us-to-portugal": {
@@ -210,7 +210,7 @@
         "How to get a NIF, a residence visa and your IRS filings in order when moving from the US to Portugal",
         "US to Portugal: NIF, residence visa and IRS filing in the right order"
       ],
-      "to": "Moving from the US to Portugal and doing the NIF, residence visa and IRS filing in the right order",
+      "to": "US to Portugal in the right order, from the NIF to the residence visa and IRS filing",
       "draftsOnly": true
     },
     "33-uae-residence-visa-emirates-id-steps": {
@@ -226,7 +226,7 @@
         "Share code, GP or bank first? Things to do after moving to the UK in your first week",
         "Things to do after moving to the UK: your first week"
       ],
-      "to": "Things to do in your first week after moving to the UK",
+      "to": "Your first week in the UK and the things to do after moving there",
       "draftsOnly": true
     },
     "35-first-week-in-canada-checklist": {
@@ -282,7 +282,7 @@
         "Getting a job in Canada from abroad starts with the employer's paperwork: the LMIA or offer number, Job Bank's filter and a Canadian-style resume",
         "How to get a job in Canada from abroad: LMIA, job offers and resumes"
       ],
-      "to": "How to get a job in Canada from abroad, with LMIA, job offers and a Canadian-style resume",
+      "to": "Getting a job in Canada from abroad, with LMIA, job offers and a Canadian-style resume",
       "draftsOnly": true
     },
     "44-job-in-dubai-from-uk": {
@@ -290,7 +290,7 @@
         "Applying for Dubai jobs from Britain: how to get a job in Dubai from the UK with an attested degree, a MoHRE offer and no recruitment fees",
         "Getting a job in Dubai from the UK: degree attestation, offers and recruiters"
       ],
-      "to": "How to get a job in Dubai from the UK, from degree attestation to offers and recruiters",
+      "to": "Landing a job in Dubai from the UK, from degree attestation to offers and recruiters",
       "draftsOnly": true
     },
     "45-uk-skilled-worker-salary-threshold": {
@@ -298,7 +298,7 @@
         "Skilled Worker visa salary threshold for 2027: when your job's going rate beats £41,700",
         "Skilled Worker visa salary threshold in 2027: what you need to earn"
       ],
-      "to": "What you need to earn for the Skilled Worker visa salary threshold in 2027",
+      "to": "Skilled Worker visa salary threshold in 2027 and what you need to earn",
       "draftsOnly": true
     },
     "46-singapore-compass-framework": {
@@ -362,7 +362,7 @@
         "Leaving the UK partway through the tax year: the statutory residence test day counts, ties and split-year rules HMRC uses",
         "Statutory residence test: are you still UK tax resident after moving abroad?"
       ],
-      "to": "The statutory residence test explained, and whether you're still UK tax resident abroad",
+      "to": "Are you still UK tax resident after moving abroad? The statutory residence test",
       "draftsOnly": true
     },
     "56-pensions-moving-abroad": {
@@ -402,7 +402,7 @@
         "Will your UK bank let you keep your account if you move abroad? Closures, the 90-day notice rule and ISAs",
         "Keeping your UK bank account after moving abroad: will your bank let you?"
       ],
-      "to": "Can you keep your UK bank account after moving abroad?",
+      "to": "Keeping your UK bank account after moving abroad and whether your bank allows it",
       "draftsOnly": true
     },
     "61-salary-to-live-comfortably-manchester": {
@@ -418,7 +418,7 @@
         "Renting alone in Vancouver on a new lease: the take-home pay and salary needed to live comfortably in 2027",
         "Vancouver on a new lease: the salary needed to live comfortably"
       ],
-      "to": "The salary needed to live comfortably in Vancouver on a new lease",
+      "to": "Vancouver on a new lease and the salary needed to live comfortably",
       "draftsOnly": true
     },
     "64-salary-to-live-comfortably-melbourne": {
@@ -430,7 +430,7 @@
         "Lisbon on €33,500 sharing or €93,400 for a family: the salary needed to live comfortably after IRS and social security",
         "Lisbon salary guide: how much you need to live comfortably after tax"
       ],
-      "to": "How much salary you need to live comfortably in Lisbon after tax",
+      "to": "Lisbon after tax and how much salary you need to live comfortably",
       "draftsOnly": true
     },
     "66-monthly-budget-single-person-singapore": {
@@ -458,7 +458,7 @@
         "What can a landlord ask for when you're renting in Vancouver? Half a month's deposit, no application fee and a 2.2% cap for 2027",
         "Renting in Vancouver: deposits, fees and rent increase limits"
       ],
-      "to": "Renting in Vancouver with deposits, fees and rent increase limits explained",
+      "to": "Renting in Vancouver, with deposits, fees and rent increase limits",
       "draftsOnly": true
     },
     "70-buy-or-rent-after-moving-abroad": {
@@ -646,7 +646,7 @@
         "Which pass, which flat, which school: moving from the UK to Singapore as a British professional in 2027",
         "British professionals moving to Singapore: work passes, housing and schools"
       ],
-      "to": "Moving from the UK to Singapore as a British professional, with work passes, housing and schools",
+      "to": "British professionals moving to Singapore, with work passes, housing and schools",
       "draftsOnly": true
     },
     "96-moving-uk-to-netherlands": {
@@ -670,7 +670,7 @@
         "No visa, no work permit: moving from the UK to Ireland as a British citizen, from your PPS number to the car on the ferry",
         "British citizens moving to Ireland: no visa needed, but here's what to set up"
       ],
-      "to": "Moving from the UK to Ireland as a British citizen and what to set up without a visa",
+      "to": "British citizens moving to Ireland and what to set up without a visa",
       "draftsOnly": true
     },
     "99-repatriation-moving-back-home": {
@@ -702,7 +702,7 @@
         "Applying for a Social Security number after you land: the immigrant visa shortcut, the SS-5 office visit and what to do while you wait",
         "Getting a Social Security number as a new immigrant: steps and wait times"
       ],
-      "to": "How to get a Social Security number as a new immigrant and how long it takes",
+      "to": "Getting a Social Security number as a new immigrant and how long it takes",
       "draftsOnly": true
     },
     "104-us-health-insurance-newcomers": {
@@ -742,7 +742,7 @@
         "ESTA won't cover it: moving from the UK to the USA as a British citizen, from visa fees to a credit score that starts at zero",
         "UK to USA move for British citizens: visas, costs and building credit"
       ],
-      "to": "Moving from the UK to the USA as a British citizen, with visas, costs and building credit",
+      "to": "UK to USA as a British citizen, with visas, costs and building credit",
       "draftsOnly": true
     },
     "109-moving-to-usa-checklist": {
@@ -766,7 +766,7 @@
         "Getting a US driver's license as a foreigner: what New York, California, Texas and Washington ask for",
         "US driver's license as a foreigner: what New York, California, Texas and Washington require"
       ],
-      "to": "How to get a US driver's license as a foreigner in New York, California, Texas and Washington",
+      "to": "Getting a US driver's license as a foreigner in New York, California, Texas and Washington",
       "draftsOnly": true
     },
     "113-first-year-green-card-tax-return": {
@@ -774,7 +774,7 @@
         "Got your green card in 2026? The first-year green card holder tax return, dual status and FBAR",
         "First-year green card holder tax return: dual status and FBAR"
       ],
-      "to": "Your first-year green card holder tax return, with dual status and FBAR explained",
+      "to": "Filing your first-year green card holder tax return, with dual status and FBAR",
       "draftsOnly": true
     },
     "114-cost-of-living-new-york-indian-students": {
@@ -782,7 +782,7 @@
         "Rent, subway fares and a 20-hour campus job: the cost of living in New York for Indian students per month, in dollars and rupees",
         "Indian students in New York: monthly cost of living in dollars and rupees"
       ],
-      "to": "The monthly cost of living in New York for Indian students, in dollars and rupees",
+      "to": "Indian students in New York and their monthly cost of living in dollars and rupees",
       "draftsOnly": true
     },
     "115-cost-of-living-seattle-for-indians": {
@@ -790,7 +790,7 @@
         "On one H-1B salary: the cost of living in Seattle per month for Indian singles, couples and families of four",
         "Living in Seattle on one H-1B salary: monthly costs for Indian singles and families"
       ],
-      "to": "The monthly cost of living in Seattle for Indian singles and families on one H-1B salary",
+      "to": "Living in Seattle on one H-1B salary, with monthly costs for Indian singles and families",
       "draftsOnly": true
     },
     "116-moving-to-seattle-for-a-job": {
@@ -806,7 +806,7 @@
         "Why the salary needed to live comfortably in Seattle runs from $45,500 sharing to $120,000 for a family of four",
         "Seattle salary guide: what you need to live comfortably, from sharing to a family of four"
       ],
-      "to": "How much salary you need to live comfortably in Seattle, from sharing to a family of four",
+      "to": "Seattle salary needed to live comfortably, from sharing to a family of four",
       "draftsOnly": true
     },
     "118-salary-to-live-comfortably-san-francisco": {
@@ -818,7 +818,7 @@
         "Austin, TX without a state income tax: the salary needed to live comfortably as a newcomer in 2027",
         "Austin, TX salary guide: living comfortably as a newcomer with no state income tax"
       ],
-      "to": "The salary needed to live comfortably in Austin, TX as a newcomer with no state income tax",
+      "to": "Austin, TX salary needed to live comfortably as a newcomer with no state income tax",
       "draftsOnly": true
     },
     "120-family-budget-new-york": {
@@ -866,7 +866,7 @@
         "Your Canadian credit file starts empty: how to build a credit score in Canada as a newcomer, and how long it takes",
         "Building a credit score in Canada as a newcomer: how long it takes"
       ],
-      "to": "How to build a credit score in Canada as a newcomer and how long it takes",
+      "to": "Building a credit score in Canada as a newcomer and how long it takes",
       "draftsOnly": true
     },
     "128-newcomer-bank-account-canada": {
@@ -946,7 +946,7 @@
         "Moving abroad with an HSA: you can keep the account, but foreign health coverage can stop new contributions",
         "Moving abroad with an HSA: can you keep it and still contribute?"
       ],
-      "to": "Can you keep your HSA and still contribute after moving abroad?",
+      "to": "Keeping your HSA after moving abroad and whether you can still contribute",
       "draftsOnly": true
     },
     "143-breaking-lease-to-move-abroad": {
