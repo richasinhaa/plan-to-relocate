@@ -4,7 +4,7 @@ import { Logo } from "./logo";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { ChevronDown, Menu, Search, X } from "lucide-react";
+import { ArrowRight, ChevronDown, ClipboardCheck, FileDown, Mail, Menu, Search, X } from "lucide-react";
 import clsx from "clsx";
 import type { NavMenu } from "./nav-types";
 
@@ -134,6 +134,17 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
               </li>
               );
             })}
+            <li>
+              <Link
+                href="/contact/"
+                className={clsx(
+                  "flex items-center whitespace-nowrap rounded-full px-2.5 py-2 text-[0.94rem] font-medium text-navy-900 transition hover:bg-slate-100 2xl:px-3.5",
+                  pathname === "/contact/" && "bg-slate-100",
+                )}
+              >
+                Contact
+              </Link>
+            </li>
           </ul>
         </nav>
 
@@ -163,31 +174,76 @@ export function HeaderNav({ menus }: { menus: NavMenu[] }) {
                 <X className="h-6 w-6" />
               </button>
             </div>
-            <div className="flex-1 overflow-y-auto px-4 py-2">
-              {menus.map((m) => (
-                <details key={m.label} className="border-b border-slate-100 py-1">
-                  <summary className="flex cursor-pointer list-none items-center justify-between py-3 text-base font-semibold text-navy-900">
-                    {m.label}
-                    <ChevronDown aria-hidden className="h-4 w-4 text-slate-500" />
-                  </summary>
-                  <div className="space-y-4 pb-3">
-                    {m.columns.map((c) => (
-                      <div key={c.heading}>
-                        <div className="mb-1 text-xs font-semibold uppercase tracking-wide text-slate-500">{c.heading}</div>
-                        <ul>
-                          {c.links.map((l) => (
-                            <li key={l.href}>
-                              <Link href={l.href} className="block py-1.5 text-navy-900">
-                                {l.label}
-                              </Link>
-                            </li>
-                          ))}
-                        </ul>
+            <div className="flex-1 overflow-y-auto overscroll-contain px-4 pb-4 pt-3">
+              <form action="/search/" method="get" role="search" className="flex items-center gap-2 rounded-2xl border border-slate-200 bg-slate-50 px-3">
+                <Search className="h-4 w-4 shrink-0 text-slate-400" aria-hidden />
+                <label htmlFor="drawer-search" className="sr-only">Search guides</label>
+                <input id="drawer-search" name="q" type="search" minLength={2} maxLength={100} placeholder="Search guides and costs" className="min-w-0 flex-1 bg-transparent py-3 text-base outline-none placeholder:text-slate-400" />
+              </form>
+
+              {/* The things people come back for, one tap away. */}
+              <div className="mt-3 grid grid-cols-3 gap-2">
+                {[
+                  { href: "/my-move-plan/", label: "My move plan", icon: ClipboardCheck },
+                  { href: "/free-checklists/", label: "Free checklists", icon: FileDown },
+                  { href: "/contact/", label: "Contact us", icon: Mail },
+                ].map(({ href, label, icon: Icon }) => (
+                  <Link key={href} href={href} className="flex flex-col items-center gap-1.5 rounded-2xl border border-slate-200 px-1 py-3 text-center text-[13px] font-semibold leading-tight text-navy-900 active:bg-orange-50">
+                    <Icon className="h-5 w-5 text-orange-600" aria-hidden />
+                    {label}
+                  </Link>
+                ))}
+              </div>
+
+              <div className="mt-2">
+                {menus.map((m) => {
+                  const hasOverview = m.columns.some((c) => c.links.some((l) => l.href === m.href));
+                  return (
+                    <details key={m.label} className="group border-b border-slate-100">
+                      <summary className="flex cursor-pointer list-none items-center justify-between py-3.5 text-base font-semibold text-navy-900 [&::-webkit-details-marker]:hidden">
+                        {m.label}
+                        <ChevronDown aria-hidden className="h-4 w-4 text-slate-500 transition group-open:rotate-180" />
+                      </summary>
+                      <div className="space-y-4 pb-4">
+                        {!hasOverview && (
+                          <Link href={m.href} className="inline-flex items-center gap-1 text-sm font-semibold text-orange-700">
+                            All {m.label.toLowerCase()} <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+                          </Link>
+                        )}
+                        {m.columns.map((c) => (
+                          <div key={c.heading}>
+                            <div className="mb-1 text-xs font-semibold uppercase tracking-wide text-slate-500">{c.heading}</div>
+                            <ul>
+                              {c.links.map((l) => (
+                                <li key={l.href}>
+                                  <Link href={l.href} className="block py-1.5 text-navy-900">
+                                    {l.label}
+                                  </Link>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
                       </div>
-                    ))}
-                  </div>
-                </details>
-              ))}
+                    </details>
+                  );
+                })}
+              </div>
+
+              <div className="mt-5 grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm text-slate-600">
+                {[
+                  ["About us", "/about/"],
+                  ["Contact", "/contact/"],
+                  ["Get help with your move", "/get-relocation-help/"],
+                  ["How we research", "/methodology/"],
+                  ["Editorial policy", "/editorial-policy/"],
+                  ["How we make money", "/how-we-make-money/"],
+                ].map(([label, href]) => (
+                  <Link key={href} href={href} className="hover:text-navy-900">
+                    {label}
+                  </Link>
+                ))}
+              </div>
             </div>
             <div className="border-t border-slate-200 p-4">
               <Link href={hasJourneys ? "/guides/" : "/tools/city-comparison/"} className="flex w-full justify-center rounded-full bg-orange-600 px-4 py-3.5 font-bold text-white">
