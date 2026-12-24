@@ -154,16 +154,12 @@ export default async function ArticlePage({ params }: Props) {
                   <MapPin className="h-4 w-4 text-orange-600" aria-hidden /> {photoCountry}
                 </span>
               )}
-              <a
-                href={pinSave}
-                target="_blank"
-                rel="noopener noreferrer nofollow"
-                data-track="share"
-                className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-[#E60023] px-3.5 py-2 text-sm font-bold text-white shadow-lg transition hover:bg-[#ad081b] sm:right-4 sm:top-4"
-              >
-                <PinterestIcon className="h-4 w-4 [&_circle]:fill-white [&_text]:fill-[#E60023]" /> Save
-              </a>
-              {a.featuredImage.credit && <figcaption className="mt-2 text-xs text-slate-500">Image: {a.featuredImage.credit}</figcaption>}
+              <figcaption className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-xs text-slate-500">
+                <span>{a.featuredImage.credit ? `Image: ${a.featuredImage.credit}` : ""}</span>
+                <a href={pinSave} target="_blank" rel="noopener noreferrer nofollow" data-track="share" className="inline-flex items-center gap-1.5 font-medium text-slate-600 hover:text-navy-900 hover:underline">
+                  <PinterestIcon className="h-3.5 w-3.5" /> Save to Pinterest
+                </a>
+              </figcaption>
             </figure>
           )}
 
