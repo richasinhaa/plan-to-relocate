@@ -15,12 +15,13 @@ import { AuthorBox, Byline, CheckedPanel, Faqs, SourcesList, StaleNotice } from 
 import { dueDate, isOverdue } from "@/lib/freshness";
 import { CommentForm, LikeButton, PinterestIcon, ShareButtons } from "@/components/article/engage";
 import { pinPath, pinterestSaveUrl } from "@/lib/pin-links";
+import { guideCountry } from "@/lib/guide-country";
 import { ArticleTracker } from "@/components/article/tracker";
 import { AdminArticleStats } from "@/components/article/admin-stats";
 import { currentUser } from "@/lib/auth";
 import { CommercialDisclosure } from "@/components/services";
 import { partnerSlugs } from "@/components/prose";
-import { MessageCircle } from "lucide-react";
+import { MapPin, MessageCircle } from "lucide-react";
 import { formatDate } from "@/lib/format";
 import { prisma } from "@/lib/db";
 import { articleInclude, notFoundOrRedirect, relatedArticles } from "@/lib/data";
@@ -107,6 +108,7 @@ export default async function ArticlePage({ params }: Props) {
   const url = absoluteUrl(path);
   // Pinterest: a tall 2:3 pin with the guide's photo, category and title; the pin description is the meta description.
   const pinImage = absoluteUrl(pinPath(pillar, slug));
+  const photoCountry = guideCountry(`${pillar}/${slug}`);
   const pinDescription = a.metaDescription ?? a.title;
   const pinSave = pinterestSaveUrl(url, pinImage, pinDescription);
 
@@ -147,6 +149,11 @@ export default async function ArticlePage({ params }: Props) {
                 sizes="(min-width: 1024px) 760px, 100vw"
                 className="aspect-[16/9] w-full rounded-3xl object-cover shadow-[0_24px_60px_-30px_rgb(2_30_57/0.5)]"
               />
+              {photoCountry && (
+                <span className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3.5 py-2 text-sm font-bold uppercase tracking-wider text-navy-900 shadow-lg sm:left-4 sm:top-4">
+                  <MapPin className="h-4 w-4 text-orange-600" aria-hidden /> {photoCountry}
+                </span>
+              )}
               <a
                 href={pinSave}
                 target="_blank"

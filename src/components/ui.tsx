@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import clsx from "clsx";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, MapPin } from "lucide-react";
+import { guideCountry } from "@/lib/guide-country";
 import type { ReactNode } from "react";
 
 export function Container({ children, className, id }: { children: ReactNode; className?: string; id?: string }) {
@@ -39,6 +40,7 @@ export type CardImage = { url: string; alt: string; width: number; height: numbe
  * long scroll of big pictures.
  */
 export function ArticleCard({ href, title, children, eyebrow, image }: { href: string; title: string; children?: ReactNode; eyebrow?: string; image?: CardImage }) {
+  const country = guideCountry(href);
   return (
     <Link
       href={href}
@@ -61,8 +63,16 @@ export function ArticleCard({ href, title, children, eyebrow, image }: { href: s
             <Image src="/brand/plantorelocate-emblem.svg" alt="" width={84} height={70} className="absolute left-1/2 top-1/2 w-11 -translate-x-1/2 -translate-y-1/2 opacity-90 sm:w-20" />
           </div>
         )}
-        {eyebrow && (
-          <div className="absolute left-4 top-4 hidden rounded-full bg-white/95 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-navy-900 sm:block">{eyebrow}</div>
+        <div className="absolute left-4 top-4 hidden flex-wrap gap-1.5 sm:flex">
+          {eyebrow && <div className="rounded-full bg-white/95 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-navy-900">{eyebrow}</div>}
+          {country && (
+            <div className="inline-flex items-center gap-1 rounded-full bg-orange-600 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-white">
+              <MapPin className="h-3 w-3" aria-hidden /> {country}
+            </div>
+          )}
+        </div>
+        {country && (
+          <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-navy-950/85 to-transparent px-1.5 pb-1 pt-4 text-center text-[0.62rem] font-bold uppercase tracking-wider text-white sm:hidden">{country}</div>
         )}
       </div>
       <div className="flex min-w-0 flex-1 flex-col p-3.5 sm:p-6">
