@@ -25,15 +25,15 @@ export function GuideTabs({ guides, tabs, total }: { guides: GuideItem[]; tabs: 
       type="button"
       onClick={() => setTab(key)}
       aria-pressed={tab === key}
-      className={`shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium ring-1 transition ${tab === key ? "bg-orange-600 text-white ring-orange-600" : "bg-white text-slate-700 ring-slate-200 hover:bg-slate-100"}`}
+      className={`rounded-full px-3.5 py-1.5 text-sm font-medium ring-1 transition ${tab === key ? "bg-orange-600 text-white ring-orange-600" : "bg-white text-slate-700 ring-slate-200 hover:bg-slate-100"}`}
     >
       {label}
     </button>
   );
   return (
     <>
-      {/* One swipeable row on phones, wrapping on larger screens. */}
-      <div className="no-scrollbar -mx-4 mb-5 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:mb-6 sm:flex-wrap sm:px-0" role="group" aria-label="Filter guides by topic">
+      {/* Wraps onto more lines on small screens, so every topic is visible without sideways scrolling. */}
+      <div className="mb-5 flex flex-wrap gap-2 sm:mb-6" role="group" aria-label="Filter guides by topic">
         {btn("ALL", "All guides")}
         {tabs.map((t) => btn(t.pillar, t.label))}
       </div>

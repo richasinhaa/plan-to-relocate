@@ -8,7 +8,45 @@ import { PHASE_GROUPS, journeyShort } from "@/lib/journey-label";
 /** The shape every country journey shares: four phases, seven stages. */
 export function PhaseTrack({ stages }: { stages: string[] }) {
   return (
-    <ol className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4" aria-label="The stages of every country journey">
+    <>
+      <PhaseBar stages={stages} />
+      <PhaseCards stages={stages} />
+    </>
+  );
+}
+
+/** Phones: the four phases as one slim arrow bar, with the stage names in a numbered list below. */
+const CHEVRON = "[clip-path:polygon(0_0,calc(100%-10px)_0,100%_50%,calc(100%-10px)_100%,0_100%,10px_50%)]";
+const CHEVRON_FIRST = "[clip-path:polygon(0_0,calc(100%-10px)_0,100%_50%,calc(100%-10px)_100%,0_100%)]";
+const PHASE_TONES = ["bg-orange-100 text-orange-900", "bg-orange-200 text-orange-950", "bg-orange-500 text-white", "bg-navy-900 text-white"];
+
+function PhaseBar({ stages }: { stages: string[] }) {
+  return (
+    <div className="rounded-2xl border border-slate-200/80 bg-white p-3 shadow-[0_18px_40px_-30px_rgb(2_30_57/0.45)] sm:hidden">
+      <ol className="flex" aria-label="The four phases of every country journey">
+        {PHASE_GROUPS.map((p, i) => (
+          <li key={p.name} className={`flex min-w-0 flex-1 flex-col items-center justify-center py-2 text-center ${i ? "-ml-1.5 pl-3" : "pl-1"} pr-2 ${i ? CHEVRON : CHEVRON_FIRST} ${PHASE_TONES[i]}`}>
+            <span className="whitespace-nowrap text-[12.5px] font-bold leading-tight max-[359px]:text-[11px]">{p.name}</span>
+            <span className="whitespace-nowrap text-[10.5px] leading-tight opacity-80 max-[359px]:hidden">Stage{p.stages.length > 1 ? "s" : ""} {p.stages.map((n) => n + 1).join("–")}</span>
+          </li>
+        ))}
+      </ol>
+      <ol className="mt-3 grid grid-cols-2 gap-x-3 gap-y-1.5 px-1 max-[359px]:grid-cols-1" aria-label="The seven stages">
+        {stages.map((name, k) => (
+          <li key={name} className="flex items-center gap-1.5 text-[12.5px] font-medium leading-tight text-navy-900">
+            <span className="flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-navy-900 text-[10px] font-bold text-white">{k + 1}</span>
+            {name}
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
+/** Tablets and up: a card per phase. */
+function PhaseCards({ stages }: { stages: string[] }) {
+  return (
+    <ol className="hidden grid-cols-2 gap-3 sm:grid lg:grid-cols-4" aria-label="The stages of every country journey">
       {PHASE_GROUPS.map((p, i) => (
         <li key={p.name} className="relative rounded-2xl border border-slate-200/80 bg-white p-3.5 shadow-[0_18px_40px_-30px_rgb(2_30_57/0.45)] sm:rounded-3xl sm:p-5">
           <div className="flex items-center justify-between">

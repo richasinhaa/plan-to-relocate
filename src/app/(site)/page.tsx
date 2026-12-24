@@ -229,11 +229,12 @@ export default async function HomePage() {
             </form>
 
             {destinationJourneys.length > 0 ? (
-              <div className="no-scrollbar -mx-4 mt-4 flex items-center gap-2 overflow-x-auto px-4 text-sm sm:mx-0 sm:flex-wrap sm:px-0">
-                <span className="shrink-0 font-semibold text-navy-900">Country journeys:</span>
+              <div className="mt-4 flex flex-wrap items-center gap-1.5 text-sm sm:gap-2">
+                <span className="font-semibold text-navy-900 max-sm:w-full max-sm:text-xs max-sm:uppercase max-sm:tracking-[0.12em] max-sm:text-slate-500">Country journeys:</span>
                 {destinationJourneys.slice(0, 7).map((j) => (
-                  <Link key={j.slug} href={`/guides/${j.slug}/`} className="shrink-0 rounded-full border border-slate-200 bg-white/90 px-3 py-1.5 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
-                    {journeyShort(j.name)}
+                  <Link key={j.slug} href={`/guides/${j.slug}/`} className="rounded-full border border-slate-200 bg-white/90 px-3 py-1.5 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
+                    <span className="sm:hidden">{journeyShort(j.name).split(" ")[0]}</span>
+                    <span className="max-sm:hidden">{journeyShort(j.name)}</span>
                   </Link>
                 ))}
               </div>
@@ -310,14 +311,14 @@ export default async function HomePage() {
             </div>
             <TopicTiles topics={topics} />
             {countries.length > 0 && (
-              <div className="no-scrollbar -mx-4 mt-6 flex items-center gap-2 overflow-x-auto px-4 text-sm sm:mx-0 sm:mt-8 sm:flex-wrap sm:px-0">
-                <span className="shrink-0 font-semibold text-navy-900">Cost data:</span>
+              <div className="mt-6 flex flex-wrap items-center gap-1.5 text-sm sm:mt-8 sm:gap-2">
+                <span className="font-semibold text-navy-900 max-sm:w-full max-sm:text-xs max-sm:uppercase max-sm:tracking-[0.12em] max-sm:text-slate-500">Country and city cost data:</span>
                 {countries.slice(0, 8).map((c) => (
-                  <Link key={c.slug} href={`/countries/${c.slug}/`} className="shrink-0 rounded-full border border-slate-200 bg-white px-3 py-1.5 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
+                  <Link key={c.slug} href={`/countries/${c.slug}/`} className="rounded-full border border-slate-200 bg-white px-3 py-1.5 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
                     {COUNTRY_SHORT[c.slug] ?? c.name}
                   </Link>
                 ))}
-                <Link href="/countries/" className="shrink-0 px-2 font-semibold text-navy-700 hover:text-orange-700">All destinations →</Link>
+                <Link href="/countries/" className="px-2 font-semibold text-navy-700 hover:text-orange-700">All destinations →</Link>
               </div>
             )}
           </Container>
