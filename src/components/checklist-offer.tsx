@@ -9,7 +9,7 @@ import { Captcha } from "@/components/captcha";
 import { Traps } from "@/components/leads";
 import { getChecklist, type LeadState } from "@/lib/lead-actions";
 
-export type MagnetInfo = { slug: string; title: string; blurb: string; pages: number; cover: string; file: string };
+export type MagnetInfo = { slug: string; title: string; blurb: string; pages: number; cover: string };
 
 /**
  * "Get the free checklist" box: email in, PDF out. The download appears straight away and the checklist is also
@@ -64,7 +64,7 @@ export function ChecklistOffer({
                 <CheckCircle2 className="h-4 w-4" /> {state.emailed ? "Sent! Check your inbox, or download it now:" : "Here it is:"}
               </p>
               <a
-                href={state.file ?? magnet.file}
+                href={state.file}
                 download
                 className="mt-3 inline-flex items-center gap-2 rounded-full bg-navy-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-navy-700"
               >
@@ -78,8 +78,19 @@ export function ChecklistOffer({
               <input type="hidden" name="source" value={path} />
               {to && <input type="hidden" name="to" value={to} />}
               {city && <input type="hidden" name="city" value={city} />}
+              <label htmlFor={`${id}-n`} className="sr-only">Your first name</label>
               <label htmlFor={id} className="sr-only">Your email address</label>
               <div className="flex flex-col gap-2 sm:flex-row">
+                <input
+                  id={`${id}-n`}
+                  name="name"
+                  required
+                  minLength={2}
+                  maxLength={80}
+                  autoComplete="given-name"
+                  placeholder="First name"
+                  className="min-w-0 rounded-full border border-slate-200 bg-white px-4 py-3 text-sm text-slate-900 shadow-sm outline-none focus:border-orange-400 focus:ring-2 focus:ring-orange-500/20 sm:w-36"
+                />
                 <input
                   id={id}
                   name="email"

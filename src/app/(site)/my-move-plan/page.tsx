@@ -56,15 +56,17 @@ export default async function MyMovePlan({ searchParams }: Props) {
         <div id="plan" className="mt-10 grid scroll-mt-24 grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">
           <div className="min-w-0">
             {built.total ? (
-              <PlanList phases={built.phases} more={built.more} dated={Boolean(plan!.when)} pdfHref={`/my-move-plan/download/?${planQuery(plan!)}`} />
+              <>
+                <div id="get-plan" className="mb-8 scroll-mt-28 rounded-3xl border border-orange-200 bg-linear-to-br from-orange-50 to-white p-5 sm:p-6 print:hidden">
+                  <EmailPlanForm plan={planQuery(plan!)} />
+                </div>
+                <PlanList phases={built.phases} more={built.more} />
+              </>
             ) : (
               <p className="rounded-2xl bg-amber-50 p-4 text-amber-900">We couldn&apos;t build a plan for this choice yet. Try another destination, or see <Link href="/guides/" className="underline">all journeys</Link>.</p>
             )}
           </div>
           <aside className="space-y-6 print:hidden">
-            <div className="rounded-2xl border border-slate-200 bg-white p-5">
-              <EmailPlanForm plan={planQuery(plan!)} />
-            </div>
             {built.journeys.length > 0 && (
               <div className="rounded-2xl border border-slate-200 bg-white p-5">
                 <div className="font-semibold text-navy-900">Read the full journeys</div>

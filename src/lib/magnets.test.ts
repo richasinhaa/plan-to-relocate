@@ -5,7 +5,7 @@ import { MAGNETS, magnetCover, magnetFile, magnetFor } from "./magnets";
 describe("free checklists", () => {
   it("has a PDF and a cover for every checklist", () => {
     for (const m of MAGNETS) {
-      expect(existsSync(`public${magnetFile(m)}`), m.slug).toBe(true);
+      expect(existsSync(`private${magnetFile(m)}`), m.slug).toBe(true);
       expect(existsSync(`public${magnetCover(m)}`), m.slug).toBe(true);
     }
   });

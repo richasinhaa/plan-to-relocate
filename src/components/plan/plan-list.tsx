@@ -2,36 +2,13 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ArrowRight, BookOpen, Calculator, CalendarPlus, Check, FileDown, Printer } from "lucide-react";
+import { ArrowRight, BookOpen, Calculator, Check, FileDown } from "lucide-react";
 import type { PlanPhase } from "@/lib/move-plan";
 
 const KEY = "ptr-plan-tasks";
 
-/** A calendar file with one all-day reminder per dated task. */
-function calendarFile(phases: PlanPhase[], planUrl: string) {
-  const esc = (s: string) => s.replace(/[\\;,]/g, (c) => `\\${c}`).replace(/\n/g, "\\n");
-  const stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
-  const events = phases.flatMap((p) =>
-    p.tasks
-      .filter((t) => t.dueDate)
-      .map((t) => {
-        const d = t.dueDate!.replace(/-/g, "");
-        return [
-          "BEGIN:VEVENT",
-          `UID:${t.id}-${d}@plantorelocate.com`,
-          `DTSTAMP:${stamp}`,
-          `DTSTART;VALUE=DATE:${d}`,
-          `SUMMARY:${esc(`Move plan: ${t.title}`)}`,
-          `DESCRIPTION:${esc(`${t.detail}\n\nYour plan: ${planUrl}`)}`,
-          "END:VEVENT",
-        ].join("\r\n");
-      }),
-  );
-  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//PlanToRelocate//Move plan//EN", "CALSCALE:GREGORIAN", ...events, "END:VCALENDAR"].join("\r\n");
-}
-
 /** The plan: things to do, in order and dated, each with the guides that explain how. Ticks are kept on this device. */
-export function PlanList({ phases, more, dated, pdfHref }: { phases: PlanPhase[]; more: { href: string; title: string }[]; dated: boolean; pdfHref: string }) {
+export function PlanList({ phases, more }: { phases: PlanPhase[]; more: { href: string; title: string }[] }) {
   const [done, setDone] = useState<Set<string>>(new Set());
   useEffect(() => {
     try {
@@ -54,35 +31,18 @@ export function PlanList({ phases, more, dated, pdfHref }: { phases: PlanPhase[]
   const count = all.filter((id) => done.has(id)).length;
   const pct = all.length ? Math.round((count / all.length) * 100) : 0;
 
-  const downloadCalendar = () => {
-    const blob = new Blob([calendarFile(phases, window.location.href)], { type: "text/calendar;charset=utf-8" });
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = "my-move-plan.ics";
-    a.click();
-    URL.revokeObjectURL(a.href);
-  };
-
   return (
     <div>
+      <p className="hidden print:block">To print your plan, download it as a PDF from the plan page.</p>
+      <div className="print:hidden">
       <div className="z-10 mb-6 rounded-2xl sm:sticky sm:top-20 border border-slate-200 bg-white/95 px-4 py-3 backdrop-blur print:static print:border-0 print:px-0">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="text-sm font-semibold text-navy-900">
             {count} of {all.length} tasks done <span className="font-normal text-slate-500">· {pct}%</span>
           </div>
-          <div className="flex flex-wrap gap-2 print:hidden">
-            <a href={pdfHref} download className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-orange-600 px-3.5 py-1.5 text-sm font-semibold text-white hover:bg-orange-700">
-              <FileDown className="h-4 w-4" aria-hidden /> Download PDF
-            </a>
-            {dated && (
-              <button type="button" onClick={downloadCalendar} className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-slate-300 px-3 py-1.5 text-sm font-medium text-navy-900 hover:bg-slate-50">
-                <CalendarPlus className="h-4 w-4" aria-hidden /> Add to calendar
-              </button>
-            )}
-            <button type="button" onClick={() => window.print()} className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-slate-300 px-3 py-1.5 text-sm font-medium text-navy-900 hover:bg-slate-50">
-              <Printer className="h-4 w-4" aria-hidden /> Print<span className="max-sm:hidden"> checklist</span>
-            </button>
-          </div>
+          <a href="#get-plan" className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-orange-600 px-3.5 py-1.5 text-sm font-semibold text-white hover:bg-orange-700">
+            <FileDown className="h-4 w-4" aria-hidden /> Download PDF
+          </a>
         </div>
         <div className="mt-2 h-2 overflow-hidden rounded-full bg-slate-100 print:hidden">
           <div className="h-full rounded-full bg-orange-500 transition-all" style={{ width: `${pct}%` }} />
@@ -176,6 +136,7 @@ export function PlanList({ phases, more, dated, pdfHref }: { phases: PlanPhase[]
           </ul>
         </details>
       )}
+      </div>
     </div>
   );
 }

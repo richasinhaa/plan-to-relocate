@@ -42,7 +42,7 @@ function titleSize(t: string) {
   return 58;
 }
 
-export async function renderPin(opts: { title: string; category: string; imageId?: string | null }) {
+export async function renderPin(opts: { title: string; category: string; country?: string | null; imageId?: string | null }) {
   const [f, bg, wordmark, mark] = await Promise.all([loadFonts(), background(opts.imageId), loadLogo(), loadEmblem()]);
   const size = titleSize(opts.title);
   return new ImageResponse(
@@ -72,6 +72,11 @@ export async function renderPin(opts: { title: string; category: string; imageId
             <div style={{ display: "flex", alignItems: "center", background: "#EA580C", color: "white", fontWeight: 700, fontSize: 27, letterSpacing: 3, textTransform: "uppercase", padding: "15px 30px", borderRadius: 999, boxShadow: "0 10px 30px rgba(0,0,0,0.25)" }}>
               {opts.category}
             </div>
+            {opts.country && (
+              <div style={{ display: "flex", alignItems: "center", marginLeft: 14, background: "rgba(255,255,255,0.94)", color: "#06213D", fontWeight: 700, fontSize: 27, letterSpacing: 3, textTransform: "uppercase", padding: "15px 30px", borderRadius: 999, boxShadow: "0 10px 30px rgba(0,0,0,0.25)" }}>
+                {opts.country}
+              </div>
+            )}
           </div>
           <div style={{ display: "flex", flexDirection: "column", width: PIN_W - 144 }}>
             <div style={{ display: "flex", width: 110, height: 10, borderRadius: 10, background: "#F59E0B", marginBottom: 34 }} />

@@ -4,15 +4,25 @@ import { prisma } from "@/lib/db";
 import { ipHash } from "@/lib/visitor";
 import { CAPTCHA_FAILED, captchaOk } from "@/lib/captcha";
 import { HOUSEHOLDS, LEAD_SERVICES, MOVE_WINDOWS } from "@/lib/lead-options";
-import { PLANNER, magnetBySlug, magnetFile, magnetFor } from "@/lib/magnets";
+import { PLANNER, magnetBySlug, magnetFor } from "@/lib/magnets";
+import { magnetDownload } from "@/lib/magnet-links";
+import { signKey } from "@/lib/signed";
 import { TOOLS } from "@/lib/tools/registry";
 import { sendEmail, syncContact } from "@/lib/email";
 import { checklistEmail, resultsEmail } from "@/lib/email-templates";
 
-export type LeadState = { ok?: boolean; error?: string; file?: string; emailed?: boolean };
+export type LeadState = { ok?: boolean; error?: string; file?: string; emailed?: boolean; pdf?: string; ics?: string };
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const clean = (s: string, max: number) => s.replace(/\s+/g, " ").trim().slice(0, max);
+
+/** Every download and email sign-up asks for a first name as well as an email address. */
+function nameFrom(fd: FormData): { name?: string; error?: string } {
+  const name = clean(String(fd.get("name") ?? ""), 80);
+  if (name.length < 2) return { error: "Please add your name." };
+  if (/https?:\/\/|www\.|@/i.test(name)) return { error: "Please enter just your name." };
+  return { name };
+}
 const pick = <T extends readonly string[]>(list: T, v: string) => ((list as readonly string[]).includes(v) ? v : null);
 
 /** Shared spam checks: honeypot, minimum time on page, captcha, rate limit per hashed IP. */
@@ -84,18 +94,21 @@ export async function subscribeUpdates(_prev: LeadState, fd: FormData): Promise<
   if (s.error) return { error: s.error };
   const email = clean(get("email"), 200).toLowerCase();
   if (!EMAIL_RE.test(email)) return { error: "Please enter a valid email address." };
+  const n = nameFrom(fd);
+  if (n.error) return { error: n.error };
+  const name = n.name!;
   const toCountry = clean(get("to"), 60) || null;
 
   const existing = await prisma.lead.findFirst({ where: { email, updatesConsent: true }, select: { id: true } });
-  if (existing) return { ok: true, file: magnetFile(PLANNER) };
+  if (existing) return { ok: true, file: magnetDownload(PLANNER) };
   const lead = await prisma.lead.create({
-    data: { kind: "UPDATES", email, toCountry, updatesConsent: true, magnet: PLANNER.slug, sourcePath: sourcePath(fd), ipHash: s.ip },
+    data: { kind: "UPDATES", email, name, toCountry, updatesConsent: true, magnet: PLANNER.slug, sourcePath: sourcePath(fd), ipHash: s.ip },
   });
   // Welcome email with the free planner.
-  const emailed = await sendEmail(checklistEmail(email, PLANNER));
+  const emailed = await sendEmail(checklistEmail(email, PLANNER, name));
   if (emailed) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
-  await syncContact(email);
-  return { ok: true, file: magnetFile(PLANNER), emailed };
+  await syncContact(email, name);
+  return { ok: true, file: magnetDownload(PLANNER), emailed };
 }
 
 /** Free checklist in exchange for an email address (and newsletter signup, as the form says). */
@@ -103,19 +116,20 @@ export async function getChecklist(_prev: LeadState, fd: FormData): Promise<Lead
   const get = (k: string) => String(fd.get(k) ?? "").trim();
   const s = await screen(fd, 1500);
   const m = magnetBySlug(get("magnet")) ?? PLANNER;
-  if (s.silent) return { ok: true, file: magnetFile(m) };
+  if (s.silent) return { ok: true };
   if (s.error) return { error: s.error };
   const email = clean(get("email"), 200).toLowerCase();
   if (!EMAIL_RE.test(email)) return { error: "Please enter a valid email address." };
-  const name = clean(get("name"), 80) || null;
-  if (name && /https?:\/\/|www\./i.test(name)) return { error: "Please leave out links." };
+  const n = nameFrom(fd);
+  if (n.error) return { error: n.error };
+  const name = n.name!;
 
   // Same checklist asked for again today: show the download, don't email twice.
   const dup = await prisma.lead.findFirst({
     where: { kind: "DOWNLOAD", email, magnet: m.slug, createdAt: { gte: new Date(Date.now() - 86400_000) } },
     select: { id: true },
   });
-  if (dup) return { ok: true, file: magnetFile(m) };
+  if (dup) return { ok: true, file: magnetDownload(m) };
 
   const lead = await prisma.lead.create({
     data: {
@@ -127,7 +141,7 @@ export async function getChecklist(_prev: LeadState, fd: FormData): Promise<Lead
   const emailed = await sendEmail(checklistEmail(email, m, name));
   if (emailed) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
   await syncContact(email, name);
-  return { ok: true, file: magnetFile(m), emailed };
+  return { ok: true, file: magnetDownload(m), emailed };
 }
 
 /** Emails a calculator's results. Rows come from the visitor's browser, so they are short plain text only. */
@@ -177,23 +191,28 @@ export async function emailPlan(_prev: LeadState, fd: FormData): Promise<LeadSta
   if (s.error) return { error: s.error };
   const email = clean(get("email"), 200).toLowerCase();
   if (!EMAIL_RE.test(email)) return { error: "Please enter a valid email address." };
+  const n = nameFrom(fd);
+  if (n.error) return { error: n.error };
+  const name = n.name!;
   const { parsePlan, planQuery, buildPlan } = await import("@/lib/move-plan");
   const plan = parsePlan(Object.fromEntries(new URLSearchParams(get("plan"))));
   if (!plan) return { error: "Something went wrong. Please refresh the page and try again." };
   const q = planQuery(plan);
+  const k = signKey(`plan:${q}`);
+  const links = { pdf: `/my-move-plan/download/?${q}&k=${k}`, ics: plan.when ? `/my-move-plan/calendar/?${q}&k=${k}` : undefined };
   const built = await buildPlan(plan);
   if (!built.total) return { error: "We couldn't build a plan for this choice yet. Please try another." };
   const dup = await prisma.lead.findFirst({ where: { kind: "PLAN", email, magnet: q, createdAt: { gte: new Date(Date.now() - 86400_000) } }, select: { id: true } });
-  if (dup) return { ok: true, emailed: true };
+  if (dup) return { ok: true, emailed: true, ...links };
   const lead = await prisma.lead.create({
-    data: { kind: "PLAN", email, magnet: q, toCountry: plan.to, moveWindow: plan.when || null, updatesConsent: true, sourcePath: sourcePath(fd), ipHash: s.ip },
+    data: { kind: "PLAN", email, name, magnet: q, toCountry: plan.to, moveWindow: plan.when || null, updatesConsent: true, sourcePath: sourcePath(fd), ipHash: s.ip },
   });
   const { planEmail } = await import("@/lib/email-templates");
   const { absoluteUrl } = await import("@/lib/site");
-  const emailed = await sendEmail(planEmail(email, absoluteUrl(`/my-move-plan/?${q}`), built.phases.map((p) => ({ title: p.title, when: p.when, items: p.tasks.map((t) => ({ title: `${t.title} (${t.due.toLowerCase()})`, url: t.guides[0]?.href ?? t.tool?.href ?? `/my-move-plan/?${q}` })) }))));
+  const emailed = await sendEmail(planEmail(email, name, absoluteUrl(links.pdf), absoluteUrl(`/my-move-plan/?${q}`), built.phases.map((p) => ({ title: p.title, when: p.when, items: p.tasks.map((t) => ({ title: `${t.title} (${t.due.toLowerCase()})`, url: t.guides[0]?.href ?? t.tool?.href ?? `/my-move-plan/?${q}` })) }))));
   if (emailed) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
-  await syncContact(email);
-  return { ok: true, emailed };
+  await syncContact(email, name);
+  return { ok: true, emailed, ...links };
 }
 
 /** Joins a journey's email course: step 1 now, then one step a week. */
@@ -204,17 +223,20 @@ export async function joinCourse(_prev: LeadState, fd: FormData): Promise<LeadSt
   if (s.error) return { error: s.error };
   const email = clean(get("email"), 200).toLowerCase();
   if (!EMAIL_RE.test(email)) return { error: "Please enter a valid email address." };
+  const n = nameFrom(fd);
+  if (n.error) return { error: n.error };
+  const name = n.name!;
   const { getCluster } = await import("@/lib/clusters");
   const c = getCluster(get("journey"));
   if (!c) return { error: "Something went wrong. Please refresh the page and try again." };
   const existing = await prisma.courseEnrollment.findUnique({ where: { email_journey: { email, journey: c.slug } } });
   if (existing?.active) return { ok: true, emailed: true };
-  await prisma.lead.create({ data: { kind: "COURSE", email, magnet: c.slug, updatesConsent: true, sourcePath: sourcePath(fd), ipHash: s.ip } });
+  await prisma.lead.create({ data: { kind: "COURSE", email, name, magnet: c.slug, updatesConsent: true, sourcePath: sourcePath(fd), ipHash: s.ip } });
   const e = existing
     ? await prisma.courseEnrollment.update({ where: { id: existing.id }, data: { active: true, sent: 0, nextSendAt: new Date(), finishedAt: null } })
     : await prisma.courseEnrollment.create({ data: { email, journey: c.slug, nextSendAt: new Date() } });
   const { sendNext } = await import("@/lib/course");
   const emailed = await sendNext(e);
-  await syncContact(email);
+  await syncContact(email, name);
   return { ok: true, emailed };
 }

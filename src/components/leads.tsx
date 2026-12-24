@@ -123,7 +123,7 @@ export function UpdatesForm({ to, dark, stack, label = "Get our free Relocation 
     return (
       <div className={`text-sm ${dark ? "text-emerald-300" : "text-emerald-700"}`}>
         <p className="flex items-center gap-2 font-medium"><CheckCircle2 className="h-4 w-4" /> You&apos;re on the list. Your welcome gift:</p>
-        <a href={state.file ?? "/downloads/plantorelocate-relocation-planner.pdf"} download className={`mt-2 inline-flex items-center gap-2 rounded-full px-4 py-2 font-semibold ${dark ? "bg-white text-navy-900" : "bg-navy-900 text-white"}`}>
+        <a href={state.file} download className={`mt-2 inline-flex items-center gap-2 rounded-full px-4 py-2 font-semibold ${dark ? "bg-white text-navy-900" : "bg-navy-900 text-white"}`}>
           <Download className="h-4 w-4" /> The Relocation Planner (PDF)
         </a>
       </div>
@@ -135,6 +135,8 @@ export function UpdatesForm({ to, dark, stack, label = "Get our free Relocation 
       {to && <input type="hidden" name="to" value={to} />}
       <label className={`text-sm font-medium ${dark ? "text-white" : "text-slate-800"}`} htmlFor={`${formId}-${path}`}>{label}</label>
       <div className={`mt-2 flex flex-col gap-2 ${stack ? "" : "sm:flex-row"}`}>
+        <input name="name" required minLength={2} maxLength={80} autoComplete="given-name" placeholder="First name" aria-label="First name"
+          className={`min-w-0 rounded-full border px-4 py-2.5 text-sm outline-none focus:ring-2 ${stack ? "" : "sm:w-32"} ${dark ? "border-white/15 bg-white/5 text-white placeholder:text-slate-500 focus:ring-white/20" : "border-slate-200 bg-white text-slate-900 focus:ring-navy-700/15"}`} />
         <input id={`${formId}-${path}`} name="email" type="email" required maxLength={200} autoComplete="email" placeholder="you@example.com"
           className={`min-w-0 flex-1 rounded-full border px-4 py-2.5 text-sm outline-none focus:ring-2 ${dark ? "border-white/15 bg-white/5 text-white placeholder:text-slate-500 focus:ring-white/20" : "border-slate-200 bg-white text-slate-900 focus:ring-navy-700/15"}`} />
         <button disabled={pending} className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-600 disabled:opacity-60">

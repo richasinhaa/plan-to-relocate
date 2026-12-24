@@ -1,5 +1,6 @@
 import { absoluteUrl } from "@/lib/site";
-import { MAGNETS, magnetFile, type Magnet } from "@/lib/magnets";
+import { MAGNETS, type Magnet } from "@/lib/magnets";
+import { magnetDownload } from "@/lib/magnet-links";
 import { unsubscribeUrl } from "@/lib/email";
 
 export type Email = { to: string; subject: string; html: string; text: string };
@@ -29,7 +30,7 @@ const others = (except: string) =>
 
 /** Sent when someone asks for a free checklist (also the welcome email for newsletter signups). */
 export function checklistEmail(to: string, m: Magnet, name?: string | null): Email {
-  const url = absoluteUrl(magnetFile(m));
+  const url = absoluteUrl(magnetDownload(m));
   return {
     to,
     subject: `Your free ${m.short} is here`,
@@ -71,7 +72,7 @@ export function resultsEmail(to: string, tool: { title: string; path: string }, 
 <table style="width:100%;border-collapse:collapse;font-size:14px">${table}</table>
 <p style="font-size:12px;color:#64748b">Estimates based on the figures you entered. General information only, not financial advice.</p>
 <p style="margin:22px 0">${button(url, "Open the calculator again")}</p>
-<p><b>Free with your results:</b> the ${esc(m.title)}. <a href="${esc(absoluteUrl(magnetFile(m)))}" style="color:#0b2a4a">Download the PDF</a>.</p>
+<p><b>Free with your results:</b> the ${esc(m.title)}. <a href="${esc(absoluteUrl(magnetDownload(m)))}" style="color:#0b2a4a">Download the PDF</a>.</p>
 <p style="margin-bottom:0">Happy planning,<br>The PlanToRelocate team</p>`),
     text: `Your results from the ${tool.title}
 
@@ -80,7 +81,7 @@ ${rows.map((r) => `${r.label}: ${r.value}`).join("\n")}
 
 Estimates based on the figures you entered. General information only.
 Open the calculator again: ${url}
-Free ${m.title}: ${absoluteUrl(magnetFile(m))}
+Free ${m.title}: ${absoluteUrl(magnetDownload(m))}
 
 Unsubscribe: ${unsubscribeUrl(to)}`,
   };
@@ -96,7 +97,7 @@ export function romiEmail(to: string, name: string, place: string, guides: { tit
 <p>Thanks for chatting with Romi. Here's more on <b>${esc(place)}</b> to keep your plans moving.</p>
 ${list ? `<p><b>Our guides to read next:</b></p><ul style="padding-left:18px;margin:0">${list}</ul>` : ""}
 <p style="margin-top:20px"><b>Free for you:</b> the ${esc(m.title)}, ${m.pages} printable pages.</p>
-<p style="margin:18px 0">${button(absoluteUrl(magnetFile(m)), "Download the PDF")}</p>
+<p style="margin:18px 0">${button(absoluteUrl(magnetDownload(m)), "Download the PDF")}</p>
 <p>If you have a specific question, just reply to this email: a real person on our team reads every reply.</p>
 <p style="margin-bottom:0">Happy planning,<br>Romi and the PlanToRelocate team</p>`),
     text: `${first(name) ? `Hi ${first(name)},` : "Hi there,"}
@@ -105,7 +106,7 @@ Thanks for chatting with Romi. Here's more on ${place}.
 
 ${guides.map((g) => `- ${g.title}: ${absoluteUrl(g.url)}`).join("\n")}
 
-Free ${m.title}: ${absoluteUrl(magnetFile(m))}
+Free ${m.title}: ${absoluteUrl(magnetDownload(m))}
 
 Reply to this email with any question.
 Romi and the PlanToRelocate team
@@ -118,7 +119,7 @@ type Link = { title: string; url: string };
 const linkList = (items: Link[]) => items.map((g) => `<li style="margin:6px 0"><a href="${esc(absoluteUrl(g.url))}" style="color:#0b2a4a;font-weight:600">${esc(g.title)}</a></li>`).join("");
 
 /** A My move plan, sent to the visitor who built it: guides grouped by when they matter, with a link back to the live plan. */
-export function planEmail(to: string, planUrl: string, phases: { title: string; when: string; items: Link[] }[]): Email {
+export function planEmail(to: string, name: string, pdfUrl: string, planUrl: string, phases: { title: string; when: string; items: Link[] }[]): Email {
   const blocks = phases
     .map((p) => `<p style="margin:22px 0 4px"><b>${esc(p.title)}</b> <span style="color:#64748b">· ${esc(p.when)}</span></p><ul style="padding-left:18px;margin:0">${linkList(p.items)}</ul>`)
     .join("");
@@ -126,15 +127,19 @@ export function planEmail(to: string, planUrl: string, phases: { title: string; 
   return {
     to,
     subject: "Your move plan, step by step",
-    html: layout(to, `<p style="margin-top:0">Hi there,</p>
-<p>Here's the move plan you built on PlanToRelocate: ${total} things to do, in order, each linked to the guide that explains how. Open it any time to tick off what you've done (your ticks are kept on the device you use).</p>
-<p style="margin:22px 0">${button(planUrl, "Open my plan")}</p>
+    html: layout(to, `<p style="margin-top:0">${hi(name)}</p>
+<p>Here's the move plan you built on PlanToRelocate: ${total} things to do, in order, each with the steps to take and a guide that explains how.</p>
+<p style="margin:22px 0">${button(pdfUrl, "Download my plan (PDF)")}</p>
+<p>You can also <a href="${esc(planUrl)}" style="color:#0b2a4a">open your plan online</a> and tick things off as you go (your ticks are kept on the device you use).</p>
 ${blocks}
 <p style="margin-top:24px">Rules and costs change, so every guide shows when it was last checked. Got a question? Just reply to this email.</p>
 <p style="margin-bottom:0">Happy planning,<br>The PlanToRelocate team</p>`),
-    text: `Hi there,
+    text: `${name ? `Hi ${name},` : "Hi there,"}
 
-Here's the move plan you built on PlanToRelocate: ${planUrl}
+Here's the move plan you built on PlanToRelocate.
+
+Download it (PDF): ${pdfUrl}
+Open it online: ${planUrl}
 
 ${phases.map((p) => `${p.title} (${p.when})\n${p.items.map((g) => `- ${g.title}: ${absoluteUrl(g.url)}`).join("\n")}`).join("\n\n")}
 

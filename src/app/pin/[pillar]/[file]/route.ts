@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/db";
+import { CLUSTERS } from "@/lib/clusters";
 import { renderPin } from "@/lib/pin";
 import { pillarBySlug } from "@/lib/site";
 
@@ -16,13 +17,23 @@ export async function GET(_req: Request, { params }: { params: Promise<{ pillar:
   if (!info || !file.endsWith(".png")) return new Response("Not found", { status: 404 });
   const a = await prisma.article.findUnique({
     where: { pillar_slug: { pillar: info.pillar, slug } },
-    select: { title: true, status: true, featuredImageId: true },
+    select: { title: true, status: true, featuredImageId: true, countries: { select: { name: true } }, cities: { select: { country: { select: { name: true } } } } },
   });
   if (!a || a.status !== "PUBLISHED") return new Response("Not found", { status: 404 });
-  const key = `${info.pillar}/${slug}|${a.title}|${a.featuredImageId ?? ""}`;
+  // A guide about one country says so on the pin; a guide covering several doesn't name any.
+  // Linked countries first; otherwise the country journey the guide belongs to, when that journey is one country.
+  let names = [...new Set([...a.countries.map((c) => c.name), ...a.cities.map((c) => c.country.name)])];
+  if (!names.length) {
+    const ref = `${pillar}/${slug}`;
+    const homes = CLUSTERS.filter((c) => c.kind === "destination" && c.stages.some((st) => st.articles.includes(ref)));
+    const slugs = [...new Set(homes.flatMap((c) => c.countries ?? []))];
+    if (slugs.length === 1) names = (await prisma.country.findMany({ where: { slug: slugs[0] }, select: { name: true } })).map((c) => c.name);
+  }
+  const country = names.length === 1 ? names[0] : null;
+  const key = `${info.pillar}/${slug}|${a.title}|${a.featuredImageId ?? ""}|${country ?? ""}`;
   let body = cache.get(key);
   if (!body) {
-    body = await (await renderPin({ title: a.title, category: info.title, imageId: a.featuredImageId })).arrayBuffer();
+    body = await (await renderPin({ title: a.title, category: info.title, country, imageId: a.featuredImageId })).arrayBuffer();
     cache.set(key, body);
     if (cache.size > KEEP) cache.delete(cache.keys().next().value!);
   }

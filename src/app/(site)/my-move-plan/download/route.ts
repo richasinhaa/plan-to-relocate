@@ -2,6 +2,7 @@ import { PDFDocument, StandardFonts, rgb, type PDFFont, type PDFPage } from "pdf
 import { CLUSTERS } from "@/lib/clusters";
 import { ORIGINS, buildPlan, parsePlan, planQuery } from "@/lib/move-plan";
 import { absoluteUrl } from "@/lib/site";
+import { checkKey } from "@/lib/signed";
 
 export const dynamic = "force-dynamic";
 
@@ -42,6 +43,8 @@ function wrap(text: string, font: PDFFont, size: number, width: number): string[
 export async function GET(req: Request) {
   const plan = parsePlan(Object.fromEntries(new URL(req.url).searchParams));
   if (!plan) return new Response("Not found", { status: 404 });
+  // Only with the key we give after the name-and-email form (and in the plan email).
+  if (!checkKey(`plan:${planQuery(plan)}`, new URL(req.url).searchParams.get("k"))) return Response.redirect(new URL(`/my-move-plan/?${planQuery(plan)}#get-plan`, req.url), 302);
   const built = await buildPlan(plan);
   if (!built.total) return new Response("Not found", { status: 404 });
 
