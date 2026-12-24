@@ -6,6 +6,7 @@ import { prisma } from "@/lib/db";
 import { can, requireUser } from "@/lib/auth";
 import { audit, bool, countInternalLinks, json, optStr, reviewByFrom, SLUG_RE, str } from "@/lib/admin";
 import { slugify } from "@/lib/markdown";
+import { pingIndexNow } from "@/lib/indexnow";
 import { MIN_ARTICLES_FOR_HUB, MIN_ARTICLE_WORDS, PILLARS, pillarInfo } from "@/lib/site";
 
 type SourceRow = { title: string; publisher: string; url: string; sourceType: string; accessedOn: string };
@@ -71,6 +72,7 @@ async function publishNow(id: string, userId: string) {
     },
   });
   await audit(userId, "article.publish", "Article", id);
+  await pingIndexNow([`/${pillarInfo(a.pillar).slug}/${a.slug}/`, `/${pillarInfo(a.pillar).slug}/`, "/llms.txt"]);
 
   // Open the section automatically once it has enough published articles and an intro.
   let note = "";
@@ -169,6 +171,7 @@ export async function saveArticle(fd: FormData) {
   }
 
   await prisma.revision.create({ data: { articleId: article.id, body: article.body, title: article.title, substantive, createdById: user.id, note: optStr(fd, "note") } });
+  if (substantive && article.status === "PUBLISHED") await pingIndexNow([`/${pillarInfo(article.pillar).slug}/${article.slug}/`]);
   if (fd.get("intent") === "publish" && can.publish(user.role) && article.status !== "PUBLISHED") {
     await audit(user.id, existing ? "article.update" : "article.create", "Article", article.id);
     await publishNow(article.id, user.id);

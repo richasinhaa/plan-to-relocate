@@ -67,6 +67,15 @@ function splitBody(body: string): [string, string] {
   return [lines.slice(0, mid).join("\n"), lines.slice(mid).join("\n")];
 }
 
+/** Markdown to plain text for structured data: drops link targets, emphasis and list marks. */
+function plainText(md: string): string {
+  return md
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/[*_`#>]+/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 export default async function ArticlePage({ params }: Props) {
   const { pillar, slug } = await params;
   const d = await load(pillar, slug);
@@ -245,6 +254,15 @@ export default async function ArticlePage({ params }: Props) {
         </section>
       )}
 
+      {faqs.length > 0 && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plainText(f.a) } })),
+          }}
+        />
+      )}
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -252,6 +270,13 @@ export default async function ArticlePage({ params }: Props) {
           headline: a.title,
           image: a.featuredImage ? [absoluteUrl(a.featuredImage.url)] : undefined,
           description: a.metaDescription ?? undefined,
+          keywords: a.keyword ? [a.keyword.keyword, ...a.keyword.secondary].join(", ") : undefined,
+          articleSection: d.info.title,
+          inLanguage: "en-US",
+          about:
+            a.countries.length + a.cities.length
+              ? [...a.countries.map((c) => ({ "@type": "Country", name: c.name })), ...a.cities.map((c) => ({ "@type": "City", name: c.name }))]
+              : undefined,
           datePublished: a.publishedAt?.toISOString(),
           dateModified: (updated ?? a.updatedAt).toISOString(),
           mainEntityOfPage: absoluteUrl(path),
