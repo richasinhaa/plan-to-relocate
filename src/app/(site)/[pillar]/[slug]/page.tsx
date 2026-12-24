@@ -156,8 +156,6 @@ export default async function ArticlePage({ params }: Props) {
               )}
               <PinterestSave
                 href={pinSave}
-                title={a.title}
-                url={url}
                 className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-[#E60023] py-1.5 pl-1.5 pr-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-[#ad081b] sm:right-4 sm:top-4"
               />
               {a.featuredImage.credit && <figcaption className="mt-2 text-xs text-slate-500">Image: {a.featuredImage.credit}</figcaption>}
