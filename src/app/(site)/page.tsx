@@ -135,7 +135,6 @@ export default async function HomePage() {
   // Each country journey's card photo: the image chosen for its first country in admin.
   const journeyCards = destinationJourneys.map((j) => ({ ...j, image: images[`country:${CLUSTERS.find((c) => c.slug === j.slug)?.countries?.[0]}`] ?? null }));
   const otherJourneys = series.filter((j) => j.kind !== "destination");
-  const coverage = countries.map((c) => COUNTRY_SHORT[c.slug] ?? c.name);
 
   return (
     <>
@@ -197,16 +196,11 @@ export default async function HomePage() {
 
         <Container className="pb-8 pt-7 sm:pb-14 sm:pt-20">
           <div className="max-w-2xl">
-            <div className="text-xs font-bold uppercase tracking-[0.14em] text-navy-700 sm:text-sm">{series.length ? "Plan · Prepare · Move · Build a life" : "The international relocation platform"}</div>
-            <h1 className="mt-3 text-[2.35rem] font-bold leading-[1.04] tracking-tight text-navy-950 sm:text-6xl">{series.length ? "Your guided path to a new life abroad" : "Plan, move and settle abroad with confidence"}</h1>
+            <div className="text-xs font-bold uppercase tracking-[0.14em] text-navy-700 sm:text-sm">The international relocation platform</div>
+            {/* The hero headline stays the same: change the description below if the offer changes, never the headline. */}
+            <h1 className="mt-3 text-[2.35rem] font-bold leading-[1.04] tracking-tight text-navy-950 sm:text-6xl">Plan, move and settle abroad with confidence</h1>
             <p className="mt-4 max-w-xl text-[1.05rem] leading-relaxed text-slate-700 sm:mt-5 sm:text-lg">
-              {series.length ? (
-                <>
-                  <span className="sm:hidden">Pick your country and follow its seven stages, from deciding to settling in. Every guide is sourced and dated.</span>
-                  <span className="max-sm:hidden">Choose your country and follow its journey through seven clear stages, from deciding if it&apos;s right for you to building a life there. Every guide is researched from official sources, with dated figures, and answers its own question if you only need one.</span>
-                </>
-              )
-                : `Practical guides, official cost figures, free calculators and checked services for your move to ${coverage.length > 1 ? `${coverage.slice(0, -1).join(", ")} and ${coverage.at(-1)}` : "your next country"}.`}
+              Practical guides, official cost figures, free calculators and checked services, with a step-by-step journey from deciding where to go to settling in.
             </p>
             {series.length > 0 && (
               <div className="mt-6 grid grid-cols-2 gap-2.5 sm:mt-7 sm:flex sm:flex-wrap sm:items-center sm:gap-3">
