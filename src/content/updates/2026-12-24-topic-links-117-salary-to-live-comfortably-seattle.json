@@ -1,0 +1,12 @@
+{
+  "article": "117-salary-to-live-comfortably-seattle",
+  "date": "2026-12-24",
+  "note": "Internal links: old series pages now point to their topic series",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "[salary to live comfortably series](/guides/salary-to-live-comfortably/)",
+      "to": "[salary to live comfortably series](/cost-of-living/#salary-you-need-city-by-city)"
+    }
+  ]
+}

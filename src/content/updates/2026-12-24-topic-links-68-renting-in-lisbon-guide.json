@@ -1,0 +1,12 @@
+{
+  "article": "68-renting-in-lisbon-guide",
+  "date": "2026-12-24",
+  "note": "Internal links: old series pages now point to their topic series",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "[renting abroad series](/guides/renting-abroad/)",
+      "to": "[renting abroad series](/housing/)"
+    }
+  ]
+}

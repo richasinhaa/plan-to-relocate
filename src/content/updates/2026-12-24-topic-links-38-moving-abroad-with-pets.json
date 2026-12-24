@@ -1,0 +1,12 @@
+{
+  "article": "38-moving-abroad-with-pets",
+  "date": "2026-12-24",
+  "note": "Internal links: old series pages now point to their topic series",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "[planning an international move](/guides/planning-an-international-move/)",
+      "to": "[planning an international move](/relocation/#planning-and-checklists)"
+    }
+  ]
+}

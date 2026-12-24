@@ -1,0 +1,12 @@
+{
+  "article": "70-buy-or-rent-after-moving-abroad",
+  "date": "2026-12-24",
+  "note": "Internal links: old series pages now point to their topic series",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "[Renting abroad](/guides/renting-abroad/)",
+      "to": "[Renting abroad](/housing/)"
+    }
+  ]
+}

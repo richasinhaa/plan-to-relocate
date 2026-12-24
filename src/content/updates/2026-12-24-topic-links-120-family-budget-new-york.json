@@ -1,0 +1,12 @@
+{
+  "article": "120-family-budget-new-york",
+  "date": "2026-12-24",
+  "note": "Internal links: old series pages now point to their topic series",
+  "linksOnly": true,
+  "replacements": [
+    {
+      "from": "[salary to live comfortably](/guides/salary-to-live-comfortably/)",
+      "to": "[salary to live comfortably](/cost-of-living/#salary-you-need-city-by-city)"
+    }
+  ]
+}
