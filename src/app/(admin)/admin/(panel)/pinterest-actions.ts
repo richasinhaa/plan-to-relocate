@@ -27,16 +27,15 @@ async function pinOne(id: string) {
   await prisma.pinterestPin.create({ data: { articleId: a.id, via: "api", board: p.title, pinId } });
 }
 
-/** Pin one guide now, on the board named after its category. */
-export async function pinGuide(fd: FormData) {
+/** Pin one guide now, on the board named after its category. The card updates from the reply, without a reload. */
+export async function pinGuideNow(id: string): Promise<{ ok: true; at: string } | { ok: false; error: string }> {
   await requireUser(can.publish);
-  const id = String(fd.get("id") ?? "");
   try {
     await pinOne(id);
+    return { ok: true, at: new Date().toISOString() };
   } catch (e) {
-    back(`error=${encodeURIComponent((e as Error).message)}#g-${id}`);
+    return { ok: false, error: (e as Error).message };
   }
-  back(`pinned=1#g-${id}`);
 }
 
 /** Pin the guides never pinned yet, newest first, a batch at a time (Pinterest limits how fast pins can be made). */

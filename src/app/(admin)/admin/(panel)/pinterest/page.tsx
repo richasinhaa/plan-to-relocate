@@ -4,8 +4,8 @@ import { prisma } from "@/lib/db";
 import { pinPath } from "@/lib/pin-links";
 import { connection, pinterestConfigured } from "@/lib/pinterest";
 import { pillarInfo, PILLARS } from "@/lib/site";
-import { formatDate } from "@/lib/format";
-import { disconnectPinterest, pinGuide, pinMissing } from "../pinterest-actions";
+import { disconnectPinterest, pinMissing } from "../pinterest-actions";
+import { PinCardActions } from "./pin-card-actions";
 
 const field = "mt-1 block w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-base sm:text-sm";
 
@@ -19,7 +19,7 @@ export default async function PinterestPage({ searchParams }: { searchParams: Pr
   const configured = pinterestConfigured();
   const articles = await prisma.article.findMany({
     where: { status: "PUBLISHED", noindex: false },
-    orderBy: { publishedAt: "desc" },
+    orderBy: [{ publishedAt: "desc" }, { id: "asc" }],
     select: { id: true, slug: true, pillar: true, title: true, metaDescription: true, featuredImageId: true },
   });
   const withImage = articles.filter((a) => a.featuredImageId).length;
@@ -118,20 +118,7 @@ export default async function PinterestPage({ searchParams }: { searchParams: Pr
             <div key={a.id} id={`g-${a.id}`} className="scroll-mt-24 overflow-hidden rounded-2xl border border-slate-200 bg-white">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={img} alt={a.title} loading="lazy" width={1000} height={1500} className="aspect-[2/3] w-full bg-slate-100 object-cover" />
-              <div className="flex gap-2 p-2.5">
-                {conn ? (
-                  <form action={pinGuide} className="flex-1">
-                    <input type="hidden" name="id" value={a.id} />
-                    <button className="w-full rounded-full bg-[#E60023] px-3 py-2 text-center text-xs font-semibold text-white">{c ? "Pin again" : "Pin"}</button>
-                  </form>
-                ) : (
-                  <a href={`/admin/pinterest-save/?id=${a.id}`} target="_blank" rel="noopener noreferrer" className="flex-1 rounded-full bg-[#E60023] px-3 py-2 text-center text-xs font-semibold text-white">Save</a>
-                )}
-                <a href={img} download className="flex-1 rounded-full border border-slate-300 px-3 py-2 text-center text-xs font-semibold">Download</a>
-              </div>
-              <p className={`px-2.5 pb-2 text-[11px] ${c ? "font-semibold text-emerald-700" : "text-slate-400"}`}>
-                {c ? `Pinned ${c.n}× · last ${c.last ? formatDate(c.last) : ""}` : "Not pinned yet"} · {p.title}
-              </p>
+              <PinCardActions id={a.id} img={img} board={p.title} connected={Boolean(conn)} count={c?.n ?? 0} last={c?.last?.toISOString() ?? null} />
               {!a.featuredImageId && <p className="px-2.5 pb-2.5 text-[11px] text-amber-700">No photo yet: add one for a better pin.</p>}
             </div>
           );
