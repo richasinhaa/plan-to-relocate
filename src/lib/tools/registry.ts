@@ -2,6 +2,12 @@ export type ToolInfo = { slug: string; name: string; short: string; description:
 
 export const TOOLS: ToolInfo[] = [
   {
+    slug: "where-should-i-move-quiz",
+    name: "Where Should I Move? Quiz",
+    short: "Eight questions, a shortlist of countries that fit you",
+    description: "Answer eight questions about work, budget, family, climate and language to rank ten countries against official data on prices, jobs, safety, healthcare and the years to settle.",
+  },
+  {
     slug: "salary-living-expense-calculator",
     name: "Salary & Living-Expense Calculator",
     short: "See how far a salary goes after rent and bills",

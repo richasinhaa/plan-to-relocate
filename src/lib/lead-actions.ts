@@ -277,3 +277,52 @@ export async function requestSignIn(_prev: LeadState, fd: FormData): Promise<Lea
   if (!emailed) return { error: "We couldn't send the email just now. Please try again in a few minutes." };
   return { ok: true, emailed };
 }
+
+export type QuizState = { ok?: boolean; error?: string; emailed?: boolean };
+
+/** Sends the full "Where should I move?" report: every country ranked, with the reasons. Saved to the account too. */
+export async function emailQuiz(_prev: QuizState, fd: FormData): Promise<QuizState> {
+  const get = (k: string) => String(fd.get(k) ?? "").trim();
+  const s = await screen(fd, 3000);
+  if (s.silent) return { ok: true };
+  if (s.error) return { error: s.error };
+  const email = clean(get("email"), 200).toLowerCase();
+  if (!EMAIL_RE.test(email)) return { error: "Please enter a valid email address." };
+  const n = nameFrom(fd);
+  if (n.error) return { error: n.error };
+  const { cleanAnswers, rankCountries } = await import("@/lib/tools/quiz");
+  const answers = cleanAnswers(get("answers"));
+  if (!answers) return { error: "Something went wrong. Please answer the questions again." };
+  const ranked = rankCountries(answers);
+  const lead = await prisma.lead.create({
+    data: {
+      kind: "QUIZ", email, name: n.name, updatesConsent: true, toCountry: ranked[0]?.slug ?? null,
+      notes: ranked.map((c, i) => `${i + 1}. ${c.name} ${c.score}%`).join("\n").slice(0, 1500),
+      sourcePath: sourcePath(fd), ipHash: s.ip,
+    },
+  });
+  await saveQuizToAccount(email, answers, ranked);
+  const { quizEmail } = await import("@/lib/email-templates");
+  const emailed = await sendEmail(quizEmail(email, n.name!, ranked));
+  if (emailed) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
+  await syncContact(email, n.name);
+  return { ok: true, emailed };
+}
+
+async function saveQuizToAccount(email: string, answers: unknown, ranked: { slug: string; name: string; score: number }[]) {
+  const { currentReader } = await import("@/lib/reader");
+  const r = await currentReader();
+  if (!r || r.email !== email) return;
+  await prisma.reader.update({ where: { id: r.id }, data: { quiz: { answers, top: ranked.slice(0, 5).map(({ slug, name, score }) => ({ slug, name, score })), at: new Date().toISOString() } as object } });
+}
+
+/** A signed-in reader's quiz is saved as soon as they finish it. */
+export async function saveQuiz(raw: string): Promise<void> {
+  const { currentReader } = await import("@/lib/reader");
+  const r = await currentReader();
+  if (!r) return;
+  const { cleanAnswers, rankCountries } = await import("@/lib/tools/quiz");
+  const answers = cleanAnswers(raw);
+  if (!answers) return;
+  await saveQuizToAccount(r.email, answers, rankCountries(answers));
+}

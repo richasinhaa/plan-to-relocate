@@ -1,0 +1,1051 @@
+{
+ "checkedOn": "2026-12-26",
+ "countries": {
+  "united-states": {
+   "name": "USA",
+   "the": "the USA",
+   "journey": "moving-to-the-usa",
+   "priceLevel": 152.0,
+   "unemployment": 4.2,
+   "homicide": 5.76,
+   "homicideYear": 2023,
+   "topTax": 43.65,
+   "utc": -5,
+   "climate": {
+    "city": "New York",
+    "cold": 0.9,
+    "coldMonth": "Jan",
+    "warm": 25.3,
+    "warmMonth": "Jul",
+    "rainDays": 100.4,
+    "sun": null
+   },
+   "health": [
+    0.2,
+    null,
+    "No public healthcare for working-age newcomers: cover usually comes through your employer"
+   ],
+   "schools": [
+    1,
+    "Public K-12 schools are free for all resident children",
+    null
+   ],
+   "settle": [
+    0.35,
+    null,
+    "No set time to a green card: employment-based routes depend on sponsors and annual limits"
+   ],
+   "english": 1,
+   "englishLine": "Daily life and work in English",
+   "englishWatch": null,
+   "search": [
+    0.1,
+    null
+   ],
+   "remote": [
+    0.1,
+    null
+   ],
+   "self": [
+    0.25,
+    null
+   ],
+   "eu": false
+  },
+  "canada": {
+   "name": "Canada",
+   "the": "Canada",
+   "journey": "moving-to-canada",
+   "priceLevel": 151.3,
+   "unemployment": 6.9,
+   "homicide": 1.98,
+   "homicideYear": 2023,
+   "topTax": 53.53,
+   "utc": -5,
+   "climate": {
+    "city": "Toronto",
+    "cold": -3.5,
+    "coldMonth": "Jan",
+    "warm": 22.5,
+    "warmMonth": "Jul",
+    "rainDays": 104.6,
+    "sun": null
+   },
+   "health": [
+    0.8,
+    "Public provincial health insurance for work-permit holders",
+    "British Columbia has a wait of up to 3 months for public cover"
+   ],
+   "schools": [
+    0.8,
+    "Public school is free for children of most work-permit holders (set by each province)",
+    null
+   ],
+   "settle": [
+    1,
+    "Permanent residence through Express Entry, even from abroad; citizenship after 3 years of physical presence",
+    null
+   ],
+   "english": 0.95,
+   "englishLine": "English everywhere outside Quebec (87% can converse in it, 2021 Census)",
+   "englishWatch": null,
+   "search": [
+    1,
+    "Express Entry doesn't need a job offer"
+   ],
+   "remote": [
+    0.1,
+    null
+   ],
+   "self": [
+    0.3,
+    null
+   ],
+   "eu": false
+  },
+  "united-kingdom": {
+   "name": "UK",
+   "the": "the UK",
+   "journey": "moving-to-the-uk",
+   "priceLevel": 150.6,
+   "unemployment": 4.8,
+   "homicide": 1.12,
+   "homicideYear": 2021,
+   "topTax": 45.0,
+   "utc": 0,
+   "climate": {
+    "city": "London",
+    "cold": 5.6,
+    "coldMonth": "Jan",
+    "warm": 19.0,
+    "warmMonth": "Jul",
+    "rainDays": 111.6,
+    "sun": 1674.8
+   },
+   "health": [
+    1,
+    "NHS care for the length of your visa, paid through the Immigration Health Surcharge (£1,035 a year for most work visas)",
+    null
+   ],
+   "schools": [
+    1,
+    "State schools are free for children of work-visa holders",
+    null
+   ],
+   "settle": [
+    0.25,
+    null,
+    "From January 27, 2027, most Skilled Workers wait 10 years for settlement, up from 5"
+   ],
+   "english": 1,
+   "englishLine": "Daily life and work in English",
+   "englishWatch": null,
+   "search": [
+    0.4,
+    "High Potential Individual visa (only for graduates of listed top universities)"
+   ],
+   "remote": [
+    0.1,
+    null
+   ],
+   "self": [
+    0.4,
+    "Innovator Founder visa (needs an endorsement)"
+   ],
+   "eu": false
+  },
+  "ireland": {
+   "name": "Ireland",
+   "the": "Ireland",
+   "journey": "moving-to-europe",
+   "priceLevel": 176.3,
+   "unemployment": 4.6,
+   "homicide": 0.65,
+   "homicideYear": 2023,
+   "topTax": 48.0,
+   "utc": 0,
+   "climate": {
+    "city": "Dublin",
+    "cold": 5.2,
+    "coldMonth": "Jan",
+    "warm": 15.4,
+    "warmMonth": "Jul",
+    "rainDays": 137.1,
+    "sun": null
+   },
+   "health": [
+    0.9,
+    "Public hospital care once you live in Ireland (GP visits are usually paid)",
+    null
+   ],
+   "schools": [
+    1,
+    "Primary and secondary school is free for legally resident children",
+    null
+   ],
+   "settle": [
+    0.8,
+    "Critical Skills holders can switch to Stamp 4 after 21 months; citizenship after 5 years",
+    null
+   ],
+   "english": 1,
+   "englishLine": "English is the everyday language",
+   "englishWatch": null,
+   "search": [
+    0.1,
+    null
+   ],
+   "remote": [
+    0.1,
+    null
+   ],
+   "self": [
+    0.5,
+    "Start-up Entrepreneur Programme (STEP)"
+   ],
+   "eu": true
+  },
+  "netherlands": {
+   "name": "Netherlands",
+   "the": "the Netherlands",
+   "journey": "moving-to-europe",
+   "priceLevel": 143.3,
+   "unemployment": 3.9,
+   "homicide": 0.69,
+   "homicideYear": 2023,
+   "topTax": 49.5,
+   "utc": 1,
+   "climate": {
+    "city": "Amsterdam",
+    "cold": 3.8,
+    "coldMonth": "Jan",
+    "warm": 18.1,
+    "warmMonth": "Jul",
+    "rainDays": 133.2,
+    "sun": 1779.9
+   },
+   "health": [
+    0.75,
+    "Compulsory basic health insurance from a private insurer, with an income-related allowance",
+    null
+   ],
+   "schools": [
+    1,
+    "No fees at primary or secondary school (a voluntary parent contribution may be asked)",
+    null
+   ],
+   "settle": [
+    0.65,
+    "Permanent residence and citizenship after 5 years, with a Dutch civic integration exam",
+    null
+   ],
+   "english": 0.55,
+   "englishLine": null,
+   "englishWatch": "Dutch is the official language, though 93% of adults know a foreign language, mostly English (Eurostat, 2022). Settling needs A2 Dutch",
+   "search": [
+    0.35,
+    "Orientation year (only for recent graduates of top universities or Dutch universities)"
+   ],
+   "remote": [
+    0.2,
+    null
+   ],
+   "self": [
+    0.7,
+    "Self-employed residence permit (points-based) and a start-up permit"
+   ],
+   "eu": true
+  },
+  "germany": {
+   "name": "Germany",
+   "the": "Germany",
+   "journey": "moving-to-europe",
+   "priceLevel": 133.1,
+   "unemployment": 3.7,
+   "homicide": 0.91,
+   "homicideYear": 2023,
+   "topTax": 47.475,
+   "utc": 1,
+   "climate": {
+    "city": "Berlin",
+    "cold": 1.2,
+    "coldMonth": "Jan",
+    "warm": 20.2,
+    "warmMonth": "Jul",
+    "rainDays": 163.9,
+    "sun": 1735.8
+   },
+   "health": [
+    0.9,
+    "Statutory health insurance through your job, shared with your employer",
+    null
+   ],
+   "schools": [
+    1,
+    "State schools are free, and school is compulsory from age 6",
+    null
+   ],
+   "settle": [
+    0.8,
+    "Permanent residence after 21–27 months on an EU Blue Card; citizenship after 5 years (since 2024)",
+    null
+   ],
+   "english": 0.35,
+   "englishLine": null,
+   "englishWatch": "German is needed for most daily life and for settling (A1–B1)",
+   "search": [
+    0.9,
+    "The Opportunity Card lets you come and look for work (points-based)"
+   ],
+   "remote": [
+    0.2,
+    null
+   ],
+   "self": [
+    0.4,
+    null
+   ],
+   "eu": true
+  },
+  "portugal": {
+   "name": "Portugal",
+   "the": "Portugal",
+   "journey": "moving-to-europe",
+   "priceLevel": 109.7,
+   "unemployment": 6.2,
+   "homicide": 0.72,
+   "homicideYear": 2022,
+   "topTax": 53.0,
+   "utc": 0,
+   "climate": {
+    "city": "Lisbon",
+    "cold": 11.8,
+    "coldMonth": "Jan",
+    "warm": 23.8,
+    "warmMonth": "Aug",
+    "rainDays": 75.5,
+    "sun": null
+   },
+   "health": [
+    0.9,
+    "National Health Service (SNS) access once you have a residence permit",
+    null
+   ],
+   "schools": [
+    1,
+    "Public schools are free for all children, with Portuguese support",
+    null
+   ],
+   "settle": [
+    0.5,
+    "Permanent residence after 5 years",
+    "Citizenship now takes 10 years of residence (law in force since May 19, 2026)"
+   ],
+   "english": 0.3,
+   "englishLine": null,
+   "englishWatch": "Portuguese is needed for daily life, and A2 for permanent residence",
+   "search": [
+    0.2,
+    null
+   ],
+   "remote": [
+    1,
+    "Digital nomad visa for remote workers (income of 4× the minimum wage: €3,680 a month in 2026)"
+   ],
+   "self": [
+    0.85,
+    "D2 visa for self-employed people and entrepreneurs"
+   ],
+   "eu": true
+  },
+  "australia": {
+   "name": "Australia",
+   "the": "Australia",
+   "journey": "moving-to-australia",
+   "priceLevel": 172.4,
+   "unemployment": 4.1,
+   "homicide": 0.85,
+   "homicideYear": 2023,
+   "topTax": 47.0,
+   "utc": 10,
+   "climate": {
+    "city": "Sydney",
+    "cold": 13.6,
+    "coldMonth": "Jul",
+    "warm": 23.8,
+    "warmMonth": "Feb",
+    "rainDays": 95.2,
+    "sun": 2627.6
+   },
+   "health": [
+    0.35,
+    null,
+    "Most temporary skilled-visa holders can't use Medicare, so you'll need private cover"
+   ],
+   "schools": [
+    0.4,
+    null,
+    "Some states charge school fees for temporary-visa families (Victoria and NSW, for example)"
+   ],
+   "settle": [
+    0.85,
+    "Employer-sponsored permanent residence normally after about 2 years; citizenship after 4 years' residence",
+    null
+   ],
+   "english": 1,
+   "englishLine": "Daily life and work in English",
+   "englishWatch": null,
+   "search": [
+    1,
+    "Skilled Independent (189), Nominated (190) and Regional (491) visas don't need a job offer"
+   ],
+   "remote": [
+    0.1,
+    null
+   ],
+   "self": [
+    0.3,
+    null
+   ],
+   "eu": false
+  },
+  "singapore": {
+   "name": "Singapore",
+   "the": "Singapore",
+   "journey": "moving-to-singapore",
+   "priceLevel": 119.8,
+   "unemployment": 2.8,
+   "homicide": 0.07,
+   "homicideYear": 2023,
+   "topTax": 24.0,
+   "utc": 8,
+   "climate": {
+    "city": "Singapore",
+    "cold": 26.8,
+    "coldMonth": "Jan/Dec",
+    "warm": 28.6,
+    "warmMonth": "May",
+    "rainDays": 134.6,
+    "sun": 2074.0
+   },
+   "health": [
+    0.3,
+    null,
+    "Work-pass holders pay unsubsidized rates at public hospitals"
+   ],
+   "schools": [
+    0.2,
+    null,
+    "International students pay much higher fees at government schools: S$1,035 a month at primary in 2026 (non-ASEAN)"
+   ],
+   "settle": [
+    0.3,
+    null,
+    "Permanent residence is discretionary, with no published minimum period"
+   ],
+   "english": 0.95,
+   "englishLine": "English is the language of government, business and school",
+   "englishWatch": null,
+   "search": [
+    0.2,
+    null
+   ],
+   "remote": [
+    0.1,
+    null
+   ],
+   "self": [
+    0.6,
+    "EntrePass for founders of innovative businesses"
+   ],
+   "eu": false
+  },
+  "united-arab-emirates": {
+   "name": "UAE",
+   "the": "the UAE",
+   "journey": "moving-to-dubai",
+   "priceLevel": 112.9,
+   "unemployment": 2.2,
+   "homicide": 0.69,
+   "homicideYear": 2022,
+   "topTax": 0.0,
+   "utc": 4,
+   "climate": {
+    "city": "Dubai",
+    "cold": 19.9,
+    "coldMonth": "Jan",
+    "warm": 35.9,
+    "warmMonth": "Aug",
+    "rainDays": 21.4,
+    "sun": 3608.9
+   },
+   "health": [
+    0.6,
+    "Employers must provide health insurance in Dubai and Abu Dhabi",
+    null
+   ],
+   "schools": [
+    0.1,
+    null,
+    "Most expat children go to fee-paying private schools"
+   ],
+   "settle": [
+    0.05,
+    "Golden Visa: 5- or 10-year renewable residence with no sponsor",
+    "No permanent residence route: work visas are tied to your job"
+   ],
+   "english": 0.85,
+   "englishLine": "English is the main working language in Dubai and Abu Dhabi",
+   "englishWatch": null,
+   "search": [
+    0.1,
+    null
+   ],
+   "remote": [
+    1,
+    "Remote work visa (income of at least US$3,500 a month)"
+   ],
+   "self": [
+    0.9,
+    "Freelance permits and a Green Visa for freelancers"
+   ],
+   "eu": false
+  }
+ },
+ "sources": [
+  {
+   "id": "wb-icp2021",
+   "title": "ICP 2021 database: Price level index (World = 100), Households and NPISHs final consumption expenditure (series 9100000), reference year 2021",
+   "publisher": "World Bank, International Comparison Program",
+   "url": "https://api.worldbank.org/v2/sources/90/country/USA;CAN;GBR;IRL;NLD;DEU;PRT;AUS;SGP;ARE/series/9100000/classification/PX.WL/time/YR2021?format=json",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "wb-ilo",
+   "title": "Unemployment, total (% of labor force) (modeled ILO estimate) and Employment to population ratio 15+ (modeled ILO estimate); WDI last updated 2026-12-16",
+   "publisher": "World Bank WDI / ILO ILOSTAT",
+   "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS ; https://data.worldbank.org/indicator/SL.EMP.TOTL.SP.ZS",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "wb-unodc",
+   "title": "Intentional homicides (per 100,000 people), VC.IHR.PSRC.P5; WDI last updated 2026-12-16",
+   "publisher": "World Bank WDI / UNODC",
+   "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "oecd-pit",
+   "title": "OECD Tax Database: Personal income tax (PIT) - top statutory and marginal tax rate (DSD_TAX_PIT@DF_PIT_TOP_EARN_THRESH), measure TS_PIT, 2025",
+   "publisher": "OECD",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_PIT@DF_PIT_TOP_EARN_THRESH,/all?startPeriod=2025",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "wmo-9120",
+   "title": "WMO Climate Normals 1991-2020, composite primary parameters (TAVG, TSUN, DP01 = days with precipitation >= 1 mm), as submitted by national met services",
+   "publisher": "WMO via NOAA NCEI (accession 0253808)",
+   "url": "https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/1.1/data/0-data/data-composite-primary-parameters/",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "noaa-cp",
+   "title": "NOAA NCEI monthly normals 1991-2020, New York Central Park (USW00094728)",
+   "publisher": "NOAA NCEI",
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&startDate=0001-01-01&endDate=9996-12-31&stations=USW00094728&format=csv&dataTypes=MLY-TAVG-NORMAL,MLY-TMAX-NORMAL,MLY-TMIN-NORMAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "metoffice-heathrow",
+   "title": "Heathrow location-specific long-term averages 1991-2020",
+   "publisher": "Met Office",
+   "url": "https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/gcpsvg3nc",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "meteireann-dublin",
+   "title": "Dublin Airport 1991-2020 averages",
+   "publisher": "Met Éireann",
+   "url": "https://www.met.ie/cms/assets/uploads/2023/09/www_met_ie_dublin_9120.htm",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ipma-lisboa",
+   "title": "Normal Climatológica Lisboa / Instituto Geofísico 1991-2020",
+   "publisher": "IPMA",
+   "url": "https://www.ipma.pt/bin/file.data/climate-normal/cn_91-20_LISBOA_GEOFISICO.pdf",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "tz",
+   "title": "Time Zone Database",
+   "publisher": "IANA",
+   "url": "https://www.iana.org/time-zones",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "eurostat-aes-l21",
+   "title": "Persons knowing foreign languages by number of foreign languages and sex (edat_aes_l21), 2022, age 25-64",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/edat_aes_l21/default/table?lang=en",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "eurostat-aes-l51",
+   "title": "Persons by level of knowledge of the foreign language reported as best-known in the country and sex (edat_aes_l51), 2022, age 25-64",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/databrowser/view/edat_aes_l51/default/table?lang=en",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "eurostat-aes-annex",
+   "title": "AES annex: language stated as best-known in the country (English for DE, NL, PT; Irish for IE in 2022)",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/cache/metadata/Annexes/trng_aes_12m_esms_an_4.pdf",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "statcan-lang",
+   "title": "Knowledge of official languages, 2016 and 2021 (Census)",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/220817/t004a-eng.htm",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "abs-diversity",
+   "title": "Cultural diversity: Census, 2021",
+   "publisher": "Australian Bureau of Statistics",
+   "url": "https://www.abs.gov.au/statistics/people/people-and-communities/cultural-diversity-census/latest-release",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "singstat-census2020",
+   "title": "Census of Population 2020, Statistical Release 1",
+   "publisher": "Singapore Department of Statistics",
+   "url": "https://www.singstat.gov.sg/publication-resources/singapore-census-of-population-2020-statistical-release-1-demographic-characteristics-education-language-and-religion",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "uscis-natz",
+   "title": "Naturalization eligibility / Policy Manual Vol. 12 Part D Ch. 3 Continuous Residence",
+   "publisher": "USCIS",
+   "url": "https://www.uscis.gov/policy-manual/volume-12-part-d-chapter-3",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ed-plyler",
+   "title": "Dear Colleague letter on school enrollment procedures (Plyler v. Doe), 8 May 2014",
+   "publisher": "US Department of Education / DOJ",
+   "url": "https://www.ed.gov/media/document/dear-colleague-letter-school-enrollment-procedures-may-8-2014-114167.pdf",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ohip",
+   "title": "Apply for OHIP and get a health card (no waiting period)",
+   "publisher": "Government of Ontario",
+   "url": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "bc-msp",
+   "title": "Coverage wait period for the Medical Services Plan",
+   "publisher": "Province of British Columbia",
+   "url": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol/coverage-wait-period",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "bc-k12",
+   "title": "Eligibility of Students for Operating Grant Funding",
+   "publisher": "BC Ministry of Education and Child Care",
+   "url": "https://www2.gov.bc.ca/gov/content/education-training/k-12/administration/legislation-policy/public-schools/eligibility-of-students-for-operating-grant-funding",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "on-reg2010",
+   "title": "O. Reg. 20/10: Fees for non-permanent residents - exemptions",
+   "publisher": "Government of Ontario",
+   "url": "https://www.ontario.ca/laws/regulation/100020",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ircc-cec",
+   "title": "Express Entry: Canadian Experience Class",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ircc-citizenship",
+   "title": "Apply for citizenship: Calculate your physical presence",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/how/physical-presence.html",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ihs",
+   "title": "Pay for UK healthcare as part of your immigration application: how much you have to pay",
+   "publisher": "GOV.UK",
+   "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "uk-school-overseas",
+   "title": "School applications for foreign national children and children resident outside England",
+   "publisher": "GOV.UK (DfE)",
+   "url": "https://www.gov.uk/guidance/schools-admissions-applications-from-overseas-children",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ukvi-kolL",
+   "title": "Knowledge of language and life in the UK caseworker guidance",
+   "publisher": "GOV.UK (Home Office)",
+   "url": "https://www.gov.uk/government/publications/knowledge-of-life-and-language-in-the-uk/knowledge-of-language-and-life-in-the-uk-caseworker-guidance-accessible",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "hc791-em",
+   "title": "Explanatory memorandum to the statement of changes in Immigration Rules HC 791, 10 December 2026",
+   "publisher": "GOV.UK (Home Office)",
+   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ci-health",
+   "title": "Entitlement to public health services",
+   "publisher": "Citizens Information (Ireland)",
+   "url": "https://www.citizensinformation.ie/en/health/health-system/entitlement-to-public-health-services/",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ci-education",
+   "title": "Accessing education when you return to Ireland (free education for legally resident under-18s)",
+   "publisher": "Citizens Information (Ireland)",
+   "url": "https://www.citizensinformation.ie/en/returning-to-ireland/education-and-schooling/accessing-the-education-system-on-your-return-to-ireland/",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "isd-stamp4",
+   "title": "Update to eligibility requirements for Stamp 4 upgrades",
+   "publisher": "Immigration Service Delivery (Ireland)",
+   "url": "https://www.irishimmigration.ie/update-to-eligibility-requirements-for-stamp-4-upgrades/",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "isd-ltr",
+   "title": "Long Term Residency",
+   "publisher": "Immigration Service Delivery (Ireland)",
+   "url": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/long-term-residency/",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "isd-citizenship",
+   "title": "How to Become an Irish Citizen Guide",
+   "publisher": "Immigration Service Delivery (Ireland)",
+   "url": "https://www.irishimmigration.ie/how-to-become-an-irish-citizen-guide/",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "nl-zvw",
+   "title": "When do I need to take out compulsory health insurance?",
+   "publisher": "Government of the Netherlands",
+   "url": "https://www.government.nl/documents/question-and-answer/health-insurance/when-do-i-need-to-take-out-health-insurance-if-i-come-to-live-in-the-netherlands",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "nl-primary-costs",
+   "title": "Costs of primary school",
+   "publisher": "Government of the Netherlands",
+   "url": "https://www.government.nl/topics/primary-education/costs-of-primary-school",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "nl-secondary-costs",
+   "title": "Secondary education: fees and other educational costs",
+   "publisher": "Government of the Netherlands",
+   "url": "https://www.government.nl/topics/secondary-education/secondary-education-fees-and-other-educational-costs",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ind-perm",
+   "title": "Permanent residence permit",
+   "publisher": "IND",
+   "url": "https://ind.nl/en/replace-extend-renew-and-change/permanent-residency/permanent-residence-permit",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ind-natz",
+   "title": "Becoming a Dutch national through naturalisation",
+   "publisher": "IND",
+   "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-naturalisation",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "mig-health",
+   "title": "Health insurance",
+   "publisher": "Make it in Germany (Federal Government)",
+   "url": "https://www.make-it-in-germany.com/en/arriving-living/getting-started/health-insurance",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "bmg-guide",
+   "title": "Healthy in Germany (guide, incl. 2026 compulsory-insurance threshold)",
+   "publisher": "Federal Ministry of Health",
+   "url": "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/5_Publikationen/Ministerium/Broschueren/BMG_Ratgeber_Gesund_in_Deutschland_EN_bf.pdf",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "mig-school",
+   "title": "School system & compulsory education",
+   "publisher": "Make it in Germany (Federal Government)",
+   "url": "https://www.make-it-in-germany.com/en/arriving-living/family-life/school",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "mig-settle",
+   "title": "Settlement permit",
+   "publisher": "Make it in Germany (Federal Government)",
+   "url": "https://www.make-it-in-germany.com/en/arriving-living/long-term/settlement-permit",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "bmi-stag6",
+   "title": "Gesetz zur Änderung des Staatsangehörigkeitsgesetzes (6. Änderung) – Gesetzgebungsverfahren",
+   "publisher": "Bundesministerium des Innern",
+   "url": "https://www.bmi.bund.de/SharedDocs/gesetzgebungsverfahren/DE/VII5/gesetz-6-aenderung-des-staatsangehoerigkeitsrechts.html",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "bmi-einb",
+   "title": "Einbürgerung",
+   "publisher": "Bundesministerium des Innern",
+   "url": "https://www.bmi.bund.de/DE/themen/verfassung/staatsangehoerigkeit/einbuergerung/einbuergerung-node.html",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "sns-utente",
+   "title": "Obter o número de utente do SNS",
+   "publisher": "ePortugal.gov.pt",
+   "url": "https://eportugal.gov.pt/servicos/pedir-o-numero-de-utente-do-sns",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "sns24-estrangeiros",
+   "title": "Acesso a cuidados por cidadãos estrangeiros",
+   "publisher": "SNS 24",
+   "url": "https://www.sns24.gov.pt/pt/tema/prevencao-e-cuidados-de-saude/acesso-a-cuidados-por-cidadaos-estrangeiros/",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "gov-pt-ensino",
+   "title": "Migrantes: ensino em Portugal para crianças, jovens e adultos",
+   "publisher": "gov.pt",
+   "url": "https://www.gov.pt/guias/migrantes-ensino-em-portugal-para-criancas-jovens-e-adultos",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "gov-pt-lingua",
+   "title": "Cidadãos estrangeiros em Portugal: aprender português",
+   "publisher": "gov.pt",
+   "url": "https://www.gov.pt/guias/cidadaos-estrangeiros-em-portugal-aprender-portugues",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "aima-arp",
+   "title": "Autorização de Residência Permanente (art. 80.º)",
+   "publisher": "AIMA",
+   "url": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-permanente-art-80-o",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "dre-lo-1-2026",
+   "title": "Lei Orgânica n.º 1/2026, de 18 de maio (alteração à Lei da Nacionalidade)",
+   "publisher": "Diário da República",
+   "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "justica-nac-2026",
+   "title": "Lei da Nacionalidade: novas regras entram em vigor a 19 de maio",
+   "publisher": "Ministério da Justiça",
+   "url": "https://justica.gov.pt/Noticias/Lei-da-Nacionalidade-novas-regras-entram-em-vigor-a-19-de-maio",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "sa-medicare-enrol",
+   "title": "Enrolling in Medicare",
+   "publisher": "Services Australia",
+   "url": "https://www.servicesaustralia.gov.au/enrolling-medicare",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "sa-rhca",
+   "title": "Reciprocal Health Care Agreements",
+   "publisher": "Services Australia",
+   "url": "https://www.servicesaustralia.gov.au/reciprocal-health-care-agreements-visiting-from-ireland",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "nsw-trp",
+   "title": "Enrolment of temporary residents procedures",
+   "publisher": "NSW Department of Education",
+   "url": "https://education.nsw.gov.au/policy-library/policies/pd-2002-0006-03",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "nsw-regional-482",
+   "title": "Workers filling regional skills gaps given access to free public schooling",
+   "publisher": "NSW Department of Education",
+   "url": "https://education.nsw.gov.au/news/latest-news/workers-filling-regional-skills-gaps-given-access-to-free-public",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "vic-dependant",
+   "title": "School fees 2027 / Dependant student",
+   "publisher": "Study Victoria (Victorian Department of Education)",
+   "url": "https://www.study.vic.gov.au/en/international-student-program/support-and-payments/school-fees",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ha-186trt",
+   "title": "Employer Nomination Scheme (subclass 186) Temporary Residence Transition stream",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186/temporary-residence-transition-stream",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ha-citizenship",
+   "title": "Application for Australian citizenship: general eligibility (form 1300t)",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/form-listing/forms/1300t.pdf",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "mom-cos2022",
+   "title": "Speech by SMS Koh Poh Koon at Committee of Supply 2022 (migrant workers not covered by MediShield Life)",
+   "publisher": "Ministry of Manpower",
+   "url": "https://www.mom.gov.sg/newsroom/speeches/2022/0304-speech-by-senior-minister-of-state-for-manpower-dr-koh-poh-koon-at-committee-of-supply-2022",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "mom-pq2025",
+   "title": "Written answer to PQ on medical insurance for other work pass holders (2025)",
+   "publisher": "Ministry of Manpower",
+   "url": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2025/0923-written-answer-to-pq-on-primary-care-plan-and-medical-insurance-for-other-work-pass-holders",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "moe-fees-2024-26",
+   "title": "Revised school fees for non-citizens in government and government-aided schools for 2024 to 2026",
+   "publisher": "Ministry of Education Singapore",
+   "url": "https://www.moe.gov.sg/news/press-releases/20231018-revised-school-fees-for-non-citizens-in-government-and-government-aided-schools-for-2024-to-2026",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ica-pr",
+   "title": "Permanent Residence Application",
+   "publisher": "ICA Singapore",
+   "url": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ica-citizenship",
+   "title": "Singapore Citizenship Application",
+   "publisher": "ICA Singapore",
+   "url": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/citizenship/singapore-citizenship-application",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "iras-rates",
+   "title": "Individual income tax rates",
+   "publisher": "IRAS",
+   "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "uae-health-ins",
+   "title": "Getting a health insurance",
+   "publisher": "UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/health-and-fitness/getting-a-health-insurance",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "dha-faq",
+   "title": "FAQs (Dubai Health Insurance Law No. 11 of 2013)",
+   "publisher": "Dubai Health Authority",
+   "url": "https://dha.gov.ae/en/faqs",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "doh-manual",
+   "title": "Healthcare Insurers Manual",
+   "publisher": "Department of Health Abu Dhabi",
+   "url": "https://www.doh.gov.ae/-/media/09AEC8C5B6D34AA88DE110F63641B863.ashx",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "uae-gov-schools",
+   "title": "Admission to the UAE government schools",
+   "publisher": "UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/education/school-education-k-12/admission-to-uae-government-schools",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "uae-golden",
+   "title": "Golden visa",
+   "publisher": "UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "icp-golden",
+   "title": "Golden Residency Guide",
+   "publisher": "Federal Authority for Identity, Citizenship, Customs & Port Security (ICP)",
+   "url": "https://icp.gov.ae/en/services/uae-residency-system-guide/uae-golden-residency/",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "uae-nationality",
+   "title": "Emirati nationality",
+   "publisher": "UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/Passport-and-travel/The-UAE-Passport/emirati-nationality",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "mof-natural-persons",
+   "title": "MoF announces Cabinet Decision on treatment of natural persons undertaking a business (17 May 2023)",
+   "publisher": "UAE Ministry of Finance",
+   "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-issuance-of-uae-cabinet-decision-on-treatment-of-natural-persons-undertaking-a-business-or-business-activity/",
+   "accessedOn": "2026-12-26"
+  }
+ ],
+ "key": {
+  "wb-icp2021": {
+   "id": "wb-icp2021",
+   "title": "ICP 2021 database: Price level index (World = 100), Households and NPISHs final consumption expenditure (series 9100000), reference year 2021",
+   "publisher": "World Bank, International Comparison Program",
+   "url": "https://api.worldbank.org/v2/sources/90/country/USA;CAN;GBR;IRL;NLD;DEU;PRT;AUS;SGP;ARE/series/9100000/classification/PX.WL/time/YR2021?format=json",
+   "accessedOn": "2026-12-26"
+  },
+  "wb-ilo": {
+   "id": "wb-ilo",
+   "title": "Unemployment, total (% of labor force) (modeled ILO estimate) and Employment to population ratio 15+ (modeled ILO estimate); WDI last updated 2026-12-16",
+   "publisher": "World Bank WDI / ILO ILOSTAT",
+   "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS ; https://data.worldbank.org/indicator/SL.EMP.TOTL.SP.ZS",
+   "accessedOn": "2026-12-26"
+  },
+  "wb-unodc": {
+   "id": "wb-unodc",
+   "title": "Intentional homicides (per 100,000 people), VC.IHR.PSRC.P5; WDI last updated 2026-12-16",
+   "publisher": "World Bank WDI / UNODC",
+   "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "accessedOn": "2026-12-26"
+  },
+  "oecd-pit": {
+   "id": "oecd-pit",
+   "title": "OECD Tax Database: Personal income tax (PIT) - top statutory and marginal tax rate (DSD_TAX_PIT@DF_PIT_TOP_EARN_THRESH), measure TS_PIT, 2025",
+   "publisher": "OECD",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_PIT@DF_PIT_TOP_EARN_THRESH,/all?startPeriod=2025",
+   "accessedOn": "2026-12-26"
+  }
+ }
+}

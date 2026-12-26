@@ -202,3 +202,29 @@ If you didn't ask for it, ignore this email.
 Unsubscribe: ${unsubscribeUrl(to)}`,
   };
 }
+
+/** The full "Where should I move?" report. */
+export function quizEmail(to: string, name: string, ranked: { name: string; score: number; good: string[]; watch: string[]; href: string; cta: string }[]): Email {
+  const card = (c: (typeof ranked)[number], i: number) => `<div style="border:1px solid #e2e8f0;border-radius:16px;padding:16px;margin:12px 0${i === 0 ? ";border-color:#fdba74;background:#fff7ed" : ""}">
+<div style="font-weight:800;font-size:17px">${i + 1}. ${esc(c.name)} <span style="color:#ea580c;float:right">${c.score}% match</span></div>
+<ul style="padding-left:18px;margin:10px 0 6px">${c.good.map((g) => `<li style="margin:3px 0">${esc(g)}</li>`).join("")}</ul>
+${c.watch.length ? `<div style="font-size:13px;color:#92400e;margin-top:6px"><b>Worth knowing:</b> ${c.watch.map(esc).join(" · ")}</div>` : ""}
+<div style="margin-top:10px"><a href="${esc(absoluteUrl(c.href))}" style="color:#c2410c;font-weight:700">${esc(c.cta)} →</a></div></div>`;
+  return {
+    to,
+    subject: `Your shortlist: ${ranked.slice(0, 3).map((c) => c.name).join(", ")}`,
+    html: layout(to, `<p style="margin-top:0">${hi(name)}</p>
+<p>Here's your full report from the <b>Where should I move?</b> quiz: all ten countries ranked against your answers, with what counts in each one's favor and what to look into.</p>
+${ranked.map(card).join("")}
+<p style="margin:24px 0">${button(absoluteUrl("/tools/work-visa-finder/"), "Check which work visa fits you")}</p>
+<p style="font-size:13px;color:#475569">Scores compare official figures (prices, jobs, safety, climate, tax and the years to settle) against what you told us matters. They're a starting point for your research, not advice: rules change, so check each country's official sources before you decide.</p>
+<p style="margin-bottom:0">Happy planning,<br>The PlanToRelocate team</p>`),
+    text: `${hi(name).replace(/&#39;/g, "'")}
+
+Your full "Where should I move?" report:
+
+${ranked.map((c, i) => `${i + 1}. ${c.name} (${c.score}% match)\n${c.good.map((g) => `  + ${g}`).join("\n")}\n${c.watch.map((w) => `  ! ${w}`).join("\n")}\n  ${absoluteUrl(c.href)}`).join("\n\n")}
+
+Unsubscribe: ${unsubscribeUrl(to)}`,
+  };
+}
