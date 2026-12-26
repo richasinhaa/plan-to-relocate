@@ -1,0 +1,1211 @@
+{
+ "checkedOn": "2026-12-26",
+ "places": [
+  {
+   "id": "us-ca",
+   "name": "California",
+   "country": "united-states",
+   "currency": "USD",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "HUD counts a household as cost-burdened when housing costs, including utilities, take more than 30% of income, and severely cost-burdened above 50%.",
+    "src": "us-hud-chas",
+    "severe": 50
+   },
+   "deposit": {
+    "max": {
+     "months": 1
+    },
+    "high": null,
+    "usual": null,
+    "text": "Up to 1 month's rent, on top of the first month's rent, for deposits taken from July 1, 2024 (Civil Code §1950.5).",
+    "note": null,
+    "src": "ca-ab12"
+   },
+   "start": {
+    "rentMonths": 1,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": "The first month's rent is paid on top of the deposit. If you pay the last month in advance, it counts toward the deposit cap.",
+    "note": null,
+    "src": "ca-ab12"
+   },
+   "fees": {
+    "text": "Anything else collected at move-in counts toward the deposit cap. Application screening fees are separate.",
+    "tenantPays": null,
+    "extras": [],
+    "monthly": [],
+    "src": "ca-dre-guide"
+   },
+   "protection": {
+    "text": "No state scheme: the landlord holds the deposit and must return it, with an itemized statement, within 21 days of move-out.",
+    "src": "ca-dre-guide"
+   }
+  },
+  {
+   "id": "us-ny",
+   "name": "New York",
+   "country": "united-states",
+   "currency": "USD",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "HUD counts a household as cost-burdened when housing costs, including utilities, take more than 30% of income, and severely cost-burdened above 50%.",
+    "src": "us-hud-chas",
+    "severe": 50
+   },
+   "deposit": {
+    "max": {
+     "months": 1
+    },
+    "high": null,
+    "usual": null,
+    "text": "Up to 1 month's rent for every residential rental (Housing Stability and Tenant Protection Act 2019).",
+    "note": null,
+    "src": "ny-ag-guide"
+   },
+   "start": {
+    "rentMonths": 1,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": "The deposit and any advance rent together can't be more than 1 month's rent: a landlord can't ask for last month's rent on top of the deposit.",
+    "note": null,
+    "src": "ny-ag-guide"
+   },
+   "fees": {
+    "text": "Application and background-check fees are capped at $20. In New York City, under the FARE Act (from June 11, 2025), whoever hires the broker pays, so a landlord's broker fee can't be passed to you. Key money is banned.",
+    "tenantPays": true,
+    "extras": [],
+    "monthly": [],
+    "src": "ny-ag-guide"
+   },
+   "protection": {
+    "text": "Deposits are held in trust and can't be mixed with the landlord's money. Buildings with 6 or more units must keep them in an interest-bearing New York bank account. They're due back within 14 days of move-out, with itemized deductions.",
+    "src": "ny-ag-guide"
+   }
+  },
+  {
+   "id": "us-tx",
+   "name": "Texas",
+   "country": "united-states",
+   "currency": "USD",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "HUD counts a household as cost-burdened when housing costs, including utilities, take more than 30% of income, and severely cost-burdened above 50%.",
+    "src": "us-hud-chas",
+    "severe": 50
+   },
+   "deposit": {
+    "max": null,
+    "high": null,
+    "usual": null,
+    "text": "No legal maximum: the Texas Property Code sets no cap on the deposit.",
+    "note": null,
+    "src": "tx-prop-92"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": null,
+    "note": null,
+    "src": "tx-prop-92"
+   },
+   "fees": {
+    "text": null,
+    "tenantPays": null,
+    "extras": [],
+    "monthly": [],
+    "src": "tx-prop-92"
+   },
+   "protection": {
+    "text": "No protection scheme: the landlord holds the deposit and must refund it, with itemized deductions, within 30 days of move-out once you give a forwarding address.",
+    "src": "tx-prop-92"
+   }
+  },
+  {
+   "id": "us-wa",
+   "name": "Washington",
+   "country": "united-states",
+   "currency": "USD",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "HUD counts a household as cost-burdened when housing costs, including utilities, take more than 30% of income, and severely cost-burdened above 50%.",
+    "src": "us-hud-chas",
+    "severe": 50
+   },
+   "deposit": {
+    "max": null,
+    "high": null,
+    "usual": null,
+    "text": "No statewide maximum. A deposit can only be taken with a written rental agreement and a written move-in condition checklist.",
+    "note": null,
+    "src": "wa-rcw-59-18-260"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": null,
+    "note": null,
+    "src": "wa-rcw-59-18"
+   },
+   "fees": {
+    "text": null,
+    "tenantPays": null,
+    "extras": [],
+    "monthly": [],
+    "src": "wa-rcw-59-18"
+   },
+   "protection": {
+    "text": "The landlord must keep the deposit in a trust account at a Washington bank or licensed escrow (RCW 59.18.270).",
+    "src": "wa-rcw-59-18"
+   }
+  },
+  {
+   "id": "us-ma",
+   "name": "Massachusetts",
+   "country": "united-states",
+   "currency": "USD",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "HUD counts a household as cost-burdened when housing costs, including utilities, take more than 30% of income, and severely cost-burdened above 50%.",
+    "src": "us-hud-chas",
+    "severe": 50
+   },
+   "deposit": {
+    "max": {
+     "months": 1
+    },
+    "high": null,
+    "usual": null,
+    "text": "Up to 1 month's rent (M.G.L. c.186 §15B).",
+    "note": null,
+    "src": "ma-ag-guide"
+   },
+   "start": {
+    "rentMonths": 2,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": "At move-in, the landlord can only collect the first month's rent, the last month's rent, a deposit of up to 1 month and the cost of a new lock and key.",
+    "note": null,
+    "src": "ma-ag-guide"
+   },
+   "fees": {
+    "text": "Since August 1, 2025, whoever hires the broker pays: a landlord's broker fee can't be passed to you. Application, credit-check and other move-in fees aren't allowed.",
+    "tenantPays": false,
+    "extras": [],
+    "monthly": [],
+    "src": "ma-broker-faq"
+   },
+   "protection": {
+    "text": "The deposit must be kept in a separate interest-bearing account at a Massachusetts bank, and you get a condition statement within 10 days.",
+    "src": "ma-ag-guide"
+   }
+  },
+  {
+   "id": "us-il",
+   "name": "Illinois",
+   "country": "united-states",
+   "currency": "USD",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "HUD counts a household as cost-burdened when housing costs, including utilities, take more than 30% of income, and severely cost-burdened above 50%.",
+    "src": "us-hud-chas",
+    "severe": 50
+   },
+   "deposit": {
+    "max": null,
+    "high": null,
+    "usual": {
+     "months": 1
+    },
+    "text": "No state limit. The Illinois Attorney General says a deposit is normally one month's rent, but there's no legal cap. Chicago has its own rules.",
+    "note": null,
+    "src": "il-ag-landlord"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": null,
+    "note": null,
+    "src": "il-ag-landlord"
+   },
+   "fees": {
+    "text": null,
+    "tenantPays": null,
+    "extras": [],
+    "monthly": [],
+    "src": "il-ag-landlord"
+   },
+   "protection": {
+    "text": "No state scheme. Landlords with 5 or more units must give an itemized statement within 30 days, and pay interest in buildings with 25 or more units.",
+    "src": "il-sdra"
+   }
+  },
+  {
+   "id": "us-fl",
+   "name": "Florida",
+   "country": "united-states",
+   "currency": "USD",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "HUD counts a household as cost-burdened when housing costs, including utilities, take more than 30% of income, and severely cost-burdened above 50%.",
+    "src": "us-hud-chas",
+    "severe": 50
+   },
+   "deposit": {
+    "max": null,
+    "high": null,
+    "usual": null,
+    "text": "No cap on the deposit (Florida Statutes 83.49).",
+    "note": null,
+    "src": "fl-83-49"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": "Advance rent is held the same way as the deposit until the period it covers begins. No cap is set.",
+    "note": null,
+    "src": "fl-83-49"
+   },
+   "fees": {
+    "text": null,
+    "tenantPays": null,
+    "extras": [],
+    "monthly": [],
+    "src": "fl-83-49"
+   },
+   "protection": {
+    "text": "The landlord must keep it in a separate Florida bank account or cover it with a surety bond, and tell you where it's held within 30 days.",
+    "src": "fl-83-49"
+   }
+  },
+  {
+   "id": "ca-on",
+   "name": "Ontario",
+   "country": "canada",
+   "currency": "CAD",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "CMHC treats housing as affordable when it costs less than 30% of before-tax household income.",
+    "src": "ca-cmhc-glossary"
+   },
+   "deposit": {
+    "max": {
+     "months": 1
+    },
+    "high": null,
+    "usual": null,
+    "text": "Only a deposit for the last month's rent is allowed, of no more than 1 month's rent. Damage and pet deposits aren't allowed; a refundable key deposit is.",
+    "note": null,
+    "src": "on-standard-lease"
+   },
+   "start": {
+    "rentMonths": 1,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": "The rent deposit can only be used for the last month of the tenancy.",
+    "note": null,
+    "src": "on-rta"
+   },
+   "fees": {
+    "text": "Landlords can't charge fees, premiums, commissions or deposits other than those the law allows.",
+    "tenantPays": false,
+    "extras": [],
+    "monthly": [],
+    "src": "on-standard-lease"
+   },
+   "protection": {
+    "text": "No protection scheme. The landlord pays you interest on the rent deposit every year.",
+    "src": "on-ltb-guide"
+   }
+  },
+  {
+   "id": "ca-bc",
+   "name": "British Columbia",
+   "country": "canada",
+   "currency": "CAD",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "CMHC treats housing as affordable when it costs less than 30% of before-tax household income.",
+    "src": "ca-cmhc-glossary"
+   },
+   "deposit": {
+    "max": {
+     "months": 0.5
+    },
+    "high": null,
+    "usual": null,
+    "text": "Up to half a month's rent, plus a pet damage deposit of up to half a month.",
+    "note": null,
+    "src": "bc-deposits"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": null,
+    "note": null,
+    "src": "bc-deposits"
+   },
+   "fees": {
+    "text": "Landlords can't charge any fee to accept or process an application. Monthly pet fees aren't allowed.",
+    "tenantPays": false,
+    "extras": [],
+    "monthly": [],
+    "src": "bc-deposits"
+   },
+   "protection": {
+    "text": "No protection scheme: the landlord holds the deposit and owes interest set by regulation.",
+    "src": "bc-rta"
+   }
+  },
+  {
+   "id": "ca-ab",
+   "name": "Alberta",
+   "country": "canada",
+   "currency": "CAD",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "CMHC treats housing as affordable when it costs less than 30% of before-tax household income.",
+    "src": "ca-cmhc-glossary"
+   },
+   "deposit": {
+    "max": {
+     "months": 1
+    },
+    "high": null,
+    "usual": null,
+    "text": "Up to 1 month's rent, taken at the start; it can't be raised during the tenancy.",
+    "note": null,
+    "src": "ab-starting"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": null,
+    "note": null,
+    "src": "ab-starting"
+   },
+   "fees": {
+    "text": "Any other fees must be set out in the tenancy agreement. We couldn't confirm the rules on letting fees from an official page.",
+    "tenantPays": null,
+    "extras": [],
+    "monthly": [],
+    "src": "ab-starting"
+   },
+   "protection": {
+    "text": "The landlord must put the deposit in an interest-bearing trust account in Alberta within 2 banking days.",
+    "src": "ab-starting"
+   }
+  },
+  {
+   "id": "uk-eng",
+   "name": "England",
+   "country": "united-kingdom",
+   "currency": "GBP",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "The ONS treats private rent as affordable when it takes 30% or less of a renting household’s gross income (it notes 30% is a convention).",
+    "src": "uk-ons-afford"
+   },
+   "deposit": {
+    "max": {
+     "weeks": 5
+    },
+    "high": {
+     "annualFrom": 50000,
+     "weeks": 6
+    },
+    "usual": null,
+    "text": "Up to 5 weeks' rent when annual rent is under £50,000, and 6 weeks' when it's £50,000 or more (Tenant Fees Act 2019). The cap is per tenancy, not per person.",
+    "note": null,
+    "src": "uk-tfa-tenants"
+   },
+   "start": {
+    "rentMonths": 1,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": "From May 1, 2026 (Renters' Rights Act 2025), no rent can be taken before you sign, and at most 1 month's rent before the tenancy starts. Bidding above the advertised rent is banned.",
+    "note": null,
+    "src": "uk-rra-roadmap"
+   },
+   "fees": {
+    "text": "Letting and agency fees have been banned since June 1, 2019. A landlord can only charge rent, a refundable deposit, a refundable holding deposit of up to 1 week's rent, and a few set charges such as a late-rent fee or replacing a lost key.",
+    "tenantPays": false,
+    "extras": [],
+    "monthly": [],
+    "src": "uk-tfa-tenants"
+   },
+   "protection": {
+    "text": "The deposit must go into a government-approved scheme (Deposit Protection Service, MyDeposits or Tenancy Deposit Scheme) within 30 days.",
+    "src": "uk-tdp"
+   }
+  },
+  {
+   "id": "uk-sct",
+   "name": "Scotland",
+   "country": "united-kingdom",
+   "currency": "GBP",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "The ONS treats private rent as affordable when it takes 30% or less of a renting household’s gross income (it notes 30% is a convention).",
+    "src": "uk-ons-afford"
+   },
+   "deposit": {
+    "max": {
+     "months": 2
+    },
+    "high": null,
+    "usual": null,
+    "text": "Up to 2 months' rent.",
+    "note": null,
+    "src": "scot-deposits"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": null,
+    "note": null,
+    "src": "scot-deposits"
+   },
+   "fees": {
+    "text": "No other fees for starting or renewing a tenancy are allowed, including key money, credit-check or admin fees and non-refundable holding deposits. You can reclaim them if charged.",
+    "tenantPays": false,
+    "extras": [],
+    "monthly": [],
+    "src": "scot-deposits"
+   },
+   "protection": {
+    "text": "The deposit must go into an approved scheme within 30 working days of the tenancy starting (SafeDeposits Scotland, Letting Protection Service Scotland or mydeposits Scotland).",
+    "src": "scot-protection"
+   }
+  },
+  {
+   "id": "ie",
+   "name": "Ireland",
+   "country": "ireland",
+   "currency": "EUR",
+   "benchmark": {
+    "pct": 40,
+    "income": "net",
+    "text": "Eurostat counts a household as overburdened when total housing costs take more than 40% of its disposable (after-tax) income.",
+    "src": "eu-eurostat-hcor"
+   },
+   "deposit": {
+    "max": {
+     "months": 1
+    },
+    "high": null,
+    "usual": null,
+    "text": "Up to 1 month's rent for tenancies that started on or after August 9, 2021.",
+    "note": null,
+    "src": "ie-rtb-guide"
+   },
+   "start": {
+    "rentMonths": 1,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": "Up to 1 month's rent in advance. The deposit and advance rent together can't be more than 2 months' rent.",
+    "note": null,
+    "src": "ie-rtb-guide"
+   },
+   "fees": {
+    "text": null,
+    "tenantPays": null,
+    "extras": [],
+    "monthly": [],
+    "src": "ie-rtb-deposits"
+   },
+   "protection": {
+    "text": "There's no deposit protection scheme in force: the landlord or agent holds it, and disputes go to the Residential Tenancies Board.",
+    "src": "ie-ci-tenants"
+   }
+  },
+  {
+   "id": "nl",
+   "name": "Netherlands",
+   "country": "netherlands",
+   "currency": "EUR",
+   "benchmark": {
+    "pct": 40,
+    "income": "net",
+    "text": "Eurostat counts a household as overburdened when total housing costs take more than 40% of its disposable (after-tax) income.",
+    "src": "eu-eurostat-hcor"
+   },
+   "deposit": {
+    "max": {
+     "months": 2
+    },
+    "high": null,
+    "usual": null,
+    "text": "Up to 2 months' basic rent, excluding service costs, for contracts from July 1, 2023.",
+    "note": null,
+    "src": "nl-extra-kosten"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": null,
+    "note": null,
+    "src": "nl-extra-kosten"
+   },
+   "fees": {
+    "text": "If the agent works for the landlord, you pay no agency fee, contract-drafting costs can't be charged and key money is banned. You only pay an agent you hired yourself.",
+    "tenantPays": false,
+    "extras": [],
+    "monthly": [],
+    "src": "nl-extra-kosten"
+   },
+   "protection": {
+    "text": "No protection scheme. The landlord must return the deposit within 14 days of the tenancy ending.",
+    "src": "nl-waarborgsom"
+   }
+  },
+  {
+   "id": "de",
+   "name": "Germany",
+   "country": "germany",
+   "currency": "EUR",
+   "benchmark": {
+    "pct": 40,
+    "income": "net",
+    "text": "Eurostat counts a household as overburdened when total housing costs take more than 40% of its disposable (after-tax) income.",
+    "src": "eu-eurostat-hcor"
+   },
+   "deposit": {
+    "max": {
+     "months": 3
+    },
+    "high": null,
+    "usual": null,
+    "text": "Up to 3 months' net cold rent, excluding service charges (§551 BGB). You can pay it in 3 equal monthly instalments.",
+    "note": null,
+    "src": "de-bmj-mietrecht"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": null,
+    "note": null,
+    "src": "de-bgb-551"
+   },
+   "fees": {
+    "text": "Whoever hires the estate agent pays (the 'Bestellerprinzip', since June 1, 2015): a landlord's agent fee can't be passed to you.",
+    "tenantPays": false,
+    "extras": [],
+    "monthly": [],
+    "src": "de-bgh-i-zr-224-25"
+   },
+   "protection": {
+    "text": "No state scheme, but the landlord must keep the deposit in a savings account, separate from their own money.",
+    "src": "de-bmj-mietrecht"
+   }
+  },
+  {
+   "id": "pt",
+   "name": "Portugal",
+   "country": "portugal",
+   "currency": "EUR",
+   "benchmark": {
+    "pct": 40,
+    "income": "net",
+    "text": "Eurostat counts a household as overburdened when total housing costs take more than 40% of its disposable (after-tax) income.",
+    "src": "eu-eurostat-hcor"
+   },
+   "deposit": {
+    "max": {
+     "months": 2
+    },
+    "high": null,
+    "usual": null,
+    "text": "Up to 2 months' rent (Civil Code art. 1076).",
+    "note": null,
+    "src": "pt-cc-1076-pgd"
+   },
+   "start": {
+    "rentMonths": 2,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": "Up to 2 months' rent in advance, if agreed in writing.",
+    "note": null,
+    "src": "pt-cc-1076-pgd"
+   },
+   "fees": {
+    "text": null,
+    "tenantPays": null,
+    "extras": [],
+    "monthly": [],
+    "src": "pt-cc-1076"
+   },
+   "protection": {
+    "text": null,
+    "src": "pt-cc-1076"
+   }
+  },
+  {
+   "id": "au-nsw",
+   "name": "New South Wales",
+   "country": "australia",
+   "currency": "AUD",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "The AIHW counts lower-income households spending more than 30% of gross income on housing as being in housing stress.",
+    "src": "au-aihw-stress"
+   },
+   "deposit": {
+    "max": {
+     "weeks": 4
+    },
+    "high": null,
+    "usual": null,
+    "text": "Up to 4 weeks' rent.",
+    "note": null,
+    "src": "nsw-costs"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": 2,
+    "cheques": false,
+    "text": "Up to 2 weeks' rent in advance.",
+    "note": null,
+    "src": "nsw-costs"
+   },
+   "fees": {
+    "text": "You can't be charged for searching, applying or starting a tenancy (no fees for background checks, viewings, the agreement or the first keys). A holding fee of up to 1 week's rent is allowed once your application is approved.",
+    "tenantPays": false,
+    "extras": [],
+    "monthly": [],
+    "src": "nsw-costs"
+   },
+   "protection": {
+    "text": "The bond must be lodged with NSW Fair Trading through Rental Bonds Online within 10 working days.",
+    "src": "nsw-rbo"
+   }
+  },
+  {
+   "id": "au-vic",
+   "name": "Victoria",
+   "country": "australia",
+   "currency": "AUD",
+   "benchmark": {
+    "pct": 30,
+    "income": "gross",
+    "text": "The AIHW counts lower-income households spending more than 30% of gross income on housing as being in housing stress.",
+    "src": "au-aihw-stress"
+   },
+   "deposit": {
+    "max": {
+     "months": 1
+    },
+    "high": null,
+    "usual": null,
+    "text": "Up to 1 month's rent, unless rent is more than A$900 a week.",
+    "note": null,
+    "src": "vic-before-move"
+   },
+   "start": {
+    "rentMonths": 1,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": "Up to 1 month's rent in advance (14 days if you pay weekly). No limit if rent is more than A$900 a week.",
+    "note": null,
+    "src": "vic-rent-advance"
+   },
+   "fees": {
+    "text": null,
+    "tenantPays": null,
+    "extras": [],
+    "monthly": [],
+    "src": "vic-before-move"
+   },
+   "protection": {
+    "text": "The bond must be lodged with the Residential Tenancies Bond Authority within 10 business days.",
+    "src": "vic-before-move"
+   }
+  },
+  {
+   "id": "sg",
+   "name": "Singapore",
+   "country": "singapore",
+   "currency": "SGD",
+   "benchmark": null,
+   "deposit": {
+    "max": null,
+    "high": null,
+    "usual": null,
+    "text": "No legal cap on the deposit was found. Agree the amount in writing with the landlord.",
+    "note": null,
+    "src": "sg-hdb-renting"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": null,
+    "cheques": false,
+    "text": null,
+    "note": null,
+    "src": "sg-hdb-renting"
+   },
+   "fees": {
+    "text": null,
+    "tenantPays": null,
+    "extras": [],
+    "monthly": [],
+    "src": "sg-hdb-renting"
+   },
+   "protection": {
+    "text": "No deposit protection scheme was found.",
+    "src": "sg-ta-template"
+   }
+  },
+  {
+   "id": "ae-dxb",
+   "name": "Dubai",
+   "country": "united-arab-emirates",
+   "currency": "AED",
+   "benchmark": null,
+   "deposit": {
+    "max": null,
+    "high": null,
+    "usual": null,
+    "text": "No cap in law. Dubai's tenancy law (Law No. 26 of 2007) lets the landlord take a refundable security deposit when you sign.",
+    "note": null,
+    "src": "ae-dxb-law26"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": null,
+    "cheques": true,
+    "text": "Rent is usually paid by post-dated cheques covering the year. No legal limit was found.",
+    "note": null,
+    "src": "ae-uae-leasing"
+   },
+   "fees": {
+    "text": "You pay the Ejari tenancy registration: AED 177.75 through Dubai Now. A broker may charge up to 5% of the annual rent. A housing fee of 5% of the annual rent is added to your DEWA bills.",
+    "tenantPays": true,
+    "extras": [
+     {
+      "label": "Ejari tenancy registration",
+      "fixed": 177.75
+     },
+     {
+      "label": "Agent commission (if you use a broker), up to",
+      "pctAnnual": 5
+     }
+    ],
+    "monthly": [
+     {
+      "label": "Dubai Municipality housing fee, added to DEWA bills",
+      "pctAnnual": 5
+     }
+    ],
+    "src": "ae-dld-ejari"
+   },
+   "protection": {
+    "text": "No protection scheme. Disputes go to the Rental Disputes Center.",
+    "src": "ae-dxb-law26"
+   }
+  },
+  {
+   "id": "ae-auh",
+   "name": "Abu Dhabi",
+   "country": "united-arab-emirates",
+   "currency": "AED",
+   "benchmark": null,
+   "deposit": {
+    "max": null,
+    "high": null,
+    "usual": null,
+    "text": "No cap found on official pages. The deposit is recorded in your registered (Tawtheeq) lease.",
+    "note": null,
+    "src": "ae-adjd-payment"
+   },
+   "start": {
+    "rentMonths": null,
+    "rentWeeks": null,
+    "cheques": true,
+    "text": null,
+    "note": null,
+    "src": "ae-adrec-tenancy"
+   },
+   "fees": {
+    "text": "A municipality fee of 5% of the annual rent is added to utility bills over the year (UAE nationals are exempt). A broker may charge up to 5% of the annual rent.",
+    "tenantPays": true,
+    "extras": [
+     {
+      "label": "Agent commission (if you use a broker), up to",
+      "pctAnnual": 5
+     }
+    ],
+    "monthly": [
+     {
+      "label": "municipality fee, added to utility bills",
+      "pctAnnual": 5
+     }
+    ],
+    "src": "ae-uae-leasing"
+   },
+   "protection": {
+    "text": "Leases must be registered in Tawtheeq. There's no deposit protection scheme.",
+    "src": "ae-uae-leasing"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ab-starting",
+   "title": "Starting a tenancy",
+   "publisher": "Government of Alberta",
+   "url": "https://www.alberta.ca/starting-a-tenancy",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ae-adjd-payment",
+   "title": "Payment orders (deposit refund)",
+   "publisher": "Abu Dhabi Judicial Department",
+   "url": "https://www.adjd.gov.ae/EN/Pages/PaymentOrder.aspx",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ae-adrec-tenancy",
+   "title": "Tenancy – rules and regulations",
+   "publisher": "Abu Dhabi Real Estate Centre (ADREC)",
+   "url": "https://adrec.gov.ae/en/rules_and_regulations/tenancy",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ae-dld-ejari",
+   "title": "Register / Renew / Terminate Tenancy Contract via Dubai Now",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/eservices/register-renew-terminate-tenancy-contract-via-dubai-now/",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ae-dxb-law26",
+   "title": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in the Emirate of Dubai",
+   "publisher": "Dubai Legislation Portal",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.html",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ae-uae-leasing",
+   "title": "Leasing a property in the UAE",
+   "publisher": "UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "au-aihw-stress",
+   "title": "Lower income housing stress (data dictionary)",
+   "publisher": "Australian Institute of Health and Welfare",
+   "url": "https://www.aihw.gov.au/australias-disability-strategy/technical-resources/data-dictionary/inclusive-homes-and-communities/lower-income-housing-stress",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "bc-deposits",
+   "title": "Tenancy deposits and fees",
+   "publisher": "Province of British Columbia",
+   "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/deposits-fees",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "bc-rta",
+   "title": "Residential Tenancy Act (SBC 2002, c. 78)",
+   "publisher": "BC Laws",
+   "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/02078_01",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ca-ab12",
+   "title": "AB-12 Tenancy: security deposits (Civil Code §1950.5)",
+   "publisher": "California Legislative Information",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB12",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ca-cmhc-glossary",
+   "title": "National Housing Strategy Glossary of Common Terms",
+   "publisher": "CMHC",
+   "url": "https://www.cmhc-schl.gc.ca/nhs/guidepage-strategy/glossary",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ca-dre-guide",
+   "title": "California Tenants – A Guide to Residential Tenants' and Landlords' Rights (2025)",
+   "publisher": "California Department of Real Estate",
+   "url": "https://dre.ca.gov/files/pdf/2025_Landlord_Tenant_Guide.pdf",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "de-bgb-551",
+   "title": "§ 551 BGB Begrenzung und Anlage von Mietsicherheiten",
+   "publisher": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+   "url": "https://www.gesetze-im-internet.de/bgb/__551.html",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "de-bgh-i-zr-224-25",
+   "title": "BGH I ZR 224/25 (Bestellerprinzip, § 2 WoVermittG)",
+   "publisher": "Bundesgerichtshof",
+   "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2025/I_ZR_224-25.pdf?__blob=publicationFile&v=1",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "de-bmj-mietrecht",
+   "title": "Wohnraummietrecht: Kleiner Leitfaden (rental security, §551 BGB)",
+   "publisher": "Federal Ministry of Justice (BMJV)",
+   "url": "https://www.bmjv.de/SharedDocs/Publikationen/DE/Broschueren/Mietrecht.pdf?__blob=publicationFile&v=13",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "eu-eurostat-hcor",
+   "title": "Glossary: Housing cost overburden rate",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Housing_cost_overburden_rate",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "fl-83-49",
+   "title": "Florida Statutes 83.49 (2026) Deposit money or advance rent",
+   "publisher": "The Florida Senate",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/83.49",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ie-ci-tenants",
+   "title": "Tenants' rights and responsibilities",
+   "publisher": "Citizens Information Board",
+   "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/tenants-rights-and-obligations/",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ie-rtb-deposits",
+   "title": "Security deposits",
+   "publisher": "Residential Tenancies Board",
+   "url": "https://rtb.ie/renting/rights-responsibilities/security-deposits/",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ie-rtb-guide",
+   "title": "The Good Landlord Tenant Guide (V4)",
+   "publisher": "Residential Tenancies Board",
+   "url": "https://rtb.ie/wp-content/uploads/2025/06/Good_Landlord_Tenant_Guide_V4.pdf",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "il-ag-landlord",
+   "title": "Landlord and Tenant Rights and Laws",
+   "publisher": "Illinois Attorney General",
+   "url": "https://illinoisattorneygeneral.gov/Page-Attachments/LandlordAndTenantRightsLaws.pdf",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "il-sdra",
+   "title": "765 ILCS 710 Security Deposit Return Act",
+   "publisher": "Illinois General Assembly",
+   "url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=2202",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ma-ag-guide",
+   "title": "The Attorney General's Guide to Landlord and Tenant Rights",
+   "publisher": "Mass.gov",
+   "url": "https://www.mass.gov/guides/the-attorney-generals-guide-to-landlord-and-tenant-rights",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ma-broker-faq",
+   "title": "FAQ about residential rental broker's fees",
+   "publisher": "Mass.gov",
+   "url": "https://www.mass.gov/info-details/frequently-asked-questions-about-residential-rental-brokers-fees",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "nl-extra-kosten",
+   "title": "Welke extra kosten mag een verhuurder bij een huurcontract vragen?",
+   "publisher": "Rijksoverheid",
+   "url": "https://rijksoverheid.nl/onderwerpen/woning-huren/vraag-en-antwoord/welke-extra-kosten-mag-verhuurder-bij-een-huurcontract-vragen",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "nl-waarborgsom",
+   "title": "Mag mijn verhuurder een waarborgsom vragen?",
+   "publisher": "Rijksoverheid",
+   "url": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-verhuren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "nsw-costs",
+   "title": "Costs at the start of a residential tenancy",
+   "publisher": "NSW Government (Fair Trading)",
+   "url": "https://www.nsw.gov.au/housing-and-construction/rules/costs-at-start-of-a-residential-tenancy",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "nsw-rbo",
+   "title": "Rental Bonds Online for tenants",
+   "publisher": "NSW Government (Fair Trading)",
+   "url": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/rental-bonds-online-for-tenants",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "ny-ag-guide",
+   "title": "Residential Tenants' Rights Guide",
+   "publisher": "New York State Attorney General",
+   "url": "https://ag.ny.gov/publications/residential-tenants-rights-guide",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "on-ltb-guide",
+   "title": "A Guide to the Residential Tenancies Act",
+   "publisher": "Landlord and Tenant Board (Tribunals Ontario)",
+   "url": "https://tribunalsontario.ca/documents/ltb/Brochures/Guide%20to%20RTA%20(English)_dec2020.pdf",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "on-rta",
+   "title": "Residential Tenancies Act, 2006, S.O. 2006, c. 17",
+   "publisher": "Government of Ontario (e-Laws)",
+   "url": "https://www.ontario.ca/laws/statute/06r17",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "on-standard-lease",
+   "title": "Guide to the Standard Lease for rental housing",
+   "publisher": "Government of Ontario",
+   "url": "https://files.ontario.ca/mmah-guide-to-standard-lease-for-rental-housing-en-2022-04-19.pdf",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "pt-cc-1076",
+   "title": "Código Civil – Artigo 1076.º (Antecipação de rendas)",
+   "publisher": "Diário da República",
+   "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075-1112898475",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "pt-cc-1076-pgd",
+   "title": "Código Civil, artigo 1076.º (Antecipação de rendas e caução)",
+   "publisher": "Procuradoria-Geral Distrital de Lisboa",
+   "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=775A1076&ficha=1&nid=775&nversao=&pagina=1&so_miolo=&tabela=leis",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "scot-deposits",
+   "title": "Tenancy deposits: tenants",
+   "publisher": "mygov.scot",
+   "url": "https://www.mygov.scot/tenancy-deposits-tenants",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "scot-protection",
+   "title": "When your tenancy deposit must be protected",
+   "publisher": "mygov.scot",
+   "url": "https://www.mygov.scot/tenant-deposits/protection",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "sg-hdb-renting",
+   "title": "Matters relating to renting flats",
+   "publisher": "Housing & Development Board",
+   "url": "https://www.hdb.gov.sg/business/estate-agents-and-salespersons/renting-a-flat/matters-relating-to-renting-flats",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "sg-ta-template",
+   "title": "Tenancy Agreement Template for Private Residential Properties",
+   "publisher": "Council for Estate Agencies (gov.sg)",
+   "url": "https://isomer-user-content.by.gov.sg/71/60052678-1592-4904-b443-3269a655e0de/Tenancy%20Agreement%20Template%20for%20Private%20Residential%20Property.pdf",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "tx-prop-92",
+   "title": "Texas Property Code Chapter 92 (Residential Tenancies)",
+   "publisher": "Texas Legislature",
+   "url": "https://tcss.legis.texas.gov/docs/PR/htm/PR.92.htm",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "uk-ons-afford",
+   "title": "Private rental affordability, England, Wales and Northern Ireland",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/privaterentalaffordabilityengland/latest",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "uk-rra-roadmap",
+   "title": "Implementing the Renters' Rights Act 2025: our roadmap",
+   "publisher": "GOV.UK (MHCLG)",
+   "url": "https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "uk-tdp",
+   "title": "Tenancy deposit protection",
+   "publisher": "GOV.UK",
+   "url": "https://www.gov.uk/tenancy-deposit-protection",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "uk-tfa-tenants",
+   "title": "Tenant Fees Act 2019: guidance for tenants",
+   "publisher": "GOV.UK (MHCLG)",
+   "url": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "us-hud-chas",
+   "title": "CHAS: Background",
+   "publisher": "HUD Office of Policy Development and Research",
+   "url": "https://www.huduser.gov/portal/datasets/cp/CHAS/bg_chas.html",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "vic-before-move",
+   "title": "Renters guide – Before you move into a rental property",
+   "publisher": "Consumer Affairs Victoria",
+   "url": "https://www.consumer.vic.gov.au/housing/renting/starting-and-changing-rental-agreements/resources-and-guides-for-renters/renters-guide/before-you-move-into-a-rental-property",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "vic-rent-advance",
+   "title": "Rent payments and rent in advance",
+   "publisher": "Consumer Affairs Victoria",
+   "url": "https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/rent/rent-payments-and-rent-in-advance",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "wa-rcw-59-18",
+   "title": "Chapter 59.18 RCW Residential Landlord-Tenant Act",
+   "publisher": "Washington State Legislature",
+   "url": "https://apps.leg.wa.gov/rcw/default.aspx?cite=59.18",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "id": "wa-rcw-59-18-260",
+   "title": "RCW 59.18.260 Moneys paid as deposit or security",
+   "publisher": "Washington State Legislature",
+   "url": "https://apps.leg.wa.gov/Rcw/default.aspx?cite=59.18.260",
+   "accessedOn": "2026-12-26"
+  }
+ ]
+}

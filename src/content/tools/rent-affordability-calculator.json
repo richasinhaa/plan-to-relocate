@@ -1,0 +1,377 @@
+{
+ "slug": "rent-affordability-calculator",
+ "metaTitle": "Rent Affordability Calculator: How Much Rent Can I Afford Abroad?",
+ "metaDescription": "See the rent you can afford using official 30% and 40% benchmarks, the cash you need to move in, and the legal deposit cap in 21 places, from England to Dubai.",
+ "h1": "Rent affordability calculator",
+ "intro": "Find the rent you can afford under your country's official benchmark, the cash you'll need on move-in day, and whether the deposit you're asked for is within the law.",
+ "guide": "Two numbers decide whether a rental works when you move abroad: the rent you can carry every month, and the cash you need on the day you get the keys. This rent affordability calculator works out both for 21 places people move to, using each country's own affordability benchmark and the deposit rules set in law. It also tells you when a landlord is asking for more than the law allows.\n\n## How much rent can you afford?\n\nThere's no universal rule, but most housing agencies use one of two official yardsticks:\n\n- **30% of income before tax.** The US Department of Housing and Urban Development (HUD) counts a household as cost-burdened when housing costs, including utilities, take more than 30% of income, and severely cost-burdened above 50%. Canada's housing agency CMHC, the UK's Office for National Statistics and Australia's Institute of Health and Welfare all use 30% too.\n- **40% of income after tax.** Eurostat, the EU's statistics office, counts a household as overburdened when total housing costs take more than 40% of disposable income. The calculator uses this for Ireland, the Netherlands, Germany and Portugal.\n\nSingapore and the UAE don't publish an official benchmark. For those, the calculator shows what 30% of your income would be so you have a point of comparison, and says clearly that it isn't a local rule.\n\nThe benchmark is a ceiling for **all** housing costs, not just rent. Add your monthly utilities and the calculator takes them off, so the figure you see is the rent left within the benchmark. In Dubai and Abu Dhabi it also adds the 5% municipality housing fee that's charged through your utility bills.\n\n## How much cash do you need to move in?\n\nUpfront costs are where most newcomers get caught out. The calculator adds:\n\n1. **The first rent payment.** Usually one month, but the law sets other limits in some places: two weeks in New South Wales, up to two months by written agreement in Portugal, and first *and* last month in Massachusetts. In the UAE, rent is usually paid by post-dated cheques, so you choose how many and the first cheque is due upfront.\n2. **The deposit.** It starts at the legal maximum where there is one. Change it to what the landlord is asking, and the calculator flags any amount above the cap.\n3. **Fees you can be charged.** In Dubai that's the Ejari tenancy registration (AED 177.75 through Dubai Now) and an agent's commission of up to 5% of the annual rent if you use a broker.\n\nOur guide to [upfront rent costs when moving abroad](/housing/upfront-rent-costs-moving-abroad/) explains each of these in more detail.\n\n## Deposit caps and letting fees, place by place\n\n| Place | Maximum deposit | Letting fees charged to tenants |\n|---|---|---|\n| California, USA | 1 month's rent | Not confirmed |\n| New York, USA | 1 month's rent | Allowed |\n| Texas, USA | No legal cap | Not confirmed |\n| Washington, USA | No legal cap | Not confirmed |\n| Massachusetts, USA | 1 month's rent | Banned |\n| Illinois, USA | No legal cap | Not confirmed |\n| Florida, USA | No legal cap | Not confirmed |\n| Ontario, Canada | 1 month's rent | Banned |\n| British Columbia, Canada | Half a month's rent | Banned |\n| Alberta, Canada | 1 month's rent | Not confirmed |\n| England, UK | 5 weeks' rent | Banned |\n| Scotland, UK | 2 months' rent | Banned |\n| Ireland | 1 month's rent | Not confirmed |\n| Netherlands | 2 months' rent | Banned |\n| Germany | 3 months' rent | Banned |\n| Portugal | 2 months' rent | Not confirmed |\n| New South Wales, Australia | 4 weeks' rent | Banned |\n| Victoria, Australia | 1 month's rent | Not confirmed |\n| Singapore | No legal cap | Not confirmed |\n| Dubai, UAE | No legal cap | Allowed |\n| Abu Dhabi, UAE | No legal cap | Allowed |\n\n\"Banned\" means the official source says a landlord can't pass on letting, agency or application fees, or that the party who hires the agent pays. Where we couldn't confirm the rule on an official page, the table says so: ask for every charge in writing before you sign. A few details to know:\n\n- **England:** the cap rises to 6 weeks' rent when annual rent is £50,000 or more. From 1 May 2026, the Renters' Rights Act limits rent paid before the tenancy starts to one month.\n- **Germany:** the cap is three months' *net cold* rent (excluding service charges), and you can pay it in three monthly instalments.\n- **Netherlands:** two months' basic rent for contracts from 1 July 2023.\n- **Ontario:** only a deposit for the last month's rent is allowed. Damage and pet deposits aren't.\n- **Victoria:** the one-month cap doesn't apply when rent is above A$900 a week.\n\n## Is your deposit protected?\n\nIn England and Scotland, landlords must put the deposit in a government-approved scheme (within 30 days in England, 30 working days in Scotland). In New South Wales and Victoria, the bond goes to the state bond authority. Massachusetts, Washington, Florida and Alberta require a separate or trust account. Elsewhere, the landlord usually holds it, so get a written inventory and photos when you move in. The calculator shows the rule for the place you pick, with a link to the official page.\n\n## What the calculator can't do\n\nIt uses statewide or national rules. Cities can add their own (Chicago and rent-controlled cities in California, for example), and rules change, so check the official source linked under each rule before you sign. It doesn't check your credit or whether a landlord will accept your income, and it isn't legal or financial advice. To see whether the whole budget works, not just the rent, try the [salary and living-expense calculator](/tools/salary-living-expense-calculator/).",
+ "faqs": [
+  {
+   "q": "What percentage of my income should go on rent?",
+   "a": "Official agencies in the USA, Canada, the UK and Australia use 30% of income before tax for all housing costs, including utilities. In the EU, Eurostat uses 40% of income after tax. These are benchmarks, not rules: enter your income in the calculator to see the rent each one allows."
+  },
+  {
+   "q": "How much deposit can a landlord ask for?",
+   "a": "It depends on where you rent. For example, the legal maximum is 5 weeks' rent in England (6 weeks if annual rent is £50,000 or more), 3 months' net cold rent in Germany, 2 months' basic rent in the Netherlands, 1 month in New York, California and Ireland, and 4 weeks in New South Wales. Texas, Florida, Illinois, Washington, Singapore and the UAE set no cap in law."
+  },
+  {
+   "q": "Can I be charged agency or letting fees?",
+   "a": "Not in many places. England, Scotland, the Netherlands, Germany, Ontario, British Columbia, New South Wales and Massachusetts all stop landlords passing letting or agency fees to tenants, and New York City's FARE Act makes whoever hires the broker pay. In Dubai, you pay the Ejari registration, and a broker can charge up to 5% of the annual rent."
+  },
+  {
+   "q": "How much money do I need to rent a home abroad?",
+   "a": "Plan for the first rent payment plus the deposit plus any fees. In England that can be up to one month's rent plus 5 weeks' deposit. In Germany it can be one month plus three months' net cold rent, though you can pay the deposit in instalments. Enter your rent in the calculator to see the total for your place."
+  },
+  {
+   "q": "Is the 30% rule based on gross or net income?",
+   "a": "The 30% benchmark used by HUD, CMHC, the ONS and the AIHW is measured on income before tax. Eurostat's 40% benchmark is measured on disposable income, after tax and benefits. The calculator tells you which one applies and lets you switch between before-tax and after-tax income."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Starting a tenancy",
+   "publisher": "Government of Alberta",
+   "url": "https://www.alberta.ca/starting-a-tenancy",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Payment orders (deposit refund)",
+   "publisher": "Abu Dhabi Judicial Department",
+   "url": "https://www.adjd.gov.ae/EN/Pages/PaymentOrder.aspx",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tenancy – rules and regulations",
+   "publisher": "Abu Dhabi Real Estate Centre (ADREC)",
+   "url": "https://adrec.gov.ae/en/rules_and_regulations/tenancy",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Register / Renew / Terminate Tenancy Contract via Dubai Now",
+   "publisher": "Dubai Land Department",
+   "url": "https://dubailand.gov.ae/en/eservices/register-renew-terminate-tenancy-contract-via-dubai-now/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Law No. (26) of 2007 Regulating the Relationship between Landlords and Tenants in the Emirate of Dubai",
+   "publisher": "Dubai Legislation Portal",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Leasing a property in the UAE",
+   "publisher": "UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Lower income housing stress (data dictionary)",
+   "publisher": "Australian Institute of Health and Welfare",
+   "url": "https://www.aihw.gov.au/australias-disability-strategy/technical-resources/data-dictionary/inclusive-homes-and-communities/lower-income-housing-stress",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tenancy deposits and fees",
+   "publisher": "Province of British Columbia",
+   "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies/starting-a-tenancy/deposits-fees",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Residential Tenancy Act (SBC 2002, c. 78)",
+   "publisher": "BC Laws",
+   "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/02078_01",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "AB-12 Tenancy: security deposits (Civil Code §1950.5)",
+   "publisher": "California Legislative Information",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB12",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "National Housing Strategy Glossary of Common Terms",
+   "publisher": "CMHC",
+   "url": "https://www.cmhc-schl.gc.ca/nhs/guidepage-strategy/glossary",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "California Tenants – A Guide to Residential Tenants' and Landlords' Rights (2025)",
+   "publisher": "California Department of Real Estate",
+   "url": "https://dre.ca.gov/files/pdf/2025_Landlord_Tenant_Guide.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "§ 551 BGB Begrenzung und Anlage von Mietsicherheiten",
+   "publisher": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+   "url": "https://www.gesetze-im-internet.de/bgb/__551.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "BGH I ZR 224/25 (Bestellerprinzip, § 2 WoVermittG)",
+   "publisher": "Bundesgerichtshof",
+   "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2025/I_ZR_224-25.pdf?__blob=publicationFile&v=1",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Wohnraummietrecht: Kleiner Leitfaden (rental security, §551 BGB)",
+   "publisher": "Federal Ministry of Justice (BMJV)",
+   "url": "https://www.bmjv.de/SharedDocs/Publikationen/DE/Broschueren/Mietrecht.pdf?__blob=publicationFile&v=13",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Glossary: Housing cost overburden rate",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:Housing_cost_overburden_rate",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Florida Statutes 83.49 (2026) Deposit money or advance rent",
+   "publisher": "The Florida Senate",
+   "url": "https://www.flsenate.gov/Laws/Statutes/2026/83.49",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tenants' rights and responsibilities",
+   "publisher": "Citizens Information Board",
+   "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/tenants-rights-and-obligations/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Security deposits",
+   "publisher": "Residential Tenancies Board",
+   "url": "https://rtb.ie/renting/rights-responsibilities/security-deposits/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "The Good Landlord Tenant Guide (V4)",
+   "publisher": "Residential Tenancies Board",
+   "url": "https://rtb.ie/wp-content/uploads/2025/06/Good_Landlord_Tenant_Guide_V4.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Landlord and Tenant Rights and Laws",
+   "publisher": "Illinois Attorney General",
+   "url": "https://illinoisattorneygeneral.gov/Page-Attachments/LandlordAndTenantRightsLaws.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "765 ILCS 710 Security Deposit Return Act",
+   "publisher": "Illinois General Assembly",
+   "url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=2202",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "The Attorney General's Guide to Landlord and Tenant Rights",
+   "publisher": "Mass.gov",
+   "url": "https://www.mass.gov/guides/the-attorney-generals-guide-to-landlord-and-tenant-rights",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "FAQ about residential rental broker's fees",
+   "publisher": "Mass.gov",
+   "url": "https://www.mass.gov/info-details/frequently-asked-questions-about-residential-rental-brokers-fees",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Welke extra kosten mag een verhuurder bij een huurcontract vragen?",
+   "publisher": "Rijksoverheid",
+   "url": "https://rijksoverheid.nl/onderwerpen/woning-huren/vraag-en-antwoord/welke-extra-kosten-mag-verhuurder-bij-een-huurcontract-vragen",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Mag mijn verhuurder een waarborgsom vragen?",
+   "publisher": "Rijksoverheid",
+   "url": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-verhuren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Costs at the start of a residential tenancy",
+   "publisher": "NSW Government (Fair Trading)",
+   "url": "https://www.nsw.gov.au/housing-and-construction/rules/costs-at-start-of-a-residential-tenancy",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Rental Bonds Online for tenants",
+   "publisher": "NSW Government (Fair Trading)",
+   "url": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/rental-bonds-online-for-tenants",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Residential Tenants' Rights Guide",
+   "publisher": "New York State Attorney General",
+   "url": "https://ag.ny.gov/publications/residential-tenants-rights-guide",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "A Guide to the Residential Tenancies Act",
+   "publisher": "Landlord and Tenant Board (Tribunals Ontario)",
+   "url": "https://tribunalsontario.ca/documents/ltb/Brochures/Guide%20to%20RTA%20(English)_dec2020.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Residential Tenancies Act, 2006, S.O. 2006, c. 17",
+   "publisher": "Government of Ontario (e-Laws)",
+   "url": "https://www.ontario.ca/laws/statute/06r17",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Guide to the Standard Lease for rental housing",
+   "publisher": "Government of Ontario",
+   "url": "https://files.ontario.ca/mmah-guide-to-standard-lease-for-rental-housing-en-2022-04-19.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Código Civil – Artigo 1076.º (Antecipação de rendas)",
+   "publisher": "Diário da República",
+   "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075-1112898475",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Código Civil, artigo 1076.º (Antecipação de rendas e caução)",
+   "publisher": "Procuradoria-Geral Distrital de Lisboa",
+   "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=775A1076&ficha=1&nid=775&nversao=&pagina=1&so_miolo=&tabela=leis",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tenancy deposits: tenants",
+   "publisher": "mygov.scot",
+   "url": "https://www.mygov.scot/tenancy-deposits-tenants",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "When your tenancy deposit must be protected",
+   "publisher": "mygov.scot",
+   "url": "https://www.mygov.scot/tenant-deposits/protection",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Matters relating to renting flats",
+   "publisher": "Housing & Development Board",
+   "url": "https://www.hdb.gov.sg/business/estate-agents-and-salespersons/renting-a-flat/matters-relating-to-renting-flats",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tenancy Agreement Template for Private Residential Properties",
+   "publisher": "Council for Estate Agencies (gov.sg)",
+   "url": "https://isomer-user-content.by.gov.sg/71/60052678-1592-4904-b443-3269a655e0de/Tenancy%20Agreement%20Template%20for%20Private%20Residential%20Property.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Texas Property Code Chapter 92 (Residential Tenancies)",
+   "publisher": "Texas Legislature",
+   "url": "https://tcss.legis.texas.gov/docs/PR/htm/PR.92.htm",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Private rental affordability, England, Wales and Northern Ireland",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/privaterentalaffordabilityengland/latest",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Implementing the Renters' Rights Act 2025: our roadmap",
+   "publisher": "GOV.UK (MHCLG)",
+   "url": "https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tenancy deposit protection",
+   "publisher": "GOV.UK",
+   "url": "https://www.gov.uk/tenancy-deposit-protection",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tenant Fees Act 2019: guidance for tenants",
+   "publisher": "GOV.UK (MHCLG)",
+   "url": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "CHAS: Background",
+   "publisher": "HUD Office of Policy Development and Research",
+   "url": "https://www.huduser.gov/portal/datasets/cp/CHAS/bg_chas.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Renters guide – Before you move into a rental property",
+   "publisher": "Consumer Affairs Victoria",
+   "url": "https://www.consumer.vic.gov.au/housing/renting/starting-and-changing-rental-agreements/resources-and-guides-for-renters/renters-guide/before-you-move-into-a-rental-property",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Rent payments and rent in advance",
+   "publisher": "Consumer Affairs Victoria",
+   "url": "https://www.consumer.vic.gov.au/housing/renting/rent-bond-bills-and-condition-reports/rent/rent-payments-and-rent-in-advance",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Chapter 59.18 RCW Residential Landlord-Tenant Act",
+   "publisher": "Washington State Legislature",
+   "url": "https://apps.leg.wa.gov/rcw/default.aspx?cite=59.18",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "RCW 59.18.260 Moneys paid as deposit or security",
+   "publisher": "Washington State Legislature",
+   "url": "https://apps.leg.wa.gov/Rcw/default.aspx?cite=59.18.260",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  }
+ ],
+ "factCheckNotes": [
+  "Every rule comes from src/content/tool-data/renting.json, researched on official pages on 2026-12-26; Germany §551 BGB, Portugal CC art. 1076 and Ontario rent deposit re-read on official pages. Singapore 'usual' deposit claim removed (official page not readable).",
+  "Deposit table generated from the same data file the calculator uses."
+ ],
+ "factCheck": {
+  "checkedOn": "2026-12-26",
+  "result": "PASS",
+  "unresolved": []
+ }
+}

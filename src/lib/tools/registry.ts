@@ -14,6 +14,12 @@ export const TOOLS: ToolInfo[] = [
     description: "Plan the one-off costs of moving, the deposit and first rent, and an emergency fund, then see how long it will take to save.",
   },
   {
+    slug: "rent-affordability-calculator",
+    name: "Rent Affordability Calculator",
+    short: "See the rent you can afford and the cash to move in",
+    description: "Check a rent against your country's official affordability benchmark, add up deposit and move-in costs, and see the legal deposit cap in 21 places.",
+  },
+  {
     slug: "city-comparison",
     name: "City vs City Comparison",
     short: "Compare verified costs between two cities",

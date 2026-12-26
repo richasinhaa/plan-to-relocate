@@ -19,6 +19,7 @@ import { PLANNER, magnetBySlug } from "@/lib/magnets";
 const TOOL_MAGNET: Record<string, string> = {
   "salary-living-expense-calculator": "job-offer-abroad-checklist",
   "city-comparison": "renting-abroad-checklist",
+  "rent-affordability-calculator": "renting-abroad-checklist",
 };
 
 /** Metadata for a calculator page: the fact-checked content file's title and description when there is one. */
