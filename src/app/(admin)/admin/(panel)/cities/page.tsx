@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AdminPage, Button, Flash, LinkButton, StatusPill, Table } from "@/components/admin/ui";
+import { AdminPage, Button, Flash, LinkButton, ResultCount, StatusPill, Table } from "@/components/admin/ui";
 import { publishAllDestinations } from "../destinations-actions";
 import { prisma } from "@/lib/db";
 import { dataPageReady } from "@/lib/data";
@@ -24,6 +24,7 @@ export default async function CitiesAdmin({ searchParams }: { searchParams: Prom
       }>
       <Flash message={ok} />
       <Flash message={error} tone="error" />
+      <ResultCount shown={cities.length} noun={["city", "cities"]} filters={[`${cities.filter((c) => c.status === "PUBLISHED").length} published`]} />
       <Table head={["City", "Country", "Verified figures", "Data page", "Status"]}>
         {cities.map((c) => (
           <tr key={c.id}>

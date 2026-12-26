@@ -149,3 +149,21 @@ export function Flash({ message, tone = "info" }: { message?: string | null; ton
     </div>
   );
 }
+
+/**
+ * The count above a list: how many match the current search and filters, what those are, and the total when filtered,
+ * e.g. "23 articles · Draft · Housing · matching “dubai” (of 154)".
+ */
+export function ResultCount({ shown, total, noun, filters = [], shownLimit }: { shown: number; total?: number; noun: [string, string]; filters?: (string | null | undefined | false)[]; shownLimit?: number }) {
+  const active = filters.filter(Boolean) as string[];
+  return (
+    <p className="mb-3 text-sm text-slate-600" aria-live="polite">
+      <span className="font-semibold text-navy-900 tabular-nums">{shown.toLocaleString("en-US")}</span> {shown === 1 ? noun[0] : noun[1]}
+      {active.map((f) => (
+        <span key={f}> · <span className="font-medium text-navy-900">{f}</span></span>
+      ))}
+      {total !== undefined && active.length > 0 && <span className="text-slate-500"> (of {total.toLocaleString("en-US")})</span>}
+      {shownLimit !== undefined && shown > shownLimit && <span className="text-slate-500"> · showing the first {shownLimit.toLocaleString("en-US")}</span>}
+    </p>
+  );
+}

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Dropdown } from "@/components/dropdown";
 import type { ContentStatus, Pillar } from "@prisma/client";
-import { AdminPage, LinkButton, StatusPill, Table } from "@/components/admin/ui";
+import { AdminPage, LinkButton, ResultCount, StatusPill, Table } from "@/components/admin/ui";
 import { CopyButton } from "@/components/admin/copy-button";
 import { prisma } from "@/lib/db";
 import { PILLARS, pillarInfo } from "@/lib/site";
@@ -11,12 +11,16 @@ const STATUSES: ContentStatus[] = ["DRAFT", "IN_REVIEW", "FACT_CHECKED", "PUBLIS
 
 export default async function ArticlesPage({ searchParams }: { searchParams: Promise<{ status?: string; pillar?: string; q?: string; sort?: string }> }) {
   const { status, pillar, q, sort } = await searchParams;
+  const validStatus = status && STATUSES.includes(status as ContentStatus) ? (status as ContentStatus) : null;
+  const validPillar = pillar && PILLARS.some((p) => p.pillar === pillar) ? (pillar as Pillar) : null;
+  const where = {
+    ...(validStatus ? { status: validStatus } : { status: { not: "ARCHIVED" as const } }),
+    ...(validPillar ? { pillar: validPillar } : {}),
+    ...(q ? { title: { contains: q, mode: "insensitive" as const } } : {}),
+  };
+  const [matched, everything] = await Promise.all([prisma.article.count({ where }), prisma.article.count({ where: { status: { not: "ARCHIVED" } } })]);
   const articles = await prisma.article.findMany({
-    where: {
-      ...(status && STATUSES.includes(status as ContentStatus) ? { status: status as ContentStatus } : { status: { not: "ARCHIVED" } }),
-      ...(pillar && PILLARS.some((p) => p.pillar === pillar) ? { pillar: pillar as Pillar } : {}),
-      ...(q ? { title: { contains: q, mode: "insensitive" } } : {}),
-    },
+    where,
     include: { author: { select: { name: true } }, keyword: { select: { keyword: true } } },
     orderBy: { updatedAt: "desc" },
     take: 200,
@@ -41,6 +45,17 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
         <Dropdown name="sort" ariaLabel="Sort" defaultValue={sort ?? ""} options={[{ value: "", label: "Recently updated" }, { value: "views", label: "Most viewed (30 days)" }]} className="rounded-lg px-3 py-2.5 sm:py-2" />
         <button className="col-span-2 rounded-lg border border-slate-300 bg-white px-3 py-2.5 font-medium sm:py-2">Filter</button>
       </form>
+      <ResultCount
+        shown={matched}
+        total={everything}
+        noun={["article", "articles"]}
+        shownLimit={200}
+        filters={[
+          validStatus && validStatus.replace("_", " ").toLowerCase().replace(/^./, (c) => c.toUpperCase()),
+          validPillar && pillarInfo(validPillar).title,
+          q && `matching “${q}”`,
+        ]}
+      />
       <Table head={["Title", "Section", "Keyword", "Author", "Status", "Views", "Updated"]}>
         {articles.map((a) => (
           <tr key={a.id}>
@@ -72,7 +87,7 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
           </tr>
         ))}
       </Table>
-      {articles.length === 0 && <p className="mt-4 text-sm text-slate-500">No articles yet.</p>}
+      {articles.length === 0 && <p className="mt-4 text-sm text-slate-500">{q || validStatus || validPillar ? "No articles match these filters." : "No articles yet."}</p>}
     </AdminPage>
   );
 }

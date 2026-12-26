@@ -1,6 +1,6 @@
 import { LocalTime } from "@/components/local-time";
 import Link from "next/link";
-import { AdminPage, Button, Flash, Panel } from "@/components/admin/ui";
+import { AdminPage, Button, Flash, Panel, ResultCount } from "@/components/admin/ui";
 import { prisma } from "@/lib/db";
 import { can, requireUser } from "@/lib/auth";
 import { deleteOldChats, markAllChatsRead } from "./actions";
@@ -60,6 +60,7 @@ export default async function Chats({ searchParams }: { searchParams: Promise<{ 
           </Link>
         ))}
       </nav>
+      <ResultCount shown={total} noun={["conversation", "conversations"]} filters={[unreadOnly && "Unread", withEmail && "Asked for email"]} />
       {list.length === 0 && <Panel><p className="text-slate-600">{unreadOnly ? "All caught up! 🎉" : "No chats yet. They appear here as soon as a visitor talks to Romi."}</p></Panel>}
       <div className="grid gap-2">
         {list.map((c) => {

@@ -1,6 +1,6 @@
 import { LocalTime } from "@/components/local-time";
 import Link from "next/link";
-import { AdminPage, Button, Flash, Panel } from "@/components/admin/ui";
+import { AdminPage, Button, Flash, Panel, ResultCount } from "@/components/admin/ui";
 import { prisma } from "@/lib/db";
 import { can, requireUser } from "@/lib/auth";
 import { deleteMessage, toggleRead } from "./actions";
@@ -15,6 +15,7 @@ export default async function Messages({ searchParams }: { searchParams: Promise
     <AdminPage title="Messages" intro={`Sent through the contact form. ${unread} unread. Reply from your own email; messages older than two years should be deleted (privacy policy).`}>
       <RefreshInbox key={unread} />
       <Flash message={ok} />
+      {list.length > 0 && <ResultCount shown={list.length} noun={["message", "messages"]} filters={[unread > 0 && `${unread} unread`]} />}
       {list.length === 0 && <Panel><p className="text-slate-600">No messages yet.</p></Panel>}
       <div className="grid gap-4">
         {list.map((m) => (

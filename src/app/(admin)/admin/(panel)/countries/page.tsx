@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AdminPage, Button, Flash, LinkButton, StatusPill, Table } from "@/components/admin/ui";
+import { AdminPage, Button, Flash, LinkButton, ResultCount, StatusPill, Table } from "@/components/admin/ui";
 import { publishAllDestinations } from "../destinations-actions";
 import { prisma } from "@/lib/db";
 import { REGION_LABELS } from "@/lib/site";
@@ -21,6 +21,7 @@ export default async function CountriesAdmin({ searchParams }: { searchParams: P
       }>
       <Flash message={ok} />
       <Flash message={error} tone="error" />
+      <ResultCount shown={countries.length} noun={["country", "countries"]} filters={[`${countries.filter((c) => c.status === "PUBLISHED").length} published`]} />
       <Table head={["Country", "Region", "Currency", "Cities", "Status"]}>
         {countries.map((c) => (
           <tr key={c.id}>
