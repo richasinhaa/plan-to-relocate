@@ -4,14 +4,14 @@ import clsx from "clsx";
 /** Brand lockup: globe-and-skyline emblem + compact wordmark (header, admin, login). */
 export function Logo({ size = "md", className, priority }: { size?: "sm" | "md"; className?: string; priority?: boolean }) {
   return (
-    <span className={clsx("flex items-center gap-1.5 sm:gap-2", className)}>
+    <span className={clsx("flex items-center gap-2", className)}>
       <Image
         src="/brand/plantorelocate-emblem.svg"
         alt=""
         width={58}
         height={48}
         priority={priority}
-        className={size === "sm" ? "h-9 w-auto" : "h-7 w-auto min-[400px]:h-9 sm:h-11"}
+        className={size === "sm" ? "h-9 w-auto" : "h-9 w-auto sm:h-11"}
       />
       <Image
         src="/brand/plantorelocate-wordmark-compact.svg"
@@ -19,7 +19,7 @@ export function Logo({ size = "md", className, priority }: { size?: "sm" | "md";
         width={172}
         height={24}
         priority={priority}
-        className={size === "sm" ? "h-5 w-auto" : "h-4 w-auto min-[400px]:h-5 sm:h-6"}
+        className={size === "sm" ? "h-5 w-auto" : "h-5 w-auto sm:h-6"}
       />
     </span>
   );

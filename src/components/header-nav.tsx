@@ -151,18 +151,19 @@ export function HeaderNav({ menus, about = [], legal = [], signedIn = false }: {
         </nav>
 
         <div className="ml-auto flex shrink-0 items-center gap-0.5 sm:gap-2">
-          <Link href="/search/" aria-label="Search" className="rounded-full p-2 text-navy-900 sm:p-2.5 transition hover:bg-slate-100">
+          <Link href="/search/" aria-label="Search" className={`rounded-full text-navy-900 transition hover:bg-slate-100 ${signedIn ? "hidden p-2 min-[400px]:inline-flex sm:p-2.5" : "p-2.5"}`}>
             <Search className="h-5 w-5" />
           </Link>
-          <Link
-            href="/account/"
-            aria-label={signedIn ? "My account: your saved plan and results" : "Sign in to save your plan"}
-            title={signedIn ? "My account" : "Sign in to save your plan"}
-            className="relative rounded-full p-2 text-navy-900 transition hover:bg-slate-100 sm:p-2.5"
-          >
-            <UserRound className="h-5 w-5" />
-            {signedIn && <span className="absolute right-1.5 top-1.5 h-2 w-2 sm:right-2 sm:top-2 rounded-full bg-emerald-500 ring-2 ring-white" aria-hidden />}
-          </Link>
+          {signedIn ? (
+            <Link href="/account/" aria-label="My account: your saved plan and results" title="My account" className="relative rounded-full p-2 text-navy-900 transition hover:bg-slate-100 sm:p-2.5">
+              <UserRound className="h-5 w-5" />
+              <span className="absolute right-1.5 top-1.5 h-2 w-2 rounded-full bg-emerald-500 ring-2 ring-white sm:right-2 sm:top-2" aria-hidden />
+            </Link>
+          ) : (
+            <Link href="/account/" className="hidden whitespace-nowrap rounded-full px-3 py-2.5 text-sm font-semibold text-navy-900 transition hover:bg-slate-100 xl:inline-flex">
+              Sign in
+            </Link>
+          )}
           <Link
             href={hasJourneys ? "/guides/" : "/tools/city-comparison/"}
             className="hidden whitespace-nowrap rounded-full bg-navy-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-600 sm:inline-flex"
@@ -191,6 +192,18 @@ export function HeaderNav({ menus, about = [], legal = [], signedIn = false }: {
                 <label htmlFor="drawer-search" className="sr-only">Search guides</label>
                 <input id="drawer-search" name="q" type="search" minLength={2} maxLength={100} placeholder="Search guides and costs" className="min-w-0 flex-1 bg-transparent py-3 text-base outline-none placeholder:text-slate-400" />
               </form>
+
+              <Link href="/account/" className="mt-3 flex items-center gap-3 rounded-2xl border border-slate-200 px-3.5 py-3 active:bg-orange-50">
+                <span className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-navy-900 text-white">
+                  <UserRound className="h-5 w-5" aria-hidden />
+                  {signedIn && <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full bg-emerald-500 ring-2 ring-white" aria-hidden />}
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block font-semibold text-navy-900">{signedIn ? "My account" : "Sign in or create an account"}</span>
+                  <span className="block text-xs text-slate-500">{signedIn ? "Your saved plan, quiz and visa results" : "Save your plan and results on every device"}</span>
+                </span>
+                <ArrowRight className="h-4 w-4 shrink-0 text-slate-400" aria-hidden />
+              </Link>
 
               {/* The things people come back for, one tap away. */}
               <div className="mt-3 grid grid-cols-3 gap-2">
