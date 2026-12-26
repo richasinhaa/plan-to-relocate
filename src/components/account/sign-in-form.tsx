@@ -34,7 +34,7 @@ export function SignInForm({ next = "/account/", button = "Email me a sign-in li
         <input name="name" required minLength={2} maxLength={80} autoComplete="given-name" placeholder="First name" aria-label="First name" className={field} />
         <input name="email" type="email" required maxLength={200} autoComplete="email" placeholder="you@example.com" aria-label="Email" className={`${field} flex-1`} />
         <button disabled={pending} className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-700 disabled:opacity-60">
-          {pending ? <Spinner /> : <Mail className="h-4 w-4" aria-hidden />} {pending ? "Sending…" : button}
+          {pending ? <Spinner /> : <Mail className="h-4 w-4" aria-hidden />} {pending ? <span className="sr-only">Sending</span> : button}
         </button>
       </div>
       <Captcha reset={state} className="mt-2" />

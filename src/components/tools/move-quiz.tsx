@@ -64,7 +64,7 @@ export function MoveQuiz({ signedIn = false, saved }: { signedIn?: boolean; save
           <input name="email" type="email" required maxLength={200} autoComplete="email" placeholder="you@example.com" aria-label="Email" className="min-w-0 flex-1 rounded-full border border-slate-300 bg-white px-4 py-2.5 text-base outline-none focus:ring-2 focus:ring-navy-700/15 sm:text-sm" />
           <button disabled={pending} className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-orange-700 disabled:opacity-60">
             {pending && <Spinner />}
-            {pending ? "Sending…" : "Send my full report"}
+            {pending ? <span className="sr-only">Sending</span> : "Send my full report"}
           </button>
         </div>
         <Captcha reset={state} className="mt-2" />

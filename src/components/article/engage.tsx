@@ -176,7 +176,7 @@ export function CommentForm({ articleId }: { articleId: string }) {
           <Link href="/privacy-policy/" className="underline">privacy policy</Link>.
         </p>
         <button disabled={pending} className="inline-flex min-h-11 items-center gap-2 rounded-full bg-orange-500 px-6 py-2.5 font-semibold text-white transition hover:bg-orange-600 disabled:opacity-60">
-          {pending ? <Spinner /> : <Send className="h-4 w-4" aria-hidden />} {pending ? "Sending…" : "Post comment"}
+          {pending ? <Spinner /> : <Send className="h-4 w-4" aria-hidden />} {pending ? <span className="sr-only">Sending</span> : "Post comment"}
         </button>
       </div>
     </form>

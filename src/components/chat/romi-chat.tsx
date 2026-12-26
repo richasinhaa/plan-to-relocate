@@ -149,7 +149,7 @@ function ContactCard({ conversationId, contact, onDone }: { conversationId: () =
       <div className="flex items-center gap-2 pt-0.5">
         <button disabled={state === "sending"} className="inline-flex items-center gap-2 rounded-full bg-navy-900 px-4 py-2 text-[13px] font-semibold text-white transition hover:bg-navy-700 disabled:opacity-60">
           {state === "sending" && <Spinner />}
-          {state === "sending" ? "Sending…" : "Send message"}
+          {state === "sending" ? <span className="sr-only">Sending</span> : "Send message"}
         </button>
         <button type="button" onClick={() => onDone("dismissed")} className="rounded-full px-3 py-2 text-[13px] font-medium text-slate-500 hover:bg-slate-100">
           Not now
@@ -241,7 +241,7 @@ function EmailCard({
       <div className="flex items-center gap-2 pt-1">
         <button type="submit" disabled={state === "sending"} className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-navy-900 px-4 py-2 text-[13.5px] font-semibold text-white transition hover:bg-navy-700 disabled:bg-slate-300">
           {state === "sending" && <Spinner />}
-          {state === "sending" ? "Sending…" : "Send it my way"}
+          {state === "sending" ? <span className="sr-only">Sending</span> : "Send it my way"}
         </button>
         <button type="button" onClick={() => onDone("dismissed")} className="rounded-xl px-3 py-2 text-[13px] font-medium text-slate-500 transition hover:bg-slate-100 hover:text-navy-900">
           No thanks

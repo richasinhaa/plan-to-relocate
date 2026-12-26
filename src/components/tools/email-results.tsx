@@ -54,7 +54,7 @@ export function EmailResults({ tool, heading, rows }: { tool: string; heading: s
         />
         <button disabled={pending} className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 px-4 py-2.5 text-sm font-bold text-white hover:bg-orange-600 disabled:opacity-60">
           {pending && <Spinner />}
-          {pending ? "Sending…" : "Send"}
+          {pending ? <span className="sr-only">Sending</span> : "Send"}
         </button>
       </div>
       <label className="mt-3 flex items-start gap-2 text-xs text-slate-600">

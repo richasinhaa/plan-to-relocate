@@ -73,7 +73,7 @@ export function ContactForm({ topic, page }: { topic?: string; page?: string }) 
       <div className="flex flex-col-reverse gap-4 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-xs text-slate-500">We use your details only to reply. See our <Link href="/privacy-policy/" className="underline">privacy policy</Link>.</p>
         <button disabled={pending} className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-orange-600 px-6 py-3.5 font-semibold text-white transition hover:bg-orange-700 disabled:opacity-60 sm:w-auto">
-          {pending ? <Spinner /> : <Send className="h-4 w-4" aria-hidden />} {pending ? "Sending…" : "Send message"}
+          {pending ? <Spinner /> : <Send className="h-4 w-4" aria-hidden />} {pending ? <span className="sr-only">Sending</span> : "Send message"}
         </button>
       </div>
     </form>

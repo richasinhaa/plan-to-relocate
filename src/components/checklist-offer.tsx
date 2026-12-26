@@ -106,7 +106,7 @@ export function ChecklistOffer({
                   disabled={pending}
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 px-5 py-3 text-sm font-bold text-white shadow-[0_10px_24px_-12px_rgb(234_88_12/0.9)] transition hover:bg-orange-600 disabled:opacity-60"
                 >
-                  {pending ? <Spinner /> : <Download className="h-4 w-4" aria-hidden />} {pending ? "Sending…" : "Send me the PDF"}
+                  {pending ? <Spinner /> : <Download className="h-4 w-4" aria-hidden />} {pending ? <span className="sr-only">Sending</span> : "Send me the PDF"}
                 </button>
               </div>
               <Captcha reset={state} className="mt-2" />

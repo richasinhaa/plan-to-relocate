@@ -17,7 +17,7 @@ export function UnsubscribeForm({ e, t }: { e: string; t: string }) {
       <input type="hidden" name="e" value={e} />
       <input type="hidden" name="t" value={t} />
       <button disabled={pending} className="rounded-full bg-navy-900 px-6 py-3 font-semibold text-white hover:bg-navy-700 disabled:opacity-60">
-        {pending ? "Unsubscribing…" : "Unsubscribe"}
+        {pending ? <span className="sr-only">Unsubscribing</span> : "Unsubscribe"}
       </button>
       {state.error && <p role="alert" className="mt-3 text-sm text-red-700">{state.error}</p>}
     </form>

@@ -11,7 +11,7 @@ const norm = (path: string, search: string) => (path.endsWith("/") ? path : `${p
 
 /**
  * A thin bar at the top that appears the moment a reader taps an internal link and disappears when the
- * new page arrives, with a small "Loading…" pill if the page takes more than a moment. Unlike a loading.tsx skeleton it adds no Suspense boundary, so missing pages still
+ * new page arrives, with a small spinner if the page takes more than a moment. Unlike a loading.tsx skeleton it adds no Suspense boundary, so missing pages still
  * answer with a real 404 status.
  */
 export function NavProgress() {
@@ -65,8 +65,9 @@ export function NavProgress() {
       </div>
       {active && (
         <div role="status" aria-live="polite" className="nav-pill pointer-events-none fixed left-1/2 top-[5.25rem] z-[60] -translate-x-1/2 sm:top-24">
-          <span className="flex items-center gap-2 rounded-full bg-navy-900/95 px-4 py-2 text-sm font-semibold text-white shadow-lg ring-1 ring-white/10">
-            <Loader2 className="h-4 w-4 animate-spin text-orange-400" aria-hidden /> Loading…
+          <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-lg ring-1 ring-slate-200">
+            <Loader2 className="h-5 w-5 animate-spin text-orange-500" aria-hidden />
+            <span className="sr-only">Loading</span>
           </span>
         </div>
       )}
