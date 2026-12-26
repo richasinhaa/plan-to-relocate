@@ -21,6 +21,7 @@ const TOOL_MAGNET: Record<string, string> = {
   "city-comparison": "renting-abroad-checklist",
   "rent-affordability-calculator": "renting-abroad-checklist",
   "where-should-i-move-quiz": "relocation-planner",
+  "work-visa-finder": "job-offer-abroad-checklist",
 };
 
 /** Metadata for a calculator page: the fact-checked content file's title and description when there is one. */

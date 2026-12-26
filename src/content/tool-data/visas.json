@@ -1,0 +1,3989 @@
+{
+ "checkedOn": "2026-12-26",
+ "countries": {
+  "united-states": {
+   "name": "USA",
+   "journey": "moving-to-the-usa",
+   "checker": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/wizard.html",
+   "routes": [
+    {
+     "id": "us-h1b",
+     "name": "H-1B Specialty Occupations",
+     "short": "H-1B",
+     "oneLine": "Graduates with a US job offer in a degree-level role; most applicants enter a yearly lottery.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "US employer that files Form I-129 with a certified Labor Condition Application (LCA)",
+     "salary": {
+      "amount": null,
+      "currency": "USD",
+      "period": "year",
+      "basis": "Employer must pay the wage set by the certified LCA (actual or prevailing wage); no single national minimum.",
+      "notes": "For FY2027 registrations, the weighted selection gives more lottery entries to higher wage levels (level IV = 4 entries, III = 3, II = 2, I = 1). Final rule published December 29, 2025. The employer must also pay at least the prevailing wage set by the Department of Labor."
+     },
+     "education": "Bachelor's degree or higher in a directly related specialty (US or foreign equivalent), or equivalent education and experience with recognised expertise; state licence if the occupation requires one.",
+     "experience": null,
+     "occupation": "Specialty occupation (needs highly specialised knowledge and at least a bachelor's in a specific specialty).",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": "65,000 per fiscal year (with up to 6,800 set aside for H-1B1) plus 20,000 for holders of a US master's or higher. Electronic registration each March ($215 per beneficiary). FY2027 registration ran 4 to 19 March 2026, using weighted selection by wage level for the first time. Universities, affiliated nonprofits and nonprofit or government research organisations are cap-exempt.",
+     "fees": [
+      {
+       "label": "H-1B registration fee, paid by the employer (from FY2027 season)",
+       "amount": 215,
+       "currency": "USD"
+      },
+      {
+       "label": "Form I-129 H-1B filing fee, employer (online $730; small employer or nonprofit $460)",
+       "amount": 780,
+       "currency": "USD"
+      },
+      {
+       "label": "Asylum Program Fee, employer (small employer $300; nonprofit $0)",
+       "amount": 600,
+       "currency": "USD"
+      },
+      {
+       "label": "Fraud Prevention and Detection fee, employer (new H-1B or change of employer)",
+       "amount": 500,
+       "currency": "USD"
+      },
+      {
+       "label": "ACWIA training fee, employer ($750 if 25 or fewer employees)",
+       "amount": 1500,
+       "currency": "USD"
+      },
+      {
+       "label": "Pub. L. 114-113 fee, only for employers with 50+ US staff and over 50% on H-1B/L-1",
+       "amount": 4000,
+       "currency": "USD"
+      },
+      {
+       "label": "Proclamation payment for certain new petitions filed from September 21, 2025 (a court vacated the implementing guidance on June 8, 2026)",
+       "amount": 100000,
+       "currency": "USD"
+      },
+      {
+       "label": "Visa application (MRV) fee, petition-based visa, applicant",
+       "amount": 205,
+       "currency": "USD"
+      }
+     ],
+     "processing": "Premium processing is available for Form I-129 at $2,965 (USCIS fee schedule G-1055, edition 30 Nov 2026).",
+     "duration": "Up to 3 years at first, extendable to 6 years in total. Further extensions are possible for people in the green-card process.",
+     "family": "Spouse and unmarried children under 21 can come in H-4 status. Some H-4 spouses can apply for work authorisation once the H-1B worker has started the green-card process.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "us-l1",
+     "name": "L-1A Intracompany Transferee Executive or Manager / L-1B Specialized Knowledge",
+     "short": "L-1",
+     "oneLine": "Managers or specialists moving to a US branch, parent or affiliate of their current employer.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "US company with a qualifying relationship (parent, branch, subsidiary, affiliate) to the foreign employer",
+     "salary": null,
+     "education": null,
+     "experience": "Generally 1 continuous year with the qualifying organisation abroad within the 3 years before admission.",
+     "occupation": "L-1A: executive or managerial role. L-1B: specialised knowledge of the company's products, services, techniques or processes.",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": "No annual cap.",
+     "fees": [
+      {
+       "label": "Form I-129 L filing fee, employer (online $1,335; small employer or nonprofit $695)",
+       "amount": 1385,
+       "currency": "USD"
+      },
+      {
+       "label": "Asylum Program Fee, employer (small employer $300; nonprofit $0)",
+       "amount": 600,
+       "currency": "USD"
+      },
+      {
+       "label": "Fraud Prevention and Detection fee, employer",
+       "amount": 500,
+       "currency": "USD"
+      },
+      {
+       "label": "Pub. L. 114-113 fee, only for employers with 50+ US staff and over 50% on H-1B/L-1",
+       "amount": 4500,
+       "currency": "USD"
+      },
+      {
+       "label": "Visa application (MRV) fee, petition-based visa, applicant",
+       "amount": 205,
+       "currency": "USD"
+      }
+     ],
+     "processing": "Premium processing is available for Form I-129 at $2,965 (G-1055, edition 30 Nov 2026).",
+     "duration": "Up to 3 years at first (1 year for a new office). Extensions in 2-year steps, to a maximum of 7 years (L-1A) or 5 years (L-1B).",
+     "family": "Spouse and unmarried children under 21 can come in L-2 status. L-2 spouses can work (employment authorised incident to status).",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1a-intracompany-transferee-executive-or-manager",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "us-o1",
+     "name": "O-1 Individuals with Extraordinary Ability or Achievement",
+     "short": "O-1",
+     "oneLine": "People at the top of their field in science, business, education, athletics, arts or film and TV.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "US employer, US agent, or foreign employer through a US agent",
+     "salary": null,
+     "education": null,
+     "experience": "Sustained national or international acclaim. Evidence of at least 3 of the regulatory types of evidence (or comparable evidence), judged as a whole.",
+     "occupation": "O-1A: sciences, education, business, athletics. O-1B: arts, or film and TV.",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": "No annual cap.",
+     "fees": [
+      {
+       "label": "Form I-129 O filing fee, petitioner (online $1,005; small employer or nonprofit $530)",
+       "amount": 1055,
+       "currency": "USD"
+      },
+      {
+       "label": "Asylum Program Fee, petitioner (small employer $300; nonprofit $0)",
+       "amount": 600,
+       "currency": "USD"
+      },
+      {
+       "label": "Visa application (MRV) fee, petition-based visa, applicant",
+       "amount": 205,
+       "currency": "USD"
+      }
+     ],
+     "processing": "Premium processing is available for Form I-129 at $2,965 (G-1055, edition 30 Nov 2026).",
+     "duration": "Up to 3 years at first. Extensions in steps of up to 1 year, with no fixed maximum.",
+     "family": "Spouse and children under 21 can come in O-3 status. They can study but cannot work.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/o-1-visa-individuals-with-extraordinary-ability-or-achievement",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "us-eb2-niw",
+     "name": "EB-2 National Interest Waiver",
+     "short": "EB-2 NIW",
+     "oneLine": "Advanced-degree or exceptional-ability professionals whose work benefits the US; you can apply without an employer.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": "US advanced degree or foreign equivalent, or a bachelor's plus 5 years of progressive experience. Alternatively, exceptional ability (at least 3 of 6 criteria).",
+     "experience": "5 years of progressive post-bachelor's experience if you have no advanced degree.",
+     "occupation": "Proposed endeavour must have substantial merit and national importance. You must be well positioned to advance it, and waiving the job offer must benefit the US.",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": "Annual per-country green-card limits apply, so waits depend on your country of birth (see the State Department Visa Bulletin).",
+     "fees": [
+      {
+       "label": "Form I-140 filing fee, self-petitioner (paper; online $665)",
+       "amount": 715,
+       "currency": "USD"
+      },
+      {
+       "label": "Asylum Program Fee, self-petitioner",
+       "amount": 300,
+       "currency": "USD"
+      }
+     ],
+     "processing": "Premium processing is available for I-140 (EB-1/EB-2 including NIW) at $2,965 (G-1055, edition 30 Nov 2026).",
+     "duration": "Leads to a green card (permanent residence).",
+     "family": "Spouse and unmarried children under 21 can get derivative green cards.",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "master"
+     }
+    },
+    {
+     "id": "us-tn",
+     "name": "TN USMCA Professionals",
+     "short": "TN",
+     "oneLine": "Canadian and Mexican citizens with a US job offer in a profession listed under USMCA.",
+     "offer": true,
+     "sponsor": false,
+     "employer": "US employer offering pre-arranged full- or part-time work (an employer letter is required; an I-129 petition is optional for Canadians)",
+     "salary": null,
+     "education": "Qualifications needed to practise the listed profession (usually a degree or licence, depending on the profession).",
+     "experience": null,
+     "occupation": "Profession must be on the USMCA professions list.",
+     "language": null,
+     "age": null,
+     "nationality": "Citizens of Canada, Mexico only.",
+     "cap": "No annual cap.",
+     "fees": [
+      {
+       "label": "Form I-129 TN filing fee if the employer files with USCIS (online $965; small employer or nonprofit $510)",
+       "amount": 1015,
+       "currency": "USD"
+      }
+     ],
+     "processing": "Canadians can apply at a CBP port of entry or preclearance station without a visa. Mexicans need a TN visa from a US embassy or consulate in Mexico first.",
+     "duration": "Up to 3 years at a time; extensions are available.",
+     "family": "Spouse and unmarried children under 21 can come in TD status. They can study but cannot work.",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/tn-usmca-professionals",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "us-e3",
+     "name": "E-3 Specialty Occupation Workers from Australia",
+     "short": "E-3",
+     "oneLine": "Australian graduates with a US job offer in a degree-level role.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "US employer with a certified Labor Condition Application",
+     "salary": {
+      "amount": null,
+      "currency": "USD",
+      "period": "year",
+      "basis": "LCA wage (actual or prevailing)",
+      "notes": "No fixed minimum. Wage set by the LCA."
+     },
+     "education": "Academic or other qualifying credentials for a specialty occupation (bachelor's or equivalent in the specialty).",
+     "experience": null,
+     "occupation": "Specialty occupation (same definition as H-1B).",
+     "language": null,
+     "age": null,
+     "nationality": "Citizens of Australia only.",
+     "cap": "An annual numerical limit applies.",
+     "fees": [
+      {
+       "label": "E visa application (MRV) fee, applicant",
+       "amount": 315,
+       "currency": "USD"
+      },
+      {
+       "label": "Form I-129 E-3 fee if changing status inside the US (online $965; small employer or nonprofit $510)",
+       "amount": 1015,
+       "currency": "USD"
+      }
+     ],
+     "processing": null,
+     "duration": "Initial stay of 2 years. Extensions of up to 2 years each, with no maximum number.",
+     "family": "Spouse and unmarried children under 21 can come in dependent E-3 status. Spouses can generally work; children cannot.",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-3-specialty-occupation-workers-from-australia",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "us-h1b1",
+     "name": "H-1B1 Free Trade Agreement Professionals (Chile and Singapore)",
+     "short": "H-1B1",
+     "oneLine": "Chilean and Singaporean graduates with a US job offer in a degree-level role, outside the H-1B lottery.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "US employer with a Department of Labor attestation (LCA)",
+     "salary": {
+      "amount": null,
+      "currency": "USD",
+      "period": "year",
+      "basis": "LCA wage",
+      "notes": "No fixed minimum."
+     },
+     "education": "At least a 4-year post-secondary degree or equivalent, with limited exceptions (for example, Chilean agricultural managers and physical therapists).",
+     "experience": null,
+     "occupation": "Specialty occupation.",
+     "language": null,
+     "age": null,
+     "nationality": "Citizens of Chile, Singapore only.",
+     "cap": "1,400 a year for Chile and 5,400 for Singapore, set aside within the H-1B cap (no lottery).",
+     "fees": [
+      {
+       "label": "Form I-129 H-1B1 fee only if changing status inside the US (small employer $460)",
+       "amount": 780,
+       "currency": "USD"
+      }
+     ],
+     "processing": "Applicants abroad apply straight to a US consulate, with no USCIS petition.",
+     "duration": "Up to 1 year at a time. Extensions in 1-year steps, with no limit on the number.",
+     "family": "Dependants are allowed (H-4 status).",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-nonimmigrant-workers",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "us-e2",
+     "name": "E-2 Treaty Investors (and essential employees)",
+     "short": "E-2",
+     "oneLine": "Nationals of treaty countries running a US business they invested in substantially, or key staff of that business.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": "Employees must be executives or supervisors, or have skills essential to the business.",
+     "occupation": "Investor must develop and direct the business (at least 50% ownership or operational control). The investment must be substantial, at risk and non-marginal.",
+     "language": null,
+     "age": null,
+     "nationality": "Only for citizens of countries with a US treaty of commerce (see the State Department treaty list).",
+     "cap": "No annual cap.",
+     "fees": [
+      {
+       "label": "E visa application (MRV) fee, applicant",
+       "amount": 315,
+       "currency": "USD"
+      },
+      {
+       "label": "Form I-129 E fee only if changing status inside the US (online $965)",
+       "amount": 1015,
+       "currency": "USD"
+      }
+     ],
+     "processing": null,
+     "duration": "Initial stay of up to 2 years. Extensions in steps of up to 2 years, with no limit on the number.",
+     "family": "Spouse and unmarried children under 21 are allowed. Spouses are generally authorised to work.",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "H-1B Specialty Occupations",
+     "publisher": "USCIS",
+     "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "FY 2027 H-1B Cap Initial Registration Period Opens on March 4",
+     "publisher": "USCIS",
+     "url": "https://www.uscis.gov/newsroom/alerts/fy-2027-h-1b-cap-initial-registration-period-opens-on-march-4",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Form G-1055 Fee Schedule (edition 11/30/26)",
+     "publisher": "USCIS",
+     "url": "https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (final rule, 29 Dec 2025)",
+     "publisher": "Federal Register / DHS",
+     "url": "https://www.federalregister.gov/documents/2025/12/29/2025-23853/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "H-1B FAQ",
+     "publisher": "USCIS",
+     "url": "https://www.uscis.gov/newsroom/alerts/h-1b-faq",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "L-1A Intracompany Transferee Executive or Manager",
+     "publisher": "USCIS",
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1a-intracompany-transferee-executive-or-manager",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "L-1B Intracompany Transferee Specialized Knowledge",
+     "publisher": "USCIS",
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1b-intracompany-transferee-specialized-knowledge",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "O-1 Visa: Individuals with Extraordinary Ability or Achievement",
+     "publisher": "USCIS",
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/o-1-visa-individuals-with-extraordinary-ability-or-achievement",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Employment-Based Immigration: Second Preference EB-2",
+     "publisher": "USCIS",
+     "url": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "TN USMCA Professionals",
+     "publisher": "USCIS",
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/tn-usmca-professionals",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "E-3 Specialty Occupation Workers from Australia",
+     "publisher": "USCIS",
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-3-specialty-occupation-workers-from-australia",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "E-2 Treaty Investors",
+     "publisher": "USCIS",
+     "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Treaty Countries",
+     "publisher": "U.S. Department of State",
+     "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/treaty.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Fees for Visa Services (not directly readable: 403)",
+     "publisher": "U.S. Department of State",
+     "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Nonimmigrant Visa Fee Increases to Take Effect June 17, 2023",
+     "publisher": "U.S. Department of State",
+     "url": "https://travel.state.gov/content/travel/en/News/visas-news/niv-fee-increases-to-take-effect-june-17-2023.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Visa Wizard",
+     "publisher": "U.S. Department of State",
+     "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/wizard.html",
+     "accessedOn": "2026-12-26"
+    }
+   ],
+   "note": "There is no US visa for remote workers or digital nomads."
+  },
+  "canada": {
+   "name": "Canada",
+   "journey": "moving-to-canada",
+   "checker": "https://ircc.canada.ca/english/visit/visas.asp",
+   "routes": [
+    {
+     "id": "ca-express-entry",
+     "name": "Express Entry (Federal Skilled Worker, Canadian Experience Class, Federal Skilled Trades)",
+     "short": "Express Entry",
+     "oneLine": "Skilled workers aiming for permanent residence; ranked by points, and top candidates are invited in rounds.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": "FSW: secondary education required (foreign credentials need an Educational Credential Assessment). CEC and FST: none required.",
+     "experience": "FSW: 1 year of continuous skilled work in the last 10 years. CEC: 1 year of Canadian skilled work in the last 3 years. FST: 2 years in a trade in the last 5 years.",
+     "occupation": "TEER 0 to 3 occupations (FST: specific trade groups at TEER 2 or 3).",
+     "language": "FSW: CLB 7. CEC: CLB 7 for TEER 0 and 1, CLB 5 for TEER 2 and 3. FST: CLB 5 speaking and listening, CLB 4 reading and writing (English or French test).",
+     "age": "No limit, but CRS age points fall with age.",
+     "nationality": null,
+     "cap": "Invitation rounds. Candidates are ranked by CRS score. Rounds can be general, program-specific or category-based: French; healthcare and social services; STEM; trades; education; transport; physicians, senior managers and researchers with Canadian experience; skilled military recruits. FSW also needs 67/100 selection points.",
+     "fees": [
+      {
+       "label": "Processing fee, principal applicant (economic class)",
+       "amount": 990,
+       "currency": "CAD"
+      },
+      {
+       "label": "Right of permanent residence fee",
+       "amount": 600,
+       "currency": "CAD"
+      },
+      {
+       "label": "Biometrics, per person",
+       "amount": 85,
+       "currency": "CAD"
+      }
+     ],
+     "processing": "Invited candidates have 60 days to apply.",
+     "duration": "Permanent residence.",
+     "family": "Spouse or partner and dependent children are included as permanent residents.",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "secondary"
+     }
+    },
+    {
+     "id": "ca-employer-work-permit",
+     "name": "Employer-specific work permit with a Labour Market Impact Assessment (LMIA)",
+     "short": "LMIA work permit",
+     "oneLine": "Workers with a Canadian job offer where the employer has a positive LMIA from ESDC.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Canadian employer with a positive LMIA from Employment and Social Development Canada",
+     "salary": {
+      "amount": null,
+      "currency": "CAD",
+      "period": "hour",
+      "basis": "Prevailing wage. A job is 'high-wage' if paid at or above the provincial or territorial median hourly wage + 20%.",
+      "notes": "For LMIAs received from 17 Jul 2026, the high-wage threshold is, for example, CAD 36.92/h in Ontario and CAD 37.50/h in Alberta. Other provinces are on the ESDC page."
+     },
+     "education": null,
+     "experience": null,
+     "occupation": "Any occupation, subject to LMIA. Low-wage stream limits apply.",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Work permit, per person",
+       "amount": 155,
+       "currency": "CAD"
+      },
+      {
+       "label": "Biometrics, per person",
+       "amount": 85,
+       "currency": "CAD"
+      },
+      {
+       "label": "LMIA processing fee, paid by employer per position",
+       "amount": 1000,
+       "currency": "CAD"
+      }
+     ],
+     "processing": null,
+     "duration": "Tied to the job offer and LMIA. High-wage positions can request up to 3 years (per ESDC).",
+     "family": "Spouses can get an open work permit only if the worker is in TEER 0 or 1, or selected TEER 2 or 3 occupations. The worker's permit must have 16+ months left (rules since 21 Jan 2025). Dependent children of workers are no longer eligible for open work permits.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/median-wage.html",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "ca-global-talent-stream",
+     "name": "Global Talent Stream (Temporary Foreign Worker Program)",
+     "short": "Global Talent Stream",
+     "oneLine": "Fast-track Canadian work permits for in-demand tech and specialised talent hired by Canadian employers.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Canadian employer: Category A (referred by a designated partner, for unique specialised talent) or Category B (occupation on the Global Talent Occupations List)",
+     "salary": {
+      "amount": null,
+      "currency": "CAD",
+      "period": "year",
+      "basis": "Prevailing wage or the minimum set for listed occupations",
+      "notes": "Wage floors for Category B occupations are set in the Global Talent Occupations List."
+     },
+     "education": null,
+     "experience": null,
+     "occupation": "Category B: on the Global Talent Occupations List (mostly tech).",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Work permit, per person",
+       "amount": 155,
+       "currency": "CAD"
+      },
+      {
+       "label": "Biometrics, per person",
+       "amount": 85,
+       "currency": "CAD"
+      },
+      {
+       "label": "LMIA processing fee, paid by employer per position",
+       "amount": 1000,
+       "currency": "CAD"
+      }
+     ],
+     "processing": "ESDC LMIA decision standard of 10 business days (met 80% of the time). IRCC work permit standard of 2 weeks.",
+     "duration": "Tied to the job offer, up to 3 years for high-wage positions.",
+     "family": "Same family open work permit rules as other workers (TEER 0/1 or selected TEER 2/3; 16+ months left).",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/global-talent.html",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "ca-ict",
+     "name": "Intra-company transferee work permit (LMIA-exempt, International Mobility Program)",
+     "short": "Intra-company transfer",
+     "oneLine": "Executives, senior managers and specialised-knowledge staff moving to a Canadian branch or affiliate.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Canadian branch, subsidiary or affiliate of the foreign employer, submitting an offer of employment in the IRCC Employer Portal",
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": "Executive, senior manager or specialised-knowledge role (exemption codes C12, T24, T44, T51).",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Work permit, per person",
+       "amount": 155,
+       "currency": "CAD"
+      },
+      {
+       "label": "Biometrics, per person",
+       "amount": 85,
+       "currency": "CAD"
+      },
+      {
+       "label": "Employer compliance fee, paid by employer",
+       "amount": 230,
+       "currency": "CAD"
+      }
+     ],
+     "processing": null,
+     "duration": null,
+     "family": "Family open work permit rules apply (TEER 0/1 for the worker; 16+ months left).",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/hire-temporary-foreign/international-mobility-program.html",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "ca-iec",
+     "name": "International Experience Canada (Working Holiday, Young Professionals, International Co-op)",
+     "short": "IEC Working Holiday",
+     "oneLine": "Young people from partner countries who want an open work permit to work and travel in Canada.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": "18 to 30 or 18 to 35 depending on country (see nationalityRule)",
+     "nationality": "Citizens of Andorra (18-30), Australia (18-35), Austria (18-30), Belgium (18-30), Chile (18-35), Costa Rica (18-35), Croatia (18-35), Czech Republic (18-35), Denmark (18-35), Estonia (18-35), Finland (18-35), France (18-35), Germany (18-35), Greece (18-35), Hong Kong SAR (18-30), Iceland (18-30), Ireland (18-35), Italy (18-35), Japan (18-30), Republic of Korea (18-35), Latvia (18-35), Lithuania (18-35), Luxembourg (18-35), Netherlands (18-30), New Zealand (18-35), Norway (18-35), Poland (18-35), Portugal (18-35), San Marino (18-35), Slovakia (18-35), Slovenia (18-35), Spain (18-35), Sweden (18-30), Switzerland (18-35), Taiwan (18-35), United Kingdom (18-35) only.",
+     "cap": "Pools with invitation rounds and per-country quotas each season.",
+     "fees": [
+      {
+       "label": "IEC participation fee",
+       "amount": 187.75,
+       "currency": "CAD"
+      },
+      {
+       "label": "Open work permit holder fee (Working Holiday)",
+       "amount": 100,
+       "currency": "CAD"
+      },
+      {
+       "label": "Biometrics, per person",
+       "amount": 85,
+       "currency": "CAD"
+      }
+     ],
+     "processing": null,
+     "duration": "Usually 12 months; 23 to 24 months for some countries (see nationalityRule).",
+     "family": "No dependants under IEC itself.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec.html",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": 35,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "ca-pgwp",
+     "name": "Post-Graduation Work Permit",
+     "short": "PGWP",
+     "oneLine": "Graduates of eligible Canadian colleges and universities who want an open work permit after study.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": "Completed an eligible program at a PGWP-eligible designated learning institution, at least 8 months long. Non-degree programs need an eligible field of study if the study permit was applied for on or after 1 Nov 2024.",
+     "experience": null,
+     "occupation": null,
+     "language": "University degree: CLB/NCLC 7 in all 4 skills. College or other non-university program: CLB/NCLC 5. Applies to applications from 1 Nov 2024.",
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Work permit fee",
+       "amount": 155,
+       "currency": "CAD"
+      },
+      {
+       "label": "Open work permit holder fee",
+       "amount": 100,
+       "currency": "CAD"
+      }
+     ],
+     "processing": "Apply within 180 days of confirmation that you completed your program.",
+     "duration": "Up to 3 years. Master's of 8+ months can get 3 years; other programs of 2+ years up to 3 years; shorter programs get the length of the program. Only one PGWP per lifetime.",
+     "family": "Family open work permit rules for workers apply (TEER 0/1 or selected occupations).",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": true,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "ca-start-up-visa",
+     "name": "Start-up Visa Program",
+     "short": "Start-up Visa",
+     "oneLine": "Founders backed by a designated Canadian investor or incubator. Currently paused for new applicants.",
+     "offer": false,
+     "sponsor": false,
+     "employer": "Designated organisation (venture capital fund, angel group or business incubator) must issue a commitment",
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": "PAUSED. Only people with a valid 2025 commitment certificate could apply, by 30 Jun 2026.",
+     "fees": [
+      {
+       "label": "Business immigration application fee (excluding RPRF)",
+       "amount": 1895,
+       "currency": "CAD"
+      },
+      {
+       "label": "Right of permanent residence fee",
+       "amount": 600,
+       "currency": "CAD"
+      }
+     ],
+     "processing": null,
+     "duration": "Permanent residence.",
+     "family": "Family can be included.",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/start-visa.html",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Express Entry: Who can apply",
+     "publisher": "IRCC",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Express Entry rounds: category-based selection",
+     "publisher": "IRCC",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "2026 changes to the Express Entry system",
+     "publisher": "IRCC",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Changes to Express Entry for high-wage occupations (Oct 2026)",
+     "publisher": "IRCC",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/changes-to-express-entry-for-high-wage-occupations.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Six selection factors: Federal Skilled Workers",
+     "publisher": "IRCC",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/federal-skilled-workers/six-selection-factors-federal-skilled-workers.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Proof of funds",
+     "publisher": "IRCC",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Fee list",
+     "publisher": "IRCC",
+     "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Global Talent Stream",
+     "publisher": "ESDC",
+     "url": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/global-talent.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Program requirements for high-wage positions",
+     "publisher": "ESDC",
+     "url": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/median-wage/high/requirements.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Open work permits for family members of foreign workers: Who can apply",
+     "publisher": "IRCC",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/spouses-dependent-children/eligibility.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "IEC eligibility by country",
+     "publisher": "IRCC",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility/eligibility-by-country.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "PGWP: About / Eligibility",
+     "publisher": "IRCC",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Start-up Visa Program",
+     "publisher": "IRCC",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/start-visa.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Hire through the International Mobility Program",
+     "publisher": "IRCC",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/hire-temporary-foreign/international-mobility-program.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Canada's Tech Talent Strategy (digital nomads)",
+     "publisher": "IRCC",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2023/06/canadas-tech-talent-strategy.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Check if you need a visa or eTA to travel to Canada",
+     "publisher": "IRCC",
+     "url": "https://ircc.canada.ca/english/visit/visas.asp",
+     "accessedOn": "2026-12-26"
+    }
+   ],
+   "note": "Canada has no digital nomad visa. In its 2023 Tech Talent Strategy, IRCC said people working remotely for a foreign employer can stay as visitors for up to 6 months."
+  },
+  "united-kingdom": {
+   "name": "UK",
+   "journey": "moving-to-the-uk",
+   "checker": "https://www.gov.uk/check-uk-visa",
+   "routes": [
+    {
+     "id": "uk-skilled-worker",
+     "name": "Skilled Worker visa",
+     "short": "Skilled Worker",
+     "oneLine": "People with a UK job offer from a licensed sponsor in an eligible, usually graduate-level role.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Home Office licensed sponsor (certificate of sponsorship)",
+     "salary": {
+      "amount": 41700,
+      "currency": "GBP",
+      "period": "year",
+      "basis": "Higher of £41,700 or the going rate for the occupation code",
+      "notes": "£41,700 is the general threshold for certificates of sponsorship from 22 Jul 2025. A lower floor of £33,400 applies in some cases (for example, new entrants or PhDs, under the 'when you can be paid less' rules), except for healthcare and education. Healthcare and education use national pay scales. Lower rules may apply to people extending who got their first CoS before 22 Jul 2025."
+     },
+     "education": "No degree required by name, but the job must be at the required skill level (graduate level, RQF 6, for new CoS from 22 Jul 2025).",
+     "experience": null,
+     "occupation": "Occupation on the eligible occupations list. Medium-skilled (RQF 3 to 5) jobs only if on the Immigration Salary List or Temporary Shortage List, or for extensions of pre-22 Jul 2025 workers.",
+     "language": "English at CEFR B2 for new applicants (since 8 Jan 2026). B1 for people already on this visa before 8 Jan 2026 who are extending.",
+     "age": null,
+     "nationality": null,
+     "cap": "No cap.",
+     "fees": [
+      {
+       "label": "Application fee from outside the UK, up to 3 years (more than 3 years £1,618)",
+       "amount": 819,
+       "currency": "GBP"
+      },
+      {
+       "label": "Application fee inside the UK, up to 3 years (more than 3 years £1,865)",
+       "amount": 943,
+       "currency": "GBP"
+      },
+      {
+       "label": "Application fee for Immigration Salary List jobs, up to 3 years (more than 3 years £1,235)",
+       "amount": 628,
+       "currency": "GBP"
+      },
+      {
+       "label": "Immigration Health Surcharge, per year",
+       "amount": 1035,
+       "currency": "GBP"
+      },
+      {
+       "label": "Personal savings to show (not a fee; often waived if sponsor certifies)",
+       "amount": 1270,
+       "currency": "GBP"
+      },
+      {
+       "label": "Immigration Skills Charge, paid by employer, first 12 months, medium or large sponsor (small or charity £480)",
+       "amount": 1320,
+       "currency": "GBP"
+      }
+     ],
+     "processing": "Usually 3 weeks from outside the UK and 8 weeks inside (GOV.UK).",
+     "duration": "Up to 5 years before extending. Extendable with no limit.",
+     "family": "Partner and children can apply as dependants (each pays fees and IHS). Restrictions apply to care workers.",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://www.gov.uk/skilled-worker-visa",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "uk-global-business-mobility-senior-specialist",
+     "name": "Global Business Mobility: Senior or Specialist Worker visa",
+     "short": "Senior or Specialist Worker (ICT)",
+     "oneLine": "Senior staff or specialists moved by their overseas employer to a UK branch.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Home Office licensed sponsor linked to the overseas employer",
+     "salary": {
+      "amount": 52500,
+      "currency": "GBP",
+      "period": "year",
+      "basis": "Higher of £52,500 or the going rate",
+      "notes": "Earning £73,900+ removes the 12-month prior-employment rule and allows up to 9 years in any 10."
+     },
+     "education": null,
+     "experience": "At least 12 months working for the employer outside the UK, unless paid £73,900 or more.",
+     "occupation": "Occupation on the eligible occupations list.",
+     "language": "No English requirement mentioned on GOV.UK.",
+     "age": null,
+     "nationality": null,
+     "cap": "No cap.",
+     "fees": [
+      {
+       "label": "Application fee from outside the UK, up to 3 years (more than 3 years £1,618)",
+       "amount": 819,
+       "currency": "GBP"
+      },
+      {
+       "label": "Immigration Health Surcharge, per year",
+       "amount": 1035,
+       "currency": "GBP"
+      },
+      {
+       "label": "Personal savings to show (not a fee)",
+       "amount": 1270,
+       "currency": "GBP"
+      }
+     ],
+     "processing": null,
+     "duration": "Up to 5 years in any 6 years (or 9 in any 10 if paid £73,900+).",
+     "family": "Partner and children can join as dependants.",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://www.gov.uk/senior-specialist-worker-visa",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "uk-global-talent",
+     "name": "Global Talent visa",
+     "short": "Global Talent",
+     "oneLine": "Leaders or emerging leaders in academia, research, arts and culture, or digital technology. No job offer needed.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": "Endorsement from an approved endorsing body, or being the named winner of an eligible prize.",
+     "occupation": "Academia or research, arts and culture, or digital technology.",
+     "language": "None mentioned on GOV.UK.",
+     "age": "18 or over.",
+     "nationality": null,
+     "cap": "No cap.",
+     "fees": [
+      {
+       "label": "Endorsement stage",
+       "amount": 561,
+       "currency": "GBP"
+      },
+      {
+       "label": "Visa stage (after endorsement)",
+       "amount": 205,
+       "currency": "GBP"
+      },
+      {
+       "label": "Prize route: full fee at visa stage",
+       "amount": 766,
+       "currency": "GBP"
+      },
+      {
+       "label": "Immigration Health Surcharge, per year",
+       "amount": 1035,
+       "currency": "GBP"
+      }
+     ],
+     "processing": "Usually about 3 weeks outside the UK and 8 weeks inside.",
+     "duration": "1 to 5 years at a time (your choice). Extendable with no total limit.",
+     "family": "Partner and children can be included (each pays £766 plus IHS).",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://www.gov.uk/global-talent",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": true,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "uk-graduate",
+     "name": "Graduate visa",
+     "short": "Graduate",
+     "oneLine": "International students finishing a UK degree who want to stay and work without a sponsor.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": "Successfully completed a UK bachelor's, postgraduate or other eligible course while on a Student visa.",
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Application fee",
+       "amount": 937,
+       "currency": "GBP"
+      },
+      {
+       "label": "Immigration Health Surcharge, per year",
+       "amount": 1035,
+       "currency": "GBP"
+      }
+     ],
+     "processing": "Must be in the UK and apply before the Student visa expires.",
+     "duration": "2 years if applying on or before 31 Dec 2026; 18 months if applying on or after 1 Jan 2027; 3 years for PhD or doctoral graduates. Cannot be extended.",
+     "family": "Partner and children already in the UK as dependants can stay.",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://www.gov.uk/graduate-visa",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": true,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "uk-hpi",
+     "name": "High Potential Individual visa",
+     "short": "HPI",
+     "oneLine": "Recent graduates of listed top global universities (last 5 years). No job offer needed.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": "Qualification (bachelor's or higher) awarded in the last 5 years by a university on the eligible list.",
+     "experience": null,
+     "occupation": null,
+     "language": "English at CEFR B2.",
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Application fee",
+       "amount": 880,
+       "currency": "GBP"
+      },
+      {
+       "label": "Immigration Health Surcharge, per year",
+       "amount": 1035,
+       "currency": "GBP"
+      },
+      {
+       "label": "Ecctis qualification check (not a Home Office fee)",
+       "amount": 252,
+       "currency": "GBP"
+      },
+      {
+       "label": "Personal savings to show (not a fee)",
+       "amount": 1270,
+       "currency": "GBP"
+      }
+     ],
+     "processing": null,
+     "duration": "2 years (3 years for PhD). Cannot be extended.",
+     "family": "Partner and children can join as dependants.",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://www.gov.uk/high-potential-individual-visa",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "uk-youth-mobility",
+     "name": "Youth Mobility Scheme visa",
+     "short": "Youth Mobility",
+     "oneLine": "Young people from partner countries who want to live and work in the UK for up to 2 years.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": "18 to 30, or 18 to 35 for Australia, Canada, New Zealand and South Korea",
+     "nationality": "Citizens of Australia (18-35), Canada (18-35), New Zealand (18-35), South Korea (18-35), Andorra (18-30), Iceland (18-30), Japan (18-30), Monaco (18-30), San Marino (18-30), Uruguay (18-30), Hong Kong (SAR passport) (18-30), Taiwan (18-30), British overseas citizens / British overseas territories citizens / British National (Overseas) (18-30) only.",
+     "cap": "Ballot for Hong Kong SAR and Taiwan passport holders; annual country quotas.",
+     "fees": [
+      {
+       "label": "Application fee",
+       "amount": 340,
+       "currency": "GBP"
+      },
+      {
+       "label": "Immigration Health Surcharge, per year (Youth Mobility rate)",
+       "amount": 776,
+       "currency": "GBP"
+      },
+      {
+       "label": "Personal savings to show (not a fee)",
+       "amount": 2530,
+       "currency": "GBP"
+      }
+     ],
+     "processing": null,
+     "duration": "Up to 24 months. Australians, Canadians and New Zealanders can extend by 1 year.",
+     "family": "No dependants.",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://www.gov.uk/youth-mobility",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": 35,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "uk-innovator-founder",
+     "name": "Innovator Founder visa",
+     "short": "Innovator Founder",
+     "oneLine": "Founders with an innovative, viable, scalable business idea endorsed by an approved body.",
+     "offer": false,
+     "sponsor": false,
+     "employer": "Approved endorsing body must endorse the business idea",
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": "Business must be new, innovative, viable and scalable.",
+     "language": "English at CEFR B2.",
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Application fee from outside the UK (inside £1,693)",
+       "amount": 1357,
+       "currency": "GBP"
+      },
+      {
+       "label": "Endorsement fee paid to endorsing body (not Home Office)",
+       "amount": 1000,
+       "currency": "GBP"
+      },
+      {
+       "label": "Each endorsing body check-in meeting (not Home Office)",
+       "amount": 500,
+       "currency": "GBP"
+      },
+      {
+       "label": "Immigration Health Surcharge, per year",
+       "amount": 1035,
+       "currency": "GBP"
+      }
+     ],
+     "processing": null,
+     "duration": "3 years. Extendable by 3 years with no limit.",
+     "family": "Partner and children can join as dependants.",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://www.gov.uk/innovator-founder-visa",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "uk-scale-up",
+     "name": "Scale-up Worker visa",
+     "short": "Scale-up",
+     "oneLine": "Skilled workers hired by a fast-growing UK business approved as a scale-up sponsor.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Approved scale-up business (scale-up sponsor)",
+     "salary": {
+      "amount": 39100,
+      "currency": "GBP",
+      "period": "year",
+      "basis": "Higher of £39,100 or the going rate",
+      "notes": "Figure as shown on GOV.UK in December 2026."
+     },
+     "education": null,
+     "experience": null,
+     "occupation": "Eligible occupation code; job offer for at least 6 months.",
+     "language": "You must prove your knowledge of English.",
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Application fee",
+       "amount": 937,
+       "currency": "GBP"
+      },
+      {
+       "label": "Immigration Health Surcharge, per year",
+       "amount": 1035,
+       "currency": "GBP"
+      }
+     ],
+     "processing": null,
+     "duration": "2 years at first. Extendable in 3-year steps.",
+     "family": "Partner and children can join as dependants.",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://www.gov.uk/scale-up-worker-visa",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Skilled Worker visa",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/skilled-worker-visa",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Skilled Worker visa: Your job",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/skilled-worker-visa/your-job",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Skilled Worker visa: How much it costs",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Skilled Worker visa: Knowledge of English",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/skilled-worker-visa/knowledge-of-english",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Immigration Skills Charge",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/uk-visa-sponsorship-employers/immigration-skills-charge",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Senior or Specialist Worker visa",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/senior-specialist-worker-visa",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Global Talent visa",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/global-talent",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Graduate visa",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/graduate-visa",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "High Potential Individual visa",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/high-potential-individual-visa",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Youth Mobility Scheme visa: eligibility",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/youth-mobility/eligibility",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "India Young Professionals Scheme visa",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/india-young-professionals-scheme-visa",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Innovator Founder visa",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/innovator-founder-visa",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Scale-up Worker visa",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/scale-up-worker-visa",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Standard Visitor visa",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/standard-visitor",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Check if you need a UK visa",
+     "publisher": "GOV.UK / Home Office",
+     "url": "https://www.gov.uk/check-uk-visa",
+     "accessedOn": "2026-12-26"
+    }
+   ],
+   "note": "The UK has no digital nomad or remote-work visa. Most work visas also add the Immigration Health Surcharge (£1,035 a year)."
+  },
+  "ireland": {
+   "name": "Ireland",
+   "journey": "moving-to-europe",
+   "checker": "https://www.irishimmigration.ie/coming-to-live-in-ireland/live-in-ireland-travel-path/",
+   "routes": [
+    {
+     "id": "ie-csep",
+     "name": "Critical Skills Employment Permit",
+     "short": "Critical Skills",
+     "oneLine": "Highly skilled workers with a 2-year job offer in a shortage occupation or a well-paid role.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Irish employer (job offer of at least 2 years)",
+     "salary": {
+      "amount": 40904,
+      "currency": "EUR",
+      "period": "year",
+      "basis": "€40,904 with a relevant degree in a Critical Skills Occupations List role; €68,911 for any eligible role without a degree; €36,848 if the qualification was obtained in the last 12 months",
+      "notes": "These thresholds took effect from 1 Mar 2026 (they were €38,000 / €64,000). Further phased increases through 2030 under the 2025 Roadmap Review."
+     },
+     "education": "Relevant degree or higher for roles on the Critical Skills Occupations List at €40,904+. No degree needed at €68,911+ if you have the necessary experience.",
+     "experience": "Needed if applying without a degree at €68,911+.",
+     "occupation": "Critical Skills Occupations List (for the €40,904 tier); any occupation not on the Ineligible List for the €68,911 tier.",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Employment permit processing fee (90% refunded if refused)",
+       "amount": 1000,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "Permit covers the 2-year job offer. Then apply to the Department of Justice for Stamp 4 (2 years, renewable).",
+     "family": "Immediate family reunification allowed. Spouses and partners in the State can take any job (the Dependant/Partner/Spouse permit is free).",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "ie-gep",
+     "name": "General Employment Permit",
+     "short": "General Employment Permit",
+     "oneLine": "Workers with an Irish job offer in any occupation not on the ineligible list, usually after a labour market test.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Irish employer meeting the 50:50 rule (at least half of staff EEA nationals), with waivers for some start-ups",
+     "salary": {
+      "amount": 36605,
+      "currency": "EUR",
+      "period": "year",
+      "basis": "Minimum annual remuneration €36,605 (€34,009 for an Irish graduate in the last 12 months; €32,691 for HCAs, home carers, meat and horticulture roles)",
+      "notes": "Thresholds from 1 Mar 2026 (were €34,000 and €30,000). Phased increases through 2030."
+     },
+     "education": null,
+     "experience": null,
+     "occupation": "Any occupation not on the Ineligible List of Occupations.",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": "Labour Market Needs Test usually required. It is waived for Critical Skills List roles, salaries of €68,911+, and Enterprise Ireland or IDA recommendations.",
+     "fees": [
+      {
+       "label": "Permit up to 6 months",
+       "amount": 500,
+       "currency": "EUR"
+      },
+      {
+       "label": "Permit 6 to 24 months",
+       "amount": 1000,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "Up to 24 months at first. Renewable for 3 years. Long-term residence possible after 5 years.",
+     "family": "Spouses and partners are not eligible for a Dependant Employment Permit and need their own permit. Family reunification timing is set by Department of Justice policy.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "ie-ict",
+     "name": "Intra-Company Transfer Employment Permit",
+     "short": "Intra-company transfer",
+     "oneLine": "Senior managers, key staff or trainees moved by a multinational to its Irish branch.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Irish company linked to the overseas employer",
+     "salary": {
+      "amount": 49523,
+      "currency": "EUR",
+      "period": "year",
+      "basis": "€49,523 for senior management and key personnel; €36,605 for trainees",
+      "notes": "2026 thresholds (from 1 Mar 2026). The ICT page still mentions older €46k/€34k figures in places."
+     },
+     "education": null,
+     "experience": "At least 6 months with the overseas company (trainees: 1 month).",
+     "occupation": "Senior management, key personnel, or trainee on a training programme.",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Permit up to 6 months",
+       "amount": 500,
+       "currency": "EUR"
+      },
+      {
+       "label": "Permit 6 to 24 months",
+       "amount": 1000,
+       "currency": "EUR"
+      }
+     ],
+     "processing": "Apply at least 12 weeks before the start date.",
+     "duration": "Up to 24 months at first, to a maximum of 5 years (trainees up to 12 months).",
+     "family": null,
+     "pr": "no",
+     "prNote": null,
+     "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/intra-company-transfer-employment-permit/",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "ie-stamp1g",
+     "name": "Third Level Graduate Programme (Stamp 1G)",
+     "short": "Graduate (Stamp 1G)",
+     "oneLine": "Non-EEA students who graduated from an Irish college at Level 8 or above and want to stay and look for work.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": "Irish award at NFQ Level 8 (honours bachelor's) or higher. Must hold Stamp 2 and apply within 6 months of getting results.",
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": "Level 8: 12 months. Level 9+: 12 months, renewable for 12 more (24 in total). Subject to overall limits of 7 or 8 years on the student pathway.",
+     "family": null,
+     "pr": "no",
+     "prNote": null,
+     "url": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": true,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "ie-working-holiday",
+     "name": "Working Holiday Authorisation",
+     "short": "Working Holiday",
+     "oneLine": "Young people from partner countries who want to holiday and work in Ireland for up to 12 months.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": "Varies by country: 18-35 for Australia and Canada; 18-30 for New Zealand, Hong Kong and Taiwan.",
+     "nationality": "Citizens of Australia (18-35), Canada (18-35), New Zealand (18-30), Hong Kong (18-30), Japan, Taiwan (18-30), Argentina, Chile, Andorra, United States (18+ (students or recent graduates; J-1 based)) only.",
+     "cap": "Annual quotas for some countries (for example, 200 places for Hong Kong, Argentina and Chile).",
+     "fees": [],
+     "processing": "Apply through the Irish embassy or consulate for your country.",
+     "duration": "Up to 12 months from entry.",
+     "family": "No dependants.",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://www.ireland.ie/en/dfa/visas-for-ireland/",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": 35,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "ie-step",
+     "name": "Start-up Entrepreneur Programme (STEP)",
+     "short": "STEP",
+     "oneLine": "Non-EEA founders with €50,000 funding and an innovative, export-focused, high-potential start-up.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": "High-potential start-up: capable of 10 jobs and €1m sales within 3 years, headquartered in Ireland. Retail, hospitality and similar businesses are excluded.",
+     "language": null,
+     "age": null,
+     "nationality": "Open, except that no new applications are accepted from Russian or Belarusian citizens.",
+     "cap": "Evaluation committee meets quarterly.",
+     "fees": [
+      {
+       "label": "Application fee (non-refundable)",
+       "amount": 350,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": null,
+     "family": "STEP holders are listed as sponsors in the 2026 Family Reunification Policy.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-options-for-working-in-ireland/coming-to-work-for-more-than-90-days/start-up-entrepreneur-programme-step/",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Critical Skills Employment Permit",
+     "publisher": "Department of Enterprise, Tourism and Employment",
+     "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "General Employment Permit",
+     "publisher": "Department of Enterprise, Tourism and Employment",
+     "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Intra-Company Transfer Employment Permit",
+     "publisher": "Department of Enterprise, Tourism and Employment",
+     "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/intra-company-transfer-employment-permit/",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Minimum annual remuneration (MAR) thresholds",
+     "publisher": "Department of Enterprise, Tourism and Employment",
+     "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/economic-migration-policy/minimum-annual-remuneration/",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Government unveils roadmap for gradual increase in employment permit salary thresholds (2 Dec 2025)",
+     "publisher": "Department of Enterprise, Tourism and Employment",
+     "url": "https://enterprise.gov.ie/en/news-and-events/department-news/2025/december/20251202.html",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Third level graduate programme",
+     "publisher": "Immigration Service Delivery (Dept of Justice)",
+     "url": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Start-up Entrepreneur Programme (STEP)",
+     "publisher": "Immigration Service Delivery (Dept of Justice)",
+     "url": "https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-options-for-working-in-ireland/coming-to-work-for-more-than-90-days/start-up-entrepreneur-programme-step/",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Working Holiday Authorisation (Canberra)",
+     "publisher": "Department of Foreign Affairs",
+     "url": "https://www.ireland.ie/en/australia/canberra/services/visas/working-holiday-authorisations/",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Live in Ireland: Travel Path",
+     "publisher": "Immigration Service Delivery (Dept of Justice)",
+     "url": "https://www.irishimmigration.ie/coming-to-live-in-ireland/live-in-ireland-travel-path/",
+     "accessedOn": "2026-12-26"
+    }
+   ],
+   "note": "Ireland has no digital nomad or remote-work visa. Employment permit salary thresholds rose on March 1, 2026."
+  },
+  "germany": {
+   "name": "Germany",
+   "journey": "moving-to-europe",
+   "checker": "https://www.make-it-in-germany.com/en/visa-residence/quick-check",
+   "routes": [
+    {
+     "id": "de-eu-free-movement",
+     "name": "Freedom of movement for EU/EEA/Swiss citizens",
+     "short": "EU free movement",
+     "oneLine": "EU, EEA and Swiss citizens can live and work in Germany without a visa or work permit.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": "EU/EEA/Swiss citizens only",
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": null,
+     "family": null,
+     "pr": "yes",
+     "prNote": "Right of permanent residence under EU free-movement law after 5 years.",
+     "url": "https://www.make-it-in-germany.com/en/visa-recognition/apply-for-visa",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": null,
+      "minDegree": "none"
+     }
+    },
+    {
+     "id": "de-eu-blue-card",
+     "name": "EU Blue Card (Section 18g Residence Act)",
+     "short": "EU Blue Card",
+     "oneLine": "Degree holders (or experienced IT specialists) with a German job paying at least the Blue Card salary.",
+     "offer": true,
+     "sponsor": false,
+     "employer": "Any employer in Germany; contract or concrete job offer of at least 6 months",
+     "salary": {
+      "amount": 50700,
+      "currency": "EUR",
+      "period": "year",
+      "basis": null,
+      "notes": "Standard threshold: 50% of the pension-insurance contribution ceiling, with no Federal Employment Agency approval needed. A lower threshold of €45,934.20 applies to shortage occupations (such as teaching, engineering, natural sciences, healthcare and IT) and to graduates whose degree is less than 3 years old; Federal Employment Agency approval is then required. Thresholds are updated every January."
+     },
+     "education": "German degree, recognised/comparable foreign academic degree, or EQF/ISCED level 6 non-academic qualification (e.g. master craftsperson). IT specialists without a degree: see experienceRule.",
+     "experience": "IT specialists without formal qualification: at least 3 years of academic-level IT experience within the last 7 years.",
+     "occupation": "Employment must match the qualification level. Regulated professions need the professional licence (or its promise).",
+     "language": "None for the permit; German A1 shortens settlement to 27 months, B1 to 21 months.",
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "National (D) visa fee at German mission (stated in fast-track section of BMWE employer guide 2026)",
+       "amount": 75,
+       "currency": "EUR"
+      }
+     ],
+     "processing": "Under the fast-track procedure (Section 81a, employer-initiated, EUR 411 fee paid by employer) the mission appointment is within 3 weeks and a decision usually within another 3 weeks.",
+     "duration": "Up to 4 years, or contract length + 3 months if shorter.",
+     "family": "Yes, family members can come with you.",
+     "pr": "yes",
+     "prNote": "Settlement permit after 27 months with German A1, or after 21 months with B1.",
+     "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "de-skilled-worker-18a-18b",
+     "name": "Residence permit for skilled workers (Sections 18a and 18b Residence Act)",
+     "short": "Skilled worker (recognised qualification)",
+     "oneLine": "People with a German-recognised vocational qualification or degree and a qualified job offer in Germany.",
+     "offer": true,
+     "sponsor": false,
+     "employer": "Any employer; BA approval required",
+     "salary": {
+      "amount": 55770,
+      "currency": "EUR",
+      "period": "year",
+      "basis": null,
+      "notes": "Applies only to first-time applicants aged 45+ without adequate pension provision (55% of contribution ceiling). Under 45: no fixed minimum; the BA checks pay is comparable to local workers."
+     },
+     "education": "Vocational qualification (18a) or academic degree (18b) recognised as equivalent in Germany (recognition notice, ZAB Statement of Comparability or anabin printout).",
+     "experience": null,
+     "occupation": "Qualified employment only (no auxiliary tasks). Regulated professions need the licence or its promise.",
+     "language": "None stated for the permit itself.",
+     "age": "Applicants aged 45+ need EUR 55,770 salary (2026) or proof of adequate pension provision.",
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "National (D) visa fee at German mission (stated in fast-track section of BMWE employer guide 2026)",
+       "amount": 75,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "4 years, or contract length + 3 months if shorter; extendable.",
+     "family": "Yes, family members can come with you.",
+     "pr": "yes",
+     "prNote": "A settlement permit can be issued if the conditions continue to be met.",
+     "url": "https://www.make-it-in-germany.com/en/visa-residence/types/work-qualified-professionals",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "vocational"
+     }
+    },
+    {
+     "id": "de-experienced-professional-19c2",
+     "name": "Residence permit for professionally experienced workers (Section 19c(2) Residence Act with Section 6 BeschV)",
+     "short": "Experienced professional (no recognition)",
+     "oneLine": "Workers with a state-recognised home-country qualification and 2+ years' experience, without German recognition.",
+     "offer": true,
+     "sponsor": false,
+     "employer": "Any employer; BA approval required",
+     "salary": {
+      "amount": 45630,
+      "currency": "EUR",
+      "period": "year",
+      "basis": null,
+      "notes": "45% of contribution ceiling. Waived if the employer is bound by a collective agreement and pays under it. Aged 45+: EUR 55,770 or adequate pension provision."
+     },
+     "education": "Foreign academic or vocational qualification recognised by the state where obtained (vocational training of at least 2 years), or a BIBB-certified AHK qualification.",
+     "experience": "At least 2 years' experience in the last 5 years related to the job.",
+     "occupation": "Non-regulated professions only.",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "National (D) visa fee at German mission (stated in fast-track section of BMWE employer guide 2026)",
+       "amount": 75,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "Contract length + 3 months, max 4 years; extendable.",
+     "family": "Yes, family members can come with you.",
+     "pr": "possible",
+     "prNote": "Not stated in the sources checked.",
+     "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/BMWE_Possibilities_of_skilled_worker_immigration_2026_EN.pdf",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "vocational"
+     }
+    },
+    {
+     "id": "de-it-specialist-no-degree",
+     "name": "IT specialists without formal qualification (Section 19c(2) Residence Act with Section 6 BeschV, or EU Blue Card for ICT professionals)",
+     "short": "IT specialist without degree",
+     "oneLine": "IT professionals with proven experience but no recognised degree, and a German job offer.",
+     "offer": true,
+     "sponsor": false,
+     "employer": "Any employer; BA approval required",
+     "salary": {
+      "amount": 45630,
+      "currency": "EUR",
+      "period": "year",
+      "basis": null,
+      "notes": "Route via Section 19c(2): EUR 45,630 (waived under collective agreement) with 2 years' IT experience in last 5 years. Alternative Blue Card route for ICT professionals without degree: EUR 45,934.20 with 3 years' academic-level IT experience in last 7 years."
+     },
+     "education": "No degree required.",
+     "experience": "Section 19c(2): at least 2 years' IT experience in previous 5 years. Blue Card ICT: at least 3 years' academic-level IT experience in previous 7 years.",
+     "occupation": "IT occupations.",
+     "language": "No German requirement stated in the IT options overview.",
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "National (D) visa fee at German mission (stated in fast-track section of BMWE employer guide 2026)",
+       "amount": 75,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": null,
+     "family": "Yes, family members can come with you.",
+     "pr": "possible",
+     "prNote": "Via the Blue Card ICT route: settlement after 27 months (A1) or 21 months (B1).",
+     "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Visaoptionen_IT_aus_Drittstaaten_EN.pdf",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "none"
+     }
+    },
+    {
+     "id": "de-opportunity-card",
+     "name": "Opportunity Card (Chancenkarte, Sections 20a/20b Residence Act)",
+     "short": "Opportunity Card",
+     "oneLine": "Lets qualified people enter Germany for up to a year to look for work, using a points system.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": "Either (1) fully recognised German-equivalent qualification ('skilled worker', no points needed) or (2) foreign degree or 2-year vocational qualification recognised in the country obtained (ZAB confirmation), then at least 6 points.",
+     "experience": "Points: 2 points for 2 years' relevant experience in last 5 years; 3 points for 5 years in last 7.",
+     "occupation": null,
+     "language": "Points route: German A1 or English B2 minimum. Points for German A2 = 1, B1 = 2, B2+ = 3; English C1/native = +1.",
+     "age": "Points: 2 points under 35; 1 point aged 35 to under 40 (official pages word the band slightly differently: '35-40' vs '35-39').",
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "National (D) visa fee at German mission (stated in fast-track section of BMWE employer guide 2026)",
+       "amount": 75,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "Up to 12 months; follow-up card up to 2 years if qualified job found but other permit conditions not met.",
+     "family": null,
+     "pr": "possible",
+     "prNote": "Only by switching into a work permit (e.g. Blue Card, 18a/18b) after finding a job.",
+     "url": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "vocational"
+     }
+    },
+    {
+     "id": "de-working-holiday",
+     "name": "Working Holiday Programme / Youth Mobility (bilateral agreements)",
+     "short": "Working holiday",
+     "oneLine": "Young people from partner countries can holiday and take jobs in Germany for up to 12 months.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": "Generally 18-30; Korea up to 34 (per Federal Foreign Office FAQ); Canada up to 35 (not yet 35) per German Embassy Prague page.",
+     "nationality": "Citizens of Andorra, Argentina, Australia, Brazil, Canada (Youth Mobility), Chile, Hong Kong, Israel, Japan, Republic of Korea, New Zealand, Taiwan, Uruguay only.",
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": "Up to 12 months.",
+     "family": null,
+     "pr": "no",
+     "prNote": "Temporary programme.",
+     "url": "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/06-workingholiday-606324",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": 30,
+      "minDegree": null
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Financial security for individual living expenses according to the purpose of stay (as of January 2026)",
+     "publisher": "Make it in Germany / BMWE",
+     "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Lebensunterhaltssicherung_Uebersicht_EN.pdf",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "IT Specialists and Managers From Third Countries in Germany (as of January 2026)",
+     "publisher": "Make it in Germany / BMWE",
+     "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Visaoptionen_IT_aus_Drittstaaten_EN.pdf",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Possibilities of skilled worker immigration. What employers need to know (2026)",
+     "publisher": "BMWE",
+     "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/BMWE_Possibilities_of_skilled_worker_immigration_2026_EN.pdf",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "EU Blue Card",
+     "publisher": "Make it in Germany",
+     "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Opportunity Card: Requirements and Points System",
+     "publisher": "Make it in Germany",
+     "url": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Was versteht man unter dem Working Holiday-Programm?",
+     "publisher": "Auswärtiges Amt",
+     "url": "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/06-workingholiday-606324",
+     "accessedOn": "2026-12-26"
+    }
+   ],
+   "note": "Salary thresholds are set each January and are linked to the pension contribution ceiling."
+  },
+  "netherlands": {
+   "name": "Netherlands",
+   "journey": "moving-to-europe",
+   "checker": null,
+   "routes": [
+    {
+     "id": "nl-eu-free-movement",
+     "name": "Free movement for EU/EEA/Swiss citizens",
+     "short": "EU free movement",
+     "oneLine": "EU, EEA and Swiss citizens can live and work in the Netherlands without a residence permit.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": "EU/EEA/Swiss citizens only",
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": null,
+     "family": null,
+     "pr": "yes",
+     "prNote": "Permanent residence after 5 years under EU free-movement law.",
+     "url": "https://ind.nl/en",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": null,
+      "minDegree": "none"
+     }
+    },
+    {
+     "id": "nl-highly-skilled-migrant",
+     "name": "Residence permit for highly skilled migrant (kennismigrant)",
+     "short": "Highly skilled migrant",
+     "oneLine": "Professionals hired by an IND-recognised sponsor at or above the age-based salary threshold.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "IND recognised sponsor (public register)",
+     "salary": {
+      "amount": 5942,
+      "currency": "EUR",
+      "period": "month",
+      "basis": null,
+      "notes": "Age 30+: EUR 5,942/month. Under 30: EUR 4,357/month. Reduced criterion EUR 3,122/month for graduates applying within 3 years of graduation/PhD (incl. after orientation year). Salary must also be market-rate. Researchers and doctors in training: minimum wage only. Amounts change every 1 January."
+     },
+     "education": "No diploma requirement for the standard criterion (salary-based).",
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "First application (highly skilled migrant)",
+       "amount": 423,
+       "currency": "EUR"
+      }
+     ],
+     "processing": "IND must decide within 90 days (extendable).",
+     "duration": "Length of contract, max 5 years. 3 months to find new job if unemployed (6 months if permit held 2+ years and unemployed on/after 22 May 2026).",
+     "family": "Yes, family members can come with you.",
+     "pr": "yes",
+     "prNote": "Permanent residence can be applied for after 5 years of residence (IND).",
+     "url": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "nl-eu-blue-card",
+     "name": "European Blue Card",
+     "short": "EU Blue Card",
+     "oneLine": "Higher-education graduates with a Dutch job at the Blue Card salary; more portable within the EU.",
+     "offer": true,
+     "sponsor": false,
+     "employer": "Any employer (recognised sponsor not required per general EU rules - not re-confirmed on IND page)",
+     "salary": {
+      "amount": 5942,
+      "currency": "EUR",
+      "period": "month",
+      "basis": null,
+      "notes": "Standard €5,942 a month; a reduced criterion of €4,754 a month applies in some cases (see the IND income requirements page)."
+     },
+     "education": "Higher education qualification (details not fetched - IND Blue Card page not opened).",
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "First application (EU Blue Card)",
+       "amount": 423,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": null,
+     "family": "Yes, family members can come with you.",
+     "pr": "yes",
+     "prNote": "Permanent residence after 5 years (general IND rule).",
+     "url": "https://ind.nl/en/residence-permits/work/european-blue-card",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "nl-orientation-year",
+     "name": "Residence permit for orientation year for highly educated persons (zoekjaar hoogopgeleiden)",
+     "short": "Orientation year",
+     "oneLine": "Recent graduates of Dutch or top-200 foreign universities get one year to find work.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": "Within 3 years before applying: completed a Dutch higher-education programme, or a master's/PhD at a foreign institution in the top 200 of at least 2 of 3 named rankings (general or subject) at the time of graduation.",
+     "experience": null,
+     "occupation": null,
+     "language": "Foreign degree route: IELTS 6.0 or equivalent, unless degree obtained in an English-speaking country or taught in English/Dutch.",
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "First application (orientation year)",
+       "amount": 254,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "1 year, not extendable.",
+     "family": null,
+     "pr": "possible",
+     "prNote": "Switch to highly skilled migrant at the reduced salary (EUR 3,122/month in 2026) within 3 years of graduation.",
+     "url": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "master"
+     }
+    },
+    {
+     "id": "nl-self-employed",
+     "name": "Residence permit for self-employed person",
+     "short": "Self-employed",
+     "oneLine": "Entrepreneurs and freelancers whose business serves an essential Dutch interest, scored by RVO.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": {
+      "amount": 1766.77,
+      "currency": "EUR",
+      "period": "month",
+      "basis": "gross profit incl. holiday allowance",
+      "notes": "Valid 1 July - 31 Dec 2026; must be evident from the business plan."
+     },
+     "education": null,
+     "experience": "Points system by RVO on personal experience, business plan and added value to NL (IND page extract: at least 30 points per area, or 45 for experience and business plan - verify exact wording).",
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "First application (self-employed)",
+       "amount": 423,
+       "currency": "EUR"
+      }
+     ],
+     "processing": "IND decides within 90 days; can extend up to 6 months when seeking RVO/OCW advice.",
+     "duration": "Max 2 years.",
+     "family": "Yes, family members can come with you.",
+     "pr": "yes",
+     "prNote": "Permanent residence after 5 years (general IND rule).",
+     "url": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "nl-daft-djtt",
+     "name": "Self-employed under Dutch-American Friendship Treaty (DAFT) or Dutch-Japanese Trade Treaty",
+     "short": "DAFT / Dutch-Japanese treaty",
+     "oneLine": "US and Japanese citizens can run a Dutch business with a small investment and no points test.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": "Trade between NL and US/Japan, key position in US/Japanese business, independent profession (not government or healthcare), or substantial capital investment.",
+     "language": null,
+     "age": null,
+     "nationality": "United States or Japan nationality only.",
+     "cap": null,
+     "fees": [
+      {
+       "label": "First application (self-employed incl. DAFT/Japanese treaty)",
+       "amount": 423,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "Max 2 years (self-employed permit).",
+     "family": "Yes, family members can come with you.",
+     "pr": "yes",
+     "prNote": "Permanent residence after 5 years (general IND rule).",
+     "url": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "nl-start-up",
+     "name": "Residence permit for start-up",
+     "short": "Start-up",
+     "oneLine": "Founders of an innovative start-up mentored by a Dutch facilitator, for one year.",
+     "offer": false,
+     "sponsor": false,
+     "employer": "Facilitator (experienced mentor, no majority stake) under signed contract",
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": "Innovative product/service (e.g. new to NL, new technology).",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "First application (start-up)",
+       "amount": 423,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "Max 1 year, not extendable.",
+     "family": null,
+     "pr": "possible",
+     "prNote": "Switch to self-employed permit after 1 year (facilitator declaration of at least 3 months' mentoring).",
+     "url": "https://ind.nl/en/residence-permits/work/start-up",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "nl-working-holiday",
+     "name": "Working Holiday Programme / Working Holiday Scheme",
+     "short": "Working holiday",
+     "oneLine": "Young people from partner countries can travel and work in the Netherlands for one year.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": "18-30 at time of application.",
+     "nationality": "Citizens of Argentina, Australia, Canada, Hong Kong, Japan, New Zealand, South Korea, Taiwan, Uruguay only.",
+     "cap": null,
+     "fees": [
+      {
+       "label": "First application (Working Holiday WHS/WHP)",
+       "amount": 85,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "1 year (not reconfirmed).",
+     "family": null,
+     "pr": "no",
+     "prNote": null,
+     "url": "https://ind.nl/en/residence-permits/au-pair-and-exchange/residence-permit-working-holiday",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": 30,
+      "minDegree": null
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Required amounts income requirements",
+     "publisher": "IND",
+     "url": "https://ind.nl/en/required-amounts-income-requirements",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Fees: costs of an application",
+     "publisher": "IND",
+     "url": "https://ind.nl/en/fees-costs-of-an-application",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Highly skilled migrant",
+     "publisher": "IND",
+     "url": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Residence permit self-employed person",
+     "publisher": "IND",
+     "url": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Start-up",
+     "publisher": "IND",
+     "url": "https://ind.nl/en/residence-permits/work/start-up",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Residence permit for orientation year",
+     "publisher": "IND",
+     "url": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Residence permit Working Holiday",
+     "publisher": "IND",
+     "url": "https://ind.nl/en/residence-permits/au-pair-and-exchange/residence-permit-working-holiday",
+     "accessedOn": "2026-12-26"
+    }
+   ],
+   "note": "Other paid jobs usually need a work permit (TWV) from UWV, with a labor market test."
+  },
+  "portugal": {
+   "name": "Portugal",
+   "journey": "moving-to-europe",
+   "checker": "https://vistos.mne.gov.pt/en/national-visas/general-information/type-of-visa",
+   "routes": [
+    {
+     "id": "pt-eu-free-movement",
+     "name": "Free movement for EU/EEA/Swiss citizens",
+     "short": "EU free movement",
+     "oneLine": "EU, EEA and Swiss citizens can live and work in Portugal without a visa; they register residence locally.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": "EU/EEA/Swiss citizens only",
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": null,
+     "family": null,
+     "pr": "yes",
+     "prNote": "Permanent residence after 5 years under EU free-movement law.",
+     "url": "https://aima.gov.pt/pt/nacionais-ue-e-familiares",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": null,
+      "minDegree": "none"
+     }
+    },
+    {
+     "id": "pt-eu-blue-card",
+     "name": "EU Blue Card (Cartão Azul UE, Art. 121-A et seq. Law 23/2007)",
+     "short": "EU Blue Card",
+     "oneLine": "Highly qualified workers with a 6+ month Portuguese contract paying 1.5x the national average salary.",
+     "offer": true,
+     "sponsor": false,
+     "employer": "Any employer; contract or promise of contract of at least 6 months",
+     "salary": {
+      "amount": null,
+      "currency": "EUR",
+      "period": "year",
+      "basis": null,
+      "notes": "At least 1.5x the national average gross annual salary; 1.2x in cases under Art. 61-A(2) (shortage occupations, CITP groups 1-2). AIMA's Art. 90 page shows EUR 2,157.00/month (1.5x) and EUR 1,725.60/month (1.2x) based on 2023 average-salary data; no official 2026 euro figure found."
+     },
+     "education": "Highly qualified activity; for unregulated professions proof of high professional qualifications.",
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "AIMA reception/analysis of Blue Card application",
+       "amount": 169.2,
+       "currency": "EUR"
+      },
+      {
+       "label": "AIMA grant/renewal of temporary Blue Card residence title (Art. 121-E)",
+       "amount": 160.5,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "Initial 2 years, renewable for 3 (per Law 53/2023 summary); or contract + 3 months if shorter.",
+     "family": "Yes, family members can come with you.",
+     "pr": "possible",
+     "prNote": "Not detailed on AIMA Blue Card page.",
+     "url": "https://aima.gov.pt/pt/viver/concessao-de-cartao-azul-ue-e-autorizacao-de-residencia-para-titulares-de-cartao-azul-ue-noutro-estado-membro-art-121-o-a-e-segu",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "pt-d3-highly-qualified",
+     "name": "Residence visa / permit for highly qualified activity (Art. 90, often called D3)",
+     "short": "Highly qualified (D3)",
+     "oneLine": "Degree holders or specialists hired for highly qualified work in Portugal.",
+     "offer": true,
+     "sponsor": false,
+     "employer": null,
+     "salary": {
+      "amount": null,
+      "currency": "EUR",
+      "period": "year",
+      "basis": null,
+      "notes": "AIMA sets the minimum at 1.5 times the national average gross salary (shown as €2,157 a month) or 3 times the IAS index (€1,611.39 a month in 2026). For managers and professionals: 1.2 times the average (€1,725.60 a month) or 2 times the IAS (€1,074.26 a month)."
+     },
+     "education": "Certified qualification certificate or proof of specialisation.",
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "AIMA reception and analysis of temporary residence permit application",
+       "amount": 133.0,
+       "currency": "EUR"
+      },
+      {
+       "label": "AIMA grant of temporary residence permit (Art. 75(1))",
+       "amount": 114.3,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "Residence permit 2 years, renewable for 3-year periods.",
+     "family": "Yes, family members can come with you.",
+     "pr": "possible",
+     "prNote": "Permanent residence after holding temporary residence (Lei 23/2007, art. 80).",
+     "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-atividade-altamente-qualificada-art-90-o",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "pt-tech-visa",
+     "name": "Tech Visa - residence for highly qualified activity at an IAPMEI-certified company (Art. 90)",
+     "short": "Tech Visa",
+     "oneLine": "Skilled tech workers hired by a company certified by IAPMEI under the Tech Visa programme.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "IAPMEI-certified Tech Visa company (issues termo de responsabilidade, valid 6 months)",
+     "salary": {
+      "amount": 1342.83,
+      "currency": "EUR",
+      "period": "month",
+      "basis": null,
+      "notes": "2.5 times the IAS social support index (IAS 2026: €537.13)."
+     },
+     "education": "ISCED-2011 level 6, or level 5 plus 5 years' specialised technical experience.",
+     "experience": "5 years only if using the level-5 qualification route.",
+     "occupation": null,
+     "language": "Portuguese, English, French or Spanish appropriate to the role.",
+     "age": "18 or over.",
+     "nationality": "Third-country nationals not permanently resident in the EU.",
+     "cap": null,
+     "fees": [
+      {
+       "label": "AIMA reception and analysis of temporary residence permit application",
+       "amount": 133.0,
+       "currency": "EUR"
+      },
+      {
+       "label": "AIMA grant of temporary residence permit (Art. 75(1))",
+       "amount": 114.3,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "Contract at least 12 months; permit 2 years, renewable for 3-year periods.",
+     "family": "Yes, family members can come with you.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-atividade-altamente-qualificada-exercida-para-empresa-certificada-art-90-o-tech-visa",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "vocational"
+     }
+    },
+    {
+     "id": "pt-d1-subordinate-work",
+     "name": "Residence visa / permit for subordinate work (Art. 88(1), often called D1)",
+     "short": "Employed work (D1)",
+     "oneLine": "People with a Portuguese employment contract in any occupation.",
+     "offer": true,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "AIMA reception and analysis of temporary residence permit application",
+       "amount": 133.0,
+       "currency": "EUR"
+      },
+      {
+       "label": "AIMA grant of temporary residence permit (Art. 75(1))",
+       "amount": 114.3,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": null,
+     "family": "Yes, family members can come with you.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-subordinada-com-visto-de-residencia-art-88-o-n-o-1",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "pt-d2-independent-entrepreneur",
+     "name": "Residence visa / permit for independent professional activity or entrepreneurs (Art. 89, often called D2)",
+     "short": "Self-employed / entrepreneur (D2)",
+     "oneLine": "Freelancers and founders starting or running a business in Portugal.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "AIMA reception and analysis of temporary residence permit application",
+       "amount": 133.0,
+       "currency": "EUR"
+      },
+      {
+       "label": "AIMA grant of temporary residence permit (Art. 75(1))",
+       "amount": 114.3,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": null,
+     "family": "Yes, family members can come with you.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-independente-com-visto-de-residencia-art-89-o-n-o1",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "pt-d8-remote-work",
+     "name": "Residence visa for remote professional activity ('digital nomads', Art. 88(1) / visa code D8 or D9)",
+     "short": "Digital nomad",
+     "oneLine": "Remote employees or freelancers working for clients outside Portugal with income of 4x minimum wage.",
+     "offer": false,
+     "sponsor": false,
+     "employer": "Employer or clients based outside Portugal",
+     "salary": {
+      "amount": 3680,
+      "currency": "EUR",
+      "period": "month",
+      "basis": "average monthly income over last 3 months",
+      "notes": "4x Portuguese minimum wage; 2026 minimum wage EUR 920 (portugal.gov.pt)."
+     },
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "AIMA reception and analysis of temporary residence permit application",
+       "amount": 133.0,
+       "currency": "EUR"
+      },
+      {
+       "label": "AIMA grant of temporary residence permit (Art. 75(1))",
+       "amount": 114.3,
+       "currency": "EUR"
+      }
+     ],
+     "processing": null,
+     "duration": "Residence permit 2 years, renewable for 3-year periods. A 1-year temporary stay visa version also exists.",
+     "family": "Yes, family members can come with you.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": true,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "pt-qualified-job-seeker",
+     "name": "Visa to seek qualified work (visto para procura de trabalho qualificado, Art. 57-A as amended by Law 61/2025)",
+     "short": "Qualified job-seeker visa",
+     "oneLine": "Specialised professionals may enter Portugal to look for highly qualified work for up to 120 days.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": "Holders of specialised technical skills (regulation defines criteria).",
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": "Includes an AIMA appointment within 120 days; if no job, must leave and wait 1 year before reapplying.",
+     "family": null,
+     "pr": "possible",
+     "prNote": "Only by obtaining a work residence permit.",
+     "url": "https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "pt-youth-mobility",
+     "name": "Youth Mobility / Working Holiday visa (bilateral agreements)",
+     "short": "Working holiday",
+     "oneLine": "Young people from partner countries can stay up to 12 months and work as a secondary activity.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": "Australia 18-31; Japan 18-30; New Zealand 18-30; Canada 18-35; South Korea up to 34 per Embassy in Seoul (older source says 30).",
+     "nationality": "Citizens of Australia, Canada, Japan, New Zealand and South Korea, among others (see the official list).",
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": "Up to 12 months, not extendable.",
+     "family": null,
+     "pr": "no",
+     "prNote": null,
+     "url": "https://vistos.mne.gov.pt/en/national-visas/general-information/youth-mobility",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": 30,
+      "minDegree": null
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Trabalhar (work residence permits)",
+     "publisher": "AIMA",
+     "url": "https://aima.gov.pt/pt/trabalhar",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Concessão de Cartão Azul UE",
+     "publisher": "AIMA",
+     "url": "https://aima.gov.pt/pt/viver/concessao-de-cartao-azul-ue-e-autorizacao-de-residencia-para-titulares-de-cartao-azul-ue-noutro-estado-membro-art-121-o-a-e-segu",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "AR para Atividade Altamente Qualificada - Art. 90",
+     "publisher": "AIMA",
+     "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-atividade-altamente-qualificada-art-90-o",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "AR para atividade altamente qualificada em empresa certificada - Tech Visa",
+     "publisher": "AIMA",
+     "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-atividade-altamente-qualificada-exercida-para-empresa-certificada-art-90-o-tech-visa",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "AR para atividade profissional prestada de forma remota (Nómadas Digitais)",
+     "publisher": "AIMA",
+     "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Tabela de taxas (Portaria 307/2023)",
+     "publisher": "AIMA",
+     "url": "https://aima.gov.pt/documents/tabela-de-taxas-e-demais-encargos-a-cobrar-pelos-procedimentos-administrativos.pdf",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Government increases minimum wage to 920 euros in 2026",
+     "publisher": "XXV Governo Constitucional",
+     "url": "https://portugal.gov.pt/en/gc25/communication/news/government-increases-minimum-wage-to-920-euros-in-2026",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Portaria n.º 480-A/2025/1 (IAS 2026)",
+     "publisher": "Diário da República",
+     "url": "https://files.diariodarepublica.pt/1s/2025/12/25001/0000200002.pdf",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Lei n.º 61/2025",
+     "publisher": "Diário da República",
+     "url": "https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Youth Mobility visa",
+     "publisher": "MNE Vistos",
+     "url": "https://vistos.mne.gov.pt/en/national-visas/general-information/youth-mobility",
+     "accessedOn": "2026-12-26"
+    }
+   ],
+   "note": "Portugal changed its Foreigners Law in October 2025 (Law 61/2025); the job-seeker visa was replaced."
+  },
+  "australia": {
+   "name": "Australia",
+   "journey": "moving-to-australia",
+   "checker": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder",
+   "routes": [
+    {
+     "id": "au-sid-482-core",
+     "name": "Skills in Demand visa (subclass 482): Core Skills stream",
+     "short": "Skills in Demand (Core)",
+     "oneLine": "Skilled workers sponsored by an Australian employer in an occupation on the Core Skills Occupation List.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Approved standard business sponsor (nomination required)",
+     "salary": {
+      "amount": 79423,
+      "currency": "AUD",
+      "period": "year",
+      "basis": "Core Skills Income Threshold (CSIT), and at least the annual market salary rate",
+      "notes": "CSIT is AUD 79,423 for nominations lodged 1 Jul 2026 to 30 Jun 2027 (was AUD 76,515 in 2025-26). Indexed every 1 July."
+     },
+     "education": null,
+     "experience": "At least 1 year of relevant work experience (full-time equivalent), generally in the last 5 years.",
+     "occupation": "Occupation on the Core Skills Occupation List (CSOL).",
+     "language": "English test needed unless exempt (citizens of Canada, NZ, Ireland, UK or USA are exempt). IELTS: at least 5.0 in each component for tests from 13 Sep 2025. Other tests accepted.",
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Visa application charge, main applicant",
+       "amount": 4015,
+       "currency": "AUD"
+      }
+     ],
+     "processing": "Applications are prioritised under Ministerial Direction 121.",
+     "duration": "Up to 4 years (5 for Hong Kong passport holders).",
+     "family": "Partner and children can be included and have work rights.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "au-sid-482-specialist",
+     "name": "Skills in Demand visa (subclass 482): Specialist Skills stream",
+     "short": "Skills in Demand (Specialist)",
+     "oneLine": "Highly paid specialists sponsored by an Australian employer in almost any occupation.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Approved standard business sponsor",
+     "salary": {
+      "amount": 146576,
+      "currency": "AUD",
+      "period": "year",
+      "basis": "Specialist Skills Income Threshold (SSIT), and at least the annual market salary rate",
+      "notes": "SSIT is AUD 146,576 for nominations lodged from 1 Jul 2026 (was AUD 141,210 in 2025-26)."
+     },
+     "education": null,
+     "experience": "At least 1 year of relevant work experience.",
+     "occupation": "Most ANZSCO occupations. Trades workers, machinery operators, drivers and labourers are excluded (widely reported; not re-confirmed on the page today).",
+     "language": "Same English requirement as the Core Skills stream.",
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": "Up to 4 years.",
+     "family": "Partner and children can be included.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/specialist-skills-stream",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "au-ens-186",
+     "name": "Employer Nomination Scheme visa (subclass 186)",
+     "short": "Employer Nomination (186)",
+     "oneLine": "Permanent residence for workers nominated by their Australian employer, usually after 2 years on a 482.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Approved Australian employer (nomination)",
+     "salary": null,
+     "education": null,
+     "experience": "Temporary Residence Transition stream: 2 years of eligible sponsored work in the last 3 years. The Direct Entry stream normally needs a skills assessment and relevant experience.",
+     "occupation": "Eligible skilled occupation.",
+     "language": "Competent English (not re-confirmed today).",
+     "age": "Under 45 at application, with exemptions (not re-confirmed today).",
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Visa application charge, main applicant",
+       "amount": 6140,
+       "currency": "AUD"
+      }
+     ],
+     "processing": null,
+     "duration": "Permanent.",
+     "family": "Family included as permanent residents.",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": 45,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "au-skilled-independent-189",
+     "name": "Skilled Independent visa (subclass 189): Points-tested stream",
+     "short": "Skilled Independent (189)",
+     "oneLine": "Points-tested permanent visa for skilled workers invited through SkillSelect. No sponsor needed.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": "Positive skills assessment from the relevant authority (within 3 years before invitation).",
+     "occupation": "Occupation on the relevant skilled occupation list.",
+     "language": "At least Competent English (more points for Proficient or Superior).",
+     "age": "Under 45 at invitation.",
+     "nationality": null,
+     "cap": "Expression of Interest in SkillSelect, then invitation rounds. Minimum 65 points; actual invitation scores are often higher. You have 60 days to apply once invited.",
+     "fees": [
+      {
+       "label": "Visa application charge, main applicant",
+       "amount": 6135,
+       "currency": "AUD"
+      }
+     ],
+     "processing": null,
+     "duration": "Permanent.",
+     "family": "Family included as permanent residents.",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": 45,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "au-skilled-nominated-190",
+     "name": "Skilled Nominated visa (subclass 190)",
+     "short": "Skilled Nominated (190)",
+     "oneLine": "Points-tested permanent visa for skilled workers nominated by an Australian state or territory.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": "Positive skills assessment.",
+     "occupation": "Occupation on the relevant list, plus that state's own criteria.",
+     "language": "At least Competent English.",
+     "age": "Under 45 at invitation.",
+     "nationality": null,
+     "cap": "SkillSelect EOI plus state or territory nomination. Minimum 65 points. 2025-26 state nomination allocation: 20,350 places.",
+     "fees": [
+      {
+       "label": "Visa application charge, main applicant",
+       "amount": 6140,
+       "currency": "AUD"
+      }
+     ],
+     "processing": null,
+     "duration": "Permanent.",
+     "family": "Family included.",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": 45,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "au-skilled-regional-491",
+     "name": "Skilled Work Regional (Provisional) visa (subclass 491)",
+     "short": "Skilled Regional (491)",
+     "oneLine": "Points-tested 5-year visa to live and work in regional Australia, with a route to permanent residence.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": "Positive skills assessment.",
+     "occupation": "Occupation on the relevant list.",
+     "language": "At least Competent English.",
+     "age": "Under 45 at invitation.",
+     "nationality": null,
+     "cap": "SkillSelect EOI plus state or territory nomination (or eligible family sponsor). Minimum 65 points. 2025-26 allocation: 7,500 state nominations.",
+     "fees": [],
+     "processing": null,
+     "duration": "5 years. You must live, work and study in designated regional areas.",
+     "family": "Family included, with the same regional conditions.",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": 45,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "au-national-innovation-858",
+     "name": "National Innovation visa (subclass 858)",
+     "short": "National Innovation",
+     "oneLine": "Permanent visa by invitation for people with an internationally recognised record of exceptional achievement.",
+     "offer": false,
+     "sponsor": false,
+     "employer": "Nominator must complete Form 1000",
+     "salary": null,
+     "education": null,
+     "experience": "Internationally recognised record of exceptional and outstanding achievement in a profession, sport, the arts, or academia and research.",
+     "occupation": "Priority to global experts and top-of-field award winners, people nominated by Australian government agencies, then Tier One sectors.",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": "Invitation only, via Expression of Interest (valid 2 years). You have 60 days to apply once invited.",
+     "fees": [],
+     "processing": null,
+     "duration": "Permanent.",
+     "family": "Family can be included.",
+     "pr": "yes",
+     "prNote": null,
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/national-innovation-visa-858",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "au-temporary-graduate-485",
+     "name": "Temporary Graduate visa (subclass 485)",
+     "short": "Temporary Graduate (485)",
+     "oneLine": "International students who recently completed an Australian qualification and want to stay and work.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": "Australian bachelor's or higher (Post-Higher Education Work stream) or a vocational qualification (Post-Vocational stream) meeting the Australian study requirement.",
+     "experience": null,
+     "occupation": null,
+     "language": "An English test is required.",
+     "age": "35 or under (under 50 for research master's, PhD, or Hong Kong and BNO passport holders).",
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Visa application charge, main applicant (Post-Higher Education Work)",
+       "amount": 5750,
+       "currency": "AUD"
+      }
+     ],
+     "processing": null,
+     "duration": "Bachelor's or coursework master's: 2 years. Research master's or PhD: 3 years (longer for Indian nationals under ECTA; up to 5 years for HK/BNO). Post-Vocational: 18 months. Cannot be extended, though a second stream may apply.",
+     "family": "Family can be included.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": true,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": 35,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "au-working-holiday",
+     "name": "Working Holiday visa (subclass 417) and Work and Holiday visa (subclass 462)",
+     "short": "Working Holiday",
+     "oneLine": "Young people from partner countries who want to holiday and work in Australia for up to a year (extendable).",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": "462 only: country-specific education requirements and a government support letter for some countries (not detailed here).",
+     "experience": null,
+     "occupation": null,
+     "language": "462: functional English (for most countries).",
+     "age": "18 to 30, or 18 to 35 for some 417 countries (apply before your 31st or 36th birthday).",
+     "nationality": "Only for citizens of partner countries (see the official list).",
+     "cap": "417: no caps. 462: annual country caps; pre-application ballot for China, India, Indonesia, the Philippines and Vietnam. Uruguay has up to 1,500 places a year from 1 Jul 2026.",
+     "fees": [],
+     "processing": null,
+     "duration": "12 months. A second and third visa are possible with specified regional work (UK citizens are exempt from the specified-work requirement; not re-confirmed).",
+     "family": "No dependent children.",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/overview",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": true,
+      "ageLimit": 35,
+      "minDegree": null
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Salary requirements to nominate a worker",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Explanatory Statement, F2026L00874 (thresholds and VAC from 1 July 2026)",
+     "publisher": "Federal Register of Legislation",
+     "url": "https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/es/original/pdf",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Skills in Demand visa (subclass 482)",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Skills in Demand visa: Core Skills stream",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "English proficiency (subclass 482)",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/sufficient-english",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Employer Nomination Scheme (subclass 186)",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Skilled Independent visa (subclass 189) Points-tested stream",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Skilled Nominated visa (subclass 190)",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Skilled Work Regional (Provisional) visa (subclass 491)",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "National Innovation visa (subclass 858)",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/national-innovation-visa-858",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Temporary Graduate visa (subclass 485)",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Working Holiday visa (subclass 417)",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Work and Holiday visa (subclass 462)",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Explore visa options",
+     "publisher": "Department of Home Affairs",
+     "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder",
+     "accessedOn": "2026-12-26"
+    }
+   ],
+   "note": "Australia has no digital nomad visa. Income thresholds are indexed every July 1, and visa charges rose on July 1, 2026."
+  },
+  "singapore": {
+   "name": "Singapore",
+   "journey": "moving-to-singapore",
+   "checker": "https://www.mom.gov.sg/eservices/services/self-assessment-tool",
+   "routes": [
+    {
+     "id": "sg-employment-pass",
+     "name": "Employment Pass (EP)",
+     "short": "Employment Pass",
+     "oneLine": "Professionals, managers and executives with a Singapore job meeting the salary and COMPASS points test.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Singapore employer (must advertise on MyCareersFuture before applying, fair consideration)",
+     "salary": {
+      "amount": 5600,
+      "currency": "SGD",
+      "period": "month",
+      "basis": "fixed monthly salary",
+      "notes": "Current (2026): from SGD 5,600 at age 23 or below, rising with age to SGD 10,700 at 45+; financial services SGD 6,200 to 11,800. From new applications 1 Jan 2027 (renewals from 1 Jan 2028): SGD 6,000 to 11,500; financial services SGD 6,600 to 12,700."
+     },
+     "education": "No fixed degree requirement; qualifications score under COMPASS C2.",
+     "experience": null,
+     "occupation": "PMET roles. COMPASS: need 40 points across C1 salary, C2 qualifications, C3 diversity, C4 local employment support (0/10/20 each), plus bonuses C5 Shortage Occupation List (10-20) and C6 Strategic Economic Priorities (10). Exempt if fixed salary at least SGD 22,500/month, overseas intra-corporate transferee, or role of 1 month or less.",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Application fee",
+       "amount": 105,
+       "currency": "SGD"
+      },
+      {
+       "label": "Issuance fee",
+       "amount": 225,
+       "currency": "SGD"
+      },
+      {
+       "label": "Multiple Journey Visa (if applicable)",
+       "amount": 30,
+       "currency": "SGD"
+      }
+     ],
+     "processing": "Online applications processed or updated within 10 business days for most cases (MOM).",
+     "duration": "First-time up to 2 years; renewals up to 3 years; 5-year EP possible for experienced tech professionals with shortage skills.",
+     "family": "Yes, family members can come with you.",
+     "pr": "possible",
+     "prNote": "EP holders may apply for permanent residence through ICA; there is no guaranteed timeline.",
+     "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "sg-s-pass",
+     "name": "S Pass",
+     "short": "S Pass",
+     "oneLine": "Mid-skilled technicians and associate professionals with a Singapore job meeting the S Pass salary.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "Singapore employer within S Pass quota; pays monthly levy",
+     "salary": {
+      "amount": 3300,
+      "currency": "SGD",
+      "period": "month",
+      "basis": "fixed monthly salary",
+      "notes": "Current (2026): SGD 3,300 at 23 or below up to SGD 4,800 at 45+; financial services SGD 3,800 to 5,650. From new applications 1 Jan 2027: SGD 3,600 to 5,100; financial services SGD 4,000 to 5,650."
+     },
+     "education": "Declaring qualifications is optional (MOM).",
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Application fee",
+       "amount": 105,
+       "currency": "SGD"
+      },
+      {
+       "label": "Issuance fee",
+       "amount": 100,
+       "currency": "SGD"
+      }
+     ],
+     "processing": "Use MOM Self-Assessment Tool; MOM says eligible result gives around 90% chance.",
+     "duration": "First-time up to 2 years; renewals up to 3 years.",
+     "family": "Yes, family members can come with you.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "sg-one-pass",
+     "name": "Overseas Networks & Expertise Pass (ONE Pass)",
+     "short": "ONE Pass",
+     "oneLine": "Top earners or outstanding achievers can live in Singapore and work for multiple companies.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": {
+      "amount": 30000,
+      "currency": "SGD",
+      "period": "month",
+      "basis": "fixed monthly salary",
+      "notes": "SGD 30,000 fixed monthly salary for 12 consecutive months from one employer (overseas employer must have market cap >= USD 500m or revenue >= USD 200m), or a prospective Singapore employer at that salary. Waived for outstanding achievements in arts, sports, academia. AI & Tech track from 28 Jan 2027: at least SGD 22,500 fixed, remainder in vested non-cash components."
+     },
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": "Up to 5 years; renewable for 5 years.",
+     "family": "Yes, family members can come with you.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass/eligibility",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "sg-tech-pass",
+     "name": "Tech.Pass",
+     "short": "Tech.Pass",
+     "oneLine": "Established tech leaders and founders; closing to new applicants on 27 January 2027.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": null,
+     "family": null,
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.edb.gov.sg/en/incentives-and-programmes/incentives-and-facilitation-programmes/tech-pass/apply-for-a-tech-pass.html",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "sg-entrepass",
+     "name": "EntrePass",
+     "short": "EntrePass",
+     "oneLine": "Founders of venture-backed or innovative start-ups registered in Singapore.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": "ACRA-registered private limited company, applicant holds at least 30%; meet one innovative criterion: raised SGD 100,000+ in one round, government-recognised incubator/accelerator, previously founded and sold a venture-backed tech business, registered IP, or research collaboration with a Singapore institution.",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [
+      {
+       "label": "Application fee",
+       "amount": 105,
+       "currency": "SGD"
+      },
+      {
+       "label": "Issuance fee",
+       "amount": 225,
+       "currency": "SGD"
+      },
+      {
+       "label": "Multiple Journey Visa (if applicable)",
+       "amount": 30,
+       "currency": "SGD"
+      }
+     ],
+     "processing": null,
+     "duration": "New pass and first renewal up to 1 year; subsequent renewals up to 2 years.",
+     "family": "Yes, family members can come with you.",
+     "pr": "possible",
+     "prNote": null,
+     "url": "https://www.mom.gov.sg/passes-and-permits/entrepass/eligibility",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Eligibility for Employment Pass",
+     "publisher": "Ministry of Manpower",
+     "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Employment Pass key facts",
+     "publisher": "Ministry of Manpower",
+     "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/key-facts",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Apply for an Employment Pass",
+     "publisher": "Ministry of Manpower",
+     "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Eligibility for S Pass",
+     "publisher": "Ministry of Manpower",
+     "url": "https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "ONE Pass eligibility",
+     "publisher": "Ministry of Manpower",
+     "url": "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass/eligibility",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "EntrePass eligibility",
+     "publisher": "Ministry of Manpower",
+     "url": "https://www.mom.gov.sg/passes-and-permits/entrepass/eligibility",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Eligibility for Dependant's Pass",
+     "publisher": "Ministry of Manpower",
+     "url": "https://www.mom.gov.sg/passes-and-permits/dependants-pass/eligibility",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Factsheet: Foreign workforce policy announcements at COS 2026",
+     "publisher": "Ministry of Manpower",
+     "url": "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/factsheet-on-foreign-workforce-policies-03032026.pdf",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Apply for a Tech.Pass",
+     "publisher": "EDB Singapore",
+     "url": "https://www.edb.gov.sg/en/incentives-and-programmes/incentives-and-facilitation-programmes/tech-pass/apply-for-a-tech-pass.html",
+     "accessedOn": "2026-12-26"
+    }
+   ],
+   "note": "MOM has published new Employment Pass and S Pass salary figures for applications from January 1, 2027."
+  },
+  "united-arab-emirates": {
+   "name": "UAE",
+   "journey": "moving-to-dubai",
+   "checker": null,
+   "routes": [
+    {
+     "id": "ae-employment-visa",
+     "name": "Employment (work) residence visa with MOHRE work permit",
+     "short": "Employer-sponsored work visa",
+     "oneLine": "Anyone hired by a UAE mainland employer, who arranges the work permit and residence visa.",
+     "offer": true,
+     "sponsor": true,
+     "employer": "UAE employer registered with MOHRE (free-zone employers use their free-zone authority - not researched)",
+     "salary": null,
+     "education": "By MOHRE skill level: levels 1-2 bachelor's or higher; levels 3-4 diploma or higher; level 5 high-school certificate. Authenticated certificates if job level requires.",
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [],
+     "processing": "Work permit allows entry and a 2-month stay while the employer completes the residence permit.",
+     "duration": "Residence typically 1 or 2 years depending on contract (u.ae).",
+     "family": "Yes, family members can come with you.",
+     "pr": "no",
+     "prNote": "UAE has no general permanent residence; long-term options are Golden/Green visas.",
+     "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa-for-working-in-the-uae",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "ae-golden-skilled-professional",
+     "name": "Golden Residence - skilled professionals",
+     "short": "Golden Visa (skilled professional)",
+     "oneLine": "Senior or specialist employees earning about AED 30,000 a month with a bachelor's degree.",
+     "offer": true,
+     "sponsor": false,
+     "employer": "Valid UAE employment contract and work permit",
+     "salary": {
+      "amount": 30000,
+      "currency": "AED",
+      "period": "month",
+      "basis": "salary",
+      "notes": "Cancelled if salary falls below AED 30,000 or contract ends (GDRFA)."
+     },
+     "education": "Bachelor's degree or equivalent, recognised by the UAE Ministry of Education.",
+     "experience": null,
+     "occupation": "MOHRE occupational level 1 (e.g. chairpersons, CEOs, managers) or level 2 (specialists/professionals).",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": "10 years (renewable) - per u.ae general description of 5 or 10-year golden visas; ICP lists this category under 10-year residency (not separately reconfirmed).",
+     "family": "Yes, family members can come with you.",
+     "pr": "no",
+     "prNote": "Long-term renewable residence, not permanent residence.",
+     "url": "https://icp.gov.ae/en/services/uae-golden-residency",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "ae-green-skilled-employee",
+     "name": "Green Residence - skilled employees",
+     "short": "Green Visa (skilled employee)",
+     "oneLine": "Graduate employees earning AED 15,000+ a month can hold a 5-year self-sponsored residence.",
+     "offer": true,
+     "sponsor": false,
+     "employer": "Valid UAE employment contract",
+     "salary": {
+      "amount": 15000,
+      "currency": "AED",
+      "period": "month",
+      "basis": "salary",
+      "notes": null
+     },
+     "education": "Bachelor's degree or higher.",
+     "experience": null,
+     "occupation": "MOHRE occupational levels 1, 2 or 3.",
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": "5 years, renewable; 180-day grace period after expiry/cancellation.",
+     "family": "Yes, family members can come with you.",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://icp.gov.ae/en/services/uae-residency-system-guide/uae-green-residency/",
+     "flags": {
+      "needsJobOffer": true,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "ae-green-freelancer",
+     "name": "Green Residence - freelancers / self-employed",
+     "short": "Green Visa (freelancer)",
+     "oneLine": "Graduate freelancers with a MOHRE freelance permit and AED 360,000 a year income.",
+     "offer": false,
+     "sponsor": false,
+     "employer": "Self; needs MOHRE freelance/self-employment permit",
+     "salary": {
+      "amount": 360000,
+      "currency": "AED",
+      "period": "year",
+      "basis": "annual income for each of the previous 2 years",
+      "notes": "Or proof of financial solvency for the stay (ICP)."
+     },
+     "education": "Bachelor's degree or specialised diploma or equivalent.",
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": "5 years, renewable.",
+     "family": "Yes, family members can come with you.",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://icp.gov.ae/en/services/uae-residency-system-guide/uae-green-residency/",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": "bachelor"
+     }
+    },
+    {
+     "id": "ae-remote-work",
+     "name": "Virtual work residence visa (residence visa for working outside the UAE / Dubai remote work)",
+     "short": "Remote work visa",
+     "oneLine": "Remote employees of non-UAE companies earning US$3,500+ a month can live in the UAE for a year.",
+     "offer": false,
+     "sponsor": false,
+     "employer": "Employer outside the UAE; may not work for UAE companies",
+     "salary": {
+      "amount": 3500,
+      "currency": "USD",
+      "period": "month",
+      "basis": "salary certificate",
+      "notes": null
+     },
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": "1 year.",
+     "family": "Yes, family members can come with you.",
+     "pr": "no",
+     "prNote": null,
+     "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa/residence-visa-for-working-outside-the-uae",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": false,
+      "forRemoteWorkers": true,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    },
+    {
+     "id": "ae-freelance-permit",
+     "name": "Freelance / self-employment work permit (MOHRE or free zone)",
+     "short": "Freelance permit",
+     "oneLine": "Independent professionals can get a freelance permit and residence; criteria vary by issuer.",
+     "offer": false,
+     "sponsor": false,
+     "employer": null,
+     "salary": null,
+     "education": null,
+     "experience": null,
+     "occupation": null,
+     "language": null,
+     "age": null,
+     "nationality": null,
+     "cap": null,
+     "fees": [],
+     "processing": null,
+     "duration": null,
+     "family": null,
+     "pr": "no",
+     "prNote": null,
+     "url": "https://www.gdrfad.gov.ae/en/services/c4d66f2d-408c-11ed-4fe5-0050569629e8",
+     "flags": {
+      "needsJobOffer": false,
+      "forStudentsInCountryOnly": false,
+      "forSelfEmployed": true,
+      "forRemoteWorkers": false,
+      "nationalityLimited": false,
+      "ageLimit": null,
+      "minDegree": null
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Golden Residency Guide",
+     "publisher": "ICP",
+     "url": "https://icp.gov.ae/en/services/uae-golden-residency",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Golden residence (skilled professional) service page",
+     "publisher": "GDRFA Dubai",
+     "url": "https://www.gdrfad.gov.ae/en/services/8ea80daa-f43e-11eb-0320-0050569629e8",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Golden visa",
+     "publisher": "u.ae",
+     "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Green Residence Guide",
+     "publisher": "ICP",
+     "url": "https://icp.gov.ae/en/services/uae-residency-system-guide/uae-green-residency/",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Issuance of a green visa (high-level skilled worker)",
+     "publisher": "GDRFA Dubai",
+     "url": "https://www.gdrfad.gov.ae/en/services/c4d66f28-408c-11ed-4fe5-0050569629e8",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Issuance of a green visa (self-employment)",
+     "publisher": "GDRFA Dubai",
+     "url": "https://www.gdrfad.gov.ae/en/services/c4d66f2d-408c-11ed-4fe5-0050569629e8",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Residence visa for working outside the UAE",
+     "publisher": "u.ae",
+     "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa/residence-visa-for-working-outside-the-uae",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Employment of expatriates in privately held companies",
+     "publisher": "u.ae",
+     "url": "https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-working-in-the-uae/employment-of-expatriates-in-privately-held-companies",
+     "accessedOn": "2026-12-26"
+    },
+    {
+     "title": "Issuance of a New Work Permit - Overseas",
+     "publisher": "MOHRE",
+     "url": "https://www.mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022",
+     "accessedOn": "2026-12-26"
+    }
+   ],
+   "note": "The UAE has no permanent residence; Golden (5 or 10 years) and Green (5 years) visas are renewable. Fees vary by emirate."
+  }
+ }
+}

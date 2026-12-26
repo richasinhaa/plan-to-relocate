@@ -326,3 +326,53 @@ export async function saveQuiz(raw: string): Promise<void> {
   if (!answers) return;
   await saveQuizToAccount(r.email, answers, rankCountries(answers));
 }
+
+/** Sends the visa finder report: every route that fits, with the official criteria and links. Saved to the account too. */
+export async function emailVisa(_prev: QuizState, fd: FormData): Promise<QuizState> {
+  const get = (k: string) => String(fd.get(k) ?? "").trim();
+  const s = await screen(fd, 3000);
+  if (s.silent) return { ok: true };
+  if (s.error) return { error: s.error };
+  const email = clean(get("email"), 200).toLowerCase();
+  if (!EMAIL_RE.test(email)) return { error: "Please enter a valid email address." };
+  const n = nameFrom(fd);
+  if (n.error) return { error: n.error };
+  const { cleanVisaAnswers, checkRoutes, VISA_COUNTRIES } = await import("@/lib/tools/visa-finder");
+  let raw: Record<string, unknown> = {};
+  try { raw = JSON.parse(get("answers")) as Record<string, unknown>; } catch {}
+  const answers = cleanVisaAnswers(raw);
+  if (!answers) return { error: "Something went wrong. Please answer the questions again." };
+  const checked = checkRoutes(answers);
+  const fits = checked.filter((c) => c.fit !== "no");
+  const country = VISA_COUNTRIES[answers.country];
+  const lead = await prisma.lead.create({
+    data: {
+      kind: "VISA", email, name: n.name, updatesConsent: true, toCountry: answers.country,
+      notes: [`${country.name}: ${answers.situation}, ${answers.degree}, age ${answers.age}, ${answers.citizen}`, ...fits.map((c) => `${c.fit === "best" ? "Best" : "Also"}: ${c.route.name}`)].join("\n").slice(0, 1500),
+      sourcePath: sourcePath(fd), ipHash: s.ip,
+    },
+  });
+  await saveVisaToAccount(email, answers.country, country.name, fits.map((c) => c.route));
+  const { visaEmail } = await import("@/lib/email-templates");
+  const emailed = await sendEmail(visaEmail(email, n.name!, answers.country, country, checked));
+  if (emailed) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
+  await syncContact(email, n.name);
+  return { ok: true, emailed };
+}
+
+async function saveVisaToAccount(email: string | null, country: string, countryName: string, routes: { name: string; url: string }[]) {
+  const { currentReader } = await import("@/lib/reader");
+  const r = await currentReader();
+  if (!r || (email && r.email !== email)) return;
+  await prisma.reader.update({ where: { id: r.id }, data: { visa: { country, countryName, routes: routes.slice(0, 8).map(({ name, url }) => ({ name, url })), at: new Date().toISOString() } } });
+}
+
+/** A signed-in reader's latest visa check is saved as soon as they see it. */
+export async function saveVisa(raw: string): Promise<void> {
+  const { cleanVisaAnswers, checkRoutes, VISA_COUNTRIES } = await import("@/lib/tools/visa-finder");
+  let parsed: Record<string, unknown> = {};
+  try { parsed = JSON.parse(raw) as Record<string, unknown>; } catch { return; }
+  const a = cleanVisaAnswers(parsed);
+  if (!a) return;
+  await saveVisaToAccount(null, a.country, VISA_COUNTRIES[a.country].name, checkRoutes(a).filter((c) => c.fit !== "no").map((c) => c.route));
+}

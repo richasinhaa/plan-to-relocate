@@ -1,0 +1,818 @@
+{
+ "slug": "work-visa-finder",
+ "metaTitle": "Work Visa Finder: Which Visa Could I Apply For Abroad?",
+ "metaDescription": "Check 73 official work and residence routes in the USA, Canada, the UK, Ireland, Germany, the Netherlands, Portugal, Australia, Singapore and the UAE against your situation.",
+ "h1": "Which work visa could I apply for?",
+ "intro": "Pick a country and answer four quick questions. We check its main work and residence routes against official criteria, show which could fit you and why, and link you to each government page.",
+ "guide": "Finding the right work visa usually starts with the wrong question. People ask \"which visa is easiest?\", when the better question is \"which routes are built for someone like me?\" Each country runs several work routes, and most are designed for one situation: a job offer from a licensed employer, a transfer within your company, a points test with no offer, a remote job, or a business you want to start. This finder checks ten countries' main routes against your situation, your qualification, your age and your citizenship, then links you to the official page for each one.\n\n## How the finder decides what fits\n\nFor every route we recorded, from the government's own pages, who it's designed for and the rules that rule people out:\n\n- **Job offer:** whether you need an offer before you apply, and whether the employer has to be a licensed sponsor.\n- **Qualifications:** the minimum level, such as a bachelor's degree for the UK Skilled Worker visa or the EU Blue Card.\n- **Age:** working holiday visas are usually capped at 30 or 35, and Australia's points-tested visas need you to be under 45 when invited.\n- **Citizenship:** some routes are only for certain countries, such as the US TN (Canada and Mexico) and E-3 (Australia), or working holiday schemes.\n- **Studying there:** graduate routes like the UK Graduate visa or Ireland's Stamp 1G are only for people who studied in that country.\n\nA route is a **best fit** when it's built for your situation and nothing in your answers rules you out. **Also worth a look** means it's open to you but is aimed at a slightly different case, for example a points-based route when you already have a job offer. Everything else is listed with the reason it probably doesn't fit.\n\n## Salary thresholds at a glance\n\nMost employer-sponsored routes set a minimum salary. These are the headline figures for the main routes, as published at the end of 2026:\n\n| Country | Route | Minimum salary |\n|---|---|---|\n| UK | Skilled Worker | £41,700 a year, or the going rate for the job if higher |\n| UK | Senior or Specialist Worker | £52,500 a year |\n| Ireland | Critical Skills Employment Permit | €40,904 a year (higher for some roles) |\n| Ireland | General Employment Permit | €36,605 a year |\n| Germany | EU Blue Card | €50,700 a year (€45,934.20 in shortage occupations and for recent graduates) |\n| Netherlands | Highly skilled migrant | €5,942 a month at 30 or over; €4,357 under 30 |\n| Australia | Skills in Demand (Core Skills) | A$79,423 a year |\n| Australia | Skills in Demand (Specialist Skills) | A$146,576 a year |\n| Singapore | Employment Pass | From S$5,600 a month, rising with age |\n| Singapore | S Pass | From S$3,300 a month |\n| UAE | Golden Visa (skilled professional) | AED 30,000 a month |\n| UAE | Green Visa (skilled employee) | AED 15,000 a month |\n\nThe USA and Canada don't set one national figure for their main routes. US H-1B employers must pay at least the prevailing wage set by the Department of Labor, and Canadian work permits that need a labor market assessment are judged against the median wage for the job and region.\n\n## Routes that don't need a job offer\n\nIf you want to move first and find work after, your choice narrows quickly. Most countries only open their doors once an employer hires you. The main exceptions in our ten:\n\n- **Canada:** Express Entry, a points-based system that can grant permanent residence from abroad.\n- **Australia:** the Skilled Independent (189), Skilled Nominated (190) and Skilled Work Regional (491) visas, by invitation after a skills assessment.\n- **Germany:** the Opportunity Card, a points-based permit to look for work.\n- **UK:** the High Potential Individual visa, only for graduates of universities on its list.\n- **Netherlands:** the orientation year, for recent graduates of Dutch or top-ranked universities.\n\n## Remote workers and the self-employed\n\nOf the ten countries, only **Portugal** (the digital nomad visa, with income of four times the minimum wage: €3,680 a month in 2026) and the **UAE** (a remote work visa with income of at least US$3,500 a month) have visas built for people who keep a job abroad. The USA, the UK, Ireland and Australia have none, and Canada's immigration department said in 2023 that remote workers for foreign employers can stay as visitors for up to 6 months.\n\nFor freelancers and founders, look at the Dutch self-employed permit, Portugal's D2 visa, the UAE freelance permits and Green Visa, Singapore's EntrePass, Ireland's Start-up Entrepreneur Programme and the UK Innovator Founder visa.\n\n## Before you apply\n\n1. **Open the official page** for each route on your shortlist and check the latest salary, fees and documents. Rules change, often every January or July.\n2. **Use the government's own checker** where there is one, such as GOV.UK's \"Check if you need a UK visa\", Make it in Germany's quick check or Singapore's MOM self-assessment tool.\n3. **Talk to your employer early.** Sponsored routes depend on the employer holding a license or starting the process, and some charge the employer fees too.\n4. **Check what your salary is worth** with our [salary and living-expense calculator](/tools/salary-living-expense-calculator/), and compare countries with the [Where should I move? quiz](/tools/where-should-i-move-quiz/).\n\nThis finder covers the main routes for skilled workers, not every visa. It's general information from official sources, not immigration advice. For complex cases, such as past refusals, a criminal record or regulated professions, speak to a regulated immigration adviser.",
+ "faqs": [
+  {
+   "q": "Which work visa can I get without a job offer?",
+   "a": "Among the ten countries we cover, Canada's Express Entry, Australia's skilled independent and nominated visas (189, 190 and 491) and Germany's Opportunity Card don't need a job offer. The UK High Potential Individual visa and the Dutch orientation year don't either, but they're only for graduates of certain universities."
+  },
+  {
+   "q": "What is the minimum salary for a UK Skilled Worker visa?",
+   "a": "For most new applications it's £41,700 a year or the going rate for the occupation, whichever is higher. The job must usually be at graduate level, and you need English at B2 level for applications from January 8, 2026. Some people, such as new entrants, can be paid less under GOV.UK's rules."
+  },
+  {
+   "q": "Which countries have a digital nomad visa?",
+   "a": "Of the ten countries in the finder, Portugal and the UAE do. Portugal's needs income of four times the Portuguese minimum wage (€3,680 a month in 2026), and the UAE's remote work visa needs at least US$3,500 a month. The USA, the UK, Ireland and Australia have no remote-work visa."
+  },
+  {
+   "q": "Is the H-1B still a lottery?",
+   "a": "Yes, but it's weighted. From the FY2027 registration in March 2026, USCIS gives more entries to higher wage levels: four for level IV down to one for level I. The registration fee is $215."
+  },
+  {
+   "q": "Does the finder tell me if I'll be approved?",
+   "a": "No. It shows which routes are designed for your situation and which rules would rule you out. Approval depends on your job, salary, documents and history, so check the official criteria and, for complex cases, speak to a regulated immigration adviser."
+  }
+ ],
+ "sources": [
+  {
+   "title": "H-1B Specialty Occupations",
+   "publisher": "USCIS",
+   "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "FY 2027 H-1B Cap Initial Registration Period Opens on March 4",
+   "publisher": "USCIS",
+   "url": "https://www.uscis.gov/newsroom/alerts/fy-2027-h-1b-cap-initial-registration-period-opens-on-march-4",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Form G-1055 Fee Schedule (edition 11/30/26)",
+   "publisher": "USCIS",
+   "url": "https://www.uscis.gov/sites/default/files/document/forms/g-1055.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (final rule, 29 Dec 2025)",
+   "publisher": "Federal Register / DHS",
+   "url": "https://www.federalregister.gov/documents/2025/12/29/2025-23853/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "H-1B FAQ",
+   "publisher": "USCIS",
+   "url": "https://www.uscis.gov/newsroom/alerts/h-1b-faq",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "L-1A Intracompany Transferee Executive or Manager",
+   "publisher": "USCIS",
+   "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1a-intracompany-transferee-executive-or-manager",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "L-1B Intracompany Transferee Specialized Knowledge",
+   "publisher": "USCIS",
+   "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1b-intracompany-transferee-specialized-knowledge",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "O-1 Visa: Individuals with Extraordinary Ability or Achievement",
+   "publisher": "USCIS",
+   "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/o-1-visa-individuals-with-extraordinary-ability-or-achievement",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Employment-Based Immigration: Second Preference EB-2",
+   "publisher": "USCIS",
+   "url": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "TN USMCA Professionals",
+   "publisher": "USCIS",
+   "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/tn-usmca-professionals",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "E-3 Specialty Occupation Workers from Australia",
+   "publisher": "USCIS",
+   "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-3-specialty-occupation-workers-from-australia",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "E-2 Treaty Investors",
+   "publisher": "USCIS",
+   "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Treaty Countries",
+   "publisher": "U.S. Department of State",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/treaty.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Fees for Visa Services (not directly readable: 403)",
+   "publisher": "U.S. Department of State",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Nonimmigrant Visa Fee Increases to Take Effect June 17, 2023",
+   "publisher": "U.S. Department of State",
+   "url": "https://travel.state.gov/content/travel/en/News/visas-news/niv-fee-increases-to-take-effect-june-17-2023.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Visa Wizard",
+   "publisher": "U.S. Department of State",
+   "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/wizard.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Express Entry: Who can apply",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Express Entry rounds: category-based selection",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "2026 changes to the Express Entry system",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Changes to Express Entry for high-wage occupations (Oct 2026)",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/changes-to-express-entry-for-high-wage-occupations.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Six selection factors: Federal Skilled Workers",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/federal-skilled-workers/six-selection-factors-federal-skilled-workers.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Proof of funds",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Fee list",
+   "publisher": "IRCC",
+   "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Global Talent Stream",
+   "publisher": "ESDC",
+   "url": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/global-talent.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Program requirements for high-wage positions",
+   "publisher": "ESDC",
+   "url": "https://www.canada.ca/en/employment-social-development/services/foreign-workers/median-wage/high/requirements.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Open work permits for family members of foreign workers: Who can apply",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/spouses-dependent-children/eligibility.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "IEC eligibility by country",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility/eligibility-by-country.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "PGWP: About / Eligibility",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Start-up Visa Program",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/start-visa.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Hire through the International Mobility Program",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/hire-temporary-foreign/international-mobility-program.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Canada's Tech Talent Strategy (digital nomads)",
+   "publisher": "IRCC",
+   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2023/06/canadas-tech-talent-strategy.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Check if you need a visa or eTA to travel to Canada",
+   "publisher": "IRCC",
+   "url": "https://ircc.canada.ca/english/visit/visas.asp",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Skilled Worker visa",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/skilled-worker-visa",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Skilled Worker visa: Your job",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/skilled-worker-visa/your-job",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Skilled Worker visa: How much it costs",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Skilled Worker visa: Knowledge of English",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/skilled-worker-visa/knowledge-of-english",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Immigration Skills Charge",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/uk-visa-sponsorship-employers/immigration-skills-charge",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Senior or Specialist Worker visa",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/senior-specialist-worker-visa",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Global Talent visa",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/global-talent",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Graduate visa",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/graduate-visa",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "High Potential Individual visa",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/high-potential-individual-visa",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Youth Mobility Scheme visa: eligibility",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/youth-mobility/eligibility",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "India Young Professionals Scheme visa",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/india-young-professionals-scheme-visa",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Innovator Founder visa",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/innovator-founder-visa",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Scale-up Worker visa",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/scale-up-worker-visa",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Standard Visitor visa",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/standard-visitor",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Check if you need a UK visa",
+   "publisher": "GOV.UK / Home Office",
+   "url": "https://www.gov.uk/check-uk-visa",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Critical Skills Employment Permit",
+   "publisher": "Department of Enterprise, Tourism and Employment",
+   "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "General Employment Permit",
+   "publisher": "Department of Enterprise, Tourism and Employment",
+   "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Intra-Company Transfer Employment Permit",
+   "publisher": "Department of Enterprise, Tourism and Employment",
+   "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/intra-company-transfer-employment-permit/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Minimum annual remuneration (MAR) thresholds",
+   "publisher": "Department of Enterprise, Tourism and Employment",
+   "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/economic-migration-policy/minimum-annual-remuneration/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Government unveils roadmap for gradual increase in employment permit salary thresholds (2 Dec 2025)",
+   "publisher": "Department of Enterprise, Tourism and Employment",
+   "url": "https://enterprise.gov.ie/en/news-and-events/department-news/2025/december/20251202.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Third level graduate programme",
+   "publisher": "Immigration Service Delivery (Dept of Justice)",
+   "url": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Start-up Entrepreneur Programme (STEP)",
+   "publisher": "Immigration Service Delivery (Dept of Justice)",
+   "url": "https://www.irishimmigration.ie/coming-to-work-in-ireland/what-are-my-options-for-working-in-ireland/coming-to-work-for-more-than-90-days/start-up-entrepreneur-programme-step/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Working Holiday Authorisation (Canberra)",
+   "publisher": "Department of Foreign Affairs",
+   "url": "https://www.ireland.ie/en/australia/canberra/services/visas/working-holiday-authorisations/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Live in Ireland: Travel Path",
+   "publisher": "Immigration Service Delivery (Dept of Justice)",
+   "url": "https://www.irishimmigration.ie/coming-to-live-in-ireland/live-in-ireland-travel-path/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Financial security for individual living expenses according to the purpose of stay (as of January 2026)",
+   "publisher": "Make it in Germany / BMWE",
+   "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Lebensunterhaltssicherung_Uebersicht_EN.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "IT Specialists and Managers From Third Countries in Germany (as of January 2026)",
+   "publisher": "Make it in Germany / BMWE",
+   "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Visaoptionen_IT_aus_Drittstaaten_EN.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Possibilities of skilled worker immigration. What employers need to know (2026)",
+   "publisher": "BMWE",
+   "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/BMWE_Possibilities_of_skilled_worker_immigration_2026_EN.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "EU Blue Card",
+   "publisher": "Make it in Germany",
+   "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Opportunity Card: Requirements and Points System",
+   "publisher": "Make it in Germany",
+   "url": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Was versteht man unter dem Working Holiday-Programm?",
+   "publisher": "Auswärtiges Amt",
+   "url": "https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/06-workingholiday-606324",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Required amounts income requirements",
+   "publisher": "IND",
+   "url": "https://ind.nl/en/required-amounts-income-requirements",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Fees: costs of an application",
+   "publisher": "IND",
+   "url": "https://ind.nl/en/fees-costs-of-an-application",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Highly skilled migrant",
+   "publisher": "IND",
+   "url": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Residence permit self-employed person",
+   "publisher": "IND",
+   "url": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Start-up",
+   "publisher": "IND",
+   "url": "https://ind.nl/en/residence-permits/work/start-up",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Residence permit for orientation year",
+   "publisher": "IND",
+   "url": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Residence permit Working Holiday",
+   "publisher": "IND",
+   "url": "https://ind.nl/en/residence-permits/au-pair-and-exchange/residence-permit-working-holiday",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Trabalhar (work residence permits)",
+   "publisher": "AIMA",
+   "url": "https://aima.gov.pt/pt/trabalhar",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Concessão de Cartão Azul UE",
+   "publisher": "AIMA",
+   "url": "https://aima.gov.pt/pt/viver/concessao-de-cartao-azul-ue-e-autorizacao-de-residencia-para-titulares-de-cartao-azul-ue-noutro-estado-membro-art-121-o-a-e-segu",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "AR para Atividade Altamente Qualificada - Art. 90",
+   "publisher": "AIMA",
+   "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-atividade-altamente-qualificada-art-90-o",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "AR para atividade altamente qualificada em empresa certificada - Tech Visa",
+   "publisher": "AIMA",
+   "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-atividade-altamente-qualificada-exercida-para-empresa-certificada-art-90-o-tech-visa",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "AR para atividade profissional prestada de forma remota (Nómadas Digitais)",
+   "publisher": "AIMA",
+   "url": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tabela de taxas (Portaria 307/2023)",
+   "publisher": "AIMA",
+   "url": "https://aima.gov.pt/documents/tabela-de-taxas-e-demais-encargos-a-cobrar-pelos-procedimentos-administrativos.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Government increases minimum wage to 920 euros in 2026",
+   "publisher": "XXV Governo Constitucional",
+   "url": "https://portugal.gov.pt/en/gc25/communication/news/government-increases-minimum-wage-to-920-euros-in-2026",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Portaria n.º 480-A/2025/1 (IAS 2026)",
+   "publisher": "Diário da República",
+   "url": "https://files.diariodarepublica.pt/1s/2025/12/25001/0000200002.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Lei n.º 61/2025",
+   "publisher": "Diário da República",
+   "url": "https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Youth Mobility visa",
+   "publisher": "MNE Vistos",
+   "url": "https://vistos.mne.gov.pt/en/national-visas/general-information/youth-mobility",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Salary requirements to nominate a worker",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Explanatory Statement, F2026L00874 (thresholds and VAC from 1 July 2026)",
+   "publisher": "Federal Register of Legislation",
+   "url": "https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/es/original/pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Skills in Demand visa (subclass 482)",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Skills in Demand visa: Core Skills stream",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "English proficiency (subclass 482)",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/sufficient-english",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Employer Nomination Scheme (subclass 186)",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Skilled Independent visa (subclass 189) Points-tested stream",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Skilled Nominated visa (subclass 190)",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Skilled Work Regional (Provisional) visa (subclass 491)",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "National Innovation visa (subclass 858)",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/national-innovation-visa-858",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Temporary Graduate visa (subclass 485)",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Working Holiday visa (subclass 417)",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Work and Holiday visa (subclass 462)",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Explore visa options",
+   "publisher": "Department of Home Affairs",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Eligibility for Employment Pass",
+   "publisher": "Ministry of Manpower",
+   "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Employment Pass key facts",
+   "publisher": "Ministry of Manpower",
+   "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/key-facts",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Apply for an Employment Pass",
+   "publisher": "Ministry of Manpower",
+   "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Eligibility for S Pass",
+   "publisher": "Ministry of Manpower",
+   "url": "https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "ONE Pass eligibility",
+   "publisher": "Ministry of Manpower",
+   "url": "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass/eligibility",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "EntrePass eligibility",
+   "publisher": "Ministry of Manpower",
+   "url": "https://www.mom.gov.sg/passes-and-permits/entrepass/eligibility",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Eligibility for Dependant's Pass",
+   "publisher": "Ministry of Manpower",
+   "url": "https://www.mom.gov.sg/passes-and-permits/dependants-pass/eligibility",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Factsheet: Foreign workforce policy announcements at COS 2026",
+   "publisher": "Ministry of Manpower",
+   "url": "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/factsheet-on-foreign-workforce-policies-03032026.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Apply for a Tech.Pass",
+   "publisher": "EDB Singapore",
+   "url": "https://www.edb.gov.sg/en/incentives-and-programmes/incentives-and-facilitation-programmes/tech-pass/apply-for-a-tech-pass.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Golden Residency Guide",
+   "publisher": "ICP",
+   "url": "https://icp.gov.ae/en/services/uae-golden-residency",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Golden residence (skilled professional) service page",
+   "publisher": "GDRFA Dubai",
+   "url": "https://www.gdrfad.gov.ae/en/services/8ea80daa-f43e-11eb-0320-0050569629e8",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Golden visa",
+   "publisher": "u.ae",
+   "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Green Residence Guide",
+   "publisher": "ICP",
+   "url": "https://icp.gov.ae/en/services/uae-residency-system-guide/uae-green-residency/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Issuance of a green visa (high-level skilled worker)",
+   "publisher": "GDRFA Dubai",
+   "url": "https://www.gdrfad.gov.ae/en/services/c4d66f28-408c-11ed-4fe5-0050569629e8",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Issuance of a green visa (self-employment)",
+   "publisher": "GDRFA Dubai",
+   "url": "https://www.gdrfad.gov.ae/en/services/c4d66f2d-408c-11ed-4fe5-0050569629e8",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Residence visa for working outside the UAE",
+   "publisher": "u.ae",
+   "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/residence-visa/residence-visa-for-working-outside-the-uae",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Employment of expatriates in privately held companies",
+   "publisher": "u.ae",
+   "url": "https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-working-in-the-uae/employment-of-expatriates-in-privately-held-companies",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Issuance of a New Work Permit - Overseas",
+   "publisher": "MOHRE",
+   "url": "https://www.mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  }
+ ],
+ "factCheckNotes": [
+  "Routes, criteria, salary thresholds and fees from src/content/tool-data/visas.json, researched from official government sites on 2026-12-26.",
+  "Salary table figures match visas.json (UK £41,700 / £52,500; IE €40,904 / €36,605; DE Blue Card €50,700 / €45,934.20; NL HSM €5,942 / €4,357; AU A$79,423 / A$146,576; SG S$5,600 / S$3,300; UAE AED 30,000 / 15,000)."
+ ],
+ "factCheck": {
+  "checkedOn": "2026-12-26",
+  "result": "PASS",
+  "unresolved": []
+ }
+}

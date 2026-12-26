@@ -228,3 +228,39 @@ ${ranked.map((c, i) => `${i + 1}. ${c.name} (${c.score}% match)\n${c.good.map((g
 Unsubscribe: ${unsubscribeUrl(to)}`,
   };
 }
+
+type VisaRouteLite = { name: string; oneLine: string; url: string; pr: string; salary: { amount: number | null; currency: string | null; period: string | null } | null; language: string | null; processing: string | null };
+export function visaEmail(to: string, name: string, slug: string, country: { name: string; journey: string; checker: string | null }, checked: { route: VisaRouteLite; fit: string; why: string[] }[]): Email {
+  const fits = checked.filter((c) => c.fit !== "no");
+  const money = (s: VisaRouteLite["salary"]) => (s?.amount && s.currency ? `${new Intl.NumberFormat("en-US", { style: "currency", currency: s.currency, maximumFractionDigits: 0 }).format(s.amount)} ${s.period === "month" ? "a month" : s.period === "hour" ? "an hour" : "a year"}` : null);
+  const pr = (p: string) => (p === "yes" ? "Can lead to permanent residence" : p === "possible" ? "Can lead to permanent residence through another step" : "Temporary");
+  const card = (c: (typeof fits)[number]) => {
+    const r = c.route;
+    const facts = [money(r.salary) && `<b>Minimum salary:</b> ${esc(money(r.salary)!)}`, r.language && `<b>Language:</b> ${esc(r.language)}`, r.processing && `<b>Processing:</b> ${esc(r.processing)}`, `<b>Long term:</b> ${pr(r.pr)}`].filter(Boolean);
+    return `<div style="border:1px solid ${c.fit === "best" ? "#fdba74" : "#e2e8f0"};border-radius:16px;padding:16px;margin:12px 0${c.fit === "best" ? ";background:#fff7ed" : ""}">
+<div style="font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#c2410c">${c.fit === "best" ? "Best fit" : "Also worth a look"}</div>
+<div style="font-weight:800;font-size:17px;margin-top:4px">${esc(r.name)}</div>
+<p style="margin:6px 0;color:#334155">${esc(r.oneLine)}</p>
+<ul style="padding-left:18px;margin:8px 0;color:#334155;font-size:14px">${facts.map((f) => `<li style="margin:3px 0">${f}</li>`).join("")}${c.why.map((w) => `<li style="margin:3px 0;color:#92400e">${esc(w)}</li>`).join("")}</ul>
+<a href="${esc(r.url)}" style="color:#c2410c;font-weight:700">Official page →</a></div>`;
+  };
+  const link = absoluteUrl(`/tools/work-visa-finder/?country=${slug}`);
+  return {
+    to,
+    subject: fits.length ? `Your ${country.name} visa routes: ${fits.slice(0, 2).map((c) => c.route.name.replace(/ \(.*\)$/, "")).join(", ")}` : `Your ${country.name} visa check`,
+    html: layout(to, `<p style="margin-top:0">${hi(name)}</p>
+<p>Here are the <b>${country.name}</b> work and residence routes that match what you told us, with the main criteria and a link to each official page.</p>
+${fits.length ? fits.map(card).join("") : `<p>None of the main routes matched your answers. ${country.checker ? `The government's own checker may find others: <a href="${esc(country.checker)}">${esc(country.checker)}</a>.` : ""}</p>`}
+${country.checker ? `<p style="font-size:14px">Double-check with the official eligibility checker: <a href="${esc(country.checker)}" style="color:#c2410c">${esc(country.checker.replace(/^https:\/\//, "").split("/")[0])}</a></p>` : ""}
+<p style="margin:24px 0">${button(absoluteUrl(`/guides/${country.journey}/`), `Follow the ${country.name} journey`)}</p>
+<p style="font-size:13px;color:#475569">This is general information from official government sources, not immigration advice. Rules, salaries and fees change, so confirm every detail on the official page before you apply. <a href="${esc(link)}">Check again</a>.</p>
+<p style="margin-bottom:0">Happy planning,<br>The PlanToRelocate team</p>`),
+    text: `${hi(name).replace(/&#39;/g, "'")}
+
+Your ${country.name} visa routes:
+
+${fits.map((c) => `${c.fit === "best" ? "BEST FIT" : "ALSO"}: ${c.route.name}\n  ${c.route.oneLine}\n  ${c.route.url}`).join("\n\n") || "No main route matched your answers."}
+
+Unsubscribe: ${unsubscribeUrl(to)}`,
+  };
+}
