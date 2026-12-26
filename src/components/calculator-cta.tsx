@@ -7,15 +7,25 @@ const BY_PILLAR: Partial<Record<Pillar, string>> = {
   COST_OF_LIVING: "salary-living-expense-calculator",
   MONEY: "salary-living-expense-calculator",
   CAREER: "salary-living-expense-calculator",
-  WHERE_TO_LIVE: "salary-living-expense-calculator",
+  WHERE_TO_LIVE: "where-should-i-move-quiz",
   RELOCATION: "relocation-budget-planner",
-  HOUSING: "relocation-budget-planner",
+  HOUSING: "rent-affordability-calculator",
 };
 const COPY: Record<string, { label: string; text: string; button: string }> = {
   "salary-living-expense-calculator": {
     label: "Relocation salary calculator",
     text: "Enter your take-home pay, rent and bills to see what's left each month and whether the salary works.",
     button: "Check your salary",
+  },
+  "where-should-i-move-quiz": {
+    label: "Where should I move? quiz",
+    text: "Eight questions about your work, budget, family and the life you want rank ten countries against official figures.",
+    button: "Take the quiz",
+  },
+  "rent-affordability-calculator": {
+    label: "Rent affordability calculator",
+    text: "See how much rent your income supports, the cash you need to move in and the local rules on deposits and fees.",
+    button: "Check what rent you can afford",
   },
   "relocation-budget-planner": {
     label: "Relocation cost calculator",

@@ -5,6 +5,7 @@
       "name": "Is it right for you",
       "when": "decide",
       "help": [
+        "quiz",
         "salary",
         "compare",
         "planner"
@@ -19,6 +20,7 @@
       "name": "Visas and work",
       "when": "before",
       "help": [
+        "visa",
         "checklist:job-offer-abroad-checklist",
         "checklist:documents-checklist",
         "service:IMMIGRATION_ADVICE"
@@ -51,6 +53,7 @@
       "name": "Housing and schools",
       "when": "before",
       "help": [
+        "rent",
         "checklist:renting-abroad-checklist",
         "checklist:moving-with-kids-checklist",
         "service:RENTAL_AGENTS"

@@ -2,6 +2,13 @@ import { MAGNETS } from "@/lib/magnets";
 import { SERVICE_CATEGORIES, liveServiceCountries, serviceCountry } from "@/lib/services";
 import { TOOLS } from "@/lib/tools/registry";
 import type { Cluster } from "@/lib/clusters";
+import { VISA_COUNTRIES } from "@/lib/tools/visa-finder";
+
+/** The rent calculator's default place for each destination country. */
+const RENT_PLACE: Record<string, string> = {
+  "united-states": "us-ny", canada: "ca-on", "united-kingdom": "uk-eng", ireland: "ie", netherlands: "nl", germany: "de",
+  portugal: "pt", australia: "au-nsw", singapore: "sg", "united-arab-emirates": "ae-dxb",
+};
 
 export type HelpLink = { href: string; label: string; kind: "tool" | "checklist" | "service" | "help" };
 
@@ -20,11 +27,21 @@ export async function stageHelp(c: Pick<Cluster, "countries">, help: string[] | 
     if (type === "budget") link = toolLink("relocation-budget-planner", "Relocation cost calculator");
     else if (type === "salary") link = toolLink("salary-living-expense-calculator", "Salary calculator");
     else if (type === "compare") link = toolLink("city-comparison", "Compare two cities");
+    else if (type === "quiz") link = toolLink("where-should-i-move-quiz", "Where should I move? quiz");
+    else if (type === "visa") {
+      const one = c.countries?.length === 1 ? c.countries[0] : null;
+      link = toolLink("work-visa-finder", "Work visa finder");
+      if (link && one && VISA_COUNTRIES[one]) link = { ...link, href: `${link.href}?country=${one}` };
+    } else if (type === "rent") {
+      const place = c.countries?.length === 1 ? RENT_PLACE[c.countries[0]] : undefined;
+      link = toolLink("rent-affordability-calculator", "Rent affordability calculator");
+      if (link && place) link = { ...link, href: `${link.href}?place=${place}` };
+    }
     else if (type === "planner") link = { href: "/relocation-planner/", label: "Printable relocation planner", kind: "checklist" };
     else if (type === "get-help") link = { href: "/get-relocation-help/", label: "Get help with your move", kind: "help" };
     else if (type === "checklist") {
       const m = MAGNETS.find((x) => x.slug === arg);
-      if (m) link = { href: `/free-checklists/#${m.slug}`, label: `Free ${m.short} (PDF)`, kind: "checklist" };
+      if (m) link = { href: `/free-checklists/#${m.slug}`, label: `${m.short[0].toUpperCase()}${m.short.slice(1)} (PDF)`, kind: "checklist" };
     } else if (type === "service" && live.length) {
       const cat = SERVICE_CATEGORIES.find((x) => x.key === arg);
       if (cat) link = own ? { href: `/services/${own.slug}/#${cat.key.toLowerCase()}`, label: `${cat.label} in ${own.inName}`, kind: "service" } : { href: "/services/", label: cat.label, kind: "service" };

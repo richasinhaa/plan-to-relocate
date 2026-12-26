@@ -14,7 +14,9 @@ import {
   FileDown,
   HeartPulse,
   Home as HomeIcon,
-  LifeBuoy,
+  KeyRound,
+  Compass,
+  Stamp,
   Layers,
   ListOrdered,
   MapPin,
@@ -94,19 +96,22 @@ export default async function HomePage() {
     ...(series.length ? [{ href: "#journeys", icon: ListOrdered, label: "Country journeys" }] : []),
     ...(topics.length ? [{ href: "#topics", icon: Layers, label: "Topic series" }] : []),
     ...(series.length ? [{ href: "/my-move-plan/", icon: ClipboardCheck, label: "My move plan" }] : [{ href: "/relocation-planner/", icon: ClipboardCheck, label: "Step-by-step planner" }]),
-    { href: "/tools/", icon: Calculator, label: "Cost calculators" },
+    { href: "/tools/", icon: Calculator, label: "Relocation tools" },
     ...(live("housing") ? [{ href: "/housing/", icon: HomeIcon, label: "Housing and rentals" }] : []),
     ...(live("career") ? [{ href: "/career/", icon: Briefcase, label: "Work abroad" }] : []),
     { href: "/services/", icon: Truck, label: "Relocation services" },
     ...(live("relocation") ? [{ href: "/relocation/", icon: Plane, label: "Moving guides" }] : []),
   ].slice(0, 5);
 
-  const tools: { href: string; icon: LucideIcon; label: string }[] = [
+  // The quiz is the big card on larger screens, so its tile only shows on phones; the planner tile fills its place there.
+  const tools: { href: string; icon: LucideIcon; label: string; only?: string }[] = [
+    { href: "/tools/where-should-i-move-quiz/", icon: Compass, label: "Where should I move? quiz", only: "sm:hidden" },
+    { href: "/tools/work-visa-finder/", icon: Stamp, label: "Work visa finder" },
+    { href: "/tools/rent-affordability-calculator/", icon: KeyRound, label: "Rent affordability" },
     { href: "/tools/relocation-budget-planner/", icon: PiggyBank, label: "Relocation cost calculator" },
     { href: "/tools/salary-living-expense-calculator/", icon: Wallet, label: "Salary calculator" },
     { href: "/tools/city-comparison/", icon: ArrowRightLeft, label: "City vs City" },
-    { href: "/relocation-planner/", icon: FileDown, label: "Relocation planner (PDF)" },
-    { href: "/get-relocation-help/", icon: LifeBuoy, label: "Get help with your move" },
+    { href: "/relocation-planner/", icon: FileDown, label: "Relocation planner (PDF)", only: "max-sm:hidden" },
   ];
 
   const perCategory = (k: ServiceCategory) => providerGroups.filter((p) => p.category === k).length;
@@ -340,13 +345,13 @@ export default async function HomePage() {
       {/* TOOLS */}
       <Container className="pt-10 sm:pt-20">
         <div className="grid grid-cols-1 items-center gap-8 overflow-hidden rounded-[2rem] bg-linear-to-br from-orange-50 via-amber-50/60 to-sky-50 p-5 sm:p-8 lg:grid-cols-[1fr_1.15fr] lg:p-10">
-          <Link href="/tools/relocation-budget-planner/" className="group order-last block rounded-2xl max-sm:hidden lg:order-first border border-slate-200/80 bg-white p-5 shadow-[0_24px_60px_-28px_rgb(2_30_57/0.45)] sm:p-6">
+          <Link href="/tools/where-should-i-move-quiz/" className="group order-last block rounded-2xl max-sm:hidden lg:order-first border border-slate-200/80 bg-white p-5 shadow-[0_24px_60px_-28px_rgb(2_30_57/0.45)] sm:p-6">
             <div className="flex items-center gap-2 text-sm font-semibold text-orange-700">
-              <PiggyBank className="h-4 w-4" aria-hidden /> Relocation cost calculator
+              <Compass className="h-4 w-4" aria-hidden /> Where should I move? quiz
             </div>
-            <div className="font-display mt-2 text-xl font-bold text-navy-950">What will your move cost?</div>
+            <div className="font-display mt-2 text-xl font-bold text-navy-950">Not sure where to go yet?</div>
             <ol className="mt-4 space-y-2.5 text-sm text-slate-700">
-              {["Where you're moving from and to", "Who's moving with you", "One-off and first-month costs"].map((t, i) => (
+              {["Your work, budget and family", "The climate, language and life you want", "Ten countries ranked, with the reasons"].map((t, i) => (
                 <li key={t} className="flex items-center gap-3 rounded-xl border border-slate-100 bg-slate-50 px-3 py-2.5">
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-navy-900 text-xs font-bold text-white">{i + 1}</span>
                   {t}
@@ -354,16 +359,16 @@ export default async function HomePage() {
               ))}
             </ol>
             <span className="mt-5 inline-flex items-center gap-2 rounded-full bg-navy-900 px-5 py-2.5 text-sm font-semibold text-white transition group-hover:bg-navy-700">
-              Work out my number <ArrowRight className="h-4 w-4" aria-hidden />
+              Find my countries <ArrowRight className="h-4 w-4" aria-hidden />
             </span>
           </Link>
           <div>
             <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Relocation tools</div>
             <h2 className="mt-2 text-[1.75rem] font-bold leading-tight text-navy-950 sm:text-4xl">Plan your move with real numbers</h2>
-            <p className="mt-3 text-slate-700">Work out costs, check a salary and compare cities. Every assumption is shown.</p>
+            <p className="mt-3 text-slate-700">Find the country that fits, the visa you could use, the rent you can afford and what the move will cost. Every assumption is shown.</p>
             <div className="mt-5 grid grid-cols-2 gap-2.5 sm:mt-6 sm:grid-cols-3 sm:gap-3 max-sm:[&>*:last-child:nth-child(odd)]:col-span-2">
-              {tools.map(({ href, icon: Icon, label }) => (
-                <Link key={href} href={href} className="flex flex-col items-center gap-2 rounded-2xl border border-white bg-white/90 px-2 py-4 text-center text-sm font-semibold leading-tight text-navy-900 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-200">
+              {tools.map(({ href, icon: Icon, label, only }) => (
+                <Link key={href} href={href} className={`${only ?? ""} flex flex-col items-center gap-2 rounded-2xl border border-white bg-white/90 px-2 py-4 text-center text-sm font-semibold leading-tight text-navy-900 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-200`}>
                   <Icon className="h-7 w-7 text-orange-600" aria-hidden /> {label}
                 </Link>
               ))}
