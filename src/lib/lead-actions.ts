@@ -240,3 +240,40 @@ export async function joinCourse(_prev: LeadState, fd: FormData): Promise<LeadSt
   await syncContact(email, name);
   return { ok: true, emailed };
 }
+
+/** Plan steps ticked on the device that asked for a sign-in link, so they're saved wherever the link is opened. */
+function doneFrom(raw: string): string[] {
+  try {
+    const ids = JSON.parse(raw) as unknown;
+    return Array.isArray(ids) ? ids.filter((x): x is string => typeof x === "string" && /^[a-z0-9:/_.-]{1,160}$/i.test(x)).slice(0, 400) : [];
+  } catch {
+    return [];
+  }
+}
+
+/** Emails a one-time sign-in link, so a reader's plan and results follow them across devices. */
+export async function requestSignIn(_prev: LeadState, fd: FormData): Promise<LeadState> {
+  const get = (k: string) => String(fd.get(k) ?? "").trim();
+  const s = await screen(fd, 1500);
+  if (s.silent) return { ok: true };
+  if (s.error) return { error: s.error };
+  const email = clean(get("email"), 200).toLowerCase();
+  if (!EMAIL_RE.test(email)) return { error: "Please enter a valid email address." };
+  const n = nameFrom(fd);
+  if (n.error) return { error: n.error };
+  const { LINK_MINUTES, newToken, safeNext, tokenHash } = await import("@/lib/reader");
+  const recent = await prisma.readerToken.count({ where: { email, createdAt: { gte: new Date(Date.now() - 3600_000) } } });
+  if (recent >= 4) return { error: "We've sent several links to this address in the last hour. Please use the newest one in your inbox." };
+  const token = newToken();
+  await prisma.readerToken.create({
+    data: { tokenHash: tokenHash(token), email, name: n.name, next: safeNext(get("next")), done: doneFrom(get("done")), expiresAt: new Date(Date.now() + LINK_MINUTES * 60_000) },
+  });
+  const known = await prisma.lead.findFirst({ where: { kind: "ACCOUNT", email }, select: { id: true } });
+  if (!known) await prisma.lead.create({ data: { kind: "ACCOUNT", email, name: n.name, updatesConsent: true, sourcePath: sourcePath(fd), ipHash: s.ip } });
+  const { absoluteUrl } = await import("@/lib/site");
+  const { signInEmail } = await import("@/lib/email-templates");
+  const emailed = await sendEmail(signInEmail(email, n.name, absoluteUrl(`/account/verify/?t=${token}`), LINK_MINUTES));
+  if (!known) await syncContact(email, n.name);
+  if (!emailed) return { error: "We couldn't send the email just now. Please try again in a few minutes." };
+  return { ok: true, emailed };
+}

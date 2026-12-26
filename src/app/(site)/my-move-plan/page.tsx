@@ -31,7 +31,7 @@ export default async function MyMovePlan({ searchParams }: Props) {
     <Container>
       <Breadcrumbs items={[{ name: "My move plan", path: "/my-move-plan/" }]} />
       <div className="max-w-3xl">
-        <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Free · no sign-up</div>
+        <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Free · saves to every device</div>
         <h1 className="mt-2 text-[2.3rem] font-bold leading-[1.06] tracking-tight text-navy-950 sm:text-5xl">My move plan</h1>
         <p className="mt-4 text-lg leading-relaxed text-slate-700">
           Answer four questions and get a dated to-do list for your move: what to do, and when, from choosing a visa to your first months there. Each task links
@@ -60,7 +60,7 @@ export default async function MyMovePlan({ searchParams }: Props) {
                 <div id="get-plan" className="mb-8 scroll-mt-28 rounded-3xl border border-orange-200 bg-linear-to-br from-orange-50 to-white p-5 sm:p-6 print:hidden">
                   <EmailPlanForm plan={planQuery(plan!)} />
                 </div>
-                <PlanList phases={built.phases} more={built.more} />
+                <PlanList phases={built.phases} more={built.more} plan={planQuery(plan!)} />
               </>
             ) : (
               <p className="rounded-2xl bg-amber-50 p-4 text-amber-900">We couldn&apos;t build a plan for this choice yet. Try another destination, or see <Link href="/guides/" className="underline">all journeys</Link>.</p>
@@ -82,7 +82,7 @@ export default async function MyMovePlan({ searchParams }: Props) {
               </div>
             )}
             <p className="text-xs leading-relaxed text-slate-500">
-              Your ticks are saved in this browser only. Dates are a guide: visa processing times vary, so check the official source for your route. Guides are general information, not legal, tax or immigration advice: check the official sources each guide links to.
+              Your ticks are saved in this browser, and in your account when you sign in. Dates are a guide: visa processing times vary, so check the official source for your route. Guides are general information, not legal, tax or immigration advice: check the official sources each guide links to.
             </p>
           </aside>
         </div>

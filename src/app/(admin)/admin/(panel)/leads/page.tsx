@@ -19,12 +19,15 @@ const TABS: { key: string; label: string; where: Prisma.LeadWhereInput }[] = [
   { key: "results", label: "Calculator results", where: { kind: "RESULTS", status: { not: "SPAM" } } },
   { key: "plans", label: "Move plans", where: { kind: "PLAN", status: { not: "SPAM" } } },
   { key: "courses", label: "Journey emails", where: { kind: "COURSE", status: { not: "SPAM" } } },
+  { key: "quiz", label: "Move quiz", where: { kind: "QUIZ", status: { not: "SPAM" } } },
+  { key: "visa", label: "Visa finder", where: { kind: "VISA", status: { not: "SPAM" } } },
+  { key: "accounts", label: "Accounts", where: { kind: "ACCOUNT", status: { not: "SPAM" } } },
   { key: "shareable", label: "Can share with providers", where: { kind: "MOVE_HELP", shareConsent: true, status: { notIn: ["SPAM", "CLOSED"] } } },
   { key: "updates", label: "Email list", where: { updatesConsent: true, status: { not: "SPAM" } } },
   { key: "spam", label: "Spam", where: { status: "SPAM" } },
 ];
 const STATUS_OPTIONS = ["NEW", "CONTACTED", "REFERRED", "CLOSED", "SPAM"];
-const KIND_LABEL = { MOVE_HELP: "Help request", CHAT: "Romi request", DOWNLOAD: "Checklist download", RESULTS: "Calculator results", UPDATES: "Updates", PLAN: "Move plan", COURSE: "Journey emails" } as const;
+const KIND_LABEL = { MOVE_HELP: "Help request", CHAT: "Romi request", DOWNLOAD: "Checklist download", RESULTS: "Calculator results", UPDATES: "Updates", PLAN: "Move plan", COURSE: "Journey emails", ACCOUNT: "Saved plan account", QUIZ: "Move quiz", VISA: "Visa finder" } as const;
 const svcLabel = (k: string) => LEAD_SERVICES.find((s) => s.key === k)?.label ?? k;
 
 export default async function Leads({ searchParams }: { searchParams: Promise<{ tab?: string; ok?: string }> }) {

@@ -5,6 +5,7 @@ import { TOOLS } from "@/lib/tools/registry";
 import { getTopic, liveClusters, publishedRefs, slugify } from "@/lib/clusters";
 import { COUNTRY_PRIORITY } from "@/lib/home-images";
 import { HeaderNav } from "./header-nav";
+import { currentReader } from "@/lib/reader";
 import type { NavMenu } from "./nav-types";
 
 export async function SiteHeader() {
@@ -157,5 +158,6 @@ export async function SiteHeader() {
     { label: "Terms", href: "/terms/" },
     { label: "Disclaimer", href: "/disclaimer/" },
   ];
-  return <HeaderNav menus={menus} about={about} legal={legal} />;
+  const signedIn = Boolean(await currentReader().catch(() => null));
+  return <HeaderNav menus={menus} about={about} legal={legal} signedIn={signedIn} />;
 }

@@ -2,29 +2,50 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ArrowRight, BookOpen, Calculator, Check, FileDown } from "lucide-react";
+import { ArrowRight, BookOpen, Calculator, Check, CloudCheck, CloudUpload, FileDown } from "lucide-react";
+import { SignInForm } from "@/components/account/sign-in-form";
+import { saveTick, syncPlan } from "@/lib/reader-actions";
 import type { PlanPhase } from "@/lib/move-plan";
 
 const KEY = "ptr-plan-tasks";
 
-/** The plan: things to do, in order and dated, each with the guides that explain how. Ticks are kept on this device. */
-export function PlanList({ phases, more }: { phases: PlanPhase[]; more: { href: string; title: string }[] }) {
+/**
+ * The plan: things to do, in order and dated, each with the guides that explain how. Ticks are kept on this device,
+ * and in the reader's account when they're signed in (merged with the ticks made here, so nothing is lost).
+ */
+export function PlanList({ phases, more, plan }: { phases: PlanPhase[]; more: { href: string; title: string }[]; plan: string }) {
   const [done, setDone] = useState<Set<string>>(new Set());
+  const [account, setAccount] = useState<{ signedIn: boolean; name?: string | null } | null>(null);
   useEffect(() => {
+    let local: string[] = [];
     try {
-      // Read once on the client: ticks live in this browser only.
+      local = JSON.parse(localStorage.getItem(KEY) ?? "[]") as string[];
+      // Read once on the client: ticks live in this browser until the reader signs in.
       // eslint-disable-next-line react-hooks/set-state-in-effect
-      setDone(new Set(JSON.parse(localStorage.getItem(KEY) ?? "[]") as string[]));
+      setDone(new Set(local));
     } catch {}
-  }, []);
+    syncPlan(plan, local)
+      .then((r) => {
+        setAccount({ signedIn: r.signedIn, name: r.name });
+        if (r.signedIn && r.done) {
+          setDone(new Set(r.done));
+          try {
+            localStorage.setItem(KEY, JSON.stringify(r.done));
+          } catch {}
+        }
+      })
+      .catch(() => setAccount({ signedIn: false }));
+  }, [plan]);
   const toggle = (id: string) =>
     setDone((d) => {
       const n = new Set(d);
-      if (n.has(id)) n.delete(id);
-      else n.add(id);
+      const on = !n.has(id);
+      if (on) n.add(id);
+      else n.delete(id);
       try {
         localStorage.setItem(KEY, JSON.stringify([...n]));
       } catch {}
+      if (account?.signedIn) void saveTick(id, on);
       return n;
     });
   const all = phases.flatMap((p) => p.tasks.map((t) => t.id));
@@ -48,6 +69,26 @@ export function PlanList({ phases, more }: { phases: PlanPhase[]; more: { href: 
           <div className="h-full rounded-full bg-orange-500 transition-all" style={{ width: `${pct}%` }} />
         </div>
       </div>
+
+      {account && (
+        account.signedIn ? (
+          <p className="-mt-3 mb-6 flex items-center gap-2 text-sm text-emerald-700">
+            <CloudCheck className="h-4 w-4 shrink-0" aria-hidden /> Saved to your account: open it on any device.{" "}
+            <Link href="/account/" className="font-semibold underline">Your account</Link>
+          </p>
+        ) : (
+          <details className="-mt-3 mb-6 rounded-2xl border border-slate-200 bg-white p-4">
+            <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-semibold text-navy-900">
+              <CloudUpload className="h-4 w-4 shrink-0 text-orange-600" aria-hidden /> Save this plan to use on your phone and laptop
+              <span className="ml-auto text-xs font-normal text-slate-500">Free, no password</span>
+            </summary>
+            <div className="mt-3">
+              <p className="mb-3 text-sm text-slate-600">We&apos;ll email you a sign-in link. Your plan and the steps you&apos;ve ticked are saved to your account.</p>
+              <SignInForm next={`/my-move-plan/?${plan}#plan`} button="Save my plan" done={[...done]} />
+            </div>
+          </details>
+        )
+      )}
 
       <ol className="space-y-10">
         {phases.map((p, i) => (

@@ -181,3 +181,24 @@ The PlanToRelocate team
 Unsubscribe: ${unsubscribeUrl(to)}`,
   };
 }
+
+/** A one-time sign-in link for a reader account. No newsletter footer links beyond the usual unsubscribe. */
+export function signInEmail(to: string, name: string | null | undefined, url: string, minutes: number): Email {
+  return {
+    to,
+    subject: "Your PlanToRelocate sign-in link",
+    html: layout(to, `<p style="margin-top:0">${hi(name)}</p>
+<p>Here's your link to sign in to PlanToRelocate. Your move plan, the steps you've ticked and your saved results will be there on any phone or computer you sign in on.</p>
+<p style="margin:24px 0">${button(url, "Sign in")}</p>
+<p style="font-size:13px;color:#475569">The link works once and expires in ${minutes} minutes. If you didn't ask for it, you can ignore this email: nobody can sign in without it.</p>
+<p style="margin-bottom:0">Happy planning,<br>The PlanToRelocate team</p>`),
+    text: `${first(name) ? `Hi ${first(name)},` : "Hi there,"}
+
+Sign in to PlanToRelocate with this link (works once, expires in ${minutes} minutes):
+${url}
+
+If you didn't ask for it, ignore this email.
+
+Unsubscribe: ${unsubscribeUrl(to)}`,
+  };
+}

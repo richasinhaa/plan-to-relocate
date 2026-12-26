@@ -5,11 +5,11 @@ import { BackButton } from "./back-button";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { ArrowRight, ChevronDown, ClipboardCheck, FileDown, Mail, Menu, Search, X } from "lucide-react";
+import { ArrowRight, ChevronDown, ClipboardCheck, FileDown, Mail, Menu, Search, UserRound, X } from "lucide-react";
 import clsx from "clsx";
 import type { NavLink, NavMenu } from "./nav-types";
 
-export function HeaderNav({ menus, about = [], legal = [] }: { menus: NavMenu[]; about?: NavLink[]; legal?: NavLink[] }) {
+export function HeaderNav({ menus, about = [], legal = [], signedIn = false }: { menus: NavMenu[]; about?: NavLink[]; legal?: NavLink[]; signedIn?: boolean }) {
   const [open, setOpen] = useState<string | null>(null);
   const [drawer, setDrawer] = useState(false);
   const pathname = usePathname();
@@ -151,8 +151,17 @@ export function HeaderNav({ menus, about = [], legal = [] }: { menus: NavMenu[];
         </nav>
 
         <div className="ml-auto flex shrink-0 items-center gap-0.5 sm:gap-2">
-          <Link href="/search/" aria-label="Search" className="rounded-full p-2.5 text-navy-900 transition hover:bg-slate-100">
+          <Link href="/search/" aria-label="Search" className="rounded-full p-2 text-navy-900 sm:p-2.5 transition hover:bg-slate-100">
             <Search className="h-5 w-5" />
+          </Link>
+          <Link
+            href="/account/"
+            aria-label={signedIn ? "My account: your saved plan and results" : "Sign in to save your plan"}
+            title={signedIn ? "My account" : "Sign in to save your plan"}
+            className="relative rounded-full p-2 text-navy-900 transition hover:bg-slate-100 sm:p-2.5"
+          >
+            <UserRound className="h-5 w-5" />
+            {signedIn && <span className="absolute right-1.5 top-1.5 h-2 w-2 sm:right-2 sm:top-2 rounded-full bg-emerald-500 ring-2 ring-white" aria-hidden />}
           </Link>
           <Link
             href={hasJourneys ? "/guides/" : "/tools/city-comparison/"}

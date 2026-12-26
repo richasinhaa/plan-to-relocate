@@ -602,6 +602,9 @@ enum LeadKind {
   RESULTS // asked for a calculator's results by email (magnet holds the tool slug)
   PLAN // emailed themselves a My move plan (magnet holds the plan's query string)
   COURSE // joined a journey's email course (magnet holds the journey slug)
+  ACCOUNT // asked for a sign-in link to save their move plan and results
+  QUIZ // asked for their "Where should I move?" results by email (notes hold the shortlist)
+  VISA // asked for their visa route finder results by email (toCountry holds the country)
 }
 
 enum LeadStatus {
@@ -731,4 +734,34 @@ model PinterestPin {
   pinId     String?
 
   @@index([articleId])
+}
+
+/// A reader who signed in with an emailed link, so their move plan, ticks and results follow them across devices.
+model Reader {
+  id             String    @id @default(cuid())
+  email          String    @unique
+  name           String?
+  createdAt      DateTime  @default(now())
+  lastSeenAt     DateTime  @default(now())
+  plan           String? // the My move plan query string
+  done           String[]  @default([]) // ticked plan task ids
+  quiz           Json? // last "Where should I move?" answers and shortlist
+  visa           Json? // last visa finder answers
+  sessionVersion Int       @default(1) // raising it signs every device out
+  updatesConsent Boolean   @default(false)
+}
+
+/// One-time sign-in links. Only a hash of the token is stored.
+model ReaderToken {
+  id        String    @id @default(cuid())
+  tokenHash String    @unique
+  email     String
+  name      String?
+  next      String? // where to go after signing in
+  done      String[]  @default([]) // plan steps ticked on the device that asked for the link
+  createdAt DateTime  @default(now())
+  expiresAt DateTime
+  usedAt    DateTime?
+
+  @@index([email, createdAt])
 }
