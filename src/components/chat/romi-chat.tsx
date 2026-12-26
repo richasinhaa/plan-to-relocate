@@ -208,7 +208,7 @@ function EmailCard({
       <div className="romi-pop mt-3 flex gap-2.5 rounded-2xl bg-emerald-50 p-3 text-[13px] leading-snug text-emerald-900 ring-1 ring-emerald-200">
         <Mail className="mt-0.5 h-4 w-4 shrink-0" />
         <p>
-          Done, {name.split(" ")[0]}! More on <strong>{place}</strong> and your free checklist are on their way to <strong>{email}</strong>. Check your inbox (and spam folder, just in case).
+          Done, {name.split(" ")[0]}! More on <strong>{place}</strong> and your checklist are on their way to <strong>{email}</strong>. Check your inbox (and spam folder, just in case).
         </p>
       </div>
     );
@@ -223,7 +223,7 @@ function EmailCard({
         </span>
         <div className="leading-tight">
           <p className="text-[13.5px] font-semibold text-navy-900">More on {place || "this place"}, by email</p>
-          <p className="text-[12px] text-slate-500">Plus a free printable moving checklist 🎁</p>
+          <p className="text-[12px] text-slate-500">Plus a printable moving checklist 🎁</p>
         </div>
       </div>
       <input name="name" value={name} onChange={(e) => setName(e.target.value)} placeholder="Your name" aria-label="Your name" autoComplete="name" maxLength={80} required className={input} />

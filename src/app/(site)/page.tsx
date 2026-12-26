@@ -127,7 +127,7 @@ export default async function HomePage() {
     { icon: ClipboardCheck, value: guideCount, label: "Relocation guides" },
     { icon: Building2, value: countries.length, label: `Countries and ${plural(cityCount, "city", "cities")} covered` },
     { icon: BadgeCheck, value: providerCount, label: "Relocation companies listed" },
-    { icon: Calculator, value: CALCULATORS, label: "Free calculators, no sign-up" },
+    { icon: Calculator, value: CALCULATORS, label: "Calculators and tools" },
   ].filter((s) => s.value > 0);
 
   const hero = images.hero;
@@ -200,7 +200,7 @@ export default async function HomePage() {
             {/* The hero headline stays the same: change the description below if the offer changes, never the headline. */}
             <h1 className="mt-3 text-[2.35rem] font-bold leading-[1.04] tracking-tight text-navy-950 sm:text-6xl">Plan, move and settle abroad with confidence</h1>
             <p className="mt-4 max-w-xl text-[1.05rem] leading-relaxed text-slate-700 sm:mt-5 sm:text-lg">
-              Practical guides, official cost figures, free calculators and checked services, with a step-by-step journey from deciding where to go to settling in.
+              Practical guides, official cost figures, calculators and checked services, with a step-by-step journey from deciding where to go to settling in.
             </p>
             {series.length > 0 && (
               <div className="mt-6 grid grid-cols-2 gap-2.5 sm:mt-7 sm:flex sm:flex-wrap sm:items-center sm:gap-3">
@@ -358,9 +358,9 @@ export default async function HomePage() {
             </span>
           </Link>
           <div>
-            <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Free relocation tools</div>
+            <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Relocation tools</div>
             <h2 className="mt-2 text-[1.75rem] font-bold leading-tight text-navy-950 sm:text-4xl">Plan your move with real numbers</h2>
-            <p className="mt-3 text-slate-700">Work out costs, check a salary and compare cities. No sign-up, and every assumption is shown.</p>
+            <p className="mt-3 text-slate-700">Work out costs, check a salary and compare cities. Every assumption is shown.</p>
             <div className="mt-5 grid grid-cols-2 gap-2.5 sm:mt-6 sm:grid-cols-3 sm:gap-3 max-sm:[&>*:last-child:nth-child(odd)]:col-span-2">
               {tools.map(({ href, icon: Icon, label }) => (
                 <Link key={href} href={href} className="flex flex-col items-center gap-2 rounded-2xl border border-white bg-white/90 px-2 py-4 text-center text-sm font-semibold leading-tight text-navy-900 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-200">
@@ -433,14 +433,14 @@ export default async function HomePage() {
           </div>
           <div className="grid grid-cols-1 gap-8 px-5 py-10 sm:px-10 sm:py-12 md:grid-cols-[1.4fr_1fr] md:items-center lg:px-14">
             <div>
-              <h2 className="text-[1.75rem] font-bold leading-tight sm:text-3xl">Get the free Relocation Planner</h2>
+              <h2 className="text-[1.75rem] font-bold leading-tight sm:text-3xl">Get the Relocation Planner</h2>
               <p className="mt-2 text-slate-300">Sign up and get our 11-page printable moving workbook straight away, then new guides, country updates and changes to the costs we track, now and then. Never daily.</p>
               <div className="mt-6 max-w-lg">
                 <UpdatesForm dark formId="home-updates" label="Your email address" />
               </div>
             </div>
             <ul className="space-y-3 text-sm text-slate-200 max-sm:hidden">
-              {["Free 11-page Relocation Planner (PDF)", "New relocation guides", "Country and policy updates", "New tools and checklists"].map((t) => (
+              {["The 11-page Relocation Planner (PDF)", "New relocation guides", "Country and policy updates", "New tools and checklists"].map((t) => (
                 <li key={t} className="flex items-center gap-2.5">
                   <CheckCircle2 className="h-4 w-4 shrink-0 text-amber-400" aria-hidden /> {t}
                 </li>

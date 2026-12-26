@@ -105,7 +105,7 @@ export function MoveHelpForm({ destinations, to, service, compact }: { destinati
       <Captcha reset={state} />
       {state.error && <p role="alert" className="rounded-2xl bg-red-50 px-4 py-3 text-sm text-red-800">{state.error}</p>}
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <p className="max-w-md text-xs text-slate-500">Free, with no obligation. We use your details to reply and, only if you tick the box, to put you in touch with providers. See our <Link href="/privacy-policy/" className="underline">privacy policy</Link>.</p>
+        <p className="max-w-md text-xs text-slate-500">No obligation. We use your details to reply and, only if you tick the box, to put you in touch with providers. See our <Link href="/privacy-policy/" className="underline">privacy policy</Link>.</p>
         <button disabled={pending} className="inline-flex items-center gap-2 rounded-full bg-orange-500 px-6 py-3 font-semibold text-white transition hover:bg-orange-600 disabled:opacity-60">
           <Send className="h-4 w-4" /> {pending ? "Sending…" : "Send my request"}
         </button>
@@ -115,7 +115,7 @@ export function MoveHelpForm({ destinations, to, service, compact }: { destinati
 }
 
 /** One-field email signup. */
-export function UpdatesForm({ to, dark, stack, label = "Get our free Relocation Planner and new guides by email", formId = "updates" }: { to?: string; dark?: boolean; stack?: boolean; label?: string; formId?: string }) {
+export function UpdatesForm({ to, dark, stack, label = "Get our Relocation Planner and new guides by email", formId = "updates" }: { to?: string; dark?: boolean; stack?: boolean; label?: string; formId?: string }) {
   const [state, action, pending] = useActionState<LeadState, FormData>(subscribeUpdates, {});
   const [started] = useState(() => Date.now());
   const path = usePathname();

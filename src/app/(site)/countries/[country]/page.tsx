@@ -93,7 +93,7 @@ export default async function CountryPage({ params }: Props) {
               </div>
             </section>
           )}
-          <ChecklistOffer magnet={magnetInfo(PLANNER)} to={c.slug} className="mt-10" headline={`Moving to ${c.name}? Get the free Relocation Planner`} />
+          <ChecklistOffer magnet={magnetInfo(PLANNER)} to={c.slug} className="mt-10" headline={`Moving to ${c.name}? Get the Relocation Planner`} />
           <LeadCta className="mt-8" to={c.slug} toName={c.name} />
           <Disclaimer>
             Visa and residency rules change often. Always check the official government website before making plans. General information only, not

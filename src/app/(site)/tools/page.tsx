@@ -5,7 +5,7 @@ import { TOOLS } from "@/lib/tools/registry";
 
 export const metadata = pageMetadata({
   title: "Relocation calculators and planning tools",
-  description: "Free calculators to check a salary against living costs, plan the upfront cost of a move and compare cities.",
+  description: "Calculators to check a salary against living costs, plan the upfront cost of a move and compare cities.",
   path: "/tools/",
 });
 

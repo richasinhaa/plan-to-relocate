@@ -39,7 +39,7 @@ export function SignInForm({ next = "/account/", button = "Email me a sign-in li
       <Captcha reset={state} className="mt-2" />
       {state.error && <p role="alert" className="mt-2 text-sm text-red-700">{state.error}</p>}
       <p className="mt-2 text-xs text-slate-500">
-        No password needed. You&apos;ll also get our occasional relocation newsletter; unsubscribe any time. <Link href="/privacy-policy/" className="underline">Privacy policy</Link>.
+        You&apos;ll also get our occasional relocation newsletter; unsubscribe any time. <Link href="/privacy-policy/" className="underline">Privacy policy</Link>.
       </p>
     </form>
   );

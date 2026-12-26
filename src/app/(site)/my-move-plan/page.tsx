@@ -31,7 +31,7 @@ export default async function MyMovePlan({ searchParams }: Props) {
     <Container>
       <Breadcrumbs items={[{ name: "My move plan", path: "/my-move-plan/" }]} />
       <div className="max-w-3xl">
-        <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Free · saves to every device</div>
+        <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Saves to every device</div>
         <h1 className="mt-2 text-[2.3rem] font-bold leading-[1.06] tracking-tight text-navy-950 sm:text-5xl">My move plan</h1>
         <p className="mt-4 text-lg leading-relaxed text-slate-700">
           Answer four questions and get a dated to-do list for your move: what to do, and when, from choosing a visa to your first months there. Each task links

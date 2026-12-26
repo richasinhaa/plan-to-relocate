@@ -80,7 +80,6 @@ export function PlanList({ phases, more, plan }: { phases: PlanPhase[]; more: { 
           <details className="-mt-3 mb-6 rounded-2xl border border-slate-200 bg-white p-4">
             <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-semibold text-navy-900">
               <CloudUpload className="h-4 w-4 shrink-0 text-orange-600" aria-hidden /> Save this plan to use on your phone and laptop
-              <span className="ml-auto text-xs font-normal text-slate-500">Free, no password</span>
             </summary>
             <div className="mt-3">
               <p className="mb-3 text-sm text-slate-600">We&apos;ll email you a sign-in link. Your plan and the steps you&apos;ve ticked are saved to your account.</p>

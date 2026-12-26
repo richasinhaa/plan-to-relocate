@@ -196,7 +196,7 @@ export function HeaderNav({ menus, about = [], legal = [], signedIn = false }: {
               <div className="mt-3 grid grid-cols-3 gap-2">
                 {[
                   { href: "/my-move-plan/", label: "My move plan", icon: ClipboardCheck },
-                  { href: "/free-checklists/", label: "Free checklists", icon: FileDown },
+                  { href: "/free-checklists/", label: "Checklists", icon: FileDown },
                   { href: "/contact/", label: "Contact us", icon: Mail },
                 ].map(({ href, label, icon: Icon }) => (
                   <Link key={href} href={href} className="flex flex-col items-center gap-1.5 rounded-2xl border border-slate-200 px-1 py-3 text-center text-[13px] font-semibold leading-tight text-navy-900 active:bg-orange-50">

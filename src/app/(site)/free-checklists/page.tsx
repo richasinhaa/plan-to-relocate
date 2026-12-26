@@ -9,14 +9,14 @@ import { absoluteUrl } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Free moving abroad checklists (printable PDFs)",
-  description: "Free printable checklists for moving abroad: documents, renting, job offers, packing and shipping, moving with kids or pets, your first 30 days and an 11-page relocation planner.",
+  description: "Printable checklists for moving abroad: documents, renting, job offers, packing and shipping, moving with kids or pets, your first 30 days and an 11-page relocation planner.",
   path: "/free-checklists/",
 });
 
 export default function FreeChecklistsPage() {
   return (
     <Container>
-      <Breadcrumbs items={[{ name: "Free checklists", path: "/free-checklists/" }]} />
+      <Breadcrumbs items={[{ name: "Checklists", path: "/free-checklists/" }]} />
       <PageHeader
         title="Free moving abroad checklists"
         intro="Printable PDFs to plan every part of your move, from paperwork to your first month. Enter your email and we'll send the checklist straight to your inbox, with our relocation newsletter. You can download it on the page too."

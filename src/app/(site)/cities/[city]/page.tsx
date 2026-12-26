@@ -176,7 +176,7 @@ export default async function CityPage({ params }: Props) {
       </div>
 
       <ChecklistOffer magnet={magnetInfo(PLANNER)} to={c.country.slug} city={c.name} className="mt-12"
-        headline={`Moving to ${c.name}? Get the free Relocation Planner`} />
+        headline={`Moving to ${c.name}? Get the Relocation Planner`} />
 
       <LeadCta className="mt-8" to={c.country.slug} toName={c.name} />
 

@@ -19,7 +19,7 @@ export function EmailResults({ tool, heading, rows }: { tool: string; heading: s
   if (state.ok)
     return (
       <p className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm font-semibold text-emerald-800">
-        <CheckCircle2 className="h-4 w-4" /> Sent! Check your inbox for your results and a free checklist.
+        <CheckCircle2 className="h-4 w-4" /> Sent! Check your inbox for your results and a checklist.
       </p>
     );
   if (!open)

@@ -16,7 +16,7 @@ export function LeadCta({ to, toName, className = "" }: { to?: string; toName?: 
             Tell us what you need, from movers and health insurance to a rental or a registered immigration adviser. We reply by email, and only put you in touch with providers if you ask us to.
           </p>
           <Link href={href} className="mt-4 inline-flex items-center gap-2 rounded-full bg-orange-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-600">
-            Get free help with your move <ArrowRight className="h-4 w-4" />
+            Get help with your move <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </div>

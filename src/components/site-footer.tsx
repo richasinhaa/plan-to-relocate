@@ -70,7 +70,7 @@ export async function SiteFooter() {
               Contact us
             </Link>
             <div className="mt-8">
-              <UpdatesForm dark stack label="Free Relocation Planner (PDF) + new guides by email" />
+              <UpdatesForm dark stack label="Relocation Planner (PDF) + new guides by email" />
             </div>
           </div>
           {cols.map((c) => (

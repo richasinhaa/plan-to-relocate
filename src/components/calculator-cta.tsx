@@ -35,7 +35,7 @@ export function CalculatorCta({ pillar, className = "" }: { pillar: Pillar; clas
       <div className="flex items-start gap-4">
         <Calculator className="mt-0.5 h-6 w-6 shrink-0 text-orange-600" />
         <div>
-          <p className="font-semibold text-navy-900">Free tool: {label}</p>
+          <p className="font-semibold text-navy-900">{label}</p>
           <p className="mt-1 text-sm text-slate-700">{copy.text}</p>
           <Link href={`/tools/${slug}/`} className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-orange-700 hover:text-orange-800">
             {copy.button} <ArrowRight className="h-4 w-4" />

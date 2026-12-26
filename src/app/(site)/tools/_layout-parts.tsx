@@ -45,7 +45,7 @@ export function ToolShell({ tool, children, how }: { tool: ToolInfo; children: R
       <PageHeader
         title={c?.h1 ?? tool.name}
         intro={c?.intro ?? tool.description}
-        meta={c?.factCheck ? <>Free, no sign-up · Guide checked {formatDate(c.factCheck.checkedOn)}</> : null}
+        meta={c?.factCheck ? <>Guide checked {formatDate(c.factCheck.checkedOn)}</> : null}
       />
       {children}
       <ChecklistOffer magnet={magnetInfo(magnetBySlug(TOOL_MAGNET[tool.slug]) ?? PLANNER)} className="mt-12 max-w-3xl" />

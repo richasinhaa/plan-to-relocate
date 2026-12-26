@@ -11,8 +11,8 @@ import { pageMetadata } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Free printable relocation planner (PDF): moving abroad checklist",
-  description: "Free 11-page relocation planner to print: decision checklist, documents tracker, moving budget worksheet, timeline and first-week checklist.",
+  title: "Printable relocation planner (PDF): moving abroad checklist",
+  description: "An 11-page relocation planner to print: decision checklist, documents tracker, moving budget worksheet, timeline and first-week checklist.",
   path: "/relocation-planner/",
 });
 
@@ -31,10 +31,10 @@ export default function RelocationPlannerPage() {
       <Breadcrumbs items={[{ name: "Tools", path: "/tools/" }, { name: "Relocation planner (PDF)", path: "/relocation-planner/" }]} />
       <PageHeader
         title="The Relocation Planner"
-        intro="A free, printable workbook for moving abroad. Fill it in by hand or on a tablet, and keep every deadline, document and cost for your move in one place."
+        intro="A printable workbook for moving abroad. Fill it in by hand or on a tablet, and keep every deadline, document and cost for your move in one place."
       />
 
-      <ChecklistOffer magnet={magnetInfo(PLANNER)} headline="Get the free Relocation Planner by email" className="mb-12 max-w-3xl" />
+      <ChecklistOffer magnet={magnetInfo(PLANNER)} headline="Get the Relocation Planner by email" className="mb-12 max-w-3xl" />
 
       <h2 className="text-2xl font-bold">What&apos;s inside</h2>
       <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -56,7 +56,7 @@ export default function RelocationPlannerPage() {
           </p>
           <p>
             For the budget, our <Link href="/tools/relocation-budget-planner/">Relocation Budget Planner</Link> does the sums online, and the{" "}
-            <Link href="/tools/salary-living-expense-calculator/">Salary &amp; Living-Expense Calculator</Link> shows what an offer leaves you each month. Looking for something shorter? See all our <Link href="/free-checklists/">free checklists</Link>. The planner is
+            <Link href="/tools/salary-living-expense-calculator/">Salary &amp; Living-Expense Calculator</Link> shows what an offer leaves you each month. Looking for something shorter? See all our <Link href="/free-checklists/">checklists</Link>. The planner is
             general: always check visa, tax and healthcare rules on the official government site for your destination, and note where and when you checked.
           </p>
         </div>
@@ -69,7 +69,7 @@ export default function RelocationPlannerPage() {
           "@context": "https://schema.org",
           "@type": "DigitalDocument",
           name: "The Relocation Planner",
-          description: "Free printable relocation planner: decision checklist, documents tracker, budget worksheet, moving timeline and first-week checklist.",
+          description: "Printable relocation planner: decision checklist, documents tracker, budget worksheet, moving timeline and first-week checklist.",
           url: absoluteUrl("/relocation-planner/"),
           encodingFormat: "application/pdf",
           isAccessibleForFree: true,

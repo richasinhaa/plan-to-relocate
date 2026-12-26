@@ -33,20 +33,20 @@ export function checklistEmail(to: string, m: Magnet, name?: string | null): Ema
   const url = absoluteUrl(magnetDownload(m));
   return {
     to,
-    subject: `Your free ${m.short} is here`,
+    subject: `Your ${m.short} is here`,
     html: layout(to, `<p style="margin-top:0">${hi(name)}</p>
-<p>Here's your free <b>${esc(m.title)}</b> (${m.pages} printable pages). ${esc(m.blurb)}</p>
+<p>Here's your <b>${esc(m.title)}</b> (${m.pages} printable pages). ${esc(m.blurb)}</p>
 <p style="margin:24px 0">${button(url, "Download the PDF")}</p>
 <p>Print it or fill it in on a tablet, and tick things off as you go.</p>
-<p><b>More free checklists:</b></p><ul style="padding-left:18px;margin:0">${others(m.slug)}</ul>
+<p><b>More checklists:</b></p><ul style="padding-left:18px;margin:0">${others(m.slug)}</ul>
 <p style="margin-top:20px">Got a question about your move? Reply to this email or ask Romi, our chat assistant, on any page of <a href="${esc(absoluteUrl("/"))}" style="color:#0b2a4a">plantorelocate.com</a>.</p>
 <p style="margin-bottom:0">Happy planning,<br>The PlanToRelocate team</p>`),
     text: `${first(name) ? `Hi ${first(name)},` : "Hi there,"}
 
-Here's your free ${m.title} (${m.pages} printable pages):
+Here's your ${m.title} (${m.pages} printable pages):
 ${url}
 
-More free checklists: ${absoluteUrl("/free-checklists/")}
+More checklists: ${absoluteUrl("/free-checklists/")}
 
 Happy planning,
 The PlanToRelocate team
@@ -72,7 +72,7 @@ export function resultsEmail(to: string, tool: { title: string; path: string }, 
 <table style="width:100%;border-collapse:collapse;font-size:14px">${table}</table>
 <p style="font-size:12px;color:#64748b">Estimates based on the figures you entered. General information only, not financial advice.</p>
 <p style="margin:22px 0">${button(url, "Open the calculator again")}</p>
-<p><b>Free with your results:</b> the ${esc(m.title)}. <a href="${esc(absoluteUrl(magnetDownload(m)))}" style="color:#0b2a4a">Download the PDF</a>.</p>
+<p><b>With your results:</b> the ${esc(m.title)}. <a href="${esc(absoluteUrl(magnetDownload(m)))}" style="color:#0b2a4a">Download the PDF</a>.</p>
 <p style="margin-bottom:0">Happy planning,<br>The PlanToRelocate team</p>`),
     text: `Your results from the ${tool.title}
 
@@ -81,7 +81,7 @@ ${rows.map((r) => `${r.label}: ${r.value}`).join("\n")}
 
 Estimates based on the figures you entered. General information only.
 Open the calculator again: ${url}
-Free ${m.title}: ${absoluteUrl(magnetDownload(m))}
+${m.title}: ${absoluteUrl(magnetDownload(m))}
 
 Unsubscribe: ${unsubscribeUrl(to)}`,
   };
@@ -96,7 +96,7 @@ export function romiEmail(to: string, name: string, place: string, guides: { tit
     html: layout(to, `<p style="margin-top:0">${hi(name)}</p>
 <p>Thanks for chatting with Romi. Here's more on <b>${esc(place)}</b> to keep your plans moving.</p>
 ${list ? `<p><b>Our guides to read next:</b></p><ul style="padding-left:18px;margin:0">${list}</ul>` : ""}
-<p style="margin-top:20px"><b>Free for you:</b> the ${esc(m.title)}, ${m.pages} printable pages.</p>
+<p style="margin-top:20px"><b>For you:</b> the ${esc(m.title)}, ${m.pages} printable pages.</p>
 <p style="margin:18px 0">${button(absoluteUrl(magnetDownload(m)), "Download the PDF")}</p>
 <p>If you have a specific question, just reply to this email: a real person on our team reads every reply.</p>
 <p style="margin-bottom:0">Happy planning,<br>Romi and the PlanToRelocate team</p>`),
@@ -106,7 +106,7 @@ Thanks for chatting with Romi. Here's more on ${place}.
 
 ${guides.map((g) => `- ${g.title}: ${absoluteUrl(g.url)}`).join("\n")}
 
-Free ${m.title}: ${absoluteUrl(magnetDownload(m))}
+${m.title}: ${absoluteUrl(magnetDownload(m))}
 
 Reply to this email with any question.
 Romi and the PlanToRelocate team

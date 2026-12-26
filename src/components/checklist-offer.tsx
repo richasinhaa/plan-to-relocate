@@ -51,10 +51,10 @@ export function ChecklistOffer({
         />
         <div className="min-w-0 flex-1">
           <p className="inline-flex items-center gap-1.5 rounded-full bg-orange-100 px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-orange-700">
-            <Gift className="h-3.5 w-3.5" /> Free PDF · {magnet.pages} pages
+            <Gift className="h-3.5 w-3.5" /> PDF · {magnet.pages} pages
           </p>
           <p id={`${id}-t`} className="mt-2 text-lg font-bold leading-snug text-navy-900 sm:text-xl">
-            {headline ?? `Get the free ${magnet.title}`}
+            {headline ?? `Get the ${magnet.title}`}
           </p>
           {!compact && <p className="mt-1 text-sm text-slate-600">{magnet.blurb}</p>}
 

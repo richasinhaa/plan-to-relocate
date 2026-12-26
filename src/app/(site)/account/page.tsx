@@ -36,7 +36,7 @@ export default async function Account({ searchParams }: Props) {
         <Breadcrumbs items={[{ name: "Your account", path: "/account/" }]} />
         <div className="mx-auto max-w-2xl">
           {notice && <p className="mb-6 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900" role="status">{notice}</p>}
-          <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Free · no password</div>
+          <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Your account</div>
           <h1 className="mt-2 text-[2.2rem] font-bold leading-[1.06] tracking-tight text-navy-950 sm:text-5xl">Keep your move plan on every device</h1>
           <p className="mt-4 text-lg leading-relaxed text-slate-700">
             Sign in with a link we email you. Your plan, the steps you&apos;ve ticked and your tool results are saved, so you can plan on your laptop and

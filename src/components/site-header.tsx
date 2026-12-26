@@ -46,7 +46,7 @@ export async function SiteHeader() {
             { label: "My move plan", href: "/my-move-plan/", note: "Four questions, one step-by-step plan" },
             { label: "All journeys →", href: "/guides/", note: "Pick the one that matches your move" },
             { label: "Every guide, newest first →", href: "/all-guides/" },
-            { label: "Printable relocation planner", href: "/relocation-planner/", note: "Free PDF workbook" },
+            { label: "Printable relocation planner", href: "/relocation-planner/", note: "PDF workbook" },
           ],
         },
       ],
@@ -133,7 +133,7 @@ export async function SiteHeader() {
     label: "Tools",
     href: "/tools/",
     columns: [
-      { heading: "Plan your move", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/`, note: t.short })), { label: "Relocation Planner (PDF)", href: "/relocation-planner/", note: "Free printable moving checklist and workbook" }, { label: "Free checklists (PDF)", href: "/free-checklists/", note: "Documents, renting, kids, pets, packing and more" }, { label: "Get help with your move", href: "/get-relocation-help/", note: "Tell us what you need and we reply by email" }] },
+      { heading: "Plan your move", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/`, note: t.short })), { label: "Relocation Planner (PDF)", href: "/relocation-planner/", note: "Printable moving checklist and workbook" }, { label: "Checklists (PDF)", href: "/free-checklists/", note: "Documents, renting, kids, pets, packing and more" }, { label: "Get help with your move", href: "/get-relocation-help/", note: "Tell us what you need and we reply by email" }] },
       { heading: "How it works", links: [{ label: "Our methodology", href: "/methodology/" }, { label: "All tools", href: "/tools/" }] },
     ],
   });

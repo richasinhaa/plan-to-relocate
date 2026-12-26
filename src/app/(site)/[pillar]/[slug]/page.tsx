@@ -175,7 +175,7 @@ export default async function ArticlePage({ params }: Props) {
           {second && (
             <>
               <ChecklistOffer compact magnet={magnet} to={country?.slug} city={city?.name} className="my-10"
-                headline={placeName ? `Moving to ${placeName}? Get the free ${magnet.title}` : undefined} />
+                headline={placeName ? `Moving to ${placeName}? Get the ${magnet.title}` : undefined} />
               <AdSlot position="article-mid" path={path} disabled={a.adsDisabled} />
               <Prose markdown={second} />
             </>
@@ -194,7 +194,7 @@ export default async function ArticlePage({ params }: Props) {
           </Disclaimer>
 
           <ChecklistOffer magnet={magnet} to={country?.slug} city={city?.name} className="mt-10"
-            headline={placeName ? `Planning your move to ${placeName}? Take the free ${magnet.title} with you` : undefined} />
+            headline={placeName ? `Planning your move to ${placeName}? Take the ${magnet.title} with you` : undefined} />
 
           <LeadCta className="mt-10" to={a.countries.length === 1 ? a.countries[0].slug : undefined} toName={a.countries.length === 1 ? a.countries[0].name : undefined} />
 
