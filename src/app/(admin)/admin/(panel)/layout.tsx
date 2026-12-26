@@ -6,6 +6,8 @@ import { can, currentUser, signOut } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { AdminNav } from "@/components/admin/mobile-nav";
 import { ChatInboxIcon } from "@/components/admin/chat-inbox";
+import { NavProgress } from "@/components/nav-progress";
+import { Suspense } from "react";
 
 export const metadata: Metadata = { title: "Admin", robots: { index: false, follow: false } };
 export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
@@ -64,6 +66,9 @@ export default async function PanelLayout({ children }: { children: React.ReactN
   );
   return (
     <div className="admin-shell min-h-screen bg-slate-50 lg:grid lg:grid-cols-[230px_1fr]">
+      <Suspense fallback={null}>
+        <NavProgress />
+      </Suspense>
       <aside className="bg-white lg:min-h-screen lg:border-r lg:border-slate-200">
         <div className="hidden p-4 lg:block">
           <Link href="/admin/">

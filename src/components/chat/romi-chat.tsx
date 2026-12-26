@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Spinner } from "@/components/spinner";
 import Image from "next/image";
 import { ArrowUp, ArrowUpRight, Banknote, BookOpen, ChevronDown, ClipboardCheck, Laptop, Mail, Route, PiggyBank, RotateCcw, Send, Shuffle, Users, Wallet, X, type LucideIcon } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
@@ -146,7 +147,8 @@ function ContactCard({ conversationId, contact, onDone }: { conversationId: () =
       </div>
       {error && <p role="alert" className="text-[12.5px] text-red-700">{error}</p>}
       <div className="flex items-center gap-2 pt-0.5">
-        <button disabled={state === "sending"} className="rounded-full bg-navy-900 px-4 py-2 text-[13px] font-semibold text-white transition hover:bg-navy-700 disabled:opacity-60">
+        <button disabled={state === "sending"} className="inline-flex items-center gap-2 rounded-full bg-navy-900 px-4 py-2 text-[13px] font-semibold text-white transition hover:bg-navy-700 disabled:opacity-60">
+          {state === "sending" && <Spinner />}
           {state === "sending" ? "Sending…" : "Send message"}
         </button>
         <button type="button" onClick={() => onDone("dismissed")} className="rounded-full px-3 py-2 text-[13px] font-medium text-slate-500 hover:bg-slate-100">
@@ -237,7 +239,8 @@ function EmailCard({
       </label>
       {error && <p className="text-[12.5px] text-red-700">{error}</p>}
       <div className="flex items-center gap-2 pt-1">
-        <button type="submit" disabled={state === "sending"} className="flex-1 rounded-xl bg-navy-900 px-4 py-2 text-[13.5px] font-semibold text-white transition hover:bg-navy-700 disabled:bg-slate-300">
+        <button type="submit" disabled={state === "sending"} className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-navy-900 px-4 py-2 text-[13.5px] font-semibold text-white transition hover:bg-navy-700 disabled:bg-slate-300">
+          {state === "sending" && <Spinner />}
           {state === "sending" ? "Sending…" : "Send it my way"}
         </button>
         <button type="button" onClick={() => onDone("dismissed")} className="rounded-xl px-3 py-2 text-[13px] font-medium text-slate-500 transition hover:bg-slate-100 hover:text-navy-900">

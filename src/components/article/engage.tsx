@@ -1,6 +1,7 @@
 "use client";
 
 import { Captcha } from "@/components/captcha";
+import { Spinner } from "@/components/spinner";
 import Link from "next/link";
 import { useActionState, useState, useSyncExternalStore, useTransition } from "react";
 import { Check, CheckCircle2, Facebook, Heart, Link as LinkIcon, Linkedin, Mail, MessageCircle, Send, Share2 } from "lucide-react";
@@ -175,7 +176,7 @@ export function CommentForm({ articleId }: { articleId: string }) {
           <Link href="/privacy-policy/" className="underline">privacy policy</Link>.
         </p>
         <button disabled={pending} className="inline-flex min-h-11 items-center gap-2 rounded-full bg-orange-500 px-6 py-2.5 font-semibold text-white transition hover:bg-orange-600 disabled:opacity-60">
-          <Send className="h-4 w-4" /> {pending ? "Sending…" : "Post comment"}
+          {pending ? <Spinner /> : <Send className="h-4 w-4" aria-hidden />} {pending ? "Sending…" : "Post comment"}
         </button>
       </div>
     </form>

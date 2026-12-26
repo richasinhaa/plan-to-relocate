@@ -1,6 +1,7 @@
 "use client";
 
 import { useActionState, useState } from "react";
+import { Spinner } from "@/components/spinner";
 import { usePathname } from "next/navigation";
 import { CheckCircle2, Mail } from "lucide-react";
 import { Captcha } from "@/components/captcha";
@@ -51,7 +52,8 @@ export function EmailResults({ tool, heading, rows }: { tool: string; heading: s
           placeholder="you@example.com"
           className="min-w-0 flex-1 rounded-full border border-slate-200 bg-white px-4 py-2.5 text-sm outline-none focus:ring-2 focus:ring-orange-500/20"
         />
-        <button disabled={pending} className="rounded-full bg-orange-500 px-4 py-2.5 text-sm font-bold text-white hover:bg-orange-600 disabled:opacity-60">
+        <button disabled={pending} className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 px-4 py-2.5 text-sm font-bold text-white hover:bg-orange-600 disabled:opacity-60">
+          {pending && <Spinner />}
           {pending ? "Sending…" : "Send"}
         </button>
       </div>

@@ -1,6 +1,7 @@
 "use client";
 
 import { Captcha } from "@/components/captcha";
+import { Spinner } from "@/components/spinner";
 import { Dropdown } from "@/components/dropdown";
 import Link from "next/link";
 import { useActionState, useState } from "react";
@@ -107,7 +108,7 @@ export function MoveHelpForm({ destinations, to, service, compact }: { destinati
       <div className="flex flex-wrap items-center justify-between gap-4">
         <p className="max-w-md text-xs text-slate-500">No obligation. We use your details to reply and, only if you tick the box, to put you in touch with providers. See our <Link href="/privacy-policy/" className="underline">privacy policy</Link>.</p>
         <button disabled={pending} className="inline-flex items-center gap-2 rounded-full bg-orange-500 px-6 py-3 font-semibold text-white transition hover:bg-orange-600 disabled:opacity-60">
-          <Send className="h-4 w-4" /> {pending ? "Sending…" : "Send my request"}
+          {pending ? <Spinner /> : <Send className="h-4 w-4" aria-hidden />} {pending ? "Sending…" : "Send my request"}
         </button>
       </div>
     </form>
@@ -140,7 +141,7 @@ export function UpdatesForm({ to, dark, stack, label = "Get our Relocation Plann
         <input id={`${formId}-${path}`} name="email" type="email" required maxLength={200} autoComplete="email" placeholder="you@example.com"
           className={`min-w-0 flex-1 rounded-full border px-4 py-2.5 text-sm outline-none focus:ring-2 ${dark ? "border-white/15 bg-white/5 text-white placeholder:text-slate-500 focus:ring-white/20" : "border-slate-200 bg-white text-slate-900 focus:ring-navy-700/15"}`} />
         <button disabled={pending} className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-600 disabled:opacity-60">
-          <Mail className="h-4 w-4" /> {pending ? "Adding…" : "Sign up"}
+          {pending ? <Spinner /> : <Mail className="h-4 w-4" aria-hidden />} {pending ? "Adding…" : "Sign up"}
         </button>
       </div>
       <Captcha reset={state} className="mt-2" />

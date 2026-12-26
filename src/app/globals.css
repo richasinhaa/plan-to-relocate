@@ -157,6 +157,9 @@ h1, h2, h3, .font-display {
   100% { width: 92%; }
 }
 .animate-nav-progress { animation: nav-progress 6s cubic-bezier(0.1, 0.7, 0.3, 1) forwards; }
+/* The "Loading…" pill waits a beat, so quick page changes don't flash it. */
+@keyframes nav-pill { from { opacity: 0; transform: translate(-50%, -6px); } to { opacity: 1; transform: translate(-50%, 0); } }
+.nav-pill { opacity: 0; animation: nav-pill 0.2s ease-out 0.35s forwards; }
 
 /* Romi chat assistant */
 @keyframes romi-pop {

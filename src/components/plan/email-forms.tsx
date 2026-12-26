@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Spinner } from "@/components/spinner";
 import { useActionState, useState } from "react";
 import { usePathname } from "next/navigation";
 import { CalendarPlus, CheckCircle2, FileDown, Mail } from "lucide-react";
@@ -30,7 +31,7 @@ function EmailBox({ action, state, pending, hidden, label, button, done, dark, s
           <input name="name" required minLength={2} maxLength={80} autoComplete="given-name" placeholder="First name" aria-label="First name" className={`min-w-0 rounded-full border px-4 py-2.5 text-base font-normal outline-none focus:ring-2 sm:text-sm ${dark ? "border-white/15 bg-white/5 text-white placeholder:text-slate-500 focus:ring-white/20" : "border-slate-300 bg-white text-slate-900 focus:ring-navy-700/15"}`} />
           <input name="email" type="email" required maxLength={200} autoComplete="email" placeholder="you@example.com" className={`min-w-0 flex-1 rounded-full border px-4 py-2.5 text-base font-normal outline-none focus:ring-2 sm:text-sm ${dark ? "border-white/15 bg-white/5 text-white placeholder:text-slate-500 focus:ring-white/20" : "border-slate-300 bg-white text-slate-900 focus:ring-navy-700/15"}`} />
           <button disabled={pending} className="inline-flex items-center justify-center gap-2 rounded-full bg-orange-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-orange-700 disabled:opacity-60">
-            <Mail className="h-4 w-4" aria-hidden /> {pending ? "Sending…" : button}
+            {pending ? <Spinner /> : <Mail className="h-4 w-4" aria-hidden />} {pending ? "Sending…" : button}
           </button>
         </div>
       </label>

@@ -3,6 +3,7 @@
 import { ChevronLeft } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
+import { NAV_EVENT } from "@/components/nav-progress";
 
 const KEY = "ptr-trail";
 
@@ -42,7 +43,11 @@ export function BackButton({ className = "" }: { className?: string }) {
     <button
       type="button"
       aria-label="Go back"
-      onClick={() => (read().length > 1 ? router.back() : router.push(parent(pathname)))}
+      onClick={() => {
+        if (read().length > 1) return router.back();
+        window.dispatchEvent(new CustomEvent(NAV_EVENT, { detail: parent(pathname) }));
+        router.push(parent(pathname));
+      }}
       className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-navy-900 transition hover:bg-slate-100 active:bg-slate-200 ${className}`}
     >
       <ChevronLeft className="h-6 w-6" aria-hidden />
