@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { CircleAlert, CircleCheck, ExternalLink, Landmark, ShieldCheck, Wallet } from "lucide-react";
+import { CircleAlert, CircleCheck, Landmark, ShieldCheck, Wallet } from "lucide-react";
 import { Dropdown } from "@/components/dropdown";
 import { formatMoney } from "@/lib/format";
 import { PLACES, RENT_SOURCES, calculateRent, defaultDeposit, depositCap, depositUnit, type Place } from "@/lib/tools/rent-afford";
@@ -31,9 +31,7 @@ function Source({ id }: { id: string }) {
   const s = src(id);
   if (!s) return null;
   return (
-    <a href={s.url} target="_blank" rel="noopener" className="mt-1 inline-flex items-center gap-1 text-xs text-slate-500 underline hover:text-navy-900">
-      {s.publisher} <ExternalLink className="h-3 w-3" aria-hidden />
-    </a>
+    <span className="mt-1 inline-block text-xs text-slate-500">Source: {s.publisher}</span>
   );
 }
 

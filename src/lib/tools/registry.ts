@@ -5,7 +5,7 @@ export const TOOLS: ToolInfo[] = [
     slug: "work-visa-finder",
     name: "Work Visa Finder",
     short: "Which work visa could you apply for?",
-    description: "Pick one of ten countries and answer four questions to see which work and residence visas could fit you, with the official criteria, fees and a link to each government page.",
+    description: "Pick one of ten countries and answer four questions to see which work and residence visas could fit you, with the official criteria and fees for each.",
   },
   {
     slug: "where-should-i-move-quiz",

@@ -228,13 +228,7 @@ export function CityComparison({
                       <li key={f.key} className="break-words">
                         <span className="font-medium">{f.label}:</span>{" "}
                         {formatMoney(f.value, f.currency)} {f.unit}.{" "}
-                        {f.sourceUrl ? (
-                          <a href={f.sourceUrl} target="_blank" rel="noopener" className="text-navy-700 underline">
-                            {f.sourceName}
-                          </a>
-                        ) : (
-                          f.sourceName
-                        )}
+                        {f.sourceName}
                         {f.referencePeriod ? `, ${f.referencePeriod}` : ""}.
                         {f.method && <span className="block text-xs text-slate-500">{f.method}</span>}
                       </li>

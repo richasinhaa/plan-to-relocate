@@ -60,7 +60,7 @@ export function ToolShell({ tool, children, how }: { tool: ToolInfo; children: R
         <article className="mt-14 max-w-3xl">
           <Prose markdown={c.guide} />
           <Faqs faqs={c.faqs} />
-          <SourcesList sources={sources} />
+          <SourcesList sources={sources} plain />
         </article>
       )}
       <AdSlot position="tool-end" path={path} />

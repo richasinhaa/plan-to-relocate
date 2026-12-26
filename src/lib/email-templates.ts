@@ -242,24 +242,23 @@ export function visaEmail(to: string, name: string, slug: string, country: { nam
 <div style="font-weight:800;font-size:17px;margin-top:4px">${esc(r.name)}</div>
 <p style="margin:6px 0;color:#334155">${esc(r.oneLine)}</p>
 <ul style="padding-left:18px;margin:8px 0;color:#334155;font-size:14px">${facts.map((f) => `<li style="margin:3px 0">${f}</li>`).join("")}${c.why.map((w) => `<li style="margin:3px 0;color:#92400e">${esc(w)}</li>`).join("")}</ul>
-<a href="${esc(r.url)}" style="color:#c2410c;font-weight:700">Official page →</a></div>`;
+</div>`;
   };
   const link = absoluteUrl(`/tools/work-visa-finder/?country=${slug}`);
   return {
     to,
     subject: fits.length ? `Your ${country.name} visa routes: ${fits.slice(0, 2).map((c) => c.route.name.replace(/ \(.*\)$/, "")).join(", ")}` : `Your ${country.name} visa check`,
     html: layout(to, `<p style="margin-top:0">${hi(name)}</p>
-<p>Here are the <b>${country.name}</b> work and residence routes that match what you told us, with the main criteria and a link to each official page.</p>
-${fits.length ? fits.map(card).join("") : `<p>None of the main routes matched your answers. ${country.checker ? `The government's own checker may find others: <a href="${esc(country.checker)}">${esc(country.checker)}</a>.` : ""}</p>`}
-${country.checker ? `<p style="font-size:14px">Double-check with the official eligibility checker: <a href="${esc(country.checker)}" style="color:#c2410c">${esc(country.checker.replace(/^https:\/\//, "").split("/")[0])}</a></p>` : ""}
+<p>Here are the <b>${country.name}</b> work and residence routes that match what you told us, with the main criteria for each.</p>
+${fits.length ? fits.map(card).join("") : `<p>None of the main routes matched your answers. Try the finder again with a different situation.</p>`}
 <p style="margin:24px 0">${button(absoluteUrl(`/guides/${country.journey}/`), `Follow the ${country.name} journey`)}</p>
-<p style="font-size:13px;color:#475569">This is general information from official government sources, not immigration advice. Rules, salaries and fees change, so confirm every detail on the official page before you apply. <a href="${esc(link)}">Check again</a>.</p>
+<p style="font-size:13px;color:#475569">This is general information from official government sources, not immigration advice. Rules, salaries and fees change, so check the latest criteria before you apply. <a href="${esc(link)}">Check again</a>.</p>
 <p style="margin-bottom:0">Happy planning,<br>The PlanToRelocate team</p>`),
     text: `${hi(name).replace(/&#39;/g, "'")}
 
 Your ${country.name} visa routes:
 
-${fits.map((c) => `${c.fit === "best" ? "BEST FIT" : "ALSO"}: ${c.route.name}\n  ${c.route.oneLine}\n  ${c.route.url}`).join("\n\n") || "No main route matched your answers."}
+${fits.map((c) => `${c.fit === "best" ? "BEST FIT" : "ALSO"}: ${c.route.name}\n  ${c.route.oneLine}`).join("\n\n") || "No main route matched your answers."}
 
 Unsubscribe: ${unsubscribeUrl(to)}`,
   };

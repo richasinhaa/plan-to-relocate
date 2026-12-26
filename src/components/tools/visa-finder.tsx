@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useActionState, useEffect, useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
-import { ArrowRight, BadgeCheck, Briefcase, CheckCircle2, CircleAlert, ExternalLink, Lock, Mail, Stamp, X } from "lucide-react";
+import { ArrowRight, BadgeCheck, Briefcase, CheckCircle2, CircleAlert, Lock, Mail, X } from "lucide-react";
 import { Captcha } from "@/components/captcha";
 import { Traps } from "@/components/leads";
 import { formatMoney } from "@/lib/format";
@@ -92,7 +92,7 @@ export function VisaFinder({ initialCountry, signedIn = false }: { initialCountr
 
           {best.length + also.length === 0 && (
             <p className="mt-4 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
-              Try another situation, or check the government&apos;s own tool{country.checker ? <> at <a className="font-semibold underline" href={country.checker} target="_blank" rel="noopener noreferrer">{new URL(country.checker).hostname}</a></> : ""}: there are smaller routes we don&apos;t cover.
+              Try another situation. There are smaller routes we don&apos;t cover here.
             </p>
           )}
 
@@ -134,7 +134,7 @@ export function VisaFinder({ initialCountry, signedIn = false }: { initialCountr
                 {no.map((c) => (
                   <li key={c.route.id} className="flex flex-col gap-1 py-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
                     <div>
-                      <a href={c.route.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-navy-900 hover:underline">{c.route.name}</a>
+                      <div className="font-semibold text-navy-900">{c.route.name}</div>
                       <p className="text-sm text-slate-500">{c.route.oneLine}</p>
                     </div>
                     <div className="flex shrink-0 items-start gap-1.5 text-sm text-slate-600 sm:max-w-[45%] sm:text-right"><X className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" aria-hidden />{c.why.join(" · ")}</div>
@@ -146,8 +146,7 @@ export function VisaFinder({ initialCountry, signedIn = false }: { initialCountr
 
           <div className="mt-6 flex flex-col gap-3 rounded-3xl bg-navy-950 p-5 text-white sm:flex-row sm:items-center sm:justify-between">
             <div className="text-sm text-slate-300">
-              {country.checker ? <>Confirm with the official checker: <a href={country.checker} target="_blank" rel="noopener noreferrer" className="font-semibold text-white underline">{new URL(country.checker).hostname}</a>. </> : null}
-              Rules change often: always check the official page before you apply.
+              Rules change often, so check the latest criteria before you apply.
             </div>
             <Link href={`/guides/${country.journey}/`} className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white px-4 py-2 text-sm font-semibold text-navy-950 hover:bg-orange-50">
               {country.journey === "moving-to-europe" ? "Moving to Europe journey" : `Moving to ${["USA", "UK"].includes(country.name) ? "the " : ""}${country.name} journey`} <ArrowRight className="h-4 w-4" aria-hidden />
@@ -215,9 +214,6 @@ function RouteCard({ c, unlocked, first }: { c: Checked; unlocked: boolean; firs
           )}
         </dl>
         {!unlocked && <div className="absolute inset-0 flex items-center justify-center"><span className="inline-flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1.5 text-xs font-semibold text-navy-900 shadow"><Lock className="h-3.5 w-3.5" aria-hidden /> Full criteria: enter your email below</span></div>}
-      </div>
-      <div className="mt-auto pt-4">
-        <a href={r.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-sm font-semibold text-orange-700 hover:underline"><Stamp className="h-4 w-4" aria-hidden /> Official page <ExternalLink className="h-3.5 w-3.5" aria-hidden /></a>
       </div>
     </article>
   );

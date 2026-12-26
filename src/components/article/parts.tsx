@@ -7,7 +7,7 @@ import { formatDate } from "@/lib/format";
 const SOURCE_LABEL = { OFFICIAL: "Official", THIRD_PARTY: "Third-party", OWN_RESEARCH: "Own research" } as const;
 const SOURCE_TONE = { OFFICIAL: "official", THIRD_PARTY: "estimate", OWN_RESEARCH: "own" } as const;
 
-export function SourcesList({ sources }: { sources: Source[] }) {
+export function SourcesList({ sources, plain = false }: { sources: Source[]; plain?: boolean }) {
   if (!sources.length) return null;
   return (
     <section className="mt-12 rounded-3xl border border-slate-200/80 bg-white p-5 sm:p-6" aria-labelledby="sources">
@@ -17,9 +17,13 @@ export function SourcesList({ sources }: { sources: Source[] }) {
           <li key={s.id} className="flex flex-col gap-1 sm:flex-row sm:items-start sm:gap-3">
             <Badge tone={SOURCE_TONE[s.sourceType]}>{SOURCE_LABEL[s.sourceType]}</Badge>
             <div>
-              <a href={s.url} target="_blank" rel="noopener" className="font-medium text-navy-900 underline underline-offset-2 hover:text-orange-700">
-                {s.title}
-              </a>
+              {plain ? (
+                <span className="font-medium text-navy-900">{s.title}</span>
+              ) : (
+                <a href={s.url} target="_blank" rel="noopener" className="font-medium text-navy-900 underline underline-offset-2 hover:text-orange-700">
+                  {s.title}
+                </a>
+              )}
               <span className="text-slate-500"> · {s.publisher} · accessed {formatDate(s.accessedOn)}</span>
             </div>
           </li>
