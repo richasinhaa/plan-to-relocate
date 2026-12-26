@@ -35,6 +35,9 @@ export function toolMetadata(tool: ToolInfo, fallbackTitle: string, noindex = fa
   });
 }
 
+/** Tools that cite their sources as plain text, without links out. */
+const NO_OUTBOUND = new Set(["where-should-i-move-quiz", "work-visa-finder", "rent-affordability-calculator"]);
+
 export function ToolShell({ tool, children, how }: { tool: ToolInfo; children: ReactNode; how: ReactNode }) {
   const path = `/tools/${tool.slug}/`;
   const c = toolContent(tool.slug);
@@ -60,7 +63,7 @@ export function ToolShell({ tool, children, how }: { tool: ToolInfo; children: R
         <article className="mt-14 max-w-3xl">
           <Prose markdown={c.guide} />
           <Faqs faqs={c.faqs} />
-          <SourcesList sources={sources} plain />
+          <SourcesList sources={sources} plain={NO_OUTBOUND.has(tool.slug)} />
         </article>
       )}
       <AdSlot position="tool-end" path={path} />
