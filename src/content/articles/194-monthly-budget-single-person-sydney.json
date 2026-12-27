@@ -1,0 +1,129 @@
+{
+  "n": 194,
+  "pillar": "COST_OF_LIVING",
+  "slug": "monthly-budget-single-person-sydney",
+  "title": "Rent, Opal and power: a single person's monthly budget in Sydney by postcode",
+  "primaryKeyword": "monthly budget single person sydney",
+  "secondaryKeywords": [
+    "cost of living sydney single person",
+    "sydney rent one bedroom 2026",
+    "opal weekly cap",
+    "monthly expenses sydney",
+    "sharing vs living alone sydney"
+  ],
+  "metaTitle": "Sydney single person budget: postcode rents and Opal cap",
+  "metaDescription": "A monthly budget for a single person in Sydney: one-bedroom and share rents by postcode from 2026 bond data, the AUD 50 Opal cap, water and 2026–27 tax.",
+  "summary": "- Median rents on new bonds lodged (September–November 2026, our calculation from NSW Fair Trading bond data) ran from AUD 550 a week for a one-bedroom in postcode 2750 to AUD 880 in 2000.\n- Sharing a two-bedroom saves about AUD 975 to AUD 1,257 a month in the four postcodes we looked at.\n- The adult Opal weekly cap is AUD 50, about AUD 217 a month at most.\n- On 2026–27 resident rates plus the 2% Medicare levy, AUD 90,000 a year leaves AUD 5,890 a month before offsets.\n- Power, groceries and phone have no official current price we could open, so the budget leaves them for you to fill in.",
+  "body": "A one-bedroom apartment in postcode 2000, Sydney's city center, went for a median AUD 880 a week on new rental bonds lodged from September to November 2026. That is about AUD 3,813 a month before you have paid for a single train ride, and it is the line that decides whether a single person's monthly budget in Sydney feels tight or roomy. Half of a two-bedroom apartment in Parramatta (postcode 2150) came to AUD 360 a week over the same months, about AUD 1,560 a month.\n\nThe gap between those two numbers is bigger than most other monthly expenses in Sydney put together. So we start with rent, by postcode, from the NSW Government's own bond records, then add the Opal fare cap, water and power, and income tax for 2026–27. Amounts are in Australian dollars (AUD).\n\nThis look at the cost of living in Sydney for a single person is for one adult, working, renting privately, without a car. It does not cover students on a student visa, families (see our [Melbourne family budget](/cost-of-living/family-budget-melbourne/)), car costs or buying a home. It is general information, not financial or tax advice.\n\n## Where the postcode rents come from\n\nNSW Fair Trading publishes every residential bond lodged with it, month by month, on its [rental bond data page](https://www.nsw.gov.au/housing-and-construction/rental-forms-surveys-and-data/rental-bond-data). Each row is a bond lodged for a tenancy: lodgement date, postcode, dwelling type, number of bedrooms and the weekly rent the agent or landlord reported at the start of the tenancy. These are agreed rents, not asking prices.\n\nWe downloaded the September, October and November 2026 files (the latest available on December 27, 2026), kept the dwelling type Fair Trading codes as \"flat/unit\" only, and took the median weekly rent per postcode and bedroom count across all three months. The medians are our own calculation from Fair Trading's data, not a published statistic.\n\n| Postcode (main suburbs, per Australia Post) | One-bedroom apartment, median weekly rent | Bonds | Half of a two-bedroom apartment, weekly | Bonds |\n|---|---|---|---|---|\n| 2000 (Sydney, Haymarket, The Rocks, Barangaroo) | AUD 880 | 557 | AUD 650 | 415 |\n| 2204 (Marrickville) | AUD 600 | 107 | AUD 375 | 135 |\n| 2150 (Parramatta, Harris Park) | AUD 650 | 225 | AUD 360 | 565 |\n| 2750 (Penrith, Emu Plains, Jamisontown) | AUD 550 | 50 | AUD 275 | 162 |\n\nTwo things stand out. Parramatta's one-bedroom median sat above Marrickville's, even though Marrickville is closer to the city center, so distance alone does not set the price. And in Penrith a one-bedroom and a two-bedroom apartment had the same median, AUD 550, so sharing there halves the rent. Small samples move around: Penrith's one-bedroom figure rests on 50 bonds.\n\nSuburb names come from [Australia Post's postcode search](https://auspost.com.au/postcode/2150); one postcode often covers several suburbs.\n\n## Sydney rent for a one-bedroom against a room in a share, per month\n\nSydney rents are quoted weekly and many people are paid monthly, so we convert: weekly rent × 52 ÷ 12.\n\n| Postcode | One-bedroom alone, a month | Your half of a two-bedroom, a month |\n|---|---|---|\n| 2000 | AUD 3,813 | AUD 2,817 |\n| 2204 | AUD 2,600 | AUD 1,625 |\n| 2150 | AUD 2,817 | AUD 1,560 |\n| 2750 | AUD 2,383 | AUD 1,192 |\n\nSharing with one other person saves from about AUD 975 a month in Marrickville to about AUD 1,257 in Parramatta. Splitting a two-bedroom lease is not the only way to share. Renting a single room from someone who already holds the lease is another route; Fair Trading's file notes that rented rooms may be coded \"Other\" rather than \"flat/unit\", so treat the half-of-a-two-bedroom figure as a guide rather than a room price.\n\nBefore the first month's rent you pay to get in. NSW Fair Trading's page on [signing a lease and moving in](https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving) caps the bond at 4 weeks' rent and rent in advance at 2 weeks. For a AUD 600-a-week Marrickville one-bedroom, that is up to AUD 3,600 at the start. Applications, bonds and your rights as a tenant are covered in our guide to [renting in Sydney without a local rental history](/housing/renting-in-sydney-guide/).\n\n## The Opal weekly cap and what commuting really costs\n\nTransport for NSW's [adult Opal fares page](https://transportnsw.info/tickets-fares/fares/adult-opal-fares), checked on December 27, 2026, says you never pay more than **AUD 50 a week** for travel on metro, train, bus, ferry and light rail, with daily caps of AUD 19.30 from Monday to Thursday and AUD 9.65 on Fridays, weekends and public holidays. The Opal week runs Monday to Sunday. You can pay with a contactless bank card or device instead of an Opal card. The Sydney Airport station access fee is not included in the caps.\n\nBelow the cap you pay per trip. The same page lists adult metro and train fares of AUD 4.33 at peak for trips up to 10 km and AUD 5.38 for 10 to 20 km, with a 30% discount off-peak and on Fridays, weekends and public holidays.\n\n- **The cap as a ceiling.** AUD 50 a week is about AUD 217 a month. That is the most a heavy public-transport user pays, airport trips aside.\n- **A short commute.** Ten peak train trips a week under 10 km cost AUD 43.30 at the full peak fare, about AUD 188 a month, and less once the Friday discount applies.\n- **A longer commute.** Ten peak trips of 10 to 20 km would cost AUD 53.80, so the AUD 50 cap kicks in before Friday is over.\n\nPlug your own route into the Trip Planner or Opal Travel app, which the fares page recommends for estimates.\n\n## Water usage, power and the default market offer\n\nWho pays for utilities depends on the lease and on metering. NSW Fair Trading's guidance on [water in rental properties](https://www.nsw.gov.au/housing-and-construction/rules/connection-and-supply-of-water-to-rental-properties) says landlords pay the fixed water and sewerage service charges. A tenant can only be asked to pay **water usage** if the home is separately metered and meets water efficiency measures, the charge is no more than the landlord is billed, and the landlord gives you the relevant part of the bill. You get at least 21 days to pay. Sydney Water notes that strata apartments built before 2014 may have shared meters; a home that is not separately metered cannot be charged for usage.\n\nWhere you do pay, Sydney Water's [price page](https://www.sydneywater.com.au/about/what-we-do/our-regulators/our-prices.html) lists water usage at **AUD 3.41 per kilolitre from July 1, 2026**, up from AUD 3.17. Note the meter reading on your condition report when you move in.\n\nYou usually pay for electricity and gas if the home is separately metered, according to Fair Trading's page on [electricity and gas in rentals](https://www.nsw.gov.au/housing-and-construction/rules/connection-and-supply-of-electricity-and-gas-rental-properties). **Embedded networks** are common in high-density apartment buildings: the operator buys energy from a retailer and on-sells it to residents. For agreements signed from March 23, 2020, the landlord must say so in the tenancy agreement.\n\nWe do not quote a power bill. The benchmark here is the Default Market Offer (DMO), which [Energy Made Easy](https://www.energymadeeasy.gov.au/hot-topics/default-market-offer-the-electricity-price-safety) describes as the maximum price a retailer can charge on a standing offer. The Australian Energy Regulator (AER) sets it each May for July to June, including for Ausgrid, Endeavour Energy and Essential Energy customers in NSW. The AER's own site did not respond when we tried it, so we could not confirm the 2026–27 dollar figures. Enter your postcode on Energy Made Easy to compare real plans against the DMO; the same page says around 91% of customers are on market offers, whose prices retailers set and must compare with the DMO when advertising.\n\n## Groceries, phone and health cover\n\nWe found no official current price list for groceries, mobile plans or internet in Sydney that we could open for this update, so these lines are yours to fill in. Price a normal weekly shop online at a supermarket near the postcode you are considering, then multiply by 52 and divide by 12.\n\nHealth cover depends on your visa. Some new arrivals are eligible for Medicare and some are not. Our guide to [Medicare eligibility for new migrants](/lifestyle/medicare-newcomers-australia/) sets out who qualifies. If you need private cover, add the premium here.\n\n## Tax for 2026–27 and what is left of a AUD 90,000 salary\n\nAustralia's tax year runs from July 1 to June 30. The ATO's website refused our requests, so we read the rates from the law itself. For residents, Schedule 7, Part I of the [Income Tax Rates Act 1986](https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html) (compilation 66, July 1, 2026) sets a tax-free threshold of AUD 18,200, then 15% up to AUD 45,000, 30% up to AUD 135,000, 37% up to AUD 190,000 and 45% above that for 2026–27. The 15% band falls to 14% from 2027–28. The [Medicare Levy Act 1986](https://www.legislation.gov.au/C2004A03351/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html) sets the levy at 2% of taxable income in section 6(1).\n\nOn those rates, a resident earning AUD 90,000 pays AUD 17,520 in income tax and AUD 1,800 in Medicare levy, keeping AUD 70,680 a year, or **AUD 5,890 a month**. On AUD 70,000, take-home pay is AUD 57,080, about AUD 4,757 a month. We ignore tax offsets, HELP repayments, salary packaging and the Medicare levy surcharge, and non-residents and working holiday makers pay different rates. Try your own salary in our [take-home pay calculator](/tools/take-home-pay-calculator/).\n\n## A single person's monthly budget: Parramatta share or Marrickville one-bedroom\n\nIllustrative example. One adult, Australian tax resident, on AUD 90,000 a year, paying the full Opal cap every week. Rents are the September to November 2026 medians above.\n\n| Monthly line | Half of a two-bedroom, 2150 | One-bedroom alone, 2204 |\n|---|---|---|\n| Take-home pay | AUD 5,890 | AUD 5,890 |\n| Rent | −AUD 1,560 | −AUD 2,600 |\n| Opal, at the weekly cap | −AUD 217 | −AUD 217 |\n| **Left for everything else** | **AUD 4,113** | **AUD 3,073** |\n| Electricity and gas | your plan | your plan |\n| Water usage | your share, if charged | if charged |\n| Groceries, phone, internet | your estimate | your estimate |\n| Health cover, if not on Medicare | your premium | your premium |\n| Saving | your target | your target |\n\nRent takes 26.5% of take-home pay in the Parramatta share and 44.1% in the Marrickville one-bedroom. The same AUD 5,890 against a postcode 2000 one-bedroom leaves rent at 64.7% of take-home pay, which shows how much the postcode matters for anyone living alone. Our [salary guide for Sydney](/cost-of-living/salary-to-live-comfortably-sydney/) works backwards from rent to the pay you need; the [rent affordability calculator](/tools/rent-affordability-calculator/) does the same for any rent.\n\nBills are where sharing pays twice. A shared household splits one electricity account and one internet plan, while the person living alone carries both. The trade-off is space and control, and a shared lease needs a clear written split of the bond and bills.\n\n## Checking these numbers against your own postcode\n\nDownload the latest month from the [Fair Trading bond data page](https://www.nsw.gov.au/housing-and-construction/rental-forms-surveys-and-data/rental-bond-data), filter to your postcode, dwelling type and bedrooms, and take the median. Three months gives a steadier figure than one. Then check the electricity plans on offer at that address, and run your salary through the tax rates above.\n\nFor the rest of the move, from the points test to your first week, see our [guide to moving to Australia](/guides/moving-to-australia/). For a comparison with a tax-free city, our [Dubai monthly budget](/cost-of-living/monthly-budget-single-person-dubai/) builds the same lines there, and our [Sydney cost of living data](/cities/sydney/cost-of-living/) adds more figures.",
+  "faqs": [
+    {
+      "q": "How much does a single person need a month to live in Sydney?",
+      "a": "Rent decides most of it. On September to November 2026 bond data, a one-bedroom apartment ran from a median AUD 550 a week in Penrith's postcode to AUD 880 in the city center, about AUD 2,383 to AUD 3,813 a month. Add up to about AUD 217 for public transport at the Opal weekly cap, then your own power, food, phone and any health cover."
+    },
+    {
+      "q": "What is the Opal weekly cap in Sydney?",
+      "a": "Transport for NSW's adult fares page, checked on December 27, 2026, sets the weekly cap at AUD 50, covering metro, train, bus, ferry and light rail. The week runs Monday to Sunday. There are also daily caps, AUD 19.30 Monday to Thursday and AUD 9.65 on Fridays, weekends and public holidays. The airport station access fee sits outside these caps."
+    },
+    {
+      "q": "How much is a one-bedroom apartment in Sydney in 2026?",
+      "a": "It depends heavily on postcode. Our medians from NSW Fair Trading bond lodgements for September to November 2026 were AUD 880 a week in 2000, AUD 650 in 2150 (Parramatta), AUD 600 in 2204 (Marrickville) and AUD 550 in 2750 (Penrith). These are rents at the start of new tenancies, so existing tenants may pay less. Download the monthly files to check your own area."
+    },
+    {
+      "q": "Do tenants in Sydney pay for water?",
+      "a": "Only usage, and only in some homes. NSW Fair Trading says landlords pay the fixed water and sewerage service charges. A tenant can be charged for water used if the property is separately metered and meets water efficiency measures, and the landlord shows the bill. Sydney Water's usage price is AUD 3.41 per kilolitre from July 1, 2026."
+    },
+    {
+      "q": "Is AUD 70,000 enough to live alone in Sydney?",
+      "a": "On 2026–27 resident rates and the 2% Medicare levy, AUD 70,000 leaves about AUD 4,757 a month, ignoring offsets. A median one-bedroom in Penrith's postcode would take about half of that, and one in the city center about 80%. Living alone is possible in outer areas on that salary, but sharing leaves far more room for saving."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rental bond data (monthly lodgement files, September–November 2026)",
+      "publisher": "NSW Fair Trading, NSW Government",
+      "url": "https://www.nsw.gov.au/housing-and-construction/rental-forms-surveys-and-data/rental-bond-data",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Signing a lease and moving in",
+      "publisher": "NSW Fair Trading, NSW Government",
+      "url": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Adult Opal fares",
+      "publisher": "Transport for NSW",
+      "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Connection and supply of water to rental properties",
+      "publisher": "NSW Fair Trading, NSW Government",
+      "url": "https://www.nsw.gov.au/housing-and-construction/rules/connection-and-supply-of-water-to-rental-properties",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Connection and supply of electricity and gas in rental properties",
+      "publisher": "NSW Fair Trading, NSW Government",
+      "url": "https://www.nsw.gov.au/housing-and-construction/rules/connection-and-supply-of-electricity-and-gas-rental-properties",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Our prices",
+      "publisher": "Sydney Water",
+      "url": "https://www.sydneywater.com.au/about/what-we-do/our-regulators/our-prices.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Default Market Offer: The Electricity Price Safety Net",
+      "publisher": "Energy Made Easy (Australian Energy Regulator)",
+      "url": "https://www.energymadeeasy.gov.au/hot-topics/default-market-offer-the-electricity-price-safety",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Income Tax Rates Act 1986, Compilation No. 66 (1 July 2026)",
+      "publisher": "Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2004A03348/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Medicare Levy Act 1986, Compilation No. 53 (1 July 2026)",
+      "publisher": "Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2004A03351/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Postcode search: 2000, 2150, 2204 and 2750",
+      "publisher": "Australia Post",
+      "url": "https://auspost.com.au/postcode/2150",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Independent check December 27, 2026: rents RECOMPUTED from the three NSW Fair Trading XLSX files re-downloaded from the rental bond data page (rentalbond_lodgements_september/october/november_2026.xlsx; lodgement dates 2026-09-01 to 2026-09-30 etc.). Dwelling Type 'F' (legend: Flat/unit), Bedrooms '1' and '2', pooled across three months, median Weekly Rent. Results matched the draft exactly (median, n): 2000 1-bed 880 (557), 2-bed 1300 (415); 2204 600 (107) / 750 (135); 2150 650 (225) / 720 (565); 2750 550 (50) / 550 (162). 'Half of a two-bedroom' = 2-bed median ÷ 2. Our calculation, not a published statistic. Refresh with newer monthly files (December 2026 file expected January 2027).",
+    "DCJ Rent and Sales Report not used (dcj.nsw.gov.au returned 403 to the writer); the article no longer mentions it.",
+    "Monthly conversions are weekly × 52 ÷ 12 (rounded). Sharing saving: 2000 3,813−2,817=996; 2204 2,600−1,625=975; 2150 2,817−1,560=1,257; 2750 2,383−1,192=1,191. Rent share of take-home: 1,560/5,890 = 26.5%; 2,600/5,890 = 44.1%; 3,813/5,890 = 64.7%. FAQ 'about half' for Penrith on AUD 70,000: 2,383/4,757 = 50.1%; 'about 80%' for postcode 2000: 3,813/4,757 = 80.2%.",
+    "Suburb names per postcode from Australia Post postcode search pages for 2000, 2150, 2204 and 2750 (all opened December 27, 2026; one listed in sources).",
+    "Opal: weekly cap AUD 50, daily caps AUD 19.30 (Mon–Thu) and AUD 9.65 (Fri–Sun, public holidays), 30% off-peak discount from transportnsw.info adult fares page on December 27, 2026 (no effective date on page). Metro and train peak AUD 4.33 (0–10 km) and AUD 5.38 (10–20 km) are in the page's 'Metro and train fares' accordion (raw HTML; off-peak AUD 3.03 / 3.76). Arithmetic: 10 × 4.33 = 43.30, × 52 ÷ 12 = 187.6; 10 × 5.38 = 53.80 (with Friday's 30% discount still 50.57, so the cap applies); 50 × 52 ÷ 12 = 216.7.",
+    "Tax: ATO website returned HTTP 403 (not retried). Rates from Income Tax Rates Act 1986 compilation 66 (1 July 2026), Schedule 7 Part I, 2026–27 table (15%/30%/37%/45%; 14% first band from 2027–28); Medicare Levy Act 1986 compilation 53, s 6(1), 2%. Take-home: AUD 90,000 → 4,020 + 13,500 = 17,520 tax, 1,800 levy, net 70,680 (5,890/month); AUD 70,000 → 4,020 + 7,500 = 11,520, levy 1,400, net 57,080 (4,756.67/month). No offsets (LITO etc.) modeled.",
+    "No electricity amount given: aer.gov.au and ipart.nsw.gov.au retried once on December 27, 2026 and did not respond; Energy Made Easy's DMO page (last updated July 16, 2026) gives no dollar figures. Groceries, phone and internet are left as labeled reader estimates (no official price opened).",
+    "Sydney Water usage price AUD 3.41/kL from 1 July 2026 (previous AUD 3.17 from 1 October 2025) and 'strata apartments built before 2014 may have shared meters' from the 'Our prices' page. Water rules from Fair Trading water page (s 39 Residential Tenancies Act 2010). Embedded network disclosure applies to agreements signed from 23 March 2020 (Fair Trading electricity and gas page).",
+    "Bond cap 4 weeks and rent in advance 2 weeks from the NSW 'Signing a lease and moving in' page (last updated May 19, 2025); AUD 3,600 = 6 × AUD 600 is our arithmetic."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-27",
+    "result": "PASS",
+    "unresolved": []
+  }
+}

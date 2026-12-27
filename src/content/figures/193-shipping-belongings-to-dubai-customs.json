@@ -1,0 +1,125 @@
+{
+  "article": "193-shipping-belongings-to-dubai-customs",
+  "figures": [
+    {
+      "label": "Residence evidence period",
+      "quote": "for **at least one year (365 days)**",
+      "value": "365 days",
+      "asOf": "2015-01-01",
+      "sourceUrl": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/UnifiedGuide/GCC-Unifed-Guide.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "GCC guide (2015 edition) could be revised; Dubai Customs may publish its own rules"
+    },
+    {
+      "label": "Dubai duty rate",
+      "quote": "Dubai's rate as 5% of the CIF value, except for alcohol, which carries 50%, and cigarettes, which carry 100%",
+      "value": "5% / 50% / 100%",
+      "asOf": "2026-10-28",
+      "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/clearing-the-customs-and-paying-customs-duty",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Tariffs change by decision"
+    },
+    {
+      "label": "Passenger alcohol allowance",
+      "quote": "up to 4 liters of alcoholic drinks or 2 cartons of 24 beer cans (355 ml each)",
+      "value": "4 L or 2 x 24 cans",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Allowances change by customs decision"
+    },
+    {
+      "label": "Passenger tobacco allowance",
+      "quote": "200 cigarettes, 50 cigars or 500 grams of tobacco",
+      "value": "200 / 50 / 500 g",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Allowances change by customs decision"
+    },
+    {
+      "label": "Cash declaration threshold",
+      "quote": "more than AED 60,000 in cash",
+      "value": "AED 60,000",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set by Central Bank rulebook"
+    },
+    {
+      "label": "Controlled medicine quantity",
+      "quote": "the quantity for your stay or three months' use, whichever is less",
+      "value": "3 months max",
+      "asOf": "2022-09-15",
+      "sourceUrl": "https://assets.u.ae/api/public/content/7344def481c54a4684aa3a2d1968a4f5?v=6018e94e",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "MOHAP list dated 2022 and conflicts with FCDO; recheck"
+    },
+    {
+      "label": "Medicine approval time",
+      "quote": "normally processed within 5 working days",
+      "value": "5 working days",
+      "asOf": "2026-11-18",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "FCDO advice updated often"
+    },
+    {
+      "label": "Approval-list supply limit",
+      "quote": "**reduced to one month**",
+      "value": "1 month",
+      "asOf": "2026-11-18",
+      "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "FCDO advice updated often"
+    },
+    {
+      "label": "Pet import permit validity",
+      "quote": "a MOCCAE import permit, valid for 30 days",
+      "value": "30 days",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-arab-emirates",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-27",
+      "why": "USDA updates when UAE changes requirements"
+    },
+    {
+      "label": "Pets per year",
+      "quote": "a limit of 2 cats, 2 dogs, or 1 of each per year",
+      "value": "2 pets/year",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-arab-emirates",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-27",
+      "why": "UAE import rule as reported by USDA"
+    },
+    {
+      "label": "Rabies titer",
+      "quote": "a rabies titer test result of at least 0.5 from a blood sample taken no more than 12 months before travel",
+      "value": "0.5; 12 months",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-arab-emirates",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-27",
+      "why": "UAE import rule as reported by USDA"
+    },
+    {
+      "label": "Health certificate validity",
+      "quote": "a USDA-endorsed health certificate, valid for 10 days",
+      "value": "10 days",
+      "asOf": "2026-10-27",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-arab-emirates",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-27",
+      "why": "UAE import rule as reported by USDA"
+    }
+  ]
+}
