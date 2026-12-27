@@ -1,0 +1,105 @@
+{
+  "article": "164-social-insurance-number-newcomers-canada",
+  "figures": [
+    {
+      "label": "No fee",
+      "quote": "A Social Insurance Number costs nothing",
+      "value": "$0",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/apply.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-27",
+      "why": "Policy, rarely changes"
+    },
+    {
+      "label": "Online processing",
+      "quote": "| Online | About 5 business days |",
+      "value": "About 5 business days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/status.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Service standards change with demand"
+    },
+    {
+      "label": "Mail processing",
+      "quote": "| By mail | About 20 business days |",
+      "value": "About 20 business days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/status.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Service standards change with demand"
+    },
+    {
+      "label": "Online follow-up point",
+      "quote": "If more than 10 business days pass without your SIN",
+      "value": "10 business days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/status.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Service standards change"
+    },
+    {
+      "label": "Mail follow-up point",
+      "quote": "The contact point is after 25 business days",
+      "value": "25 business days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/status.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Service standards change"
+    },
+    {
+      "label": "Minimum age to apply",
+      "quote": "anyone aged 12 or older can apply for their own SIN",
+      "value": "12",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/apply.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-27",
+      "why": "Program rule"
+    },
+    {
+      "label": "COPR validity for SIN",
+      "quote": "Confirmation of Permanent Residence (COPR) within one year",
+      "value": "1 year",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/required-documents.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Document list can change"
+    },
+    {
+      "label": "Record of Landing cutoff",
+      "quote": "Record of Landing issued before 2002",
+      "value": "before 2002",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/required-documents.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-27",
+      "why": "Historical document rule"
+    },
+    {
+      "label": "Three-day SIN rule",
+      "quote": "within three days of starting work or within three days of receiving it",
+      "value": "3 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/reports/code-of-practice.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-27",
+      "why": "Set in regulations behind the Code of Practice"
+    },
+    {
+      "label": "Mail address",
+      "quote": "PO Box 7000, Bathurst NB E2A 4T1",
+      "value": "Bathurst NB E2A 4T1",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/apply.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Mailing address can change"
+    }
+  ]
+}

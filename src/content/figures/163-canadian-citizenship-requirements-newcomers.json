@@ -1,0 +1,125 @@
+{
+  "article": "163-canadian-citizenship-requirements-newcomers",
+  "figures": [
+    {
+      "label": "Physical presence minimum",
+      "quote": "at least 1,095 days in the five years before they sign",
+      "value": "1,095 days in 5 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-27",
+      "why": "Set in the Citizenship Act; changes only by legislation"
+    },
+    {
+      "label": "Minimum days as PR",
+      "quote": "at least 730 of those days must be as a permanent resident",
+      "value": "730 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-27",
+      "why": "Set in the Citizenship Act"
+    },
+    {
+      "label": "Pre-PR credit cap",
+      "quote": "IRCC caps that credit at 365 days of physical presence",
+      "value": "0.5 day each, max 365",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-27",
+      "why": "Set in the Citizenship Act"
+    },
+    {
+      "label": "Tax filing years",
+      "quote": "filed Canadian income taxes for at least three of the five years",
+      "value": "3 of 5 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-27",
+      "why": "Set in the Citizenship Act"
+    },
+    {
+      "label": "Language/test age band",
+      "quote": "Both apply only to applicants aged 18 to 54 on the day they sign",
+      "value": "18 to 54",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-27",
+      "why": "Statutory age band"
+    },
+    {
+      "label": "Language level",
+      "quote": "speaking and listening skills at Canadian Language Benchmark (CLB)",
+      "value": "CLB/NCLC 4",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/how/adult-forms-documents.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-27",
+      "why": "Set in regulations"
+    },
+    {
+      "label": "Test format and pass mark",
+      "quote": "the test has 20 multiple-choice or true-or-false questions, lasts 45 minutes and needs at least 15 correct answers",
+      "value": "20 questions, 45 min, 15 to pass",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/test/study.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "IRCC can change the test format"
+    },
+    {
+      "label": "Test attempts and window",
+      "quote": "You get three chances to pass, and an invitation to the online test gives you 30 days",
+      "value": "3 attempts, 30 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/test/how-it-works.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "IRCC process can change"
+    },
+    {
+      "label": "Adult fee",
+      "quote": "| Adult, 18 and over | CAD 653 |",
+      "value": "CAD 653",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "IRCC fees are adjusted periodically (often in spring)"
+    },
+    {
+      "label": "Right of citizenship fee",
+      "quote": "Processing fee and the CAD 123 right of citizenship fee",
+      "value": "CAD 123",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "IRCC fees are adjusted periodically"
+    },
+    {
+      "label": "Minor fee",
+      "quote": "| Minor, under 18 | CAD 100 |",
+      "value": "CAD 100",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "IRCC fees are adjusted periodically"
+    },
+    {
+      "label": "First return deadline example",
+      "quote": "someone who arrived in 2026 has until April 30, 2027 for the 2026 return",
+      "value": "April 30, 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Example tied to the 2026 tax year"
+    }
+  ]
+}
