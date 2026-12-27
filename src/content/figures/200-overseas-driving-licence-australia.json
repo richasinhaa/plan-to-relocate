@@ -1,0 +1,175 @@
+{
+  "article": "200-overseas-driving-licence-australia",
+  "figures": [
+    {
+      "label": "NSW permanent resident period",
+      "quote": "can drive on a current overseas license for up to 3 months from the date they arrive",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-moving-nsw/visiting-from-overseas-or-interstate",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "State regulation; can change"
+    },
+    {
+      "label": "NSW temporary visitor period",
+      "quote": "you can drive on your overseas license for up to 6 months",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-moving-nsw/visiting-from-overseas-or-interstate",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "State regulation; changed July 2023"
+    },
+    {
+      "label": "NSW demerit withdrawal",
+      "quote": "13 demerit points",
+      "value": "13 points",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-moving-nsw/visiting-from-overseas-or-interstate/new-rules-faqs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "State regulation; can change"
+    },
+    {
+      "label": "NSW recognised list additions",
+      "quote": "14 more jurisdictions join the list from January 1, 2027",
+      "value": "14 jurisdictions from 2027-01-01",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-or-moving-to-nsw/moving-your-overseas-licence/knowledge-and-driving-test-exemptions",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-31",
+      "why": "Scheduled list change; confirm it took effect"
+    },
+    {
+      "label": "Hong Kong non-recognised NSW",
+      "quote": "Hong Kong moved to the non-recognized list from February 1, 2026",
+      "value": "2026-02-01",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-moving-nsw/visiting-from-overseas-or-interstate",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "List can change"
+    },
+    {
+      "label": "NSW recognised license age",
+      "quote": "current or expired within the last 5 years",
+      "value": "5 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-or-moving-to-nsw/moving-your-overseas-licence/knowledge-and-driving-test-exemptions",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing rule"
+    },
+    {
+      "label": "NSW license fees",
+      "quote": "AUD 74 / 172 / 234",
+      "value": "AUD 74 / 172 / 234",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Fees indexed each July 1"
+    },
+    {
+      "label": "NSW 10-year license fee",
+      "quote": "ages 21 to 44) | AUD 434",
+      "value": "AUD 434",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Fees indexed each July 1"
+    },
+    {
+      "label": "NSW knowledge test fee",
+      "quote": "AUD 58 per attempt in person",
+      "value": "AUD 58",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Fees indexed each July 1"
+    },
+    {
+      "label": "NSW driving test fee",
+      "quote": "AUD 72 per attempt",
+      "value": "AUD 72",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Fees indexed each July 1"
+    },
+    {
+      "label": "NSW older driver age",
+      "quote": "Drivers aged 75 or over may also face a medical review",
+      "value": "75",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.service.nsw.gov.au/transaction/transfer-an-overseas-driver-licence",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing rule"
+    },
+    {
+      "label": "QLD resident period",
+      "quote": "a non-citizen with a resident visa who has lived there for 3 months",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.qld.gov.au/transport/licensing/driver-licensing/overseas/driving",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "State regulation; can change"
+    },
+    {
+      "label": "QLD 1-year license fee",
+      "quote": "AUD 94.65 for a 1-year license",
+      "value": "AUD 94.65",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.qld.gov.au/transport/licensing/driver-licensing/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Fees indexed each July 1"
+    },
+    {
+      "label": "QLD 5-year license fee",
+      "quote": "AUD 212.00 for 5 years",
+      "value": "AUD 212.00",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.qld.gov.au/transport/licensing/driver-licensing/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Fees indexed each July 1"
+    },
+    {
+      "label": "QLD PrepL fee",
+      "quote": "PrepL road rules test at AUD 29.70",
+      "value": "AUD 29.70",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.qld.gov.au/transport/licensing/driver-licensing/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Fees indexed each July 1"
+    },
+    {
+      "label": "QLD practical test fee",
+      "quote": "practical driving test at AUD 69.40",
+      "value": "AUD 69.40",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.qld.gov.au/transport/licensing/driver-licensing/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Fees indexed each July 1"
+    },
+    {
+      "label": "VIC residence cut-off",
+      "quote": "once you have resided in Victoria for 6 months or more",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.vic.gov.au/in-force/statutory-rules/road-safety-drivers-regulations-2019",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Regulation version 021; amended often"
+    }
+  ]
+}
