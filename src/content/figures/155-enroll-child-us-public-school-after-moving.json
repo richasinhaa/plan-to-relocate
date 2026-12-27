@@ -1,0 +1,165 @@
+{
+  "article": "155-enroll-child-us-public-school-after-moving",
+  "figures": [
+    {
+      "label": "Plyler v. Doe decision date",
+      "quote": "decided June 15, 1982",
+      "value": "June 15, 1982",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep457/usrep457202/usrep457202.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Supreme Court precedent; changes only if overruled"
+    },
+    {
+      "label": "NYC utility bill age limit",
+      "quote": "a gas or electric bill dated within the last 60 days",
+      "value": "60 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://pwsblobprd.schools.nyc/prd-pws/docs/default-source/default-document-library/enrollment/20260312-nycps-registration-checklist-ada-english.pdf?sfvrsn=5f01a20f_2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "District checklist revised periodically"
+    },
+    {
+      "label": "NYC water bill age limit",
+      "quote": "or a water bill within 90 days",
+      "value": "90 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://pwsblobprd.schools.nyc/prd-pws/docs/default-source/default-document-library/enrollment/20260312-nycps-registration-checklist-ada-english.pdf?sfvrsn=5f01a20f_2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "District checklist revised periodically"
+    },
+    {
+      "label": "NYC rent receipt / pay stub age",
+      "quote": "a rent receipt dated within the last 60 days, a pay stub dated within the last 60 days",
+      "value": "60 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://pwsblobprd.schools.nyc/prd-pws/docs/default-source/default-document-library/enrollment/20260312-nycps-registration-checklist-ada-english.pdf?sfvrsn=5f01a20f_2",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "District checklist revised periodically"
+    },
+    {
+      "label": "Seattle address proof age",
+      "quote": "Two proofs dated within the past eight weeks",
+      "value": "8 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.seattleschools.org/enroll/enroll-my-student/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "District policy for each school year"
+    },
+    {
+      "label": "NYC age range for public school",
+      "quote": "from age 5 until graduation or the end of the school year in which they turn 21",
+      "value": "5 to 21",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.schools.nyc.gov/school-life/school-environment/immigrant-families",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in state law; rarely changes"
+    },
+    {
+      "label": "F-1 public secondary school limit",
+      "quote": "only for up to 12 months in total",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2025-title8/html/USCODE-2025-title8-chap12-subchapII-partII-sec1184.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statute; changes only by legislation"
+    },
+    {
+      "label": "Seattle F-1 tuition 2026-27",
+      "quote": "lists F-1 tuition of $19,000 for the 2026-27 school year",
+      "value": "$19,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.seattleschools.org/enroll/enroll-my-student/international-students/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Set per school year; 2027-28 rate is $21,000"
+    },
+    {
+      "label": "NYC kindergarten cutoff",
+      "quote": "children can start kindergarten in the calendar year they turn five",
+      "value": "calendar year of 5th birthday",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.schools.nyc.gov/enrollment/enrollment-help/new-students",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing NYC rule"
+    },
+    {
+      "label": "Seattle kindergarten cutoff",
+      "quote": "a child who is 5 by August 31 can enroll in kindergarten",
+      "value": "5 by August 31",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.seattleschools.org/enroll/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "State cutoff; rarely changes"
+    },
+    {
+      "label": "California kindergarten cutoff",
+      "quote": "five years of age on or before September 1",
+      "value": "September 1",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cde.ca.gov/ci/gs/em/kinderinfo.asp",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Education Code 48000; changes only by legislation"
+    },
+    {
+      "label": "California TK window",
+      "quote": "fifth birthday between September 2 and December 2",
+      "value": "Sept 2 to Dec 2",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cde.ca.gov/ci/gs/em/kinderinfo.asp",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-27",
+      "why": "TK eligibility has been changed by recent legislation"
+    },
+    {
+      "label": "Fairfax kindergarten cutoff",
+      "quote": "turn five on or before September 30",
+      "value": "September 30",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.fcps.edu/registration",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Virginia cutoff; rarely changes"
+    },
+    {
+      "label": "EL parent notice deadline",
+      "quote": "not later than 30 days after the beginning of the school year",
+      "value": "30 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap70-subchapI-partA-subpart1-sec6312.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statute; changes only by legislation"
+    },
+    {
+      "label": "EL mid-year notice deadline",
+      "quote": "during the first 2 weeks of placement",
+      "value": "2 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap70-subchapI-partA-subpart1-sec6312.htm",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statute; changes only by legislation"
+    },
+    {
+      "label": "Seattle 2027-28 enrollment opens",
+      "quote": "Seattle opens new-student enrollment for 2027-28 on January 4, 2027",
+      "value": "January 4, 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.seattleschools.org/enroll/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "One-off date for the 2027-28 cycle"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "article": "156-bringing-household-goods-to-canada-settlers-effects",
+  "figures": [
+    {
+      "label": "Settler minimum residence",
+      "quote": "for at least 12 months",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in SOR/2005-257; changes only by regulation"
+    },
+    {
+      "label": "Employment exclusion threshold",
+      "quote": "employment of 36 months or less",
+      "value": "36 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in SOR/2005-257"
+    },
+    {
+      "label": "Wedding exemption window",
+      "quote": "married within three months before arriving or will marry within three months after",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Exemption Order; rarely changes"
+    },
+    {
+      "label": "Alcohol limit",
+      "quote": "Either wine not exceeding 1.5 litres or any alcoholic beverages not exceeding 1.14 litres",
+      "value": "1.5 L wine or 1.14 L alcohol",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/00/ch98-eng.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Customs Tariff schedule is republished each January"
+    },
+    {
+      "label": "Tobacco limit",
+      "quote": "50 cigars, 200 cigarettes, 200 tobacco sticks and 200 grams of manufactured tobacco",
+      "value": "50/200/200/200 g",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/00/ch98-eng.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Customs Tariff schedule is republished each January"
+    },
+    {
+      "label": "Vaping limit",
+      "quote": "120 millilitres of liquid or 120 grams of solid vaping substance, in no more than 12 devices and containers",
+      "value": "120 mL / 120 g / 12 devices",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/00/ch98-eng.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Customs Tariff schedule is republished each January"
+    },
+    {
+      "label": "Alcohol import ages",
+      "quote": "18 in Alberta, Manitoba and Quebec and 19 elsewhere",
+      "value": "18 / 19",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/travel-voyage/declare-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Provincial minimum ages, as stated in CBSA I Declare (modified 2025-11-25)"
+    },
+    {
+      "label": "Sufferance warehouse period",
+      "quote": "**40 calendar days**",
+      "value": "40 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d4/d4-1-7-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "CBSA storage limit, Memorandum D4-1-7 (August 2023)"
+    },
+    {
+      "label": "Maximum storage extension",
+      "quote": "extended to a maximum of four years",
+      "value": "4 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d4/d4-1-7-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Settlers' effects extension, Memorandum D4-1-7 (August 2023)"
+    },
+    {
+      "label": "E44 claim window",
+      "quote": "claimed within 30 calendar days",
+      "value": "30 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d4/d4-1-5-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Memorandum D4-1-5 (May 21, 2026)"
+    },
+    {
+      "label": "Retention period",
+      "quote": "sell or otherwise dispose of within 12 months",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/00/ch98-eng.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "In the tariff item text"
+    },
+    {
+      "label": "RIV age threshold",
+      "quote": "Most vehicles less than 15 years old",
+      "value": "15 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Motor Vehicle Safety Act age exemption"
+    },
+    {
+      "label": "Air conditioning excise tax",
+      "quote": "pay a CAD $100 excise tax",
+      "value": "CAD 100",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Excise Tax Act; changes in federal budgets"
+    },
+    {
+      "label": "Vehicle sale restriction for settlers",
+      "quote": "cannot be sold for up to 12 months after arrival",
+      "value": "up to 12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "CBSA disposal restriction policy"
+    },
+    {
+      "label": "Currency reporting threshold",
+      "quote": "CAN$10,000 or more must be declared on arrival",
+      "value": "CAN$10,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/travel-voyage/declare-eng.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Proceeds of Crime reporting threshold; stated in CBSA I Declare"
+    },
+    {
+      "label": "D19-12-1 date",
+      "quote": "dated September 2, 2026",
+      "value": "September 2, 2026",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Memorandum revised irregularly"
+    }
+  ]
+}
