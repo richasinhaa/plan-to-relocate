@@ -1,0 +1,165 @@
+{
+  "article": "177-open-bank-account-germany-newcomer",
+  "figures": [
+    {
+      "label": "Basiskonto decision deadline",
+      "quote": "has **ten business days** to review it",
+      "value": "10 business days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bafin.de/EN/verbraucherinnen-verbraucher/themen-finanzprodukte/konten-zahlungen/konten/basiskonto/basiskonto_en.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the ZKG and EU Payment Accounts Directive"
+    },
+    {
+      "label": "Refusal look-back for offenses",
+      "quote": "in the previous three years, of an intentional offense",
+      "value": "3 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bafin.de/EN/verbraucherinnen-verbraucher/themen-finanzprodukte/konten-zahlungen/konten/basiskonto/basiskonto_en.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory refusal ground; changes only with the law"
+    },
+    {
+      "label": "Basiskonto termination notice",
+      "quote": "with at least two months' notice in most cases",
+      "value": "2 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bafin.de/EN/verbraucherinnen-verbraucher/themen-finanzprodukte/konten-zahlungen/konten/basiskonto/basiskonto_en.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory termination rule"
+    },
+    {
+      "label": "Dormancy termination ground",
+      "quote": "more than 24 months with no payments",
+      "value": "24 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bafin.de/EN/verbraucherinnen-verbraucher/themen-finanzprodukte/konten-zahlungen/konten/basiskonto/basiskonto_en.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory termination rule"
+    },
+    {
+      "label": "Fee arrears termination threshold",
+      "quote": "arrears above €100 (EUR)",
+      "value": "€100, more than 3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bafin.de/EN/verbraucherinnen-verbraucher/themen-finanzprodukte/konten-zahlungen/konten/basiskonto/basiskonto_en.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory termination rule"
+    },
+    {
+      "label": "Tax ID chase-up period",
+      "quote": "if nothing has arrived after three months",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bzst.de/EN/Private_individuals/Tax_identification_number/FAQ/faq_tin_node.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "BZSt administrative practice"
+    },
+    {
+      "label": "Girocard retailer acceptance",
+      "quote": "73% of retailers accepted girocard",
+      "value": "73%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesbank.de/en/tasks/topics/the-payments-ecosystem-in-transition-contactless-payments-and-instant-credit-transfers-on-the-rise--973644",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Bundesbank survey; updated with new Monthly Reports"
+    },
+    {
+      "label": "Visa/Mastercard retailer acceptance",
+      "quote": "only around half accepted Visa and Mastercard",
+      "value": "about 50%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesbank.de/en/tasks/topics/the-payments-ecosystem-in-transition-contactless-payments-and-instant-credit-transfers-on-the-rise--973644",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Bundesbank survey; updated with new Monthly Reports"
+    },
+    {
+      "label": "vzbv debit card complaints",
+      "quote": "collected 1,745 reports",
+      "value": "1,745 reports (Feb–Jul 2023)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.vzbv.de/en/acceptance-issues-new-debit-cards-causing-difficulties",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Historic survey result; check for a newer survey"
+    },
+    {
+      "label": "vzbv share with no other card",
+      "quote": "In 29% of them, the person had no other card",
+      "value": "29%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.vzbv.de/en/acceptance-issues-new-debit-cards-causing-difficulties",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Historic survey result"
+    },
+    {
+      "label": "Student blocked account 2026",
+      "quote": "€992 net a month (€11,904 a year)",
+      "value": "€992/month; €11,904/year",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.make-it-in-germany.com/pdf-lebensunterhaltssicherung",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Make it in Germany states amounts per calendar year (Stand: Januar 2026); 2027 amounts due"
+    },
+    {
+      "label": "Opportunity Card own funds 2026",
+      "quote": "Usually €1,091 net a month",
+      "value": "€1,091/month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.make-it-in-germany.com/pdf-lebensunterhaltssicherung",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Make it in Germany states amounts per calendar year (Stand: Januar 2026); 2027 amounts due"
+    },
+    {
+      "label": "Study-place search / language course funds 2026",
+      "quote": "| €1,091 net a month |",
+      "value": "€1,091/month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.make-it-in-germany.com/pdf-lebensunterhaltssicherung",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Make it in Germany states amounts per calendar year (Stand: Januar 2026); 2027 amounts due"
+    },
+    {
+      "label": "Deposit protection limit",
+      "quote": "up to €100,000 per person per bank",
+      "value": "€100,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.edb-banken.de/en/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Harmonized EU level set in law"
+    },
+    {
+      "label": "Temporary high-balance protection",
+      "quote": "Protection can rise to €500,000",
+      "value": "€500,000 within 6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.edb-banken.de/en/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the Deposit Guarantee Act"
+    },
+    {
+      "label": "Compensation payout time",
+      "quote": "pays within seven working days",
+      "value": "7 working days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.edb-banken.de/en/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the Deposit Guarantee Act"
+    }
+  ]
+}

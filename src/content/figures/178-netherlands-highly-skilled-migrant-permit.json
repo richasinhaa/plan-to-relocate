@@ -1,0 +1,255 @@
+{
+  "article": "178-netherlands-highly-skilled-migrant-permit",
+  "figures": [
+    {
+      "label": "HSM 30+ threshold 2027",
+      "quote": "| Highly skilled migrant, 30 or older | €5,942 | €6,168 |",
+      "value": "€6,168 (2027); €5,942 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "Indexed every January 1"
+    },
+    {
+      "label": "HSM under-30 threshold 2027",
+      "quote": "| Highly skilled migrant, under 30 | €4,357 | €4,523 |",
+      "value": "€4,523 (2027); €4,357 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "Indexed every January 1"
+    },
+    {
+      "label": "HSM reduced criterion",
+      "quote": "| Highly skilled migrant, reduced criterion | €3,122 | €3,241 |",
+      "value": "€3,241 (2027); €3,122 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "Indexed every January 1"
+    },
+    {
+      "label": "Blue Card threshold",
+      "quote": "| EU Blue Card | €5,942 | €6,168 |",
+      "value": "€6,168 (2027); €5,942 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "Indexed every January 1"
+    },
+    {
+      "label": "Blue Card reduced criterion",
+      "quote": "| EU Blue Card, reduced criterion | €4,754 | €4,935 |",
+      "value": "€4,935 (2027); €4,754 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "Indexed every January 1"
+    },
+    {
+      "label": "2027 overview page update",
+      "quote": "the IND says the overview page will show the new amounts from January 1, 2027",
+      "value": "overview updated Jan 1, 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Confirm the overview shows 2027 amounts"
+    },
+    {
+      "label": "Recognition fee",
+      "quote": "is €5,080, or €2,539 for small businesses",
+      "value": "€5,080 / €2,539 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND fees indexed every January 1"
+    },
+    {
+      "label": "Recognized sponsor target time",
+      "quote": "within two weeks, or seven weeks where a work permit",
+      "value": "2 weeks / 7 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/apply-for-recognition-as-sponsor",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IND service target can change"
+    },
+    {
+      "label": "Register update frequency",
+      "quote": "The IND updates the register once a month",
+      "value": "monthly",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/public-register-recognised-sponsors",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Administrative practice"
+    },
+    {
+      "label": "Reduced criterion window",
+      "quote": "within three years of graduating",
+      "value": "3 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/required-amounts-income-requirements",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in Dutch immigration rules"
+    },
+    {
+      "label": "Orientation year ranking rule",
+      "quote": "top 200 by at least two of three publishers",
+      "value": "top 200 in 2 of 3 rankings",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in Dutch immigration rules"
+    },
+    {
+      "label": "Orientation year English level",
+      "quote": "English at IELTS 6.0",
+      "value": "IELTS 6.0",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in Dutch immigration rules"
+    },
+    {
+      "label": "Orientation year fee",
+      "quote": "the IND's 2026 fee is €254",
+      "value": "€254 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND fees indexed every January 1"
+    },
+    {
+      "label": "Blue Card experience alternative",
+      "quote": "5 years' relevant experience (3 years within the last 7",
+      "value": "5 years; 3 of last 7 for IT",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/european-blue-card-residence-permit",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set by EU Blue Card Directive"
+    },
+    {
+      "label": "Blue Card minimum contract",
+      "quote": "Contract of at least 6 months",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/european-blue-card-residence-permit",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set by EU Blue Card Directive"
+    },
+    {
+      "label": "Blue Card recognized sponsor decision period",
+      "quote": "has a 30-day decision period",
+      "value": "30 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/european-blue-card-residence-permit",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IND decision periods can change"
+    },
+    {
+      "label": "HSM application fee 2026",
+      "quote": "The highly skilled migrant application fee is €423 in 2026",
+      "value": "€423 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND fees indexed every January 1; 2027 list due"
+    },
+    {
+      "label": "Fee increase 2027",
+      "quote": "fees rise by 3.6% from January 1, 2027",
+      "value": "3.6%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Replace with actual 2027 fees"
+    },
+    {
+      "label": "HSM decision period",
+      "quote": "The IND must decide within 90 days",
+      "value": "90 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory decision period"
+    },
+    {
+      "label": "MVV embassy visit window",
+      "quote": "you have three months to visit the Dutch embassy",
+      "value": "3 months; MVV valid 90 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Administrative rule"
+    },
+    {
+      "label": "Biometrics appointment window",
+      "quote": "within two weeks of that decision",
+      "value": "2 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IND process can change"
+    },
+    {
+      "label": "TB test window",
+      "quote": "within three months of getting the permit",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Administrative rule"
+    },
+    {
+      "label": "Permit maximum validity",
+      "quote": "up to five years",
+      "value": "5 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in Dutch immigration rules"
+    },
+    {
+      "label": "Job search period",
+      "quote": "the IND gives six months if you've held the permit for two years",
+      "value": "3 months; 6 months after 2 years (from May 22, 2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Changed in 2026; may change again"
+    },
+    {
+      "label": "Family fees 2026",
+      "quote": "€254 for a partner and €85 for a child under 18",
+      "value": "€254 / €85 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "IND fees indexed every January 1"
+    }
+  ]
+}
