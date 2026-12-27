@@ -1,0 +1,125 @@
+{
+  "article": "187-schools-ireland-newcomer-children",
+  "figures": [
+    {
+      "label": "Past-pupil criterion cap",
+      "quote": "that criterion can fill no more than 25% of places",
+      "value": "25%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.irishstatutebook.ie/eli/2018/act/14/enacted/en/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in statute; changes only by amending Act"
+    },
+    {
+      "label": "Minority religion threshold",
+      "quote": "followed by no more than 10% of the population in the latest census",
+      "value": "10%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.irishstatutebook.ie/eli/2018/act/14/enacted/en/print",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in statute; census results could change which faiths qualify"
+    },
+    {
+      "label": "Compulsory school age",
+      "quote": "as a resident aged 6 or over who is under 16 or has not completed three years of post-primary education",
+      "value": "6 to 16",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.irishstatutebook.ie/eli/2000/act/22/section/2/enacted/en/html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the Education (Welfare) Act 2000"
+    },
+    {
+      "label": "Patronage change start",
+      "quote": "with the first changes expected from September 2027",
+      "value": "September 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_397.xml",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Government timetable may move"
+    },
+    {
+      "label": "Irish exemptions from abroad 2023/24",
+      "quote": "233 in primary schools and 9,974 at post-primary",
+      "value": "233 / 9,974",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-03-19/writtens/mul@/dbsect_571.xml",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-27",
+      "why": "New annual statistics replace these"
+    },
+    {
+      "label": "EAL new-entrant definition",
+      "quote": "arrived in the country in the last two years",
+      "value": "2 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-11-03/writtens/mul@/dbsect_661.xml",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Department allocation criteria are reviewed yearly"
+    },
+    {
+      "label": "EAL non-new-entrant threshold",
+      "quote": "Where at least 20% of a school's enrolment are eligible EAL pupils",
+      "value": "20%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-11-03/writtens/mul@/dbsect_661.xml",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Department allocation criteria are reviewed yearly"
+    },
+    {
+      "label": "ECCE age range",
+      "quote": "Children from 2 years 8 months to 5 years 6 months",
+      "value": "2y8m to 5y6m",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-11-03/writtens/mul@/dbsect_1185.xml",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Under review in Shaping the Future Phase 2"
+    },
+    {
+      "label": "NCS universal subsidy",
+      "quote": "EUR 2.14 an hour, not means-tested",
+      "value": "€2.14/hour",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-07/writtens/mul@/dbsect_2177.xml",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "Set in the annual budget; NCS evaluation under way"
+    },
+    {
+      "label": "NCS income thresholds",
+      "quote": "from €26,000 to €34,000 (lower) and from €60,000 to €68,000 (upper)",
+      "value": "€34,000 / €68,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-07/writtens/mul@/dbsect_2177.xml",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "Set in the annual budget"
+    },
+    {
+      "label": "NCS maximum hours",
+      "quote": "45 subsidized hours a week under the \"enhanced\" rule and 20 under the \"standard\" rule",
+      "value": "45 / 20 hours",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_647.xml",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "NCS hours model under review"
+    },
+    {
+      "label": "Free schoolbooks coverage",
+      "quote": "Budget 2026 funds them for the 2026/27 school year",
+      "value": "2026/27",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-03-05/writtens/mul@/dbsect_317.xml",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "Funded year by year in the budget"
+    }
+  ]
+}

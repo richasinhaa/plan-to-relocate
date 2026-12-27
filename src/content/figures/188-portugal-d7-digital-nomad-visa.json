@@ -1,0 +1,145 @@
+{
+  "article": "188-portugal-d7-digital-nomad-visa",
+  "figures": [
+    {
+      "label": "Minimum wage approved for 2027",
+      "quote": "fixing the minimum wage at €970 from January 1, 2027",
+      "value": "€970/month (approved, publication unconfirmed)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://portugal.gov.pt/pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-16-de-dezembro-de-2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-10",
+      "why": "Council of Ministers approval December 16, 2026; confirm Diário da República publication, then let 2027 amounts lead"
+    },
+    {
+      "label": "Minimum wage 2026",
+      "quote": "needs to show income of at least EUR 920 a month in 2026",
+      "value": "€920",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/governo-aumenta-salario-minimo-para-920-euros-em-2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-10",
+      "why": "D7 single-applicant bar; superseded when the 2027 minimum wage takes effect"
+    },
+    {
+      "label": "D8 income bar",
+      "quote": "€3,680 a month in 2026, and €3,880 once the €970 wage applies",
+      "value": "€3,680 / €3,880",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://portugal.gov.pt/pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-16-de-dezembro-de-2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-10",
+      "why": "Four times the minimum wage; switch to €3,880 once the 2027 decree-law is published"
+    },
+    {
+      "label": "Portaria household weights",
+      "quote": "second and each further adult: 50%",
+      "value": "100% / 50% / 30%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://files.diariodarepublica.pt/1s/2007/12/23800/0886608868.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Portaria unchanged since 2007 apart from 2009 unemployment rule"
+    },
+    {
+      "label": "D7 12-month total, one adult",
+      "quote": "| One adult | €920 | €11,040 | €970 | €11,640 |",
+      "value": "€11,040 (2026) / €11,640 (at €970)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://files.diariodarepublica.pt/1s/2007/12/23800/0886608868.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-10",
+      "why": "Own arithmetic from the minimum wage"
+    },
+    {
+      "label": "D7 family example",
+      "quote": "| Couple and one child | €1,656 | €19,872 | €1,746 | €20,952 |",
+      "value": "€1,656/month (2026) / €1,746 (at €970)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://files.diariodarepublica.pt/1s/2007/12/23800/0886608868.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-10",
+      "why": "Own arithmetic from the minimum wage"
+    },
+    {
+      "label": "D7 visa fee",
+      "quote": "It gives the fee as €90",
+      "value": "€90",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-fixacao-de-residencia-de-reformados-religiosos-e-pessoas-que-vivem-de-rendimentos-proprios",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Consular fee table can change"
+    },
+    {
+      "label": "Visa decision deadline",
+      "quote": "the deadline as 60 days",
+      "value": "60 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/servicos/pedir-um-visto-de-residencia-para-fixacao-de-residencia-de-reformados-religiosos-e-pessoas-que-vivem-de-rendimentos-proprios",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in Law 23/2007 art. 58(4)"
+    },
+    {
+      "label": "Residence visa validity",
+      "quote": "a residence visa allows two entries and a stay of four months",
+      "value": "4 months, 2 entries",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=920&tabela=leis",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in Law 23/2007 art. 58(2)"
+    },
+    {
+      "label": "First permit validity",
+      "quote": "valid for two years from the date the card is issued",
+      "value": "2 years, then 3-year renewals",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=920&pagina=2&tabela=leis&nversao=&so_miolo=",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Foreigners law amended often (2025, 2026)"
+    },
+    {
+      "label": "Renewal deadline",
+      "quote": "request it at least 30 days before expiry",
+      "value": "30 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=920&pagina=2&tabela=leis&nversao=&so_miolo=",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Foreigners law amended often"
+    },
+    {
+      "label": "Family reunification wait",
+      "quote": "requires the resident to have held a residence permit for **at least two years**",
+      "value": "2 years (15 months for some spouses)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=920&pagina=2&tabela=leis&nversao=&so_miolo=",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Changed by Law 61/2025; politically contested"
+    },
+    {
+      "label": "Permanent residence",
+      "quote": "After five years of temporary residence",
+      "value": "5 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=920&pagina=2&tabela=leis&nversao=&so_miolo=",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Foreigners law amended often"
+    },
+    {
+      "label": "Citizenship residence period",
+      "quote": "applicants must have lived legally in Portugal for at least **10 years**",
+      "value": "10 years (7 for CPLP/EU)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=614&tabela=leis",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Changed by Organic Law 1/2026"
+    }
+  ]
+}
