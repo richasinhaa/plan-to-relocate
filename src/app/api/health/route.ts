@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/db";
+import { smokeTest } from "@/lib/smoke";
 
 export const dynamic = "force-dynamic";
 
@@ -13,5 +14,8 @@ export async function GET() {
   } catch {
     // tables missing or database unreachable: reported below
   }
-  return Response.json({ ok: checks.database, checks }, { status: checks.database ? 200 : 503 });
+  // Until it passes once after a deploy, also render the key pages (see smoke.ts).
+  const smoke = checks.database ? await smokeTest() : { ok: false, checks: [] };
+  const ok = checks.database && smoke.ok;
+  return Response.json({ ok, checks, pages: smoke.checks.map(({ path, ok, status }) => ({ path, ok, status })) }, { status: ok ? 200 : 503 });
 }
