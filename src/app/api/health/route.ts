@@ -28,5 +28,8 @@ export async function GET() {
   } catch {
     // no report yet
   }
-  return Response.json({ ok, checks, version, contentImport, pages: smoke.checks.map(({ path, ok, status }) => ({ path, ok, status })) }, { status: ok ? 200 : 503 });
+  const byStatus = checks.database
+    ? Object.fromEntries((await prisma.article.groupBy({ by: ["status"], _count: true })).map((g) => [g.status, g._count]))
+    : null;
+  return Response.json({ ok, checks, version, contentImport, articles: byStatus, pages: smoke.checks.map(({ path, ok, status }) => ({ path, ok, status })) }, { status: ok ? 200 : 503 });
 }
