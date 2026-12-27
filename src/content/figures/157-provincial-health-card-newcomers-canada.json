@@ -1,0 +1,165 @@
+{
+  "article": "157-provincial-health-card-newcomers-canada",
+  "figures": [
+    {
+      "label": "OHIP waiting period",
+      "quote": "there is no longer a waiting period",
+      "value": "None",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Ontario removed the wait by regulation; could be reintroduced"
+    },
+    {
+      "label": "OHIP physical presence test",
+      "quote": "at least 153 of the first 183 days",
+      "value": "153 of first 183 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in Health Insurance Act regulation"
+    },
+    {
+      "label": "OHIP work permit condition",
+      "quote": "for an Ontario employer, for at least 6 months",
+      "value": "Full-time, 6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Regulation; rarely changes"
+    },
+    {
+      "label": "OHIP absence limit",
+      "quote": "more than 212 days in any 12-month period",
+      "value": "212 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Regulation; rarely changes"
+    },
+    {
+      "label": "OHIP appeal deadline",
+      "quote": "within 30 days of the committee's written decision",
+      "value": "30 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "HSARB appeal rule"
+    },
+    {
+      "label": "MSP wait period",
+      "quote": "the balance of the month in which you establish residence, plus two months",
+      "value": "Balance of month + 2 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set by Medicare Protection Act regulation; B.C. has changed it before"
+    },
+    {
+      "label": "MSP ICBC ID check age",
+      "quote": "aged 18 years and six months or older",
+      "value": "18 years 6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Enrolment process detail"
+    },
+    {
+      "label": "MSP deemed resident permit length",
+      "quote": "if the permit is valid for six months or more",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/are-you-eligible",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Eligibility rule"
+    },
+    {
+      "label": "AHCIP application window from abroad",
+      "quote": "provided you apply within three months",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.alberta.ca/ahcip-moving-to-alberta",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Alberta policy"
+    },
+    {
+      "label": "AHCIP temporary resident document validity",
+      "quote": "at least 6 months left before it expires",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.alberta.ca/ahcip-temporary-residents",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Alberta policy"
+    },
+    {
+      "label": "AHCIP temporary resident intended stay",
+      "quote": "intend to stay at least 12 consecutive months",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.alberta.ca/ahcip-temporary-residents",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Alberta policy"
+    },
+    {
+      "label": "AHCIP coverage extension",
+      "quote": "a first extension of cover of up to 90 days",
+      "value": "90 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.alberta.ca/ahcip-temporary-residents",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Alberta policy"
+    },
+    {
+      "label": "AHCIP processing time",
+      "quote": "processing can take up to 5 days",
+      "value": "Up to 5 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.alberta.ca/ahcip-how-to-apply",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Service standard; changes"
+    },
+    {
+      "label": "OHIP+ drug count",
+      "quote": "covers more than 5,900 medications",
+      "value": "5,900+ medications",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/learn-about-ohip-plus",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Formulary changes"
+    },
+    {
+      "label": "OHIP+ age limit",
+      "quote": "aged 24 or under",
+      "value": "24 and under",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/learn-about-ohip-plus",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Program rule"
+    },
+    {
+      "label": "IRCC wait warning",
+      "quote": "wait up to 3 months for public cover",
+      "value": "Up to 3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/new-life-canada/health-care/universal-system.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Federal guidance page"
+    }
+  ]
+}
