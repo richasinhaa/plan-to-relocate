@@ -68,6 +68,15 @@ export async function renderPin(opts: { title: string; category: string; country
           }}
         />
         <div style={{ position: "absolute", top: 0, left: 0, width: PIN_W, height: PIN_H, display: "flex", flexDirection: "column", justifyContent: "space-between", padding: "70px 72px 76px" }}>
+          <div style={{ display: "flex", flexDirection: "column" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: 18, marginBottom: 30 }}>
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 104, height: 104, borderRadius: 999, background: "white" }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={mark} width={84} height={70} alt="" />
+              </div>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={wordmark} height={50} width={236} alt="" />
+            </div>
           <div style={{ display: "flex" }}>
             <div style={{ display: "flex", alignItems: "center", background: "#EA580C", color: "white", fontWeight: 700, fontSize: 27, letterSpacing: 3, textTransform: "uppercase", padding: "15px 30px", borderRadius: 999, boxShadow: "0 10px 30px rgba(0,0,0,0.25)" }}>
               {opts.category}
@@ -78,21 +87,14 @@ export async function renderPin(opts: { title: string; category: string; country
               </div>
             )}
           </div>
+          </div>
           <div style={{ display: "flex", flexDirection: "column", width: PIN_W - 144 }}>
             <div style={{ display: "flex", width: 110, height: 10, borderRadius: 10, background: "#F59E0B", marginBottom: 34 }} />
             <div style={{ display: "flex", fontFamily: "Bricolage", fontWeight: 800, fontSize: size, lineHeight: 1.04, width: PIN_W - 144, flexWrap: "wrap", letterSpacing: -size * 0.025, color: "white", textShadow: "0 4px 24px rgba(0,0,0,0.35)" }}>
               {opts.title}
             </div>
-            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: 56, paddingTop: 36, borderTop: "2px solid rgba(255,255,255,0.18)" }}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-                <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 104, height: 104, borderRadius: 999, background: "white" }}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={mark} width={84} height={70} alt="" />
-                </div>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={wordmark} height={50} width={236} alt="" />
-              </div>
+            {/* Pinterest puts its "Visit site" button bottom left and "Save" top right, so the logo sits top left. */}
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "flex-end", marginTop: 56, paddingTop: 36, borderTop: "2px solid rgba(255,255,255,0.18)" }}>
               <div style={{ display: "flex", alignItems: "center", background: "white", color: "#06213D", fontWeight: 700, fontSize: 28, padding: "16px 30px", borderRadius: 999 }}>Read the guide →</div>
             </div>
           </div>
