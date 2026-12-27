@@ -37,7 +37,7 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
   const recent = new Map(last30.map((r) => [r.articleId, r._sum.views ?? 0]));
   if (sort === "views") articles.sort((x, y) => (recent.get(y.id) ?? 0) - (recent.get(x.id) ?? 0) || (total.get(y.id)?.views ?? 0) - (total.get(x.id)?.views ?? 0));
   return (
-    <AdminPage title="Articles" actions={<LinkButton href="/admin/articles/new/">New article</LinkButton>}>
+    <AdminPage title="Articles" actions={<div className="flex gap-2"><LinkButton href="/admin/articles/queue/" variant="secondary">Publish queue</LinkButton><LinkButton href="/admin/articles/new/">New article</LinkButton></div>}>
       <form className="mb-4 grid grid-cols-2 gap-2 text-sm sm:flex sm:flex-wrap">
         <input name="q" defaultValue={q} placeholder="Search titles" className="col-span-2 rounded-lg border border-slate-300 bg-white px-3 py-2.5 sm:py-2" />
         <Dropdown name="status" ariaLabel="Status" defaultValue={status ?? ""} options={[{ value: "", label: "All (excl. archived)" }, ...STATUSES.map((s) => ({ value: s, label: s.replace("_", " ").toLowerCase() }))]} className="rounded-lg px-3 py-2.5 sm:py-2" />

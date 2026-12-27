@@ -4,10 +4,11 @@ import { redirect } from "next/navigation";
 import type { ContentStatus, Pillar, SourceType } from "@prisma/client";
 import { prisma } from "@/lib/db";
 import { can, requireUser } from "@/lib/auth";
-import { audit, bool, countInternalLinks, json, optStr, reviewByFrom, SLUG_RE, str } from "@/lib/admin";
+import { audit, bool, json, optStr, reviewByFrom, SLUG_RE, str } from "@/lib/admin";
 import { slugify } from "@/lib/markdown";
+import { publishProblemsFor } from "@/lib/publish-checks";
 import { pingIndexNow } from "@/lib/indexnow";
-import { MIN_ARTICLES_FOR_HUB, MIN_ARTICLE_WORDS, PILLARS, pillarInfo } from "@/lib/site";
+import { MIN_ARTICLES_FOR_HUB, PILLARS, pillarInfo } from "@/lib/site";
 
 type SourceRow = { title: string; publisher: string; url: string; sourceType: string; accessedOn: string };
 type FaqRow = { q: string; a: string };
@@ -20,18 +21,7 @@ function fail(id: string | null, msg: string): never {
 async function publishProblems(articleId: string): Promise<string[]> {
   const a = await prisma.article.findUnique({ where: { id: articleId }, include: { sources: true, keyword: true, featuredImage: { select: { alt: true } } } });
   if (!a) return ["Article not found"];
-  const p: string[] = [];
-  if (!a.keyword) p.push("primary keyword");
-  if (!a.metaTitle || a.metaTitle.length > 60) p.push("meta title (1–60 characters)");
-  if (!a.metaDescription || a.metaDescription.length > 155) p.push("meta description (1–155 characters)");
-  if (a.sources.length < 3) p.push(`at least 3 sources (has ${a.sources.length})`);
-  else if (a.sources.filter((s) => s.sourceType === "OFFICIAL").length < 2) p.push("at least 2 official sources");
-  if (!a.featuredImage) p.push("a featured image");
-  else if (!a.featuredImage.alt.trim()) p.push("alt text on the featured image");
-  if (countInternalLinks(a.body) < 3) p.push("at least 3 internal links in the body");
-  const words = a.body.split(/\s+/).filter(Boolean).length;
-  if (words < MIN_ARTICLE_WORDS) p.push(`a fuller body (${words} of at least ${MIN_ARTICLE_WORDS} words)`);
-  return p;
+  return publishProblemsFor(a);
 }
 
 /** Byline used when no named author/reviewer is set: the site's editorial team (an organisation, not an invented person). */
