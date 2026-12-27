@@ -263,3 +263,28 @@ ${fits.map((c) => `${c.fit === "best" ? "BEST FIT" : "ALSO"}: ${c.route.name}\n 
 Unsubscribe: ${unsubscribeUrl(to)}`,
   };
 }
+
+/** One email of the short follow-up series after the quiz or visa finder report. */
+export function followUpEmail(to: string, name: string | null, step: { subject: string; intro: string; heading: string; links: Link[]; button: Link; outro: string }): Email {
+  return {
+    to,
+    subject: step.subject,
+    html: layout(to, `<p style="margin-top:0">${hi(name)}</p>
+<p>${esc(step.intro)}</p>
+<p style="margin:24px 0">${button(absoluteUrl(step.button.url), step.button.title)}</p>
+${step.links.length ? `${step.heading ? `<p style="margin:20px 0 4px"><b>${esc(step.heading)}</b></p>` : ""}<ul style="padding-left:18px;margin:0">${linkList(step.links)}</ul>` : ""}
+<p style="margin-top:22px">${esc(step.outro)}</p>
+<p style="margin-bottom:0">Happy planning,<br>The PlanToRelocate team</p>`),
+    text: `${first(name) ? `Hi ${first(name)},` : "Hi there,"}
+
+${step.intro}
+
+${step.button.title}: ${absoluteUrl(step.button.url)}
+${step.links.length ? `\n${step.heading ? `${step.heading}:\n` : ""}${step.links.map((l) => `- ${l.title}: ${absoluteUrl(l.url)}`).join("\n")}\n` : ""}
+${step.outro}
+
+The PlanToRelocate team
+
+Unsubscribe: ${unsubscribeUrl(to)}`,
+  };
+}

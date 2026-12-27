@@ -10,7 +10,7 @@ const TAX_COUNTRIES = new Set(COUNTRIES.map((c) => c.slug));
 const SHIP_COUNTRIES = new Set(DESTINATIONS.map((d) => d.slug));
 
 /** The rent calculator's default place for each destination country. */
-const RENT_PLACE: Record<string, string> = {
+export const RENT_PLACE: Record<string, string> = {
   "united-states": "us-ny", canada: "ca-on", "united-kingdom": "uk-eng", ireland: "ie", netherlands: "nl", germany: "de",
   portugal: "pt", australia: "au-nsw", singapore: "sg", "united-arab-emirates": "ae-dxb",
 };

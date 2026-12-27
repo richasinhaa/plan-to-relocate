@@ -118,7 +118,7 @@ export function VisaFinder({ initialCountry, signedIn = false }: { initialCountr
               </div>
               <Captcha reset={state} className="mt-2" />
               {state.error && <p role="alert" className="mt-2 text-sm text-red-700">{state.error}</p>}
-              <p className="mt-2 text-xs text-slate-500">You&apos;ll also get our occasional relocation newsletter. Unsubscribe any time. <Link href="/privacy-policy/" className="underline">Privacy policy</Link>.</p>
+              <p className="mt-2 text-xs text-slate-500">You&apos;ll also get a few emails with next steps for your move, and our occasional newsletter. Unsubscribe any time. <Link href="/privacy-policy/" className="underline">Privacy policy</Link>.</p>
             </form>
           )}
           {state.ok && (

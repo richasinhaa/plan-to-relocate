@@ -278,6 +278,16 @@ export async function requestSignIn(_prev: LeadState, fd: FormData): Promise<Lea
   return { ok: true, emailed };
 }
 
+/** Queues the short follow-up series. A failure here never stops the report itself from being sent. */
+async function followUpLater(email: string, kind: "quiz" | "visa", countries: string[]) {
+  try {
+    const { startFollowUp } = await import("@/lib/follow-up");
+    await startFollowUp(email, kind, countries);
+  } catch (err) {
+    console.error("follow-up not queued", err);
+  }
+}
+
 export type QuizState = { ok?: boolean; error?: string; emailed?: boolean };
 
 /** Sends the full "Where should I move?" report: every country ranked, with the reasons. Saved to the account too. */
@@ -305,6 +315,7 @@ export async function emailQuiz(_prev: QuizState, fd: FormData): Promise<QuizSta
   const { quizEmail } = await import("@/lib/email-templates");
   const emailed = await sendEmail(quizEmail(email, n.name!, ranked));
   if (emailed) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
+  await followUpLater(email, "quiz", ranked.slice(0, 3).map((c) => c.slug));
   await syncContact(email, n.name);
   return { ok: true, emailed };
 }
@@ -356,6 +367,7 @@ export async function emailVisa(_prev: QuizState, fd: FormData): Promise<QuizSta
   const { visaEmail } = await import("@/lib/email-templates");
   const emailed = await sendEmail(visaEmail(email, n.name!, answers.country, country, checked));
   if (emailed) await prisma.lead.update({ where: { id: lead.id }, data: { emailedAt: new Date() } });
+  await followUpLater(email, "visa", [answers.country]);
   await syncContact(email, n.name);
   return { ok: true, emailed };
 }
