@@ -11,69 +11,41 @@ const req = createRequire(new URL("package.json", root));
 const React = req("react");
 const { renderToStaticMarkup } = req("react-dom/server");
 const icons = req("lucide-react");
-export const emblem = `data:image/svg+xml;base64,${readFileSync(new URL("public/brand/plantorelocate-emblem.svg", root)).toString("base64")}`;
 
 /** A lucide icon as inline SVG. */
 export const icon = (name, size, color, stroke = 1.6) => renderToStaticMarkup(React.createElement(icons[name], { size, color, strokeWidth: stroke }));
 
 /** Colour and picture for each download's cover (keyed by the slug in src/lib/magnets.ts). */
 export const THEMES = {
-  "relocation-planner": { accent: "#ea580c", tint: "#ffedd5", icon: "MapPinned", stages: [0, 1, 2, 3] },
-  "documents-checklist": { accent: "#0369a1", tint: "#e0f2fe", icon: "FileCheck2", stages: [0, 1] },
-  "first-30-days-checklist": { accent: "#047857", tint: "#d1fae5", icon: "CalendarCheck2", stages: [3] },
-  "packing-shipping-checklist": { accent: "#b45309", tint: "#fef3c7", icon: "PackageOpen", stages: [1, 2] },
-  "renting-abroad-checklist": { accent: "#6d28d9", tint: "#ede9fe", icon: "KeyRound", stages: [1, 3] },
-  "moving-with-kids-checklist": { accent: "#be185d", tint: "#fce7f3", icon: "Backpack", stages: [0, 1, 2, 3] },
-  "moving-with-pets-checklist": { accent: "#0f766e", tint: "#ccfbf1", icon: "PawPrint", stages: [1, 2] },
-  "job-offer-abroad-checklist": { accent: "#4338ca", tint: "#e0e7ff", icon: "BriefcaseBusiness", stages: [0] },
+  "relocation-planner": { accent: "#ea580c", tint: "#ffedd5", icon: "MapPinned" },
+  "documents-checklist": { accent: "#0369a1", tint: "#e0f2fe", icon: "FileCheck2" },
+  "first-30-days-checklist": { accent: "#047857", tint: "#d1fae5", icon: "CalendarCheck2" },
+  "packing-shipping-checklist": { accent: "#b45309", tint: "#fef3c7", icon: "PackageOpen" },
+  "renting-abroad-checklist": { accent: "#e11d48", tint: "#ffe4e6", icon: "KeyRound" },
+  "moving-with-kids-checklist": { accent: "#a21caf", tint: "#fae8ff", icon: "Backpack" },
+  "moving-with-pets-checklist": { accent: "#0f766e", tint: "#ccfbf1", icon: "PawPrint" },
+  "job-offer-abroad-checklist": { accent: "#4338ca", tint: "#e0e7ff", icon: "BriefcaseBusiness" },
 };
 
-/**
- * The light cover page shared by every download: logo and page count, a big picture in the download's own colour
- * on a dotted flight path, the title, what's inside, and a card to write the reader's own move details on.
- */
-const STAGES = [["Plan", "Compass"], ["Prepare", "ClipboardList"], ["Move", "Plane"], ["Build a life", "Sprout"]];
-
-export function cover({ slug, kind, title, lede, fields, inside, pages, edition }) {
+/** The cover shared by every download: logo, page count, a big icon in the download's colour, the title and a card to write on. */
+export function cover({ slug, kind, title, fields, pages, edition }) {
   const t = THEMES[slug] ?? THEMES["relocation-planner"];
-  const plane = icon("Plane", 26, t.accent, 1.8);
   return `
 <section class="page cover" style="--accent:${t.accent};--tint:${t.tint}">
-  <div class="cover-bg"></div>
-  <svg class="route" viewBox="0 0 816 520" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M-20 470 C 180 380, 260 120, 520 150 S 780 60, 840 20" fill="none" stroke="${t.accent}" stroke-opacity=".35" stroke-width="2.2" stroke-dasharray="2 9" stroke-linecap="round"/>
-  </svg>
-  <span class="plane">${plane}</span>
+  <div class="blob b1"></div><div class="blob b2"></div>
   <div class="cover-top">
     <img class="cover-logo" src="${logo}" alt="PlanToRelocate" />
-    <span class="chip">${kind} · ${pages} pages</span>
+    <span class="chip">${pages} pages</span>
   </div>
-  <div class="art">
-    <div class="ring r3"></div><div class="ring r2"></div>
-    <div class="disc">${icon(t.icon, 92, t.accent, 1.5)}</div>
-  </div>
-  <div class="cover-main">
-    <div class="eyebrow"><span></span>${kind} · ${edition}</div>
-    <h1 class="cover-title">${title}</h1>
-    <p class="lede">${lede}</p>
-    ${inside.length ? `<div class="inside"><b>Inside</b>${inside.map((x) => `<span>${x}</span>`).join("")}</div>` : ""}
-  </div>
-  <div class="journey">
-    ${STAGES.map(([name, ic], i) => {
-      const on = t.stages.includes(i);
-      return `<div class="stage${on ? " on" : ""}"><span class="ic">${icon(ic, 20, on ? "#fff" : "#94a3b8", 1.8)}</span><span><small>Stage ${i + 1}</small>${name}</span></div>`;
-    }).join('<span class="arrow"></span>')}
-  </div>
+  <div class="disc">${icon(t.icon, 150, t.accent, 1.4)}</div>
+  <div class="eyebrow">${kind}</div>
+  <h1 class="cover-title">${title}</h1>
   <div class="card">
-    <div class="card-head"><img src="${emblem}" alt="" /> Your move</div>
     <div class="fields">${fields.map((f) => `<label>${f}<div class="field"></div></label>`).join("")}</div>
   </div>
-  <p class="fine">General information only: not legal, tax, financial or immigration advice. Rules, fees and processing times change, so always check the official source for your destination. Print and share for personal use. More guides and checklists at plantorelocate.com.</p>
+  <p class="fine">${edition} · General information only, not legal, tax, financial or immigration advice. plantorelocate.com</p>
 </section>`;
 }
-
-/** Section titles of the pages after the cover, for the cover's "Inside" line. */
-export const titlesOf = (pages) => pages.map((h) => /<h1>([^<]+)<\/h1>/.exec(h)?.[1]).filter(Boolean);
 
 export const box = (t, sub = "") => `<li><span class="cb"></span><span>${t}${sub ? `<small>${sub}</small>` : ""}</span></li>`;
 export const list = (items) => `<ul class="checks">${items.map((i) => (Array.isArray(i) ? box(i[0], i[1]) : box(i))).join("")}</ul>`;
@@ -129,45 +101,22 @@ table.toc td:last-child{text-align:right;color:#64748b}
 .tip{margin-top:.25in;background:#fff7ed;border-left:4px solid #f97316;padding:.12in .16in;border-radius:6px;font-size:9.5pt}
 .small{font-size:8.5pt;color:#64748b}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:.35in}
-.cover{background:#fffaf4;display:flex;flex-direction:column;padding:.55in .65in .5in}
-.cover-bg{position:absolute;inset:0;z-index:0;background:
-  radial-gradient(circle at 86% 22%,var(--tint) 0,transparent 46%),
-  radial-gradient(circle at 0% 100%,var(--tint) 0,transparent 40%),
-  radial-gradient(circle at 10% 30%,#e0f2fe 0,transparent 30%),
-  radial-gradient(circle,#0b223922 1px,transparent 1.4px) 0 0/.22in .22in}
+.cover{background:var(--tint);display:flex;flex-direction:column;padding:.6in .7in .5in}
 .cover>*{position:relative;z-index:1}
-.route{position:absolute!important;left:0;top:0;width:8.5in;height:5.4in;z-index:0!important}
-.plane{position:absolute!important;left:5.1in;top:1.42in;transform:rotate(-12deg)}
+.blob{position:absolute!important;border-radius:50%;z-index:0!important}
+.b1{width:7in;height:7in;right:-2.6in;top:-1.6in;background:radial-gradient(circle,#ffffffd9 0,#ffffff00 70%)}
+.b2{width:5in;height:5in;left:-2in;bottom:-1.8in;background:radial-gradient(circle,#ffffffb3 0,#ffffff00 70%)}
 .cover-top{display:flex;justify-content:space-between;align-items:center}
-.cover-logo{height:.46in}
-.chip{font-size:8.5pt;font-weight:700;letter-spacing:.04em;color:var(--accent);background:#fff;border:1.2px solid var(--accent);border-radius:999px;padding:.05in .14in}
-.art{position:absolute!important;right:.55in;top:1.55in;width:2.5in;height:2.5in}
-.art .disc{position:absolute;inset:.45in;border-radius:50%;background:linear-gradient(150deg,#fff,var(--tint));box-shadow:0 18px 40px -18px var(--accent),inset 0 0 0 1.5px #fff;display:flex;align-items:center;justify-content:center}
-.art .ring{position:absolute;border-radius:50%;border:1.5px dashed var(--accent);opacity:.28}
-.art .r2{inset:.2in}.art .r3{inset:-.05in;border-style:solid;opacity:.1}
-.cover-main{margin-top:1.45in;max-width:4.75in}
-.eyebrow{color:var(--accent);letter-spacing:.16em;text-transform:uppercase;font-weight:700;font-size:9pt;display:flex;align-items:center;gap:.1in}
-.eyebrow span{width:.35in;height:2.5px;border-radius:2px;background:var(--accent)}
-.cover-title{font-size:44pt;line-height:1.02;margin:.14in 0 .18in;color:#021e39;letter-spacing:-.02em}
-.lede{font-size:12.5pt;line-height:1.5;color:#334155}
-.inside{margin-top:.22in;display:flex;flex-wrap:wrap;gap:.06in;align-items:center;font-size:8.5pt}
-.inside b{font-size:7.5pt;letter-spacing:.14em;text-transform:uppercase;color:#64748b;margin-right:.04in}
-.inside span{background:#fff;border:1px solid #e2e8f0;border-radius:999px;padding:.03in .11in;color:#0b2239;font-weight:600}
-.journey{margin-top:auto;display:flex;align-items:center;gap:.08in;margin-bottom:.22in}
-.stage{flex:1;display:flex;align-items:center;gap:.08in;background:#ffffffcc;border:1px solid #e2e8f0;border-radius:.14in;padding:.09in .1in;font-weight:700;font-size:9.5pt;color:#94a3b8}
-.stage small{display:block;font-size:6.5pt;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#cbd5e1}
-.stage .ic{flex:none;width:.36in;height:.36in;border-radius:50%;background:#f1f5f9;display:flex;align-items:center;justify-content:center}
-.stage.on{border-color:var(--accent);color:#021e39;background:#fff;box-shadow:0 10px 24px -16px var(--accent)}
-.stage.on small{color:var(--accent)}
-.stage.on .ic{background:var(--accent)}
-.arrow{flex:none;width:.12in;height:1.5px;background:#cbd5e1}
-.card{margin-bottom:.22in;background:#fff;border:1px solid #f1e4d6;border-radius:.2in;padding:.2in .26in .24in;box-shadow:0 20px 44px -30px #021e39}
-.card-head{display:flex;align-items:center;gap:.08in;font-family:Bricolage,Inter,sans-serif;font-weight:700;font-size:12pt;color:#021e39}
-.card-head img{height:.26in}
-.cover .fields{margin-top:.12in;gap:.14in .32in}
+.cover-logo{height:.5in}
+.chip{font-size:11pt;font-weight:800;color:#fff;background:var(--accent);border-radius:999px;padding:.07in .2in}
+.disc{margin:.85in 0 0;width:2.9in;height:2.9in;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 60px -28px var(--accent)}
+.eyebrow{margin-top:.5in;color:var(--accent);letter-spacing:.18em;text-transform:uppercase;font-weight:800;font-size:13pt}
+.cover-title{font-size:64pt;line-height:.98;margin:.12in 0 0;color:#021e39;letter-spacing:-.025em;max-width:7in}
+.card{margin-top:auto;margin-bottom:.2in;background:#fff;border-radius:.22in;padding:.12in .28in .24in}
+.cover .fields{margin-top:0;gap:.1in .34in}
 .cover .fields label{color:#64748b;font-size:7.5pt}
 .cover .field{border-color:var(--accent);border-bottom-width:1.2px;height:.3in}
-.fine{font-size:7.3pt;color:#64748b;line-height:1.4}
+.fine{font-size:7.5pt;color:#475569}
 `;
 
 export const doc = (title, pages) =>

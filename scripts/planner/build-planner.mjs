@@ -3,7 +3,7 @@
 // Content is deliberately general: no figures, fees or rules that could go out of date.
 import { mkdirSync } from "node:fs";
 import { createRequire } from "node:module";
-import { cover, doc, lines, list, page as kitPage, render, root, table, titlesOf } from "./kit.mjs";
+import { cover, doc, lines, list, page as kitPage, render, root, table } from "./kit.mjs";
 
 // Playwright is not a project dependency: use the copy installed on the machine.
 const { chromium } = createRequire(import.meta.url)("playwright");
@@ -14,7 +14,7 @@ const page = (title, kicker, body, n) => kitPage(title, kicker, body, n, `planto
 const pages = [];
 let n = 1;
 
-// 1. Cover: filled in at the end, once the pages it lists exist.
+// 1. Cover: filled in at the end, once the page count is known.
 pages.push("");
 n++;
 
@@ -216,9 +216,7 @@ pages[0] = cover({
   slug: "relocation-planner",
   kind: "Workbook",
   title: "The Relocation Planner",
-  lede: "A printable workbook to plan an international move step by step: the decision, the paperwork, the budget, the move itself and your first weeks in a new country.",
   fields: ["Moving from", "Moving to", "Target moving date", "Who is moving"],
-  inside: titlesOf(pages.slice(1)).filter((t) => t !== "How to use this planner").slice(0, 7),
   pages: pages.length,
   edition: EDITION,
 });

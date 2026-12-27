@@ -4,13 +4,13 @@
 // Content is deliberately general: no figures, fees or rules that could go out of date.
 import { mkdirSync } from "node:fs";
 import { createRequire } from "node:module";
-import { cover as kitCover, doc, lines, list, page, render, root, table, titlesOf } from "./kit.mjs";
+import { cover as kitCover, doc, lines, list, page, render, root, table } from "./kit.mjs";
 
 const { chromium } = createRequire(import.meta.url)("playwright");
 const EDITION = "2027 edition";
 
 // The cover is filled in once the other pages exist (it lists them): see the loop at the end.
-const cover = (_kind, title, lede, fields) => ({ cover: { title, lede, fields } });
+const cover = (_kind, title, _lede, fields) => ({ cover: { title, fields } });
 
 const CHECKLISTS = [
   {
@@ -290,7 +290,7 @@ for (const c of CHECKLISTS) {
   const built = c.build(p);
   const rest = built.filter((x) => typeof x === "string");
   const front = built.find((x) => typeof x === "object").cover;
-  const pages = [kitCover({ slug: c.slug, kind: "Checklist", ...front, inside: titlesOf(rest), pages: rest.length + 1, edition: EDITION }), ...rest];
+  const pages = [kitCover({ slug: c.slug, kind: "Checklist", ...front, pages: rest.length + 1, edition: EDITION }), ...rest];
   const out = new URL(`private/downloads/plantorelocate-${c.slug}.pdf`, root).pathname;
   await render(browser, doc(`${c.title}, PlanToRelocate`, pages), out, new URL(`public/downloads/covers/${c.slug}.webp`, root).pathname);
   console.log(`Wrote ${out} (${pages.length} pages)`);
