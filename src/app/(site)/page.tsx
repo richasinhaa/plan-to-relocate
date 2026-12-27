@@ -137,6 +137,8 @@ export default async function HomePage() {
   ].filter((s) => s.value > 0);
 
   const hero = images.hero;
+  /** Extra classes for hero text sitting on the dark photo overlay (below lg). */
+  const onPhoto = (cls: string) => (hero ? cls : "");
   const destinationJourneys = series.filter((j) => j.kind === "destination");
   // Each country journey's card photo: the image chosen for its first country in admin.
   const journeyCards = destinationJourneys.map((j) => ({ ...j, image: images[`country:${CLUSTERS.find((c) => c.slug === j.slug)?.countries?.[0]}`] ?? null }));
@@ -151,7 +153,7 @@ export default async function HomePage() {
             <div className="absolute inset-0 lg:left-[30%]">
               <Image src={hero.url} alt="" fill priority sizes="(min-width: 1024px) 70vw, 100vw" className="object-cover object-right" />
             </div>
-            <div className="absolute inset-0 bg-linear-to-b from-[#f4f7fb]/95 via-[#f4f7fb]/85 to-[#f4f7fb]/70 lg:bg-linear-to-r lg:from-[#f4f7fb] lg:from-30% lg:via-[#f4f7fb]/80 lg:via-45% lg:to-transparent lg:to-70%" />
+            <div className="absolute inset-0 bg-linear-to-b from-navy-950/90 via-navy-950/80 to-navy-950/80 lg:bg-linear-to-r lg:from-[#f4f7fb] lg:from-30% lg:via-[#f4f7fb]/80 lg:via-45% lg:to-transparent lg:to-70%" />
           </div>
         ) : (
           <div aria-hidden className="absolute inset-0 -z-10">
@@ -202,10 +204,10 @@ export default async function HomePage() {
 
         <Container className="pb-8 pt-7 sm:pb-14 sm:pt-20">
           <div className="max-w-2xl">
-            <div className="text-xs font-bold uppercase tracking-[0.14em] text-navy-700 sm:text-sm">The international relocation platform</div>
+            <div className={`text-xs font-bold uppercase tracking-[0.14em] text-navy-700 sm:text-sm ${onPhoto("max-lg:text-orange-300")}`}>The international relocation platform</div>
             {/* The hero headline stays the same: change the description below if the offer changes, never the headline. */}
-            <h1 className="mt-3 text-[2.35rem] font-bold leading-[1.04] tracking-tight text-navy-950 sm:text-6xl">Plan, move and settle abroad with confidence</h1>
-            <p className="mt-4 max-w-xl text-[1.05rem] leading-relaxed text-slate-700 sm:mt-5 sm:text-lg">
+            <h1 className={`mt-3 text-[2.35rem] font-bold leading-[1.04] tracking-tight text-navy-950 sm:text-6xl ${onPhoto("max-lg:text-white")}`}>Plan, move and settle abroad with confidence</h1>
+            <p className={`mt-4 max-w-xl text-[1.05rem] leading-relaxed text-slate-700 sm:mt-5 sm:text-lg ${onPhoto("max-lg:text-slate-100")}`}>
               Practical guides, official cost figures, calculators and checked services, with a step-by-step journey from deciding where to go to settling in.
             </p>
             {series.length > 0 && (
@@ -231,7 +233,7 @@ export default async function HomePage() {
 
             {destinationJourneys.length > 0 ? (
               <div className="mt-4 flex flex-wrap items-center gap-1.5 text-sm sm:gap-2">
-                <span className="font-semibold text-navy-900 max-sm:w-full max-sm:text-xs max-sm:uppercase max-sm:tracking-[0.12em] max-sm:text-slate-500">Country journeys:</span>
+                <span className={`font-semibold text-navy-900 max-sm:w-full max-sm:text-xs max-sm:uppercase max-sm:tracking-[0.12em] ${hero ? "max-lg:text-slate-200" : "max-sm:text-slate-500"}`}>Country journeys:</span>
                 {destinationJourneys.slice(0, 7).map((j) => (
                   <Link key={j.slug} href={`/guides/${j.slug}/`} className="rounded-full border border-slate-200 bg-white/90 px-3 py-1.5 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
                     <span className="sm:hidden">{journeyShort(j.name).split(" ")[0]}</span>
@@ -241,7 +243,7 @@ export default async function HomePage() {
               </div>
             ) : countries.length > 0 && (
               <div className="mt-4 flex flex-wrap items-center gap-2 text-sm">
-                <span className="font-semibold text-navy-900">Popular:</span>
+                <span className={`font-semibold text-navy-900 ${onPhoto("max-lg:text-white")}`}>Popular:</span>
                 {countries.slice(0, 6).map((c) => (
                   <Link key={c.slug} href={`/countries/${c.slug}/`} className="rounded-full border border-slate-200 bg-white/90 px-3 py-1 font-medium text-navy-900 transition hover:border-orange-300 hover:text-orange-700">
                     {COUNTRY_SHORT[c.slug] ?? c.name}
