@@ -85,7 +85,14 @@ export async function renderPin(opts: { title: string; category: string; country
             </div>
             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: 56, paddingTop: 36, borderTop: "2px solid rgba(255,255,255,0.18)" }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={wordmark} height={58} width={274} alt="" />
+              <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 104, height: 104, borderRadius: 999, background: "white" }}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={mark} width={84} height={70} alt="" />
+                </div>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={wordmark} height={50} width={236} alt="" />
+              </div>
               <div style={{ display: "flex", alignItems: "center", background: "white", color: "#06213D", fontWeight: 700, fontSize: 28, padding: "16px 30px", borderRadius: 999 }}>Read the guide →</div>
             </div>
           </div>
