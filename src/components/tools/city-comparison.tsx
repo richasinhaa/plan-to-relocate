@@ -1,6 +1,6 @@
 "use client";
 
-import { useCurrency } from "@/components/currency";
+import { usePrefCurrency } from "@/components/currency";
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ChevronDown } from "lucide-react";
@@ -30,13 +30,12 @@ export function CityComparison({
   initialA?: string;
   initialB?: string;
 }) {
-  const { pref } = useCurrency();
   const router = useRouter();
   const [a, setA] = useState(initialA ?? cities[0]?.slug ?? "");
   const [b, setB] = useState(initialB ?? cities[1]?.slug ?? "");
   const ca = cities.find((c) => c.slug === a);
   const cb = cities.find((c) => c.slug === b);
-  const [currency, setCurrency] = useState(() => pref ?? ca?.currency ?? "USD");
+  const [currency, setCurrency] = usePrefCurrency(ca?.currency ?? "USD");
 
   const allRows = useMemo(() => (ca && cb ? compareCities(ca.figures, cb.figures, currency, rates) : []), [ca, cb, currency, rates]);
   const [showAll, setShowAll] = useState(false);

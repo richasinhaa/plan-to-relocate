@@ -1,6 +1,6 @@
 "use client";
 
-import { useCurrency } from "@/components/currency";
+import { usePrefCurrency } from "@/components/currency";
 import { useMemo, useState } from "react";
 import { EmailResults } from "./email-results";
 import { Plus, Trash2 } from "lucide-react";
@@ -20,8 +20,7 @@ const DEFAULT_COSTS: Cost[] = [
 ];
 
 export function RelocationBudgetPlanner() {
-  const { pref } = useCurrency();
-  const [currency, setCurrency] = useState(() => pref ?? "GBP");
+  const [currency, setCurrency] = usePrefCurrency("GBP");
   const [costs, setCosts] = useState<Cost[]>(DEFAULT_COSTS);
   const [rent, setRent] = useState<number | "">("");
   const [deposit, setDeposit] = useState<number | "">(1);

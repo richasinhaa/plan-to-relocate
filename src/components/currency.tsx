@@ -25,6 +25,18 @@ export function CurrencyProvider({ initial, rates, children }: { initial: string
 
 export const useCurrency = () => useContext(CurrencyCtx);
 
+/** A calculator's own currency that starts in the visitor's choice and follows it when they change it in the header or menu. */
+export function usePrefCurrency(fallback: string) {
+  const { pref } = useCurrency();
+  const [currency, setCurrency] = useState(pref ?? fallback);
+  const [seen, setSeen] = useState(pref);
+  if (pref !== seen) {
+    setSeen(pref);
+    if (pref) setCurrency(pref);
+  }
+  return [currency, setCurrency] as const;
+}
+
 /** The amount in the visitor's chosen currency, or null when none is chosen, it's the same currency or no rate exists. */
 export function useInPref() {
   const { pref, rates } = useCurrency();
