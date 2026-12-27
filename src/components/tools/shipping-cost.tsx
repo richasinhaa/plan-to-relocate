@@ -1,5 +1,6 @@
 "use client";
 
+import { useCurrency } from "@/components/currency";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Ban, Box, Car, CircleCheck, FileText, Leaf, Plus, ShieldCheck, Trophy, X } from "lucide-react";
@@ -38,6 +39,7 @@ function Toggle<T extends string>({ value, onChange, options, label }: { value: 
 }
 
 export function ShippingCost({ initialCountry = "united-kingdom" }: { initialCountry?: string }) {
+  const { pref } = useCurrency();
   const router = useRouter();
   const [to, setTo] = useState(initialCountry);
   const dest = DESTINATIONS.find((d) => d.slug === to) ?? DESTINATIONS[0];
@@ -45,7 +47,7 @@ export function ShippingCost({ initialCountry = "united-kingdom" }: { initialCou
   const [rooms, setRooms] = useState<number | "">("");
   const [volume, setVolume] = useState<number | "">("");
   const [unit, setUnit] = useState<"m3" | "ft3">("m3");
-  const [currency, setCurrency] = useState("USD");
+  const [currency, setCurrency] = useState(() => pref ?? "USD");
   const [value, setValue] = useState<number | "">("");
   const [quotes, setQuotes] = useState<QuoteInput[]>([blank(0), blank(1)]);
   const money = (v: number) => formatMoney(v, currency);

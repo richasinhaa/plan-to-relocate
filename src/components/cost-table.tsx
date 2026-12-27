@@ -1,3 +1,4 @@
+import { Approx } from "@/components/currency";
 import type { CostItem, CostItemDefinition } from "@prisma/client";
 import { Badge } from "@/components/ui";
 import { CATEGORY_LABELS } from "@/lib/site";
@@ -32,6 +33,7 @@ export function CostTable({ figures }: { figures: Fig[] }) {
                   </div>
                   <div className="tabular text-lg font-semibold text-navy-900 sm:text-right">
                     {formatMoney(Number(f.value), f.currencyCode)}
+                    <div><Approx value={Number(f.value)} currency={f.currencyCode} /></div>
                     {f.valueLow && f.valueHigh && (
                       <div className="text-xs font-normal text-slate-500">
                         range {formatMoney(Number(f.valueLow), f.currencyCode)}–{formatMoney(Number(f.valueHigh), f.currencyCode)}

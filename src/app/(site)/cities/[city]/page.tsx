@@ -1,3 +1,4 @@
+import { Approx } from "@/components/currency";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LeadCta } from "@/components/lead-cta";
@@ -101,7 +102,7 @@ export default async function CityPage({ params }: Props) {
                   {figures.slice(0, 6).map((f) => (
                     <li key={f.id} className="flex items-baseline justify-between gap-4 py-2.5">
                       <span className="text-slate-700">{f.definition.label}</span>
-                      <span className="tabular font-semibold">{formatMoney(Number(f.value), f.currencyCode)}</span>
+                      <span className="tabular text-right font-semibold">{formatMoney(Number(f.value), f.currencyCode)}<Approx value={Number(f.value)} currency={f.currencyCode} className="block text-xs font-normal text-slate-500" /></span>
                     </li>
                   ))}
                 </ul>

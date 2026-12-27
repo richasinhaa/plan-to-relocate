@@ -1,5 +1,6 @@
 "use client";
 
+import { Approx } from "@/components/currency";
 import { useMemo, useState } from "react";
 import { CircleAlert, CircleCheck, Landmark, ShieldCheck, Wallet } from "lucide-react";
 import { Dropdown } from "@/components/dropdown";
@@ -130,6 +131,7 @@ export function RentAffordability({ initialPlace = "uk-eng" }: { initialPlace?: 
                 <>
                   <div className="text-sm text-slate-300">Rent within the official {r.benchmarkPct}% benchmark</div>
                   <div className="mt-1 text-4xl font-bold tabular-nums">{money(r.maxRent)}<span className="text-lg font-medium text-slate-300"> a month</span></div>
+                  {r.maxRent !== null && <Approx value={r.maxRent} currency={cur} className="block text-sm text-slate-300" />}
                   <p className="mt-2 text-sm text-slate-300">{num(utilities) ? `After ${money(num(utilities))} of utilities. ` : ""}{place.benchmark!.text}</p>
                   {!r.basisMatches && <p className="mt-2 rounded-xl bg-white/10 p-3 text-sm text-amber-200">This benchmark is measured on income {place.benchmark!.income === "net" ? "after tax" : "before tax"}. Switch the toggle and enter that figure for the exact test.</p>}
                 </>
@@ -160,7 +162,7 @@ export function RentAffordability({ initialPlace = "uk-eng" }: { initialPlace?: 
                   {r.extras.map((e) => (
                     <div key={e.label} className="flex justify-between py-2"><dt className="text-slate-600">{e.label}</dt><dd className="font-semibold tabular-nums">{money(e.amount)}</dd></div>
                   ))}
-                  <div className="flex justify-between pt-3 text-base"><dt className="font-semibold text-navy-900">Total</dt><dd className="font-bold tabular-nums text-navy-950">{money(r.upfront)}</dd></div>
+                  <div className="flex justify-between pt-3 text-base"><dt className="font-semibold text-navy-900">Total</dt><dd className="text-right font-bold tabular-nums text-navy-950">{money(r.upfront)}<Approx value={r.upfront} currency={cur} className="block text-xs font-normal text-slate-500" /></dd></div>
                 </dl>
                 {r.monthlyFees > 0 && <p className="mt-3 text-sm text-slate-600">Plus {money(r.monthlyFees)} a month in the {(place.fees.monthly as { label: string }[])[0].label}.</p>}
                 {r.overCap && <p className="mt-3 rounded-xl bg-red-50 p-3 text-sm text-red-800">The law here caps the deposit at {cap} {unit}&apos; rent. A landlord asking for more is breaking the rules: check the official source below.</p>}

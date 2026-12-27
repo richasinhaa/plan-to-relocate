@@ -1,5 +1,6 @@
 "use client";
 
+import { useCurrency } from "@/components/currency";
 import type { ReactNode } from "react";
 import { SUPPORTED_CURRENCIES } from "@/lib/tools/currency";
 import { Dropdown } from "@/components/dropdown";
@@ -41,11 +42,13 @@ export function NumberField({
   );
 }
 
+/** A calculator's currency. Changing it also becomes the visitor's currency across the site. */
 export function CurrencySelect({ value, onChange, label = "Currency" }: { value: string; onChange: (v: string) => void; label?: string }) {
+  const { setPref } = useCurrency();
   return (
     <div className="block">
       <span className="text-sm font-medium text-navy-900">{label}</span>
-      <Dropdown ariaLabel={label} value={value} onChange={onChange} options={SUPPORTED_CURRENCIES.map((c) => ({ value: c, label: c }))} />
+      <Dropdown ariaLabel={label} value={value} onChange={(v) => { onChange(v); setPref(v); }} options={SUPPORTED_CURRENCIES.map((c) => ({ value: c, label: c }))} />
     </div>
   );
 }

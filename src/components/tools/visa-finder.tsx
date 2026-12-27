@@ -1,5 +1,6 @@
 "use client";
 
+import { Approx } from "@/components/currency";
 import Link from "next/link";
 import { useTrackWhen } from "@/lib/track";
 import { Spinner } from "@/components/spinner";
@@ -213,7 +214,7 @@ function RouteCard({ c, unlocked, first }: { c: Checked; unlocked: boolean; firs
             <div className="grid gap-0.5 sm:grid-cols-[9rem_1fr] sm:gap-3">
               <dt className="font-semibold text-navy-900">Main fees</dt>
               <dd className="text-slate-600">
-                <ul className="space-y-0.5">{r.fees.map((f) => <li key={f.label}><span className="font-semibold tabular-nums text-navy-900">{formatMoney(f.amount, f.currency)}</span> {f.label}</li>)}</ul>
+                <ul className="space-y-0.5">{r.fees.map((f) => <li key={f.label}><span className="font-semibold tabular-nums text-navy-900">{formatMoney(f.amount, f.currency)}<Approx value={f.amount} currency={f.currency} /></span> {f.label}</li>)}</ul>
               </dd>
             </div>
           )}

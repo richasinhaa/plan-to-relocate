@@ -1,5 +1,6 @@
 "use client";
 
+import { CurrencyPicker } from "@/components/currency";
 import { Logo } from "./logo";
 import { BackButton } from "./back-button";
 import Link from "next/link";
@@ -151,6 +152,9 @@ export function HeaderNav({ menus, about = [], legal = [], signedIn = false }: {
         </nav>
 
         <div className="ml-auto flex shrink-0 items-center gap-0.5 sm:gap-2">
+          <div className="hidden xl:block">
+            <CurrencyPicker compact className="rounded-full border-transparent bg-transparent px-3 py-2 text-sm font-semibold text-navy-900 hover:bg-slate-100" />
+          </div>
           <Link href="/search/" aria-label="Search" className={`rounded-full text-navy-900 transition hover:bg-slate-100 ${signedIn ? "hidden p-2 min-[400px]:inline-flex sm:p-2.5" : "p-2.5"}`}>
             <Search className="h-5 w-5" />
           </Link>
@@ -204,6 +208,11 @@ export function HeaderNav({ menus, about = [], legal = [], signedIn = false }: {
                 </span>
                 <ArrowRight className="h-4 w-4 shrink-0 text-slate-400" aria-hidden />
               </Link>
+
+              <div className="mt-3 flex items-center justify-between gap-3 rounded-2xl border border-slate-200 px-3.5 py-2">
+                <span className="text-sm font-semibold text-navy-900">Show prices in</span>
+                <CurrencyPicker className="w-40 rounded-xl px-3 py-2 text-sm" />
+              </div>
 
               {/* The things people come back for, one tap away. */}
               <div className="mt-3 grid grid-cols-3 gap-2">

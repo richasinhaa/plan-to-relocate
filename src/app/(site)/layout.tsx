@@ -1,5 +1,8 @@
 import { Suspense } from "react";
-import { headers } from "next/headers";
+import { cookies, headers } from "next/headers";
+import { CurrencyProvider } from "@/components/currency";
+import { CURRENCY_COOKIE, validCurrency } from "@/lib/currency-pref";
+import { latestRates } from "@/lib/data";
 import { NavProgress } from "@/components/nav-progress";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
@@ -15,8 +18,11 @@ export const dynamic = "force-dynamic";
 export default async function SiteLayout({ children }: { children: React.ReactNode }) {
   const h = await headers();
   const path = h.get("x-pathname") ?? "/";
+  const currency = validCurrency((await cookies()).get(CURRENCY_COOKIE)?.value);
+  // Exchange rates for the "≈ in your currency" figures; the page still renders without them.
+  const rates = await latestRates().catch(() => []);
   return (
-    <>
+    <CurrencyProvider initial={currency} rates={rates}>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2">
         Skip to content
       </a>
@@ -47,6 +53,6 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
           contactPoint: { "@type": "ContactPoint", contactType: "customer support", url: absoluteUrl("/contact/") },
         }}
       />
-    </>
+    </CurrencyProvider>
   );
 }

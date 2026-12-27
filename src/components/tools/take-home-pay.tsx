@@ -1,5 +1,6 @@
 "use client";
 
+import { Approx, useCurrency } from "@/components/currency";
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Globe2, Info } from "lucide-react";
@@ -38,6 +39,7 @@ function acrossCountries(gross: number, cur: string, rates: Rate[]) {
 }
 
 export function TakeHomePay({ initialCountry = "united-states", rates }: { initialCountry?: string; rates: Rate[] }) {
+  const { pref } = useCurrency();
   const router = useRouter();
   const [slug, setSlug] = useState(initialCountry);
   const c = COUNTRIES.find((x) => x.slug === slug) ?? COUNTRIES[0];
@@ -59,6 +61,8 @@ export function TakeHomePay({ initialCountry = "united-states", rates }: { initi
   const r = useMemo(() => takeHome(slug, gross, region, extra), [slug, gross, region, extra]);
 
   const across = acrossCountries(gross, c.currency, rates);
+  // The comparison is shown in the visitor's chosen currency when they have one.
+  const show = pref ?? c.currency;
 
   const per = c.payments && c.payments !== 12 ? c.payments : 12;
   const rows = r
@@ -113,6 +117,7 @@ export function TakeHomePay({ initialCountry = "united-states", rates }: { initi
               <div className="mt-1 flex flex-wrap items-baseline gap-x-3">
                 <span className="font-display text-4xl font-bold tracking-tight sm:text-5xl">{money(r.net / 12)}</span>
                 <span className="text-slate-300">a month</span>
+                <Approx value={r.net / 12} currency={c.currency} className="text-sm text-slate-300" />
               </div>
               <div className="mt-1 text-slate-300">
                 {money(r.net)} a year{per !== 12 ? ` · ${money(r.net / per)} in each of ${per} payments` : ""}
@@ -168,7 +173,7 @@ export function TakeHomePay({ initialCountry = "united-states", rates }: { initi
                   <Globe2 className="h-4 w-4 text-orange-600" aria-hidden /> The same salary in each country
                 </h2>
                 <p className="mt-1 text-xs text-slate-500">
-                  {money(gross)} converted at our latest exchange rates, take-home shown in {c.currency}. US uses Texas, Canada Ontario, the UK England.
+                  {money(gross)} converted at our latest exchange rates, take-home shown in {convert(1, c.currency, show, rates) === null ? c.currency : show}. US uses Texas, Canada Ontario, the UK England.
                 </p>
                 <ul className="mt-4 space-y-2.5">
                   {across.map((x) => (
@@ -177,7 +182,7 @@ export function TakeHomePay({ initialCountry = "united-states", rates }: { initi
                         <div className="flex items-baseline justify-between gap-3 text-sm">
                           <span className={`font-medium ${x.slug === slug ? "text-orange-700" : "text-navy-900 group-hover:text-orange-700"}`}>{x.name}</span>
                           <span className="tabular-nums text-slate-700">
-                            ≈{money(x.net / 12)}<span className="text-xs text-slate-400"> /mo</span>
+                            ≈{money((convert(x.net, c.currency, show, rates) ?? x.net) / 12, convert(x.net, c.currency, show, rates) === null ? c.currency : show)}<span className="text-xs text-slate-400"> /mo</span>
                           </span>
                         </div>
                         <div className="mt-1 h-2 overflow-hidden rounded-full bg-slate-100">

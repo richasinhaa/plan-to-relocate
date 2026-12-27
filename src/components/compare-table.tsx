@@ -1,3 +1,4 @@
+import { Approx } from "@/components/currency";
 import { CATEGORY_LABELS } from "@/lib/site";
 import { formatDate, formatMoney } from "@/lib/format";
 import { convert, type Rate } from "@/lib/tools/currency";
@@ -63,10 +64,12 @@ export function CompareTable({ a, b, rates }: { a: CityFigures; b: CityFigures; 
                 </td>
                 <td className="px-4 py-2.5">
                   {formatMoney(fa.value, fa.currency)}
+                  <Approx value={fa.value} currency={fa.currency} className="block text-xs text-slate-500" />
                   <div className="text-xs text-slate-500">{src(fa)}</div>
                 </td>
                 <td className="px-4 py-2.5">
                   {formatMoney(fb.value, fb.currency)}
+                  <Approx value={fb.value} currency={fb.currency} className="block text-xs text-slate-500" />
                   <div className="text-xs text-slate-500">{src(fb)}</div>
                 </td>
                 <td className="px-4 py-2.5">{bInA === null ? <span className="text-slate-400">n/a</span> : `≈ ${formatMoney(bInA, fa.currency)}`}</td>
