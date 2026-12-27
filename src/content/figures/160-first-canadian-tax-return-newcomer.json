@@ -1,0 +1,175 @@
+{
+  "article": "160-first-canadian-tax-return-newcomer",
+  "figures": [
+    {
+      "label": "Filing deadline for 2026 arrivals",
+      "quote": "your first return is due on April 30, 2027",
+      "value": "April 30, 2027",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Deadline moves on to the next tax year after April 30, 2027"
+    },
+    {
+      "label": "Self-employed filing deadline",
+      "quote": "the filing deadline is June 15",
+      "value": "June 15",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-30",
+      "why": "Long-standing CRA deadline; confirm on the important dates page each year"
+    },
+    {
+      "label": "Assessment times online vs paper",
+      "quote": "generally assessed within 2 weeks and paper returns within 8 to 12 weeks",
+      "value": "2 weeks / 8-12 weeks",
+      "asOf": "2026-12-21",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-30",
+      "why": "CRA service standards can change"
+    },
+    {
+      "label": "90% rule for full credits",
+      "quote": "90% or more of your net world income for that period",
+      "value": "90%",
+      "asOf": "2026-09-17",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-09-17",
+      "why": "CRA rule; page is updated for each tax year"
+    },
+    {
+      "label": "Federal 2026 lowest bracket",
+      "quote": "Up to CAD 58,523 | 14%",
+      "value": "CAD 58,523 at 14%",
+      "asOf": "2026-06-25",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "CRA publishes new brackets each year for the next tax year (indexation)"
+    },
+    {
+      "label": "Federal 2026 top bracket",
+      "quote": "Over CAD 258,482 | 33%",
+      "value": "CAD 258,482 at 33%",
+      "asOf": "2026-06-25",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "CRA publishes new brackets each year for the next tax year (indexation)"
+    },
+    {
+      "label": "Ontario 2026 lowest bracket",
+      "quote": "Up to CAD 53,891 | 5.05%",
+      "value": "CAD 53,891 at 5.05%",
+      "asOf": "2026-06-25",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "CRA publishes new brackets each year for the next tax year (indexation)"
+    },
+    {
+      "label": "Ontario 2026 top bracket",
+      "quote": "Over CAD 220,000 | 13.16%",
+      "value": "CAD 220,000 at 13.16%",
+      "asOf": "2026-06-25",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "CRA publishes new brackets each year for the next tax year (indexation)"
+    },
+    {
+      "label": "BC 2026 rates",
+      "quote": "from 5.6% on income up to CAD 50,363 to 20.5% above CAD 265,545",
+      "value": "5.6% to 20.5%",
+      "asOf": "2026-06-25",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "CRA publishes new brackets each year for the next tax year (indexation)"
+    },
+    {
+      "label": "CGEB increase",
+      "quote": "payments rose 25% for five years, from 2026 to 2031",
+      "value": "25%, 2026-2031",
+      "asOf": "2026-06-08",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-01",
+      "why": "Federal benefit policy; amounts reset each July"
+    },
+    {
+      "label": "TFSA 2026 dollar limit",
+      "quote": "sets the dollar limit for 2026 at CAD 7,000",
+      "value": "CAD 7,000",
+      "asOf": "2026-02-20",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "CRA announces each year's TFSA dollar limit"
+    },
+    {
+      "label": "TFSA non-resident contribution tax",
+      "quote": "contributions while you are a non-resident are taxed at 1% a month",
+      "value": "1% a month",
+      "asOf": "2026-02-20",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-31",
+      "why": "CRA rule; rarely changes"
+    },
+    {
+      "label": "RRSP 2026 annual limit",
+      "quote": "which is CAD 33,810 for 2026",
+      "value": "CAD 33,810",
+      "asOf": "2026-11-17",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "RRSP dollar limit is indexed every year"
+    },
+    {
+      "label": "RRSP room percentage",
+      "quote": "the lesser of 18% of your previous year's earned income",
+      "value": "18%",
+      "asOf": "2026-11-17",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-31",
+      "why": "CRA rule; rarely changes"
+    },
+    {
+      "label": "RRSP overcontribution buffer",
+      "quote": "Contributions more than CAD 2,000 over your limit are taxed at 1% a month",
+      "value": "CAD 2,000; 1% a month",
+      "asOf": "2026-11-17",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-31",
+      "why": "CRA rule; rarely changes"
+    },
+    {
+      "label": "T1135 threshold",
+      "quote": "more than CAD 100,000 at any time in the year",
+      "value": "CAD 100,000",
+      "asOf": "2026-10-19",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/questions-answers-about-form-t1135.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-10-19",
+      "why": "CRA reporting threshold; rarely changes"
+    },
+    {
+      "label": "T1135 simplified method",
+      "quote": "property costing less than CAD 250,000 throughout the year",
+      "value": "CAD 250,000",
+      "asOf": "2026-10-19",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/questions-answers-about-form-t1135.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-10-19",
+      "why": "Set by CRA form design; rarely changes"
+    }
+  ]
+}

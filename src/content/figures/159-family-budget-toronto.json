@@ -1,0 +1,185 @@
+{
+  "article": "159-family-budget-toronto",
+  "figures": [
+    {
+      "label": "Vacant 2-bed rent, City of Toronto",
+      "quote": "CAD 2,063 on average across all units, but CAD 2,445 for units that were vacant",
+      "value": "2,063 avg / 2,445 vacant",
+      "asOf": "2026-10-01",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC publishes the Rental Market Survey each year (October survey, released around December)"
+    },
+    {
+      "label": "Vacant 3-bed rent, City of Toronto",
+      "quote": "CAD 2,363 on average, against CAD 3,015 for vacant units",
+      "value": "2,363 avg / 3,015 vacant",
+      "asOf": "2026-10-01",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC publishes the Rental Market Survey each year (October survey, released around December)"
+    },
+    {
+      "label": "Rented condo 2- and 3-bed rent",
+      "quote": "CAD 2,880 for a two-bedroom and CAD 3,286 for three bedrooms or more",
+      "value": "2,880 / 3,286",
+      "asOf": "2026-10-01",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC publishes the Rental Market Survey each year (October survey, released around December)"
+    },
+    {
+      "label": "Vacant 3-bed rent by area",
+      "quote": "averaged CAD 2,736 in Scarborough (zones 10 to 12) against CAD 3,916",
+      "value": "2,736 / 3,916",
+      "asOf": "2026-10-01",
+      "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "CMHC publishes the Rental Market Survey each year (October survey, released around December)"
+    },
+    {
+      "label": "CWELCC daily fee cap",
+      "quote": "capped at **CAD 22 a day since January 1, 2025**",
+      "value": "CAD 22/day",
+      "asOf": "2026-10-23",
+      "sourceUrl": "https://www.ontario.ca/page/canada-ontario-early-years-and-child-care-agreement",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "Provincial policy; the federal-provincial agreement and fee targets can change"
+    },
+    {
+      "label": "Ontario average CWELCC fee",
+      "quote": "putting the provincial average at CAD 19 a day",
+      "value": "CAD 19/day",
+      "asOf": "2026-10-23",
+      "sourceUrl": "https://www.ontario.ca/page/canada-ontario-early-years-and-child-care-agreement",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "Provincial average reported by Ontario; changes as fees fall"
+    },
+    {
+      "label": "CWELCC enrolled share",
+      "quote": "93% of licensed spaces for children aged 0 to 5 were in enrolled programs as of June 2026",
+      "value": "93%",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://www.ontario.ca/page/canada-ontario-early-years-and-child-care-agreement",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "Ontario updates progress figures periodically"
+    },
+    {
+      "label": "TELCCS school-age fees",
+      "quote": "charges CAD 29.52 a day for school-age care during the school year and CAD 41.02",
+      "value": "29.52 / 41.02 per day",
+      "asOf": "2026-05-15",
+      "sourceUrl": "https://www.toronto.ca/community-people/children-parenting/children-programs-activities/licensed-child-care/toronto-early-learning-and-child-care-services/early-learning-child-care-centres/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-01",
+      "why": "City fees can change at any time"
+    },
+    {
+      "label": "School-age care monthly cost",
+      "quote": "put care for an eight-year-old at **CAD 623 a month**",
+      "value": "CAD 623/month (2025)",
+      "asOf": "2025-11-30",
+      "sourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/52182614-1f0b-42be-aca4-3f86dc8e004c/resource/6e6502dc-e5e8-4540-8cd4-42b56f2a414e/download/2025-income-scenarios-with-canada-mortgage-and-housing-corporation-average-rent.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "City publishes new cost-of-living scenarios each year"
+    },
+    {
+      "label": "Family food basket 2026",
+      "quote": "cost **CAD 1,242 a month in 2026**",
+      "value": "CAD 1,242/month",
+      "asOf": "2026-08-12",
+      "sourceUrl": "https://www.toronto.ca/community-people/health-wellness-care/health-programs-advice/nutrition-food-basket/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-08-15",
+      "why": "Toronto Public Health prices the Nutritious Food Basket annually"
+    },
+    {
+      "label": "TTC Adult 12-Month Pass",
+      "quote": "The Adult 12-Month Pass costs CAD 143 a month",
+      "value": "CAD 143/month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "TTC fares are set in the annual budget, usually from January"
+    },
+    {
+      "label": "TTC adult PRESTO fare and cap",
+      "quote": "At the CAD 3.30 PRESTO fare that caps at CAD 155.10",
+      "value": "3.30 fare; 47-fare cap",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "TTC fares are set in the annual budget, usually from January"
+    },
+    {
+      "label": "OEB tiered price",
+      "quote": "the Tiered price is 11.2¢ per kWh for the first 1,000 kWh",
+      "value": "11.2¢/kWh",
+      "asOf": "2026-11-01",
+      "sourceUrl": "https://www.oeb.ca/consumer-information-and-protection/electricity-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "OEB resets regulated prices every November 1"
+    },
+    {
+      "label": "CCB maximum per child",
+      "quote": "CAD 8,157 a year for each child under six and CAD 6,883 for each child aged six to 17",
+      "value": "8,157 / 6,883",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "CCB amounts are indexed and recalculated every July"
+    },
+    {
+      "label": "CCB income thresholds",
+      "quote": "13.5% of income between CAD 38,237 and CAD 82,847",
+      "value": "38,237 / 82,847; 13.5%",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "CCB thresholds are indexed every July"
+    },
+    {
+      "label": "CCB two-child upper reduction",
+      "quote": "CAD 6,022 plus 5.7% of the income over CAD 82,847",
+      "value": "6,022 + 5.7%",
+      "asOf": "2026-07-01",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "CCB thresholds are indexed every July"
+    },
+    {
+      "label": "CCB temporary resident wait",
+      "quote": "lived in Canada for the previous 18 months and holds a valid permit in the 19th month",
+      "value": "18 months",
+      "asOf": "2026-10-22",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-before-you-apply.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-10-22",
+      "why": "CRA eligibility rule; rarely changes but recheck yearly"
+    },
+    {
+      "label": "Ontario Child Benefit maximum",
+      "quote": "up to CAD 1,760 per child a year",
+      "value": "CAD 1,760/child",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://www.ontario.ca/page/ontario-child-benefit",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Ontario indexes the OCB each July"
+    }
+  ]
+}

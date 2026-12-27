@@ -1,0 +1,123 @@
+{
+  "n": 160,
+  "pillar": "MONEY",
+  "slug": "first-canadian-tax-return-newcomer",
+  "title": "Filing a Canada tax return in the year you arrive as a newcomer",
+  "primaryKeyword": "canada tax return newcomers",
+  "secondaryKeywords": [
+    "newcomer tax return canada",
+    "part year resident canada tax",
+    "tfsa contribution room newcomer",
+    "rc151 gst credit newcomer",
+    "first canadian tax return after immigrating"
+  ],
+  "metaTitle": "First Canadian tax return after arriving: dates and credits",
+  "metaDescription": "A Canada tax return for newcomers: world income from your residency date, prorated credits, 2026 rates, RC151 and RC66, TFSA room and the T1135 rule.",
+  "summary": "- Arrived in 2026? Your first return is due April 30, 2027 (June 15 to file if you or your partner are self-employed; for 2025 returns the CRA set April 30 as the payment date for everyone).\n- You report world income from your residency date, plus Canadian-source income before it; foreign income from before you arrived is generally not taxed in Canada.\n- The basic personal amount and some other credits are prorated by the days you were resident, unless your Canadian income was 90% or more of your world income before arrival.\n- Form RC151 (now for the Canada Groceries and Essentials Benefit) or Form RC66 (Canada Child Benefit) can go in before your first return.\n- TFSA room starts the day you become resident (CAD 7,000 for 2026); RRSP room waits for Canadian earned income; Form T1135 is not required in your first year.",
+  "body": "If you became a resident of Canada at any point in 2026, your first return is due on April 30, 2027, and it only taxes part of your year. A Canada tax return for newcomers reports your world income from the day you became resident, plus any Canadian-source income from before that day. Income you earned abroad before you arrived is generally not taxed in Canada, but the Canada Revenue Agency (CRA) still wants to know about it, because it decides which credits you get in full and what benefits your family receives.\n\nThat split is why a newcomer's first return looks different from every later one. This page is for people who moved to Canada to live, whether on a work permit or as permanent residents. It does not cover Quebec's separate provincial return, students' tuition credits or anyone who is a non-resident for the whole year, and it is general information, not tax advice. Where we interpret a rule, we say \"in our reading\". Amounts are in Canadian dollars (CAD).\n\n## The residency date that splits your first year\n\nThe CRA's [newcomers page](https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html) (page details dated December 21, 2026) says you become a resident when you establish residential ties in Canada, which for many newcomers is the day they arrive to live here. Residential ties means things like a home, a spouse or partner, or dependents in Canada. The CRA's [guide to completing a newcomer's return](https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html) (dated September 17, 2026, and written for the 2025 return; in our reading its rules carry over to 2026 returns, but check the version the CRA publishes for 2026) asks you to enter that date on the return as month and day: a June 8 arrival becomes \"0608\".\n\nFor someone who has moved here to live, the test is ties, not a day count. Our guide to [why the 183-day rule doesn't settle tax residency](/money/183-day-rule-tax-residency/) explains how that differs between countries,.\n\n## Part-year resident in Canada: what to report before and after\n\n**From your residency date to December 31,** you report your world income: Canadian pay, interest from a bank account back home, rent from a property you kept, foreign dividends. All of it goes on the return in Canadian dollars. The newcomers page says to convert using the Bank of Canada exchange rate in effect on the day you received each amount.\n\n**Before your residency date,** the CRA's completing-your-return guide says you report only certain Canadian-source income, such as employment or business income earned in Canada, taxable capital gains on taxable Canadian property, and taxable Canadian scholarships. Your foreign salary from January until you landed stays off the taxable part of the return.\n\nTwo rules matter on this side of the date:\n\n- **Foreign tax credit.** If another country also taxed income from your resident period, for example where Canada has no tax treaty with that country, you may be able to reduce your federal tax by claiming a foreign tax credit on Form T2209. Your province may have a similar credit. Foreign pensions that a treaty exempts are still reported, then deducted on line 25600.\n- **Property you already owned.** According to the same guide, when you become resident the CRA treats you as having sold certain property, such as shares, jewelry, paintings and collections, and immediately bought it back at its fair market value on that day. That value becomes your cost if you later sell, so record it now. In our reading, a dated broker statement or valuation is the evidence you would want.\n\nIf you are a US citizen, your Canadian return is only half the job. Our guide for [Americans moving to Canada](/relocation/moving-us-to-canada/) covers filing with the IRS and the CRA in the same year.\n\n## Which credits shrink with the days you were here\n\nThe CRA's guide splits a newcomer's non-refundable credits into two groups.\n\n**Claimed for the resident part of the year, without proration** (where they apply to you): Canada Pension Plan contributions (line 30800), employment insurance premiums (line 31200), the Canada employment amount (line 31260), the home buyers' amount (line 31270), adoption expenses, the pension income amount, interest on student loans, tuition fees (line 32300), medical expenses (lines 33099 to 33199) and donations (line 34900), among others.\n\n**Prorated by days resident:** the rest, including the basic personal amount (line 30000), the age amount and the spouse or common-law partner amount (line 30300). The CRA says these are based on the number of days you were resident, and no claim can exceed what a full-year resident could get.\n\nThere is one exception. If your Canadian-source income for the non-resident part of the year was 90% or more of your net world income for that period, you can claim those credits in full. On a paper return, you attach a note showing your net world income for that period, with income from inside and outside Canada listed separately. If you file electronically, the CRA says you provide your net world income through the certified software or a tax preparer.\n\n**Illustrative example.** Suppose you became resident on September 1, 2026. You were resident for 122 of the year's 365 days (September 1 to December 31), so the prorated credits are worth about 33% of the full-year amounts (122 ÷ 365, our arithmetic). Your CPP contributions and EI premiums from your Canadian job count in full. It assumes no Canadian income before September.\n\n## 2026 federal and provincial rates on a newcomer tax return\n\nThe CRA's [2026 tax rates page](https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html) (modified June 25, 2026) lists the brackets for the 2026 return. Each slice of taxable income is taxed at its own rate:\n\n| Federal 2026 | Rate | Ontario 2026 | Rate |\n|---|---|---|---|\n| Up to CAD 58,523 | 14% | Up to CAD 53,891 | 5.05% |\n| CAD 58,523 to 117,045 | 20.5% | CAD 53,891 to 107,785 | 9.15% |\n| CAD 117,045 to 181,440 | 26% | CAD 107,785 to 150,000 | 11.16% |\n| CAD 181,440 to 258,482 | 29% | CAD 150,000 to 220,000 | 12.16% |\n| Over CAD 258,482 | 33% | Over CAD 220,000 | 13.16% |\n\nThe same page sets British Columbia's 2026 rates from 5.6% on income up to CAD 50,363 to 20.5% above CAD 265,545. Because only your resident-period income (plus any Canadian-source income before it) is taxed, a newcomer often sits in a lower bracket in the arrival year than in the first full year. In our reading, that is one reason a first return can end in a refund: payroll withholding assumes a full year's pay. To see a full year's pay after tax, use our [take-home pay calculator](/tools/take-home-pay-calculator/).\n\n## RC151 and RC66: benefits you can claim before your first return\n\nYou don't have to wait for April. The newcomers page explains two applications:\n\n- **Form RC151** for the Canada Groceries and Essentials Benefit (CGEB). The CRA's [CGEB page](https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit.html) says this benefit replaced the GST/HST credit in July 2026 with the same eligibility and structure, and that payments rose 25% for five years, from 2026 to 2031. So a search for the \"RC151 GST credit\" now leads to the CGEB. Households without children under 19 can use the online RC151 web form; families with children under 19 mail the paper RC151 with proof of the children's birth. One application per household is enough, and you don't have to file your first return before you receive it.\n- **Form RC66** for the Canada Child Benefit, sent with Schedule RC66SCH (Status in Canada and Income Information). If you are eligible for the child benefit, the CRA says to send RC66 instead of RC151 and uses that information for the CGEB too. If your spouse or partner was a non-resident for all or part of the year, you report their income on Form CTB9 or online in your CRA account.\n\nDepending on your province you may also get related provincial payments, such as the Ontario Trillium Benefit. What the child benefit is worth to a family, and the 18-month wait for parents who hold only temporary status, are covered in our [family budget for Toronto](/cost-of-living/family-budget-toronto/).\n\n## April 30, 2027, online filing and the missing-SIN problem\n\nFor a 2026 arrival, the newcomers page gives April 30, 2027 as the deadline for the first return. If you or your spouse or common-law partner are self-employed, the filing deadline is June 15, though the CRA's [important dates page](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/important-dates-individuals.html), which currently shows the 2025 return, lists April 30 as the deadline to pay for everyone. In our reading the same payment date applies to 2026 returns (April 30, 2027), but the CRA had not posted 2027 dates when we checked.\n\nThe guide to completing your return is blunt about one thing: you can't file online without a Social Insurance Number (SIN). If you've applied and it hasn't arrived near the deadline, the CRA says to file on paper without it, with a note, rather than file late. The newcomers page says online returns made with NETFILE-certified software are generally assessed within 2 weeks and paper returns within 8 to 12 weeks. Our guide to [getting a SIN as a newcomer](/relocation/social-insurance-number-newcomers-canada/) covers the application.\n\n## TFSA contribution room for a newcomer starts on day one\n\nFor a tax-free savings account (TFSA), the CRA's [TFSA \"before you contribute\" page](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html) (modified February 20, 2026) says a new resident aged 18 or older starts accumulating room on the day they become resident. Its example is a 40-year-old who arrived in 2024 and got that year's full dollar limit, but none of the room from earlier years.\n\nThe [contribution room page](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html) sets the dollar limit for 2026 at CAD 7,000. In our reading, someone who arrived in December 2026 still gets the full CAD 7,000 for 2026, with the 2027 limit added on January 1. Two cautions: contributions while you are a non-resident are taxed at 1% a month, so don't fund a TFSA before you arrive, and check your room in your CRA account before a large deposit. Our guide to [opening a newcomer bank account in Canada](/money/newcomer-bank-account-canada/) covers where to open one.\n\n## RRSP room waits for your first Canadian earnings\n\nA registered retirement savings plan (RRSP) works the other way. The CRA's page on [how contributions affect your RRSP deduction limit](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html) (modified November 17, 2026) says new room each year is the lesser of 18% of your previous year's earned income and the annual limit, which is CAD 33,810 for 2026. With no Canadian earned income in the year before you arrived, you start with no room, and the completing-your-return guide says people filing in Canada for the first time generally can't deduct RRSP contributions made in that first year. Your 2026 earnings create room for 2027. Contributions more than CAD 2,000 over your limit are taxed at 1% a month.\n\n## Form T1135 in your second year, not your first\n\nForm T1135 reports foreign property such as bank accounts, shares and rental property held outside Canada. The CRA's [T1135 questions and answers](https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/questions-answers-about-form-t1135.html) (modified October 19, 2026) say it applies once the total cost of that property is more than CAD 100,000 at any time in the year, but that an individual does not have to file it for the year they first became resident. So a 2026 arrival first considers it on the 2027 return. A simplified method covers property costing less than CAD 250,000 throughout the year, and the form is due with your return; the CRA says penalties apply if it is filed late. If you are keeping accounts back home, our guide to [keeping your home bank account after moving abroad](/money/keep-home-bank-account-abroad/) covers the practical side.\n\nFiling sits alongside the other first-year money steps, such as [building a Canadian credit history](/money/build-credit-canada-newcomer/), in our [newcomer to Canada series](/guides/moving-to-canada/). For anything involving property sales, foreign pensions or two countries' claims on the same income, a professional tax preparer or the CRA itself is the place to check.",
+  "faqs": [
+    {
+      "q": "Do newcomers have to report income earned before moving to Canada?",
+      "a": "It isn't taxed, but it isn't invisible either. On the return, income from before your residency date is generally left out unless it came from Canadian sources, such as a Canadian job. The CRA still asks for your net world income for that period to decide whether you get certain credits in full, and for child benefits it asks you to report the income of a spouse or partner who was a non-resident for all or part of the year (Form CTB9)."
+    },
+    {
+      "q": "How does tax work for a part-year resident of Canada?",
+      "a": "Your year has two halves. From the day you became resident, you are taxed on world income at the normal federal and provincial rates. Before that day, only certain Canadian-source income is taxed. Credits such as the basic personal amount are reduced in proportion to the days you were resident, while credits such as CPP contributions, EI premiums, tuition, medical expenses and donations are claimed for the resident period without that proration."
+    },
+    {
+      "q": "How much TFSA contribution room does a newcomer have?",
+      "a": "Room starts on the day you become a resident, if you are 18 or older. The CRA's example of a 40-year-old who became resident in 2024 shows that year's full CAD 7,000 limit, so in our reading you get the whole year's dollar limit rather than a share of it. For 2026 the limit is CAD 7,000. You do not get room for the years before you arrived. Contributions made while you are still a non-resident are taxed at 1% a month, so wait until you have moved."
+    },
+    {
+      "q": "Can I get the GST/HST credit with Form RC151 before filing a return?",
+      "a": "Yes, though it has a new name. The Canada Groceries and Essentials Benefit replaced the GST/HST credit in July 2026, and newcomers apply with Form RC151 without first filing a return. Households without children under 19 can use the online web form; families with children mail the paper form with proof of birth. If you are eligible for the child benefit, the CRA says to send Form RC66 instead, and it uses that information to decide your CGEB eligibility as well."
+    },
+    {
+      "q": "Do I need to file Form T1135 in my first year in Canada?",
+      "a": "No. The CRA says an individual does not have to file Form T1135 for the tax year in which they first became resident. From the following year, you must file it if the total cost of your foreign property, such as bank accounts and shares abroad, is more than CAD 100,000 at any time in the year, and it is due with your return."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Newcomers to Canada (immigrants)",
+      "publisher": "Canada Revenue Agency",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Completing your return for newcomers",
+      "publisher": "Canada Revenue Agency",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Tax rates and income brackets for individuals: current year (2026)",
+      "publisher": "Canada Revenue Agency",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Canada Groceries and Essentials Benefit",
+      "publisher": "Canada Revenue Agency",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Important dates for individuals",
+      "publisher": "Canada Revenue Agency",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/important-dates-individuals.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "TFSA: Before you contribute",
+      "publisher": "Canada Revenue Agency",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "TFSA: Calculate your contribution room",
+      "publisher": "Canada Revenue Agency",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "How contributions affect your RRSP, PRPP or SPP deduction limit",
+      "publisher": "Canada Revenue Agency",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    },
+    {
+      "title": "Questions and answers about Form T1135",
+      "publisher": "Canada Revenue Agency",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/questions-answers-about-form-t1135.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-27"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "factCheckNotes": [
+    "Independent check December 27, 2026: every canada.ca page re-read with WebFetch, asking for exact quotes.",
+    "CGEB confirmed word for word on the CRA CGEB page (page details 2026-06-08): 'The Canada Groceries and Essentials Benefit (CGEB) replaced the GST/HST credit in July 2026.'; 'Under its new name, the eligibility, payment calculation, and structure is the same as it was for the GST/HST credit.'; 'In July 2026, there was a 25% increase to the benefit amount which will remain for 5 years from 2026 to 2031.' RC151 is not named on that page; the newcomers page (2026-12-21) ties RC151 to the CGEB, though its forms list still shows the old GST/HST credit title.",
+    "Newcomers page (2026-12-21): April 30, 2027 for 2026 arrivals; self-employed 'filing deadline is June 15'; Bank of Canada rate on day received; RC151 web form (no children under 19) vs paper with proof of birth; one application per household; RC66 'instead' if eligible for CCB, info also used for CGEB; CTB9 for a spouse non-resident all or part of year; NETFILE 2 weeks, paper 8-12 weeks. The page has no payment-deadline sentence.",
+    "Important dates page (2026-09-17) shows only 2025-return dates (file and pay April 30, 2026; self-employed file June 15, 2026). April 30, 2027 payment for 2026 returns is labeled 'in our reading'; recheck when the CRA posts 2027 dates.",
+    "Completing-your-return page (2026-09-17) is for 2025 returns (0608 example uses June 8, 2025; RRSP sentence names 2025). Carry-over to 2026 is labeled 'in our reading'. Resident-period credit list and line numbers (30800, 31200, 31260, 31270, 31300, 31400, 31900, 32300, 33099-33199, 34900) and prorated examples (30000, 30100, 30300) confirmed; 90% rule and note listing inside/outside Canada income separately confirmed; SIN rule confirmed. Removed unconfirmed 'software asks for the same figure' and 'if paid or incurred'.",
+    "Illustrative example: September 1 to December 31, 2026 = 30+31+30+31 = 122 days; 122/365 = 33.4% (own arithmetic).",
+    "2026 rates page (2026-06-25): federal 14% to 58,523; 20.5% to 117,045; 26% to 181,440; 29% to 258,482; 33% above. Ontario 5.05% to 53,891; 9.15% to 107,785; 11.16% to 150,000; 12.16% to 220,000; 13.16% above. BC 5.6% to 50,363 ... 20.5% above 265,545. New brackets for 2027 due from the CRA.",
+    "TFSA (before-you-contribute and calculate-room pages, 2026-02-20): room from day of residency at 18+; 40-year-old 2024 arrival had $7,000; 1%/month on non-resident contributions; 2026 limit $7,000. 'Full year's limit for a December arrival' is labeled 'in our reading'. 2027 limit not on the page.",
+    "RRSP deduction-limit page (2026-11-17): lesser of 18% of previous year's earned income and the annual limit, $33,810 for 2026; 1%/month on excess over $2,000. 2027 limit not on the page.",
+    "T1135 Q&A (2026-10-19): $100,000 cost 'at any time in the year'; no filing for the year an individual first became resident; simplified method under $250,000 'throughout the year'; due with the return; penalties apply (amounts not stated, so not given)."
+  ],
+  "factCheck": {
+    "checkedOn": "2026-12-27",
+    "result": "PASS",
+    "unresolved": []
+  }
+}
