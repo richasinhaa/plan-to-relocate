@@ -1,0 +1,205 @@
+{
+  "article": "205-singapore-permanent-residence-application",
+  "figures": [
+    {
+      "label": "PR application fee",
+      "quote": "for a fee of S$100 (Singapore dollars, SGD) per applicant",
+      "value": "S$100 per applicant",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ICA can revise fees at any time"
+    },
+    {
+      "label": "PR processing time",
+      "quote": "the official position is \"within 6 months\"",
+      "value": "within 6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Service standard; ICA updates its page"
+    },
+    {
+      "label": "Entry Permit fee on approval",
+      "quote": "| If approved: Entry Permit | S$20 |",
+      "value": "S$20",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ICA fee schedule"
+    },
+    {
+      "label": "Five-year REP fee on approval",
+      "quote": "| If approved: five-year Re-Entry Permit | S$50 |",
+      "value": "S$50",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ICA fee schedule"
+    },
+    {
+      "label": "IC fee on approval",
+      "quote": "| If approved: Singapore Identity Card | S$50 |",
+      "value": "S$50",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ICA fee schedule"
+    },
+    {
+      "label": "Online form time",
+      "quote": "about 90 minutes",
+      "value": "90 minutes",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ICA's estimate on its page"
+    },
+    {
+      "label": "Employer letter age",
+      "quote": "dated no more than three months before you apply",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/docs/ica/ica/ipses/pr-document-checklist.pdf?sfvrsn=ffa4df1c_0",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ICA checklist can change"
+    },
+    {
+      "label": "Pay slips required",
+      "quote": "pay slips for the last six months",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/docs/ica/ica/ipses/pr-document-checklist.pdf?sfvrsn=ffa4df1c_0",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ICA checklist can change"
+    },
+    {
+      "label": "Photo size",
+      "quote": "400 x 514 pixels",
+      "value": "400 x 514 px",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/docs/ica/ica/ipses/pr-document-checklist.pdf?sfvrsn=ffa4df1c_0",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "ICA photo specification"
+    },
+    {
+      "label": "NS registration age",
+      "quote": "Registration for NS at 16½ years old",
+      "value": "16½",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set under the Enlistment Act; rarely changes"
+    },
+    {
+      "label": "NSman end ages",
+      "quote": "until 40 (other ranks) or 50 (officers)",
+      "value": "40 / 50",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set by MINDEF policy; rarely changes"
+    },
+    {
+      "label": "NS default penalty",
+      "quote": "with a fine of up to S$10,000, up to three years in prison, or both",
+      "value": "S$10,000 / 3 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory penalty"
+    },
+    {
+      "label": "REP 180-day window",
+      "quote": "you must apply for one within 180 days of departure",
+      "value": "180 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/re-entry-permit/application-renewal",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Immigration Act rule in force from December 1, 2025"
+    },
+    {
+      "label": "REP annual fee",
+      "quote": "The REP costs S$10 for each year, or part of a year, granted",
+      "value": "S$10 per year",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/re-entry-permit/application-renewal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ICA fee schedule"
+    },
+    {
+      "label": "REP processing",
+      "quote": "generally processed within a week",
+      "value": "1 week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/re-entry-permit/application-renewal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Service standard"
+    },
+    {
+      "label": "REP payment window",
+      "quote": "approved fees must be paid within 14 days",
+      "value": "14 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/re-entry-permit/application-renewal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ICA procedure"
+    },
+    {
+      "label": "REP renewal opening",
+      "quote": "renewals open three months before expiry",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/re-entry-permit/application-renewal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ICA procedure"
+    },
+    {
+      "label": "Overseas mission deadline",
+      "quote": "at least two months before expiry",
+      "value": "2 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/re-entry-permit/application-renewal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ICA procedure"
+    },
+    {
+      "label": "ABSD PR first property",
+      "quote": "5% for a PR buying a first residential property",
+      "value": "5%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer%27s-stamp-duty-%28absd%29",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Property cooling measures change without notice"
+    },
+    {
+      "label": "ABSD foreigner",
+      "quote": "against 60% for a foreigner buying any residential property",
+      "value": "60%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer%27s-stamp-duty-%28absd%29",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Property cooling measures change without notice"
+    }
+  ]
+}

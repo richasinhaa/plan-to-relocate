@@ -1,0 +1,205 @@
+{
+  "article": "206-moving-belongings-to-eu-transfer-of-residence",
+  "figures": [
+    {
+      "label": "EU residence outside EU",
+      "quote": "have lived outside the EU for at least 12 months in a row",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in EU regulation; changes only by new legislation"
+    },
+    {
+      "label": "EU ownership and use period",
+      "quote": "owned and used for at least six months",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in EU regulation"
+    },
+    {
+      "label": "EU import window",
+      "quote": "Goods must be entered within 12 months of setting up your new residence",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in EU regulation"
+    },
+    {
+      "label": "EU early import",
+      "quote": "they can arrive up to six months before you move in",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in EU regulation"
+    },
+    {
+      "label": "EU no-sale period",
+      "quote": "For 12 months after the goods are cleared",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32009R1186",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in EU regulation"
+    },
+    {
+      "label": "Germany form number",
+      "quote": "form 0350",
+      "value": "0350",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.zoll.de/DE/Privatpersonen/Umzug-Heirat-Erbschaft-Studium/Umzug/Voraussetzungen/voraussetzungen_node.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Customs forms are renumbered or replaced occasionally"
+    },
+    {
+      "label": "Ireland early arrival",
+      "quote": "goods may arrive up to six months before or 12 months after you move",
+      "value": "6 months before / 12 months after",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://revenue.ie/en/customs/individuals/transfer-residence/rules.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Revenue guidance can change"
+    },
+    {
+      "label": "Ireland notice period",
+      "quote": "two weeks before they arrive",
+      "value": "2 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://revenue.ie/en/customs/individuals/transfer-residence/procedure-at-importation.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Revenue procedure"
+    },
+    {
+      "label": "Ireland form version",
+      "quote": "Declaration form C&E 1076 (Rev 2)",
+      "value": "C&E 1076 (Rev 2)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://revenue.ie/en/customs/individuals/transfer-residence/procedure-at-importation.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Form revisions"
+    },
+    {
+      "label": "VRT registration deadline",
+      "quote": "register it within 30 days of arrival",
+      "value": "30 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/vrt/guide-to-vrt/reliefs-and-exemptions/transfer-of-residence.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Revenue VRT procedure"
+    },
+    {
+      "label": "NCTS booking",
+      "quote": "within seven days",
+      "value": "7 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/vrt/guide-to-vrt/reliefs-and-exemptions/transfer-of-residence.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Revenue VRT procedure"
+    },
+    {
+      "label": "VRT clawback period",
+      "quote": "within 12 months of registration",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/vrt/guide-to-vrt/reliefs-and-exemptions/transfer-of-residence.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in VRT legislation"
+    },
+    {
+      "label": "VRT five-year bar",
+      "quote": "granted similar relief in the previous five years",
+      "value": "5 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/vrt/guide-to-vrt/reliefs-and-exemptions/transfer-of-residence.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in VRT legislation"
+    },
+    {
+      "label": "Irish normal residence days",
+      "quote": "at least 185 days a year",
+      "value": "185 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/vrt/guide-to-vrt/reliefs-and-exemptions/transfer-of-residence.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory definition"
+    },
+    {
+      "label": "Portugal relief code",
+      "quote": "relief code **C01**",
+      "value": "C01",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info-aduaneiro.portaldasfinancas.gov.pt/pt/informacao_aduaneira/STADA_Importacao_CAU/Documents/DAIN_v3_Anexo3_Franquias_Aduaneiras.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Customs declaration codes can change"
+    },
+    {
+      "label": "ISV residence abroad",
+      "quote": "have lived abroad for at least six months",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/en/servicos/pedir-a-isencao-do-imposto-sobre-veiculos-quando-se-vem-morar-para-portugal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set in the ISV Code; can be amended in budget laws"
+    },
+    {
+      "label": "ISV ownership period",
+      "quote": "for at least six months, counted from the registration document",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/en/servicos/pedir-a-isencao-do-imposto-sobre-veiculos-quando-se-vem-morar-para-portugal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set in the ISV Code"
+    },
+    {
+      "label": "ISV application deadline",
+      "quote": "You apply within 12 months of transferring your residence",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/en/servicos/pedir-a-isencao-do-imposto-sobre-veiculos-quando-se-vem-morar-para-portugal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set in the ISV Code"
+    },
+    {
+      "label": "ISV form",
+      "quote": "form 1460.1",
+      "value": "1460.1",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/en/servicos/pedir-a-isencao-do-imposto-sobre-veiculos-quando-se-vem-morar-para-portugal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "AT form numbering"
+    },
+    {
+      "label": "NL BPM EU-mover ownership",
+      "quote": "at least six months before moving and used it during that time",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.government.nl/topics/vehicle-tax/private-motor-vehicle-and-motorcycle-tax/applying-for-exemption-from-paying-new-vehicle-tax-when-moving-to-the-netherlands-from-another-eu-country",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Dutch BPM rules change with tax plans"
+    }
+  ]
+}
