@@ -1,0 +1,125 @@
+{
+  "article": "162-canada-work-permit-to-permanent-residence",
+  "figures": [
+    {
+      "label": "CEC work experience",
+      "quote": "at least 1 year of work, or 1,560 hours in total (30 hours a week), in Canada in the 3 years before you apply",
+      "value": "1 year / 1,560 hours in 3 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set in IRPR s. 87.1; IRCC page can change"
+    },
+    {
+      "label": "CEC language TEER 0/1",
+      "quote": "CLB) 7 in all four abilities for TEER 0 or 1 jobs",
+      "value": "CLB 7",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-requirements.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Minister can change thresholds"
+    },
+    {
+      "label": "CEC language TEER 2/3",
+      "quote": "CLB 5 for TEER 2 or 3",
+      "value": "CLB 5",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-requirements.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Minister can change thresholds"
+    },
+    {
+      "label": "Language test validity",
+      "quote": "Results must be less than 2 years old",
+      "value": "2 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-requirements.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing rule"
+    },
+    {
+      "label": "PNP Express Entry points",
+      "quote": "IRCC says you get 600 extra points",
+      "value": "600",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees/works.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "CRS points are set by ministerial instructions"
+    },
+    {
+      "label": "Alberta OS Alberta experience",
+      "quote": "12 months of full-time work in that occupation in Alberta within the last 18 months",
+      "value": "12 of 18 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.alberta.ca/aaip-alberta-opportunity-stream-eligibility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Provincial stream criteria change often"
+    },
+    {
+      "label": "Alberta OS other experience",
+      "quote": "24 months in Canada or abroad within the last 30 months",
+      "value": "24 of 30 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.alberta.ca/aaip-alberta-opportunity-stream-eligibility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Provincial stream criteria change often"
+    },
+    {
+      "label": "Alberta OS language",
+      "quote": "CLB 5 for TEER 0 to 3 jobs and CLB 4 for TEER 4 or 5 jobs",
+      "value": "CLB 5 / CLB 4",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.alberta.ca/aaip-alberta-opportunity-stream-eligibility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Provincial stream criteria change often"
+    },
+    {
+      "label": "AIP work experience",
+      "quote": "at least one year of full-time work (or the part-time equivalent) in TEER 0 to 4 within the five years before you apply",
+      "value": "1 year in 5 years, TEER 0-4",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in regulation s. 87.3"
+    },
+    {
+      "label": "AIP recent graduate",
+      "quote": "with at least 16 months spent in the province during the two years before it was issued",
+      "value": "16 months in 2 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in regulation s. 87.3"
+    },
+    {
+      "label": "AIP settlement funds",
+      "quote": "one-eighth of Statistics Canada's most recent low-income cut-off for urban areas of 500,000 people or more",
+      "value": "1/8 of LICO",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Formula in regulation; LICO amount updates yearly"
+    },
+    {
+      "label": "Maintained status cut-off",
+      "quote": "before midnight Coordinated Universal Time (UTC) on the day the permit expires",
+      "value": "midnight UTC on expiry day",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/extend/apply.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IRCC procedure"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "article": "161-enroll-child-school-canada-newcomer",
+  "figures": [
+    {
+      "label": "Ontario board count",
+      "quote": "counts 72 school boards and 10 school authorities",
+      "value": "72 boards; 10 authorities",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/your-childs-education-parent-guide-our-school-system",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Board structure changes rarely, but the guide is revised"
+    },
+    {
+      "label": "Ontario board types",
+      "quote": "31 English public, 29 English Catholic, 4 French public and 8 French Catholic",
+      "value": "31/29/4/8",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/your-childs-education-parent-guide-our-school-system",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Board amalgamations would change counts"
+    },
+    {
+      "label": "Ontario compulsory age",
+      "quote": "From the September of the year a child turns 6 until age 18",
+      "value": "6 to 18",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/laws/statute/90e02",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in statute"
+    },
+    {
+      "label": "BC enrollment age",
+      "quote": "Enroll on the first school day of the year if the child turns 5 by December 31; participate until age 16",
+      "value": "5 by Dec 31; to 16",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96412_02",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in statute"
+    },
+    {
+      "label": "Alberta compulsory age",
+      "quote": "aged 6 or older at September 1 and younger than 16",
+      "value": "6 to under 16",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://alberta.ca/education-guide-education-act",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in statute"
+    },
+    {
+      "label": "Ontario kindergarten",
+      "quote": "a free 2-year program for 4- and 5-year-old children",
+      "value": "2 years, ages 4-5",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/kindergarten",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Program design rarely changes"
+    },
+    {
+      "label": "Study permit short programs",
+      "quote": "minors do not need a permit for programs of 6 months or less",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/minor-children.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IRCC can change its guidance"
+    },
+    {
+      "label": "Age of majority",
+      "quote": "The age of majority is 18 in Ontario and Alberta and 19 in BC",
+      "value": "18 / 19",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/minor-children.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Provincial law"
+    },
+    {
+      "label": "BC funding work permit condition",
+      "quote": "is authorized to work for a period of one year or more, and is or will be employed for at least 20 hours per week",
+      "value": "1 year; 20 hours/week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/education-training/k-12/administration/legislation-policy/public-schools/eligibility-of-students-for-operating-grant-funding",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Ministry policy can be revised"
+    },
+    {
+      "label": "Ontario 2026-27 winter break",
+      "quote": "the winter break as December 21 to January 1",
+      "value": "Dec 21, 2026 - Jan 1, 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/school-year-calendars",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "Calendar for the next school year replaces it"
+    },
+    {
+      "label": "Ontario 2027 mid-winter break",
+      "quote": "mid-winter break as March 15 to March 19, 2027",
+      "value": "Mar 15-19, 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/school-year-calendars",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-20",
+      "why": "Passes after the date"
+    },
+    {
+      "label": "Ontario minimum school days",
+      "quote": "with a minimum of 194 school days",
+      "value": "194",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ontario.ca/page/school-year-calendars",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in Regulation 304"
+    },
+    {
+      "label": "Edmonton designated school deadline",
+      "quote": "if they choose it by 4 p.m. on March 22, 2027",
+      "value": "March 22, 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://epsb.ca/schools/register/newstudentregistration/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-23",
+      "why": "Annual deadline rolls forward"
+    },
+    {
+      "label": "BC immersion entry adjustment",
+      "quote": "allowing 4 to 8 weeks to adjust",
+      "value": "4-8 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/education-training/k-12/administration/legislation-policy/public-schools/french-immersion-program",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-27",
+      "why": "Ministry policy can be revised"
+    }
+  ]
+}
