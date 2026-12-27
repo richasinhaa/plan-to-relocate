@@ -3,6 +3,7 @@
 import "dotenv/config";
 import bcrypt from "bcryptjs";
 import { createHash } from "node:crypto";
+import { writeFileSync } from "node:fs";
 import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { importComparisons, importContent, importCosts, importFigures, importTitles, importUpdates, importProviders, importRates } from "./content-import.mjs";
@@ -223,6 +224,7 @@ async function main() {
   await ensureAdmin();
   const imported = await importContent(prisma);
   console.log(`Imported drafts: ${JSON.stringify(imported)}`);
+  writeReport({ ok: imported.failed.length === 0, stage: "articles imported", imported });
   console.log(`Service listings: ${JSON.stringify(await importProviders(prisma))}`);
   console.log(`Exchange rates: ${JSON.stringify(await importRates(prisma))}`);
   console.log(`Official cost figures: ${JSON.stringify(await importCosts(prisma))}`);
@@ -236,8 +238,22 @@ async function main() {
   if (spam.count) console.log(`Deleted ${spam.count} spam comment(s) older than 30 days.`);
   await purgeEdgeCache();
   console.log("Seed complete.");
+  writeReport({ ok: imported.failed.length === 0, stage: "complete", imported });
+}
+
+/** What the last start-up import did, for Admin → Articles → Publish queue (the server logs aren't visible there). */
+function writeReport(r) {
+  try {
+    writeFileSync(new URL("../.seed-report.json", import.meta.url), JSON.stringify({ at: new Date().toISOString(), ...r }));
+  } catch {
+    // reporting is best-effort
+  }
 }
 
 main()
-  .catch((e) => { console.error(e); process.exit(1); })
+  .catch((e) => {
+    console.error(e);
+    writeReport({ ok: false, stage: "failed", error: String(e?.message ?? e).split("\n").filter(Boolean).slice(-1)[0]?.slice(0, 300) });
+    process.exit(1);
+  })
   .finally(() => prisma.$disconnect());

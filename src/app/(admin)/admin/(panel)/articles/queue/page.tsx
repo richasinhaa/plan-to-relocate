@@ -2,6 +2,8 @@ import Link from "next/link";
 import { CircleCheck, CircleAlert, ImagePlus } from "lucide-react";
 import { AdminPage, LinkButton } from "@/components/admin/ui";
 import { CopyButton } from "@/components/admin/copy-button";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { prisma } from "@/lib/db";
 import { CLUSTERS, GENERAL_STAGE, MIN_ARTICLES_FOR_CLUSTER, TOPICS, ownRefs, publishedRefs, refOf } from "@/lib/clusters";
 import { MIN_ARTICLES_FOR_HUB, PILLARS, pillarInfo } from "@/lib/site";
@@ -15,7 +17,19 @@ type Gain = { text: string; score: number };
  * Drafts in the order that helps the site most: the ones that open a journey, a section or a journey stage come
  * first. Each shows what it still needs, so a draft that only lacks its image can be finished in a minute.
  */
+type SeedReport = { at: string; ok: boolean; stage: string; error?: string; imported?: { articles: number; failed: { file: string; error: string }[] } };
+
+/** What the import at the last start-up did (written by prisma/seed.mjs). */
+async function lastImport(): Promise<SeedReport | null> {
+  try {
+    return JSON.parse(await readFile(path.join(process.cwd(), ".seed-report.json"), "utf8")) as SeedReport;
+  } catch {
+    return null;
+  }
+}
+
 export default async function PublishQueuePage() {
+  const report = await lastImport();
   const [drafts, live, perPillar] = await Promise.all([
     prisma.article.findMany({
       where: { status: { in: ["DRAFT", "IN_REVIEW", "FACT_CHECKED", "NEEDS_REVIEW"] } },
@@ -64,6 +78,21 @@ export default async function PublishQueuePage() {
       actions={<span className="whitespace-nowrap"><LinkButton href="/admin/articles/?status=DRAFT" variant="secondary">All drafts</LinkButton></span>}
       intro={<>Drafts in the order that helps the site most: guides that open a journey or a section come first. {rows.length} drafts: {ready} ready to publish, {imageOnly} need only their image.</>}
     >
+      {report && (
+        <div className={`mb-4 rounded-xl border px-4 py-3 text-sm ${report.ok ? "border-slate-200 bg-white text-slate-600" : "border-red-200 bg-red-50 text-red-800"}`}>
+          <p>
+            Import from the repository at the last deploy ({new Date(report.at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" })}):{" "}
+            {report.imported ? `${report.imported.articles} drafts added or refreshed` : "did not reach the articles"}
+            {report.imported?.failed.length ? `, ${report.imported.failed.length} could not be imported` : ""}
+            {report.error ? `. Stopped with: ${report.error}` : "."}
+          </p>
+          {report.imported?.failed.length ? (
+            <ul className="mt-2 list-disc space-y-1 pl-5">
+              {report.imported.failed.slice(0, 20).map((f) => <li key={f.file}><span className="font-mono">{f.file}</span>: {f.error}</li>)}
+            </ul>
+          ) : null}
+        </div>
+      )}
       {rows.length === 0 ? (
         <p className="text-sm text-slate-500">No drafts waiting. Everything is published.</p>
       ) : (

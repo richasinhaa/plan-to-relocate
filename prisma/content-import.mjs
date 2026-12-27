@@ -63,10 +63,23 @@ function articleBrief(item, a) {
 }
 
 export async function importContent(prisma) {
-  const counts = { articles: 0, sections: 0, countries: 0, cities: 0 };
+  const counts = { articles: 0, sections: 0, countries: 0, cities: 0, failed: [] };
   const roadmap = existsSync(new URL("roadmap.json", root)) ? readJson("roadmap.json") : [];
 
   for (const f of listJson("articles/")) {
+    try {
+      await importArticle(prisma, f, roadmap, counts);
+    } catch (e) {
+      // One bad file must not stop the others: record it and carry on.
+      counts.failed.push({ file: f, error: String(e?.message ?? e).split("\n").filter(Boolean).slice(-1)[0]?.slice(0, 300) ?? "unknown error" });
+      console.error(`[import] ${f} failed:`, e?.message ?? e);
+    }
+  }
+  return importRest(prisma, counts);
+}
+
+async function importArticle(prisma, f, roadmap, counts) {
+  {
     const a = readJson(`articles/${f}`);
     const item = roadmap.find((r) => r.n === a.n);
     const existing = await prisma.article.findFirst({ where: { pillar: a.pillar, slug: a.slug }, include: { sources: true, keyword: true } });
@@ -75,7 +88,7 @@ export async function importContent(prisma) {
     // A draft nobody has saved in the admin takes the latest version of its JSON (rewrites, fact-check fixes).
     const changed = existing && (existing.title !== a.title || existing.body !== a.body || existing.metaTitle !== a.metaTitle || (verified && !existing.factCheckedAt));
     const refresh = changed && existing.status === "DRAFT" && (await prisma.revision.count({ where: { articleId: existing.id } })) === 0;
-    if (existing && !emptyDraft && !refresh) continue; // edited, in workflow or already current: leave alone
+    if (existing && !emptyDraft && !refresh) return; // edited, in workflow or already current: leave alone
     const data = {
       title: a.title, metaTitle: a.metaTitle, metaDescription: a.metaDescription, summary: a.summary, body: a.body,
       faqs: a.faqs, hasImmigrationInfo: Boolean(a.hasImmigrationInfo), brief: articleBrief(item, a),
@@ -93,7 +106,9 @@ export async function importContent(prisma) {
     }
     counts.articles++;
   }
+}
 
+async function importRest(prisma, counts) {
   if (existsSync(new URL("sections.json", root))) {
     for (const s of readJson("sections.json")) {
       const hub = await prisma.pillarHub.findUnique({ where: { pillar: s.pillar } });
