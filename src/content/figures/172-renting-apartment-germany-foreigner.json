@@ -1,0 +1,165 @@
+{
+  "article": "172-renting-apartment-germany-foreigner",
+  "figures": [
+    {
+      "label": "Operating cost categories",
+      "quote": "Section 2 lists 17 categories",
+      "value": "17",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2003/s2347/2023-10-16/1/deu/2023-10-19/regelungstext-1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Federal ordinance; changes rarely"
+    },
+    {
+      "label": "Operating cost statement deadline",
+      "quote": "no later than the end of the twelfth month after the billing period",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bmjv.de/DE/themen/kaufen_reisen_wohnen/mietrecht/mietrecht_node.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "BGB section 556(3)"
+    },
+    {
+      "label": "Rent due date",
+      "quote": "at the latest on the third working day",
+      "value": "3rd working day",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bmjv.de/DE/themen/kaufen_reisen_wohnen/mietrecht/mietrecht_node.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "BGB section 556b(1)"
+    },
+    {
+      "label": "Deposit cap",
+      "quote": "may not exceed three times the monthly base rent",
+      "value": "3 x base rent",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bmjv.de/DE/themen/kaufen_reisen_wohnen/mietrecht/mietrecht_node.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "BGB section 551(1)"
+    },
+    {
+      "label": "Deposit installments",
+      "quote": "can be paid in three equal monthly installments",
+      "value": "3 installments",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.berliner-mieterverein.de/?p=1167",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "BGB section 551(2)"
+    },
+    {
+      "label": "Deposit arrears termination",
+      "quote": "equal to two months' net cold rent allows the landlord to end the lease",
+      "value": "2 months' net cold rent",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.berliner-mieterverein.de/?p=1167",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "BGB section 569(2a)"
+    },
+    {
+      "label": "SCHUFA data copy delivery",
+      "quote": "sent by post, normally within seven days",
+      "value": "7 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.meineschufa.de/de/datenkopie",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Company process"
+    },
+    {
+      "label": "GDPR response time",
+      "quote": "the GDPR allows a company one month to respond",
+      "value": "1 month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "EU regulation"
+    },
+    {
+      "label": "SCHUFA BonitätsCheck price",
+      "quote": "for a one-time €29.95 including VAT",
+      "value": "€29.95",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.schufa.de/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-06-27",
+      "why": "Private company price"
+    },
+    {
+      "label": "Broker fee cap",
+      "quote": "caps the fee at two months' rent plus VAT",
+      "value": "2 months' rent + VAT",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1971/s1747/2015-04-21/1/deu/2025-11-03/regelungstext-1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "WoVermRG section 3(2)"
+    },
+    {
+      "label": "Rent brake margin",
+      "quote": "at most 10 percent above the local comparative rent",
+      "value": "10%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bmjv.de/SharedDocs/FAQ/DE/FAQ_Database/Mietpreisbremse/FAQ-Mietpreisbremse-001.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "BGB section 556d"
+    },
+    {
+      "label": "Rent brake new-build cutoff",
+      "quote": "first used and let after October 1, 2014",
+      "value": "October 1, 2014",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bmjv.de/SharedDocs/FAQ/DE/FAQ_Database/Mietpreisbremse/FAQ-Mietpreisbremse-001.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "BGB section 556f"
+    },
+    {
+      "label": "Rent brake reclaim period",
+      "quote": "for the last 30 months",
+      "value": "30 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bmjv.de/DE/themen/kaufen_reisen_wohnen/mietrecht/mietrecht_node.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "BGB section 556g"
+    },
+    {
+      "label": "Rent brake expiry",
+      "quote": "until December 31, 2029",
+      "value": "December 31, 2029",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bmjv.de/SharedDocs/Gesetzgebungsverfahren/DE/2025_Mietpreisbremse.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-27",
+      "why": "Federal law sets end date; may be extended or changed"
+    },
+    {
+      "label": "Landlord notice extension",
+      "quote": "their notice period grows by three months each after five and eight years",
+      "value": "+3 months after 5 and 8 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bmjv.de/DE/themen/kaufen_reisen_wohnen/mietrecht/mietrecht_node.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "BGB section 573c(1)"
+    },
+    {
+      "label": "Fixed-term written form",
+      "quote": "a lease for longer than a year must be in written form",
+      "value": "over 1 year",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bmjv.de/DE/themen/kaufen_reisen_wohnen/mietrecht/mietrecht_node.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "BGB section 550"
+    }
+  ]
+}

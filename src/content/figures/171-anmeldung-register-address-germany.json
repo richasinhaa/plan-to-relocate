@@ -1,0 +1,125 @@
+{
+  "article": "171-anmeldung-register-address-germany",
+  "figures": [
+    {
+      "label": "Registration deadline",
+      "quote": "the legislator allows 14 days",
+      "value": "14 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://stadt.muenchen.de/service/info/hauptabteilung-ii-buergerangelegenheiten/1063475/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the Federal Registration Act; changes only by statute"
+    },
+    {
+      "label": "Landlord confirmation deadline",
+      "quote": "in writing and signed within two weeks of your move-in",
+      "value": "2 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/amt-fuer-buergerdienste/buergeraemter/artikel.244717.php",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Federal Registration Act rule"
+    },
+    {
+      "label": "Short-stay exception",
+      "quote": "only have to register once a stay passes three months",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://stadt.muenchen.de/service/info/hauptabteilung-ii-buergerangelegenheiten/1063475/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Federal Registration Act rule"
+    },
+    {
+      "label": "Second-home exception",
+      "quote": "for no more than six months",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://stadt.muenchen.de/service/info/hauptabteilung-ii-buergerangelegenheiten/1063475/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Federal Registration Act rule"
+    },
+    {
+      "label": "Berlin services per appointment",
+      "quote": "one appointment can handle at most three services",
+      "value": "3 services",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/amt-fuer-buergerdienste/buergeraemter/artikel.244730.php",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "District office practice can change"
+    },
+    {
+      "label": "Munich paper certificate fee",
+      "quote": "€5 per paper certificate",
+      "value": "€5",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://stadt.muenchen.de/service/info/meldebescheinigung/1063576/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "City fee schedule"
+    },
+    {
+      "label": "Tax ID wait in Munich",
+      "quote": "about two to four weeks after a first registration",
+      "value": "2-4 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://stadt.muenchen.de/service/info/hauptabteilung-ii-buergerangelegenheiten/1063475/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "City estimate"
+    },
+    {
+      "label": "Tax ID follow-up threshold",
+      "quote": "If nothing has arrived after three months",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bzst.de/EN/Private_individuals/Tax_identification_number/FAQ/faq_tin_node.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "BZSt process"
+    },
+    {
+      "label": "Deregistration deadline",
+      "quote": "deregister within two weeks of moving out",
+      "value": "2 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://stadt.muenchen.de/service/info/wohnsitz-abmelden/1063486/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Federal Registration Act rule"
+    },
+    {
+      "label": "Earliest deregistration",
+      "quote": "at the earliest one week before you leave",
+      "value": "1 week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://stadt.muenchen.de/service/info/wohnsitz-abmelden/1063486/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Federal Registration Act rule"
+    },
+    {
+      "label": "Munich deregistration processing",
+      "quote": "about three to four weeks",
+      "value": "3-4 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://stadt.muenchen.de/service/info/wohnsitz-abmelden/1063486/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "City processing time"
+    },
+    {
+      "label": "Persons per deregistration form",
+      "quote": "up to four people per form",
+      "value": "4 people",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://stadt.muenchen.de/service/info/wohnsitz-abmelden/1063486/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "City form design"
+    }
+  ]
+}
