@@ -1,0 +1,115 @@
+{
+  "article": "179-dutch-30-percent-ruling",
+  "figures": [
+    {
+      "label": "2026 standard salary norm",
+      "quote": "| 2026 | €48,013 | €36,497 |",
+      "value": "€48,013 / €36,497",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Indexed every January"
+    },
+    {
+      "label": "Distance test",
+      "quote": "More than 16 of the 24 months before your first working day",
+      "value": "150 km, 16 of 24 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in regulations; rarely changes"
+    },
+    {
+      "label": "Maximum duration",
+      "quote": "A decision runs for up to five years",
+      "value": "5 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in regulations"
+    },
+    {
+      "label": "Decision time",
+      "quote": "The tax office says it will reply within 8 weeks",
+      "value": "8 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Service standard can change"
+    },
+    {
+      "label": "2026 maximum allowance",
+      "quote": "maximum untaxed allowance at €78,600, reached on a salary of €262,000",
+      "value": "€78,600 at €262,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Cap follows WNT amount each January"
+    },
+    {
+      "label": "Application deadline",
+      "quote": "within 4 months of your first working day",
+      "value": "4 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://download.belastingdienst.nl/belastingdienst/docs/applic_2026_Inc_tax_nat_insur_lh5981z61foleng.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Printed on the yearly form"
+    },
+    {
+      "label": "2027 maximum percentage",
+      "quote": "stays at a maximum of 30% in 2025 and 2026 and falls to a maximum of 27% from 2027",
+      "value": "30% → 27% from 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Changed by tax plans"
+    },
+    {
+      "label": "2027 norm, started from 2025",
+      "quote": "| From January 1, 2025 | 27% | €53,887 | €40,961 |",
+      "value": "€53,887 / €40,961",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ondernemersplein.overheid.nl/vergoeding-30-procent-regeling-expats-wordt-27-procent",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Confirm on Belastingdienst page once published; indexed yearly"
+    },
+    {
+      "label": "2027 norm, earlier starters",
+      "quote": "| During 2024 | 27% | €49,262 | €37,446 |",
+      "value": "€49,262 / €37,446",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://ondernemersplein.overheid.nl/vergoeding-30-procent-regeling-expats-wordt-27-procent",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Indexed yearly"
+    },
+    {
+      "label": "WNT cap 2027",
+      "quote": "raises the WNT amount in article 2.3 of that law from €262,000 to €273,000",
+      "value": "€273,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://zoek.officielebekendmakingen.nl/stcrt-2026-29611.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-01",
+      "why": "WNT amount reset each year by regulation"
+    },
+    {
+      "label": "2027 maximum allowance (our arithmetic)",
+      "quote": "giving a maximum allowance of €73,710 for someone on 27%",
+      "value": "€73,710",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://zoek.officielebekendmakingen.nl/stcrt-2026-29611.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Provisional until Belastingdienst publishes"
+    }
+  ]
+}

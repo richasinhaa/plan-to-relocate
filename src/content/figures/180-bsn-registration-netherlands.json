@@ -1,0 +1,75 @@
+{
+  "article": "180-bsn-registration-netherlands",
+  "figures": [
+    {
+      "label": "Registration deadline",
+      "quote": "within 5 days of arriving",
+      "value": "5 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://sdg.government.nl/government-services-in-the-netherlands/registering-with-the-municipality-in-the-netherlands",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the Wet BRP"
+    },
+    {
+      "label": "Residence threshold",
+      "quote": "more than 4 months",
+      "value": "4 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://sdg.government.nl/government-services-in-the-netherlands/registering-with-the-municipality-in-the-netherlands",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the Wet BRP"
+    },
+    {
+      "label": "Amsterdam registration cost",
+      "quote": "registration is free",
+      "value": "Free",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://sdg.government.nl/government-services-in-the-netherlands/registering-with-the-municipality-in-the-netherlands/municipality-amsterdam",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Municipal policy can change"
+    },
+    {
+      "label": "IN Amsterdam registration fee",
+      "quote": "€76 (EUR) excluding 21% VAT in 2026 and €79 excluding VAT in 2027",
+      "value": "€76 / €79 excl. VAT",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iamsterdam.com/en/live-work-study/in-amsterdam/about-in-amsterdam/in-amsterdam-service-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "Fees set yearly"
+    },
+    {
+      "label": "RNI desks for non-EU nationals",
+      "quote": "can only book at the desks in Breda or Venlo",
+      "value": "Breda, Venlo",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.netherlandsworldwide.nl/bsn/how-to-get",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "National RNI policy changed in 2026"
+    },
+    {
+      "label": "DigiD letter time",
+      "quote": "usually within 3 business days, and at most 5 working days",
+      "value": "3–5 working days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.digid.nl/en/apply-and-activate/apply-digid",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Service standard can change"
+    },
+    {
+      "label": "Health insurance deadline",
+      "quote": "within 4 months of arriving",
+      "value": "4 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.government.nl/themes/family-health-and-care/health-insurance/question-and-answer/health-insurance/when-do-i-need-to-take-out-health-insurance-if-i-come-to-live-in-the-netherlands",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in health insurance law"
+    }
+  ]
+}
