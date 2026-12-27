@@ -1,0 +1,185 @@
+{
+  "article": "203-moving-belongings-to-singapore-gst-relief",
+  "figures": [
+    {
+      "label": "Singapore GST rate",
+      "quote": "The rate is 9%",
+      "value": "9%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/basics-of-gst/current-gst-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "Changes only with a Budget announcement"
+    },
+    {
+      "label": "Traveler GST relief limit",
+      "quote": "gives GST relief of up to S$500 (SGD) on new goods",
+      "value": "S$500 (2+ days abroad)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/travellers-bringing-goods-into-singapore",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IRAS can revise traveler relief"
+    },
+    {
+      "label": "Possession and use period",
+      "quote": "in your possession and use for at least three months",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://iamovers.org/country-guide/singapore/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Third-party summary of a Customs rule; verify"
+    },
+    {
+      "label": "Arrival window for relief",
+      "quote": "within six months of your first arrival in Singapore",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://iamovers.org/country-guide/singapore/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Third-party summary of a Customs rule; verify"
+    },
+    {
+      "label": "No-disposal undertaking",
+      "quote": "not to dispose of the goods within three months of import",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://iamovers.org/country-guide/singapore/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Third-party summary of a Customs rule; verify"
+    },
+    {
+      "label": "Prohibited goods list",
+      "quote": "Chewing gum; chewing tobacco and imitation tobacco products",
+      "value": "ICA list updated Nov 25, 2026",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/what-you-can-bring/prohibited-controlled-dutiable-goods",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Lists change with HSA/agency rules"
+    },
+    {
+      "label": "Smokeless tobacco import penalty",
+      "quote": "up to S$10,000, up to six months in prison, or both, for a first offense",
+      "value": "S$10,000 / 6 months; S$20,000 / 12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/multi-agency-enforcement-operations-at-checkpoints-181025",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Penalties were raised in 2025 and may change again"
+    },
+    {
+      "label": "Third e-vaporizer offense fine",
+      "quote": "with a fine of up to S$2,000",
+      "value": "S$2,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/multi-agency-enforcement-operations-at-checkpoints-181025",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "E-vaporizer penalties were raised in 2025 and may change again"
+    },
+    {
+      "label": "Duty evasion penalty",
+      "quote": "fine of up to 20 times the amount evaded or up to two years in prison",
+      "value": "20x duty / 2 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/multi-agency-enforcement-operations-at-checkpoints-181025",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the Customs Act"
+    },
+    {
+      "label": "Used car age limit",
+      "quote": "no more than three years old at registration",
+      "value": "3 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Car.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "LTA policy"
+    },
+    {
+      "label": "Used car surcharge",
+      "quote": "pays a S$10,000 surcharge on registration",
+      "value": "S$10,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Car.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "LTA policy"
+    },
+    {
+      "label": "Car excise duty",
+      "quote": "excise duty of 20% of the car's Open Market Value",
+      "value": "20% of OMV",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/upfront-vehicle-costs/import-a-vehicle.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "Can change at the annual Budget"
+    },
+    {
+      "label": "COE bid deposit",
+      "quote": "A S$10,000 deposit is deducted",
+      "value": "S$10,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Car.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "LTA bidding rules"
+    },
+    {
+      "label": "COE validity",
+      "quote": "must be used within six months",
+      "value": "6 months (Cat A/B)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/Importation_Guidelines/Car.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "LTA bidding rules"
+    },
+    {
+      "label": "Car cost illustration",
+      "quote": "about S$41,100 before the ARF",
+      "value": "S$41,108 (own arithmetic)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/upfront-vehicle-costs/import-a-vehicle.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "Recalculate if excise, GST or surcharge change"
+    },
+    {
+      "label": "Pet license lead time",
+      "quote": "both applied for 30 days before arrival",
+      "value": "30 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-singapore",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "AVS can change import conditions"
+    },
+    {
+      "label": "Rabies titer threshold",
+      "quote": "a titer of at least 0.5 IU/ml",
+      "value": "0.5 IU/ml; 90 days-12 months before export",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.aphis.usda.gov/sites/default/files/singapore-dog-cat.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "AVS certificate (Aug 2024) can be revised"
+    },
+    {
+      "label": "Pet inspection booking",
+      "quote": "booked at least five working days ahead",
+      "value": "5 working days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-singapore",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "AVS procedure"
+    }
+  ]
+}

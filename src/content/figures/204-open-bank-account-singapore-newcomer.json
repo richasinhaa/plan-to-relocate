@@ -1,0 +1,145 @@
+{
+  "article": "204-open-bank-account-singapore-newcomer",
+  "figures": [
+    {
+      "label": "PayNow-FIN banks list",
+      "quote": "updated December 9, 2026",
+      "value": "7 banks offer PayNow-FIN",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/docs/default-source/uploadedfiles/pdf/paynow_participating_banks.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "Banks add PayNow-FIN support over time"
+    },
+    {
+      "label": "Refund speed with GIRO/PayNow",
+      "quote": "IRAS refunds within 7 days of the credit arising",
+      "value": "7 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/quick-links/refunds",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IRAS service standard"
+    },
+    {
+      "label": "Refund after late PayNow sign-up",
+      "quote": "the first refund takes about 21 days",
+      "value": "about 21 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/quick-links/refunds",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IRAS service standard"
+    },
+    {
+      "label": "No refund checks",
+      "quote": "stopped issuing refund checks from January 1, 2026",
+      "value": "from Jan 1, 2026",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/quick-links/refunds",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Policy change already in force"
+    },
+    {
+      "label": "Pre-departure lead time",
+      "quote": "at least 30 days before departure",
+      "value": "30 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/quick-links/refunds",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IRAS guidance"
+    },
+    {
+      "label": "SDIC limit",
+      "quote": "The limit is S$100,000 (SGD), per depositor per scheme member",
+      "value": "S$100,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.sdic.org.sg/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Limit is reviewed periodically by MAS/SDIC"
+    },
+    {
+      "label": "SDIC payout target",
+      "quote": "within seven working days of MAS activating a payout",
+      "value": "7 working days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.sdic.org.sg/di_faq/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "SDIC target"
+    },
+    {
+      "label": "Singpass services",
+      "quote": "more than 1,800 government, banking, healthcare and other services",
+      "value": "1,800+",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.singpass.gov.sg/main/individuals/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-06-27",
+      "why": "Count grows as services join"
+    },
+    {
+      "label": "EPSC registration deadline",
+      "quote": "within two weeks of the pass being issued",
+      "value": "2 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "MOM procedure"
+    },
+    {
+      "label": "Card delivery",
+      "quote": "within five working days of registration or document verification",
+      "value": "5 working days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/apply-for-a-pass",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "MOM procedure"
+    },
+    {
+      "label": "Salary payment deadline",
+      "quote": "within 7 days after the end of the salary period",
+      "value": "7 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.mom.gov.sg/employment-practices/salary/paying-salary",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the Employment Act"
+    },
+    {
+      "label": "Tax clearance withholding",
+      "quote": "for up to 30 days for tax clearance",
+      "value": "30 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.mom.gov.sg/employment-practices/salary/paying-salary",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the Income Tax Act"
+    },
+    {
+      "label": "Cash declaration threshold",
+      "quote": "anything over S$20,000, or its equivalent in foreign currency",
+      "value": "S$20,000; 72 hours",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/multi-agency-enforcement-operations-at-checkpoints-181025",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "SPF CBCRR rules"
+    },
+    {
+      "label": "Cash declaration penalty",
+      "quote": "a fine of up to S$50,000, up to three years in prison, or both",
+      "value": "S$50,000 / 3 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/multi-agency-enforcement-operations-at-checkpoints-181025",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in law (CDSA s60(2))"
+    }
+  ]
+}
