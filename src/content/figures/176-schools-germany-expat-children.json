@@ -1,0 +1,185 @@
+{
+  "article": "176-schools-germany-expat-children",
+  "figures": [
+    {
+      "label": "Length of compulsory schooling",
+      "quote": "nine years of full-time school, ten in Berlin, Brandenburg, Bremen and Thüringen",
+      "value": "9 years (10 in four states)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.kmk.org/fileadmin/Dateien/pdf/Eurydice/EN/organisation_and_governance.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-31",
+      "why": "State school laws; Eurydice dossier updated yearly"
+    },
+    {
+      "label": "School start cutoff window",
+      "quote": "cutoff date that each state sets between June 30 and September 30",
+      "value": "June 30 to September 30",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.kmk.org/fileadmin/Dateien/pdf/Eurydice/EN/primary_education.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-31",
+      "why": "KMK recommendation since 1997"
+    },
+    {
+      "label": "Berlin absence note deadline",
+      "quote": "a written note within three days",
+      "value": "3 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.berlin.de/sen/bjf/gefluechtete/elternbooklet_neuzugewanderte_en.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-31",
+      "why": "Booklet may be revised"
+    },
+    {
+      "label": "Berlin welcome class duration",
+      "quote": "Older children normally stay for up to one year",
+      "value": "Up to 1 year",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.berlin.de/sen/bjf/gefluechtete/elternbooklet_neuzugewanderte_en.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-31",
+      "why": "Senate guidance can change"
+    },
+    {
+      "label": "Berlin first-language lessons",
+      "quote": "two extra hours a week in the child's first language",
+      "value": "2 hours/week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.berlin.de/sen/bjf/gefluechtete/elternbooklet_neuzugewanderte_en.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-31",
+      "why": "Senate guidance can change"
+    },
+    {
+      "label": "Bavaria Deutschklassen German hours",
+      "quote": "10 hours a week of German as a second language",
+      "value": "10 hours/week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.km.bayern.de/lernen/unterstuetzung/integration",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-31",
+      "why": "Ministry framework can change"
+    },
+    {
+      "label": "Bavaria Deutschklassen duration",
+      "quote": "usually ends after one school year and at the latest after two",
+      "value": "1 year, max 2",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.km.bayern.de/lernen/unterstuetzung/integration",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-31",
+      "why": "Ministry framework can change"
+    },
+    {
+      "label": "Bavaria grades 5-6 Deutschklassen start",
+      "quote": "since the 2024/2025 school year",
+      "value": "2024/2025",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.km.bayern.de/lernen/unterstuetzung/integration",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-31",
+      "why": "Historical start date"
+    },
+    {
+      "label": "Measles vaccination doses",
+      "quote": "one shot after the first birthday and two after the second",
+      "value": "1 dose / 2 doses",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2000/s1045/2026-06-26/1/deu/2026-11-13/regelungstext-1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-31",
+      "why": "Federal law; changes only by amendment"
+    },
+    {
+      "label": "Kita entitlement start",
+      "quote": "from their first birthday since August 1, 2013",
+      "value": "From age 1 (since Aug 1, 2013)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bildungsserver.de/rechtsanspruch-auf-kindertagesbetreuung-1850-de.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-31",
+      "why": "Federal law"
+    },
+    {
+      "label": "Kita contribution staggering",
+      "quote": "staggered, for example by income or number of children, since August 1, 2019",
+      "value": "Since August 1, 2019",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.kmk.org/fileadmin/Dateien/pdf/Eurydice/EN/funding.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-31",
+      "why": "Federal law"
+    },
+    {
+      "label": "Berlin Kita meal contribution",
+      "quote": "who pay only €23 (EUR) a month toward lunch",
+      "value": "€23/month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-30",
+      "why": "Set by Berlin regulation"
+    },
+    {
+      "label": "Berlin Kita hours entitlement",
+      "quote": "up to seven hours a day from age one",
+      "value": "7 hours/day",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-30",
+      "why": "Berlin Kita law"
+    },
+    {
+      "label": "BBIS grade 1 fee",
+      "quote": "Grade 1: €175 to €19,400 a year",
+      "value": "€175-€19,400 (2026/27)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bbis.de/admissions/school-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "School sets fees each school year"
+    },
+    {
+      "label": "BBIS grade 10 fee",
+      "quote": "grade 10: €175 to €24,200",
+      "value": "€175-€24,200 (2026/27)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bbis.de/admissions/school-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "School sets fees each school year"
+    },
+    {
+      "label": "BBIS registration fee",
+      "quote": "one-time registration fee up to €7,500",
+      "value": "Up to €7,500",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bbis.de/admissions/school-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "School sets fees each school year"
+    },
+    {
+      "label": "Phorms primary fee",
+      "quote": "€593 a month at a household income of €50,000 or more, up to €867",
+      "value": "€593-€867/month (2026/27)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://berlin-prenzlauer-berg.phorms.de/fileadmin/Content/Berlin/01_Downloads/Schulgeldordnung/Phorms_Berlin_School_Fee_Regulations_GS___GYM_2026_27_EN.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "School sets fees each school year"
+    },
+    {
+      "label": "Phorms secondary fee",
+      "quote": "secondary €812 to €1,085",
+      "value": "€812-€1,085/month (2026/27)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://berlin-prenzlauer-berg.phorms.de/fileadmin/Content/Berlin/01_Downloads/Schulgeldordnung/Phorms_Berlin_School_Fee_Regulations_GS___GYM_2026_27_EN.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-30",
+      "why": "School sets fees each school year"
+    }
+  ]
+}

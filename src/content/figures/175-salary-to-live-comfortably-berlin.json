@@ -1,0 +1,285 @@
+{
+  "article": "175-salary-to-live-comfortably-berlin",
+  "figures": [
+    {
+      "label": "Berlin median asking rent 2025",
+      "quote": "median asking rent of €15.78 (EUR) per square meter",
+      "value": "€15.78/m² net cold (2025)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ibb.de/media/dokumente/publikationen/berliner-wohnungsmarkt/wohnungsmarktbericht/2025/ibb-housing-market-report-2025.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "IBB publishes its housing market report each spring"
+    },
+    {
+      "label": "Inner-city median asking rent",
+      "quote": "| Inner city | €19.22 |",
+      "value": "€19.22/m² (2025)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ibb.de/media/dokumente/publikationen/berliner-wohnungsmarkt/wohnungsmarktbericht/2025/ibb-housing-market-report-2025.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Annual IBB report"
+    },
+    {
+      "label": "Outer-city median asking rent",
+      "quote": "| Outer city | €13.01 |",
+      "value": "€13.01/m² (2025)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ibb.de/media/dokumente/publikationen/berliner-wohnungsmarkt/wohnungsmarktbericht/2025/ibb-housing-market-report-2025.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Annual IBB report"
+    },
+    {
+      "label": "New-build median asking rent",
+      "quote": "| New-build apartments | €19.97 |",
+      "value": "€19.97/m² (2025)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ibb.de/media/dokumente/publikationen/berliner-wohnungsmarkt/wohnungsmarktbericht/2025/ibb-housing-market-report-2025.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Annual IBB report"
+    },
+    {
+      "label": "Berlin median household net income",
+      "quote": "€2,675 a month in 2024",
+      "value": "€2,675/month (2024)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ibb.de/media/dokumente/publikationen/berliner-wohnungsmarkt/wohnungsmarktbericht/2025/ibb-housing-market-report-2025.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Annual IBB report"
+    },
+    {
+      "label": "Mietspiegel weighted median",
+      "quote": "puts the weighted median at €7.71 per square meter net cold",
+      "value": "€7.71/m² (Sept 1, 2025)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://mietspiegel.berlin.de/wp-content/uploads/2026/07/260707-Mietspiegeldokumentation-Berlin-2026.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-05-31",
+      "why": "Rent index is renewed every two years"
+    },
+    {
+      "label": "New-contract rents in Mietspiegel survey",
+      "quote": "averaged €9.67 per square meter",
+      "value": "€9.67/m²",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://mietspiegel.berlin.de/wp-content/uploads/2026/07/260707-Mietspiegeldokumentation-Berlin-2026.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-05-31",
+      "why": "Rent index is renewed every two years"
+    },
+    {
+      "label": "Cold operating cost advance payments",
+      "quote": "€2.02 per square meter for \"cold\" operating costs",
+      "value": "€2.02/m²",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://mietspiegel.berlin.de/wp-content/uploads/2026/07/260707-Mietspiegeldokumentation-Berlin-2026.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-05-31",
+      "why": "Rent index survey every two years"
+    },
+    {
+      "label": "Warm operating cost advance payments",
+      "quote": "€1.61 for \"warm\" costs",
+      "value": "€1.61/m²",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://mietspiegel.berlin.de/wp-content/uploads/2026/07/260707-Mietspiegeldokumentation-Berlin-2026.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-05-31",
+      "why": "Rent index survey every two years"
+    },
+    {
+      "label": "Basic tax-free allowance 2026",
+      "quote": "leaves the first €12,348 of taxable income tax-free",
+      "value": "€12,348 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.recht.bund.de/bgbl/1/2024/449/regelungstext.pdf?__blob=publicationFile&v=1",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "2027 tariff bill pending; update when passed"
+    },
+    {
+      "label": "Solidarity surcharge threshold",
+      "quote": "exceeds €20,350 for a single person or €40,700",
+      "value": "€20,350 / €40,700 income tax",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.recht.bund.de/bgbl/1/2024/449/regelungstext.pdf?__blob=publicationFile&v=1",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-31",
+      "why": "Changes only by law; check with 2027 reform"
+    },
+    {
+      "label": "Social contribution rates 2026",
+      "quote": "18.6% pension, 2.6% unemployment and 3.6% care",
+      "value": "18.6% / 2.6% / 3.6%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Rates can change on January 1"
+    },
+    {
+      "label": "Childless care surcharge",
+      "quote": "extra 0.6% care contribution",
+      "value": "0.6%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-30",
+      "why": "Set by law"
+    },
+    {
+      "label": "Health contribution and average add-on 2026",
+      "quote": "general rate of 14.6% plus an average fund add-on of 2.9% for 2026",
+      "value": "14.6% + 2.9%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/beitraege",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Average add-on set each autumn"
+    },
+    {
+      "label": "Health contribution ceiling 2026",
+      "quote": "on earnings up to €69,750 a year",
+      "value": "€69,750 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/beitraege",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Ceiling changes every January"
+    },
+    {
+      "label": "2027 contribution ceilings",
+      "quote": "health contribution ceiling rises to €76,500 and the pension ceiling to €106,200",
+      "value": "€76,500 / €106,200 (2027)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/beitragsbemessungsgrenzen-2027-2454638",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-30",
+      "why": "New ordinance each autumn for the next year"
+    },
+    {
+      "label": "Average add-on 2027",
+      "quote": "kept the average add-on at 2.9% for 2027",
+      "value": "2.9% (2027)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Set each autumn for the following year"
+    },
+    {
+      "label": "Proposed 2027 tax-free amount",
+      "quote": "would raise the tax-free amount to €12,564 and the employee allowance to €1,430",
+      "value": "€12,564 / €1,430 (bill)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundestag.de/presse/hib/kurzmeldungen-1221672",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-31",
+      "why": "Bill status unconfirmed on December 27, 2026"
+    },
+    {
+      "label": "Employee lump-sum allowance",
+      "quote": "we deduct the €1,230 employee lump-sum allowance",
+      "value": "€1,230",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundestag.de/presse/hib/kurzmeldungen-1221672",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-31",
+      "why": "Would rise under the 2027 bill"
+    },
+    {
+      "label": "Take-home table at €55,000",
+      "quote": "| €55,000 | €11,962 | €8,019 | €35,018 | €2,918 |",
+      "value": "€2,918/month (2026 rates, our estimate)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.recht.bund.de/bgbl/1/2024/449/regelungstext.pdf?__blob=publicationFile&v=1",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Recalculate on 2027 tariff and ceilings"
+    },
+    {
+      "label": "Salary needed alone, citywide",
+      "quote": "| One person, 50 m², citywide median | €970.50 | €34,938 | €55,000 |",
+      "value": "€55,000 gross",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ibb.de/media/dokumente/publikationen/berliner-wohnungsmarkt/wohnungsmarktbericht/2025/ibb-housing-market-report-2025.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Depends on IBB rent and tax rates"
+    },
+    {
+      "label": "Salary needed, family one earner",
+      "quote": "| Couple and child, 80 m², citywide, one earner | €1,552.80 | €55,901 | €82,500 |",
+      "value": "€82,500 gross",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ibb.de/media/dokumente/publikationen/berliner-wohnungsmarkt/wohnungsmarktbericht/2025/ibb-housing-market-report-2025.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-30",
+      "why": "Depends on IBB rent and tax rates"
+    },
+    {
+      "label": "Deutschlandticket price 2027",
+      "quote": "The Deutschlandticket costs €66.80 a month from January 1, 2027",
+      "value": "€66.80/month (2027)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/115/index.php",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-31",
+      "why": "Price index applied each year"
+    },
+    {
+      "label": "Broadcasting fee",
+      "quote": "| −€18.36 |",
+      "value": "€18.36/month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.rundfunkbeitrag.de/welcome/englisch/index_ger.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-30",
+      "why": "Set by interstate treaty"
+    },
+    {
+      "label": "Kindergeld 2026",
+      "quote": "Child benefit (Kindergeld), 2026 rate set by the same 2024 law | +€259.00",
+      "value": "€259/month (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.recht.bund.de/bgbl/1/2024/449/regelungstext.pdf?__blob=publicationFile&v=1",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "2027 bill would raise it to €267"
+    },
+    {
+      "label": "Berlin Kita meal contribution",
+      "quote": "pay only a €23 monthly contribution toward lunch",
+      "value": "€23/month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-30",
+      "why": "Set by Berlin regulation"
+    },
+    {
+      "label": "EVS food spend singles",
+      "quote": "German average for single-person households in 2023 | −€254.00",
+      "value": "€254/month (2023)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/privater-konsum-haushaltstyp-evs.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-12-31",
+      "why": "EVS runs every five years"
+    },
+    {
+      "label": "EVS food spend couples with children",
+      "quote": "German average for couples with children in 2023 | −€658.00",
+      "value": "€658/month (2023)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/privater-konsum-haushaltstyp-evs.html",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-12-31",
+      "why": "EVS runs every five years"
+    }
+  ]
+}
