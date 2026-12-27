@@ -162,7 +162,8 @@
         {
           "name": "Housing and schools",
           "articles": [
-            "housing/renting-apartment-us-no-credit-history"
+            "housing/renting-apartment-us-no-credit-history",
+            "education/enroll-child-us-public-school-after-moving"
           ]
         },
         {
@@ -238,31 +239,41 @@
           "name": "Costs and budget",
           "articles": [
             "cost-of-living/monthly-budget-single-person-toronto",
-            "cost-of-living/cost-of-living-toronto-international-students"
+            "cost-of-living/cost-of-living-toronto-international-students",
+            "cost-of-living/family-budget-toronto"
           ]
         },
         {
           "name": "Housing and schools",
           "articles": [
             "housing/renting-in-toronto-newcomer",
-            "housing/renting-in-vancouver-guide"
+            "housing/renting-in-vancouver-guide",
+            "education/enroll-child-school-canada-newcomer"
           ]
         },
         {
           "name": "Making the move",
-          "articles": []
+          "articles": [
+            "relocation/bringing-household-goods-to-canada-settlers-effects"
+          ]
         },
         {
           "name": "Your first weeks",
           "articles": [
             "relocation/first-week-in-canada-checklist",
-            "money/newcomer-bank-account-canada"
+            "money/newcomer-bank-account-canada",
+            "lifestyle/provincial-health-card-newcomers-canada",
+            "lifestyle/exchange-foreign-drivers-license-canada",
+            "relocation/social-insurance-number-newcomers-canada"
           ]
         },
         {
           "name": "Building a life",
           "articles": [
-            "money/build-credit-canada-newcomer"
+            "money/build-credit-canada-newcomer",
+            "money/first-canadian-tax-return-newcomer",
+            "relocation/canada-work-permit-to-permanent-residence",
+            "relocation/canadian-citizenship-requirements-newcomers"
           ]
         }
       ],
@@ -307,7 +318,8 @@
         {
           "name": "Costs and budget",
           "articles": [
-            "cost-of-living/family-budget-london"
+            "cost-of-living/family-budget-london",
+            "cost-of-living/council-tax-newcomers-uk"
           ]
         },
         {
@@ -319,19 +331,25 @@
         },
         {
           "name": "Making the move",
-          "articles": []
+          "articles": [
+            "relocation/transfer-of-residence-relief-uk"
+          ]
         },
         {
           "name": "Your first weeks",
           "articles": [
             "relocation/first-week-in-the-uk-checklist",
             "lifestyle/register-gp-uk-newcomer",
-            "lifestyle/exchange-foreign-driving-licence-uk"
+            "lifestyle/exchange-foreign-driving-licence-uk",
+            "relocation/national-insurance-number-newcomers-uk"
           ]
         },
         {
           "name": "Building a life",
-          "articles": []
+          "articles": [
+            "relocation/indefinite-leave-to-remain-skilled-worker",
+            "money/build-credit-score-uk-newcomer"
+          ]
         }
       ],
       "links": [
@@ -377,33 +395,60 @@
             "relocation/moving-to-germany-from-usa",
             "cost-of-living/salary-to-live-comfortably-amsterdam",
             "cost-of-living/salary-to-live-comfortably-dublin",
-            "cost-of-living/salary-to-live-comfortably-lisbon"
+            "cost-of-living/salary-to-live-comfortably-lisbon",
+            "cost-of-living/salary-to-live-comfortably-berlin"
           ]
         },
         {
           "name": "Visas and work",
-          "articles": []
+          "articles": [
+            "relocation/germany-work-visa-blue-card-opportunity-card",
+            "relocation/netherlands-highly-skilled-migrant-permit",
+            "relocation/ireland-critical-skills-employment-permit",
+            "relocation/portugal-d7-digital-nomad-visa"
+          ]
         },
         {
           "name": "Costs and budget",
-          "articles": []
+          "articles": [
+            "money/german-tax-classes-newcomers",
+            "money/dutch-30-percent-ruling",
+            "money/irish-tax-newcomers-usc-prsi",
+            "money/portugal-tax-regime-new-residents"
+          ]
         },
         {
           "name": "Housing and schools",
           "articles": [
             "housing/renting-in-amsterdam-guide",
             "housing/renting-in-dublin-guide",
-            "housing/renting-in-lisbon-guide"
+            "housing/renting-in-lisbon-guide",
+            "housing/renting-apartment-germany-foreigner",
+            "education/schools-germany-expat-children",
+            "education/schools-netherlands-expat-children",
+            "education/schools-ireland-newcomer-children"
           ]
         },
         {
           "name": "Making the move",
-          "articles": []
+          "articles": [
+            "relocation/moving-belongings-to-eu-transfer-of-residence"
+          ]
         },
         {
           "name": "Your first weeks",
           "articles": [
-            "relocation/first-week-in-germany-checklist"
+            "relocation/first-week-in-germany-checklist",
+            "relocation/anmeldung-register-address-germany",
+            "lifestyle/health-insurance-germany-newcomers",
+            "money/open-bank-account-germany-newcomer",
+            "relocation/bsn-registration-netherlands",
+            "lifestyle/health-insurance-netherlands-newcomers",
+            "relocation/pps-number-ireland-newcomer",
+            "lifestyle/healthcare-ireland-newcomers",
+            "money/portugal-nif-number-newcomer",
+            "lifestyle/portugal-sns-health-newcomers",
+            "relocation/first-week-in-portugal-checklist"
           ]
         },
         {
@@ -474,7 +519,9 @@
         },
         {
           "name": "Making the move",
-          "articles": []
+          "articles": [
+            "relocation/shipping-belongings-to-dubai-customs"
+          ]
         },
         {
           "name": "Your first weeks",
@@ -532,28 +579,38 @@
         },
         {
           "name": "Costs and budget",
-          "articles": []
+          "articles": [
+            "cost-of-living/monthly-budget-single-person-sydney",
+            "cost-of-living/family-budget-melbourne"
+          ]
         },
         {
           "name": "Housing and schools",
           "articles": [
-            "housing/renting-in-sydney-guide"
+            "housing/renting-in-sydney-guide",
+            "education/schools-australia-newcomer-children"
           ]
         },
         {
           "name": "Making the move",
-          "articles": []
+          "articles": [
+            "relocation/bringing-belongings-to-australia-biosecurity"
+          ]
         },
         {
           "name": "Your first weeks",
           "articles": [
             "relocation/first-week-in-australia-checklist",
-            "lifestyle/medicare-newcomers-australia"
+            "lifestyle/medicare-newcomers-australia",
+            "money/tax-file-number-bank-account-australia",
+            "lifestyle/overseas-driving-licence-australia"
           ]
         },
         {
           "name": "Building a life",
-          "articles": []
+          "articles": [
+            "relocation/australia-permanent-residence-pathways"
+          ]
         }
       ],
       "links": [
@@ -600,7 +657,9 @@
         {
           "name": "Costs and budget",
           "articles": [
-            "cost-of-living/monthly-budget-single-person-singapore"
+            "cost-of-living/monthly-budget-single-person-singapore",
+            "money/singapore-income-tax-foreigners",
+            "cost-of-living/family-budget-singapore"
           ]
         },
         {
@@ -613,17 +672,22 @@
         },
         {
           "name": "Making the move",
-          "articles": []
+          "articles": [
+            "relocation/moving-belongings-to-singapore-gst-relief"
+          ]
         },
         {
           "name": "Your first weeks",
           "articles": [
-            "relocation/first-week-in-singapore-checklist"
+            "relocation/first-week-in-singapore-checklist",
+            "money/open-bank-account-singapore-newcomer"
           ]
         },
         {
           "name": "Building a life",
-          "articles": []
+          "articles": [
+            "relocation/singapore-permanent-residence-application"
+          ]
         }
       ],
       "links": [
@@ -881,7 +945,8 @@
             "cost-of-living/salary-to-live-comfortably-abu-dhabi",
             "cost-of-living/salary-to-live-comfortably-sydney",
             "cost-of-living/salary-to-live-comfortably-melbourne",
-            "cost-of-living/salary-to-live-comfortably-singapore"
+            "cost-of-living/salary-to-live-comfortably-singapore",
+            "cost-of-living/salary-to-live-comfortably-berlin"
           ]
         },
         {
@@ -897,7 +962,12 @@
             "cost-of-living/cost-of-living-new-york-indian-students",
             "cost-of-living/cost-of-living-seattle-for-indians",
             "cost-of-living/cost-of-living-toronto-international-students",
-            "cost-of-living/dewa-bills-explained"
+            "cost-of-living/dewa-bills-explained",
+            "cost-of-living/family-budget-toronto",
+            "cost-of-living/council-tax-newcomers-uk",
+            "cost-of-living/monthly-budget-single-person-sydney",
+            "cost-of-living/family-budget-melbourne",
+            "cost-of-living/family-budget-singapore"
           ]
         },
         {
@@ -929,7 +999,8 @@
             "housing/renting-in-lisbon-guide",
             "housing/renting-in-sydney-guide",
             "housing/renting-in-singapore-guide",
-            "housing/hdb-vs-condo-expats"
+            "housing/hdb-vs-condo-expats",
+            "housing/renting-apartment-germany-foreigner"
           ]
         },
         {
@@ -1023,7 +1094,11 @@
             "money/newcomer-bank-account-canada",
             "money/build-credit-history-new-country",
             "money/build-credit-after-moving-to-us",
-            "money/build-credit-canada-newcomer"
+            "money/build-credit-canada-newcomer",
+            "money/build-credit-score-uk-newcomer",
+            "money/open-bank-account-germany-newcomer",
+            "money/tax-file-number-bank-account-australia",
+            "money/open-bank-account-singapore-newcomer"
           ]
         },
         {
@@ -1031,7 +1106,14 @@
           "when": "settle",
           "articles": [
             "money/uae-income-tax-explained",
-            "money/first-year-green-card-tax-return"
+            "money/first-year-green-card-tax-return",
+            "money/first-canadian-tax-return-newcomer",
+            "money/german-tax-classes-newcomers",
+            "money/dutch-30-percent-ruling",
+            "money/irish-tax-newcomers-usc-prsi",
+            "money/portugal-nif-number-newcomer",
+            "money/portugal-tax-regime-new-residents",
+            "money/singapore-income-tax-foreigners"
           ]
         },
         {
@@ -1079,7 +1161,13 @@
           "articles": [
             "education/international-schools-dubai-fees-ratings",
             "education/uk-school-admissions-from-abroad",
-            "education/singapore-schools-expat"
+            "education/singapore-schools-expat",
+            "education/enroll-child-us-public-school-after-moving",
+            "education/enroll-child-school-canada-newcomer",
+            "education/schools-germany-expat-children",
+            "education/schools-netherlands-expat-children",
+            "education/schools-ireland-newcomer-children",
+            "education/schools-australia-newcomer-children"
           ]
         },
         {
@@ -1101,7 +1189,12 @@
             "lifestyle/us-health-insurance-newcomers",
             "lifestyle/register-gp-uk-newcomer",
             "lifestyle/medicare-newcomers-australia",
-            "lifestyle/uae-healthcare-explained"
+            "lifestyle/uae-healthcare-explained",
+            "lifestyle/provincial-health-card-newcomers-canada",
+            "lifestyle/health-insurance-germany-newcomers",
+            "lifestyle/health-insurance-netherlands-newcomers",
+            "lifestyle/healthcare-ireland-newcomers",
+            "lifestyle/portugal-sns-health-newcomers"
           ]
         },
         {
@@ -1113,7 +1206,9 @@
             "lifestyle/uae-driving-licence-exchange",
             "lifestyle/renew-us-drivers-license-abroad",
             "lifestyle/us-drivers-license-after-moving-abroad",
-            "lifestyle/us-car-registration-insurance-while-abroad"
+            "lifestyle/us-car-registration-insurance-while-abroad",
+            "lifestyle/exchange-foreign-drivers-license-canada",
+            "lifestyle/overseas-driving-licence-australia"
           ]
         },
         {
@@ -1169,7 +1264,16 @@
             "relocation/australia-skilled-visa-points-test",
             "relocation/uae-residence-visa-emirates-id-steps",
             "relocation/green-card-holder-living-abroad",
-            "relocation/register-birth-abroad-us-citizen"
+            "relocation/register-birth-abroad-us-citizen",
+            "relocation/canada-work-permit-to-permanent-residence",
+            "relocation/canadian-citizenship-requirements-newcomers",
+            "relocation/indefinite-leave-to-remain-skilled-worker",
+            "relocation/germany-work-visa-blue-card-opportunity-card",
+            "relocation/netherlands-highly-skilled-migrant-permit",
+            "relocation/ireland-critical-skills-employment-permit",
+            "relocation/portugal-d7-digital-nomad-visa",
+            "relocation/australia-permanent-residence-pathways",
+            "relocation/singapore-permanent-residence-application"
           ]
         },
         {
@@ -1190,7 +1294,13 @@
             "relocation/ship-or-sell-furniture-moving-abroad",
             "relocation/compare-international-movers-quotes",
             "relocation/ship-car-abroad-or-buy",
-            "relocation/moving-abroad-with-pets"
+            "relocation/moving-abroad-with-pets",
+            "relocation/bringing-household-goods-to-canada-settlers-effects",
+            "relocation/transfer-of-residence-relief-uk",
+            "relocation/shipping-belongings-to-dubai-customs",
+            "relocation/bringing-belongings-to-australia-biosecurity",
+            "relocation/moving-belongings-to-singapore-gst-relief",
+            "relocation/moving-belongings-to-eu-transfer-of-residence"
           ]
         },
         {
@@ -1203,7 +1313,13 @@
             "relocation/first-week-in-dubai-checklist",
             "relocation/first-week-in-singapore-checklist",
             "relocation/first-week-in-germany-checklist",
-            "relocation/social-security-number-newcomer"
+            "relocation/social-security-number-newcomer",
+            "relocation/social-insurance-number-newcomers-canada",
+            "relocation/national-insurance-number-newcomers-uk",
+            "relocation/anmeldung-register-address-germany",
+            "relocation/bsn-registration-netherlands",
+            "relocation/pps-number-ireland-newcomer",
+            "relocation/first-week-in-portugal-checklist"
           ]
         },
         {

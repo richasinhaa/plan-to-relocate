@@ -70,7 +70,7 @@ for (const c of [...clusters, { slug: "standard stages", stages: standardStages 
   for (const s of c.stages)
     for (const h of s.help ?? []) {
       const [t, a] = h.split(":");
-      const ok = ["budget", "salary", "compare", "planner", "get-help"].includes(t) && !a ? true : t === "checklist" ? magnets.has(a) : t === "service" ? cats.has(a) : false;
+      const ok = ["budget", "salary", "compare", "planner", "get-help", "visa", "pay", "rent", "ship", "quiz"].includes(t) && !a ? true : t === "checklist" ? magnets.has(a) : t === "service" ? cats.has(a) : false;
       if (!ok) errors.push(`${c.slug} step "${s.name}" has unknown help "${h}"`);
     }
 console.log(`${road.length} articles, ${clusters.length} journeys, ${topics.length} topic series, ${owner.size} keywords`);

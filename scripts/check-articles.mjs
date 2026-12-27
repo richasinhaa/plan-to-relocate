@@ -10,7 +10,7 @@ const SERVICE_COUNTRIES = ["united-states", "canada", "united-kingdom", "germany
 const allowed = new Set([
   "/guides/", ...clusters.map((c) => `/guides/${c.slug}/`), "/services/", ...SERVICE_COUNTRIES.map((c) => `/services/${c}/`),
   "/relocation-planner/", "/get-relocation-help/", "/my-move-plan/", ...Object.values(SEC).map((s) => `/${s}/`),
-  "/tools/", "/tools/salary-living-expense-calculator/", "/tools/relocation-budget-planner/", "/tools/city-comparison/", "/methodology/",
+  "/tools/", "/tools/salary-living-expense-calculator/", "/tools/relocation-budget-planner/", "/tools/city-comparison/", "/tools/take-home-pay-calculator/", "/tools/rent-affordability-calculator/", "/tools/shipping-cost-calculator/", "/tools/work-visa-finder/", "/tools/where-should-i-move-quiz/", "/methodology/",
   ...roadmap.map((r) => `/${SEC[r.pillar]}/${r.slug}/`), ...CITIES.map((c) => `/cities/${c}/`), ...CITIES.map((c) => `/cities/${c}/cost-of-living/`), ...COUNTRIES.map((c) => `/countries/${c}/`),
 ]);
 // Words and phrases that make writing read as mass-produced (see writing-spec "Sounding human").

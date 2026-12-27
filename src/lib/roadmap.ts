@@ -22,6 +22,7 @@ export type RoadmapItem = {
 export const ROADMAP = data as RoadmapItem[];
 
 export const WAVES: { wave: number; title: string; detail: string }[] = [
+  { wave: 11, title: "Wave 11: Full country journeys", detail: "Fills every country journey stage: USA schools, Canada, UK, Germany, Netherlands, Ireland, Portugal, UAE, Australia and Singapore." },
   { wave: 5, title: "Wave 5: Moving to the USA (next)", detail: "Fills the US newcomer series: checklist, bank account, credit, driver's license, first tax year, Seattle and New York costs." },
   { wave: 6, title: "Wave 6: US city salaries and Americans moving abroad", detail: "San Francisco, Austin and New York family budgets, plus the Americans moving abroad series." },
   { wave: 7, title: "Wave 7: Newcomer to Canada", detail: "India to Canada, credit, newcomer bank accounts, Toronto student costs." },

@@ -3547,5 +3547,1513 @@
   ],
   "research": "Journey gap (December 23, 2026): a step readers need to complete this journey. No search-volume data.",
   "evidence": []
+ },
+ {
+  "n": 155,
+  "wave": 11,
+  "pillar": "EDUCATION",
+  "title": "Enrolling your child in a US public school after moving from abroad",
+  "slug": "enroll-child-us-public-school-after-moving",
+  "keyword": "enroll child in us public school after moving",
+  "market": "US",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "How public school enrollment works for newly arrived families: schools are run by local districts, attendance zones tied to your address, the documents districts typically ask for (proof of residence, age, immunization records) described from official federal pages and named district examples, the federal rule that immigration status does not bar enrollment (Plyler v. Doe and the joint DOJ/ED guidance), English learner services, grade placement and transcripts from abroad, kindergarten age cut-offs vary by state. Link renting with no credit history (address proof) and the choose-neighbourhood guide.",
+  "sources": [
+   "US Department of Education and DOJ joint fact sheet on enrollment of all children; ed.gov English learner resources; CDC school immunization pages; one or two named large district enrollment pages (e.g. NYC DOE, Seattle Public Schools)"
+  ],
+  "links": [
+   "/housing/renting-apartment-us-no-credit-history/",
+   "/education/choose-neighbourhood-schools/",
+   "/education/international-vs-local-schools/",
+   "/relocation/moving-to-usa-checklist/"
+  ],
+  "secondary": [
+   "documents needed to enroll in school usa",
+   "can immigrant children go to public school",
+   "school enrollment proof of residency",
+   "english learner program public school"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 156,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Bringing your household goods to Canada duty-free as a settler",
+  "slug": "bringing-household-goods-to-canada-settlers-effects",
+  "keyword": "bringing household goods to canada",
+  "market": "CA",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Settlers' effects under tariff item 9807.00.00: who counts as a settler, the 'owned, possessed and used' condition, listing goods to follow on form BSF186/BSF186A at first arrival, what happens if goods sold within 12 months, excluded goods, alcohol and tobacco limits, vehicles (Transport Canada admissibility, RIV), pets briefly with a link to the pets guide, the shipping timeline. Point to the shipping cost calculator.",
+  "sources": [
+   "CBSA BSF186 form page and memorandum D2-2-1; CBSA 'Settling in Canada' pages; Transport Canada importing a vehicle (RIV)"
+  ],
+  "links": [
+   "/relocation/ship-or-sell-furniture-moving-abroad/",
+   "/relocation/ship-car-abroad-or-buy/",
+   "/relocation/moving-abroad-with-pets/",
+   "/relocation/first-week-in-canada-checklist/"
+  ],
+  "secondary": [
+   "settlers effects canada",
+   "bsf186 goods to follow",
+   "duty free moving to canada",
+   "bringing a car to canada as a new resident"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 157,
+  "wave": 11,
+  "pillar": "LIFESTYLE",
+  "title": "Getting a provincial health card when you move to Canada, province by province",
+  "slug": "provincial-health-card-newcomers-canada",
+  "keyword": "health card canada newcomers",
+  "market": "CA",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Health coverage is provincial: how to apply for OHIP (Ontario), MSP (British Columbia) and AHCIP (Alberta), who is eligible (PR, work permit holders, conditions), documents, whether a waiting period applies in each (check current official pages; Ontario and BC removed/changed waits at points, state only what pages say today), private cover for the gap, what the cards don't cover (dental, prescriptions for most adults). Link expat health insurance guide.",
+  "sources": [
+   "ontario.ca OHIP pages; gov.bc.ca MSP eligibility and enrolment; alberta.ca AHCIP; canada.ca health care for newcomers"
+  ],
+  "links": [
+   "/money/expat-health-insurance-local-vs-international/",
+   "/relocation/first-week-in-canada-checklist/",
+   "/money/newcomer-bank-account-canada/",
+   "/relocation/how-express-entry-works/"
+  ],
+  "secondary": [
+   "ohip for newcomers",
+   "msp bc waiting period",
+   "how to get a health card in alberta",
+   "health insurance for new immigrants canada"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 158,
+  "wave": 11,
+  "pillar": "LIFESTYLE",
+  "title": "Can you swap your foreign driver's license in Ontario, BC or Alberta?",
+  "slug": "exchange-foreign-drivers-license-canada",
+  "keyword": "exchange foreign driver's license canada",
+  "market": "CA",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Licensing is provincial: how long a foreign license can be used after arrival in Ontario, BC and Alberta (from official pages), reciprocal exchange agreements by country (US states, UK, others as listed), graduated licensing credit for driving experience, tests needed when no agreement exists, documents and fees as published, insurance implications briefly. Link the UK license exchange and US license guides only where natural.",
+  "sources": [
+   "ontario.ca exchange a foreign driver's licence; ICBC moving to BC pages; alberta.ca exchanging a licence from another country"
+  ],
+  "links": [
+   "/relocation/first-week-in-canada-checklist/",
+   "/lifestyle/exchange-foreign-driving-licence-uk/",
+   "/lifestyle/us-drivers-license-foreigner/",
+   "/money/build-credit-canada-newcomer/"
+  ],
+  "secondary": [
+   "ontario driver's licence exchange",
+   "icbc foreign licence",
+   "alberta licence exchange countries",
+   "how long can i drive in canada with a foreign license"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 159,
+  "wave": 11,
+  "pillar": "COST_OF_LIVING",
+  "title": "What a family of four spends a month in Toronto, from rent to daycare",
+  "slug": "family-budget-toronto",
+  "keyword": "family budget toronto",
+  "market": "CA",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "A sourced monthly budget for a couple with two children in Toronto: rent (CMHC Rental Market Report for two- and three-bedroom units), childcare (Canada-Wide Early Learning and Child Care fees in Ontario), groceries (Statistics Canada average prices or the Canada Food Guide cost; label carefully), transit (TTC fares), utilities, the Canada Child Benefit as an offset (CRA calculator rules). Show arithmetic. Link the single-person Toronto budget and the salary guide.",
+  "sources": [
+   "CMHC Rental Market Report; Statistics Canada tables; Ontario CWELCC fee pages; TTC fares; CRA Canada child benefit"
+  ],
+  "links": [
+   "/cost-of-living/monthly-budget-single-person-toronto/",
+   "/cost-of-living/salary-to-live-comfortably-toronto/",
+   "/housing/renting-in-toronto-newcomer/",
+   "/education/childcare-costs-abroad/"
+  ],
+  "secondary": [
+   "cost of living toronto family of 4",
+   "daycare cost toronto 2026",
+   "canada child benefit newcomers",
+   "monthly expenses toronto family"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 160,
+  "wave": 11,
+  "pillar": "MONEY",
+  "title": "Filing your first Canadian tax return in the year you arrive",
+  "slug": "first-canadian-tax-return-newcomer",
+  "keyword": "canada tax return newcomers",
+  "market": "CA",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Part-year residency: your residency start date, reporting world income after arrival only, the newcomer's form/info on income before arrival for credits and benefits (RC66/RC151 for child and GST/HST credit), the April 30 deadline, federal and provincial brackets for the current year from CRA, NETFILE, the RRSP/TFSA room rules for newcomers, foreign property reporting (T1135 threshold). General information, not tax advice.",
+  "sources": [
+   "CRA newcomers to Canada pages; CRA tax rates page; RC66, RC151; T1135 guidance"
+  ],
+  "links": [
+   "/money/183-day-rule-tax-residency/",
+   "/money/newcomer-bank-account-canada/",
+   "/money/build-credit-canada-newcomer/",
+   "/money/keep-home-bank-account-abroad/"
+  ],
+  "secondary": [
+   "newcomer tax return canada",
+   "part year resident canada tax",
+   "tfsa contribution room newcomer",
+   "rc151 gst credit newcomer"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 161,
+  "wave": 11,
+  "pillar": "EDUCATION",
+  "title": "Registering your child for school in Canada as a newcomer family",
+  "slug": "enroll-child-school-canada-newcomer",
+  "keyword": "enroll child in school canada newcomer",
+  "market": "CA",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Education is provincial and run by school boards: how registration works in Ontario (TDSB as example), BC and Alberta, documents boards ask for, study permit rules for children of temporary residents (minor children of work/study permit holders may study without one, per IRCC; check), English/French language assessment and ESL/ELL, French immersion, Catholic boards in Ontario and Alberta, school year dates. Link international vs local schools.",
+  "sources": [
+   "IRCC minor children studying in Canada; ontario.ca school enrolment; TDSB newcomer registration; BC and Alberta education ministry pages"
+  ],
+  "links": [
+   "/education/international-vs-local-schools/",
+   "/education/choose-neighbourhood-schools/",
+   "/housing/renting-in-toronto-newcomer/",
+   "/relocation/first-week-in-canada-checklist/"
+  ],
+  "secondary": [
+   "school registration toronto newcomer",
+   "do children need a study permit in canada",
+   "esl programs canadian schools",
+   "french immersion newcomers"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 162,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "From work permit to permanent residence in Canada: the routes people use",
+  "slug": "canada-work-permit-to-permanent-residence",
+  "keyword": "work permit to permanent residence canada",
+  "market": "CA",
+  "intent": "informational",
+  "immigration": true,
+  "angle": "Routes from temporary work to PR: Canadian Experience Class (work experience requirement from IRCC), provincial nominee programs (how base vs enhanced nominations work), the Atlantic Immigration Program, category-based Express Entry draws; what counts as skilled work (TEER), language tests, keeping status while waiting (maintained status). Link the Express Entry guide rather than repeating CRS. General information, with disclaimer.",
+  "sources": [
+   "IRCC Canadian Experience Class pages; IRCC PNP pages; IRCC Atlantic Immigration Program; IRCC maintained status"
+  ],
+  "links": [
+   "/relocation/how-express-entry-works/",
+   "/career/job-in-canada-from-abroad/",
+   "/money/build-credit-canada-newcomer/",
+   "/relocation/moving-uk-to-canada/"
+  ],
+  "secondary": [
+   "canadian experience class requirements",
+   "provincial nominee program",
+   "pr after work permit canada",
+   "maintained status canada"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 163,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "When can you apply for Canadian citizenship, and what counts toward the 1,095 days",
+  "slug": "canadian-citizenship-requirements-newcomers",
+  "keyword": "canadian citizenship requirements",
+  "market": "CA",
+  "intent": "informational",
+  "immigration": true,
+  "angle": "Eligibility from IRCC: 1,095 days physical presence in 5 years, half-day credit for time before PR (cap), tax filing requirement, language proof for ages 18-54, citizenship test, fees as published, the physical presence calculator, dual citizenship (Canada allows it; check home country). General information, with disclaimer.",
+  "sources": [
+   "IRCC citizenship eligibility; IRCC physical presence calculator; IRCC fees list; Citizenship Act"
+  ],
+  "links": [
+   "/relocation/how-express-entry-works/",
+   "/money/first-canadian-tax-return-newcomer/",
+   "/relocation/canada-work-permit-to-permanent-residence/",
+   "/relocation/moving-to-canada-from-india/"
+  ],
+  "secondary": [
+   "canadian citizenship physical presence",
+   "citizenship test canada",
+   "citizenship fee canada",
+   "does canada allow dual citizenship"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 164,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Getting your Social Insurance Number in your first week in Canada",
+  "slug": "social-insurance-number-newcomers-canada",
+  "keyword": "social insurance number newcomer",
+  "market": "CA",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "What a SIN is and who needs it, applying online, in person or by mail (Service Canada), documents for PR, work permit holders and students, 9-series SINs for temporary residents and expiry, no fee, keeping it private, employers' rules for asking. Link the first-week checklist and bank account guide.",
+  "sources": [
+   "canada.ca SIN apply page; SIN eligibility and documents pages; SIN privacy pages"
+  ],
+  "links": [
+   "/relocation/first-week-in-canada-checklist/",
+   "/money/newcomer-bank-account-canada/",
+   "/career/job-in-canada-from-abroad/",
+   "/money/build-credit-canada-newcomer/"
+  ],
+  "secondary": [
+   "how to apply for sin number",
+   "sin number for work permit holders",
+   "9 series sin expiry",
+   "sin number online application"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 165,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Do you need to apply for a National Insurance number after moving to the UK?",
+  "slug": "national-insurance-number-newcomers-uk",
+  "keyword": "national insurance number newcomer uk",
+  "market": "GB",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Who gets an NI number automatically (many visa holders have it on their BRP/eVisa record; check current GOV.UK wording), how to apply online if not, ID check, working before it arrives, how NI contributions work (rates from GOV.UK for the current tax year), and checking your NI record for state pension. Link the first-week checklist and GP registration guide.",
+  "sources": [
+   "GOV.UK apply for a National Insurance number; National Insurance rates; GOV.UK check your NI record"
+  ],
+  "links": [
+   "/relocation/first-week-in-the-uk-checklist/",
+   "/lifestyle/register-gp-uk-newcomer/",
+   "/career/uk-skilled-worker-salary-threshold/",
+   "/money/uk-statutory-residence-test/"
+  ],
+  "secondary": [
+   "how to get national insurance number",
+   "ni number brp",
+   "can i work without a national insurance number",
+   "national insurance rates 2026"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 166,
+  "wave": 11,
+  "pillar": "COST_OF_LIVING",
+  "title": "How much council tax you'll pay after moving to the UK, and the 25% single discount",
+  "slug": "council-tax-newcomers-uk",
+  "keyword": "council tax for newcomers uk",
+  "market": "GB",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "What council tax is, bands A-H in England (and Scotland/Wales differences), how to find your band (VOA), average Band D for 2026-27 from official statistics, who pays (tenant vs landlord, HMOs), the 25% single person discount, student exemptions, registering when you move in, paying in 10 or 12 instalments. Link the family budget London guide and renting guide.",
+  "sources": [
+   "GOV.UK council tax pages; VOA check band; MHCLG Council Tax levels 2026-27 statistics"
+  ],
+  "links": [
+   "/cost-of-living/family-budget-london/",
+   "/housing/renting-in-the-uk-newcomers/",
+   "/cost-of-living/salary-to-live-comfortably-london/",
+   "/relocation/first-week-in-the-uk-checklist/"
+  ],
+  "secondary": [
+   "council tax bands",
+   "single person discount council tax",
+   "average council tax band d",
+   "do tenants pay council tax"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 167,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Shipping your belongings to the UK without import duty under Transfer of Residence relief",
+  "slug": "transfer-of-residence-relief-uk",
+  "keyword": "transfer of residence relief uk",
+  "market": "GB",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "ToR relief: 12 months living outside the UK, owned and used goods for 6 months, applying online with ToR1 before shipping, importing within 12 months, what's excluded (alcohol, tobacco, commercial vehicles), vehicles and NOVA, pets briefly (link pets guide). Point to shipping calculator.",
+  "sources": [
+   "GOV.UK Transfer of residence to Great Britain; ToR1 application guidance; NOVA guidance"
+  ],
+  "links": [
+   "/relocation/ship-or-sell-furniture-moving-abroad/",
+   "/relocation/ship-car-abroad-or-buy/",
+   "/relocation/moving-abroad-with-pets/",
+   "/relocation/moving-us-to-uk/"
+  ],
+  "secondary": [
+   "tor1 form",
+   "import household goods uk duty free",
+   "nova notification car import",
+   "moving belongings to uk from usa"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 168,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Indefinite leave to remain after a Skilled Worker visa: the qualifying period and test",
+  "slug": "indefinite-leave-to-remain-skilled-worker",
+  "keyword": "indefinite leave to remain skilled worker",
+  "market": "GB",
+  "intent": "informational",
+  "immigration": true,
+  "angle": "Settlement for Skilled Worker visa holders as GOV.UK states it today (qualifying period, continuous residence and absences limit, salary requirement at settlement, Life in the UK test, English requirement, fee), any announced changes stated only from official pages with dates, then citizenship briefly. General information with disclaimer.",
+  "sources": [
+   "GOV.UK Skilled Worker visa: settle in the UK; GOV.UK ILR fees; Life in the UK test page; Home Office immigration rules Appendix Skilled Worker"
+  ],
+  "links": [
+   "/career/uk-skilled-worker-salary-threshold/",
+   "/relocation/moving-us-to-uk/",
+   "/money/uk-statutory-residence-test/",
+   "/relocation/first-week-in-the-uk-checklist/"
+  ],
+  "secondary": [
+   "ilr skilled worker requirements",
+   "life in the uk test",
+   "ilr fee 2026",
+   "absences for indefinite leave to remain"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 169,
+  "wave": 11,
+  "pillar": "MONEY",
+  "title": "Building a UK credit history from zero after you arrive",
+  "slug": "build-credit-score-uk-newcomer",
+  "keyword": "build credit score uk newcomer",
+  "market": "GB",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Why newcomers have no UK credit file, getting on the electoral register (who is eligible: Commonwealth and Irish citizens; others cannot), bank account first, credit-builder steps, checking statutory credit reports free from the three agencies (FCA/ICO rights), what affects scores. Only official/regulator facts; label agency practices as such.",
+  "sources": [
+   "GOV.UK register to vote eligibility; FCA/MoneyHelper credit reference pages; ICO credit reference agencies"
+  ],
+  "links": [
+   "/money/build-credit-canada-newcomer/",
+   "/money/build-credit-after-moving-to-us/",
+   "/housing/renting-in-the-uk-newcomers/",
+   "/relocation/national-insurance-number-newcomers-uk/"
+  ],
+  "secondary": [
+   "how to build credit in uk",
+   "electoral roll credit score",
+   "free statutory credit report",
+   "credit history for new arrivals uk"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 170,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "EU Blue Card, skilled worker visa or Opportunity Card: Germany's main work routes",
+  "slug": "germany-work-visa-blue-card-opportunity-card",
+  "keyword": "germany work visa options",
+  "market": "DE",
+  "intent": "informational",
+  "immigration": true,
+  "angle": "Germany's routes from make-it-in-germany and the Residence Act: EU Blue Card (2026 salary thresholds, shortage list lower threshold), skilled worker residence permit (sections 18a/18b), Opportunity Card (points, proof of funds), recognition of qualifications (anabin/Recognition Finder), visa appointment at the German mission, timeline. General information with disclaimer.",
+  "sources": [
+   "make-it-in-germany.com visa pages; BAMF Blue Card; Federal Foreign Office visa pages; AufenthG on gesetze-im-internet.de"
+  ],
+  "links": [
+   "/relocation/moving-to-germany-from-usa/",
+   "/relocation/first-week-in-germany-checklist/",
+   "/relocation/cost-to-move-to-europe-from-usa/",
+   "/where-to-live/easiest-countries-for-americans/"
+  ],
+  "secondary": [
+   "eu blue card germany salary 2026",
+   "opportunity card germany points",
+   "skilled worker visa germany",
+   "recognition of foreign qualifications germany"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 171,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Anmeldung: registering your address in Germany within two weeks",
+  "slug": "anmeldung-register-address-germany",
+  "keyword": "how to do anmeldung in germany",
+  "market": "DE",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "The legal duty (Federal Registration Act, 2 weeks), the landlord confirmation (Wohnungsgeberbestätigung), booking a Bürgeramt appointment (Berlin and Munich examples, online options where cities offer them), documents, what you get (Meldebescheinigung) and why it matters (tax ID by post, bank, residence permit), deregistering when you leave. Link first-week Germany checklist without repeating it.",
+  "sources": [
+   "Bundesmeldegesetz on gesetze-im-internet.de; service.berlin.de Anmeldung; stadt.muenchen.de registration; BZSt tax ID"
+  ],
+  "links": [
+   "/relocation/first-week-in-germany-checklist/",
+   "/relocation/moving-to-germany-from-usa/",
+   "/relocation/open-bank-account-before-moving-abroad/",
+   "/housing/furnished-vs-unfurnished-relocation/"
+  ],
+  "secondary": [
+   "wohnungsgeberbestätigung",
+   "bürgeramt appointment berlin",
+   "meldebescheinigung",
+   "how to register address in germany"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 172,
+  "wave": 11,
+  "pillar": "HOUSING",
+  "title": "Renting an apartment in Germany as a foreigner: Schufa, deposits and cold rent",
+  "slug": "renting-apartment-germany-foreigner",
+  "keyword": "renting apartment germany foreigner",
+  "market": "DE",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Kaltmiete vs Warmmiete and Nebenkosten, deposit cap of three months' net cold rent (BGB 551) payable in installments, what landlords ask for (Schufa self-disclosure, income proof), the broker principle (Bestellerprinzip, 2015), rent brake (Mietpreisbremse) where it applies, notice periods for tenants (3 months), registering the address. Official/legal sources; label any market practice.",
+  "sources": [
+   "BGB sections 551, 573c on gesetze-im-internet.de; Federal Ministry of Justice rent brake page; Schufa free data copy (Art. 15 GDPR)"
+  ],
+  "links": [
+   "/housing/upfront-rent-costs-moving-abroad/",
+   "/housing/rental-scams-moving-abroad/",
+   "/relocation/anmeldung-register-address-germany/",
+   "/housing/furnished-vs-unfurnished-relocation/"
+  ],
+  "secondary": [
+   "kaltmiete warmmiete",
+   "schufa for foreigners",
+   "rental deposit germany",
+   "mietpreisbremse"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 173,
+  "wave": 11,
+  "pillar": "LIFESTYLE",
+  "title": "Public or private health insurance when you start work in Germany",
+  "slug": "health-insurance-germany-newcomers",
+  "keyword": "health insurance germany expats",
+  "market": "DE",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Mandatory coverage; statutory (GKV) contribution 14.6% plus average additional rate for 2026, employer half, the 2026 income limit for compulsory insurance and contribution ceiling (BMG), when private (PKV) is possible, family co-insurance in GKV, insurance for job seekers/Opportunity Card holders, choosing a Krankenkasse. Official figures only, dated.",
+  "sources": [
+   "Federal Ministry of Health (BMG) pages on statutory insurance and 2026 values; GKV-Spitzenverband; SGB V on gesetze-im-internet.de"
+  ],
+  "links": [
+   "/money/expat-health-insurance-local-vs-international/",
+   "/relocation/first-week-in-germany-checklist/",
+   "/relocation/germany-work-visa-blue-card-opportunity-card/",
+   "/relocation/moving-to-germany-from-usa/"
+  ],
+  "secondary": [
+   "gesetzliche krankenversicherung beitrag 2026",
+   "private health insurance germany income limit",
+   "family insurance germany",
+   "krankenkasse for expats"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 174,
+  "wave": 11,
+  "pillar": "MONEY",
+  "title": "German tax classes, your tax ID and what comes off your first payslip",
+  "slug": "german-tax-classes-newcomers",
+  "keyword": "tax class germany newcomers",
+  "market": "DE",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "The tax ID (sent after registration), tax classes I-VI and who is in which (married couples III/V, IV/IV factor), Lohnsteuer, solidarity surcharge threshold, church tax 8/9% and how registering religion triggers it, social contributions on the payslip, a worked example matching the take-home pay calculator (link it), filing a return (Einkommensteuererklärung) deadlines.",
+  "sources": [
+   "BZSt tax identification number; BMF payroll tax calculator; EStG on gesetze-im-internet.de; Federal Ministry of Finance pages"
+  ],
+  "links": [
+   "/relocation/anmeldung-register-address-germany/",
+   "/lifestyle/health-insurance-germany-newcomers/",
+   "/money/183-day-rule-tax-residency/",
+   "/relocation/moving-to-germany-from-usa/"
+  ],
+  "secondary": [
+   "steuerklasse explained",
+   "german tax id number",
+   "church tax germany",
+   "german payslip deductions"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 175,
+  "wave": 11,
+  "pillar": "COST_OF_LIVING",
+  "title": "How much you need to earn to live in Berlin, alone or as a family",
+  "slug": "salary-to-live-comfortably-berlin",
+  "keyword": "salary to live comfortably in berlin",
+  "market": "DE",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Berlin's rents from official/municipal sources (Berlin Mietspiegel 2026 or Destatis/IBB housing market report; label), take-home pay at several salaries via BMF calculator logic (link take-home pay calculator), a single and family monthly budget with own arithmetic, Deutschlandticket price, childcare (Berlin daycare is fee-free; check), comparison note on Munich rents if an official source exists.",
+  "sources": [
+   "Berlin Mietspiegel; IBB Wohnungsmarktbericht; BMF payroll calculator; Deutschlandticket official page; Berlin Senate Kita pages"
+  ],
+  "links": [
+   "/relocation/moving-to-germany-from-usa/",
+   "/housing/renting-apartment-germany-foreigner/",
+   "/money/german-tax-classes-newcomers/",
+   "/cost-of-living/salary-to-live-comfortably-amsterdam/"
+  ],
+  "secondary": [
+   "good salary in berlin",
+   "cost of living berlin 2026",
+   "berlin rent per square meter",
+   "deutschlandticket price"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 176,
+  "wave": 11,
+  "pillar": "EDUCATION",
+  "title": "German state school or international school for a child who doesn't speak German",
+  "slug": "schools-germany-expat-children",
+  "keyword": "schools in germany for expat children",
+  "market": "DE",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Compulsory schooling (Schulpflicht, state law), how the system tracks after grade 4 (varies by state), welcome/integration classes for children without German, enrolling at the local school, Kita entitlement from age 1 (SGB VIII section 24) and fees varying by state, international and bilingual schools (fees: label as school-published), homeschooling not allowed. Use KMK and state ministry pages.",
+  "sources": [
+   "KMK education system pages; SGB VIII section 24; Berlin/Bavaria education ministry pages on welcome classes"
+  ],
+  "links": [
+   "/education/international-vs-local-schools/",
+   "/education/choose-neighbourhood-schools/",
+   "/education/childcare-costs-abroad/",
+   "/relocation/first-week-in-germany-checklist/"
+  ],
+  "secondary": [
+   "kita place right germany",
+   "willkommensklassen",
+   "international schools germany cost",
+   "school system germany explained for parents"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 177,
+  "wave": 11,
+  "pillar": "MONEY",
+  "title": "Opening a German bank account before or after your Anmeldung",
+  "slug": "open-bank-account-germany-newcomer",
+  "keyword": "open bank account germany",
+  "market": "DE",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "The right to a basic account (Zahlungskontengesetz, Basiskonto) for anyone legally resident in the EU incl. without fixed address, documents banks may ask for (ID, registration certificate - label bank practice), Girocard vs Visa/Mastercard debit, IBAN discrimination is unlawful under SEPA Regulation (EU 260/2012 art 9), blocked account (Sperrkonto) for visa applicants and the 2026 amount from the Foreign Office, deposit protection (EUR 100,000).",
+  "sources": [
+   "Zahlungskontengesetz on gesetze-im-internet.de; BaFin Basiskonto page; Federal Foreign Office blocked account amount; EU SEPA regulation"
+  ],
+  "links": [
+   "/relocation/open-bank-account-before-moving-abroad/",
+   "/relocation/anmeldung-register-address-germany/",
+   "/money/keep-home-bank-account-abroad/",
+   "/relocation/first-week-in-germany-checklist/"
+  ],
+  "secondary": [
+   "basiskonto germany",
+   "sperrkonto amount 2026",
+   "girocard explained",
+   "bank account without anmeldung"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 178,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "The Dutch highly skilled migrant permit: 2026 salary thresholds and the recognized sponsor rule",
+  "slug": "netherlands-highly-skilled-migrant-permit",
+  "keyword": "netherlands highly skilled migrant visa",
+  "market": "NL",
+  "intent": "informational",
+  "immigration": true,
+  "angle": "IND kennismigrant: employer must be a recognised sponsor, 2026 gross monthly salary thresholds by age band and for recent graduates, the reduced criterion, EU Blue Card NL alternative, fees, processing via employer, family members, orientation year for graduates. General information with disclaimer.",
+  "sources": [
+   "IND highly skilled migrant pages; IND income requirements 2026; IND public register of recognised sponsors; IND fees"
+  ],
+  "links": [
+   "/relocation/moving-us-to-netherlands/",
+   "/relocation/moving-uk-to-netherlands/",
+   "/cost-of-living/salary-to-live-comfortably-amsterdam/",
+   "/housing/renting-in-amsterdam-guide/"
+  ],
+  "secondary": [
+   "kennismigrant salary 2026",
+   "recognised sponsor ind",
+   "eu blue card netherlands",
+   "orientation year netherlands"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 179,
+  "wave": 11,
+  "pillar": "MONEY",
+  "title": "The Dutch 30% ruling in 2026: who qualifies and how the tax-free allowance is changing",
+  "slug": "dutch-30-percent-ruling",
+  "keyword": "30 percent ruling netherlands",
+  "market": "NL",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Belastingdienst rules: 150 km distance criterion, specific expertise salary norm for 2026 (and under-30 master's norm), maximum duration, the scheduled reduction (30/20/10 schedule from 2024 law changes was reversed; state only what Belastingdienst says now for 2026 and 2027), the public-sector salary cap, applying with employer within 4 months. Link take-home pay calculator. Not tax advice.",
+  "sources": [
+   "Belastingdienst 30% facility pages; government.nl; Dutch tax plan 2026 pages"
+  ],
+  "links": [
+   "/relocation/netherlands-highly-skilled-migrant-permit/",
+   "/cost-of-living/salary-to-live-comfortably-amsterdam/",
+   "/money/183-day-rule-tax-residency/",
+   "/relocation/moving-us-to-netherlands/"
+  ],
+  "secondary": [
+   "30 ruling salary requirement 2026",
+   "30% ruling changes 2027",
+   "150 km rule 30 ruling",
+   "expat tax netherlands"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 180,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Registering with your municipality in the Netherlands and getting a BSN",
+  "slug": "bsn-registration-netherlands",
+  "keyword": "bsn number netherlands",
+  "market": "NL",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "BRP registration duty within 5 days if staying 4+ months, appointment with gemeente (Amsterdam example), documents incl. legalized birth certificate (apostille), what the BSN is used for, RNI registration for short stays, DigiD next, expat centres (IN Amsterdam) as municipal service. Official sources only.",
+  "sources": [
+   "government.nl BRP registration; amsterdam.nl registration; RNI; DigiD"
+  ],
+  "links": [
+   "/relocation/moving-us-to-netherlands/",
+   "/relocation/moving-uk-to-netherlands/",
+   "/housing/renting-in-amsterdam-guide/",
+   "/relocation/netherlands-highly-skilled-migrant-permit/"
+  ],
+  "secondary": [
+   "how to get bsn number",
+   "register municipality netherlands",
+   "digid for expats",
+   "apostille birth certificate netherlands"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 181,
+  "wave": 11,
+  "pillar": "LIFESTYLE",
+  "title": "Dutch basic health insurance: the four-month deadline, the deductible and the healthcare allowance",
+  "slug": "health-insurance-netherlands-newcomers",
+  "keyword": "health insurance netherlands expats",
+  "market": "NL",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Mandatory basisverzekering when you live or work in NL, 4 months to take out cover (backdated premiums), 2026 compulsory deductible (eigen risico) and average premium from government, income-related employer contribution, zorgtoeslag eligibility, the huisarts registration, CAK fines if uninsured. Official sources only.",
+  "sources": [
+   "government.nl health insurance; Zorginstituut/CAK; Belastingdienst zorgtoeslag; Rijksoverheid eigen risico 2026"
+  ],
+  "links": [
+   "/money/expat-health-insurance-local-vs-international/",
+   "/relocation/bsn-registration-netherlands/",
+   "/relocation/moving-us-to-netherlands/",
+   "/cost-of-living/salary-to-live-comfortably-amsterdam/"
+  ],
+  "secondary": [
+   "eigen risico 2026",
+   "zorgtoeslag",
+   "dutch health insurance for expats",
+   "basic health insurance netherlands cost"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 182,
+  "wave": 11,
+  "pillar": "EDUCATION",
+  "title": "Dutch public schools, international schools and newcomer classes for children",
+  "slug": "schools-netherlands-expat-children",
+  "keyword": "schools in the netherlands for expat children",
+  "market": "NL",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Compulsory education from 5, primary school from 4, school choice and catchment rules in big cities (Amsterdam lottery for secondary), newcomer classes (nieuwkomersonderwijs/ISK), subsidised Dutch international schools (DIS) and their parental fees (school-published, label), private international schools, childcare allowance (kinderopvangtoeslag). Official sources.",
+  "sources": [
+   "government.nl education; Rijksoverheid compulsory education; Belastingdienst kinderopvangtoeslag; Amsterdam school allocation pages"
+  ],
+  "links": [
+   "/education/international-vs-local-schools/",
+   "/education/choose-neighbourhood-schools/",
+   "/education/childcare-costs-abroad/",
+   "/relocation/moving-uk-to-netherlands/"
+  ],
+  "secondary": [
+   "international schools netherlands",
+   "dutch school system for expats",
+   "newcomer class netherlands",
+   "kinderopvangtoeslag"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 183,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Ireland's Critical Skills Employment Permit: salary thresholds and the route to Stamp 4",
+  "slug": "ireland-critical-skills-employment-permit",
+  "keyword": "critical skills employment permit ireland",
+  "market": "IE",
+  "intent": "informational",
+  "immigration": true,
+  "angle": "DETE rules: Critical Skills Occupations List, salary thresholds as published for 2026, General Employment Permit alternative and labour market needs test, fees, processing times page, spouses' right to work, moving to Stamp 4 after 2 years. General information with disclaimer.",
+  "sources": [
+   "DETE Critical Skills Employment Permit; DETE General Employment Permit; Immigration Service Delivery Stamp 4; DETE processing dates"
+  ],
+  "links": [
+   "/relocation/moving-uk-to-ireland/",
+   "/cost-of-living/salary-to-live-comfortably-dublin/",
+   "/housing/renting-in-dublin-guide/",
+   "/where-to-live/easiest-countries-for-americans/"
+  ],
+  "secondary": [
+   "critical skills employment permit salary",
+   "general employment permit ireland",
+   "stamp 4 ireland",
+   "employment permit processing times"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 184,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Getting a PPS number and MyGovID when you start work in Ireland",
+  "slug": "pps-number-ireland-newcomer",
+  "keyword": "pps number ireland",
+  "market": "IE",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "What the PPSN is used for, applying via MyWelfare with a verified MyGovID, proof of address and ID, timing and emergency tax if your employer lacks it, Revenue registration of your job (myAccount), IRP registration for non-EEA (link permit article). Official sources.",
+  "sources": [
+   "gov.ie PPSN; MyWelfare; Revenue starting your first job; Irish Immigration IRP registration"
+  ],
+  "links": [
+   "/relocation/moving-uk-to-ireland/",
+   "/housing/renting-in-dublin-guide/",
+   "/relocation/ireland-critical-skills-employment-permit/",
+   "/money/irish-tax-newcomers-usc-prsi/"
+  ],
+  "secondary": [
+   "how to get pps number",
+   "mygovid verification",
+   "emergency tax ireland",
+   "irp registration"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 185,
+  "wave": 11,
+  "pillar": "MONEY",
+  "title": "Income tax, USC and PRSI on your first Irish payslip",
+  "slug": "irish-tax-newcomers-usc-prsi",
+  "keyword": "irish tax for newcomers",
+  "market": "IE",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "2026 rates from Revenue/Budget 2026: standard rate band, personal and employee tax credits, USC bands, PRSI rate, how credits are split by employer, a worked example (link take-home pay calculator), rent tax credit for tenants, year-of-arrival residence relief. Not tax advice.",
+  "sources": [
+   "Revenue tax rates bands and reliefs; Revenue USC; gov.ie PRSI; Revenue rent tax credit"
+  ],
+  "links": [
+   "/relocation/pps-number-ireland-newcomer/",
+   "/cost-of-living/salary-to-live-comfortably-dublin/",
+   "/money/183-day-rule-tax-residency/",
+   "/relocation/moving-uk-to-ireland/"
+  ],
+  "secondary": [
+   "usc rates 2026",
+   "prsi rate ireland",
+   "tax credits ireland 2026",
+   "rent tax credit"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 186,
+  "wave": 11,
+  "pillar": "LIFESTYLE",
+  "title": "How healthcare works in Ireland when you move there: GP fees, medical cards and private cover",
+  "slug": "healthcare-ireland-newcomers",
+  "keyword": "healthcare in ireland for newcomers",
+  "market": "IE",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Public system (HSE): ordinarily resident test, GP visits are generally paid unless you have a medical card/GP visit card (income limits from HSE), Drug Payment Scheme monthly cap, public hospital charges, private health insurance market rules (community rating, lifetime community rating loadings from HIA), registering with a GP. Official sources.",
+  "sources": [
+   "HSE medical card and GP visit card; HSE Drug Payment Scheme; Health Insurance Authority lifetime community rating; citizensinformation.ie"
+  ],
+  "links": [
+   "/money/expat-health-insurance-local-vs-international/",
+   "/relocation/moving-uk-to-ireland/",
+   "/relocation/pps-number-ireland-newcomer/",
+   "/cost-of-living/salary-to-live-comfortably-dublin/"
+  ],
+  "secondary": [
+   "gp visit card income limit",
+   "drug payment scheme ireland",
+   "lifetime community rating loading",
+   "how to register with a gp in ireland"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 187,
+  "wave": 11,
+  "pillar": "EDUCATION",
+  "title": "Finding a school place in Ireland for a child arriving from abroad",
+  "slug": "schools-ireland-newcomer-children",
+  "keyword": "schools in ireland for newcomer children",
+  "market": "IE",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Primary and post-primary system, admissions policies and waiting lists (Education (Admission to Schools) Act 2018), patronage and religion (baptism barrier removed for most primary), Irish language exemptions, English language support, free preschool (ECCE) and the National Childcare Scheme, school costs. Official sources.",
+  "sources": [
+   "gov.ie education; Admission to Schools Act; Irish language exemption circular; ECCE and NCS pages"
+  ],
+  "links": [
+   "/education/international-vs-local-schools/",
+   "/education/childcare-costs-abroad/",
+   "/housing/renting-in-dublin-guide/",
+   "/relocation/moving-uk-to-ireland/"
+  ],
+  "secondary": [
+   "school admission ireland",
+   "irish exemption newcomers",
+   "ecce scheme",
+   "national childcare scheme"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 188,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Portugal's D7 passive income visa and the digital nomad visa: income rules for 2026",
+  "slug": "portugal-d7-digital-nomad-visa",
+  "keyword": "portugal d7 visa",
+  "market": "PT",
+  "intent": "informational",
+  "immigration": true,
+  "angle": "Requirements from official sources (AIMA, vistos.mne.gov.pt): D7 minimum income linked to the Portuguese minimum wage (2026 value), D8 digital nomad at 4x minimum wage, proof of accommodation, NIF and bank account, the two-step visa then residence permit, family members, and time to permanent residence/citizenship stated only from official sources with dates. General information with disclaimer.",
+  "sources": [
+   "vistos.mne.gov.pt residence visas; AIMA; Portuguese minimum wage 2026 decree; Lei de Estrangeiros (Law 23/2007)"
+  ],
+  "links": [
+   "/relocation/moving-us-to-portugal/",
+   "/cost-of-living/salary-to-live-comfortably-lisbon/",
+   "/housing/renting-in-lisbon-guide/",
+   "/money/working-remotely-for-us-company-abroad-taxes/"
+  ],
+  "secondary": [
+   "d8 digital nomad visa portugal",
+   "d7 visa income requirement 2026",
+   "portugal residence permit aima",
+   "nif for visa application"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 189,
+  "wave": 11,
+  "pillar": "MONEY",
+  "title": "Getting a Portuguese NIF tax number, from abroad or after you arrive",
+  "slug": "portugal-nif-number-newcomer",
+  "keyword": "nif number portugal",
+  "market": "PT",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "What a NIF is used for (lease, bank, utilities), getting it at a Finanças office or via e-balcão, the tax representative rule for non-EU residents (when required, per AT), switching your address to Portugal later, Portal das Finanças access, NISS for social security. Official sources (AT, gov.pt).",
+  "sources": [
+   "Portal das Finanças NIF pages; gov.pt NIF service; Segurança Social NISS"
+  ],
+  "links": [
+   "/relocation/moving-us-to-portugal/",
+   "/housing/renting-in-lisbon-guide/",
+   "/relocation/portugal-d7-digital-nomad-visa/",
+   "/relocation/open-bank-account-before-moving-abroad/"
+  ],
+  "secondary": [
+   "how to get nif portugal",
+   "fiscal representative portugal",
+   "niss number portugal",
+   "portal das finanças access code"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 190,
+  "wave": 11,
+  "pillar": "MONEY",
+  "title": "Portugal's tax rules for new residents after the NHR: the IFICI regime and IRS Jovem",
+  "slug": "portugal-tax-regime-new-residents",
+  "keyword": "portugal tax for new residents",
+  "market": "PT",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "NHR closed to new applicants from 2024 (transitional), IFICI ('NHR 2.0') 20% rate on qualifying income for eligible professions and conditions, application deadline, IRS progressive brackets for 2026 from AT, IRS Jovem for under-35s, tax residency rules (183 days or habitual residence). Official sources only; not tax advice.",
+  "sources": [
+   "Portal das Finanças IFICI; Estatuto dos Benefícios Fiscais art 58-A; AT IRS rates 2026; gov.pt"
+  ],
+  "links": [
+   "/money/183-day-rule-tax-residency/",
+   "/relocation/moving-us-to-portugal/",
+   "/money/portugal-nif-number-newcomer/",
+   "/money/us-taxes-americans-abroad/"
+  ],
+  "secondary": [
+   "ifici portugal",
+   "nhr portugal 2026",
+   "irs jovem",
+   "portugal income tax rates 2026"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 191,
+  "wave": 11,
+  "pillar": "LIFESTYLE",
+  "title": "Registering with Portugal's SNS health service and finding a family doctor",
+  "slug": "portugal-sns-health-newcomers",
+  "keyword": "portugal sns health newcomers",
+  "market": "PT",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Número de utente: who can get one (residents with residence permit/registration certificate), registering at the local health centre (centro de saúde), SNS 24 line, user charges largely abolished in primary care, waiting for a family doctor, private insurance and the 'ADSE' not for private sector. Official sources (SNS, gov.pt).",
+  "sources": [
+   "SNS / sns24.gov.pt; gov.pt número de utente; DGS"
+  ],
+  "links": [
+   "/money/expat-health-insurance-local-vs-international/",
+   "/money/portugal-nif-number-newcomer/",
+   "/relocation/moving-us-to-portugal/",
+   "/housing/renting-in-lisbon-guide/"
+  ],
+  "secondary": [
+   "numero de utente",
+   "sns 24",
+   "family doctor portugal",
+   "health insurance portugal expats"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 192,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Your first week living in Portugal: NIF, bank, AIMA appointment and SIM",
+  "slug": "first-week-in-portugal-checklist",
+  "keyword": "first week in portugal checklist",
+  "market": "PT",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "An ordered checklist for week one in Lisbon/Porto: NIF if not done, bank account (Banco de Portugal basic services account right), AIMA steps for residence card, registration certificate for EU citizens at the municipality (CRUE), utilities, SIM, Lisbon transport pass (Navegante prices), exchanging a driving licence (IMT). Link deeper guides instead of repeating.",
+  "sources": [
+   "Banco de Portugal serviços mínimos bancários; AIMA; gov.pt CRUE; IMT licence exchange; Navegante official prices"
+  ],
+  "links": [
+   "/money/portugal-nif-number-newcomer/",
+   "/lifestyle/portugal-sns-health-newcomers/",
+   "/housing/renting-in-lisbon-guide/",
+   "/relocation/moving-us-to-portugal/"
+  ],
+  "secondary": [
+   "moving to portugal checklist",
+   "bank account portugal",
+   "crue registration certificate",
+   "navegante pass price"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 193,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Shipping your household goods to Dubai: customs exemption and what's restricted",
+  "slug": "shipping-belongings-to-dubai-customs",
+  "keyword": "shipping household goods to dubai",
+  "market": "AE",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Dubai Customs personal effects exemption for used household goods (conditions, documents: passport, residence visa, list), prohibited/restricted items (medicines needing MOHAP approval, e-cigarettes etc. as listed), alcohol rules, pets (MOCCAE import permit), cars (link), timelines. Point to shipping calculator.",
+  "sources": [
+   "Dubai Customs clearance of personal effects; MOHAP controlled medicines; MOCCAE pet import; UAE prohibited items"
+  ],
+  "links": [
+   "/relocation/ship-or-sell-furniture-moving-abroad/",
+   "/relocation/moving-abroad-with-pets/",
+   "/relocation/first-week-in-dubai-checklist/",
+   "/relocation/moving-uk-to-uae/"
+  ],
+  "secondary": [
+   "dubai customs personal effects",
+   "bringing medicine to uae",
+   "import pets to uae",
+   "moving furniture to dubai"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 194,
+  "wave": 11,
+  "pillar": "COST_OF_LIVING",
+  "title": "A single person's monthly budget in Sydney, from a shared house to a one-bedroom",
+  "slug": "monthly-budget-single-person-sydney",
+  "keyword": "monthly budget single person sydney",
+  "market": "AU",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Rents from NSW Rental Bond Board data (Communities and Justice Rent and Sales Report) for 1-bed and share, Opal fares/weekly cap, electricity default market offer, groceries (ABS label), Medicare levy and tax via ATO (link take-home calculator), own arithmetic.",
+  "sources": [
+   "NSW Rent and Sales Report; Transport for NSW Opal fares; AER/IPART default market offer; ATO tax rates"
+  ],
+  "links": [
+   "/cost-of-living/salary-to-live-comfortably-sydney/",
+   "/housing/renting-in-sydney-guide/",
+   "/lifestyle/medicare-newcomers-australia/",
+   "/cost-of-living/monthly-budget-single-person-dubai/"
+  ],
+  "secondary": [
+   "cost of living sydney single person",
+   "sydney rent one bedroom 2026",
+   "opal weekly cap",
+   "monthly expenses sydney"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 195,
+  "wave": 11,
+  "pillar": "COST_OF_LIVING",
+  "title": "What a family spends a month in Melbourne: rent, childcare and the Child Care Subsidy",
+  "slug": "family-budget-melbourne",
+  "keyword": "family budget melbourne",
+  "market": "AU",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Rents from Victoria's Homes Victoria rental report, Child Care Subsidy rates and income test (Services Australia; newcomer eligibility depends on visa), kindergarten free programs in Victoria, myki fares, Family Tax Benefit eligibility for visa holders, own arithmetic.",
+  "sources": [
+   "Homes Victoria Rental Report; Services Australia Child Care Subsidy; Victorian Free Kinder; PTV fares"
+  ],
+  "links": [
+   "/cost-of-living/salary-to-live-comfortably-melbourne/",
+   "/education/childcare-costs-abroad/",
+   "/lifestyle/medicare-newcomers-australia/",
+   "/cost-of-living/family-budget-london/"
+  ],
+  "secondary": [
+   "cost of living melbourne family",
+   "child care subsidy rates 2026",
+   "free kinder victoria",
+   "melbourne rent 3 bedroom"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 196,
+  "wave": 11,
+  "pillar": "EDUCATION",
+  "title": "Enrolling a child in an Australian public school when you're on a temporary visa",
+  "slug": "schools-australia-newcomer-children",
+  "keyword": "schools in australia for newcomer children",
+  "market": "AU",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "School is run by states: NSW and Victoria enrolment, catchment zones, temporary visa holders may pay fees in some states (NSW TRS, Victoria international student fees for certain visa subclasses; check exact current rules), EAL/D support, school year starts late January/February, private and Catholic schools. Official sources.",
+  "sources": [
+   "NSW Department of Education enrolment and Temporary Residents Program; Victoria Department of Education fees for temporary residents; ACARA"
+  ],
+  "links": [
+   "/education/international-vs-local-schools/",
+   "/education/choose-neighbourhood-schools/",
+   "/housing/renting-in-sydney-guide/",
+   "/relocation/australia-skilled-visa-points-test/"
+  ],
+  "secondary": [
+   "school fees for temporary residents nsw",
+   "school catchment zones australia",
+   "eal/d support",
+   "school year australia start"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 197,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Shipping your belongings to Australia: the B534 declaration and biosecurity checks",
+  "slug": "bringing-belongings-to-australia-biosecurity",
+  "keyword": "bringing household goods to australia",
+  "market": "AU",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Unaccompanied personal effects concession (owned and used 12 months), form B534, biosecurity inspection, cleaning outdoor items, timber and wicker, prohibited goods, treatment costs paid by owner, cars (import approval before shipping), pets (link). Point to shipping calculator.",
+  "sources": [
+   "ABF unaccompanied personal effects; DAFF moving to Australia biosecurity; Department of Infrastructure vehicle import"
+  ],
+  "links": [
+   "/relocation/ship-or-sell-furniture-moving-abroad/",
+   "/relocation/ship-car-abroad-or-buy/",
+   "/relocation/moving-abroad-with-pets/",
+   "/relocation/moving-uk-to-australia/"
+  ],
+  "secondary": [
+   "b534 form",
+   "australia customs household goods",
+   "biosecurity inspection shipping container",
+   "what can't you bring into australia"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 198,
+  "wave": 11,
+  "pillar": "MONEY",
+  "title": "Tax file number, bank account and super: money set-up for your first weeks in Australia",
+  "slug": "tax-file-number-bank-account-australia",
+  "keyword": "tax file number australia newcomer",
+  "market": "AU",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Applying for a TFN online (ATO) as a visa holder, the withholding at top rate without it, opening a bank account (100-point ID is bank practice; label; AUSTRAC rules), superannuation guarantee rate 2026 (12%), choosing a fund vs default, myGov linking, Departing Australia Super Payment for temporary residents later.",
+  "sources": [
+   "ATO TFN for foreign passport holders; ATO super guarantee rate; ATO DASP; AUSTRAC customer ID"
+  ],
+  "links": [
+   "/lifestyle/medicare-newcomers-australia/",
+   "/relocation/first-week-in-australia-checklist/",
+   "/relocation/open-bank-account-before-moving-abroad/",
+   "/relocation/moving-uk-to-australia/"
+  ],
+  "secondary": [
+   "how to apply for tfn",
+   "superannuation rate 2026",
+   "open bank account australia newcomer",
+   "dasp super refund"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 199,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "From temporary visa to permanent residence in Australia: employer and skilled routes",
+  "slug": "australia-permanent-residence-pathways",
+  "keyword": "australia permanent residence pathways",
+  "market": "AU",
+  "intent": "informational",
+  "immigration": true,
+  "angle": "Home Affairs routes: Skills in Demand visa transition to employer-sponsored 186 (TRT stream requirements), skilled independent 189/190/491 to 191, partner visas briefly, citizenship residence requirement (4 years incl. 1 as PR). Fees and criteria only from official pages dated. Link the points test guide. Disclaimer.",
+  "sources": [
+   "Home Affairs subclass 186; Skills in Demand visa; subclass 191; citizenship residence requirement"
+  ],
+  "links": [
+   "/relocation/australia-skilled-visa-points-test/",
+   "/relocation/moving-uk-to-australia/",
+   "/money/tax-file-number-bank-account-australia/",
+   "/lifestyle/medicare-newcomers-australia/"
+  ],
+  "secondary": [
+   "186 visa requirements",
+   "skills in demand visa",
+   "australian citizenship residence requirement",
+   "temporary to permanent residence australia"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 200,
+  "wave": 11,
+  "pillar": "LIFESTYLE",
+  "title": "Driving in Australia on an overseas license, and when you must switch to a state one",
+  "slug": "overseas-driving-licence-australia",
+  "keyword": "overseas driver licence australia",
+  "market": "AU",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Rules by state: NSW (3 months after becoming a permanent resident, recognised countries exempt from tests), Victoria (6 months), Queensland; temporary visa holders can generally keep driving on overseas licence (check each); translation requirement; tests needed otherwise. Official state sources.",
+  "sources": [
+   "Service NSW overseas licence; VicRoads overseas drivers; Queensland TMR"
+  ],
+  "links": [
+   "/relocation/first-week-in-australia-checklist/",
+   "/lifestyle/medicare-newcomers-australia/",
+   "/relocation/moving-uk-to-australia/",
+   "/lifestyle/exchange-foreign-driving-licence-uk/"
+  ],
+  "secondary": [
+   "convert overseas licence nsw",
+   "vicroads overseas licence",
+   "driving in australia with foreign licence",
+   "recognised countries licence australia"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 201,
+  "wave": 11,
+  "pillar": "MONEY",
+  "title": "Income tax in Singapore for foreign employees: residency, rates and the 183-day test",
+  "slug": "singapore-income-tax-foreigners",
+  "keyword": "singapore income tax for foreigners",
+  "market": "SG",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "IRAS: tax residence (183 days, two-year administrative concession), resident progressive rates for YA2027, non-resident 15%/resident rates comparison for employment income, no CPF for foreigners (but PR yes), filing by April 18, auto-inclusion scheme, tax clearance (IR21) when leaving. Link take-home calculator. Not tax advice.",
+  "sources": [
+   "IRAS individual income tax rates; IRAS tax residency; IRAS IR21 tax clearance; CPF for PRs"
+  ],
+  "links": [
+   "/cost-of-living/salary-to-live-comfortably-singapore/",
+   "/money/183-day-rule-tax-residency/",
+   "/career/singapore-compass-framework/",
+   "/relocation/moving-uk-to-singapore/"
+  ],
+  "secondary": [
+   "singapore tax rates ya2027",
+   "non resident tax singapore",
+   "ir21 tax clearance",
+   "is cpf mandatory for foreigners"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 202,
+  "wave": 11,
+  "pillar": "COST_OF_LIVING",
+  "title": "A family's monthly budget in Singapore, with condo rent and international school fees",
+  "slug": "family-budget-singapore",
+  "keyword": "family budget singapore",
+  "market": "SG",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Rents from URA private rental statistics (median by district) and HDB rental data, school fees: MOE fees for international students in government schools, international school fees as school-published (label), childcare subsidies limited to citizens, transport (fares, car ownership COE note), utilities (SP tariff), domestic helper levy. Own arithmetic.",
+  "sources": [
+   "URA rental statistics; MOE school fees for international students; SP Group tariff; MOM foreign domestic worker levy"
+  ],
+  "links": [
+   "/cost-of-living/monthly-budget-single-person-singapore/",
+   "/housing/hdb-vs-condo-expats/",
+   "/education/singapore-schools-expat/",
+   "/cost-of-living/family-budget-dubai/"
+  ],
+  "secondary": [
+   "cost of living singapore family",
+   "condo rent singapore 2026",
+   "moe school fees international students",
+   "domestic helper levy"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 203,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Shipping your household goods to Singapore and claiming GST relief",
+  "slug": "moving-belongings-to-singapore-gst-relief",
+  "keyword": "shipping household goods to singapore",
+  "market": "SG",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Singapore Customs GST relief for used household goods on change of residence (conditions: owned 3 months etc.), how to apply before arrival, permit through agent, dutiable goods (alcohol, tobacco no concession), prohibited items (chewing gum, e-vapes), cars (LTA, COE, age limit), pets (AVS). Shipping calculator link.",
+  "sources": [
+   "Singapore Customs GST relief; Singapore Customs prohibited goods; LTA import used car; AVS pet import"
+  ],
+  "links": [
+   "/relocation/ship-or-sell-furniture-moving-abroad/",
+   "/relocation/moving-abroad-with-pets/",
+   "/relocation/moving-uk-to-singapore/",
+   "/relocation/first-week-in-singapore-checklist/"
+  ],
+  "secondary": [
+   "singapore customs household goods",
+   "gst relief moving to singapore",
+   "prohibited items singapore",
+   "bringing a car to singapore"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 204,
+  "wave": 11,
+  "pillar": "MONEY",
+  "title": "Opening a bank account in Singapore on an Employment Pass",
+  "slug": "open-bank-account-singapore-newcomer",
+  "keyword": "open bank account singapore foreigner",
+  "market": "SG",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "Documents banks ask for (pass, proof of address; label bank practice), MAS rules on basic banking accounts, deposit insurance SDIC S$100,000 limit, PayNow and FAST, Singpass for foreigners, transferring money in (link currency risk). Official/regulator facts.",
+  "sources": [
+   "MAS basic banking; SDIC coverage; Singpass for foreigners; ABS PayNow"
+  ],
+  "links": [
+   "/relocation/first-week-in-singapore-checklist/",
+   "/relocation/open-bank-account-before-moving-abroad/",
+   "/money/currency-risk-expats/",
+   "/career/singapore-compass-framework/"
+  ],
+  "secondary": [
+   "bank account singapore employment pass",
+   "sdic deposit insurance limit",
+   "singpass for foreigners",
+   "paynow"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 205,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Applying for Singapore permanent residence: who can apply and what ICA weighs",
+  "slug": "singapore-permanent-residence-application",
+  "keyword": "singapore pr application",
+  "market": "SG",
+  "intent": "informational",
+  "immigration": true,
+  "angle": "ICA PTS scheme eligibility (EP/S Pass holders), documents, fee, processing time, factors ICA lists, re-entry permit, CPF obligations once PR, national service liability for sons. Only ICA/MOM facts; no success-rate claims. Disclaimer.",
+  "sources": [
+   "ICA PR application; ICA re-entry permit; CPF for PRs; MINDEF national service"
+  ],
+  "links": [
+   "/career/singapore-compass-framework/",
+   "/relocation/moving-uk-to-singapore/",
+   "/money/singapore-income-tax-foreigners/",
+   "/housing/hdb-vs-condo-expats/"
+  ],
+  "secondary": [
+   "singapore pr eligibility",
+   "ica pr processing time",
+   "re-entry permit singapore",
+   "national service for pr sons"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
+ },
+ {
+  "n": 206,
+  "wave": 11,
+  "pillar": "RELOCATION",
+  "title": "Moving your household goods to Germany, the Netherlands, Ireland or Portugal duty-free",
+  "slug": "moving-belongings-to-eu-transfer-of-residence",
+  "keyword": "transfer of residence relief eu",
+  "market": "GLOBAL",
+  "intent": "informational",
+  "immigration": false,
+  "angle": "EU Regulation 1186/2009 transfer of residence relief: 12 months outside the EU, goods used 6 months, import within 12 months, excluded goods, how each country applies it (Zoll form 0350, Douane, Revenue C&E 1076, Portugal DAIN code C01), vehicles (registration taxes: NL BPM exemption, IE VRT relief, PT ISV exemption), moving within the EU needs no customs. Shipping calculator link.",
+  "sources": [
+   "EUR-Lex Regulation 1186/2009; zoll.de transfer of residence; douane.nl moving; revenue.ie C&E 1076; gov.pt ISV exemption"
+  ],
+  "links": [
+   "/relocation/ship-or-sell-furniture-moving-abroad/",
+   "/relocation/ship-car-abroad-or-buy/",
+   "/relocation/cost-to-move-to-europe-from-usa/",
+   "/relocation/moving-to-germany-from-usa/"
+  ],
+  "secondary": [
+   "moving household goods to europe duty free",
+   "zoll form 0350",
+   "import car netherlands bpm exemption",
+   "vrt relief transfer of residence"
+  ],
+  "research": "Journey gap (December 27, 2026): a step readers need to complete this country journey. No search-volume data.",
+  "evidence": []
  }
 ]
