@@ -1,0 +1,105 @@
+{
+  "article": "197-bringing-belongings-to-australia-biosecurity",
+  "figures": [
+    {
+      "label": "UPE ownership period for furniture",
+      "quote": "owned and used them for 12 months before leaving for Australia",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.abf.gov.au/entering-and-leaving-australia/moving-to-australia/upe",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set by Customs by-law; ABF can change its guidance"
+    },
+    {
+      "label": "UPE minimum age",
+      "quote": "must be 18 or over",
+      "value": "18",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.abf.gov.au/entering-and-leaving-australia/moving-to-australia/upe",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Criterion in the customs by-law"
+    },
+    {
+      "label": "Aircraft ownership period",
+      "quote": "| Aircraft with no more than one propulsion motor | Yes | 6 months |",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.abf.gov.au/entering-and-leaving-australia/moving-to-australia/upe",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Category table in by-law can be amended"
+    },
+    {
+      "label": "Temporary import period",
+      "quote": "temporarily for up to 12 months without duty or taxes",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.abf.gov.au/importing-exporting-and-manufacturing/temporary-imports/overview",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the Customs Act and regulations"
+    },
+    {
+      "label": "B534 currency question threshold",
+      "quote": "Currency of AUD 10,000 or more",
+      "value": "AUD 10,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.abf.gov.au/form-listing/forms/B534e.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Form could be reissued with new questions"
+    },
+    {
+      "label": "B534 form version",
+      "quote": "dated July 2015",
+      "value": "JUL15",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.abf.gov.au/form-listing/forms/B534e.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ABF may publish a new version of the form"
+    },
+    {
+      "label": "B534 farm-visit window",
+      "quote": "in the month before shipping",
+      "value": "1 month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.abf.gov.au/form-listing/forms/B534e.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Form questions can change"
+    },
+    {
+      "label": "B534 languages",
+      "quote": "It comes in 12 languages",
+      "value": "12",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.abf.gov.au/entering-and-leaving-australia/moving-to-australia/upe",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ABF can add or remove translations"
+    },
+    {
+      "label": "ABF identity check points",
+      "quote": "100-point evidence of identity check",
+      "value": "100 points",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.abf.gov.au/entering-and-leaving-australia/moving-to-australia/upe",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ABF counter process can change"
+    },
+    {
+      "label": "Vehicle import approval assessment time",
+      "quote": "generally assessed within 30 working days",
+      "value": "30 working days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/how-to-import/types-of-imports/importing-a-motor-vehicle",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Department service standard"
+    }
+  ]
+}

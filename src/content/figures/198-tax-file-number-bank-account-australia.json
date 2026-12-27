@@ -1,0 +1,185 @@
+{
+  "article": "198-tax-file-number-bank-account-australia",
+  "figures": [
+    {
+      "label": "No-TFN withholding, residents",
+      "quote": "a resident is taxed at 47%",
+      "value": "47%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L00716/asmade/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Withholding schedules are remade each July 1"
+    },
+    {
+      "label": "No-TFN withholding, foreign residents",
+      "quote": "a foreign resident at 45%",
+      "value": "45%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L00716/asmade/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Withholding schedules are remade each July 1"
+    },
+    {
+      "label": "Grace period after applying for TFN",
+      "quote": "give the TFN within 28 days",
+      "value": "28 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L00716/asmade/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Set in the annual withholding schedules"
+    },
+    {
+      "label": "TFN declaration reporting window",
+      "quote": "within 14 days of starting",
+      "value": "14 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L00716/asmade/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Set in the annual withholding schedules"
+    },
+    {
+      "label": "WHM rate with TFN, registered employer",
+      "quote": "15% on the first $45,000 paid in the income year",
+      "value": "15% to $45,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L00716/asmade/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Working holiday maker rates and bands set each income year"
+    },
+    {
+      "label": "WHM rate without TFN",
+      "quote": "Working holiday maker, no TFN | 45% of total payments",
+      "value": "45%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/F2026L00716/asmade/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Working holiday maker rates set each income year"
+    },
+    {
+      "label": "TFN delivery time",
+      "quote": "within 28 days of the ATO receiving your application",
+      "value": "28 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/managing-your-finances",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Service standard on an undated Home Affairs page"
+    },
+    {
+      "label": "TFN helpline number",
+      "quote": "TFN helpline on 13 28 61",
+      "value": "13 28 61",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/managing-your-finances",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Phone number rarely changes"
+    },
+    {
+      "label": "Bank account passport-only window",
+      "quote": "within six weeks of arrival needs only your passport",
+      "value": "6 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/managing-your-finances",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Undated Home Affairs guidance; bank practice can change"
+    },
+    {
+      "label": "Superannuation guarantee rate",
+      "quote": "sets the \"charge percentage\" at 12 of your qualifying earnings",
+      "value": "12%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A04402/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-01",
+      "why": "Set in the Act; changes only by amendment"
+    },
+    {
+      "label": "Super contribution usual period",
+      "quote": "ends on the seventh business day after the payday",
+      "value": "7 business days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A04402/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-01",
+      "why": "Payday super rules are new; check ATO guidance"
+    },
+    {
+      "label": "Super extended usual period for new fund",
+      "quote": "ending on the 20th business day",
+      "value": "20 business days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A04402/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-01",
+      "why": "Payday super rules are new; check ATO guidance"
+    },
+    {
+      "label": "Standard choice form deadline",
+      "quote": "within 28 days of your starting work",
+      "value": "28 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A04402/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing rule in s32N"
+    },
+    {
+      "label": "DASP evidence threshold",
+      "quote": "For a withdrawal benefit under $5,000",
+      "value": "$5,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/F1996B00580/2026-12-05/2026-12-05/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-12-27",
+      "why": "Set in SIS Regulations"
+    },
+    {
+      "label": "DASP payment deadline",
+      "quote": "the fund has 28 days to pay",
+      "value": "28 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/F1996B00580/2026-12-05/2026-12-05/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in SIS Regulations"
+    },
+    {
+      "label": "DASP tax, taxed element",
+      "quote": "35% on the taxed element",
+      "value": "35%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/C2007A00013/2016-12-02/2016-12-02/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-01",
+      "why": "Rates set by Act; can be amended in a Budget"
+    },
+    {
+      "label": "DASP tax, untaxed element",
+      "quote": "45% on the untaxed element",
+      "value": "45%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/C2007A00013/2016-12-02/2016-12-02/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-01",
+      "why": "Rates set by Act; can be amended in a Budget"
+    },
+    {
+      "label": "DASP tax, working holiday contributions",
+      "quote": "section 5(3) applies 65% in place of the 35% and 45% rates",
+      "value": "65%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.au/C2007A00013/2016-12-02/2016-12-02/text/original/epub/OEBPS/document_1/document_1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-07-01",
+      "why": "Rates set by Act; can be amended in a Budget"
+    }
+  ]
+}
