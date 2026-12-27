@@ -1,0 +1,135 @@
+{
+  "article": "173-health-insurance-germany-newcomers",
+  "figures": [
+    {
+      "label": "Compulsory insurance limit 2026",
+      "quote": "puts the limit at €77,400 a year (€6,450 a month) for 2026",
+      "value": "€77,400 / €6,450 a month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wechsel-zwischen-gkv-und-pkv",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Reset every January 1 by regulation"
+    },
+    {
+      "label": "Compulsory insurance limit 2027",
+      "quote": "For 2027 the government overview gives €84,150 a year (€7,012.50 a month)",
+      "value": "€84,150 / €7,012.50 a month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "Set yearly by the Sozialversicherungsrechengrößen-Verordnung; 2028 values due late 2027"
+    },
+    {
+      "label": "2027 extra €300",
+      "quote": "an extra €300 a month added by the GKV contribution stabilization law",
+      "value": "€300 a month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-15",
+      "why": "One-off 2027 adjustment"
+    },
+    {
+      "label": "Return to GKV age bar",
+      "quote": "people aged 55 or over who have not been in statutory insurance in the last five years",
+      "value": "55+ / 5 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wechsel-zwischen-gkv-und-pkv",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in SGB V; changes only by legislation"
+    },
+    {
+      "label": "General contribution rate",
+      "quote": "| General contribution rate | 14.6% | 14.6% (fixed in law; no change announced) |",
+      "value": "14.6%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/beitraege",
+      "cadence": "STABLE",
+      "nextCheck": "2027-06-27",
+      "why": "Fixed in SGB V"
+    },
+    {
+      "label": "Average additional rate 2026/2027",
+      "quote": "| Average additional rate | 2.9% | 2.9% |",
+      "value": "2.9% (2026 and 2027)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "BMG sets the average each autumn for the next year"
+    },
+    {
+      "label": "Contribution ceiling 2026/2027",
+      "quote": "€5,812.50 a month / €69,750 a year | €6,375 a month / €76,500 a year",
+      "value": "€69,750 (2026) / €76,500 (2027)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "Reset every January 1"
+    },
+    {
+      "label": "Max employee health share",
+      "quote": "€508.59 a month in 2026 and €557.81 in 2027",
+      "value": "€508.59 / €557.81",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/beitraege",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-15",
+      "why": "Own arithmetic from ceiling and average rate"
+    },
+    {
+      "label": "Care insurance employee shares",
+      "quote": "applies an employee share of 1.8% outside Saxony and 2.3% in Saxony, plus 0.6 points",
+      "value": "1.8% / 2.3% Saxony; +0.6; −0.25 per child",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bmf-steuerrechner.de/jakarta.faces.resource/daten/xmls/Lohnsteuer2026.xml.xhtml",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-15",
+      "why": "2026 payroll program; 2027 program not yet published"
+    },
+    {
+      "label": "Childless care surcharge 2027",
+      "quote": "rises from 0.6 to 0.9 percentage points on January 1, 2027",
+      "value": "0.9 points from January 1, 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-15",
+      "why": "BMG overview as of July 20, 2026; confirm in the 2027 payroll program"
+    },
+    {
+      "label": "Fund lock-in",
+      "quote": "you are normally bound for 12 months",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wahl-und-wechsel-der-krankenkasse",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in SGB V"
+    },
+    {
+      "label": "Voluntary member max contribution 2026",
+      "quote": "monthly health contribution for an employee above the limit at €1,017.19",
+      "value": "€1,017.19 a month (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesgesundheitsministerium.de/beitraege",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Changes with ceiling and additional rate each January"
+    },
+    {
+      "label": "Opportunity Card work limit",
+      "quote": "allows work of up to 20 hours a week on average and trial jobs of up to two weeks",
+      "value": "20 h/week; 2-week trials",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2004/s1950/2026-10-22/1/deu/2026-12-03/regelungstext-1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Residence Act amended often"
+    }
+  ]
+}
