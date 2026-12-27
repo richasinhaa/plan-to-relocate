@@ -1,0 +1,95 @@
+{
+  "article": "189-portugal-nif-number-newcomer",
+  "figures": [
+    {
+      "label": "NIF digits",
+      "quote": "the NIF number Portugal gives you is nine digits long",
+      "value": "9 digits",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Atribuicao_de_NIF_a_cidadaos_estrangeiros_nao_residentes.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in law; rarely changes"
+    },
+    {
+      "label": "Fiscal representative deadline",
+      "quote": "has **15 days** to do one of two things",
+      "value": "15 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Atribuicao_de_NIF_a_cidadaos_estrangeiros_nao_residentes.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory deadline; changes only with legislation"
+    },
+    {
+      "label": "Missing representative fine",
+      "quote": "a fine of **€75 to €7,500**",
+      "value": "€75–€7,500",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Atribuicao_de_NIF_a_cidadaos_estrangeiros_nao_residentes.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "RGIT fine range; can change with tax law amendments"
+    },
+    {
+      "label": "Password delivery time",
+      "quote": "delivered on average within **5 working days**",
+      "value": "5 working days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/senhas.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "AT service estimate"
+    },
+    {
+      "label": "Password minimum length",
+      "quote": "at least 8 characters",
+      "value": "8 characters",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/senhas.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "AT security policy"
+    },
+    {
+      "label": "Address change deadline",
+      "quote": "you have **60 days** to report your Portuguese address",
+      "value": "60 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Atribuicao_de_NIF_a_cidadaos_estrangeiros_nao_residentes.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory deadline"
+    },
+    {
+      "label": "Residence day test",
+      "quote": "more than 183 days in Portugal",
+      "value": "183 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Atribuicao_de_NIF_a_cidadaos_estrangeiros_nao_residentes.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "CIRS art 16; rarely changes"
+    },
+    {
+      "label": "Authorization limit",
+      "quote": "for up to five years, or a year and a day",
+      "value": "5 years / 1 year and 1 day",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/questoes_frequentes/Pages/faqs-00069.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Portal feature rules"
+    },
+    {
+      "label": "AT phone hours",
+      "quote": "+351 217 206 707, working days 9:00 to 19:00",
+      "value": "+351 217 206 707, 9:00–19:00",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/Atribuicao_de_NIF_a_cidadaos_estrangeiros_nao_residentes.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Contact center details can change"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "article": "190-portugal-tax-regime-new-residents",
+  "figures": [
+    {
+      "label": "IFICI deadline for 2026 residents",
+      "quote": "until **January 15, 2027** to register",
+      "value": "January 15, 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/incentivos_investigacao.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-01-16",
+      "why": "Our application of the annual rule (January 15 of the year after becoming resident); rolls each year; check AT FAQ for 2026-residents dates"
+    },
+    {
+      "label": "IFICI special rate",
+      "quote": "a **special 20% rate**",
+      "value": "20%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf58a.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set by EBF art 58-A; budget laws can amend"
+    },
+    {
+      "label": "IFICI duration",
+      "quote": "for **10 consecutive years**",
+      "value": "10 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf58a.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory"
+    },
+    {
+      "label": "IFICI prior non-residence",
+      "quote": "previous **five years**",
+      "value": "5 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/incentivos_investigacao.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory"
+    },
+    {
+      "label": "IFICI blacklisted income rate",
+      "quote": "is taxed at **35%** instead",
+      "value": "35%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/incentivos_investigacao.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "CIRS rates can change with budget"
+    },
+    {
+      "label": "IFICI experience requirement",
+      "quote": "plus **three years** of proven professional experience",
+      "value": "3 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/incentivos_investigacao.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set by Portaria 352/2024/1"
+    },
+    {
+      "label": "IFICI export threshold",
+      "quote": "export at least 50% of turnover",
+      "value": "50%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/incentivos_investigacao.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory"
+    },
+    {
+      "label": "IRS first bracket",
+      "quote": "| Up to 8,342 | 12.20% | 12.200% |",
+      "value": "€8,342 at 12.20%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs68.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Brackets usually change with each State Budget"
+    },
+    {
+      "label": "IRS top rate",
+      "quote": "| Over 86,634 | 48.00% | – |",
+      "value": "over €86,634 at 48%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs68.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Brackets usually change with each State Budget"
+    },
+    {
+      "label": "IRS sixth bracket",
+      "quote": "| 29,397 to 43,090 | 34.60% | 24.732% |",
+      "value": "34.60% / 24.732%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs68.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Brackets usually change with each State Budget"
+    },
+    {
+      "label": "Solidarity surcharge",
+      "quote": "a solidarity surcharge of 2.5% on taxable income between €80,000 and €250,000 and 5% above €250,000",
+      "value": "2.5% / 5%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs68a.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Unchanged since 2016 but budget-dependent"
+    },
+    {
+      "label": "Illustrative tax on €40,000",
+      "quote": "Tax before credits: about **€9,588**",
+      "value": "€9,588",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs68.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Depends on Article 68 table"
+    },
+    {
+      "label": "Filing window",
+      "quote": "**from April 1 to June 30**",
+      "value": "April 1 – June 30",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs60.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory"
+    },
+    {
+      "label": "IRS Jovem cap multiple",
+      "quote": "capped at **55 times the IAS**",
+      "value": "55 × IAS",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs12b.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Budget laws can amend art 12-B"
+    },
+    {
+      "label": "IAS 2026",
+      "quote": "The IAS for 2026 is €537.13",
+      "value": "€537.13",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Portaria_480_A_2025_1.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-10",
+      "why": "IAS updated every January"
+    },
+    {
+      "label": "IRS Jovem cap 2026",
+      "quote": "€29,542.15",
+      "value": "€29,542.15",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Portaria_480_A_2025_1.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-10",
+      "why": "Moves with the IAS each January"
+    },
+    {
+      "label": "IRS Jovem first year",
+      "quote": "| 1st | 100% |",
+      "value": "100%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs12b.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Budget laws can amend art 12-B"
+    },
+    {
+      "label": "Residence day test",
+      "quote": "stayed in Portugal **more than 183 days**",
+      "value": "183 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs16.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory"
+    }
+  ]
+}
