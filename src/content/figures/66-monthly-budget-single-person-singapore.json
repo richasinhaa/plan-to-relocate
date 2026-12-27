@@ -85,31 +85,31 @@
       "label": "Adult Monthly Travel Pass",
       "quote": "Singapore sells an Adult Monthly Travel Pass for S$122",
       "value": "S$122 (citizens/PRs only)",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-27",
       "sourceUrl": "https://simplygo.com.sg/concession-monthly-travel-cards/adult/adult-monthly-travel-card/",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-02",
-      "why": "Annual PTC fare review; 2026 outcome could not be checked (ptc.gov.sg 403), new fares usually take effect late December"
+      "nextCheck": "2027-06-27",
+      "why": "Fare review outcome for December 26, 2026 is in force; SimplyGo still showed S$122 on December 27, 2026. Recheck at the next fare review."
     },
     {
       "label": "Shortest card fare",
-      "quote": "charges adults S$1.28 for basic bus and train trips up to 3.2 km",
-      "value": "S$1.28",
-      "asOf": "2025-12-27",
+      "quote": "charges adults S$1.40 for basic bus and train trips up to 3.2 km",
+      "value": "S$1.40",
+      "asOf": "2026-12-26",
       "sourceUrl": "https://www.lta.gov.sg/content/dam/ltagov/img/map/bus/fare-table.pdf",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-02",
-      "why": "Annual PTC fare review; 2026 outcome could not be checked (ptc.gov.sg 403), new fares usually take effect late December"
+      "nextCheck": "2027-12-01",
+      "why": "Annual fare review; new fares took effect December 26, 2026 (LTA fare table opened 2026-12-27)"
     },
     {
       "label": "11 km card fare",
-      "quote": "S$1.90 for 10.3 to 11.2 km",
-      "value": "S$1.90",
-      "asOf": "2025-12-27",
+      "quote": "S$2.03 for 10.3 to 11.2 km",
+      "value": "S$2.03",
+      "asOf": "2026-12-26",
       "sourceUrl": "https://www.lta.gov.sg/content/dam/ltagov/img/map/bus/fare-table.pdf",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-02",
-      "why": "Annual PTC fare review; 2026 outcome could not be checked (ptc.gov.sg 403), new fares usually take effect late December"
+      "nextCheck": "2027-12-01",
+      "why": "Annual fare review; new fares took effect December 26, 2026 (LTA fare table opened 2026-12-27)"
     },
     {
       "label": "Chicken rice price",
@@ -193,9 +193,9 @@
     },
     {
       "label": "Shared-room monthly total",
-      "quote": "| **Total** | **S$2,012.80** | **S$2,875.27**",
-      "value": "S$2,012.80 / S$2,875.27 (own arithmetic)",
-      "asOf": "2026-12-23",
+      "quote": "| **Total** | **S$2,018.52** | **S$2,880.99**",
+      "value": "S$2,018.52 / S$2,880.99 (own arithmetic)",
+      "asOf": "2026-12-27",
       "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
       "cadence": "MARKET",
       "nextCheck": "2027-01-31",

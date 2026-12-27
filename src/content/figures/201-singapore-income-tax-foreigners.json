@@ -1,0 +1,245 @@
+{
+  "article": "201-singapore-income-tax-foreigners",
+  "figures": [
+    {
+      "label": "183-day residency test",
+      "quote": "for at least 183 days in the calendar year",
+      "value": "183 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/working-out-my-tax-residency",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Residency rule set by IRAS practice; rarely changes"
+    },
+    {
+      "label": "Work pass of a year treated as resident",
+      "quote": "with a work pass valid for at least a year will also be treated as resident",
+      "value": "1-year work pass",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/working-out-my-tax-residency",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "IRAS administrative practice"
+    },
+    {
+      "label": "Short-term employment exemption",
+      "quote": "Employment of 60 days or less in a year is exempt",
+      "value": "60 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/working-out-my-tax-residency",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing IRAS rule"
+    },
+    {
+      "label": "Resident top rate",
+      "quote": "Above S$1,000,000 | 24%",
+      "value": "24% above S$1m",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Rates can change in the February Budget"
+    },
+    {
+      "label": "Resident rates apply from YA 2024",
+      "quote": "from YA 2024 onwards",
+      "value": "Resident scale YA 2024 onwards",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Budget 2027 could change rates or add a rebate"
+    },
+    {
+      "label": "Resident 11.5% band",
+      "quote": "S$80,001 to S$120,000 | 11.5% | S$7,950",
+      "value": "11.5%; S$7,950 cumulative",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Rates can change in the Budget"
+    },
+    {
+      "label": "Rebate YA 2025",
+      "quote": "YA 2025 (60%, capped at S$200)",
+      "value": "60%, max S$200",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Rebates are announced year by year"
+    },
+    {
+      "label": "Non-resident employment rate",
+      "quote": "at a flat 15% or at the progressive resident rates",
+      "value": "15% or scale",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Rate can change in the Budget"
+    },
+    {
+      "label": "Non-resident other income rate",
+      "quote": "most other income are taxed at 24%",
+      "value": "24%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Rate can change in the Budget"
+    },
+    {
+      "label": "Earned Income Relief below 55",
+      "quote": "of up to S$1,000 below age 55",
+      "value": "S$1,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Relief amounts set in the Budget"
+    },
+    {
+      "label": "Illustration resident tax",
+      "quote": "| S$7,835 | S$18,000",
+      "value": "S$7,835 vs S$18,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Own arithmetic on current rates; recompute if rates change"
+    },
+    {
+      "label": "Crossover income",
+      "quote": "roughly S$369,000 of income",
+      "value": "about S$369,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Own arithmetic on current rates"
+    },
+    {
+      "label": "AIS employer threshold",
+      "quote": "employers with five or more employees in 2026",
+      "value": "5+ employees",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/employers/auto-inclusion-scheme-(ais)-for-employment-income",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IRAS can change AIS rules"
+    },
+    {
+      "label": "AIS submission date",
+      "quote": "AIS employers send the figures by March 1 each year",
+      "value": "March 1",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/understanding-my-income-tax-filing/tax-season-2026---all-you-need-to-know",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Tax season dates set each year"
+    },
+    {
+      "label": "Filing window 2026",
+      "quote": "March 1 to April 18, 2026",
+      "value": "March 1 to April 18, 2026",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/understanding-my-income-tax-filing/tax-season-2026---all-you-need-to-know",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-15",
+      "why": "New tax season page each year"
+    },
+    {
+      "label": "Filing threshold",
+      "quote": "more than S$22,000",
+      "value": "S$22,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/understanding-my-income-tax-filing/tax-season-2026---all-you-need-to-know",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IRAS can change filing threshold"
+    },
+    {
+      "label": "Filing extension",
+      "quote": "An extension of up to 14 days",
+      "value": "14 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/understanding-my-income-tax-filing/tax-season-2026---all-you-need-to-know",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IRAS practice"
+    },
+    {
+      "label": "Payment due",
+      "quote": "tax is due within one month of the bill's date",
+      "value": "1 month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/employees/basic-guide-for-new-individual-taxpayers",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing IRAS rule"
+    },
+    {
+      "label": "Records retention",
+      "quote": "keep payslips, IR8A forms and receipts for five years",
+      "value": "5 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/employees/basic-guide-for-new-individual-taxpayers",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing IRAS rule"
+    },
+    {
+      "label": "CPF salary ceiling",
+      "quote": "S$8,000 from January 1, 2026",
+      "value": "S$8,000 a month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund(cpf)-relief-for-employees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "CPF ceilings revised in Budgets"
+    },
+    {
+      "label": "IR21 notice",
+      "quote": "at least one month before your last day or departure",
+      "value": "1 month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/employees/basic-guide-for-new-individual-taxpayers",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "IR21 rule"
+    },
+    {
+      "label": "IR21 overseas trigger",
+      "quote": "leave Singapore for more than three months",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/employers/tax-clearance-for-foreign-spr-employees-(ir21)",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "IR21 rule"
+    },
+    {
+      "label": "Directive to Pay Tax",
+      "quote": "which the employer must pay within 10 days",
+      "value": "10 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/employers/tax-clearance-for-foreign-spr-employees-(ir21)/clearance-directives",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "IR21 rule"
+    },
+    {
+      "label": "IRS treaty list",
+      "quote": "page reviewed December 15, 2026",
+      "value": "No US-Singapore income tax treaty",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "A treaty could be signed"
+    }
+  ]
+}

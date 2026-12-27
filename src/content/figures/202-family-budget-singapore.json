@@ -1,0 +1,365 @@
+{
+  "article": "202-family-budget-singapore",
+  "figures": [
+    {
+      "label": "URA project count Q3 2026",
+      "quote": "covers 743 projects and 21,840 contracts",
+      "value": "743 projects",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.gov.sg/datasets/d_149ac00a2734bb0a03867bbe2ec0e7b0/view",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-01",
+      "why": "URA updates quarterly; Q4 2026 due early 2027"
+    },
+    {
+      "label": "District 9 median",
+      "quote": "| 9 | 90 | S$5.90 | S$5,900 |",
+      "value": "S$5.90 psf",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.gov.sg/datasets/d_149ac00a2734bb0a03867bbe2ec0e7b0/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-01",
+      "why": "Quarterly rent data"
+    },
+    {
+      "label": "District 10 median",
+      "quote": "| 10 | 85 | S$5.78 | S$5,780 |",
+      "value": "S$5.78 psf",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.gov.sg/datasets/d_149ac00a2734bb0a03867bbe2ec0e7b0/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-01",
+      "why": "Quarterly rent data"
+    },
+    {
+      "label": "District 11 median",
+      "quote": "| 11 | 38 | S$5.37 | S$5,370 |",
+      "value": "S$5.37 psf",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.gov.sg/datasets/d_149ac00a2734bb0a03867bbe2ec0e7b0/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-01",
+      "why": "Quarterly rent data"
+    },
+    {
+      "label": "District 15 median",
+      "quote": "| 15 | 54 | S$5.18 | S$5,180 |",
+      "value": "S$5.18 psf",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.gov.sg/datasets/d_149ac00a2734bb0a03867bbe2ec0e7b0/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-01",
+      "why": "Quarterly rent data"
+    },
+    {
+      "label": "District 19 median",
+      "quote": "| 19 | 51 | S$4.56 | S$4,560 |",
+      "value": "S$4.56 psf",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.gov.sg/datasets/d_149ac00a2734bb0a03867bbe2ec0e7b0/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-01",
+      "why": "Quarterly rent data"
+    },
+    {
+      "label": "District 21 median",
+      "quote": "| 21 | 41 | S$4.25 | S$4,250 |",
+      "value": "S$4.25 psf",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.gov.sg/datasets/d_149ac00a2734bb0a03867bbe2ec0e7b0/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-01",
+      "why": "Quarterly rent data"
+    },
+    {
+      "label": "Island-wide median",
+      "quote": "| All districts | 743 | S$5.22 | S$5,220 |",
+      "value": "S$5.22 psf",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.gov.sg/datasets/d_149ac00a2734bb0a03867bbe2ec0e7b0/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-01",
+      "why": "Quarterly rent data"
+    },
+    {
+      "label": "District 10 range",
+      "quote": "ran from S$3.32 to S$9.85 per sq ft",
+      "value": "S$3.32-S$9.85",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.gov.sg/datasets/d_149ac00a2734bb0a03867bbe2ec0e7b0/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-01",
+      "why": "Quarterly rent data"
+    },
+    {
+      "label": "Rental index",
+      "quote": "stood at 164.5 in the third quarter of 2026, up from 161.5",
+      "value": "164.5 (+1.9%)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.gov.sg/datasets/d_8e4c50283fb7052a391dfb746a05c853/view",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-01",
+      "why": "Quarterly index"
+    },
+    {
+      "label": "HDB 5-room medians",
+      "quote": "S$3,800 in Tampines, S$4,100 in Bishan and S$4,500 in Queenstown",
+      "value": "S$3,800/S$4,100/S$4,500",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.hdb.gov.sg/-/media/hdb-pulse/news/2026/3rd-quarter-2026-public-housing-data-and-upcoming-flat-supply/Annex-D.pdf",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-01",
+      "why": "HDB publishes quarterly"
+    },
+    {
+      "label": "MOE primary fee non-ASEAN",
+      "quote": "primary: S$1,049.17 a month",
+      "value": "S$1,049.17",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.moe.gov.sg/financial-matters/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "MOE sets fees each calendar year"
+    },
+    {
+      "label": "MOE secondary fee non-ASEAN",
+      "quote": "secondary: S$2,211.80 a month",
+      "value": "S$2,211.80",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.moe.gov.sg/financial-matters/fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-01",
+      "why": "MOE sets fees each calendar year"
+    },
+    {
+      "label": "GESS PYP tuition",
+      "quote": "S$35,770 a year in tuition",
+      "value": "S$35,770",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gess.sg/en/admissions/school-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "School publishes new fees each academic year"
+    },
+    {
+      "label": "GESS MYP tuition",
+      "quote": "S$40,545 for middle years",
+      "value": "S$40,545",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gess.sg/en/admissions/school-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "School publishes new fees each academic year"
+    },
+    {
+      "label": "GESS development levy",
+      "quote": "development levy of S$6,130 a year",
+      "value": "S$6,130",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gess.sg/en/admissions/school-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "School publishes new fees each academic year"
+    },
+    {
+      "label": "GESS entrance fee",
+      "quote": "S$3,950 entrance fee per child",
+      "value": "S$3,950",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gess.sg/en/admissions/school-fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "School publishes new fees each academic year"
+    },
+    {
+      "label": "ECDA subsidies citizens only",
+      "quote": "government preschool subsidies are for Singapore Citizen children",
+      "value": "Citizens only",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.ecda.gov.sg/parents/preschool-subsidies",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Policy can change"
+    },
+    {
+      "label": "Helper levy",
+      "quote": "monthly levy at S$300 for a first helper and S$450",
+      "value": "S$300 / S$450",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-domestic-worker/foreign-domestic-worker-levy/paying-levy",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-15",
+      "why": "Levy rates can change in the Budget"
+    },
+    {
+      "label": "Helper levy concession",
+      "quote": "S$60 concessionary rate",
+      "value": "S$60",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-domestic-worker/foreign-domestic-worker-levy/levy-concession",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-15",
+      "why": "Levy rates can change in the Budget"
+    },
+    {
+      "label": "Concession child criterion",
+      "quote": "Singapore citizen below 16",
+      "value": "SC child under 16",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-domestic-worker/foreign-domestic-worker-levy/levy-concession",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Policy can change"
+    },
+    {
+      "label": "Security bond",
+      "quote": "you must buy a S$5,000",
+      "value": "S$5,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-domestic-worker/eligibility-and-requirements/security-bond",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing MOM rule"
+    },
+    {
+      "label": "Electricity tariff",
+      "quote": "31.16 cents per kWh including GST from October 1 to December 31, 2026",
+      "value": "31.16 cents/kWh",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-02",
+      "why": "Tariff changes every quarter"
+    },
+    {
+      "label": "Apartment average bill",
+      "quote": "paying S$171.46 on average in November 2026",
+      "value": "S$171.46",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.spgroup.com.sg/dam/spgroup/docs/National-Average-Household-Consumption----_Dec-25-to-Nov-26.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "SP updates averages monthly"
+    },
+    {
+      "label": "Apartment bill range",
+      "quote": "between S$138.68 and S$194.21 a month",
+      "value": "S$138.68-S$194.21",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.spgroup.com.sg/dam/spgroup/docs/National-Average-Household-Consumption----_Dec-25-to-Nov-26.xlsx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "SP updates averages monthly"
+    },
+    {
+      "label": "Adult card fare short",
+      "quote": "S$1.40 for a card trip of up to 3.2 km",
+      "value": "S$1.40",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.lta.gov.sg/content/dam/ltagov/img/map/bus/fare-table.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "Fares reviewed annually by the Public Transport Council"
+    },
+    {
+      "label": "Adult card fare 10.3-11.2 km",
+      "quote": "S$2.03 for 10.3 to 11.2 km",
+      "value": "S$2.03",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.lta.gov.sg/content/dam/ltagov/img/map/bus/fare-table.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "Fares reviewed annually"
+    },
+    {
+      "label": "Adult monthly pass",
+      "quote": "S$122 Adult Monthly Travel Pass",
+      "value": "S$122 (citizens/PRs)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://simplygo.com.sg/concession-monthly-travel-cards/adult/adult-monthly-travel-card/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "Fares reviewed annually"
+    },
+    {
+      "label": "Student hybrid passes",
+      "quote": "S$39 a month at primary level or S$49 at secondary level",
+      "value": "S$39 / S$49",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://simplygo.com.sg/concession-monthly-travel-cards/students/school-smart-cardnon-moe-school-smart-concession-card/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "Fares reviewed annually"
+    },
+    {
+      "label": "COE validity",
+      "quote": "lets you use the vehicle for 10 years",
+      "value": "10 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/upfront-vehicle-costs/certificate-of-entitlement--coe-.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the vehicle quota system"
+    },
+    {
+      "label": "COE Category A",
+      "quote": "Category A car COEs went for S$115,001",
+      "value": "S$115,001",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/coe-open-bidding.html",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-31",
+      "why": "Bidding twice a month"
+    },
+    {
+      "label": "SingStat milk price",
+      "quote": "fresh milk (S$3.71 each)",
+      "value": "S$3.71 per liter",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-28",
+      "why": "Monthly price series"
+    },
+    {
+      "label": "SingStat salmon price",
+      "quote": "1 kg of salmon (S$36.59)",
+      "value": "S$36.59/kg",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-28",
+      "why": "Monthly price series"
+    },
+    {
+      "label": "SingStat chicken rice",
+      "quote": "chicken rice a week at S$4.25",
+      "value": "S$4.25",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-28",
+      "why": "Monthly price series"
+    },
+    {
+      "label": "Budget total A",
+      "quote": "**S$8,838.29**",
+      "value": "S$8,838.29",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.gov.sg/datasets/d_149ac00a2734bb0a03867bbe2ec0e7b0/view",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-01",
+      "why": "Own arithmetic; recompute when inputs change"
+    },
+    {
+      "label": "Budget total B",
+      "quote": "**S$13,607.65**",
+      "value": "S$13,607.65",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gess.sg/en/admissions/school-fees/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-01",
+      "why": "Own arithmetic; recompute when inputs change"
+    }
+  ]
+}
