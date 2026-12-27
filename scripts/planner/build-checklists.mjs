@@ -1,32 +1,23 @@
-// Builds the free printable checklists in public/downloads/ and their cover images in public/downloads/covers/.
+// Builds the printable checklists in private/downloads/ (sent after the name-and-email form) and their cover images in public/downloads/covers/.
 // Run: node scripts/planner/build-checklists.mjs   (needs Playwright with Chromium, like build-planner.mjs)
 // The list of checklists shown on the site is src/lib/magnets.ts: keep slugs and page counts in step.
 // Content is deliberately general: no figures, fees or rules that could go out of date.
 import { mkdirSync } from "node:fs";
 import { createRequire } from "node:module";
-import { doc, lines, list, logo, page, render, root, table } from "./kit.mjs";
+import { cover as kitCover, doc, lines, list, page, render, root, table, titlesOf } from "./kit.mjs";
 
 const { chromium } = createRequire(import.meta.url)("playwright");
 const EDITION = "2027 edition";
 
-const cover = (eyebrow, title, lede, fields) => `
-<section class="page cover">
-  <img class="cover-logo" src="${logo}" alt="PlanToRelocate" />
-  <div class="cover-main">
-    <div class="eyebrow">${eyebrow}</div>
-    <h1 class="cover-title">${title}</h1>
-    <p class="lede">${lede}</p>
-    <div class="fields">${fields.map((f) => `<label>${f}<div class="field"></div></label>`).join("")}</div>
-  </div>
-  <p class="fine">${EDITION}. General information only: not legal, tax, financial or immigration advice. Rules, fees and processing times change, so always check the official source for your destination. Free to print and share for personal use. More free guides and checklists at plantorelocate.com.</p>
-</section>`;
+// The cover is filled in once the other pages exist (it lists them): see the loop at the end.
+const cover = (_kind, title, lede, fields) => ({ cover: { title, lede, fields } });
 
 const CHECKLISTS = [
   {
     slug: "documents-checklist",
     title: "Documents Checklist for Moving Abroad",
     build: (p) => [
-      cover("Free checklist", "Documents Checklist", "Every document you may need before, during and after an international move, with space to track originals, copies, translations and certifications for each person.", ["Moving to", "Visa or permit route", "Who is moving", "Target date"]),
+      cover("Checklist", "Documents Checklist", "Every document you may need before, during and after an international move, with space to track originals, copies, translations and certifications for each person.", ["Moving to", "Visa or permit route", "Who is moving", "Target date"]),
       p("Identity, travel and status", "Gather early", `
 <p>Official copies and certifications are often the slowest part of a move. Start here as soon as you decide to go, and check your destination's official list for exactly what it requires.</p>
 <h2>For every person moving</h2>
@@ -67,7 +58,7 @@ ${table(["Document", "Person", "Original", "Certified copy", "Translated", "Apos
     slug: "first-30-days-checklist",
     title: "First 30 Days Abroad Checklist",
     build: (p) => [
-      cover("Free checklist", "Your First 30 Days Abroad", "What to sort out in your first day, week and month in a new country: registration, money, health, home and finding your feet.", ["City", "Arrival date", "Registration deadline", "Who is with you"]),
+      cover("Checklist", "Your First 30 Days Abroad", "What to sort out in your first day, week and month in a new country: registration, money, health, home and finding your feet.", ["City", "Arrival date", "Registration deadline", "Who is with you"]),
       p("Days 1 to 7", "Land well", `
 <h2>Day one</h2>
 ${list([
@@ -108,7 +99,7 @@ ${lines(5)}
     slug: "packing-shipping-checklist",
     title: "Packing, Shipping and Selling Checklist",
     build: (p) => [
-      cover("Free checklist", "Packing, Shipping and Selling", "Decide what to ship, sell, store or carry, get fair quotes from movers, and pack so nothing important ends up in the wrong box.", ["Moving from", "Moving to", "Packing day", "Collection day"]),
+      cover("Checklist", "Packing, Shipping and Selling", "Decide what to ship, sell, store or carry, get fair quotes from movers, and pack so nothing important ends up in the wrong box.", ["Moving from", "Moving to", "Packing day", "Collection day"]),
       p("Decide and get quotes", "Eight weeks out", `
 <h2>Ship, sell, store or carry?</h2>
 <p>Go room by room. Shipping is often slow and priced by volume, so for many items selling and replacing is cheaper. Check the destination's customs rules for what you may bring.</p>
@@ -140,7 +131,7 @@ ${table(["Box no.", "Room", "Contents", "Value", "Arrived"], ["", "", "", "", ""
     slug: "renting-abroad-checklist",
     title: "Renting Abroad Checklist",
     build: (p) => [
-      cover("Free checklist", "Renting Abroad", "Find a rental, avoid common scams, check the home properly at the viewing and understand the lease before you sign or pay anything.", ["City", "Budget per month", "Move-in date", "Areas to look"]),
+      cover("Checklist", "Renting Abroad", "Find a rental, avoid common scams, check the home properly at the viewing and understand the lease before you sign or pay anything.", ["City", "Budget per month", "Move-in date", "Areas to look"]),
       p("Searching and viewing", "Before you pay", `
 <h2>Avoid scams</h2>
 ${list([
@@ -179,7 +170,7 @@ ${table(["", "Home 1", "Home 2", "Home 3"], ["Address", "Rent", "Deposit", "Bill
     slug: "moving-with-kids-checklist",
     title: "Moving Abroad with Kids Checklist",
     build: (p) => [
-      cover("Free checklist", "Moving Abroad with Kids", "Schools, documents, health and the emotional side of moving children to a new country, from first conversation to first term.", ["Children's names and ages", "Moving to", "School start date", "Moving date"]),
+      cover("Checklist", "Moving Abroad with Kids", "Schools, documents, health and the emotional side of moving children to a new country, from first conversation to first term.", ["Children's names and ages", "Moving to", "School start date", "Moving date"]),
       p("Planning and schools", "Months before", `
 <h2>Talk it through</h2>
 ${list([
@@ -220,7 +211,7 @@ ${lines(3)}
     slug: "moving-with-pets-checklist",
     title: "Moving Abroad with Pets Checklist",
     build: (p) => [
-      cover("Free checklist", "Moving Abroad with Pets", "Microchips, vaccinations, health certificates, travel and arrival: the steps to bring a dog, cat or other pet to a new country without surprises.", ["Pet's name and breed", "Moving to", "Travel date", "Vet's phone"]),
+      cover("Checklist", "Moving Abroad with Pets", "Microchips, vaccinations, health certificates, travel and arrival: the steps to bring a dog, cat or other pet to a new country without surprises.", ["Pet's name and breed", "Moving to", "Travel date", "Vet's phone"]),
       p("Rules and paperwork", "Start early", `
 <p>Pet import rules depend on the country you are leaving, the destination, the animal and sometimes the breed. Some steps must happen in a set order with waiting periods, so check the destination's official rules months ahead.</p>
 <h2>Check the rules</h2>
@@ -259,7 +250,7 @@ ${table(["Step", "Date done", "Valid until", "Document"], ["Microchip", "Rabies 
     slug: "job-offer-abroad-checklist",
     title: "Job Offer Abroad Checklist",
     build: (p) => [
-      cover("Free checklist", "Job Offer Abroad", "The questions to ask before you accept a job in another country: salary after tax and living costs, the relocation package, visa support and the contract.", ["Employer", "City", "Offer deadline", "Start date"]),
+      cover("Checklist", "Job Offer Abroad", "The questions to ask before you accept a job in another country: salary after tax and living costs, the relocation package, visa support and the contract.", ["Employer", "City", "Offer deadline", "Start date"]),
       p("Is the salary enough?", "Do the maths", `
 <h2>Money questions</h2>
 ${list([
@@ -273,7 +264,7 @@ ${list([
 ])}
 <h2>Monthly budget check</h2>
 ${table(["", "Amount"], ["Take-home pay", "Rent", "Bills and internet", "Transport", "Food", "Childcare or school", "Health insurance", "Savings", "Left over"], { cls: "budget" })}
-<div class="tip"><b>Free tool:</b> the Salary &amp; Living-Expense Calculator at plantorelocate.com/tools/ shows what an offer leaves you each month.</div>
+<div class="tip"><b>Online tool:</b> the Salary &amp; Living-Expense Calculator at plantorelocate.com/tools/ shows what an offer leaves you each month.</div>
 `),
       p("Package, visa and contract", "Before you sign", `
 <div class="cols"><div>
@@ -291,12 +282,16 @@ ${table(["", "Offer 1", "Offer 2"], ["Employer and city", "Salary", "Take-home e
 ];
 
 mkdirSync(new URL("public/downloads/covers/", root), { recursive: true });
+mkdirSync(new URL("private/downloads/", root), { recursive: true });
 const browser = await chromium.launch();
 for (const c of CHECKLISTS) {
   let n = 2;
   const p = (title, kicker, body) => page(title, kicker, body, n++, `plantorelocate.com · ${c.title}, ${EDITION}`);
-  const pages = c.build(p);
-  const out = new URL(`public/downloads/plantorelocate-${c.slug}.pdf`, root).pathname;
+  const built = c.build(p);
+  const rest = built.filter((x) => typeof x === "string");
+  const front = built.find((x) => typeof x === "object").cover;
+  const pages = [kitCover({ slug: c.slug, kind: "Checklist", ...front, inside: titlesOf(rest), pages: rest.length + 1, edition: EDITION }), ...rest];
+  const out = new URL(`private/downloads/plantorelocate-${c.slug}.pdf`, root).pathname;
   await render(browser, doc(`${c.title}, PlanToRelocate`, pages), out, new URL(`public/downloads/covers/${c.slug}.webp`, root).pathname);
   console.log(`Wrote ${out} (${pages.length} pages)`);
 }

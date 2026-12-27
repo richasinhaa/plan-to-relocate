@@ -1,9 +1,9 @@
-// Builds public/downloads/plantorelocate-relocation-planner.pdf (US Letter, printable and fillable by hand).
+// Builds private/downloads/plantorelocate-relocation-planner.pdf (US Letter, printable and fillable by hand).
 // Run: node scripts/planner/build-planner.mjs   (needs Playwright with Chromium available to require("playwright"))
 // Content is deliberately general: no figures, fees or rules that could go out of date.
 import { mkdirSync } from "node:fs";
 import { createRequire } from "node:module";
-import { doc, lines, list, logo, page as kitPage, render, root, table } from "./kit.mjs";
+import { cover, doc, lines, list, page as kitPage, render, root, table, titlesOf } from "./kit.mjs";
 
 // Playwright is not a project dependency: use the copy installed on the machine.
 const { chromium } = createRequire(import.meta.url)("playwright");
@@ -14,23 +14,8 @@ const page = (title, kicker, body, n) => kitPage(title, kicker, body, n, `planto
 const pages = [];
 let n = 1;
 
-// 1. Cover
-pages.push(`
-<section class="page cover">
-  <img class="cover-logo" src="${logo}" alt="PlanToRelocate" />
-  <div class="cover-main">
-    <div class="eyebrow">Your World. Your Next Move.</div>
-    <h1 class="cover-title">The Relocation Planner</h1>
-    <p class="lede">A printable workbook to plan an international move step by step: the decision, the paperwork, the budget, the move itself and your first weeks in a new country.</p>
-    <div class="fields">
-      <label>Moving from<div class="field"></div></label>
-      <label>Moving to<div class="field"></div></label>
-      <label>Target moving date<div class="field"></div></label>
-      <label>Who is moving<div class="field"></div></label>
-    </div>
-  </div>
-  <p class="fine">${EDITION}. General information only: not legal, tax, financial or immigration advice. Rules, fees and processing times change, so always check the official government source for your destination. Free to print and share for personal use.</p>
-</section>`);
+// 1. Cover: filled in at the end, once the pages it lists exist.
+pages.push("");
 n++;
 
 // 2. How to use + contents
@@ -54,7 +39,7 @@ pages.push(page("How to use this planner", "Start here", `
 <tr><td>First week and first three months</td><td>10</td></tr>
 <tr><td>Key contacts and notes</td><td>11</td></tr>
 </tbody></table>
-<div class="tip"><b>Free online tools that pair with this planner:</b> the Relocation Budget Planner, the Salary &amp; Living-Expense Calculator and the City vs City Comparison at plantorelocate.com/tools/.</div>
+<div class="tip"><b>Online tools that pair with this planner:</b> the Relocation Budget Planner, the Salary &amp; Living-Expense Calculator and the City vs City Comparison at plantorelocate.com/tools/.</div>
 `, n++));
 
 // 3. Decision checklist
@@ -227,10 +212,21 @@ ${table(["Who", "Name", "Phone / email", "Reference number"], [
 ${lines(9)}
 `, n++));
 
+pages[0] = cover({
+  slug: "relocation-planner",
+  kind: "Workbook",
+  title: "The Relocation Planner",
+  lede: "A printable workbook to plan an international move step by step: the decision, the paperwork, the budget, the move itself and your first weeks in a new country.",
+  fields: ["Moving from", "Moving to", "Target moving date", "Who is moving"],
+  inside: titlesOf(pages.slice(1)).filter((t) => t !== "How to use this planner").slice(0, 7),
+  pages: pages.length,
+  edition: EDITION,
+});
 const html = doc("The Relocation Planner, PlanToRelocate", pages);
 
 mkdirSync(new URL("public/downloads/covers/", root), { recursive: true });
-const out = new URL("public/downloads/plantorelocate-relocation-planner.pdf", root).pathname;
+mkdirSync(new URL("private/downloads/", root), { recursive: true });
+const out = new URL("private/downloads/plantorelocate-relocation-planner.pdf", root).pathname;
 const browser = await chromium.launch();
 await render(browser, html, out, new URL("public/downloads/covers/relocation-planner.webp", root).pathname);
 await browser.close();
