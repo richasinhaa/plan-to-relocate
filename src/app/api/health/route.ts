@@ -1,4 +1,6 @@
 import { prisma } from "@/lib/db";
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { smokeTest } from "@/lib/smoke";
 
 export const dynamic = "force-dynamic";
@@ -17,5 +19,14 @@ export async function GET() {
   // Until it passes once after a deploy, also render the key pages (see smoke.ts).
   const smoke = checks.database ? await smokeTest() : { ok: false, checks: [] };
   const ok = checks.database && smoke.ok;
-  return Response.json({ ok, checks, pages: smoke.checks.map(({ path, ok, status }) => ({ path, ok, status })) }, { status: ok ? 200 : 503 });
+  // Which commit is running and what the start-up import did (counts only, no details).
+  const version = (process.env.RAILWAY_GIT_COMMIT_SHA ?? "").slice(0, 7) || null;
+  let contentImport: unknown = null;
+  try {
+    const r = JSON.parse(await readFile(path.join(process.cwd(), ".seed-report.json"), "utf8"));
+    contentImport = { at: r.at, ok: r.ok, stage: r.stage, added: r.imported?.articles ?? null, failed: r.imported?.failed?.length ?? null };
+  } catch {
+    // no report yet
+  }
+  return Response.json({ ok, checks, version, contentImport, pages: smoke.checks.map(({ path, ok, status }) => ({ path, ok, status })) }, { status: ok ? 200 : 503 });
 }
