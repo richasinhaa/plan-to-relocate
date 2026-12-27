@@ -1,3 +1,4 @@
+import { TOOLS } from "@/lib/tools/registry";
 import Image from "next/image";
 import { guideCountry } from "@/lib/guide-country";
 import Link from "next/link";
@@ -59,8 +60,8 @@ const SERVICE_ICONS: Partial<Record<ServiceCategory, LucideIcon>> = {
 };
 
 const shortDate = (d: Date | null) => (d ? new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }).format(d) : null);
-/** The cost, salary and city-vs-city calculators under /tools/. */
-const CALCULATORS = 3;
+/** Every calculator and tool under /tools/, counted from the registry so new tools show up on their own. */
+const CALCULATORS = TOOLS.length;
 
 
 const plural = (n: number, word: string, many = `${word}s`) => `${n.toLocaleString("en-US")} ${n === 1 ? word : many}`;
