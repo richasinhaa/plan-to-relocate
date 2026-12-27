@@ -1,0 +1,125 @@
+{
+  "article": "184-pps-number-ireland-newcomer",
+  "figures": [
+    {
+      "label": "No-PPSN emergency rate",
+      "quote": "that means 40% income tax on all your pay",
+      "value": "40%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/emergency-tax-rules.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Tax rates can change in the annual Budget Budget 2027 announced October 6, 2026: re-check 2027 figures in January."
+    },
+    {
+      "label": "Emergency USC rate",
+      "quote": "| Employer doesn't have your PPSN | 40% on all pay | 8% on all pay |",
+      "value": "8% USC",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/emergency-tax-rules.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Revenue states the emergency USC rate per year Budget 2027 announced October 6, 2026: re-check 2027 figures in January."
+    },
+    {
+      "label": "Weekly emergency rate band",
+      "quote": "The weekly rate band in Revenue's example is €846.16",
+      "value": "€846.16",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/emergency-tax-rules.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Follows the single-person rate band set in the Budget Budget 2027 announced October 6, 2026: re-check 2027 figures in January."
+    },
+    {
+      "label": "Single-person rate band",
+      "quote": "single-person standard rate band of €44,000",
+      "value": "€44,000",
+      "asOf": "2026-01-01",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Set in the annual Budget Budget 2027 announced October 6, 2026: re-check 2027 figures in January."
+    },
+    {
+      "label": "Example weeks 1-4 tax",
+      "quote": "income tax of €190.77 a week",
+      "value": "€190.77",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/emergency-tax-rules.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Depends on the rate band Budget 2027 announced October 6, 2026: re-check 2027 figures in January."
+    },
+    {
+      "label": "Example week 5 tax",
+      "quote": "it is €360 a week (40% of €900)",
+      "value": "€360",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/emergency-tax-rules.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Depends on the higher rate Budget 2027 announced October 6, 2026: re-check 2027 figures in January."
+    },
+    {
+      "label": "Example USC (own arithmetic)",
+      "quote": "emergency USC at 8% adds €72 a week",
+      "value": "€72",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/emergency-tax-rules.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Our arithmetic from the emergency USC rate Budget 2027 announced October 6, 2026: re-check 2027 figures in January."
+    },
+    {
+      "label": "Four-week band period",
+      "quote": "Revenue's rules allow the 20% single-person rate band for four weeks only",
+      "value": "4 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/emergency-tax-rules.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing emergency basis rule"
+    },
+    {
+      "label": "CIS phone numbers",
+      "quote": "0818 927 999 (+353 71 9672616 from abroad)",
+      "value": "0818 927 999 / +353 71 9672616",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/personal-public-service-number/index.aspx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Contact details can change"
+    },
+    {
+      "label": "PSC app age limit",
+      "quote": "residents aged 16 or over who hold a current Irish passport",
+      "value": "16+",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://services.mywelfare.ie/en/topics/identity-services/get-a-public-services-card/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "DSP service rules can change"
+    },
+    {
+      "label": "Refund lookback",
+      "quote": "Review your tax for the previous 4 years",
+      "value": "4 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/get-refund-emergency-tax.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Four-year time limit for claims"
+    },
+    {
+      "label": "PPSN format",
+      "quote": "seven numbers followed by one or two letters",
+      "value": "7 digits + 1-2 letters",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://services.mywelfare.ie/en/topics/identity-services/personal-public-service-pps-number/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Number format rarely changes"
+    }
+  ]
+}

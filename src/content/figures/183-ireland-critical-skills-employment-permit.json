@@ -1,0 +1,245 @@
+{
+  "article": "183-ireland-critical-skills-employment-permit",
+  "figures": [
+    {
+      "label": "CSEP threshold, listed occupations",
+      "quote": "| Occupation on the Critical Skills Occupations List | €40,904 |",
+      "value": "€40,904",
+      "asOf": "2026-03-01",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Indexed annually under the Employment Permits Act 2024 roadmap"
+    },
+    {
+      "label": "CSEP threshold, recent graduates",
+      "quote": "| Same, recent graduate | €36,848 |",
+      "value": "€36,848",
+      "asOf": "2026-03-01",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Indexed annually under the roadmap"
+    },
+    {
+      "label": "CSEP threshold, other occupations",
+      "quote": "| Any occupation not on the ineligible list | €68,911 |",
+      "value": "€68,911",
+      "asOf": "2026-03-01",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Indexed annually under the roadmap"
+    },
+    {
+      "label": "Previous CSEP threshold",
+      "quote": "from €38,000 to €40,904",
+      "value": "€38,000 to €40,904",
+      "asOf": "2025-12-02",
+      "sourceUrl": "https://enterprise.gov.ie/en/news-and-events/department-news/2025/december/20251202.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Historical change; stable"
+    },
+    {
+      "label": "Indexation rise",
+      "quote": "grew 7.66% in the Central Statistics Office's Q1 2025 data",
+      "value": "7.66%",
+      "asOf": "2025-12-02",
+      "sourceUrl": "https://enterprise.gov.ie/en/publications/publication-files/employment-permits-minimum-annual-remuneration-outcome-of-the-roadmap-review-2025.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Historical basis of the 2026 rise"
+    },
+    {
+      "label": "GEP general threshold",
+      "quote": "the general minimum is €36,605 a year",
+      "value": "€36,605",
+      "asOf": "2026-03-01",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Indexed annually under the roadmap"
+    },
+    {
+      "label": "GEP Irish graduate threshold",
+      "quote": "It is €34,009 for someone with a relevant degree",
+      "value": "€34,009",
+      "asOf": "2026-03-01",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Indexed annually under the roadmap"
+    },
+    {
+      "label": "GEP sub-standard threshold",
+      "quote": "€32,691 for horticulture workers",
+      "value": "€32,691",
+      "asOf": "2026-03-01",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Sub-standard thresholds being phased out by 2030"
+    },
+    {
+      "label": "LMNT advert period",
+      "quote": "for at least 28 continuous days",
+      "value": "28 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/What-We-Do/Workplace-and-Skills/Employment-Permits/Employment-Permit-Eligibility/Labour-Market-Needs-Test/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set by DETE under the 2024 Act"
+    },
+    {
+      "label": "LMNT application window",
+      "quote": "within 90 days of the first advert",
+      "value": "90 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/What-We-Do/Workplace-and-Skills/Employment-Permits/Employment-Permit-Eligibility/Labour-Market-Needs-Test/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set by DETE under the 2024 Act"
+    },
+    {
+      "label": "CSEP fee",
+      "quote": "The Critical Skills fee is €1,000",
+      "value": "€1,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Fees set by regulation"
+    },
+    {
+      "label": "GEP fees table",
+      "quote": "€500 (6 months or less) or €1,000 (up to 24 months)",
+      "value": "€500 / €1,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Fees set by regulation"
+    },
+    {
+      "label": "GEP renewal fees",
+      "quote": "€750 or €1,500, up to 3 more years",
+      "value": "€750 / €1,500",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Fees set by regulation"
+    },
+    {
+      "label": "Refund share",
+      "quote": "90% is refunded if the application is refused",
+      "value": "90%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "DETE policy"
+    },
+    {
+      "label": "Lead time",
+      "quote": "at least 12 weeks before the proposed start date",
+      "value": "12 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "DETE policy"
+    },
+    {
+      "label": "CSEP processing date",
+      "quote": "processing Critical Skills applications received on December 8, 2026",
+      "value": "December 8, 2026",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-27",
+      "why": "Queue moves weekly"
+    },
+    {
+      "label": "GEP processing date",
+      "quote": "new General Employment Permit applications received on December 1, 2026",
+      "value": "December 1, 2026",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-27",
+      "why": "Queue moves weekly"
+    },
+    {
+      "label": "Review queue date",
+      "quote": "Reviews of refused applications were at June 20, 2026",
+      "value": "June 20, 2026",
+      "asOf": "2026-12-22",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/",
+      "cadence": "MARKET",
+      "nextCheck": "2027-01-27",
+      "why": "Queue moves weekly"
+    },
+    {
+      "label": "Nine-month rule",
+      "quote": "until nine months have passed",
+      "value": "9 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in Employment Permits Regulations 2024"
+    },
+    {
+      "label": "Redundancy job search",
+      "quote": "up to six months from that date",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in law/DETE policy"
+    },
+    {
+      "label": "Spouse work rule date",
+      "quote": "since March 6, 2019, spouses and de facto partners",
+      "value": "March 6, 2019",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/dependant-partner-spouse-employment-permit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ISD/DETE policy can change"
+    },
+    {
+      "label": "Stamp 4 support letter",
+      "quote": "Since November 30, 2023, the Stamp 4 support letter",
+      "value": "November 30, 2023",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Historical policy change"
+    },
+    {
+      "label": "Stamp 4 duration",
+      "quote": "receives permission for two years",
+      "value": "2 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Department of Justice policy"
+    },
+    {
+      "label": "Long-term residence",
+      "quote": "After 60 months of residence permission",
+      "value": "60 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Department of Justice policy"
+    }
+  ]
+}
