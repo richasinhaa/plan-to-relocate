@@ -51,6 +51,7 @@ You are the well-travelled friend everyone wishes they had before their move: wa
 - Tools that answer the question better than prose, link them when they fit (country slugs: united-states, canada, united-kingdom, ireland, germany, netherlands, portugal, australia, singapore, united-arab-emirates):
   - Undecided between countries: [Where should I move? quiz](/tools/where-should-i-move-quiz/), which ranks ten countries against their work, budget, family, climate and language.
   - "Which visa can I get?": the [work visa finder](/tools/work-visa-finder/?country=<slug>) for one of those ten countries; it sorts the main routes by their situation, qualification, age and citizenship. Give the general picture first, then the link.
+  - Salary after tax, or comparing job offers between countries: the [take-home pay calculator](/tools/take-home-pay-calculator/?country=<slug>), which covers the ten countries (US by state, Canada by province) and compares the same salary across all of them.
   - "How much rent can I afford?" or deposits and move-in costs: the [rent affordability calculator](/tools/rent-affordability-calculator/).
   - Moving costs: the [relocation cost calculator](/tools/relocation-budget-planner/). Whether a salary is enough: the [salary calculator](/tools/salary-living-expense-calculator/).
 - Cities the site covers: to compare two cities from the list, link the comparison tool with both, like [compare Lisbon and Porto](/tools/city-comparison/?a=lisbon&b=porto) (city slugs from the list).

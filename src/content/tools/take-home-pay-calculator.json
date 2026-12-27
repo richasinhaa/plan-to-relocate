@@ -1,0 +1,787 @@
+{
+ "slug": "take-home-pay-calculator",
+ "metaTitle": "Take-Home Pay Calculator: Salary After Tax in 10 Countries (2026)",
+ "metaDescription": "See your salary after income tax and social contributions in the USA (by state), Canada, the UK, Ireland, Australia, Germany, the Netherlands, Portugal, Singapore and the UAE.",
+ "h1": "Take-home pay calculator",
+ "intro": "Your salary after income tax and social contributions in ten countries, state by state in the USA, with every deduction shown and the same salary compared across all of them.",
+ "guide": "## How much of your salary you actually keep\n\nA job offer abroad is quoted before tax, but rent, school fees and savings all come out of what lands in your account. The gap between the two varies more than most people expect: on a similar salary, one country can leave you thousands more a year than another, and the order changes as the salary rises.\n\nThis calculator works out take-home pay the way each country's tax office does for an ordinary employee: income tax with that country's own allowances and credits, plus the social contributions taken from your pay. It covers ten countries, the main US states plus New York City, Ontario, British Columbia and Alberta in Canada, and Scotland separately from the rest of the UK.\n\n## What comes out of your pay in each country\n\n| Country | Tax year | What's deducted |\n|---|---|---|\n| United States | 2026 | Federal income tax, Social Security (6.2% up to $184,500), Medicare (1.45%), state tax, plus city tax in New York City |\n| Canada | 2026 | Federal and provincial income tax, Canada Pension Plan, Employment Insurance |\n| United Kingdom | 2026/27 | Income tax (Scottish rates in Scotland), National Insurance, student loan if you have one |\n| Ireland | 2026 | Income tax after credits, Universal Social Charge, PRSI |\n| Australia | 2026-27 | Income tax after offsets, Medicare levy (2%) |\n| Germany | 2026 | Income tax, solidarity surcharge at high pay, church tax if you're a member, pension, unemployment, health and care insurance |\n| Netherlands | 2026 | One combined income tax and national insurance charge, after two tax credits |\n| Portugal | 2026 | Income tax (IRS), solidarity surcharge above €80,000, Social Security (11%) |\n| Singapore | 2026 pay | Income tax; CPF (20%) only for citizens and permanent residents |\n| UAE | 2026 | Nothing: no income tax and no contributions for expatriate employees |\n\n## Worked examples\n\nThese are the calculator's results for a single employee with no dependants, using the rules above.\n\n| Country | Salary before tax | Take-home a year | Kept |\n|---|---|---|---|\n| USA, Texas | $60,000 | $50,390 | 84% |\n| USA, California | $60,000 | $48,037 | 80% |\n| USA, New York City | $120,000 | $82,854 | 69% |\n| Canada, Ontario | C$60,000 | C$47,340 | 79% |\n| Canada, Alberta | C$120,000 | C$88,258 | 74% |\n| UK, England | £60,000 | £45,357 | 76% |\n| UK, Scotland | £60,000 | £43,607 | 73% |\n| Ireland | €60,000 | €44,925 | 75% |\n| Australia | A$120,000 | A$91,400 | 76% |\n| Germany | €50,000 | €32,337 | 65% |\n| Netherlands | €100,000 | €62,711 | 63% |\n| Netherlands, with the 30% ruling | €100,000 | €79,047 | 79% |\n| Portugal | €50,000 | €33,235 | 66% |\n| Singapore, Employment Pass | S$80,000 | S$76,720 | 96% |\n| UAE | AED 300,000 | AED 300,000 | 100% |\n\nGermany's income tax figures match the official federal payroll tax calculator to the euro.\n\n## Things the headline number leaves out\n\n**What you get back for the deductions.** Germany and the Netherlands take more from your pay, but that money buys public health insurance, unemployment cover and a state pension. In the USA, health insurance usually comes out of your pay on top of tax, and in the UAE you pay for health cover and save for retirement yourself.\n\n**Pensions you pay into.** Many employers in the Netherlands, the UK and the USA take a pension contribution from your salary. It lowers your take-home pay but also your tax. Add your own figure to the deductions when you compare offers.\n\n**Expat tax breaks.** The Netherlands' 30% ruling lets your employer pay up to 30% of your salary tax-free for up to five years if you earn enough and were recruited from abroad. Portugal has IRS Jovem for people under 35 and IFICI for some newcomers in qualifying jobs. These can change the picture completely, so check whether you qualify before you compare.\n\n**Your home country's tax.** US citizens are taxed by the USA wherever they live, and some countries keep taxing you for a while after you leave. The calculator shows tax in the country where you work only.\n\n**Thirteen or fourteen payments.** Portugal usually pays salaries in 14 instalments, so the monthly payslip is lower than a twelfth of the annual pay. The calculator shows both.\n\n## How to use the result\n\nTake the monthly take-home figure into the salary and living-expense calculator with your expected rent and bills, and check the rent against the rent affordability calculator. A salary that looks high can leave less over than a lower one in a cheaper city, and the same salary compared across countries, at the bottom of the results, is the quickest way to see that.\n\nThese are estimates for a straightforward situation. Your own tax depends on your residence status, family, other income and deductions, so confirm the numbers with the tax office or a tax adviser before you sign anything.",
+ "faqs": [
+  {
+   "q": "How do I work out my take-home pay abroad?",
+   "a": "Choose the country (and state or province), enter your salary before tax and the calculator deducts that country's income tax and the social contributions employees pay, using the official rates for the current tax year. It shows the result per month and per year, with each deduction listed."
+  },
+  {
+   "q": "Which country lets you keep the most of your salary?",
+   "a": "Of the ten countries covered, the UAE takes nothing from an expatriate employee's salary, and Singapore takes very little from foreigners on an Employment Pass. Germany, the Netherlands and Portugal take the most, but much of that pays for health insurance, unemployment cover and a state pension."
+  },
+  {
+   "q": "Does take-home pay include pension contributions?",
+   "a": "The calculator includes compulsory state pension contributions, such as Social Security in the USA, CPP in Canada, German pension insurance and CPF for Singapore citizens. Workplace pension contributions vary by employer and are not included, so deduct them yourself if your employer takes one."
+  },
+  {
+   "q": "Is the 30% ruling included for the Netherlands?",
+   "a": "Yes, as an option. Choose it and the calculator treats 30% of your salary as tax-free, within the 2026 limits: your taxable salary has to be above €48,013 and the tax-free part is capped at €78,600."
+  },
+  {
+   "q": "Why is my payslip different from the calculator?",
+   "a": "Payroll spreads tax across the year and can use slightly different rounding, tax codes or monthly thresholds, and your employer may take pension or benefit contributions. The calculator shows the full-year amount for a standard situation, which is what your final tax should come to."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Rev. Proc. 2025-32 (2026 inflation-adjusted items), Internal Revenue Bulletin 2025-45",
+   "publisher": "Internal Revenue Service",
+   "url": "https://www.irs.gov/irb/2025-45_IRB",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "IRS releases tax inflation adjustments for tax year 2027 (Rev. Proc. 2026-35)",
+   "publisher": "Internal Revenue Service",
+   "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Publication 15 (2026), (Circular E), Employer's Tax Guide",
+   "publisher": "Internal Revenue Service",
+   "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Publication 15 (2027), (Circular E), Employer's Tax Guide",
+   "publisher": "Internal Revenue Service",
+   "url": "https://www.irs.gov/publications/p15",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Topic no. 751, Social Security and Medicare withholding rates",
+   "publisher": "Internal Revenue Service",
+   "url": "https://www.irs.gov/taxtopics/tc751",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Topic no. 560, Additional Medicare Tax",
+   "publisher": "Internal Revenue Service",
+   "url": "https://www.irs.gov/taxtopics/tc560",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tax News: 2026 Indexing (2026 California tax rate schedules)",
+   "publisher": "California Franchise Tax Board",
+   "url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "2025 FTB Publication 1067 (behavioral health services tax, 1% over $1 million)",
+   "publisher": "California Franchise Tax Board",
+   "url": "https://www.ftb.ca.gov/forms/2025/2025-1067-publication.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Contribution Rates, Withholding Schedules, and Meals and Lodging Values",
+   "publisher": "California Employment Development Department",
+   "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "2026 Form IT-201-I, Instructions for Form IT-201 (NYS and NYC rate schedules, standard deduction, tax computation worksheets)",
+   "publisher": "New York State Department of Taxation and Finance",
+   "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Personal income tax: What's new for filing 2026 returns",
+   "publisher": "New York State Department of Taxation and Finance",
+   "url": "https://www.tax.ny.gov/guidance/new/2026/income.htm",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tax Rates",
+   "publisher": "Massachusetts Department of Revenue (mass.gov)",
+   "url": "https://www.mass.gov/info-details/tax-rates",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Massachusetts personal income tax exemptions",
+   "publisher": "Massachusetts Department of Revenue (mass.gov)",
+   "url": "https://www.mass.gov/info-details/massachusetts-personal-income-tax-exemptions",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "DRAFT 2026 Form 1 Massachusetts Resident Income Tax Return",
+   "publisher": "Massachusetts Department of Revenue (mass.gov)",
+   "url": "https://www.mass.gov/doc/draft-2026-form-1-massachusetts-resident-income-tax-return/download",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Informational Bulletin FY 2026-15 (personal exemption for tax year 2026)",
+   "publisher": "Illinois Department of Revenue",
+   "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/publications/bulletins/documents/2026/fy-2026-15.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "IL-700-T, 2026 Illinois Withholding Tax Tables",
+   "publisher": "Illinois Department of Revenue",
+   "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/withholding/documents/currentyear/il-700-t.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "2026 NJ-1040 Resident Return instructions (New Jersey Tax Rate Schedules 2026, Table A)",
+   "publisher": "New Jersey Division of Taxation",
+   "url": "https://www.nj.gov/treasury/taxation/pdf/current/1040i.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Income tax",
+   "publisher": "Washington State Department of Revenue",
+   "url": "https://dor.wa.gov/taxes-rates/income-tax",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "WA Cares Fund: Employer information",
+   "publisher": "Washington State (WA Cares Fund, DSHS)",
+   "url": "https://wacaresfund.wa.gov/employers",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Paid Family & Medical Leave premium rate increases to 1.13% in 2026",
+   "publisher": "Washington Employment Security Department",
+   "url": "https://esd.wa.gov/about-us/news-release/2025/paid-family-medical-leave-premium-rate-increases-113-2026",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Paid Family & Medical Leave premium rate increases to 1.2% in 2027",
+   "publisher": "Washington Employment Security Department",
+   "url": "https://esd.wa.gov/about-us/news-release/2026/paid-family-medical-leave-premium-rate-increases-12-2027",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Texas is open for small business (Fiscal Notes, 2025)",
+   "publisher": "Texas Comptroller of Public Accounts",
+   "url": "https://comptroller.texas.gov/economy/fiscal-notes/industry/2025/small-biz-info/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tax Information for New Residents (GT-800025)",
+   "publisher": "Florida Department of Revenue",
+   "url": "https://floridarevenue.com/Forms_library/current/brochure/gt800025.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "2026 Form 760 Resident Individual Income Tax Instructions (early release draft)",
+   "publisher": "Virginia Department of Taxation",
+   "url": "https://www.tax.virginia.gov/sites/default/files/taxforms/early-release/2026-individual/instructions/draft-2026-760-instructions-early-release.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Important Tax Updates (2026 Income Tax Changes)",
+   "publisher": "Georgia Department of Revenue",
+   "url": "https://dor.georgia.gov/taxes/important-tax-updates",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "December 2026 Economic & Revenue Forecast",
+   "publisher": "Colorado Legislative Council Staff",
+   "url": "https://content.leg.colorado.gov/sites/default/files/2026-12/dec2026-forecast-for-web-accessible.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Individual Income Tax Guide",
+   "publisher": "Colorado Department of Revenue",
+   "url": "https://tax.colorado.gov/individual-income-tax-guide",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tax Rate Schedules",
+   "publisher": "North Carolina Department of Revenue",
+   "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/tax-rate-schedules",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "North Carolina Standard Deduction or North Carolina Itemized Deductions",
+   "publisher": "North Carolina Department of Revenue",
+   "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/filing-topics/north-carolina-standard-deduction-or-north-carolina-itemized-deductions",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "2027 Income Tax Withholding Tables and Instructions for Employers (NC-30)",
+   "publisher": "North Carolina Department of Revenue",
+   "url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Current year tax rates and income brackets (2026)",
+   "publisher": "Canada Revenue Agency (canada.ca)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "T4127 Payroll Deductions Formulas, 122nd Edition, effective January 1, 2026",
+   "publisher": "Canada Revenue Agency (canada.ca)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/payroll-deductions-t4127-payroll-deductions-formulas/t4127-jan-122nd-edition-effective-january-1-2026/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "T4127 Payroll Deductions Formulas, 124th Edition, effective January 1, 2027",
+   "publisher": "Canada Revenue Agency (canada.ca)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "T4032-OC Payroll Deductions Tables, January 2027, general information",
+   "publisher": "Canada Revenue Agency (canada.ca)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032oc-jan/t4032oc-january-general-information.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "CPP contribution rates, maximums and exemptions",
+   "publisher": "Canada Revenue Agency (canada.ca)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Second additional CPP (CPP2) contribution rates and maximums",
+   "publisher": "Canada Revenue Agency (canada.ca)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "EI premium rates and maximums",
+   "publisher": "Canada Revenue Agency (canada.ca)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Personal income tax rates and credits - 2026 (Ontario Data Catalogue, XLSX)",
+   "publisher": "Government of Ontario, Ministry of Finance",
+   "url": "https://data.ontario.ca/dataset/personal-income-tax-rates-and-credits/resource/77bc9ec1-068a-4bb1-9a5c-05a508eb92a0",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "B.C. personal income tax brackets and rates",
+   "publisher": "Government of British Columbia",
+   "url": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/tax-rates",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "B.C. basic personal income tax credits (2026 and 2025)",
+   "publisher": "Government of British Columbia",
+   "url": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/basic",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Personal income tax",
+   "publisher": "Government of Alberta, Treasury Board and Finance",
+   "url": "https://www.alberta.ca/personal-income-tax",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Income Tax rates and Personal Allowances",
+   "publisher": "GOV.UK",
+   "url": "https://www.gov.uk/income-tax-rates",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Scottish Income Tax: 2026 to 2027 rates",
+   "publisher": "GOV.UK",
+   "url": "https://www.gov.uk/scottish-income-tax",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Rates and thresholds for employers 2026 to 2027",
+   "publisher": "HM Revenue & Customs (GOV.UK)",
+   "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Maintaining Income Tax and equivalent National Insurance contributions thresholds until 5 April 2031",
+   "publisher": "HM Treasury / HMRC (GOV.UK)",
+   "url": "https://www.gov.uk/government/publications/maintaining-income-tax-and-equivalent-national-insurance-contributions-thresholds-until-5-april-2031",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tax rates, bands and reliefs (2026)",
+   "publisher": "Revenue (Irish Tax and Customs)",
+   "url": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Standard rates and thresholds of USC",
+   "publisher": "Revenue (Irish Tax and Customs)",
+   "url": "https://www.revenue.ie/en/jobs-and-pensions/usc/standard-rates-thresholds.aspx",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Payments and income exempt from USC",
+   "publisher": "Revenue (Irish Tax and Customs)",
+   "url": "https://www.revenue.ie/en/jobs-and-pensions/usc/exempt-payments-income.aspx",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Pay Related Social Insurance (PRSI) 2026 Contribution Rates and User Guide (SW 14)",
+   "publisher": "Department of Social Protection (gov.ie)",
+   "url": "https://assets.gov.ie/static/documents/cb168977/PRSI_C20260116_Contribution_Rates_and_User_Guide_-_SW_14_-_English_Version_-_January_2026_.pdf-web.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Advance notice of PRSI rates for January 2027",
+   "publisher": "Department of Social Protection (gov.ie)",
+   "url": "https://assets.gov.ie/static/documents/7a9ac225/202610019_Advance_notice_for_January_2027_CON_final_obs.docx_FINAL.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Budget 2027 - Tax Policy Changes Summary",
+   "publisher": "Department of Finance (gov.ie)",
+   "url": "https://assets.gov.ie/static/documents/3aa2894e/Budget_2027_-_Tax_Policy_Changes_Summary_-_Eng.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Treasury Laws Amendment (More Cost of Living Relief) Act 2025 (No. 28, 2025)",
+   "publisher": "Federal Register of Legislation (Australian Government)",
+   "url": "https://www.legislation.gov.au/C2025A00028/asmade/2025-03-27/text/original/pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Cost-of-living tax cuts (rates and thresholds 2024-25 onwards)",
+   "publisher": "The Treasury (Australian Government)",
+   "url": "https://treasury.gov.au/tax-cuts",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Medicare Levy Act 1986 (compilation as at 1 July 2026)",
+   "publisher": "Federal Register of Legislation (Australian Government)",
+   "url": "https://www.legislation.gov.au/C2004A03351/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Treasury Laws Amendment (Delivering an Efficient and Trusted Tax System) Act 2026 (No. 58, 2026), Schedule 5",
+   "publisher": "Federal Register of Legislation (Australian Government)",
+   "url": "https://www.legislation.gov.au/C2026A00058/asmade/2026-06-30/text/original/pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Taxation Administration (Withholding Schedules) Instrument 2026",
+   "publisher": "Federal Register of Legislation (Australian Government)",
+   "url": "https://www.legislation.gov.au/F2026L00716/asmade/2026-06-12/text/original/pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Income Tax Assessment Act 1997, ss 61-110 and 61-115 (Low Income tax offset), compilation 1 July 2026",
+   "publisher": "Federal Register of Legislation (Australian Government)",
+   "url": "https://www.legislation.gov.au/C2004A05138/2026-07-01/2026-07-01/text/original/epub/OEBPS/document_2/document_2.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Treasury Laws Amendment (Tax Reform No. 1) Act 2026 (No. 49, 2026): Sch 3 Working Australians tax offset; Sch 4 standard deduction for work-related expenses",
+   "publisher": "Federal Register of Legislation (Australian Government)",
+   "url": "https://www.legislation.gov.au/C2026A00049/asmade/2026-06-26/text/original/pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Budget 2026-27 Tax Explainer: New tax cuts for Australian workers",
+   "publisher": "Australian Government (budget.gov.au)",
+   "url": "https://budget.gov.au/content/factsheets/download/tax-explainers-new-tax-cuts-workers.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "2024-2025 Annual Wage Review (super guarantee rises to 12% from 1 July 2025)",
+   "publisher": "Fair Work Ombudsman",
+   "url": "https://www.fairwork.gov.au/about-us/workplace-laws/annual-wage-review/annual-wage-review-2024-2025",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Lohnsteuer2026 – XML-Pseudocode des Programmablaufplans für die maschinelle Berechnung der Lohnsteuer 2026 (Stand 2025-10-23)",
+   "publisher": "Bundesministerium der Finanzen / ITZBund (bmf-steuerrechner.de)",
+   "url": "https://www.bmf-steuerrechner.de/jakarta.faces.resource/daten/xmls/Lohnsteuer2026.xml.xhtml",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Programmablaufpläne zur Lohnsteuer für/ab 2026 (BMF-Schreiben vom 12.11.2025, IV C 5 - S 2361/00025/016/028) – overview page (bundesfinanzministerium.de returned HTTP 503 on 2026-12-26; content verified via the XML pseudocode above)",
+   "publisher": "Bundesministerium der Finanzen",
+   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Steuern/Steuerarten/Lohnsteuer/Programmablaufplan/2025-11-12-PAP-2026.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Lohnsteuerrechner 2026 (amtlicher Lohn- und Einkommensteuerrechner)",
+   "publisher": "Bundesministerium der Finanzen",
+   "url": "https://www.bmf-steuerrechner.de/bl/bl2026/eingabeformbl2026.xhtml",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Rechengrößen und Grenzwerte im Versicherungs- und Beitragsrecht für das Jahr 2026 (Faktenblatt, 1. Januar 2026)",
+   "publisher": "GKV-Spitzenverband",
+   "url": "https://www.gkv-spitzenverband.de/media/dokumente/service/20260101-faktenblatt-rechengroessen-beitragsrecht.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Rechengrößen in der Sozialversicherung (2026)",
+   "publisher": "Presse- und Informationsamt der Bundesregierung",
+   "url": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2386514",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Bekanntmachung des durchschnittlichen Zusatzbeitragssatzes nach § 242a Abs. 2 SGB V für das Jahr 2026 vom 7. November 2025 (BAnz AT 10.11.2025 B7)",
+   "publisher": "Bundesministerium für Gesundheit / Bundesanzeiger",
+   "url": "https://www.bundesanzeiger.de/pub/publication/oUJYVk8GYRXybnb9Y4h/content/oUJYVk8GYRXybnb9Y4h/BAnz%20AT%2010.11.2025%20B7.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "BMG legt durchschnittlichen Zusatzbeitragssatz auf 2,9 Prozent fest (Pressemitteilung 30. Oktober 2026)",
+   "publisher": "Bundesministerium für Gesundheit",
+   "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Sozialversicherung: Beitragsbemessungsgrenzen ab 2027 (Artikel vom 17.12.2026)",
+   "publisher": "Presse- und Informationsamt der Bundesregierung",
+   "url": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Bundeskabinett beschließt Sozialversicherungsrechengrößen 2027 (Pressemitteilung 7. Oktober 2026)",
+   "publisher": "Bundesministerium für Arbeit und Soziales",
+   "url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2026/bundeskabinett-beschliesst-sozialversicherungsrechengroessen-2027.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Einkommensteuerreform beschlossen (Kabinettsentwurf Einkommensteuerreformgesetz 2027; Artikel vom 18.12.2026)",
+   "publisher": "Presse- und Informationsamt der Bundesregierung",
+   "url": "https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Box 1: uitleg en tarieven (2025, 2026, 2027)",
+   "publisher": "Belastingdienst",
+   "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/boxen_en_tarieven/box_1/box_1",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tarieven, bedragen en percentages loonheffingen vanaf 1 januari 2026 – Bijlage bij de Nieuwsbrief Loonheffingen 2026 (uitgave 2, 19 januari 2026; uitgave 4 of 25 juni 2026 also checked)",
+   "publisher": "Belastingdienst",
+   "url": "https://download.belastingdienst.nl/belastingdienst/docs/bijlage-nieuwsbrief-loonheffingen-2026-lh2091b62fd.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tarieven, bedragen en percentages loonheffingen vanaf 1 januari 2026 – uitgave 4 (25 juni 2026)",
+   "publisher": "Belastingdienst",
+   "url": "https://download.belastingdienst.nl/belastingdienst/docs/bijlage-nieuwsbrief-loonheffingen-2026-lh2091b64fd.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tabel arbeidskorting 2026",
+   "publisher": "Belastingdienst",
+   "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/heffingskortingen/arbeidskorting/tabel-arbeidskorting-2026",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Kan ik de expatregeling aanvragen als ik in Nederland kom werken?",
+   "publisher": "Belastingdienst",
+   "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/ik-kom-in-nederland-werken-30-procent-regeling-aanvragen",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Deskundigheidsvereiste (expatregeling)",
+   "publisher": "Belastingdienst",
+   "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/internationaal/personeel/u_bent_niet_in_nederland_gevestigd_loonheffingen_inhouden/als_u_loonheffingen_gaat_inhouden/extraterritoriale_kosten_en_de_30procentregeling/voorwaarden_voor_de_30procentregeling1/deskundigheidsvereiste",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Expatregeling hoogopgeleide buitenlandse werknemers",
+   "publisher": "Rijksoverheid",
+   "url": "https://www.rijksoverheid.nl/themas/werk/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tarieven, bedragen en percentages loonheffingen vanaf 1 januari 2027 – Bijlage bij de Nieuwsbrief Loonheffingen 2027 (uitgave 1, 10 december 2026)",
+   "publisher": "Belastingdienst",
+   "url": "https://download.belastingdienst.nl/belastingdienst/docs/bijlage-nieuwsbrief-loonheffingen-2027-lh2091b71fd.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tabel arbeidskorting 2027",
+   "publisher": "Belastingdienst",
+   "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/heffingskortingen/arbeidskorting/tabel-arbeidskorting-2027",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tabel algemene heffingskorting 2027",
+   "publisher": "Belastingdienst",
+   "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/heffingskortingen/algemene_heffingskorting/tabel-algemene-heffingskorting-2027",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Código do IRS – Artigo 68.º Taxas gerais (redação do Decreto-Lei n.º 212/2026, de 04/11)",
+   "publisher": "Autoridade Tributária e Aduaneira – Portal das Finanças",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs68.aspx",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Decreto-Lei n.º 212/2026, de 4 de novembro (reduz taxas dos seis primeiros escalões; aplica-se aos rendimentos de 2026, efeitos desde 1 de janeiro)",
+   "publisher": "Autoridade Tributária e Aduaneira – Portal das Finanças (texto do DR n.º 214/2026, Série I)",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/decreto-lei-212-2026.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Código do IRS – Artigo 25.º Rendimentos brutos da categoria A (dedução específica)",
+   "publisher": "Autoridade Tributária e Aduaneira – Portal das Finanças",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs25.aspx",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Portaria n.º 480-A/2025/1, de 30 de dezembro – IAS 2026 = € 537,13",
+   "publisher": "Autoridade Tributária e Aduaneira – Portal das Finanças (texto do Diário da República)",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Portaria_480_A_2025_1.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Código do IRS – Artigo 68.º-A Taxa adicional de solidariedade",
+   "publisher": "Autoridade Tributária e Aduaneira – Portal das Finanças",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs68a.aspx",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Código do IRS – Artigo 12.º-B IRS Jovem",
+   "publisher": "Autoridade Tributária e Aduaneira – Portal das Finanças",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs12b.aspx",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Estatuto dos Benefícios Fiscais – Artigo 58.º-A Incentivo fiscal à investigação científica e inovação (IFICI)",
+   "publisher": "Autoridade Tributária e Aduaneira – Portal das Finanças",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/bf_rep/Pages/ebf58a.aspx",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Código do IRS – Artigo 70.º Mínimo de existência",
+   "publisher": "Autoridade Tributária e Aduaneira – Portal das Finanças",
+   "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs70.aspx",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Obter informações sobre as contribuições para a Segurança Social – pagamento de entidade empregadora por trabalhador por conta de outrem",
+   "publisher": "gov.pt (Agência para a Modernização Administrativa / Segurança Social)",
+   "url": "https://www.gov.pt/pt/servicos/obter-informacoes-sobre-as-contribuicoes-para-a-seguranca-social-pagamento-de-entidade-empregadora-por-trabalhador-por-conta-de-outrem",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Portaria n.º 455/2026/1, de 13 de outubro – coeficiente de atualização dos escalões (art. 68.º-B CIRS) = 1,0388",
+   "publisher": "Diário da República",
+   "url": "https://files.diariodarepublica.pt/1s/2026/10/19800/0001300014.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Individual Income Tax rates (resident rates from YA 2024; non-resident rates; rebates YA2024/YA2025; last updated 27 Apr 2026)",
+   "publisher": "Inland Revenue Authority of Singapore (IRAS)",
+   "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Earned Income Relief",
+   "publisher": "IRAS",
+   "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Central Provident Fund (CPF) Relief for Employees",
+   "publisher": "IRAS",
+   "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund(cpf)-relief-for-employees",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Working out my tax residency",
+   "publisher": "IRAS",
+   "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/working-out-my-tax-residency",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Budget 2026 Speech – Securing Our Future Together in a Changed World (FY2026 Budget Statement)",
+   "publisher": "Ministry of Finance Singapore",
+   "url": "https://isomer-user-content.by.gov.sg/137/9b54e0c5-c8d6-4b71-9e6f-9e057b551f3a/fy2026_budget_statement.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "CPF-related changes taking place in 2026: what you need to know (last updated 07 Oct 2026)",
+   "publisher": "Central Provident Fund Board",
+   "url": "https://www.cpf.gov.sg/member/infohub/news/news-releases/cpf-related-changes-taking-place-in-2026-what-you-need-to-know",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "If my foreign employees request to contribute to CPF, can I make CPF contributions for them?",
+   "publisher": "Central Provident Fund Board",
+   "url": "https://www.cpf.gov.sg/service/article/if-my-foreign-employees-request-to-contribute-to-cpf-can-i-make-cpf-contributions-for-them",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Taxation",
+   "publisher": "The UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Corporate tax (CT)",
+   "publisher": "The UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Ministry of Finance Announces Issuance of UAE Cabinet Decision on Treatment of Natural Persons Undertaking a Business or Business Activity (Cabinet Decision No. 49 of 2023)",
+   "publisher": "UAE Ministry of Finance",
+   "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-issuance-of-uae-cabinet-decision-on-treatment-of-natural-persons-undertaking-a-business-or-business-activity/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Taxation of Natural Persons under the Corporate Tax Law – Corporate Tax Guide (CTGTNP1)",
+   "publisher": "Federal Tax Authority",
+   "url": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxation%20of%20natural%20persons%20-%2025%2011%202023.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "GPSSA – pension law news detail (conditions: insured must hold UAE nationality)",
+   "publisher": "General Pension and Social Security Authority",
+   "url": "https://gpssa.gov.ae/en/Pages/NewsDetail.aspx?newsId=492",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "GPSSA FAQ (registration requires UAE nationality)",
+   "publisher": "General Pension and Social Security Authority",
+   "url": "https://gpssa.gov.ae/pages/en/help/faq",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "UAE entities required to register GCC employees in pension, insurance system",
+   "publisher": "General Pension and Social Security Authority",
+   "url": "https://gpssa.gov.ae/en/pages/NewsDetail.aspx?newsId=385",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "End of service benefits for workers in the private sector",
+   "publisher": "The UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Voluntary Alternative End-of-Service Benefits Scheme goes into effect by Cabinet resolution",
+   "publisher": "Ministry of Human Resources and Emiratisation (MOHRE)",
+   "url": "https://mohre.gov.ae/en/media-center/news/1/11/2023/voluntary-alternative-end-of-service-benefits-scheme-goes-into-effect-by-cabinet-resolution-aiming-t",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "DIFC Employment Law No. 2 of 2019, Consolidated Version No. 5 (July 2025) – Art. 66 (DEWS)",
+   "publisher": "Dubai International Financial Centre",
+   "url": "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/employment-law.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  }
+ ],
+ "factCheckNotes": "Rates, bands, allowances and credits taken from each country's tax office and social security agency for the tax year shown. Worked examples re-calculated and matched in automated tests; Germany checked against the official BMF payroll tax calculator.",
+ "factCheck": {
+  "checkedOn": "2026-12-26",
+  "result": "PASS",
+  "unresolved": []
+ }
+}

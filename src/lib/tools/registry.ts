@@ -14,6 +14,12 @@ export const TOOLS: ToolInfo[] = [
     description: "Answer eight questions about work, budget, family, climate and language to rank ten countries against official data on prices, jobs, safety, healthcare and the years to settle.",
   },
   {
+    slug: "take-home-pay-calculator",
+    name: "Take-Home Pay Calculator",
+    short: "Your salary after tax in ten countries",
+    description: "See what a salary leaves you after income tax and social contributions in ten countries, state by state in the USA, and compare the same salary across all of them.",
+  },
+  {
     slug: "salary-living-expense-calculator",
     name: "Salary & Living-Expense Calculator",
     short: "See how far a salary goes after rent and bills",

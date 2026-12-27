@@ -11,7 +11,6 @@ import {
   Calculator,
   CheckCircle2,
   ClipboardCheck,
-  FileDown,
   HeartPulse,
   Home as HomeIcon,
   KeyRound,
@@ -27,8 +26,7 @@ import {
   Search,
   Truck,
   Wallet,
-  type LucideIcon,
-} from "lucide-react";
+  type LucideIcon } from "lucide-react";
 import type { ServiceCategory } from "@prisma/client";
 import { Container, type CardImage } from "@/components/ui";
 import { JsonLd } from "@/components/json-ld";
@@ -107,11 +105,11 @@ export default async function HomePage() {
   const tools: { href: string; icon: LucideIcon; label: string; only?: string }[] = [
     { href: "/tools/where-should-i-move-quiz/", icon: Compass, label: "Where should I move? quiz", only: "sm:hidden" },
     { href: "/tools/work-visa-finder/", icon: Stamp, label: "Work visa finder" },
+    { href: "/tools/take-home-pay-calculator/", icon: Banknote, label: "Take-home pay" },
     { href: "/tools/rent-affordability-calculator/", icon: KeyRound, label: "Rent affordability" },
     { href: "/tools/relocation-budget-planner/", icon: PiggyBank, label: "Relocation cost calculator" },
     { href: "/tools/salary-living-expense-calculator/", icon: Wallet, label: "Salary calculator" },
     { href: "/tools/city-comparison/", icon: ArrowRightLeft, label: "City vs City" },
-    { href: "/relocation-planner/", icon: FileDown, label: "Relocation planner (PDF)", only: "max-sm:hidden" },
   ];
 
   const perCategory = (k: ServiceCategory) => providerGroups.filter((p) => p.category === k).length;

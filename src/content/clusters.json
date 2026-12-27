@@ -21,6 +21,7 @@
       "when": "before",
       "help": [
         "visa",
+        "pay",
         "checklist:job-offer-abroad-checklist",
         "checklist:documents-checklist",
         "service:IMMIGRATION_ADVICE"
@@ -36,6 +37,7 @@
       "name": "Costs and budget",
       "when": "before",
       "help": [
+        "pay",
         "budget",
         "salary",
         "service:MONEY_TRANSFER"

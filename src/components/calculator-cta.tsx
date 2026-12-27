@@ -6,7 +6,7 @@ import { toolContent } from "@/lib/tools/content";
 const BY_PILLAR: Partial<Record<Pillar, string>> = {
   COST_OF_LIVING: "salary-living-expense-calculator",
   MONEY: "salary-living-expense-calculator",
-  CAREER: "salary-living-expense-calculator",
+  CAREER: "take-home-pay-calculator",
   WHERE_TO_LIVE: "where-should-i-move-quiz",
   RELOCATION: "relocation-budget-planner",
   HOUSING: "rent-affordability-calculator",
@@ -16,6 +16,11 @@ const COPY: Record<string, { label: string; text: string; button: string }> = {
     label: "Relocation salary calculator",
     text: "Enter your take-home pay, rent and bills to see what's left each month and whether the salary works.",
     button: "Check your salary",
+  },
+  "take-home-pay-calculator": {
+    label: "Take-home pay calculator",
+    text: "See what a salary leaves you after tax and social contributions in ten countries, and how the same salary compares across all of them.",
+    button: "Work out your take-home pay",
   },
   "where-should-i-move-quiz": {
     label: "Where should I move? quiz",

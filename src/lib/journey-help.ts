@@ -3,6 +3,9 @@ import { SERVICE_CATEGORIES, liveServiceCountries, serviceCountry } from "@/lib/
 import { TOOLS } from "@/lib/tools/registry";
 import type { Cluster } from "@/lib/clusters";
 import { VISA_COUNTRIES } from "@/lib/tools/visa-finder";
+import { COUNTRIES } from "@/lib/tools/take-home";
+
+const TAX_COUNTRIES = new Set(COUNTRIES.map((c) => c.slug));
 
 /** The rent calculator's default place for each destination country. */
 const RENT_PLACE: Record<string, string> = {
@@ -26,6 +29,11 @@ export async function stageHelp(c: Pick<Cluster, "countries">, help: string[] | 
     let link: HelpLink | null = null;
     if (type === "budget") link = toolLink("relocation-budget-planner", "Relocation cost calculator");
     else if (type === "salary") link = toolLink("salary-living-expense-calculator", "Salary calculator");
+    else if (type === "pay") {
+      const one = c.countries?.length === 1 ? c.countries[0] : null;
+      link = toolLink("take-home-pay-calculator", "Take-home pay calculator");
+      if (link && one && TAX_COUNTRIES.has(one)) link = { ...link, href: `${link.href}?country=${one}` };
+    }
     else if (type === "compare") link = toolLink("city-comparison", "Compare two cities");
     else if (type === "quiz") link = toolLink("where-should-i-move-quiz", "Where should I move? quiz");
     else if (type === "visa") {
