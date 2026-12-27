@@ -1,0 +1,145 @@
+{
+  "article": "170-germany-work-visa-blue-card-opportunity-card",
+  "figures": [
+    {
+      "label": "Blue Card standard threshold 2026",
+      "quote": "**€50,700 a year** gross",
+      "value": "€50,700",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "New BMI notice each year; 2027 amount applies from January 1, 2027"
+    },
+    {
+      "label": "Blue Card lower threshold 2026",
+      "quote": "**€45,934.20 a year** gross",
+      "value": "€45,934.20",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "New BMI notice each year"
+    },
+    {
+      "label": "Pension contribution ceiling 2027",
+      "quote": "rises to €106,200 a year from January 1, 2027",
+      "value": "€106,200",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/beitragsbemessungsgrenzen-2027-2454638",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "Set annually by ordinance"
+    },
+    {
+      "label": "Blue Card 2027 derived thresholds",
+      "quote": "gives an estimated **€53,100** (50%) and **€48,108.60** (45.3%)",
+      "value": "€53,100 / €48,108.60 (our estimate)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/beitragsbemessungsgrenzen-2027-2454638",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Our estimate; replace with BMI 2027 notice (BAnz) once found"
+    },
+    {
+      "label": "Over-45 salary 2026",
+      "quote": "gives that as €55,770 for 2026",
+      "value": "€55,770",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.frankfurt-main.ihk.de/hauptnavigation/wirtschaftspolitik/fachkraefte-demografie-und-arbeitsmarkt/auslaendische-fachkraefte/aufenthaltstitel-fuer-arbeitskraefte-mit-fachkraftstatus-6573826",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "55% of the ceiling; changes yearly"
+    },
+    {
+      "label": "Blue Card minimum job length",
+      "quote": "The job offer must run for at least six months",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2004/s1950/2026-10-22/1/deu/2026-12-03/regelungstext-1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statute"
+    },
+    {
+      "label": "Opportunity Card minimum points",
+      "quote": "and at least six points",
+      "value": "6 points",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2004/s1950/2026-10-22/1/deu/2026-12-03/regelungstext-1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Government can change by regulation (section 20b(3))"
+    },
+    {
+      "label": "Opportunity Card work hours",
+      "quote": "part-time work averaging up to 20 hours a week",
+      "value": "20 hours/week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2004/s1950/2026-10-22/1/deu/2026-12-03/regelungstext-1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Statute; could be amended"
+    },
+    {
+      "label": "Statement of Comparability fee",
+      "quote": "gives the fee as €208",
+      "value": "€208",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.anerkennung-in-deutschland.de/html/en/Institute-of-higher-education.php",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ZAB fee schedule"
+    },
+    {
+      "label": "Statement of Comparability time",
+      "quote": "usual processing time as three months",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.anerkennung-in-deutschland.de/html/en/Institute-of-higher-education.php",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "ZAB service level"
+    },
+    {
+      "label": "Recognition decision time",
+      "quote": "decision within three to four months at most",
+      "value": "3-4 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.anerkennung-in-deutschland.de/html/en/getting-recognition.php",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set by recognition law"
+    },
+    {
+      "label": "Accelerated procedure fee",
+      "quote": "The fee is €411 (section 47(1) no. 15 AufenthV)",
+      "value": "€411",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2004/s2945/2026-10-22/2/deu/2026-10-27/regelungstext-1.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "AufenthV fee schedule"
+    },
+    {
+      "label": "Accelerated procedure visa appointment",
+      "quote": "visa appointment within three weeks of your request",
+      "value": "3 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2004/s2945/2026-10-22/2/deu/2026-10-27/regelungstext-1.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "AufenthV section 31a"
+    },
+    {
+      "label": "Accelerated recognition",
+      "quote": "this can be cut to two months",
+      "value": "2 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.frankfurt-main.ihk.de/hauptnavigation/wirtschaftspolitik/fachkraefte-demografie-und-arbeitsmarkt/auslaendische-fachkraefte/das-beschleunigte-fachkraefteverfahren-81a-aufenthg--6602812",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statute"
+    }
+  ]
+}

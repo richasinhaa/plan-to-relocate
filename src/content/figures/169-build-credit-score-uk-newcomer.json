@@ -1,0 +1,165 @@
+{
+  "article": "169-build-credit-score-uk-newcomer",
+  "figures": [
+    {
+      "label": "Electoral register eligibility (England/NI)",
+      "quote": "other EU citizens whose permission dates from on or before December 31, 2020",
+      "value": "British, Irish, Commonwealth, 5 named EU states, pre-2021 EU",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/register-to-vote",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Elections law can change voting franchise (e.g. Elections Bill)"
+    },
+    {
+      "label": "Registration age England/NI",
+      "quote": "England or Northern Ireland (age 16+)",
+      "value": "16+",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/register-to-vote",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Franchise changes under discussion"
+    },
+    {
+      "label": "Registration age Scotland/Wales",
+      "quote": "Scotland or Wales (age 14+)",
+      "value": "14+",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/register-to-vote",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Devolved election law"
+    },
+    {
+      "label": "Fine for not registering",
+      "quote": "fined up to £1,000 (GBP)",
+      "value": "£1,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/electoral-register",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in electoral law"
+    },
+    {
+      "label": "Experian electoral data timing",
+      "quote": "should appear on your Experian report within 30 days",
+      "value": "30 days; Dec 1 after canvass",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.experian.co.uk/consumer/guides/electoral-roll.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Agency practice"
+    },
+    {
+      "label": "Designated basic bank account providers",
+      "quote": "the 9 largest personal current account providers must offer them",
+      "value": "9",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.fca.org.uk/publications/good-and-poor-practice/basic-bank-accounts-problems-industry-committing-change",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Treasury designation can change"
+    },
+    {
+      "label": "FCA mystery shop: no clear route",
+      "quote": "found that 62% of shoppers weren't given a clear route",
+      "value": "62%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.fca.org.uk/publications/good-and-poor-practice/basic-bank-accounts-problems-industry-committing-change",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Fixed published finding"
+    },
+    {
+      "label": "Experian utilization rule of thumb",
+      "quote": "keep credit utilization (balance as a share of your limit) below 30%",
+      "value": "30%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.experian.co.uk/consumer/guides/improve-credit-score.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Agency guidance"
+    },
+    {
+      "label": "Experian application spacing",
+      "quote": "no more than one application every three months",
+      "value": "1 per 3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.experian.co.uk/consumer/guides/improve-credit-score.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Agency guidance"
+    },
+    {
+      "label": "Negative data retention",
+      "quote": "can stay on a report for six years",
+      "value": "6 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.experian.co.uk/consumer/guides/improve-credit-score.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing industry retention period"
+    },
+    {
+      "label": "Experian statutory report delivery",
+      "quote": "reports usually take up to 7 working days",
+      "value": "up to 7 working days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.experian.co.uk/consumer/statutory-report.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Agency service standard"
+    },
+    {
+      "label": "Equifax postal report time",
+      "quote": "paper copy sent within a calendar month at most",
+      "value": "1 calendar month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.equifax.co.uk/Products/credit/statutory-report.html",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Agency service standard"
+    },
+    {
+      "label": "CCA s158 fee",
+      "quote": "still mentions a £2 fee",
+      "value": "£2",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.uk/ukpga/1974/39/section/158",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statute"
+    },
+    {
+      "label": "CCA s159 reply period",
+      "quote": "The agency must reply within 28 days",
+      "value": "28 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.uk/ukpga/1974/39/section/159",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statute"
+    },
+    {
+      "label": "Notice of correction length",
+      "quote": "notice of correction of up to 200 words",
+      "value": "200 words",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.legislation.gov.uk/ukpga/1974/39/section/159",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statute"
+    },
+    {
+      "label": "FCA CRA data-sharing consultation",
+      "quote": "expects to set out next steps in 2027",
+      "value": "no final rules; update due 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.fca.org.uk/publications/consultation-papers/cp26-7-credit-information-market-study-proposed-approach-implementing-fca-remedies",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "FCA December 16, 2026 update; final rules would change the 'check all three' advice"
+    }
+  ]
+}
