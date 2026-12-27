@@ -1,0 +1,175 @@
+{
+  "article": "182-schools-netherlands-expat-children",
+  "figures": [
+    {
+      "label": "Compulsory school age",
+      "quote": "compulsory school age from 5 until the end of the school year in which they turn 16",
+      "value": "5 to 16",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/onderwijs/leerplicht/leerplicht-en-kwalificatieplicht",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the Leerplichtwet 1969"
+    },
+    {
+      "label": "Primary registration age",
+      "quote": "register a child with a primary school (basisschool) from age 3",
+      "value": "3",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.government.nl/themes/education/primary-education/registering-a-child-with-a-primary-school",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Rarely changes"
+    },
+    {
+      "label": "Bridging class hours",
+      "quote": "full-time (at least 880 hours a year)",
+      "value": "880 hours",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.government.nl/themes/education/language-disadvantage/language-disadvantage-at-primary-school",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Policy can change"
+    },
+    {
+      "label": "Newcomer group length Amsterdam",
+      "quote": "After about 40 weeks",
+      "value": "about 40 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://schoolwijzer.amsterdam.nl/en/primary-education-for-newcomers/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Municipal arrangement"
+    },
+    {
+      "label": "ISK length Amsterdam",
+      "quote": "pupils spend about 1 to 2 years there",
+      "value": "about 1 to 2 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://schoolwijzer.amsterdam.nl/en/secondary-education-for-newcomers/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Municipal arrangement"
+    },
+    {
+      "label": "Amsterdam priority schools",
+      "quote": "priority at the 8 schools closest",
+      "value": "8 schools",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://schoolwijzer.amsterdam.nl/en/po/procedure/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Admissions policy can change"
+    },
+    {
+      "label": "Amsterdam first-choice rate",
+      "quote": "over 90% of registered children typically get their first choice",
+      "value": "90% / 98%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://schoolwijzer.amsterdam.nl/en/po/procedure/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Changes with each placement round"
+    },
+    {
+      "label": "National secondary registration week",
+      "quote": "central registration week runs from March 25 to 31",
+      "value": "March 25-31",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.government.nl/themes/education/secondary-education/registering-a-child-with-a-secondary-school",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "National agreement"
+    },
+    {
+      "label": "Amsterdam lottery 2027 dates",
+      "quote": "registration week of March 25 to 31, 2027",
+      "value": "March 25-31, 2027; lottery April 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://schoolkeuze020.nl/veelgestelde-vragen/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-05-01",
+      "why": "Dates set each year"
+    },
+    {
+      "label": "ISU fees 2026-27",
+      "quote": "€6,110 for primary (KG to Grade 5)",
+      "value": "€6,110 / €7,410 / €8,370",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.isutrecht.nl/school-fees",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-01",
+      "why": "School sets fees each school year"
+    },
+    {
+      "label": "ISA tuition 2026-27",
+      "quote": "€22,815 for nursery and pre-school to €32,755 for Grades 11 and 12",
+      "value": "€22,815 to €32,755",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.isa.nl/fees/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-06-01",
+      "why": "School sets fees each school year"
+    },
+    {
+      "label": "TTO share of lessons",
+      "quote": "at least 50% of lessons in the lower years of HAVO and VWO",
+      "value": "50% (HAVO/VWO), 30% (VMBO)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/onderwijs/onderwijs-en-internationalisering/vraag-en-antwoord/onderwijs-en-internationalisering/wat-is-tweetalig-onderwijs-tto-in-het-voortgezet-onderwijs",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Quality standard rarely changes"
+    },
+    {
+      "label": "Kinderopvangtoeslag max hourly rates 2027",
+      "quote": "€11.60 for daycare, €10.31 for BSO and €8.77 for childminders",
+      "value": "€11.60 / €10.31 / €8.77",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/kinderopvangtoeslag/bedragen-kinderopvangtoeslag-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Set each year"
+    },
+    {
+      "label": "Kinderopvangtoeslag hours cap",
+      "quote": "up to 230 hours per child per month",
+      "value": "230 hours",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/kinderopvangtoeslag/bedragen-kinderopvangtoeslag-2027",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in regulations"
+    },
+    {
+      "label": "Kinderopvangtoeslag 96% threshold 2027",
+      "quote": "joint assessment income up to €71,903 get 96%",
+      "value": "96% up to €71,903",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/kinderopvangtoeslag/bedragen-kinderopvangtoeslag-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Table set each year"
+    },
+    {
+      "label": "Kinderopvangtoeslag floor first child",
+      "quote": "falls step by step to 39.1%",
+      "value": "39.1%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/kinderopvangtoeslag/bedragen-kinderopvangtoeslag-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Table set each year"
+    },
+    {
+      "label": "Kinderopvangtoeslag application window",
+      "quote": "Apply within 3 months of starting care",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/tot-wanneer-kan-ik-toeslag-aanvragen",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory rule"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "article": "181-health-insurance-netherlands-newcomers",
+  "figures": [
+    {
+      "label": "Deadline to take out insurance",
+      "quote": "no later than 4 months after arriving",
+      "value": "4 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.government.nl/themes/family-health-and-care/health-insurance/question-and-answer/health-insurance/when-do-i-need-to-take-out-health-insurance-if-i-come-to-live-in-the-netherlands",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in law; rarely changes"
+    },
+    {
+      "label": "Average premium 2027 (government estimate)",
+      "quote": "average premium for 2027 at €2,038",
+      "value": "€2,038 a year / €169.83 a month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Government publishes the next year's estimate each autumn"
+    },
+    {
+      "label": "Average premium 2027 (NZa, published premiums)",
+      "quote": "puts the 2027 average at €173 a month",
+      "value": "€173 a month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.tweedekamer.nl/downloads/document?id=2026D66920",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "NZa information sheet is updated each December"
+    },
+    {
+      "label": "Gap cheapest vs dearest policy 2027",
+      "quote": "€54.10 monthly gap",
+      "value": "€54.10 a month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.tweedekamer.nl/downloads/document?id=2026D66920",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "Changes with each year's premiums"
+    },
+    {
+      "label": "Number of basic policies 2027",
+      "quote": "counted 55 basic policies on offer for 2027",
+      "value": "55 (34 in-kind, 21 combination)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.tweedekamer.nl/downloads/document?id=2026D66920",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-20",
+      "why": "Changes yearly"
+    },
+    {
+      "label": "Compulsory deductible",
+      "quote": "€385 in 2026 and €400 from 2027",
+      "value": "€400 (2027)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/eigen-risico-zorgverzekering",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "Indexed annually from 2027; next amount set in the autumn budget"
+    },
+    {
+      "label": "Maximum total deductible 2027",
+      "quote": "total exposure to €900 in 2027",
+      "value": "€900",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.tweedekamer.nl/downloads/document?id=2026D66920",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "Follows the compulsory deductible"
+    },
+    {
+      "label": "Zvw employer levy 2027",
+      "quote": "an employer levy of 6.27% (6.10% in 2026)",
+      "value": "6.27%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/werk_en_inkomen/zorgverzekeringswet/veranderingen-bijdrage-zvw",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "Rates set each year"
+    },
+    {
+      "label": "Zvw own contribution 2027",
+      "quote": "a 5.02% contribution where it is withheld from a wage or benefit or paid through a Zvw assessment",
+      "value": "5.02%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/werk_en_inkomen/zorgverzekeringswet/veranderingen-bijdrage-zvw",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "Rates set each year"
+    },
+    {
+      "label": "Zvw maximum contribution income 2027",
+      "quote": "maximum contribution income of €82,543",
+      "value": "€82,543",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/werk_en_inkomen/zorgverzekeringswet/veranderingen-bijdrage-zvw",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-12-01",
+      "why": "Set each year"
+    },
+    {
+      "label": "Zorgtoeslag income limit single 2027",
+      "quote": "| Maximum income (toetsingsinkomen) | €43,017 | €54,290 combined |",
+      "value": "€43,017 / €54,290",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/kan-ik-zorgtoeslag-krijgen",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Limits set each year"
+    },
+    {
+      "label": "Zorgtoeslag asset limit 2027",
+      "quote": "| Maximum assets on January 1, 2027 | €119,122 | €158,748 combined |",
+      "value": "€119,122 / €158,748",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/kan-ik-zorgtoeslag-krijgen",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Limits set each year"
+    },
+    {
+      "label": "Zorgtoeslag maximum monthly 2027",
+      "quote": "income up to €30,500 receiving €140 a month",
+      "value": "€140 single / €270 couple",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/hoeveel-zorgtoeslag",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-11-15",
+      "why": "Amounts set each year"
+    },
+    {
+      "label": "Zorgtoeslag application deadline",
+      "quote": "allowance for 2026 can be claimed until December 31, 2027",
+      "value": "December 31, 2027 for 2026",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/tot-wanneer-kan-ik-toeslag-aanvragen",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory rule"
+    },
+    {
+      "label": "CAK response window",
+      "quote": "you get 3 months from that letter",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.government.nl/themes/family-health-and-care/health-insurance/question-and-answer/health-insurance/more-qas-about-health-insurance-in-the-netherlands",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in law"
+    },
+    {
+      "label": "CAK fine",
+      "quote": "three times €176.58",
+      "value": "€529.74 (2026 basis)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.hetcak.nl/onverzekerden/boete-gekregen/waarom-boete-hoog/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-01",
+      "why": "Recalculated each year from average premium and deductible"
+    },
+    {
+      "label": "Arrears before CAK",
+      "quote": "after 6 or more months of arrears",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in law"
+    },
+    {
+      "label": "Switching deadline",
+      "quote": "you have until February 1 to take out a new one",
+      "value": "December 31 / February 1",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.government.nl/themes/family-health-and-care/health-insurance/question-and-answer/health-insurance/when-and-how-can-i-change-my-health-insurance",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Annual switching rules rarely change"
+    }
+  ]
+}
