@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useTrackWhen } from "@/lib/track";
 import { Spinner } from "@/components/spinner";
 import { useActionState, useState } from "react";
 import { usePathname } from "next/navigation";
@@ -12,6 +13,7 @@ import { requestSignIn, type LeadState } from "@/lib/lead-actions";
 /** Name and email for a one-time sign-in link. `next` is where the link lands after signing in. */
 export function SignInForm({ next = "/account/", button = "Email me a sign-in link", compact, done }: { next?: string; button?: string; compact?: boolean; done?: string[] }) {
   const [state, action, pending] = useActionState<LeadState, FormData>(requestSignIn, {});
+  useTrackWhen(state.ok && state, "generate_lead", { lead_type: "sign_in" });
   const [started] = useState(() => Date.now());
   const path = usePathname();
   if (state.ok)

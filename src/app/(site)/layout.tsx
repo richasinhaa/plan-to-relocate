@@ -5,6 +5,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { AdsScript } from "@/components/ads";
 import { Analytics } from "@/components/analytics";
+import { TrackClicks } from "@/components/track-clicks";
 import { JsonLd } from "@/components/json-ld";
 import { RomiChat } from "@/components/chat/romi-chat";
 import { SITE_NAME, absoluteUrl } from "@/lib/site";
@@ -33,6 +34,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <SiteFooter />
       <AdsScript path={path} />
       <Analytics />
+      <TrackClicks />
       {/* The chat assistant appears only when an OpenAI API key is configured. */}
       {process.env.OPENAI_API_KEY && <RomiChat />}
       <JsonLd

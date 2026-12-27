@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useTrackWhen } from "@/lib/track";
 import { Spinner } from "@/components/spinner";
 import { useActionState, useEffect, useMemo, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
@@ -18,6 +19,7 @@ export function MoveQuiz({ signedIn = false, saved }: { signedIn?: boolean; save
   const [answers, setAnswers] = useState<Answers>(saved ?? {});
   const [step, setStep] = useState(saved ? QUESTIONS.length : 0);
   const [state, action, pending] = useActionState<QuizState, FormData>(emailQuiz, {});
+  useTrackWhen(state.ok && state, "generate_lead", { lead_type: "quiz" });
   const [started] = useState(() => Date.now());
   const path = usePathname();
 
@@ -50,6 +52,7 @@ export function MoveQuiz({ signedIn = false, saved }: { signedIn?: boolean; save
     // Signed-in readers keep their latest result in their account.
     if (done && signedIn && !saved) void saveQuiz(JSON.stringify(answers));
   }, [done, signedIn, saved, answers]);
+  useTrackWhen(done && JSON.stringify(answers), "quiz_complete", { top_country: ranked[0]?.slug });
 
   if (done) return <div ref={top} className="scroll-mt-24"><Results ranked={ranked} unlocked={unlocked} restart={() => { setAnswers({}); setStep(0); }} back={() => setStep(QUESTIONS.length - 1)}>
     {!unlocked && (

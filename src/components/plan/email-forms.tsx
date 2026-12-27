@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useTrackWhen } from "@/lib/track";
 import { Spinner } from "@/components/spinner";
 import { useActionState, useState } from "react";
 import { usePathname } from "next/navigation";
@@ -47,6 +48,7 @@ function EmailBox({ action, state, pending, hidden, label, button, done, dark, s
 /** The plan's downloads: the PDF and calendar links appear once someone gives their name and email. */
 export function EmailPlanForm({ plan }: { plan: string }) {
   const [state, action, pending] = useActionState<LeadState, FormData>(emailPlan, {});
+  useTrackWhen(state.ok && state, "generate_lead", { lead_type: "move_plan" });
   if (state.ok && state.pdf)
     return (
       <div>
@@ -81,6 +83,7 @@ export function EmailPlanForm({ plan }: { plan: string }) {
 /** Sign-up for a journey's weekly emails: one stage a week. */
 export function JourneyCourseForm({ journey, name, steps, dark }: { journey: string; name: string; steps: number; dark?: boolean }) {
   const [state, action, pending] = useActionState<LeadState, FormData>(joinCourse, {});
+  useTrackWhen(state.ok && state, "generate_lead", { lead_type: "journey_course", journey });
   return (
     <EmailBox
       action={action}

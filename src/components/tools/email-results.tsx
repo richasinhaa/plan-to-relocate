@@ -1,6 +1,7 @@
 "use client";
 
 import { useActionState, useState } from "react";
+import { useTrackWhen } from "@/lib/track";
 import { Spinner } from "@/components/spinner";
 import { usePathname } from "next/navigation";
 import { CheckCircle2, Mail } from "lucide-react";
@@ -13,6 +14,7 @@ export type ResultRow = { label: string; value: string };
 /** "Email me these results" under a calculator's results. Sends the rows as shown, as plain text. */
 export function EmailResults({ tool, heading, rows }: { tool: string; heading: string; rows: ResultRow[] }) {
   const [state, action, pending] = useActionState<LeadState, FormData>(emailResults, {});
+  useTrackWhen(state.ok && state, "generate_lead", { lead_type: "tool_results", tool });
   const [open, setOpen] = useState(false);
   const [started] = useState(() => Date.now());
   const path = usePathname();

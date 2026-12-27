@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useTrackWhen } from "@/lib/track";
 import { Spinner } from "@/components/spinner";
 import { useActionState, useEffect, useMemo, useState } from "react";
 import { usePathname } from "next/navigation";
@@ -44,6 +45,7 @@ function Chips({ label, options, value, onChange, cols = "" }: { label: string; 
 export function VisaFinder({ initialCountry, signedIn = false }: { initialCountry?: string; signedIn?: boolean }) {
   const [a, setA] = useState<Partial>({ country: initialCountry && initialCountry in VISA_COUNTRIES ? initialCountry : undefined });
   const [state, action, pending] = useActionState<QuizState, FormData>(emailVisa, {});
+  useTrackWhen(state.ok && state, "generate_lead", { lead_type: "visa_finder" });
   const [started] = useState(() => Date.now());
   const path = usePathname();
   const set = (k: keyof VisaAnswers) => (v: string) => setA((cur) => ({ ...cur, [k]: v }));
@@ -62,6 +64,7 @@ export function VisaFinder({ initialCountry, signedIn = false }: { initialCountr
   useEffect(() => {
     if (complete && signedIn) void saveVisa(key);
   }, [complete, signedIn, key]);
+  useTrackWhen(complete && key, "visa_check", { country: a.country });
 
   const country = a.country ? VISA_COUNTRIES[a.country] : null;
   const best = checked.filter((c) => c.fit === "best");

@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useTrackWhen } from "@/lib/track";
 import { Spinner } from "@/components/spinner";
 import Link from "next/link";
 import { useActionState, useState } from "react";
@@ -32,6 +33,7 @@ export function ChecklistOffer({
   className?: string;
 }) {
   const [state, action, pending] = useActionState<LeadState, FormData>(getChecklist, {});
+  useTrackWhen(state.ok && state, "generate_lead", { lead_type: "checklist", magnet: magnet.slug });
   const [started] = useState(() => Date.now());
   const path = usePathname();
   const id = `magnet-${magnet.slug}-${compact ? "c" : "f"}`;

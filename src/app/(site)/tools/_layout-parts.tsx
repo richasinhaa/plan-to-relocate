@@ -1,3 +1,4 @@
+import { ToolUse } from "@/components/track-clicks";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import type { Source } from "@prisma/client";
@@ -52,7 +53,7 @@ export function ToolShell({ tool, children, how }: { tool: ToolInfo; children: R
         intro={c?.intro ?? tool.description}
         meta={c?.factCheck ? <>Guide checked {formatDate(c.factCheck.checkedOn)}</> : null}
       />
-      {children}
+      <ToolUse tool={tool.slug}>{children}</ToolUse>
       <ChecklistOffer magnet={magnetInfo(magnetBySlug(TOOL_MAGNET[tool.slug]) ?? PLANNER)} className="mt-12 max-w-3xl" />
       <section className="mt-14 max-w-3xl">
         <h2 className="text-2xl font-bold">How this is calculated</h2>

@@ -1,6 +1,7 @@
 "use client";
 
 import { Captcha } from "@/components/captcha";
+import { useTrackWhen } from "@/lib/track";
 import { Spinner } from "@/components/spinner";
 import { Dropdown } from "@/components/dropdown";
 import Link from "next/link";
@@ -27,6 +28,7 @@ export function Traps({ started }: { started: number }) {
 /** "Get help with your move" request. */
 export function MoveHelpForm({ destinations, to, service, compact }: { destinations: Destination[]; to?: string; service?: string; compact?: boolean }) {
   const [state, action, pending] = useActionState<LeadState, FormData>(submitMoveHelp, {});
+  useTrackWhen(state.ok && state, "generate_lead", { lead_type: "move_help", service });
   const [started] = useState(() => Date.now());
   const path = usePathname();
   if (state.ok)
@@ -118,6 +120,7 @@ export function MoveHelpForm({ destinations, to, service, compact }: { destinati
 /** One-field email signup. */
 export function UpdatesForm({ to, dark, stack, label = "Get our Relocation Planner and new guides by email", formId = "updates" }: { to?: string; dark?: boolean; stack?: boolean; label?: string; formId?: string }) {
   const [state, action, pending] = useActionState<LeadState, FormData>(subscribeUpdates, {});
+  useTrackWhen(state.ok && state, "generate_lead", { lead_type: "newsletter", form: formId });
   const [started] = useState(() => Date.now());
   const path = usePathname();
   if (state.ok)
