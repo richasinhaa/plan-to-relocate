@@ -1,0 +1,215 @@
+{
+  "article": "166-council-tax-newcomers-uk",
+  "figures": [
+    {
+      "label": "England average Band D",
+      "quote": "costs £2,392 a year in council tax on average in 2026-27",
+      "value": "£2,392",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "England change",
+      "quote": "+£111 (4.9%)",
+      "value": "+£111 / 4.9%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "London average Band D",
+      "quote": "| London | £2,068 |",
+      "value": "£2,068",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "Metropolitan average",
+      "quote": "| Metropolitan areas | £2,409 |",
+      "value": "£2,409",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "Unitary average",
+      "quote": "| Unitary areas | £2,490 |",
+      "value": "£2,490",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "Shire average",
+      "quote": "| Shire areas | £2,452 |",
+      "value": "£2,452",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "London monthly",
+      "quote": "which works out at £172.33 a month over 12 months",
+      "value": "£172.33",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "Average per dwelling",
+      "quote": "£1,868 in 2026-27",
+      "value": "£1,868",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "Authorities at max increase",
+      "quote": "274 of the 384 authorities",
+      "value": "274 of 384",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "Referendum threshold",
+      "quote": "raise their council tax by 5% or more",
+      "value": "5%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "Band A per-band illustration",
+      "quote": "| A | up to £40,000 | 6/9 | £1,594.67 |",
+      "value": "£1,594.67 (own arithmetic)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027-technical-notes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "Band H per-band illustration",
+      "quote": "| H | over £320,000 | 18/9 | £4,784.00 |",
+      "value": "£4,784.00 (own arithmetic)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027-technical-notes",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "Wales band range",
+      "quote": "from up to £44,000 in Band A to more than £424,000 in Band I",
+      "value": "£44,000 / £424,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/understand-how-council-tax-bands-are-assessed",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set until a Welsh revaluation"
+    },
+    {
+      "label": "HMO single banding dates",
+      "quote": "since December 1, 2023 in England and June 3, 2026 in Wales",
+      "value": "2023-12-01 / 2026-06-03",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/understand-how-council-tax-bands-are-assessed",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "VOA policy"
+    },
+    {
+      "label": "Challenge window",
+      "quote": "for less than 6 months",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/challenge-council-tax-band",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in regulations"
+    },
+    {
+      "label": "Proposal decision time",
+      "quote": "A proposal can take up to 4 months to decide",
+      "value": "4 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/challenge-council-tax-band",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "VOA service standard"
+    },
+    {
+      "label": "Band review time",
+      "quote": "after the 6 months can take up to 12",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/challenge-council-tax-band",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "VOA service standard"
+    },
+    {
+      "label": "Student course length",
+      "quote": "at least 1 year and involve at least 21 hours of study a week",
+      "value": "1 year / 21 hours",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/council-tax/discounts-for-full-time-students",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in regulations"
+    },
+    {
+      "label": "Public funds guidance date",
+      "quote": "(last updated April 9, 2025)",
+      "value": "2025-04-09",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/publications/public-funds--2/public-funds",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "UKVI guidance can be updated"
+    },
+    {
+      "label": "Single-occupant illustration",
+      "quote": "£2,392 less 25%, or £1,794 for 2026-27",
+      "value": "£1,794 (own arithmetic)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    },
+    {
+      "label": "Instalment illustration",
+      "quote": "Over 10 instalments that is £179.40 a month; over 12 it is £149.50",
+      "value": "£179.40 / £149.50 (own arithmetic)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/council-tax/paying-your-bill",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-31",
+      "why": "MHCLG publishes new council tax levels each March"
+    }
+  ]
+}

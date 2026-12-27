@@ -1,0 +1,205 @@
+{
+  "article": "165-national-insurance-number-newcomers-uk",
+  "figures": [
+    {
+      "label": "NI number wait",
+      "quote": "the number can take up to 4 weeks from that point",
+      "value": "up to 4 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/apply-national-insurance-number/how-to-apply",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HMRC service standard; can change"
+    },
+    {
+      "label": "GB helpline",
+      "quote": "0800 141 2079 (Monday to Friday, 8am to 5pm)",
+      "value": "0800 141 2079, Mon-Fri 8am-5pm",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/apply-national-insurance-number/how-to-apply",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Phone numbers and hours can change"
+    },
+    {
+      "label": "NI helpline",
+      "quote": "0800 587 0024 (Monday to Friday, 9am to 4pm)",
+      "value": "0800 587 0024, Mon-Fri 9am-4pm",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/apply-national-insurance-number/how-to-apply",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Phone numbers and hours can change"
+    },
+    {
+      "label": "Emergency code correction",
+      "quote": "up to 35 days from your start date",
+      "value": "up to 35 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/tax-codes/emergency-tax-codes",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HMRC processing guidance"
+    },
+    {
+      "label": "Class 1 weekly primary threshold",
+      "quote": "up to £242",
+      "value": "£242 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/national-insurance-rates-letters",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Thresholds set each tax year from 6 April"
+    },
+    {
+      "label": "Class 1 main band",
+      "quote": "£242.01 to £967",
+      "value": "8% between £242.01 and £967 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/national-insurance-rates-letters",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Rates set each tax year"
+    },
+    {
+      "label": "Class 1 monthly band",
+      "quote": "£1,048.01 to £4,189",
+      "value": "£1,048.01 to £4,189 a month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/national-insurance-rates-letters",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Rates set each tax year"
+    },
+    {
+      "label": "Class 1 yearly band",
+      "quote": "£12,570 to £50,270",
+      "value": "£12,570 to £50,270 a year",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Thresholds set each tax year (frozen per government policy)"
+    },
+    {
+      "label": "GOV.UK weekly example",
+      "quote": "£58.66 in all",
+      "value": "£58.66 on £1,000 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/national-insurance-rates-letters",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Example changes with rates"
+    },
+    {
+      "label": "Lower earnings limit",
+      "quote": "between £129 and £242 a week",
+      "value": "£129 LEL",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/national-insurance",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Set each tax year"
+    },
+    {
+      "label": "Employer rate",
+      "quote": "15% on most employees' earnings above £96 a week (£5,000 a year)",
+      "value": "15% above £96/week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/national-insurance-rates-letters",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Set each tax year"
+    },
+    {
+      "label": "Class 4 rates",
+      "quote": "6% on profits between £12,570 and £50,270 and 2% above that",
+      "value": "6% / 2%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/national-insurance/how-much-you-pay",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Set each tax year"
+    },
+    {
+      "label": "Class 2 voluntary rate",
+      "quote": "voluntary Class 2 at £3.65 a week",
+      "value": "£3.65 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/national-insurance/how-much-you-pay",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Set each tax year"
+    },
+    {
+      "label": "State Pension minimum years",
+      "quote": "10 qualifying years on your record to get any new State Pension",
+      "value": "10 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/new-state-pension/eligibility",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in pensions law"
+    },
+    {
+      "label": "Full State Pension rate",
+      "quote": "full rate is £241.30 a week",
+      "value": "£241.30 a week (2026-27)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/new-state-pension/what-youll-get",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-06",
+      "why": "Uprated every April"
+    },
+    {
+      "label": "Public funds guidance date",
+      "quote": "last updated April 9, 2025",
+      "value": "2025-04-09",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/publications/public-funds--2/public-funds",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "UKVI guidance can be updated"
+    },
+    {
+      "label": "Voluntary abroad 10-year test",
+      "quote": "10 years of qualifying contributions in total",
+      "value": "10 years (from 2026-27)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/voluntary-national-insurance-contributions/if-you-live-or-work-abroad",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Policy changed April 2026; may change again"
+    },
+    {
+      "label": "Class 3 rate",
+      "quote": "£18.40 a week",
+      "value": "£18.40 a week (2026-27)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/voluntary-national-insurance-contributions/rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Set each tax year"
+    },
+    {
+      "label": "Class 3 year illustration",
+      "quote": "52 × £18.40 = £956.80",
+      "value": "£956.80",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/voluntary-national-insurance-contributions/rates",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-15",
+      "why": "Own arithmetic from the Class 3 rate"
+    },
+    {
+      "label": "NI38 update date",
+      "quote": "updated December 3, 2026",
+      "value": "2026-12-03",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/publications/social-security-abroad-ni38/guidance-on-social-security-abroad-ni38",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Agreement list can change (India added July 2026)"
+    }
+  ]
+}
