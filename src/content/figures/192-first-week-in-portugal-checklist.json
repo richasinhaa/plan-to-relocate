@@ -1,0 +1,155 @@
+{
+  "article": "192-first-week-in-portugal-checklist",
+  "figures": [
+    {
+      "label": "Basic account annual cost cap",
+      "quote": "€5.37 in 2026",
+      "value": "€5.37 (1% of IAS, 2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://clientebancario.bportugal.pt/sites/default/files/2026-06/BrochuraSMB.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "IAS is updated every January"
+    },
+    {
+      "label": "Basic account interbank transfers",
+      "quote": "up to 48 transfers a year to other banks",
+      "value": "48 a year",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://clientebancario.bportugal.pt/sites/default/files/2026-06/BrochuraSMB.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set by law; can be amended"
+    },
+    {
+      "label": "Basic account decision time",
+      "quote": "the bank has 10 working days to open the account or refuse it",
+      "value": "10 working days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://clientebancario.bportugal.pt/sites/default/files/2026-06/BrochuraSMB.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in law"
+    },
+    {
+      "label": "Residence visa validity",
+      "quote": "a residence visa is usually valid for 4 months",
+      "value": "4 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/travel-to-portugal-for-work",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-03-27",
+      "why": "GOV.UK page last updated April 15, 2024; immigration rules change"
+    },
+    {
+      "label": "CRUE deadline",
+      "quote": "within 30 days after those three months end",
+      "value": "30 days after 3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/servicos/pedir-o-certificado-de-registo-para-cidadao-da-ue-eee-suica",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set by Lei 37/2006"
+    },
+    {
+      "label": "Combined numbers counters",
+      "quote": "limits it to 12 Espaços Cidadão",
+      "value": "12 counters",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/servicos/pedir-os-numeros-de-identificacao-fiscal-seguranca-social-e-nacional-de-utente-saude-para-estrangeiros",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Service due to be extended"
+    },
+    {
+      "label": "Navegante Metropolitano price",
+      "quote": "| Navegante Metropolitano | €40.00 |",
+      "value": "€40.00/month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://cp.pt/info/w/passe-navegante",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Fares reviewed each January"
+    },
+    {
+      "label": "Navegante Municipal price",
+      "quote": "| Navegante Municipal | €30.00 |",
+      "value": "€30.00/month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://cp.pt/info/w/passe-navegante",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Fares reviewed each January"
+    },
+    {
+      "label": "Navegante over-65 price",
+      "quote": "| Navegante Metropolitano over 65 | €20.00 |",
+      "value": "€20.00/month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://cp.pt/info/w/passe-navegante",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Fares reviewed each January"
+    },
+    {
+      "label": "Navegante Família prices",
+      "quote": "| Navegante Família (Metropolitano / Municipal) | €80 / €60 |",
+      "value": "€80 / €60",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://cp.pt/info/w/passe-navegante",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Fares reviewed each January"
+    },
+    {
+      "label": "Navegante Família activation",
+      "quote": "activation can take up to 10 days",
+      "value": "up to 10 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://cp.pt/info/w/passe-navegante",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Operator process"
+    },
+    {
+      "label": "NIF appointment line",
+      "quote": "217 206 707 (working days, 9:00 to 19:00)",
+      "value": "217 206 707",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/guias/como-pedir-o-nif-e-o-niss-para-pessoas-estrangeiras-em-portugal",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Contact details can change"
+    },
+    {
+      "label": "License exchange fee",
+      "quote": "The fee is €30, or €27 online",
+      "value": "€30 / €27",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/servicos/trocar-carta-de-conducao-estrangeira-por-portuguesa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "IMT fee schedule"
+    },
+    {
+      "label": "License exchange delivery time",
+      "quote": "arrives in 60 days on average",
+      "value": "60 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/servicos/trocar-carta-de-conducao-estrangeira-por-portuguesa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Agency performance"
+    },
+    {
+      "label": "Bilateral licence exchange deadline",
+      "quote": "must be exchanged within 2 years of taking up residence",
+      "value": "2 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/servicos/trocar-carta-de-conducao-estrangeira-por-portuguesa",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set by agreements/law"
+    }
+  ]
+}

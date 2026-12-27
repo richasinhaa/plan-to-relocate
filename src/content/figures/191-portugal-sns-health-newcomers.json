@@ -1,0 +1,145 @@
+{
+  "article": "191-portugal-sns-health-newcomers",
+  "figures": [
+    {
+      "label": "Foreign nationals without family doctor (mainland)",
+      "quote": "44.9% of foreign nationals registered at a Portuguese health center",
+      "value": "44.9% (Sept 2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://transparencia.sns.gov.pt/explore/dataset/inscritoscuidadosdesaudeprimarios/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "Monthly SNS dataset; new rules since July 2026"
+    },
+    {
+      "label": "Portuguese nationals without family doctor (mainland)",
+      "quote": "For Portuguese nationals the figure was 9.3%",
+      "value": "9.3% (Sept 2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://transparencia.sns.gov.pt/explore/dataset/inscritoscuidadosdesaudeprimarios/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "Monthly SNS dataset"
+    },
+    {
+      "label": "Lisbon and Tagus Valley foreign share without family doctor",
+      "quote": "| Lisbon and Tagus Valley | 64.1% | 20.5% |",
+      "value": "64.1% / 20.5%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://transparencia.sns.gov.pt/explore/dataset/inscritoscuidadosdesaudeprimarios/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "Monthly SNS dataset"
+    },
+    {
+      "label": "Algarve share without family doctor",
+      "quote": "| Algarve | 50.9% | 10.7% |",
+      "value": "50.9% / 10.7%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://transparencia.sns.gov.pt/explore/dataset/inscritoscuidadosdesaudeprimarios/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "Monthly SNS dataset"
+    },
+    {
+      "label": "Alentejo share without family doctor",
+      "quote": "| Alentejo | 49.6% | 14.7% |",
+      "value": "49.6% / 14.7%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://transparencia.sns.gov.pt/explore/dataset/inscritoscuidadosdesaudeprimarios/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "Monthly SNS dataset"
+    },
+    {
+      "label": "Centro share without family doctor",
+      "quote": "| Centro | 19.4% | 3.9% |",
+      "value": "19.4% / 3.9%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://transparencia.sns.gov.pt/explore/dataset/inscritoscuidadosdesaudeprimarios/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "Monthly SNS dataset"
+    },
+    {
+      "label": "Norte share without family doctor",
+      "quote": "| Norte (includes Porto) | 10.9% | 0.9% |",
+      "value": "10.9% / 0.9%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://transparencia.sns.gov.pt/explore/dataset/inscritoscuidadosdesaudeprimarios/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "Monthly SNS dataset"
+    },
+    {
+      "label": "Lisbon and Porto ULS shares",
+      "quote": "Santa Maria showed 65.5% of eligible foreign nationals without a family doctor, São José 41.6% and Lisboa Ocidental 43.5%",
+      "value": "65.5% / 41.6% / 43.5%; Santo António 5.3%, São João 30.0%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://transparencia.sns.gov.pt/explore/dataset/inscritoscuidadosdesaudeprimarios/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "Monthly SNS dataset"
+    },
+    {
+      "label": "Unreferred emergency department charge",
+      "quote": "Hospital emergency department, without referral by a GP or SNS 24 | €14",
+      "value": "€14",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/healthcare-in-portugal-including-madeira",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "GOV.UK's statement of Portuguese user charges; can change"
+    },
+    {
+      "label": "Low-income exemption limit 2026",
+      "quote": "average monthly household income of no more than €805.70",
+      "value": "€805.70 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/servicos/pedir-a-isencao-de-taxas-moderadoras-por-insuficiencia-economica",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Linked to IAS, updated each January"
+    },
+    {
+      "label": "Exemption decision time",
+      "quote": "the decision takes 10 working days",
+      "value": "10 working days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/servicos/pedir-a-isencao-de-taxas-moderadoras-por-insuficiencia-economica",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Agency can change its process"
+    },
+    {
+      "label": "SNS 24 number and hours",
+      "quote": "Clinical calls are answered 24 hours a day and administrative questions from 8:00 to 22:00",
+      "value": "808 24 24 24; admin 8:00-22:00",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/guias/contactos-de-emergencia-em-portugal",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Service hours rarely change"
+    },
+    {
+      "label": "Combined numbers service counters",
+      "quote": "limits it to 12 Espaços Cidadão counters",
+      "value": "12 counters",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/servicos/pedir-os-numeros-de-identificacao-fiscal-seguranca-social-e-nacional-de-utente-saude-para-estrangeiros",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Government plans to extend to more counters"
+    },
+    {
+      "label": "Combined numbers service start date",
+      "quote": "Since March 14, 2025",
+      "value": "March 14, 2025",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.pt/noticias/lancado-novo-servico-de-numeros-de-identificacao-para-estrangeiros",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Historical date"
+    }
+  ]
+}
