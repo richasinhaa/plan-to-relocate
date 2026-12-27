@@ -15,7 +15,7 @@ const button = (href: string, label: string) =>
 function layout(to: string, body: string) {
   return `<!doctype html><html><body style="margin:0;background:#f8fafc;font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif;color:#0b2239">
 <div style="max-width:560px;margin:0 auto;padding:28px 16px">
-  <div style="font-weight:800;font-size:20px;margin-bottom:18px"><span style="color:#021e39">PlanTo</span><span style="color:#ea580c">Relocate</span></div>
+  <div style="margin-bottom:18px"><a href="${esc(absoluteUrl("/"))}"><img src="${esc(absoluteUrl("/brand/plantorelocate-logo-email.png"))}" width="216" height="56" alt="PlanToRelocate" style="display:block;border:0;height:56px;width:216px"></a></div>
   <div style="background:#ffffff;border:1px solid #e2e8f0;border-radius:20px;padding:28px;font-size:15px;line-height:1.6">${body}</div>
   <p style="font-size:12px;color:#64748b;line-height:1.5;margin-top:18px">You're getting this because you asked for it on plantorelocate.com.
   <a href="${esc(unsubscribeUrl(to))}" style="color:#64748b">Unsubscribe</a> any time.</p>
