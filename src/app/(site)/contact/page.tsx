@@ -11,7 +11,7 @@ export const metadata = staticMetadata("contact");
 /** What people write to us about. The value is the form's topic; each card preselects it. */
 const REASONS: { topic: string; icon: LucideIcon; title: string; text: string; link?: { href: string; label: string } }[] = [
   { topic: "Correction", icon: FileWarning, title: "Report a mistake", text: "Spotted a figure or rule that's wrong or out of date? Send the page link and, if you can, a source.", link: { href: "/corrections/", label: "Corrections policy" } },
-  { topic: "Listing request", icon: Building2, title: "List your business", text: "Licensed relocation businesses can ask to join our services directory. Include your registration number.", link: { href: "/services/", label: "Services directory" } },
+  { topic: "Listing request", icon: Building2, title: "List your business", text: "Licensed relocation businesses can apply to join our services directory.", link: { href: "/services/list-your-company/", label: "Apply to be listed" } },
   { topic: "Advertising", icon: Handshake, title: "Partnerships and advertising", text: "Sponsorships, affiliate programs and advertising. Paid placements are always labeled.", link: { href: "/how-we-make-money/", label: "How we make money" } },
   { topic: "Privacy request", icon: Lock, title: "Privacy request", text: "Access or delete your personal data, or unsubscribe from our emails.", link: { href: "/privacy-policy/", label: "Privacy policy" } },
   { topic: "Editorial", icon: BadgeCheck, title: "Our guides and data", text: "Questions about a guide, where a number comes from or how we research.", link: { href: "/methodology/", label: "How we research" } },

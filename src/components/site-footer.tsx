@@ -29,7 +29,7 @@ export async function SiteFooter() {
       ? [{ heading: "Journeys", links: [...journeys.filter((j) => j.kind === "destination").map((j) => ({ label: j.name, href: `/guides/${j.slug}/` })), { label: "All journeys", href: "/guides/" }] }]
       : []),
     ...(destinations.length > 0 ? [{ heading: "Destinations", links: destinations }] : []),
-    { heading: "Tools", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/` })), { label: "Printable relocation planner (PDF)", href: "/relocation-planner/" }, { label: "Free moving checklists", href: "/free-checklists/" }, { label: "Get help with your move", href: "/get-relocation-help/" }, { label: "Methodology", href: "/methodology/" }] },
+    { heading: "Tools", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/` })), { label: "Printable relocation planner (PDF)", href: "/relocation-planner/" }, { label: "Moving checklists", href: "/free-checklists/" }, { label: "Get help with your move", href: "/get-relocation-help/" }, { label: "Methodology", href: "/methodology/" }] },
     {
       heading: "Company",
       links: [
@@ -38,6 +38,7 @@ export async function SiteFooter() {
         { label: "Fact-checking policy", href: "/fact-checking-policy/" },
         { label: "Corrections", href: "/corrections/" },
         { label: "How we make money", href: "/how-we-make-money/" },
+        { label: "List your company", href: "/services/list-your-company/" },
         ...(nAuthors > 0 ? [{ label: "Authors", href: "/authors/" }] : []),
         { label: "Contact", href: "/contact/" },
       ],

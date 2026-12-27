@@ -5,19 +5,29 @@ import { can, requireUser } from "@/lib/auth";
 import { SERVICE_CATEGORIES, SERVICE_COUNTRIES } from "@/lib/services";
 import { deleteProvider, saveProvider } from "../actions";
 
-export default async function EditProvider({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ ok?: string; error?: string }> }) {
+export default async function EditProvider({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ ok?: string; error?: string; from?: string }> }) {
   await requireUser(can.publish);
   const { id } = await params;
-  const { ok, error } = await searchParams;
-  const p = id === "new" ? null : await prisma.serviceProvider.findUnique({ where: { id } });
+  const { ok, error, from } = await searchParams;
+  const found = id === "new" ? null : await prisma.serviceProvider.findUnique({ where: { id } });
+  // "Add as provider" from a listing application fills in what the company told us; everything is still checked here.
+  const app = id === "new" && from ? await prisma.partnerApplication.findUnique({ where: { id: from } }) : null;
+  const p = found ?? (app ? {
+    name: app.company,
+    slug: app.company.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40),
+    category: app.category,
+    website: app.website,
+    countries: app.countries.map((s) => SERVICE_COUNTRIES.find((c) => c.slug === s)?.iso).filter((x): x is (typeof SERVICE_COUNTRIES)[number]["iso"] => Boolean(x)) as string[],
+    verification: app.registration ?? "",
+  } as Partial<NonNullable<typeof found>> : null);
   if (id !== "new" && !p) notFound();
   const countries = [...SERVICE_COUNTRIES.map((c) => ({ iso: c.iso as string, name: c.name })), { iso: "GLOBAL", name: "Worldwide (every country page)" }];
   return (
-    <AdminPage title={p?.name ?? "Add provider"}>
+    <AdminPage title={found?.name ?? "Add provider"}>
       <Flash message={ok} />
       <Flash message={error} tone="error" />
       <form action={saveProvider} className="max-w-3xl space-y-6">
-        {p && <input type="hidden" name="id" value={p.id} />}
+        {found && <input type="hidden" name="id" value={found.id} />}
         <Panel>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <Field label="Company name" name="name" defaultValue={p?.name} required />
@@ -51,9 +61,9 @@ export default async function EditProvider({ params, searchParams }: { params: P
         </Panel>
         <Button>Save provider</Button>
       </form>
-      {p && (
+      {found && (
         <form action={deleteProvider} className="mt-8">
-          <input type="hidden" name="id" value={p.id} />
+          <input type="hidden" name="id" value={found.id} />
           <Button variant="danger">Delete provider</Button>
         </form>
       )}

@@ -64,3 +64,16 @@ export async function deleteProvider(fd: FormData) {
   await audit(user.id, "provider.delete", "ServiceProvider", id, { slug: gone.slug }); // keeps the deploy import from re-creating it
   redirect("/admin/partners/?ok=Deleted");
 }
+
+const APP_STATUSES = ["NEW", "REVIEWED", "LISTED", "DECLINED"];
+
+/** Marks a listing application as reviewed, listed or declined. */
+export async function setApplicationStatus(fd: FormData) {
+  const user = await requireUser(can.publish);
+  const id = str(fd, "id");
+  const status = str(fd, "status");
+  if (!APP_STATUSES.includes(status)) redirect("/admin/partners/");
+  await prisma.partnerApplication.update({ where: { id }, data: { status } });
+  await audit(user.id, "partner-application.status", "PartnerApplication", id, { status });
+  redirect("/admin/partners/?ok=Application%20updated#applications");
+}

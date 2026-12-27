@@ -765,3 +765,24 @@ model ReaderToken {
 
   @@index([email, createdAt])
 }
+
+/// A company asking to be listed in the services directory, from /services/list-your-company/. Never shown on the
+/// site: the owner checks it and, if it qualifies, adds it as a ServiceProvider.
+model PartnerApplication {
+  id           String          @id @default(cuid())
+  createdAt    DateTime        @default(now())
+  company      String
+  website      String
+  category     ServiceCategory
+  countries    String[] // destination country slugs, or "other"
+  contactName  String
+  email        String
+  phone        String?
+  registration String? // licence or registration number and the body that issued it
+  message      String?
+  status       String          @default("NEW") // NEW, REVIEWED, LISTED, DECLINED
+  ipHash       String?
+
+  @@index([status, createdAt])
+  @@index([ipHash, createdAt])
+}

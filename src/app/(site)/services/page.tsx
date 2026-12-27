@@ -67,7 +67,7 @@ export default async function ServicesHub() {
         ))}
       </section>
       <p className="mt-8 text-sm text-slate-600">
-        Want your company listed? <Link href="/contact/?topic=Listing%20request" className="font-semibold text-navy-900 underline">Send a listing request</Link>. Read{" "}
+        Want your company listed? <Link href="/services/list-your-company/" className="font-semibold text-navy-900 underline">Apply to be listed</Link>. Read{" "}
         <Link href="/how-we-make-money/" className="underline">how we make money</Link>.
       </p>
     </Container>
