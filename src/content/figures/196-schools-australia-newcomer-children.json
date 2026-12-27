@@ -1,0 +1,125 @@
+{
+  "article": "196-schools-australia-newcomer-children",
+  "figures": [
+    {
+      "label": "NSW TRP primary tuition 2027",
+      "quote": "| Primary (Kindergarten to Year 6) | AUD 6,400 | AUD 6,600 |",
+      "value": "AUD 6,600 (2027), AUD 6,400 (2026)",
+      "asOf": "2026-09-10",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/16402-education-fees.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "TRP fees set yearly by the Secretary; 2028 fees usually published in the second half of the year"
+    },
+    {
+      "label": "NSW TRP junior high tuition 2027",
+      "quote": "| Junior high (Years 7 to 10) | AUD 6,400 | AUD 6,700 |",
+      "value": "AUD 6,700 (2027)",
+      "asOf": "2026-09-10",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/16402-education-fees.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Set yearly"
+    },
+    {
+      "label": "NSW TRP senior high tuition 2027",
+      "quote": "| Senior high (Years 11 and 12) | AUD 7,600 | AUD 7,800 |",
+      "value": "AUD 7,800 (2027)",
+      "asOf": "2026-09-10",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/16402-education-fees.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Set yearly"
+    },
+    {
+      "label": "NSW TRP application fee",
+      "quote": "A non-refundable AUD 150 application fee applies",
+      "value": "AUD 150",
+      "asOf": "2026-09-10",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/16402-education-fees.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Set yearly"
+    },
+    {
+      "label": "NSW subclass 500 dependant fees 2027",
+      "quote": "from AUD 8,000 to AUD 14,640 a year in 2027",
+      "value": "AUD 8,000-14,640",
+      "asOf": "2026-09-10",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/16402-education-fees.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-09-30",
+      "why": "Set yearly"
+    },
+    {
+      "label": "NSW visa fee treatment (482/485/491/494)",
+      "quote": "application fee and tuition fee at the Table 1 rate",
+      "value": "482/485 pay; 491/494 application fee only",
+      "asOf": "2026-09-10",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/visa-subclasses-and-enrolment-conditions.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Table reissued when visa rules or policy change"
+    },
+    {
+      "label": "NSW 482 regional exemption start",
+      "quote": "Since January 1, 2025, a 482 child",
+      "value": "Exemption from 2025",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/tuition-fee-exemption-if-student-holds-482-visa.pdf",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Policy can change; postcode list can change"
+    },
+    {
+      "label": "Victorian BYOD device cap",
+      "quote": "at least one device costing no more than AUD 980",
+      "value": "AUD 980 incl. GST (from 2027)",
+      "asOf": "2026-09-15",
+      "sourceUrl": "https://www.vic.gov.au/school-costs-and-fees",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "State policy setting"
+    },
+    {
+      "label": "Victoria 2027 student start date",
+      "quote": "students in government schools start on Thursday, January 28",
+      "value": "January 28, 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.vic.gov.au/school-term-dates-and-holidays-victoria",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Term dates approved in 5-year blocks (2026-2030)"
+    },
+    {
+      "label": "NSW 2027 Term 1 dates",
+      "quote": "Term 1 runs from Thursday, January 28 to Friday, April 9",
+      "value": "Jan 28 - Apr 9, 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.deinternational.nsw.edu.au/media/docs-trp/16411-school-calendar.pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Published years ahead"
+    },
+    {
+      "label": "Victoria Foundation age cut-off",
+      "quote": "if they turn 5 by April 30 of that year",
+      "value": "Turn 5 by April 30",
+      "asOf": "2026-11-10",
+      "sourceUrl": "https://www.vic.gov.au/how-choose-school-and-enrol",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in regulations; rarely changes"
+    },
+    {
+      "label": "Victoria EAL program length and window",
+      "quote": "typically attend for 6 to 12 months",
+      "value": "6-12 months; start within 6 months (18 for Foundation)",
+      "asOf": "2025-10-22",
+      "sourceUrl": "https://www2.education.vic.gov.au/pal/eal-provision/policy",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Department policy"
+    }
+  ]
+}

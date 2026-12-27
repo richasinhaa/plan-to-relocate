@@ -1,0 +1,135 @@
+{
+  "article": "195-family-budget-melbourne",
+  "figures": [
+    {
+      "label": "Melbourne median rent",
+      "quote": "Melbourne's median rent at AUD 641 a week",
+      "value": "AUD 641/week (June 2026)",
+      "asOf": "2026-06-30",
+      "sourceUrl": "https://www.cotality.com/au/insights/articles/rental-growth-accelerates-annually-as-perth-and-brisbane-close-the-gap-to-sydney",
+      "cadence": "MARKET",
+      "nextCheck": "2027-02-15",
+      "why": "Quarterly private rent index; next Cotality quarterly review"
+    },
+    {
+      "label": "Vic day care median weekly cost",
+      "quote": "the Victorian figure for major cities and inner regional areas was **AUD 720 a week**",
+      "value": "AUD 720/week for 50 hours (March quarter 2025)",
+      "asOf": "2025-03-31",
+      "sourceUrl": "https://assets.pc.gov.au/2026-06/rogs-202606-partb-section3-ecec-data-tables.xlsx?VersionId=AtzohePxhI.kp0E96lnxAKGMPeVJLcy4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-15",
+      "why": "RoGS Part B updated annually (early in the year)"
+    },
+    {
+      "label": "CCS effect at AUD 135,000, one child",
+      "quote": "Before the subsidy, care took 19.8% of the family's weekly disposable income; after it, 4.0%",
+      "value": "19.8% before / 4.0% after",
+      "asOf": "2025-03-31",
+      "sourceUrl": "https://assets.pc.gov.au/2026-06/rogs-202606-partb-section3-ecec-data-tables.xlsx?VersionId=AtzohePxhI.kp0E96lnxAKGMPeVJLcy4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-15",
+      "why": "RoGS table 3A.23 updated annually"
+    },
+    {
+      "label": "CCS effect, two children",
+      "quote": "the share fell from 39.6% to 5.0%",
+      "value": "39.6% / 5.0%",
+      "asOf": "2025-03-31",
+      "sourceUrl": "https://assets.pc.gov.au/2026-06/rogs-202606-partb-section3-ecec-data-tables.xlsx?VersionId=AtzohePxhI.kp0E96lnxAKGMPeVJLcy4",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-15",
+      "why": "RoGS table 3A.23 updated annually"
+    },
+    {
+      "label": "CCS maximum percentage and base threshold",
+      "quote": "Clause 3 sets 90% for families at or below",
+      "value": "90% up to AUD 80,000 base (indexed); 0% at threshold + AUD 450,000",
+      "asOf": "2026-12-18",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A00490/2026-12-18/text",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-07-01",
+      "why": "Threshold indexed each July; law can be amended"
+    },
+    {
+      "label": "3 Day Guarantee hours",
+      "quote": "at least 72 subsidized hours a fortnight per child",
+      "value": "72 hours/fortnight (100 with >48 hours activity)",
+      "asOf": "2026-01-05",
+      "sourceUrl": "https://www.startingblocks.gov.au/resources/what-to-expect/3-day-guarantee-changes-to-child-care-subsidy-ccs",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Policy setting; changes only by legislation"
+    },
+    {
+      "label": "Free Kinder LDC offset 2026",
+      "quote": "in 2026, AUD 2,101 a year for a 15-hour four-year-old program",
+      "value": "AUD 2,101 (2026)",
+      "asOf": "2026-11-03",
+      "sourceUrl": "https://www.vic.gov.au/free-kinder",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-02-15",
+      "why": "Offset set per calendar year; 2027 amount due"
+    },
+    {
+      "label": "Free Kinder funded hours",
+      "quote": "Funded hours are 5 to 15 a week for Three-Year-Old Kinder and 15 for Four-Year-Old Kinder",
+      "value": "3YO 5-15 h; 4YO 15 h; Pre-Prep to 30 h",
+      "asOf": "2026-11-03",
+      "sourceUrl": "https://www.vic.gov.au/free-kinder",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Hours phasing in under state reforms"
+    },
+    {
+      "label": "myki 28-325 day pass",
+      "quote": "A myki Pass of 28 to 325 days costs AUD 6.84 a day",
+      "value": "AUD 6.84/day Zone 1+2 full fare",
+      "asOf": "2026-10-13",
+      "sourceUrl": "https://www.vic.gov.au/sites/default/files/2026-10/Victorian-Fares-and-Ticketing-Conditions-for-13.10.2026.docx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Fares usually change on January 1; half-price period ends January 1, 2027"
+    },
+    {
+      "label": "myki 7-day pass",
+      "quote": "A 7-day pass is AUD 57",
+      "value": "AUD 57.00 Zone 1+2",
+      "asOf": "2026-10-13",
+      "sourceUrl": "https://www.vic.gov.au/sites/default/files/2026-10/Victorian-Fares-and-Ticketing-Conditions-for-13.10.2026.docx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-31",
+      "why": "Fares usually change on January 1"
+    },
+    {
+      "label": "Youth myki price",
+      "quote": "which costs AUD 5 once",
+      "value": "AUD 5.00, free travel under 18",
+      "asOf": "2026-10-13",
+      "sourceUrl": "https://www.vic.gov.au/sites/default/files/2026-10/Victorian-Fares-and-Ticketing-Conditions-for-13.10.2026.docx",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "State policy; card price can change"
+    },
+    {
+      "label": "Half-price fares period",
+      "quote": "from June 1, 2026 up to and including January 1, 2027",
+      "value": "Schedule 1A 50% fares",
+      "asOf": "2026-10-13",
+      "sourceUrl": "https://www.vic.gov.au/sites/default/files/2026-10/Victorian-Fares-and-Ticketing-Conditions-for-13.10.2026.docx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Check whether the 50% period was extended"
+    },
+    {
+      "label": "FTB waiting period",
+      "quote": "been in Australia for 52 weeks",
+      "value": "52 weeks",
+      "asOf": "2026-12-18",
+      "sourceUrl": "https://www.legislation.gov.au/C2004A00490/2026-12-18/text",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in the Act; changes only by amendment"
+    }
+  ]
+}
