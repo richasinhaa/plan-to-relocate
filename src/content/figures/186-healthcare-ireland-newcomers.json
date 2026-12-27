@@ -1,0 +1,245 @@
+{
+  "article": "186-healthcare-ireland-newcomers",
+  "figures": [
+    {
+      "label": "Medical card basic rate single alone",
+      "quote": "| Single person living alone | €184 |",
+      "value": "€184 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/medical-cards/applying/how-much-you-can-earn/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE revises means-test rates occasionally, often after a Budget"
+    },
+    {
+      "label": "Medical card basic rate with family",
+      "quote": "| Single person living with family | €164 |",
+      "value": "€164 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/medical-cards/applying/how-much-you-can-earn/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE means-test rates"
+    },
+    {
+      "label": "Medical card basic rate couple",
+      "quote": "| Married or cohabiting couple, or single parent, with dependants | €266.50 |",
+      "value": "€266.50 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/medical-cards/applying/how-much-you-can-earn/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE means-test rates"
+    },
+    {
+      "label": "Medical card child allowance",
+      "quote": "| First two children under 16, each | €38 |",
+      "value": "€38 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/medical-cards/applying/how-much-you-can-earn/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE means-test rates"
+    },
+    {
+      "label": "HSE medical card example threshold",
+      "quote": "reaches a threshold of €395.62 a week",
+      "value": "€395.62",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/medical-cards/applying/how-much-you-can-earn/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE worked example; changes if rates change"
+    },
+    {
+      "label": "Prescription charge",
+      "quote": "€1.50 an item for people under 70, capped at €15 a month",
+      "value": "€1.50 per item, €15 cap",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set by the Minister for Health; changed in past Budgets"
+    },
+    {
+      "label": "Medical card processing aim",
+      "quote": "within 15 working days",
+      "value": "15 working days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/medical-cards/applying/apply/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE service target"
+    },
+    {
+      "label": "GP visit card basic rate single alone",
+      "quote": "| Single person living alone, 69 and under | €418 |",
+      "value": "€418 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/gp-visit-cards/gp-visit-card-8-to-69/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE means-test rates"
+    },
+    {
+      "label": "GP visit card basic rate with family",
+      "quote": "| Single person living with family | €373 |",
+      "value": "€373 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/gp-visit-cards/gp-visit-card-8-to-69/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE means-test rates"
+    },
+    {
+      "label": "GP visit card basic rate couple",
+      "quote": "| Married or cohabiting couple, with or without children | €607 |",
+      "value": "€607 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/gp-visit-cards/gp-visit-card-8-to-69/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE means-test rates"
+    },
+    {
+      "label": "GP visit card single parent",
+      "quote": "| Single parent | €607 |",
+      "value": "€607 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/gp-visit-cards/gp-visit-card-8-to-69/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE means-test rates"
+    },
+    {
+      "label": "GP visit card child allowance",
+      "quote": "| First two children under 16, each | €57 |",
+      "value": "€57 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/gp-visit-cards/gp-visit-card-8-to-69/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE means-test rates"
+    },
+    {
+      "label": "GP visit card third-level dependant",
+      "quote": "| Dependant over 16 in full-time third-level education, not grant-aided | €117 |",
+      "value": "€117 a week",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/gp-visit-cards/gp-visit-card-8-to-69/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE means-test rates"
+    },
+    {
+      "label": "GP visit card illustration",
+      "quote": "the threshold is €764.15 a week, or about €3,311 a month",
+      "value": "€764.15 / €3,311 (own arithmetic)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/gp-visit-cards/gp-visit-card-8-to-69/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Depends on the €418 basic rate"
+    },
+    {
+      "label": "DPS monthly cap",
+      "quote": "at €80 a calendar month",
+      "value": "€80 a month",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Cap has been cut in past Budgets"
+    },
+    {
+      "label": "DPS emergency registration window",
+      "quote": "you must then apply within three months",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/apply/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HSE process"
+    },
+    {
+      "label": "ED charge",
+      "quote": "state a charge of €100 to attend",
+      "value": "€100",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www2.hse.ie/services/find-urgent-emergency-care/st-jamess-hospital-dublin-emergency-department/",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Set in health regulations; could change in a Budget"
+    },
+    {
+      "label": "In-patient charge repeal",
+      "quote": "enacted on April 4, 2023, repealed section 53C of the Health Act 1970",
+      "value": "Enacted April 4, 2023; in force April 17, 2023",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.irishstatutebook.ie/eli/2023/act/7/enacted/en/pdf",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Primary legislation"
+    },
+    {
+      "label": "LCR loading rate",
+      "quote": "an extra 2% of the gross premium for each year above age 34",
+      "value": "2% a year",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.hia.ie/information/lifetime-community-rating-lcr",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in Health Insurance Acts"
+    },
+    {
+      "label": "LCR maximum",
+      "quote": "capped at 70% and paid for at most 10 years",
+      "value": "70% / 10 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.hia.ie/information/lifetime-community-rating-lcr",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in Health Insurance Acts"
+    },
+    {
+      "label": "LCR newcomer window",
+      "quote": "within nine months of making Ireland their principal residence",
+      "value": "9 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.hia.ie/moving-to-ireland",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in Health Insurance Acts"
+    },
+    {
+      "label": "Waiting period maximums",
+      "quote": "26 weeks for new illnesses, five years for pre-existing conditions and 52 weeks for maternity",
+      "value": "26 weeks / 5 years / 52 weeks",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.hia.ie/information/waiting-periods",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Statutory maximums"
+    },
+    {
+      "label": "Health expenses relief rate",
+      "quote": "gives relief at the 20% standard rate",
+      "value": "20%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/index.aspx",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Tied to standard income tax rate"
+    },
+    {
+      "label": "In-patient charge repeal commencement",
+      "quote": "shows the whole Act in force from April 17, 2023, under S.I. No. 165 of 2023",
+      "value": "April 17, 2023 (S.I. No. 165 of 2023)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.irishstatutebook.ie/eli/isbc/2023_7.html",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Historic commencement; only changes if charges are reintroduced"
+    }
+  ]
+}

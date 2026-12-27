@@ -1,0 +1,235 @@
+{
+  "article": "185-irish-tax-newcomers-usc-prsi",
+  "figures": [
+    {
+      "label": "Single standard rate band 2026 and 2027 Bill",
+      "quote": "| Standard rate band, single person | €44,000 at 20% | €46,500 at 20% |",
+      "value": "€44,000 (2026, Revenue); €46,500 (2027, Bill)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Set each Budget; confirm against Revenue's 2027 chart once published; Bill not yet enacted on 2026-12-27, check Oireachtas enactment and Revenue 2027 chart"
+    },
+    {
+      "label": "2027 one-parent band",
+      "quote": "| Band, single parent with Single Person Child Carer Credit | €48,000 | €50,500 |",
+      "value": "€50,500",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_c/b98c26d.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Set each Budget; Bill not yet enacted on 2026-12-27, check Oireachtas enactment and Revenue 2027 chart"
+    },
+    {
+      "label": "2027 married one-income band",
+      "quote": "| Band, married couple or civil partners, one income | €53,000 | €55,500 |",
+      "value": "€55,500",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_c/b98c26d.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Set each Budget; Bill not yet enacted on 2026-12-27, check Oireachtas enactment and Revenue 2027 chart"
+    },
+    {
+      "label": "2027 dual-income band increase",
+      "quote": "| Extra band where both spouses earn (capped at the lower income) | up to €35,000 | up to €37,500 |",
+      "value": "€37,500",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_c/b98c26d.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Set each Budget; Bill not yet enacted on 2026-12-27, check Oireachtas enactment and Revenue 2027 chart"
+    },
+    {
+      "label": "2027 Personal Tax Credit single",
+      "quote": "| Personal Tax Credit, single | €2,000 | €2,125 |",
+      "value": "€2,125",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_c/b98c26d.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Set each Budget; Bill not yet enacted on 2026-12-27, check Oireachtas enactment and Revenue 2027 chart"
+    },
+    {
+      "label": "2027 Personal Tax Credit married",
+      "quote": "| Personal Tax Credit, married or civil partners | €4,000 | €4,250 |",
+      "value": "€4,250",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_c/b98c26d.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Set each Budget; Bill not yet enacted on 2026-12-27, check Oireachtas enactment and Revenue 2027 chart"
+    },
+    {
+      "label": "2027 Employee Tax Credit",
+      "quote": "| Employee (PAYE) Tax Credit | €2,000 | €2,125 |",
+      "value": "€2,125",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_c/b98c26d.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Set each Budget; Bill not yet enacted on 2026-12-27, check Oireachtas enactment and Revenue 2027 chart"
+    },
+    {
+      "label": "Rent Tax Credit single max",
+      "quote": "| Rent Tax Credit, single (maximum) | €1,000 | €1,150 |",
+      "value": "€1,150 (2027)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_c/b98c26d.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Bill sets 2027 and 2028; credit ends after 2028 unless extended; Bill not yet enacted on 2026-12-27, check Oireachtas enactment and Revenue 2027 chart"
+    },
+    {
+      "label": "Rent Tax Credit couple max",
+      "quote": "| Rent Tax Credit, jointly assessed couple (maximum) | €2,000 | €2,300 |",
+      "value": "€2,300 (2027)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_c/b98c26d.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Bill sets 2027 and 2028; Bill not yet enacted on 2026-12-27, check Oireachtas enactment and Revenue 2027 chart"
+    },
+    {
+      "label": "Rent Tax Credit specified amount 2027 Bill",
+      "quote": "raises the \"specified amount\" of rent for a single person from €5,000 to €5,750",
+      "value": "€5,750",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_c/b98c26d.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Budget-set"
+    },
+    {
+      "label": "Rent Tax Credit years",
+      "quote": "the credit runs for the tax years 2022 to 2028",
+      "value": "2022–2028",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-credit/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "Could be extended in Budget 2028"
+    },
+    {
+      "label": "USC 2026 bands",
+      "quote": "| 2% | next €16,688 | next €18,288 |",
+      "value": "2% band €16,688 (2026) / €18,288 (2027)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/usc/standard-rates-thresholds.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "USC bands change each Budget"
+    },
+    {
+      "label": "USC 3% band",
+      "quote": "| 3% | next €41,344 | next €39,744 |",
+      "value": "€41,344 (2026) / €39,744 (2027)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/usc/standard-rates-thresholds.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "USC bands change each Budget"
+    },
+    {
+      "label": "USC 0.5% band",
+      "quote": "| 0.5% | first €12,012 | first €12,012 |",
+      "value": "€12,012",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/usc/standard-rates-thresholds.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "USC bands change each Budget"
+    },
+    {
+      "label": "USC 2% band end 2027",
+      "quote": "the 2% band would end at €30,300",
+      "value": "€30,300",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_c/b98c26d.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-15",
+      "why": "Budget-set"
+    },
+    {
+      "label": "USC exemption limit",
+      "quote": "is €13,000",
+      "value": "€13,000 (2026)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/usc/exempt-payments-income.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Revenue publishes the limit each year"
+    },
+    {
+      "label": "PRSI employee rate now",
+      "quote": "- 4.35% from October 1, 2026",
+      "value": "4.35%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/act/2024/24/eng/enacted/a2424.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "Legislated step-up each October 1"
+    },
+    {
+      "label": "PRSI employee rate Oct 2027",
+      "quote": "- 4.5% from October 1, 2027",
+      "value": "4.5%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/act/2024/24/eng/enacted/a2424.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-10-01",
+      "why": "Legislated step-up"
+    },
+    {
+      "label": "PRSI employee rate Oct 2028",
+      "quote": "- 4.7% from October 1, 2028",
+      "value": "4.7%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://data.oireachtas.ie/ie/oireachtas/act/2024/24/eng/enacted/a2424.pdf",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2028-10-01",
+      "why": "Legislated step-up"
+    },
+    {
+      "label": "Worked example net pay",
+      "quote": "| Net pay | €3,745.61 | €3,801.93 |",
+      "value": "€3,745.61 a month at 2026 rates; €3,801.93 under the 2027 Bill (own arithmetic)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Depends on bands, credits, USC and PRSI; recompute when Revenue's 2027 chart is out"
+    },
+    {
+      "label": "Annual net 2027 vs 2026",
+      "quote": "the same salary leaves about €44,925 under 2026 rates and about €45,600 under the Bill",
+      "value": "€44,925 (2026 rates) vs €45,600 (2027 Bill); about €676 (own arithmetic)",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Own arithmetic from Budget figures"
+    },
+    {
+      "label": "Finance (No. 2) Bill 2026 enactment status",
+      "quote": "it did not yet show the Bill signed into law by the President",
+      "value": "Passed both Houses (text dated December 16, 2026); not shown as enacted on December 27, 2026",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.oireachtas.ie/en/bills/bill/2026/98/",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-05",
+      "why": "Once signed, present 2027 figures as law and consider 2027 in the title"
+    },
+    {
+      "label": "Monthly payslip tax 2026 rates",
+      "quote": "| Income tax due | €933.32 | €870.83 |",
+      "value": "€933.32 (2026) / €870.83 (2027 Bill), own arithmetic",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-15",
+      "why": "Own arithmetic from bands and credits"
+    }
+  ]
+}
