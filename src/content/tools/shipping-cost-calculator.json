@@ -1,0 +1,255 @@
+{
+ "slug": "shipping-cost-calculator",
+ "metaTitle": "Shipping Cost Calculator for Moving Abroad: Container Size, Quotes and Customs",
+ "metaDescription": "Estimate the size of your shipment, see whether it fits a 20 ft or 40 ft container, compare movers' quotes like for like, and check duty-free rules in ten countries.",
+ "h1": "Shipping cost calculator for moving abroad",
+ "intro": "Size your shipment, see which container it needs, compare movers' quotes on the same terms and check the duty-free rules for your belongings in ten countries.",
+ "guide": "## What shipping your belongings really costs\n\nInternational movers price on two things: how much you send and where it goes. Everything else in a quote, from packing to insurance, is built on the volume of your load. That's why two quotes for the same move can look thousands apart: one may assume less volume, leave out destination charges or insure your things for less.\n\nThis calculator doesn't guess freight prices. They change by route, season and week, and any average would be wrong for your move. Instead it helps you work out the size of your shipment, see which container it needs, and put every quote on the same footing so you can see which is really cheapest.\n\n## Step 1: how much you're shipping\n\nThe US Department of Defense tells service members moving overseas to plan on roughly 1,000 pounds (about 450 kg) for each furnished room. It's a planning figure, not a measurement: a sparsely furnished flat weighs less, a house full of books and solid-wood furniture more.\n\nFor the real number, ask each mover for a survey, in person or by video. The survey gives your volume in cubic meters or cubic feet, and every quote should state it. If one quote's volume is far lower than the others, ask why before you compare prices.\n\n## Step 2: which container\n\n| Container | Internal capacity | Typical use |\n|---|---|---|\n| 20 ft | 33.2 m³ (1,172 cu ft) | A small flat or a few rooms |\n| 40 ft | 67.7 m³ (2,391 cu ft) | A family home |\n| 40 ft high cube | 76.3 m³ (2,695 cu ft) | A larger home, or tall furniture |\n\nCapacities are from the shipping line Hapag-Lloyd's container specification. A load never fills a container to the last centimeter, so if your volume would fill more than about 85% of one size, plan for the next size up or decide what to leave behind.\n\nSmaller loads don't need a whole container. Groupage, also called a shared container or LCL, puts your belongings in a container with other people's and charges you for the space you use. For a few rooms it's often cheaper, though it can take longer because the container waits until it's full.\n\n## Step 3: compare quotes like for like\n\nPut each mover's quote into the same boxes:\n\n- **Packing and freight**: packing, loading, transport to the port and the sea or air freight.\n- **Destination charges**: port fees, customs clearance and delivery to your new home. Some quotes include them; others list them as extras paid on arrival.\n- **Insurance**: usually a percentage of the value you declare. Declare what it would cost to replace your things, not what you'd sell them for.\n- **Storage**: if your new home isn't ready when the container arrives.\n- **Anything else**: crating for fragile items, a shuttle truck where the container can't reach the door, long carries or stairs.\n\nThe calculator adds them up and divides by the volume, so a cheaper-looking quote that leaves out destination charges no longer looks cheaper.\n\n## Step 4: customs at your destination\n\nMost countries let you bring your used household goods in free of duty when you move there to live, if you meet their conditions:\n\n| Destination | Relief | Main condition |\n|---|---|---|\n| United States | Household and personal effects | Household effects used abroad for at least a year |\n| Canada | Settlers' effects | List everything, including goods to follow, when you first arrive |\n| United Kingdom | Transfer of Residence relief | Lived outside the UK 12 months, owned the goods 6 months, apply before you ship |\n| Ireland, Netherlands, Germany, Portugal | EU Transfer of Residence relief | Lived outside the EU 12 months, owned the goods 6 months |\n| Australia | Unaccompanied Personal Effects | Owned and used for 12 months; strict biosecurity checks |\n| Singapore | GST relief | Owned at least 3 months, arriving within 6 months of you |\n| UAE | Used personal effects exemption | Used items, in household quantities |\n\nAlcohol, tobacco, commercial goods and, in most countries, vehicles are not covered. Moving between EU countries needs no customs at all. The calculator shows each country's conditions, the forms you need and the rules for bringing a car.\n\n## Before you book\n\nGet at least three quotes, all based on a survey. Check that each mover is a member of a recognized trade body and that the insurance covers door-to-door transit. Sort what you'll sell or give away before the survey, not after, so the volume is right the first time. The packing and shipping checklist walks you through the rest.",
+ "faqs": [
+  {
+   "q": "How much does it cost to ship furniture overseas?",
+   "a": "It depends on your volume and the route, and prices change week to week, so the only reliable figure is a quote. Get at least three quotes based on a survey, then put them in the calculator: it adds packing, freight, destination charges, insurance and storage, and shows the cost per cubic meter so you can compare them fairly."
+  },
+  {
+   "q": "How do I estimate the size of my shipment?",
+   "a": "The US Department of Defense planning estimate is roughly 1,000 pounds (about 450 kg) a furnished room. For the actual volume, ask movers for a survey, in person or by video; each quote should state the volume in cubic meters or cubic feet."
+  },
+  {
+   "q": "Should I choose a 20 ft or a 40 ft container?",
+   "a": "A 20 ft container holds 33.2 m³ and a 40 ft holds 67.7 m³. A load never fills a container completely, so if your volume is more than about 85% of a size, go up one. Under about 15 m³, ask for shared-container (groupage) prices too."
+  },
+  {
+   "q": "Do I pay import duty on my household goods?",
+   "a": "Usually not, if you're moving to live there and meet the conditions, such as having owned and used the goods for a set time. The USA, Canada, the UK, the EU, Australia, Singapore and the UAE all have a relief for this. Alcohol, tobacco, commercial goods and usually vehicles are excluded."
+  },
+  {
+   "q": "Is international moving insurance worth it?",
+   "a": "Containers are handled many times between your old home and your new one. Insurance is usually a small percentage of the value you declare. Declare replacement value, check whether it covers door to door, and read what's excluded, such as items you pack yourself."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Shopping Abroad: Duty Free, Gifts, Household Items",
+   "publisher": "U.S. Customs and Border Protection",
+   "url": "https://www.cbp.gov/travel/us-citizens/know-before-you-go/shopping-abroad-duty-free-gifts-household-items",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Customs Duty Information (international visitors)",
+   "publisher": "U.S. Customs and Border Protection",
+   "url": "https://www.cbp.gov/travel/international-visitors/know-before-you-visit/customs-duty-information",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "CBP Form 3299 – Declaration for Free Entry of Unaccompanied Articles",
+   "publisher": "U.S. Customs and Border Protection",
+   "url": "https://www.cbp.gov/sites/default/files/2024-05/cbp_form_3299_0.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Importing a Motor Vehicle",
+   "publisher": "U.S. Customs and Border Protection",
+   "url": "https://www.cbp.gov/trade/basic-import-export/importing-car",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "BSF186 Personal Effects Accounting Document",
+   "publisher": "Canada Border Services Agency",
+   "url": "https://www.cbsa-asfc.gc.ca/publications/forms-formulaires/bsf186-eng.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Memorandum D2-2-1 Settlers' Effects (Tariff Item 9807.00.00)",
+   "publisher": "Canada Border Services Agency",
+   "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Transfer of residence to the UK",
+   "publisher": "GOV.UK (HMRC)",
+   "url": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Application for transfer of residence relief (ToR1)",
+   "publisher": "GOV.UK (HMRC)",
+   "url": "https://www.gov.uk/guidance/application-for-transfer-of-residence-relief-tor1",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Tax and Duty Manual – Permanent relief from payment of import charges",
+   "publisher": "Revenue (Irish Tax and Customs)",
+   "url": "https://www.revenue.ie/en/tax-professionals/tdm/customs/reliefs/permanent-relief-from-payment-of-import-charges.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Form C&E 1076",
+   "publisher": "Revenue (Irish Tax and Customs)",
+   "url": "https://www.revenue.ie/en/customs/individuals/customs/c-and-e-1076.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Form VRT TOR",
+   "publisher": "Revenue (Irish Tax and Customs)",
+   "url": "https://www.revenue.ie/en/vrt/documents/vrt/form-vrt-tor.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Moving to the Netherlands",
+   "publisher": "Douane (Netherlands Customs)",
+   "url": "https://www.douane.nl/en/themes/moving-personal-things-to-and-from-the-netherlands/moving-things-from-a-non-eu-country/moving-to-the-netherlands/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Transferring residence",
+   "publisher": "Zoll (German Customs)",
+   "url": "https://www.zoll.de/EN/Private-individuals/Staying-in-Germany/Transferring-residence/transferring-residence_node.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "0350 Customs declaration for personal property (translation aid)",
+   "publisher": "Zoll (German Customs)",
+   "url": "https://www.zoll.de/SharedDocs/Downloads/EN/FormulareMerkblaetter/Private-individuals/Staying-in-Germany/0350_2021_uebersetzungshilfe_en.pdf?__blob=publicationFile&v=6",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "DAIN Anexo 4 – Correlação franquias/isenções",
+   "publisher": "Autoridade Tributária e Aduaneira (info-aduaneiro)",
+   "url": "https://info-aduaneiro.portaldasfinancas.gov.pt/pt/informacao_aduaneira/STADA_Importacao_CAU/Documents/DAIN_v4_Anexo4_Correlacao_Franquias_Isencoes.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Pedir a isenção do imposto sobre veículos quando se vem morar para Portugal",
+   "publisher": "gov.pt",
+   "url": "https://www.gov.pt/servicos/pedir-a-isencao-do-imposto-sobre-veiculos-quando-se-vem-morar-para-portugal",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Unaccompanied Personal Effects",
+   "publisher": "Australian Border Force",
+   "url": "https://www.abf.gov.au/entering-and-leaving-australia/moving-to-australia/upe",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Moving to Australia or importing personal effects/household goods",
+   "publisher": "Department of Agriculture, Fisheries and Forestry",
+   "url": "https://www.agriculture.gov.au/biosecurity-trade/travelling/moving-immigrating",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Preparing your personal effects for shipment to Australia",
+   "publisher": "Department of Agriculture, Fisheries and Forestry",
+   "url": "https://www.agriculture.gov.au/biosecurity-trade/travelling/moving-immigrating/personal_effects",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Importing wooden and bamboo articles for personal use",
+   "publisher": "Department of Agriculture, Fisheries and Forestry",
+   "url": "https://www.agriculture.gov.au/biosecurity-trade/import/goods/timber/personal_imports_of_timber_and_wooden_related_articles",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Importing a road vehicle into Australia",
+   "publisher": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+   "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/importing-road-vehicle-australia",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Do I Qualify for GST Relief?",
+   "publisher": "Singapore Customs",
+   "url": "https://www.customs.gov.sg/personal-shipment/moving-to-singapore/do-i-qualify-for-gst-relief/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "What Goods Are Not Eligible for Relief?",
+   "publisher": "Singapore Customs",
+   "url": "https://www.customs.gov.sg/personal-shipment/moving-to-singapore/what-goods-are-not-eligible-for-relief/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Sending Unaccompanied Items",
+   "publisher": "Singapore Customs",
+   "url": "https://www.customs.gov.sg/personal-shipment/moving-to-singapore/sending-unaccompanied-items/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Import a vehicle",
+   "publisher": "Land Transport Authority (OneMotoring)",
+   "url": "https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/upfront-vehicle-costs/import-a-vehicle.html",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Customs Duty Exemptions",
+   "publisher": "Dubai Customs",
+   "url": "https://www.dubaicustoms.gov.ae/en/mobile/Pages/PermittedGoods.aspx",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Clearance of Personal Effects",
+   "publisher": "Dubai Customs",
+   "url": "https://www.dubaicustoms.gov.ae/en/eServices/ServicesForIndividuals/Pages/ClearanceOfPersonalEffects.aspx",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "GCC Unified Guide for Customs Procedures at First Points of Entry",
+   "publisher": "Abu Dhabi Customs",
+   "url": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/UnifiedGuide/GCC-Unifed-Guide.pdf",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Container Specification (PDF)",
+   "publisher": "Hapag-Lloyd",
+   "url": "https://www.hapag-lloyd.com/content/dam/website/downloads/local_info/HPL-CONTAINER_SPECIFICATION.pdf",
+   "sourceType": "THIRD_PARTY",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "40' Standard",
+   "publisher": "Hapag-Lloyd",
+   "url": "https://www.hapag-lloyd.com/en/services-information/cargo-fleet/container/40-standard.html",
+   "sourceType": "THIRD_PARTY",
+   "accessedOn": "2026-12-26"
+  },
+  {
+   "title": "Moving Overseas with Household Goods",
+   "publisher": "Military OneSource (U.S. Department of Defense)",
+   "url": "https://www.militaryonesource.mil/moving-pcs/living-oconus/how-to-get-your-household-goods-overseas/",
+   "sourceType": "OFFICIAL",
+   "accessedOn": "2026-12-26"
+  }
+ ],
+ "factCheckNotes": "Customs reliefs and conditions from each country's customs authority; container capacities from Hapag-Lloyd's container specification; room weight estimate from Military OneSource (US Department of Defense). No freight prices are given: they vary by route and week.",
+ "factCheck": {
+  "checkedOn": "2026-12-26",
+  "result": "PASS",
+  "unresolved": []
+ }
+}

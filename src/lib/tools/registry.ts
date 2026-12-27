@@ -38,6 +38,12 @@ export const TOOLS: ToolInfo[] = [
     description: "Check a rent against your country's official affordability benchmark, add up deposit and move-in costs, and see the legal deposit cap in 21 places.",
   },
   {
+    slug: "shipping-cost-calculator",
+    name: "Shipping Cost Calculator",
+    short: "Size your shipment, compare movers' quotes, check customs",
+    description: "Estimate the size of your shipment, see which container it fits, compare movers' quotes like for like and check the duty-free rules for your belongings in ten countries.",
+  },
+  {
     slug: "city-comparison",
     name: "City vs City Comparison",
     short: "Compare verified costs between two cities",

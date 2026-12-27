@@ -4,8 +4,10 @@ import { TOOLS } from "@/lib/tools/registry";
 import type { Cluster } from "@/lib/clusters";
 import { VISA_COUNTRIES } from "@/lib/tools/visa-finder";
 import { COUNTRIES } from "@/lib/tools/take-home";
+import { DESTINATIONS } from "@/lib/tools/shipping";
 
 const TAX_COUNTRIES = new Set(COUNTRIES.map((c) => c.slug));
+const SHIP_COUNTRIES = new Set(DESTINATIONS.map((d) => d.slug));
 
 /** The rent calculator's default place for each destination country. */
 const RENT_PLACE: Record<string, string> = {
@@ -44,6 +46,11 @@ export async function stageHelp(c: Pick<Cluster, "countries">, help: string[] | 
       const place = c.countries?.length === 1 ? RENT_PLACE[c.countries[0]] : undefined;
       link = toolLink("rent-affordability-calculator", "Rent affordability calculator");
       if (link && place) link = { ...link, href: `${link.href}?place=${place}` };
+    }
+    else if (type === "ship") {
+      const one = c.countries?.length === 1 ? c.countries[0] : null;
+      link = toolLink("shipping-cost-calculator", "Shipping cost calculator");
+      if (link && one && SHIP_COUNTRIES.has(one)) link = { ...link, href: `${link.href}?country=${one}` };
     }
     else if (type === "planner") link = { href: "/relocation-planner/", label: "Printable relocation planner", kind: "checklist" };
     else if (type === "get-help") link = { href: "/get-relocation-help/", label: "Get help with your move", kind: "help" };

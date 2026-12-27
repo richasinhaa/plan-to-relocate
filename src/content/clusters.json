@@ -72,6 +72,7 @@
       "name": "Making the move",
       "when": "before",
       "help": [
+        "ship",
         "checklist:packing-shipping-checklist",
         "checklist:moving-with-pets-checklist",
         "service:MOVERS"

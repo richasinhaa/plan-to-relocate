@@ -26,6 +26,7 @@ import {
   Search,
   Truck,
   Wallet,
+  Ship,
   type LucideIcon } from "lucide-react";
 import type { ServiceCategory } from "@prisma/client";
 import { Container, type CardImage } from "@/components/ui";
@@ -109,6 +110,7 @@ export default async function HomePage() {
     { href: "/tools/rent-affordability-calculator/", icon: KeyRound, label: "Rent affordability" },
     { href: "/tools/relocation-budget-planner/", icon: PiggyBank, label: "Relocation cost calculator" },
     { href: "/tools/salary-living-expense-calculator/", icon: Wallet, label: "Salary calculator" },
+    { href: "/tools/shipping-cost-calculator/", icon: Ship, label: "Shipping cost" },
     { href: "/tools/city-comparison/", icon: ArrowRightLeft, label: "City vs City" },
   ];
 

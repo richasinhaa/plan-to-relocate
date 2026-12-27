@@ -1,0 +1,491 @@
+{
+ "checkedOn": "2026-12-26",
+ "poundsPerRoom": 1000,
+ "customs": {
+  "united-states": {
+   "relief": "Duty-free household effects (HTSUS 9804.00.05) and personal effects",
+   "conditions": [
+    "Household effects acquired abroad: used abroad for at least 1 year (need not be continuous), not intended for another person or for sale",
+    "Clothing, jewellery, photo equipment, electronics and vehicles are personal effects, not household effects; duty usually waived on personal effects over 1 year old"
+   ],
+   "forms": [
+    "CBP Form 3299 (unaccompanied articles)"
+   ],
+   "excluded": [
+    "Vehicles (duty payable: cars 2.5%)",
+    "Alcohol and tobacco beyond small personal exemption"
+   ],
+   "car": "Must meet EPA emissions and DOT/NHTSA safety (FMVSS) standards unless ≥25 years old; file EPA 3520-1 and DOT HS-7; duty 2.5% cars, 25% trucks.",
+   "biosecurity": null,
+   "src": "us-cbp-household"
+  },
+  "canada": {
+   "relief": "Settlers' effects (tariff item 9807.00.00)",
+   "conditions": [
+    "Coming to establish residence for more than 12 months",
+    "Goods owned, possessed and used abroad before arrival (leased goods excluded)",
+    "List all goods incl. 'goods to follow' at first arrival (BSF186/186A); only listed goods to follow qualify",
+    "Goods sold/disposed of within 12 months of import become dutiable"
+   ],
+   "forms": [
+    "BSF186 Personal Effects Accounting Document",
+    "BSF186A list of goods"
+   ],
+   "excluded": [
+    "Business/commercial goods",
+    "Farm equipment and livestock",
+    "Leased or company vehicles",
+    "Alcohol above 1.14 L spirits or 1.5 L wine (must accompany you)",
+    "Tobacco above 200 cigarettes/50 cigars/200 g"
+   ],
+   "car": "Vehicles from outside US/Mexico generally only admissible if ≥15 years old (Transport Canada); must have been owned/used abroad and registered in settler's name.",
+   "biosecurity": "CBSA may inspect vehicles for soil contamination.",
+   "src": "ca-cbsa-bsf186"
+  },
+  "united-kingdom": {
+   "relief": "Transfer of Residence (ToR) relief",
+   "conditions": [
+    "Normally resident outside the UK for at least 12 consecutive months",
+    "Owned and used the goods for at least 6 months before moving",
+    "Import within 12 months of moving (multiple consignments OK)",
+    "Goods cannot be lent, used as security, hired out or transferred for 12 months"
+   ],
+   "forms": [
+    "ToR1 (ToR01) online application — prior HMRC approval; quote reference on import declaration (CPC 40 00 C01)"
+   ],
+   "excluded": [
+    "Alcohol and tobacco products",
+    "Commercial vehicles",
+    "Non-portable trade instruments",
+    "Goods from secondary/holiday homes"
+   ],
+   "car": "Private vehicles can be included under ToR; NOVA notification required, then register with DVLA.",
+   "biosecurity": null,
+   "src": "uk-tor"
+  },
+  "ireland": {
+   "relief": "Transfer of Residence relief (EU Reg. 1186/2009)",
+   "conditions": [
+    "Normal residence outside the EU for at least 12 continuous months",
+    "Goods possessed and used at former residence for at least 6 months",
+    "Import between 6 months before and 12 months after transfer (security if before)",
+    "Not hired out, lent, sold or disposed of for 12 months"
+   ],
+   "forms": [
+    "C&E 1076 (email to Revenue ~2 weeks before arrival)",
+    "VRT TOR for vehicles arriving alone"
+   ],
+   "excluded": [
+    "Alcoholic products",
+    "Tobacco and tobacco products",
+    "Commercial means of transport",
+    "Articles for trade/profession (except portable instruments of applied or liberal arts)"
+   ],
+   "car": "VRT relief on transfer of residence via form VRT TOR (6-month ownership test); otherwise VRT payable.",
+   "biosecurity": null,
+   "src": "ie-rev-tdm"
+  },
+  "netherlands": {
+   "relief": "Vrijstelling verhuisboedel (Transfer of Residence relief, EU Reg. 1186/2009)",
+   "conditions": [
+    "Lived outside the EU at least 12 consecutive months",
+    "Owned and used goods at least 6 months",
+    "Import within 12 months of settling",
+    "Not loaned, pledged, leased or transferred for 12 months"
+   ],
+   "forms": [
+    "Import declaration via removal company with signed inventory and BRP registration certificate"
+   ],
+   "excluded": [
+    "Alcohol products",
+    "Tobacco and tobacco products",
+    "Commercial vehicles",
+    "Non-portable professional materials"
+   ],
+   "car": "BPM declaration still required but BPM exemption on moving residence; motor vehicle tax (MRB) payable.",
+   "biosecurity": null,
+   "src": "nl-douane-moving"
+  },
+  "germany": {
+   "relief": "Übersiedlungsgut (Transfer of Residence relief, EU Reg. 1186/2009)",
+   "conditions": [
+    "Normal residence outside EU at least 12 months",
+    "Non-consumables used at least 6 months before move",
+    "Clear within 12 months of moving; early import allowed with undertaking to move within 6 months plus security",
+    "Not lent, pledged, hired out or transferred for 12 months"
+   ],
+   "forms": [
+    "Form 0350"
+   ],
+   "excluded": [
+    "Alcoholic products",
+    "Tobacco and tobacco products",
+    "Commercial means of transport",
+    "Articles for trade/profession (except portable instruments of applied or liberal arts)"
+   ],
+   "car": "Must have been registered in your name abroad; included in relief; German vehicle tax applies.",
+   "biosecurity": null,
+   "src": "de-zoll-tor"
+  },
+  "portugal": {
+   "relief": "Franquia de bens pessoais na transferência de residência (EU Reg. 1186/2009, code C01)",
+   "conditions": [
+    "residence outside EU ≥ 12 months",
+    "goods used ≥ 6 months",
+    "import within 12 months",
+    "no transfer for 12 months"
+   ],
+   "forms": [
+    "Customs declaration DAIN, procedure 40 with additional code C01"
+   ],
+   "excluded": [
+    "Alcoholic products",
+    "Tobacco and tobacco products",
+    "Commercial means of transport",
+    "Articles for trade/profession (except portable instruments of applied or liberal arts)"
+   ],
+   "car": "ISV (vehicle tax) exemption on transfer of residence: lived abroad ≥ 6 months, owned the vehicle ≥ 6 months; apply online at Portal das Finanças within 12 months of moving.",
+   "biosecurity": null,
+   "src": "pt-at-dain"
+  },
+  "australia": {
+   "relief": "Unaccompanied Personal Effects (UPE) concession",
+   "conditions": [
+    "Goods owned and used for 12 months or more before departure for duty/GST-free entry",
+    "Shipment arranged before arrival and connected with your travel"
+   ],
+   "forms": [
+    "B534 Unaccompanied Personal Effects Statement (legal declaration to ABF and DAFF)",
+    "Packing list, shipping documents"
+   ],
+   "excluded": [
+    "Alcohol and tobacco",
+    "Goods for commercial use"
+   ],
+   "car": "Import approval required before shipping (Road Vehicle Standards Act 2018): concessional RAV entry for personal imports — owned ≥ 12 months while overseas before arrival, apply within 6 months of arrival via ROVER; duty, GST, possibly LCT; asbestos-free.",
+   "biosecurity": "All UPE undergo DAFF biosecurity assessment. Clean and dry items that touched soil, plants, animals or water (garden furniture, tools, bikes, shoes); vacuum carpets; inspect wooden furniture for borer holes/frass and declare it as 'wooden'; no straw/sawdust packing; treatment at owner's cost (fumigation, heat, etc.).",
+   "src": "au-abf-upe"
+  },
+  "singapore": {
+   "relief": "GST relief on used household articles and personal effects (change of residence)",
+   "conditions": [
+    "Changing residence to Singapore (returning citizens/PRs and relocating foreigners)",
+    "Owned at least 3 months",
+    "Arrive within 6 months of first arrival",
+    "Not sold or disposed of within 3 months of import",
+    "Case-by-case"
+   ],
+   "forms": [
+    "Online GST relief application before goods arrive; agent obtains In-Non-Payment (GST Relief) permit"
+   ],
+   "excluded": [
+    "Intoxicating liquors",
+    "Tobacco products",
+    "Motor vehicles",
+    "Private aircraft, boats, yachts",
+    "Commercial goods"
+   ],
+   "car": "Used cars may be imported only if under 3 years old (counted from first registration); VITAS approval, COE needed, S$10,000 surcharge per imported used car, excise duty 20% of OMV.",
+   "biosecurity": "Pets require NParks/AVS approval first.",
+   "src": "sg-customs-relief"
+  },
+  "united-arab-emirates": {
+   "relief": "Customs exemption for used personal effects and household items (GCC Common Customs Law)",
+   "conditions": [
+    "Used items only (new items dutiable)",
+    "Quantity suited to furnishing a home, registered in the mover's name",
+    "Foreigners: proof of residence/work in GCC for at least 365 days (GCC guide)"
+   ],
+   "forms": [
+    "Passport/residence visa copy and written list of goods (Dubai Customs)"
+   ],
+   "excluded": [
+    "Means of transport of any kind",
+    "Goods of a special nature",
+    "Commercial quantities (5% duty)"
+   ],
+   "car": null,
+   "biosecurity": null,
+   "src": "ae-dxb-customs-exempt"
+  }
+ },
+ "containers": {
+  "20ft": {
+   "capacityM3": 33.2,
+   "maxPayloadKg": 30200,
+   "internalMm": {
+    "length": 5900,
+    "width": 2352,
+    "height": 2393
+   }
+  },
+  "40ft": {
+   "capacityM3": 67.7,
+   "maxPayloadKg": 28800,
+   "internalMm": {
+    "length": 12032,
+    "width": 2352,
+    "height": 2395
+   }
+  },
+  "40ftHighCube": {
+   "capacityM3": 76.3,
+   "maxPayloadKg": 28650,
+   "internalMm": {
+    "length": 12032,
+    "width": 2352,
+    "height": 2700
+   }
+  }
+ },
+ "sources": [
+  {
+   "id": "us-cbp-household",
+   "title": "Shopping Abroad: Duty Free, Gifts, Household Items",
+   "publisher": "U.S. Customs and Border Protection",
+   "url": "https://www.cbp.gov/travel/us-citizens/know-before-you-go/shopping-abroad-duty-free-gifts-household-items",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "us-cbp-duty",
+   "title": "Customs Duty Information (international visitors)",
+   "publisher": "U.S. Customs and Border Protection",
+   "url": "https://www.cbp.gov/travel/international-visitors/know-before-you-visit/customs-duty-information",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "us-cbp-3299",
+   "title": "CBP Form 3299 – Declaration for Free Entry of Unaccompanied Articles",
+   "publisher": "U.S. Customs and Border Protection",
+   "url": "https://www.cbp.gov/sites/default/files/2024-05/cbp_form_3299_0.pdf",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "us-cbp-car",
+   "title": "Importing a Motor Vehicle",
+   "publisher": "U.S. Customs and Border Protection",
+   "url": "https://www.cbp.gov/trade/basic-import-export/importing-car",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "ca-cbsa-bsf186",
+   "title": "BSF186 Personal Effects Accounting Document",
+   "publisher": "Canada Border Services Agency",
+   "url": "https://www.cbsa-asfc.gc.ca/publications/forms-formulaires/bsf186-eng.html",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "ca-cbsa-d2-2-1",
+   "title": "Memorandum D2-2-1 Settlers' Effects (Tariff Item 9807.00.00)",
+   "publisher": "Canada Border Services Agency",
+   "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "uk-tor",
+   "title": "Transfer of residence to the UK",
+   "publisher": "GOV.UK (HMRC)",
+   "url": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "uk-tor1",
+   "title": "Application for transfer of residence relief (ToR1)",
+   "publisher": "GOV.UK (HMRC)",
+   "url": "https://www.gov.uk/guidance/application-for-transfer-of-residence-relief-tor1",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "ie-rev-tdm",
+   "title": "Tax and Duty Manual – Permanent relief from payment of import charges",
+   "publisher": "Revenue (Irish Tax and Customs)",
+   "url": "https://www.revenue.ie/en/tax-professionals/tdm/customs/reliefs/permanent-relief-from-payment-of-import-charges.pdf",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "ie-rev-ce1076",
+   "title": "Form C&E 1076",
+   "publisher": "Revenue (Irish Tax and Customs)",
+   "url": "https://www.revenue.ie/en/customs/individuals/customs/c-and-e-1076.pdf",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "ie-rev-vrt-tor",
+   "title": "Form VRT TOR",
+   "publisher": "Revenue (Irish Tax and Customs)",
+   "url": "https://www.revenue.ie/en/vrt/documents/vrt/form-vrt-tor.pdf",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "nl-douane-moving",
+   "title": "Moving to the Netherlands",
+   "publisher": "Douane (Netherlands Customs)",
+   "url": "https://www.douane.nl/en/themes/moving-personal-things-to-and-from-the-netherlands/moving-things-from-a-non-eu-country/moving-to-the-netherlands/",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "de-zoll-tor",
+   "title": "Transferring residence",
+   "publisher": "Zoll (German Customs)",
+   "url": "https://www.zoll.de/EN/Private-individuals/Staying-in-Germany/Transferring-residence/transferring-residence_node.html",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "de-zoll-0350",
+   "title": "0350 Customs declaration for personal property (translation aid)",
+   "publisher": "Zoll (German Customs)",
+   "url": "https://www.zoll.de/SharedDocs/Downloads/EN/FormulareMerkblaetter/Private-individuals/Staying-in-Germany/0350_2021_uebersetzungshilfe_en.pdf?__blob=publicationFile&v=6",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "pt-at-dain",
+   "title": "DAIN Anexo 4 – Correlação franquias/isenções",
+   "publisher": "Autoridade Tributária e Aduaneira (info-aduaneiro)",
+   "url": "https://info-aduaneiro.portaldasfinancas.gov.pt/pt/informacao_aduaneira/STADA_Importacao_CAU/Documents/DAIN_v4_Anexo4_Correlacao_Franquias_Isencoes.pdf",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "pt-gov-isv",
+   "title": "Pedir a isenção do imposto sobre veículos quando se vem morar para Portugal",
+   "publisher": "gov.pt",
+   "url": "https://www.gov.pt/servicos/pedir-a-isencao-do-imposto-sobre-veiculos-quando-se-vem-morar-para-portugal",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "au-abf-upe",
+   "title": "Unaccompanied Personal Effects",
+   "publisher": "Australian Border Force",
+   "url": "https://www.abf.gov.au/entering-and-leaving-australia/moving-to-australia/upe",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "au-daff-moving",
+   "title": "Moving to Australia or importing personal effects/household goods",
+   "publisher": "Department of Agriculture, Fisheries and Forestry",
+   "url": "https://www.agriculture.gov.au/biosecurity-trade/travelling/moving-immigrating",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "au-daff-prep",
+   "title": "Preparing your personal effects for shipment to Australia",
+   "publisher": "Department of Agriculture, Fisheries and Forestry",
+   "url": "https://www.agriculture.gov.au/biosecurity-trade/travelling/moving-immigrating/personal_effects",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "au-daff-timber",
+   "title": "Importing wooden and bamboo articles for personal use",
+   "publisher": "Department of Agriculture, Fisheries and Forestry",
+   "url": "https://www.agriculture.gov.au/biosecurity-trade/import/goods/timber/personal_imports_of_timber_and_wooden_related_articles",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "au-dit-vehicle",
+   "title": "Importing a road vehicle into Australia",
+   "publisher": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+   "url": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/importing-road-vehicle-australia",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "sg-customs-relief",
+   "title": "Do I Qualify for GST Relief?",
+   "publisher": "Singapore Customs",
+   "url": "https://www.customs.gov.sg/personal-shipment/moving-to-singapore/do-i-qualify-for-gst-relief/",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "sg-customs-excluded",
+   "title": "What Goods Are Not Eligible for Relief?",
+   "publisher": "Singapore Customs",
+   "url": "https://www.customs.gov.sg/personal-shipment/moving-to-singapore/what-goods-are-not-eligible-for-relief/",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "sg-customs-unaccomp",
+   "title": "Sending Unaccompanied Items",
+   "publisher": "Singapore Customs",
+   "url": "https://www.customs.gov.sg/personal-shipment/moving-to-singapore/sending-unaccompanied-items/",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "sg-lta-import",
+   "title": "Import a vehicle",
+   "publisher": "Land Transport Authority (OneMotoring)",
+   "url": "https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/upfront-vehicle-costs/import-a-vehicle.html",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "ae-dxb-customs-exempt",
+   "title": "Customs Duty Exemptions",
+   "publisher": "Dubai Customs",
+   "url": "https://www.dubaicustoms.gov.ae/en/mobile/Pages/PermittedGoods.aspx",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "ae-dxb-customs-pe",
+   "title": "Clearance of Personal Effects",
+   "publisher": "Dubai Customs",
+   "url": "https://www.dubaicustoms.gov.ae/en/eServices/ServicesForIndividuals/Pages/ClearanceOfPersonalEffects.aspx",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "ae-gcc-guide",
+   "title": "GCC Unified Guide for Customs Procedures at First Points of Entry",
+   "publisher": "Abu Dhabi Customs",
+   "url": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/UnifiedGuide/GCC-Unifed-Guide.pdf",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  },
+  {
+   "id": "hl-spec",
+   "title": "Container Specification (PDF)",
+   "publisher": "Hapag-Lloyd",
+   "url": "https://www.hapag-lloyd.com/content/dam/website/downloads/local_info/HPL-CONTAINER_SPECIFICATION.pdf",
+   "accessedOn": "2026-12-26",
+   "sourceType": "THIRD_PARTY"
+  },
+  {
+   "id": "hl-40std",
+   "title": "40' Standard",
+   "publisher": "Hapag-Lloyd",
+   "url": "https://www.hapag-lloyd.com/en/services-information/cargo-fleet/container/40-standard.html",
+   "accessedOn": "2026-12-26",
+   "sourceType": "THIRD_PARTY"
+  },
+  {
+   "id": "us-mos-overseas",
+   "title": "Moving Overseas with Household Goods",
+   "publisher": "Military OneSource (U.S. Department of Defense)",
+   "url": "https://www.militaryonesource.mil/moving-pcs/living-oconus/how-to-get-your-household-goods-overseas/",
+   "accessedOn": "2026-12-26",
+   "sourceType": "OFFICIAL"
+  }
+ ]
+}

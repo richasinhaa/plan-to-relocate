@@ -23,6 +23,7 @@ const TOOL_MAGNET: Record<string, string> = {
   "where-should-i-move-quiz": "relocation-planner",
   "work-visa-finder": "job-offer-abroad-checklist",
   "take-home-pay-calculator": "job-offer-abroad-checklist",
+  "shipping-cost-calculator": "packing-shipping-checklist",
 };
 
 /** Metadata for a calculator page: the fact-checked content file's title and description when there is one. */
@@ -37,7 +38,7 @@ export function toolMetadata(tool: ToolInfo, fallbackTitle: string, noindex = fa
 }
 
 /** Tools that cite their sources as plain text, without links out. */
-const NO_OUTBOUND = new Set(["where-should-i-move-quiz", "work-visa-finder", "rent-affordability-calculator", "take-home-pay-calculator"]);
+const NO_OUTBOUND = new Set(["where-should-i-move-quiz", "work-visa-finder", "rent-affordability-calculator", "take-home-pay-calculator", "shipping-cost-calculator"]);
 
 export function ToolShell({ tool, children, how }: { tool: ToolInfo; children: ReactNode; how: ReactNode }) {
   const path = `/tools/${tool.slug}/`;
