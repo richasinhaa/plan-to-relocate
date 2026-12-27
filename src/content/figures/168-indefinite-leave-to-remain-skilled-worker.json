@@ -1,0 +1,205 @@
+{
+  "article": "168-indefinite-leave-to-remain-skilled-worker",
+  "figures": [
+    {
+      "label": "Current qualifying period",
+      "quote": "SW 21.1 asks for a continuous period of 5 years in the UK",
+      "value": "5 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-28",
+      "why": "Replaced by HC 791 from January 27, 2027"
+    },
+    {
+      "label": "Ten-year default from 2027",
+      "quote": "most Skilled Workers move to a ten-year qualifying period from January 27, 2027",
+      "value": "10 years from 27 Jan 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026-accessible",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-02-27",
+      "why": "Earned Settlement is being phased in through further rule changes"
+    },
+    {
+      "label": "Five-year salary threshold",
+      "quote": "only those paid at least £50,271 by their sponsor",
+      "value": "£50,271",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-02-27",
+      "why": "Threshold set in HC 791; may be revised in later Earned Settlement phases"
+    },
+    {
+      "label": "Earliest application",
+      "quote": "28 days before you complete 5 years",
+      "value": "28 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-01-28",
+      "why": "GOV.UK guide likely rewritten after January 27, 2027"
+    },
+    {
+      "label": "Absence limit",
+      "quote": "more than 180 days in any 12-month period",
+      "value": "180 days in any 12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-continuous-residence",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Appendix Continuous Residence can be amended by statement of changes"
+    },
+    {
+      "label": "Settlement salary general",
+      "quote": "at least £41,700 a year and at least the going rate",
+      "value": "£41,700",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-28",
+      "why": "Settlement salary table changes on January 27, 2027"
+    },
+    {
+      "label": "Settlement salary ISL",
+      "quote": "£33,400 for a job on the Immigration Salary List",
+      "value": "£33,400",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-01-28",
+      "why": "ISL closed January 1, 2027; table rewritten January 27, 2027"
+    },
+    {
+      "label": "Settlement salary pre-2024",
+      "quote": "£31,300 for people covered by the pre-April 4, 2024 transitional rules",
+      "value": "£31,300",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Can change with any statement of changes"
+    },
+    {
+      "label": "Settlement salary health education",
+      "quote": "£25,000 for listed health and education jobs",
+      "value": "£25,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Can change with any statement of changes"
+    },
+    {
+      "label": "Life in the UK Test fee",
+      "quote": "£50, paid each time you sit it",
+      "value": "£50",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/life-in-the-uk-test",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-08",
+      "why": "Home Office fees usually change in April"
+    },
+    {
+      "label": "Life in the UK Test format",
+      "quote": "24 questions in 45 minutes",
+      "value": "24 questions, 45 minutes",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/life-in-the-uk-test",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing test format"
+    },
+    {
+      "label": "Life in the UK pass mark",
+      "quote": "| Pass mark | 75% |",
+      "value": "75%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/life-in-the-uk-test",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing pass mark"
+    },
+    {
+      "label": "B2 English at settlement",
+      "quote": "applications made on or after March 26, 2027",
+      "value": "B2 from 26 Mar 2027",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-03-27",
+      "why": "New requirement takes effect March 26, 2027"
+    },
+    {
+      "label": "ILR fee",
+      "quote": "lists indefinite leave to remain at £3,226",
+      "value": "£3,226",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-08",
+      "why": "Home Office fees usually change in April"
+    },
+    {
+      "label": "Priority fees",
+      "quote": "£500 for priority (5 working days) or £1,000 for super priority",
+      "value": "£500 / £1,000",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-08",
+      "why": "Home Office fees usually change in April"
+    },
+    {
+      "label": "Decision time",
+      "quote": "within 6 months of your biometrics appointment",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Service standard can change"
+    },
+    {
+      "label": "Family fee example",
+      "quote": "£9,778 in total at December 2026 fees",
+      "value": "£9,778",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-08",
+      "why": "Own arithmetic on fees that usually change in April"
+    },
+    {
+      "label": "ILR lost after absence",
+      "quote": "more than 2 years at a time can end it",
+      "value": "2 years",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing rule"
+    },
+    {
+      "label": "Citizenship absences",
+      "quote": "no more than 450 days outside the UK in those 5 years and no more than 90 days",
+      "value": "450 / 90 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Set in nationality guidance; rarely changes"
+    },
+    {
+      "label": "Citizenship fee",
+      "quote": "The fee is £1,839",
+      "value": "£1,839",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+      "cadence": "SCHEDULED",
+      "nextCheck": "2027-04-08",
+      "why": "Home Office fees usually change in April"
+    }
+  ]
+}

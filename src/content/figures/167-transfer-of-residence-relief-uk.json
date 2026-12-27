@@ -1,0 +1,115 @@
+{
+  "article": "167-transfer-of-residence-relief-uk",
+  "figures": [
+    {
+      "label": "Residence outside UK",
+      "quote": "at least 12 consecutive months living outside the UK",
+      "value": "12 consecutive months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Relief condition in HMRC guidance; rarely changes"
+    },
+    {
+      "label": "Possession period",
+      "quote": "having each item in your possession for at least 6 months",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Relief condition in HMRC guidance; rarely changes"
+    },
+    {
+      "label": "Import window",
+      "quote": "import within 12 months of coming to live here",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Relief condition in HMRC guidance; rarely changes"
+    },
+    {
+      "label": "No lending or sale period",
+      "quote": "within 12 months of the date you moved",
+      "value": "12 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Relief condition in HMRC guidance; rarely changes"
+    },
+    {
+      "label": "Wedding gift limit",
+      "quote": "each wedding gift must be worth no more than £900 (GBP)",
+      "value": "£900",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HMRC can change the limit"
+    },
+    {
+      "label": "ToR customs procedure code",
+      "quote": "declares the goods under CPC 40 00 C01",
+      "value": "40 00 C01",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/application-for-transfer-of-residence-relief-tor1",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "Customs codes can change with CDS updates"
+    },
+    {
+      "label": "UK address proof age",
+      "quote": "Proof of your UK address, dated within the last 3 months",
+      "value": "3 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/application-for-transfer-of-residence-relief-tor1",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HMRC can change form evidence rules"
+    },
+    {
+      "label": "Non-UK address proof age",
+      "quote": "Proof of your non-UK address, dated within the last 6 months",
+      "value": "6 months",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/guidance/application-for-transfer-of-residence-relief-tor1",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "HMRC can change form evidence rules"
+    },
+    {
+      "label": "UK VAT standard rate",
+      "quote": "[standard rate of 20%](https://www.gov.uk/vat-rates) as of December 2026",
+      "value": "20%",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/vat-rates",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-04-06",
+      "why": "Set by Budget; can change"
+    },
+    {
+      "label": "NOVA deadline",
+      "quote": "tell HMRC within 14 days that the vehicle has arrived",
+      "value": "14 days",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/importing-vehicles-into-the-uk",
+      "cadence": "STABLE",
+      "nextCheck": "2027-12-27",
+      "why": "Long-standing HMRC deadline"
+    },
+    {
+      "label": "DVLA registration fee",
+      "quote": "a £55 fee in December 2026",
+      "value": "£55",
+      "asOf": "2026-12-27",
+      "sourceUrl": "https://www.gov.uk/importing-vehicles-into-the-uk/print",
+      "cadence": "IRREGULAR",
+      "nextCheck": "2027-06-27",
+      "why": "DVLA fee; changes occasionally"
+    }
+  ]
+}
