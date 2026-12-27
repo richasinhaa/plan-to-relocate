@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
+import { ChevronDown } from "lucide-react";
 import { compareCities, type Figure } from "@/lib/tools/city-compare";
 import type { Rate } from "@/lib/tools/currency";
 import { CATEGORY_LABELS } from "@/lib/site";
@@ -210,9 +211,13 @@ export function CityComparison({
       )}
 
       {ca && cb && (
-        <section aria-labelledby="cmp-sources" className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
-          <h2 id="cmp-sources" className="text-lg font-semibold">Where these figures come from</h2>
-          <p className="mt-1 text-sm text-slate-600">
+        <details className="group rounded-2xl border border-slate-200 bg-white">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-5 sm:p-6 [&::-webkit-details-marker]:hidden">
+            <h2 id="cmp-sources" className="text-lg font-semibold">Where these figures come from</h2>
+            <ChevronDown className="h-5 w-5 shrink-0 text-slate-400 transition group-open:rotate-180" aria-hidden />
+          </summary>
+          <div className="px-5 pb-5 sm:px-6 sm:pb-6">
+          <p className="text-sm text-slate-600">
             Sourced figures come from an official source: a government, statistics office, regulator or transit authority. Items marked
             &quot;est.&quot; are our approximate estimates and are not listed here.
           </p>
@@ -243,7 +248,8 @@ export function CityComparison({
               </div>
             ))}
           </div>
-        </section>
+          </div>
+        </details>
       )}
     </div>
   );

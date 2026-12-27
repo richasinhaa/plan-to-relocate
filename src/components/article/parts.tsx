@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AlertTriangle, BadgeCheck } from "lucide-react";
+import { AlertTriangle, BadgeCheck, ChevronDown } from "lucide-react";
 import type { Author, Source } from "@prisma/client";
 import { Badge } from "@/components/ui";
 import { formatDate } from "@/lib/format";
@@ -10,11 +10,16 @@ const SOURCE_TONE = { OFFICIAL: "official", THIRD_PARTY: "estimate", OWN_RESEARC
 export function SourcesList({ sources, plain = false }: { sources: Source[]; plain?: boolean }) {
   if (!sources.length) return null;
   return (
-    <section className="mt-12 rounded-3xl border border-slate-200/80 bg-white p-5 sm:p-6" aria-labelledby="sources">
-      <h2 id="sources" className="text-lg font-bold">Sources</h2>
-      <ol className="mt-3 space-y-3 text-sm">
+    <details className="group mt-12 rounded-3xl border border-slate-200/80 bg-white">
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-5 sm:p-6 [&::-webkit-details-marker]:hidden">
+        <h2 id="sources" className="text-lg font-bold">
+          Sources <span className="text-sm font-semibold text-slate-400">({sources.length})</span>
+        </h2>
+        <ChevronDown className="h-5 w-5 shrink-0 text-slate-400 transition group-open:rotate-180" aria-hidden />
+      </summary>
+      <ol className="space-y-3 px-5 pb-5 text-sm sm:px-6 sm:pb-6">
         {sources.map((s) => (
-          <li key={s.id} className="flex flex-col gap-1 sm:flex-row sm:items-start sm:gap-3">
+          <li key={s.id} className="flex flex-col items-start gap-1 sm:flex-row sm:gap-3">
             <Badge tone={SOURCE_TONE[s.sourceType]}>{SOURCE_LABEL[s.sourceType]}</Badge>
             <div>
               {plain ? (
@@ -29,7 +34,7 @@ export function SourcesList({ sources, plain = false }: { sources: Source[]; pla
           </li>
         ))}
       </ol>
-    </section>
+    </details>
   );
 }
 
