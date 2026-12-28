@@ -1,4 +1,5 @@
 import sharp from "sharp";
+import { inRenderQueue } from "@/lib/render-queue";
 import { prisma } from "@/lib/db";
 import { infographicFor } from "@/lib/infographics";
 import { renderInfographic } from "@/lib/infographic-image";
@@ -7,7 +8,8 @@ import { pillarBySlug } from "@/lib/site";
 export const dynamic = "force-dynamic";
 
 const cache = new Map<string, ArrayBuffer>();
-const KEEP = 60;
+// Every guide's image fits (a few hundred KB each), so each is drawn once per server start.
+const KEEP = 450;
 
 /** /infographic/<section>/<guide>.jpg (or .png): the guide's infographic as a 1000×1500 image, for published guides. */
 export async function GET(_req: Request, { params }: { params: Promise<{ pillar: string; file: string }> }) {
@@ -24,11 +26,16 @@ export async function GET(_req: Request, { params }: { params: Promise<{ pillar:
   const key = `${ext}|${info.pillar}/${slug}|${JSON.stringify(ig)}`;
   let body = cache.get(key);
   if (!body) {
-    const png = await (await renderInfographic(ig)).arrayBuffer();
-    if (ext === "jpg") {
-      const jpg = await sharp(Buffer.from(png)).jpeg({ quality: 88, mozjpeg: true }).toBuffer();
-      body = jpg.buffer.slice(jpg.byteOffset, jpg.byteOffset + jpg.byteLength) as ArrayBuffer;
-    } else body = png;
+    body = await inRenderQueue(async (): Promise<ArrayBuffer> => {
+      const hit = cache.get(key);
+      if (hit) return hit;
+      const png = await (await renderInfographic(ig)).arrayBuffer();
+      if (ext === "jpg") {
+        const jpg = await sharp(Buffer.from(png)).jpeg({ quality: 88, mozjpeg: true }).toBuffer();
+        body = jpg.buffer.slice(jpg.byteOffset, jpg.byteOffset + jpg.byteLength) as ArrayBuffer;
+      } else body = png;
+      return body!;
+    });
     cache.set(key, body);
     if (cache.size > KEEP) cache.delete(cache.keys().next().value!);
   }

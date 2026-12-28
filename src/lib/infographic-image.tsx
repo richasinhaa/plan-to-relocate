@@ -125,7 +125,10 @@ function Body({ ig, k }: { ig: Infographic; k: number }) {
     <div style={{ display: "flex", flexDirection: "column", gap: z(16) }}>
       {ig.items.map((c, i) => (
         <div key={i} style={{ display: "flex", alignItems: "flex-start", gap: z(20), background: "white", borderRadius: 22, padding: `${z(20)}px ${z(26)}px`, border: "2px solid #E2E8F0" }}>
-          <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: z(40), height: z(40), flexShrink: 0, borderRadius: 999, background: "#059669", color: "white", fontWeight: 700, fontSize: z(26) }}>✓</div>
+          <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: z(40), height: z(40), flexShrink: 0, borderRadius: 999, background: "#059669", color: "white" }}>
+            {/* A drawn tick: the fonts have no ✓, and Satori would fetch one from the web on every render. */}
+            <svg width={z(22)} height={z(22)} viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth={3.5} strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+          </div>
           <div style={{ display: "flex", fontWeight: 600, fontSize: fs, color: NAVY, lineHeight: 1.25, width: INNER - z(112) }}>{c.text}</div>
         </div>
       ))}

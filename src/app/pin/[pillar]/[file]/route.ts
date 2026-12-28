@@ -1,4 +1,5 @@
 import sharp from "sharp";
+import { inRenderQueue } from "@/lib/render-queue";
 import { prisma } from "@/lib/db";
 import { guideCountry } from "@/lib/guide-country";
 import { renderPin } from "@/lib/pin";
@@ -8,7 +9,8 @@ export const dynamic = "force-dynamic";
 
 // Recently made pins, so a page full of previews doesn't redraw the same image. A new title or photo makes a new key.
 const cache = new Map<string, ArrayBuffer>();
-const KEEP = 60;
+// Every guide's image fits (a few hundred KB each), so each is drawn once per server start.
+const KEEP = 450;
 
 /** /pin/<section>/<guide>.jpg (or .png): a 1000×1500 Pinterest image for a published guide. */
 export async function GET(_req: Request, { params }: { params: Promise<{ pillar: string; file: string }> }) {
@@ -29,11 +31,16 @@ export async function GET(_req: Request, { params }: { params: Promise<{ pillar:
   const key = `${ext}|${info.pillar}/${slug}|${a.title}|${a.featuredImageId ?? ""}|${country ?? ""}`;
   let body = cache.get(key);
   if (!body) {
-    const png = await (await renderPin({ title: a.title, category: info.title, country, imageId: a.featuredImageId })).arrayBuffer();
-    if (ext === "jpg") {
-      const jpg = await sharp(Buffer.from(png)).jpeg({ quality: 86, mozjpeg: true }).toBuffer();
-      body = jpg.buffer.slice(jpg.byteOffset, jpg.byteOffset + jpg.byteLength) as ArrayBuffer;
-    } else body = png;
+    body = await inRenderQueue(async (): Promise<ArrayBuffer> => {
+      const hit = cache.get(key);
+      if (hit) return hit;
+      const png = await (await renderPin({ title: a.title, category: info.title, country, imageId: a.featuredImageId })).arrayBuffer();
+      if (ext === "jpg") {
+        const jpg = await sharp(Buffer.from(png)).jpeg({ quality: 86, mozjpeg: true }).toBuffer();
+        body = jpg.buffer.slice(jpg.byteOffset, jpg.byteOffset + jpg.byteLength) as ArrayBuffer;
+      } else body = png;
+      return body!;
+    });
     cache.set(key, body);
     if (cache.size > KEEP) cache.delete(cache.keys().next().value!);
   }
