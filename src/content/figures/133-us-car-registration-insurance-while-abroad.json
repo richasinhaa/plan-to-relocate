@@ -23,7 +23,7 @@
     },
     {
       "label": "CA minimum liability",
-      "quote": "sets minimum liability at $30,000 for injury or death to one person, $60,000 for more than one person and $15,000",
+      "quote": "is set at $30,000 for injury or death to one person, $60,000 for more than one person and $15,000",
       "value": "$30k/$60k/$15k",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.dmv.ca.gov/portal/vehicle-registration/insurance-requirements/",
@@ -33,7 +33,7 @@
     },
     {
       "label": "CA address change deadline",
-      "quote": "Report your new address within 10 days",
+      "quote": "report your new address within 10 days",
       "value": "10 days",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.dmv.ca.gov/portal/vehicle-registration/vehicle-registration-renewal/",
@@ -63,7 +63,7 @@
     },
     {
       "label": "NY online renewal after expiry",
-      "quote": "allows online renewal before or up to one year after expiry",
+      "quote": "renew online before or up to one year after expiry",
       "value": "1 year",
       "asOf": "2026-12-22",
       "sourceUrl": "https://dmv.ny.gov/registration/renew-a-registration",
@@ -93,7 +93,7 @@
     },
     {
       "label": "TX minimum liability",
-      "quote": "sets minimum liability at 30/60/25",
+      "quote": "puts minimum liability at 30/60/25",
       "value": "$30k/$60k/$25k",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.tdi.texas.gov/pubs/consumer/cb020.html",
