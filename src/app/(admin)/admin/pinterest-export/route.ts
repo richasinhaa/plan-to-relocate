@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/db";
 import { can, currentUser } from "@/lib/auth";
 import { pinPath } from "@/lib/pin-links";
+import { infographicFor, infographicPath } from "@/lib/infographics";
 import { absoluteUrl, pillarInfo } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
@@ -25,6 +26,7 @@ export async function GET(req: Request) {
   const onlyWithImage = q.get("only") === "image";
   const since = q.get("since") ? new Date(q.get("since")!) : null;
   const part = Math.max(1, Number(q.get("part")) || 1);
+  const infographics = q.get("images") === "infographic";
 
   const articles = await prisma.article.findMany({
     where: {
@@ -38,25 +40,27 @@ export async function GET(req: Request) {
     skip: (part - 1) * MAX,
     take: MAX,
   });
-  const rows = articles.map((a) => {
+  const rows = articles.flatMap((a) => {
     const p = pillarInfo(a.pillar);
+    const ig = infographics ? infographicFor(a.pillar, a.slug) : null;
+    if (infographics && !ig) return [];
     const kw = a.keyword ? [a.keyword.keyword, ...a.keyword.secondary].slice(0, 8).join(", ") : "";
-    return [
-      a.title.slice(0, 100),
-      absoluteUrl(pinPath(p.slug, a.slug)),
+    return [[
+      (ig ? ig.title : a.title).slice(0, 100),
+      absoluteUrl(ig ? infographicPath(p.slug, a.slug) : pinPath(p.slug, a.slug)),
       perCategory ? `${prefix ? `${prefix} ` : ""}${p.title}` : board,
       "",
-      (a.metaDescription ?? a.title).slice(0, 500),
+      (ig ? `${ig.title}. From our guide: ${a.title}. ${a.metaDescription ?? ""}` : (a.metaDescription ?? a.title)).slice(0, 500),
       absoluteUrl(`/${p.slug}/${a.slug}/`),
       "",
       kw,
-    ];
+    ]];
   });
   const csv = [COLS.map(cell).join(","), ...rows.map((r) => r.map(cell).join(","))].join("\r\n");
   return new Response(csv, {
     headers: {
       "Content-Type": "text/csv; charset=utf-8",
-      "Content-Disposition": `attachment; filename="plantorelocate-pins${part > 1 ? `-part-${part}` : ""}.csv"`,
+      "Content-Disposition": `attachment; filename="plantorelocate-${infographics ? "infographics" : "pins"}${part > 1 ? `-part-${part}` : ""}.csv"`,
     },
   });
 }

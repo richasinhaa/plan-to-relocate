@@ -14,6 +14,9 @@ export const loadFonts = () =>
     readFile(path.join(process.cwd(), "src/assets/fonts/bricolage-grotesque-latin-800-normal.woff")).then((data) => ({ name: "Bricolage", data, weight: 800 as const, style: "normal" as const })),
     readFile(path.join(process.cwd(), "src/assets/fonts/inter-latin-600-normal.woff")).then((data) => ({ name: "Inter", data, weight: 600 as const, style: "normal" as const })),
     readFile(path.join(process.cwd(), "src/assets/fonts/inter-latin-700-normal.woff")).then((data) => ({ name: "Inter", data, weight: 700 as const, style: "normal" as const })),
+    // Extended Latin (₹ and other symbols the Latin subset lacks), used where a glyph is missing.
+    readFile(path.join(process.cwd(), "src/assets/fonts/inter-latin-ext-600-normal.woff")).then((data) => ({ name: "InterExt", data, weight: 600 as const, style: "normal" as const })),
+    readFile(path.join(process.cwd(), "src/assets/fonts/inter-latin-ext-700-normal.woff")).then((data) => ({ name: "InterExt", data, weight: 700 as const, style: "normal" as const })),
   ]));
 let logo: Promise<string> | null = null;
 export const loadLogo = () => (logo ??= readFile(path.join(process.cwd(), "public/brand/plantorelocate-wordmark-reversed.svg")).then((b) => `data:image/svg+xml;base64,${b.toString("base64")}`));

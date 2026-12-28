@@ -1,7 +1,9 @@
 import { AdminPage, Panel } from "@/components/admin/ui";
 import { PinterestIcon } from "@/components/article/engage";
 import { prisma } from "@/lib/db";
+import Link from "next/link";
 import { pinPath } from "@/lib/pin-links";
+import { infographicFor, infographicPath } from "@/lib/infographics";
 import { connection, pinterestConfigured } from "@/lib/pinterest";
 import { pillarInfo, PILLARS } from "@/lib/site";
 import { disconnectPinterest, pinMissing } from "../pinterest-actions";
@@ -11,9 +13,11 @@ const field = "mt-1 block w-full rounded-xl border border-slate-300 bg-white px-
 
 export default async function PinterestPage({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const sp = await searchParams;
+  const kind = sp.view === "infographic" ? "infographic" : "guide";
+  const cat = PILLARS.some((p) => p.slug === sp.cat) ? sp.cat : undefined;
   const [conn, pinned] = await Promise.all([
     connection(),
-    prisma.pinterestPin.groupBy({ by: ["articleId"], _count: { _all: true }, _max: { createdAt: true } }),
+    prisma.pinterestPin.groupBy({ by: ["articleId"], where: { kind }, _count: { _all: true }, _max: { createdAt: true } }),
   ]);
   const counts = new Map(pinned.map((r) => [r.articleId, { n: r._count._all, last: r._max.createdAt }]));
   const configured = pinterestConfigured();
@@ -24,26 +28,34 @@ export default async function PinterestPage({ searchParams }: { searchParams: Pr
   });
   const withImage = articles.filter((a) => a.featuredImageId).length;
   const parts = Math.ceil(articles.length / 200);
-  const notPinned = articles.filter((a) => !counts.has(a.id)).length;
+  // The cards shown: the guide pins, or the infographics (only guides that have one), optionally one category.
+  const pool = kind === "infographic" ? articles.filter((a) => infographicFor(a.pillar, a.slug)) : articles;
+  const shown = cat ? pool.filter((a) => pillarInfo(a.pillar).slug === cat) : pool;
+  const notPinned = pool.filter((a) => !counts.has(a.id)).length;
+  const what = kind === "infographic" ? "infographics" : "guides";
+  const tab = (active: boolean) => `rounded-full px-4 py-2 text-sm font-semibold ${active ? "bg-[#021E39] text-white" : "border border-slate-300 bg-white text-slate-700 hover:bg-slate-50"}`;
+  const chip = (active: boolean) => `rounded-full px-3 py-1.5 text-xs font-semibold ${active ? "bg-orange-600 text-white" : "bg-slate-100 text-slate-700 hover:bg-slate-200"}`;
+  const href = (v: string, c?: string) => `/admin/pinterest/?view=${v}${c ? `&cat=${c}` : ""}`;
   const btn = "inline-flex items-center justify-center gap-1.5 rounded-full bg-[#E60023] px-4 py-2 text-sm font-semibold text-white hover:bg-[#ad081b]";
   return (
     <AdminPage
       title="Pinterest"
-      intro="Every published guide has a tall Pinterest pin made automatically: its photo, its category and its title. Pinned from here, the pin title is the guide title, the description is the meta description and the board is the guide's category."
+      intro="Every published guide has two tall Pinterest images made automatically: the guide pin (its photo, category and title) and its infographic. Pinned from here, the board is the guide's category and the pin links to the guide."
     >
       {sp.error && <p className="mb-4 rounded-xl bg-red-50 px-4 py-3 text-sm text-red-800">{sp.error}</p>}
-      {sp.pinned && !sp.error && <p className="mb-4 rounded-xl bg-emerald-50 px-4 py-3 text-sm text-emerald-800">{sp.pinned === "1" ? "Pinned." : `${sp.pinned} guides pinned.`}</p>}
+      {sp.pinned && !sp.error && <p className="mb-4 rounded-xl bg-emerald-50 px-4 py-3 text-sm text-emerald-800">{sp.pinned === "1" ? "Pinned." : `${sp.pinned} ${what} pinned.`}</p>}
       {sp.connected && <p className="mb-4 rounded-xl bg-emerald-50 px-4 py-3 text-sm text-emerald-800">Pinterest connected.</p>}
 
       <Panel title="Pin straight to Pinterest" className="mb-8">
         {conn ? (
           <div className="flex flex-wrap items-center justify-between gap-3">
             <p className="text-sm text-slate-700">
-              Connected{conn.username ? <> as <strong>@{conn.username}</strong></> : ""}. <strong>Pin</strong> on a guide below makes the pin with its title, description and category board (the board is made if it doesn&apos;t exist). {notPinned} of {articles.length} guides not pinned yet.
+              Connected{conn.username ? <> as <strong>@{conn.username}</strong></> : ""}. <strong>Pin</strong> on a card below makes the pin with its title, description and category board (the board is made if it doesn&apos;t exist). {notPinned} of {pool.length} {what} not pinned yet.
             </p>
             <div className="flex flex-wrap gap-2">
               {notPinned > 0 && (
                 <form action={pinMissing}>
+                  <input type="hidden" name="kind" value={kind} />
                   <button className={btn}><PinterestIcon className="h-4 w-4 [&_path]:fill-white" /> Pin the next {Math.min(10, notPinned)} not pinned</button>
                 </form>
               )}
@@ -92,6 +104,12 @@ export default async function PinterestPage({ searchParams }: { searchParams: Pr
           <label className="text-sm font-medium">Board name (one board)
             <input name="board" defaultValue="Moving Abroad Guides" maxLength={60} className={field} />
           </label>
+          <label className="text-sm font-medium">Images
+            <select name="images" defaultValue={kind} className={field}>
+              <option value="guide">Guide pins</option>
+              <option value="infographic">Infographics</option>
+            </select>
+          </label>
           <label className="text-sm font-medium">Published since (optional)
             <input name="since" type="date" className={field} />
           </label>
@@ -108,18 +126,35 @@ export default async function PinterestPage({ searchParams }: { searchParams: Pr
         </form>
       </Panel>
 
-      <h2 className="mb-3 text-base font-semibold">{articles.length} pins</h2>
+      <div className="mb-3 flex flex-wrap items-center gap-2">
+        <Link href={href("guide", cat)} className={tab(kind === "guide")}>Guide pins ({articles.length})</Link>
+        <Link href={href("infographic", cat)} className={tab(kind === "infographic")}>Infographics ({articles.filter((a) => infographicFor(a.pillar, a.slug)).length})</Link>
+      </div>
+      <div className="mb-4 flex flex-wrap gap-1.5">
+        <Link href={href(kind)} className={chip(!cat)}>All categories</Link>
+        {PILLARS.map((p) => {
+          const n = pool.filter((a) => pillarInfo(a.pillar).slug === p.slug).length;
+          return n ? <Link key={p.slug} href={href(kind, p.slug)} className={chip(cat === p.slug)}>{p.title} ({n})</Link> : null;
+        })}
+      </div>
+      <h2 className="mb-3 text-base font-semibold">{shown.length} {kind === "infographic" ? "infographics" : "pins"}{cat ? ` in ${PILLARS.find((p) => p.slug === cat)?.title}` : ""}</h2>
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
-        {articles.map((a) => {
+        {shown.map((a) => {
           const p = pillarInfo(a.pillar);
-          const img = pinPath(p.slug, a.slug);
+          const ig = kind === "infographic" ? infographicFor(a.pillar, a.slug) : null;
+          const img = ig ? infographicPath(p.slug, a.slug) : pinPath(p.slug, a.slug);
           const c = counts.get(a.id);
           return (
             <div key={a.id} id={`g-${a.id}`} className="scroll-mt-24 overflow-hidden rounded-2xl border border-slate-200 bg-white">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={img} alt={a.title} loading="lazy" width={1000} height={1500} className="aspect-[2/3] w-full bg-slate-100 object-cover" />
-              <PinCardActions id={a.id} img={img} board={p.title} connected={Boolean(conn)} count={c?.n ?? 0} last={c?.last?.toISOString() ?? null} />
-              {!a.featuredImageId && <p className="px-2.5 pb-2.5 text-[11px] text-amber-700">No photo yet: add one for a better pin.</p>}
+              <img src={img} alt={ig ? `Infographic: ${ig.title}` : a.title} loading="lazy" width={1000} height={1500} className="aspect-[2/3] w-full bg-slate-100 object-cover" />
+              <div className="px-2.5 pt-2.5">
+                <span className="inline-block rounded-full bg-orange-50 px-2 py-0.5 text-[11px] font-semibold text-orange-700">{p.title}</span>
+                <p className="mt-1 line-clamp-2 text-xs font-medium text-slate-800">{ig ? ig.title : a.title}</p>
+                {ig && <p className="line-clamp-1 text-[11px] text-slate-500">From: {a.title}</p>}
+              </div>
+              <PinCardActions id={a.id} kind={kind} img={img} board={p.title} connected={Boolean(conn)} count={c?.n ?? 0} last={c?.last?.toISOString() ?? null} />
+              {!ig && !a.featuredImageId && <p className="px-2.5 pb-2.5 text-[11px] text-amber-700">No photo yet: add one for a better pin.</p>}
             </div>
           );
         })}
