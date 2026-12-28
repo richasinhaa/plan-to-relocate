@@ -799,3 +799,74 @@ model RenderedImage {
   body      Bytes
   createdAt DateTime @default(now())
 }
+
+/// A browser that agreed to receive web push notifications (src/lib/push.ts).
+model PushSubscriber {
+  id             String    @id @default(cuid())
+  endpoint       String    @unique
+  p256dh         String
+  auth           String
+  browser        String?
+  os             String?
+  device         String? // desktop | mobile | tablet
+  country        String? // ISO code from Cloudflare
+  language       String?
+  sourcePath     String? // page where they subscribed
+  isTester       Boolean   @default(false) // an admin's own browser, for test sends
+  active         Boolean   @default(true)
+  failures       Int       @default(0)
+  createdAt      DateTime  @default(now())
+  lastSeenAt     DateTime  @default(now())
+  unsubscribedAt DateTime?
+
+  @@index([active, createdAt])
+}
+
+/// One push notification sent (or to be sent) to subscribers.
+model PushCampaign {
+  id           String    @id @default(cuid())
+  title        String
+  body         String
+  url          String
+  icon         String?
+  image        String?
+  buttons      Json? // [{ title, url }], at most 2
+  target       Json? // { countries?: string[], devices?: string[], browsers?: string[] }
+  status       String    @default("DRAFT") // DRAFT | SCHEDULED | SENDING | SENT | CANCELLED
+  source       String    @default("manual") // manual | daily (the automatic guide of the day) | test
+  articleId    String?
+  token        String // checked on delivery/click reports so counts can't be faked
+  scheduledAt  DateTime?
+  startedAt    DateTime?
+  sentAt       DateTime?
+  cursor       String? // last subscriber id sent to, so a send resumes after a restart
+  total        Int       @default(0)
+  sent         Int       @default(0)
+  failed       Int       @default(0)
+  delivered    Int       @default(0)
+  clicked      Int       @default(0)
+  closed       Int       @default(0)
+  createdById  String?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([status, scheduledAt])
+  @@index([articleId])
+}
+
+/// Push settings and the site's VAPID keys (made on first use).
+model PushConfig {
+  id             String   @id @default("singleton")
+  vapidPublic    String
+  vapidPrivate   String
+  promptEnabled  Boolean  @default(true)
+  promptDelaySec Int      @default(10)
+  promptTitle    String   @default("Get new relocation guides first")
+  promptText     String   @default("A short note when there's a new guide, at most once a day. You can turn it off anytime.")
+  allowText      String   @default("Allow")
+  laterText      String   @default("Not now")
+  laterDays      Int      @default(3) // how long "Not now" hides the prompt
+  dailyAuto      Boolean  @default(true) // one automatic push a day: the newest guide not pushed yet
+  dailyAtMinute  Int      @default(270) // minute of the UTC day to send it (270 = 04:30 UTC = 10:00 in India)
+  updatedAt      DateTime @updatedAt
+}

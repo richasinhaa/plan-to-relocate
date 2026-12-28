@@ -19,6 +19,11 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // The notifications service worker must never be cached for long, or fixes would take days to reach browsers.
+        source: "/push-sw.js",
+        headers: [{ key: "Cache-Control", value: "no-cache" }, { key: "Service-Worker-Allowed", value: "/" }],
+      },
+      {
         source: "/brand/:file*",
         headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }],
       },

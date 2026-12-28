@@ -19,7 +19,7 @@ const local = (d: Date) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.
  * The date-time picker for scheduling: the browser's local time plus its UTC offset, so the server stores the
  * moment the editor meant. Defaults to tomorrow at 9:00 (or the current schedule).
  */
-export function ScheduleFields({ current }: { current?: string | null }) {
+export function ScheduleFields({ current, label = "Publish on" }: { current?: string | null; label?: string }) {
   const [tz, setTz] = useState("");
   const [value, setValue] = useState("");
   const [min, setMin] = useState("");
@@ -34,7 +34,7 @@ export function ScheduleFields({ current }: { current?: string | null }) {
     <>
       <input type="hidden" name="tz" value={tz} />
       <label className="flex flex-col gap-1 text-sm">
-        <span className="font-medium text-slate-700">Publish on</span>
+        <span className="font-medium text-slate-700">{label}</span>
         <input
           type="datetime-local"
           name="when"

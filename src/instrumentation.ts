@@ -16,13 +16,19 @@ export async function register() {
     }
   };
   g.__courseTimer = setInterval(run, 15 * 60_000);
-  // Scheduled articles: checked every minute.
+  // Scheduled articles and push notifications (including the guide of the day): checked every minute.
   const publishDue = async () => {
     try {
       const { publishDueArticles } = await import("@/lib/scheduled-publish");
       await publishDueArticles();
     } catch (err) {
       console.error("scheduled publish run failed", err);
+    }
+    try {
+      const { runPushQueue } = await import("@/lib/push");
+      await runPushQueue();
+    } catch (err) {
+      console.error("push run failed", err);
     }
   };
   setInterval(publishDue, 60_000);

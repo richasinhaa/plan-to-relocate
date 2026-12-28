@@ -11,6 +11,7 @@ import { Analytics } from "@/components/analytics";
 import { TrackClicks } from "@/components/track-clicks";
 import { JsonLd } from "@/components/json-ld";
 import { RomiChat } from "@/components/chat/romi-chat";
+import { PushPrompt } from "@/components/push-prompt";
 import { SITE_NAME, absoluteUrl } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
@@ -41,6 +42,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <AdsScript path={path} />
       <Analytics />
       <TrackClicks />
+      <PushPrompt />
       {/* The chat assistant appears only when an OpenAI API key is configured. */}
       {process.env.OPENAI_API_KEY && <RomiChat />}
       <JsonLd

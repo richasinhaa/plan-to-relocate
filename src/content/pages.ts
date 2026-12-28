@@ -205,7 +205,7 @@ No corrections have been logged yet. Significant corrections will be listed here
     slug: "privacy-policy",
     title: "Privacy policy",
     description: "What personal data PlanToRelocate collects, why, and the choices you have.",
-    updated: "2026-12-22",
+    updated: "2026-12-28",
     ads: false,
     body: `
 This policy explains how PlanToRelocate ("we", "us") handles personal data when you use plantorelocate.com.
@@ -222,6 +222,7 @@ PlanToRelocate is responsible for this website. You can contact us about privacy
 - **Comments.** If you comment on a guide, we keep the name you choose to show, your comment and a hashed version of your IP address (to limit spam). We don't ask for your email address. Comments are published only after we review them, and approved comments are public. To have your comment removed, use our [contact form](/contact/?topic=Privacy%20request) and include the page link.
 - **Likes.** If you mark a guide as helpful, we set a cookie (\`ptr_vid\`) holding a random ID so the site remembers your like and counts each browser once. We store only a hashed version of that ID, and it isn't linked to anything else about you.
 - **Security check on forms.** Our forms and comment box use Cloudflare Turnstile to tell people from automated spam. When you open a form, Cloudflare checks signals from your browser (such as browser and device characteristics and your IP address) and, only if it is unsure, asks you to tick a box. We receive only a pass or fail result. Cloudflare handles this data under its own [privacy policy](https://www.cloudflare.com/privacypolicy/) and does not use it for advertising.
+- **Browser notifications.** If you choose "Allow" for notifications, your browser gives us a subscription address at its push service (run by your browser maker, such as Google, Mozilla, Apple or Microsoft) and encryption keys, so we can send you notifications. We store those along with your browser, device type, country (from your connection), language and the page where you allowed them, and we count whether each notification arrived and was clicked, in totals per notification. We don't store your name, email or IP address for this. To stop notifications, turn them off for plantorelocate.com in your browser's site settings.
 - **Guide views.** We count how many times each guide is opened, read to the end and shared, as daily totals per guide. We set no cookie for this and store no IP address or other details about you.
 - **Usage data.** If analytics is enabled, Google Analytics 4 collects information about how the site is used, such as pages viewed, approximate location (country/region) and device type. We do not use it to identify you personally.
 - **Advertising.** Google AdSense may use cookies or similar technologies to show ads and measure their performance. Where required (including in the UK and EEA), ads are only personalised with your consent, which you can manage through the consent message shown on the site.
@@ -231,7 +232,7 @@ PlanToRelocate is responsible for this website. You can contact us about privacy
 ## Why we use it (legal basis)
 
 - To reply to you (legitimate interests).
-- To pass your help request to providers, and to send you email updates (your consent, which you can withdraw at any time).
+- To pass your help request to providers, and to send you email updates and browser notifications (your consent, which you can withdraw at any time).
 - To understand and improve the site (consent, where required, otherwise legitimate interests).
 - To show advertising that funds the site (consent for personalised ads where required).
 - To keep the site secure (legitimate interests).
@@ -242,7 +243,7 @@ We use service providers who process data on our behalf: Railway (hosting), Clou
 
 ## How long we keep it
 
-Messages and help requests are kept for as long as needed to deal with your request and then for up to two years. Email update sign-ups are kept until you unsubscribe. Comments stay on the page they were posted on until you ask us to remove them or we take them down; comments we don't publish are deleted, and those marked as spam are removed automatically after 30 days. Analytics data is kept according to the retention setting in Google Analytics (we use the shortest period that meets our needs). Server logs are kept for a short period by our hosting providers.
+Messages and help requests are kept for as long as needed to deal with your request and then for up to two years. Email update sign-ups are kept until you unsubscribe. Notification subscriptions are kept until you turn notifications off or your browser's push service tells us the subscription has ended. Comments stay on the page they were posted on until you ask us to remove them or we take them down; comments we don't publish are deleted, and those marked as spam are removed automatically after 30 days. Analytics data is kept according to the retention setting in Google Analytics (we use the shortest period that meets our needs). Server logs are kept for a short period by our hosting providers.
 
 ## Your rights
 
