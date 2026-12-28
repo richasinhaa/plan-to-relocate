@@ -10,6 +10,7 @@ import { currentUser, can } from "@/lib/auth";
 import { countInternalLinks } from "@/lib/admin";
 import { MIN_ARTICLE_WORDS, PILLARS, pillarInfo } from "@/lib/site";
 import { formatDate } from "@/lib/format";
+import { keywordHints, keywordProblems } from "@/lib/keyword-checks";
 import { markReviewed, saveArticle, transitionArticle } from "../actions";
 
 type Props = { params: Promise<{ id: string }>; searchParams: Promise<{ ok?: string; error?: string }> };
@@ -207,7 +208,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
               ]}
             />
           </Panel>
-          <Panel title="FAQs (optional)">
+          <Panel title="FAQs (at least 3)">
             <RowsEditor name="faqs" addLabel="Add question" initial={faqs} columns={[{ key: "q", label: "Question", width: "w-full" }, { key: "a", label: "Answer", type: "textarea", width: "w-full" }]} />
           </Panel>
         </div>
@@ -221,6 +222,17 @@ export default async function EditArticle({ params, searchParams }: Props) {
               <Field label="Meta title" name="metaTitle" defaultValue={a?.metaTitle} maxLength={60} hint="Up to 60 characters." />
               <TextArea label="Meta description" name="metaDescription" defaultValue={a?.metaDescription} rows={3} hint="Up to 155 characters." />
               <Checkbox label="Hide from search engines (noindex)" name="noindex" defaultChecked={a?.noindex} />
+              {a && (() => {
+                const k = { keyword: a.keyword?.keyword ?? null, title: a.title, metaTitle: a.metaTitle, metaDescription: a.metaDescription, body: a.body, faqs: a.faqs };
+                const notes = [...keywordProblems(k).map((x) => `Add ${x}.`), ...keywordHints(k)];
+                return notes.length ? (
+                  <ul className="list-disc space-y-1 rounded-lg bg-amber-50 p-3 pl-7 text-sm text-amber-900">
+                    {notes.map((n) => <li key={n}>{n}</li>)}
+                  </ul>
+                ) : a.keyword ? (
+                  <p className="rounded-lg bg-emerald-50 p-3 text-sm text-emerald-900">Keyword targeting checks pass: title, opening paragraph, meta description and FAQs.</p>
+                ) : null;
+              })()}
             </div>
           </Panel>
           <Panel title="People">

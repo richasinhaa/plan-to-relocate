@@ -8,6 +8,8 @@ import { prisma } from "@/lib/db";
 import { latestRates, notFoundOrRedirect } from "@/lib/data";
 import { CompareTable } from "@/components/compare-table";
 import { cityFigures } from "@/lib/tools/city-options";
+import { Faqs } from "@/components/article/parts";
+import { comparisonFaqs, faqJsonLd } from "@/lib/data-faqs";
 import { formatDate } from "@/lib/format";
 import { pageMetadata } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site";
@@ -56,6 +58,7 @@ export default async function ComparisonPage({ params }: Props) {
   const [figs, rates] = await Promise.all([cityFigures([c.cityA.slug, c.cityB.slug]), latestRates()]);
   const fa = figs.find((x) => x.slug === c.cityA.slug);
   const fb = figs.find((x) => x.slug === c.cityB.slug);
+  const faqs = fa && fb ? comparisonFaqs(fa, fb, rates) : [];
   return (
     <Container>
       <Breadcrumbs items={[{ name: "Compare", path: "/compare/" }, { name: `${c.cityA.name} vs ${c.cityB.name}`, path }]} />
@@ -81,16 +84,25 @@ export default async function ComparisonPage({ params }: Props) {
             <Prose markdown={sections[s.key]} />
           </section>
         ))}
+        <Faqs faqs={faqs} />
         <SourcesList sources={c.sources} />
         <Disclaimer>General information only. Not financial, tax, legal or immigration advice.</Disclaimer>
       </div>
+      {faqs.length > 0 && <JsonLd data={faqJsonLd(faqs)} />}
       <JsonLd
         data={{
           "@context": "https://schema.org",
           "@type": "Article",
           headline: `${c.cityA.name} vs ${c.cityB.name}`,
+          description: c.metaDescription ?? undefined,
           mainEntityOfPage: absoluteUrl(path),
+          datePublished: c.createdAt.toISOString(),
           dateModified: (c.lastSubstantiveAt ?? c.updatedAt).toISOString(),
+          inLanguage: "en-US",
+          about: [{ "@type": "City", name: c.cityA.name }, { "@type": "City", name: c.cityB.name }],
+          author: { "@type": "Organization", name: "PlanToRelocate", url: absoluteUrl("/about/") },
+          publisher: { "@type": "Organization", name: "PlanToRelocate", logo: { "@type": "ImageObject", url: absoluteUrl("/android-chrome-512x512.png") } },
+          citation: c.sources.length ? c.sources.map((s) => s.url) : undefined,
         }}
       />
     </Container>
