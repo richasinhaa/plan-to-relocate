@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Dublin average rent, new tenancies (RTB Q2 2026)",
-      "quote": "the average new Dublin letting was €2,449 a month",
+      "quote": "A new Dublin letting averaged €2,449 a month in the second quarter of 2026, which is €441 more than people in long-running tenancies were paying.",
       "value": "€2,449",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.esri.ie/publications/the-rtb-rent-index-q2-2026",
@@ -43,7 +43,7 @@
     },
     {
       "label": "National rent rise where tenancy changed",
-      "quote": "rents rose by 24.5% on average in properties where the tenancy changed",
+      "quote": "rents went up by 24.5% on average when a property changed tenancy",
       "value": "24.5%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.esri.ie/publications/the-rtb-rent-index-q2-2026",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Dublin City new-tenancy average rent",
-      "quote": "Dublin City recorded the highest new-tenancy average of any city in the report, at €2,384",
+      "quote": "Of all the cities in the report, Dublin City had the highest new-tenancy average, at €2,384.",
       "value": "€2,384",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.esri.ie/publications/the-rtb-rent-index-q2-2026",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Irish standard rate band, single person",
-      "quote": "standard rate band of €44,000 at 20%, with the balance at 40%",
+      "quote": "your first €44,000 is taxed at 20% and the rest at 40% in 2026",
       "value": "€44,000 at 20%, 40% above",
       "asOf": "2026-01-01",
       "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Married two-income standard rate band",
-      "quote": "a band of €53,000 plus an increase of up to €35,000",
+      "quote": "For a married couple or civil partners with two incomes, the band is €53,000 plus an increase of up to €35,000, capped at the lower earner's income.",
       "value": "€53,000 + up to €35,000",
       "asOf": "2026-01-01",
       "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
@@ -93,7 +93,7 @@
     },
     {
       "label": "USC bands and rates",
-      "quote": "0.5% on the first €12,012, 2% on the next €16,688, 3% on the next €41,344 and 8% on the balance",
+      "quote": "0.5% on your first €12,012, 2% on the next €16,688, 3% on the next €41,344 and 8% on anything above.",
       "value": "0.5%/2%/3%/8%",
       "asOf": "2026-01-01",
       "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/usc/standard-rates-thresholds.aspx",
@@ -113,7 +113,7 @@
     },
     {
       "label": "PRSI weekly exemption threshold",
-      "quote": "employees earning €352 or less a week exempt",
+      "quote": "if you earn €352 or less a week, you're exempt",
       "value": "€352 a week",
       "asOf": "2026-12-21",
       "sourceUrl": "https://lawsociety.ie/taxation/universal-social-charge-and-prsi",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Rent Tax Credit",
-      "quote": "Rent Tax Credit of up to €1,000 for a single person in 2026 and up to €2,000 for a jointly assessed couple",
+      "quote": "Revenue's chart also shows a Rent Tax Credit of up to €1,000 for a single person in 2026, and up to €2,000 for a jointly assessed couple.",
       "value": "up to €1,000 / €2,000",
       "asOf": "2026-01-01",
       "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Irish average weekly earnings (CSO Q3 2026)",
-      "quote": "put average weekly earnings at €1,032.46 in Q3 2026 (preliminary), up 3.7% on a year earlier",
+      "quote": "Average weekly earnings were €1,032.46 in Q3 2026 (preliminary), 3.7% higher than a year before",
       "value": "€1,032.46",
       "asOf": "2026-12-07",
       "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-elcq/earningsandlabourcostsq22026finalq32026preliminaryestimates/",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Irish CPI annual inflation",
-      "quote": "rose 4.2% in the year to November 2026",
+      "quote": "In the year to November 2026, the [Consumer Price Index](https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/) went up 4.2%, while the housing, water, electricity,",
       "value": "4.2%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Housing, energy and fuels inflation",
-      "quote": "the housing, water, electricity, gas and other fuels division rose 10.2%",
+      "quote": "the housing, water, electricity, gas and other fuels division jumped 10.2%",
       "value": "10.2%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/",

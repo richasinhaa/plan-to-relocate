@@ -33,7 +33,7 @@
     },
     {
       "label": "Ejari needed to open a DEWA account",
-      "quote": "Registration is compulsory to connect water and electricity.",
+      "quote": "Water and electricity can't be connected without that registration.",
       "value": "rule",
       "asOf": "2026-10-27",
       "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Broker commission up to 5%",
-      "quote": "u.ae says some brokers charge commission of up to 5% of the total rent.",
+      "quote": "Some brokers charge commission of up to 5% of the total rent, according to u.ae.",
       "value": "up to 5%",
       "asOf": "2026-10-27",
       "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Dubai housing fee",
-      "quote": "Add the 5% housing fee, utilities and one-off costs to the rent",
+      "quote": "allow for the 5% housing fee, utilities and one-off costs",
       "value": "5%",
       "asOf": "2026-10-27",
       "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Flexi Rent monthly/quarterly payment pilot",
-      "quote": "a pilot in which participating landlords and managers offer monthly, quarterly or semi-annual payment plans on eligible units",
+      "quote": "pilot has let participating landlords and managers offer monthly, quarterly or semi-annual payment plans on eligible units.",
       "value": "rule",
       "asOf": "2026-06-23",
       "sourceUrl": "https://dubailand.gov.ae/en/news-media/dubai-land-department-launches-flexi-rent-initiative-and-strengthens-strategic-partnerships-to-advance-rental-market-accessibility/",
@@ -83,7 +83,7 @@
     },
     {
       "label": "90-day notice to change terms on renewal",
-      "quote": "must give notice at least 90 days before the contract expires",
+      "quote": "needs to give notice at least 90 days before the contract expires",
       "value": "90 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://dubailand.gov.ae/media/1omljeok/legislation_en.pdf",
@@ -93,7 +93,7 @@
     },
     {
       "label": "12 months' eviction notice at lease end",
-      "quote": "the landlord must give 12 months' notice through a notary public or registered post",
+      "quote": "you're owed 12 months' notice through a notary public or registered post",
       "value": "12 months",
       "asOf": "2026-12-21",
       "sourceUrl": "https://dubailand.gov.ae/media/1omljeok/legislation_en.pdf",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Security deposit amount not fixed by law",
-      "quote": "sets no amount; it is whatever your contract says",
+      "quote": "sets no amount; it's whatever your contract says",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://dubailand.gov.ae/media/1omljeok/legislation_en.pdf",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Smart Rental Index coverage and annual update",
-      "quote": "It rates individual buildings by construction quality, location, services and other features, and is updated annually.",
+      "quote": "Updated every year, it rates individual buildings by construction quality, location, services and other features, and according to its",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://dubailand.gov.ae/media/thwlcxn4/smart_rental_index_en.pdf",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Shared-housing permit requirement (Law No. 4 of 2026)",
-      "quote": "requires a permit for any unit used for shared housing",
+      "quote": "any unit used for shared housing needs a permit",
       "value": "rule",
       "asOf": "2026-03-11",
       "sourceUrl": "https://mediaoffice.ae/en/news/2026/march/11-03/mohammed-bin-rashid-issues-law-regulating-the-management",
@@ -143,7 +143,7 @@
     },
     {
       "label": "RDC first-instance decision deadline",
-      "quote": "first-instance tribunals must decide within 30 days of receiving the file",
+      "quote": "first-instance tribunals get 30 days from receiving the file to reach a decision",
       "value": "30 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://dubailand.gov.ae/media/1omljeok/legislation_en.pdf",
@@ -153,7 +153,7 @@
     },
     {
       "label": "RDC appeal deadline and final-judgment threshold",
-      "quote": "appeals must be filed within 15 days, and judgments in rent claims under AED 100,000 are generally final",
+      "quote": "you have 15 days to file an appeal, and judgments in rent claims under AED 100,000 are generally final",
       "value": "15 days / AED 100,000",
       "asOf": "2026-12-21",
       "sourceUrl": "https://dubailand.gov.ae/media/1omljeok/legislation_en.pdf",
@@ -163,7 +163,7 @@
     },
     {
       "label": "RDC filing fee and caps",
-      "quote": "puts the filing fee at 3.5% of annual rent, capped at AED 15,000 for financial claims and AED 20,000 for eviction or renewal claims",
+      "quote": "Filing a claim costs 3.5% of annual rent, capped at AED 15,000 for financial claims and AED 20,000 for eviction or renewal claims, according to the DLD-hosted guide [Know Your",
       "value": "3.5% / AED 15,000 / AED 20,000",
       "asOf": "2017-01-01",
       "sourceUrl": "https://dubailand.gov.ae/media/wlzmuycr/know_your_rights.pdf",

@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "RTB Rent Index: Dublin county new-tenancy average rent",
-      "quote": "new Dublin tenancies averaged EUR 2,449 a month",
+      "quote": "New Dublin tenancies averaged EUR 2,449 a month",
       "value": "€2,449",
       "asOf": "2026-12-03",
       "sourceUrl": "https://www.esri.ie/system/files/publications/RIQ22026.pdf",
@@ -13,7 +13,7 @@
     },
     {
       "label": "Average rent of existing Dublin tenancies",
-      "quote": "against €2,008 for tenancies already running",
+      "quote": "compared with €2,008 for tenancies already running",
       "value": "€2,008",
       "asOf": "2026-12-03",
       "sourceUrl": "https://www.esri.ie/publications/the-rtb-rent-index-q2-2026",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Repeat Rent Index: change on new vs continuing tenancy",
-      "quote": "rents rose 24.5% where the tenancy changed hands and 1.0% where the same tenant stayed",
+      "quote": "rents went up 24.5% when the tenancy changed hands, but just 1.0% when the same tenant stayed put",
       "value": "24.5% / 1.0%",
       "asOf": "2026-12-03",
       "sourceUrl": "https://www.esri.ie/system/files/publications/RIQ22026.pdf",
@@ -83,7 +83,7 @@
     },
     {
       "label": "National rent cap: 2% or CPI, whichever is lower",
-      "quote": "can rise by no more than 2% or the rate of inflation measured by the Consumer Price Index (CPI), whichever is lower",
+      "quote": "it can't go up by more than 2% or the rate of inflation measured by the Consumer Price Index (CPI), whichever is lower",
       "value": "2%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://rtb.ie/renting/setting-and-reviewing-private-rents/",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Market rent reset rules for new tenancies",
-      "quote": "For tenancies created from 1 March 2026, a landlord may set the rent at market level when a new tenancy begins",
+      "quote": "For tenancies created from 1 March 2026, they can set it when a new tenancy begins",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://rtb.ie/renting/rental-law-changes-from-1-march/",
@@ -133,7 +133,7 @@
     },
     {
       "label": "New apartments exempt from 2% cap",
-      "quote": "where construction started from 10 June 2025, increases follow CPI with no 2% cap",
+      "quote": "if construction started from 10 June 2025, increases track CPI without the 2% cap.",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://rtb.ie/renting/setting-and-reviewing-private-rents/",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Rent increase notice period",
-      "quote": "at least 90 days' notice of an increase",
+      "quote": "You're owed at least 90 days' notice of any increase",
       "value": "90 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://rtb.ie/renting/rights-responsibilities/tenant-rights-responsibilities/",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Rent review notice to RTB deadline",
-      "quote": "must send a copy of the rent review notice to the RTB within 7 days",
+      "quote": "your landlord has to send the RTB a copy of the rent review notice within 7 days",
       "value": "7 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://rtb.ie/renting/rights-responsibilities/tenant-rights-responsibilities/",
@@ -163,7 +163,7 @@
     },
     {
       "label": "Upfront payment limit (section 19B)",
-      "quote": "a landlord can ask for no more than a deposit of up to one month's rent and an advance payment of rent of up to one month",
+      "quote": "the most you can be asked for is a deposit of up to one month's rent plus up to one month's rent in advance",
       "value": "1 month + 1 month",
       "asOf": "2026-12-21",
       "sourceUrl": "https://revisedacts.lawreform.ie/eli/2004/act/27/revised/en/html",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Tenancy registration deadline",
-      "quote": "the landlord must register within one month of the tenancy starting and again every year on the anniversary",
+      "quote": "the landlord has one month from the start of the tenancy to register it, and does so again every year on the anniversary",
       "value": "1 month",
       "asOf": "2026-12-21",
       "sourceUrl": "https://rtb.ie/register-tenancies/register-a-tenancy/when-to-register/",
@@ -183,7 +183,7 @@
     },
     {
       "label": "RTB registration fee",
-      "quote": "is €40 a year, paid by the landlord, with a late fee of €10 for each month it is late",
+      "quote": "is €40 a year, paid by the landlord, with a late fee of €10 for each month it's late",
       "value": "€40 / €10",
       "asOf": "2026-12-21",
       "sourceUrl": "https://rtb.ie/register-tenancies/register-a-tenancy/registration-fees/",
@@ -203,7 +203,7 @@
     },
     {
       "label": "Rent Tax Credit requires RTB registration",
-      "quote": "where a tenancy must be registered with the RTB and is not, you cannot claim",
+      "quote": "is that if a tenancy needs to be registered with the RTB and isn't, you can't claim.",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-credit/qualifying-conditions.aspx",
@@ -213,7 +213,7 @@
     },
     {
       "label": "Security of tenure after six months",
-      "quote": "You gain security of tenure after six continuous months in the home without a valid Notice of Termination.",
+      "quote": "Stay six continuous months in the home without a valid Notice of Termination and you gain security of tenure",
       "value": "6 months / 6 years",
       "asOf": "2026-12-21",
       "sourceUrl": "https://rtb.ie/renting/rental-law-changes-from-1-march/",
@@ -223,7 +223,7 @@
     },
     {
       "label": "HAP requires social housing eligibility",
-      "quote": "To qualify you must first be [eligible for social housing support]",
+      "quote": "You'll only qualify if you're [eligible for social housing support]",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.hap.ie/whatishap/",

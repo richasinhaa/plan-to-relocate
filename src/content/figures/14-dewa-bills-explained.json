@@ -73,7 +73,7 @@
     },
     {
       "label": "DEWA meter service charges",
-      "quote": "meter service charges of AED 5 to AED 35 a month for electricity, depending on meter type, and AED 5 to AED 7 for water",
+      "quote": "put the meter service charge at AED 5 to AED 35 a month for electricity, depending on your meter type, and AED 5 to AED 7 for water",
       "value": "AED 5–35 / AED 5–7",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.propertyfinder.ae/blog/dewa-calculator/",
@@ -83,7 +83,7 @@
     },
     {
       "label": "DEWA fuel surcharge",
-      "quote": "EGSH reports AED 0.06 (6 fils) per kWh and AED 1.10 per m³ for October 2026",
+      "quote": "For October 2026, EGSH reports AED 0.06 (6 fils) per kWh and AED 1.10 per m³, matching Property Finder's figures for late 2026.",
       "value": "AED 0.06/kWh; AED 1.10/m³",
       "asOf": "2026-12-21",
       "sourceUrl": "https://egsh.ae/insights/dewa-bill-explained",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Dubai Municipality fees exempt from VAT",
-      "quote": "DEWA's VAT guidance excludes the Dubai Municipality fees",
+      "quote": "the Dubai Municipality fees fall outside DEWA's VAT guidance",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://egsh.ae/insights/dewa-bill-explained",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Dubai housing fee",
-      "quote": "tenants in Dubai pay Dubai Municipality a housing fee of 5% of the yearly rent",
+      "quote": "You'll pay Dubai Municipality 5% of your yearly rent",
       "value": "5% of annual rent",
       "asOf": "2026-12-21",
       "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
@@ -153,7 +153,7 @@
     },
     {
       "label": "DEWA account set up via Ejari",
-      "quote": "once your Ejari is issued, DEWA emails a new account number, security deposit details and a payment link",
+      "quote": "as soon as your Ejari is issued, DEWA emails you a new account number, security deposit details and a payment link",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://u.ae/en/information-and-services/housing/public-utilities",

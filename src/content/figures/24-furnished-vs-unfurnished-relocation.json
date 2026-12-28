@@ -33,7 +33,7 @@
     },
     {
       "label": "England fire-safe furniture duty",
-      "quote": "make sure the furniture and furnishings they supply are fire safe",
+      "quote": "a landlord does supply furniture, GOV.UK says it's their job to [keep the furniture and furnishings they supply fire safe](https://www.gov.uk/private-renting/your-landlords-safety-responsibilities),",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/private-renting/your-landlords-safety-responsibilities",
@@ -53,7 +53,7 @@
     },
     {
       "label": "England: no charge for inventory",
-      "quote": "a landlord cannot make you pay for an inventory service",
+      "quote": "That same guidance says you can't be made to pay for an inventory service, and any damages claim has to reflect real losses, with normal wear and tear allowed for.",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Netherlands service-cost categories from 2027",
-      "quote": "for contracts signed from 1 January 2027 landlords may pass on at most eight types of service cost",
+      "quote": "For contracts signed from 1 January 2027, landlords can pass on no more than eight types of service cost, and one of them is the use of furniture, appliances and other loose items like curtains,",
       "value": "8 types",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/woning-huren/waarom-betaal-ik-servicekosten-en-kosten-voor-gas-water-en-elektriciteit",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Netherlands temporary contracts limited",
-      "quote": "temporary contracts of up to two years are allowed only in listed situations",
+      "quote": "temporary contracts of up to two years are only allowed in listed situations, like students renting for their studies.",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/huurwoning-zoeken/wanneer-kan-ik-tijdelijk-huren",
@@ -103,7 +103,7 @@
     },
     {
       "label": "NSW condition report return deadline",
-      "quote": "return a copy within seven days of getting the keys",
+      "quote": "You add your side, photos are a big help, and send a copy back within seven days of getting the keys.",
       "value": "7 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
@@ -113,7 +113,7 @@
     },
     {
       "label": "NSW bond cap",
-      "quote": "The bond is capped at four weeks' rent and held by NSW Fair Trading",
+      "quote": "Your bond is capped at four weeks' rent and held by NSW Fair Trading through [Rental Bonds",
       "value": "4 weeks' rent",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/rental-bonds-online-for-tenants",
@@ -123,7 +123,7 @@
     },
     {
       "label": "England tenant notice on periodic tenancy",
-      "quote": "the most notice a landlord can require from you is two months",
+      "quote": "with no end date, and according to the [printable guide](https://www.gov.uk/assured-periodic-tenancies-tenants/print), two months is the most notice a landlord can ask you to give.",
       "value": "2 months",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants/print",
@@ -133,7 +133,7 @@
     },
     {
       "label": "UK transfer of residence relief conditions",
-      "quote": "if you have lived outside the UK for at least 12 consecutive months, import the goods within 12 months of arriving, and have had them for at least six months before moving",
+      "quote": "personal belongings, provided you've lived outside the UK for at least 12 consecutive months, import the goods within 12 months of arriving, and have owned them for at least six months before moving.",
       "value": "12 months / 12 months / 6 months",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",

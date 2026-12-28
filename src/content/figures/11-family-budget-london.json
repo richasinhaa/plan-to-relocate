@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "ONS average private rent, London (all sizes)",
-      "quote": "average private rent in London of £2,351 a month in November 2026",
+      "quote": "[average private rent in London at £2,351 a month in November 2026]",
       "value": "£2,351",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
@@ -23,7 +23,7 @@
     },
     {
       "label": "ONS 2-bed rent, Ealing / Lewisham / Croydon",
-      "quote": "a two-bedroom home averaged £2,052 in Ealing, £1,808 in Lewisham and £1,592 in Croydon",
+      "quote": "A two-bedroom home in the same dataset averaged £2,052 in Ealing, £1,808 in Lewisham and £1,592 in Croydon",
       "value": "£2,052 / £1,808 / £1,592",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics",
@@ -33,7 +33,7 @@
     },
     {
       "label": "ONS average rent, Kensington and Chelsea",
-      "quote": "Kensington and Chelsea, the most expensive local area in the UK, averaged £3,759 across all sizes",
+      "quote": "Kensington and Chelsea, the UK's priciest local area, averaged £3,759 across all sizes",
       "value": "£3,759",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics",
@@ -43,7 +43,7 @@
     },
     {
       "label": "London average Band D Council Tax",
-      "quote": "average area Band D Council Tax across London at £2,068 for 2026-27",
+      "quote": "[average area Band D Council Tax across London of £2,068 for 2026-27]",
       "value": "£2,068",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Ofgem price cap typical dual-fuel bill",
-      "quote": "puts a typical dual-fuel household paying by Direct Debit at £2,166 a year, up 26% from £1,723",
+      "quote": "comes to £2,166 a year, 26% up from £1,723",
       "value": "£2,166 a year",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
@@ -73,7 +73,7 @@
     },
     {
       "label": "TV Licence fee",
-      "quote": "costs £180 a year, or £15 a month",
+      "quote": "Then you'll need a [TV Licence](https://www.gov.uk/tv-licence) at £180 a year, or £15 a month.",
       "value": "£180",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/tv-licence",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Funded childcare age range",
-      "quote": "working parents of children aged 9 months to 4 years",
+      "quote": "working parents in England with a child aged 9 months to 4 years",
       "value": "9 months to 4 years",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/free-childcare-if-working",
@@ -133,7 +133,7 @@
     },
     {
       "label": "NI number needed and apply from 23 weeks",
-      "quote": "You need a National Insurance number to apply, and you can apply from when your child is 23 weeks old",
+      "quote": "You'll need a National Insurance number to apply, and you can apply from when your child is 23 weeks old",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/free-childcare-if-working",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Mean hourly nursery fee, two-year-olds, London",
-      "quote": "**mean hourly fee for two-year-olds in London was £8.92 in 2025**",
+      "quote": "the **mean hourly fee for two-year-olds in London was £8.92**",
       "value": "£8.92",
       "asOf": "2026-12-21",
       "sourceUrl": "https://explore-education-statistics.service.gov.uk/find-statistics/childcare-and-early-years-provider-survey",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Tax-Free Childcare top-up and cap",
-      "quote": "adds £2 for every £8 you pay into a childcare account, up to £2,000 a year per child",
+      "quote": "adding £2 for every £8 you pay into a childcare account, up to £2,000 a year per child",
       "value": "£2 per £8, max £2,000",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/tax-free-childcare",
@@ -163,7 +163,7 @@
     },
     {
       "label": "Free state school place ages 5–16",
-      "quote": "All children in England aged 5 to 16 are [entitled to a free place at a state school]",
+      "quote": "Every child in England aged 5 to 16 is [entitled to a free place at a state school]",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/types-of-school",
@@ -203,7 +203,7 @@
     },
     {
       "label": "Child Benefit weekly rates",
-      "quote": "is £27.05 a week for the eldest child and £17.90 for each other child",
+      "quote": "of £27.05 a week for your eldest child and £17.90 for each other child",
       "value": "£27.05 / £17.90",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/child-benefit/what-youll-get",
@@ -213,7 +213,7 @@
     },
     {
       "label": "High Income Child Benefit Charge thresholds",
-      "quote": "If either parent's adjusted net income is over £60,000",
+      "quote": "Once either parent's adjusted net income passes £60,000",
       "value": "£60,000–£80,000",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/child-benefit-tax-charge",

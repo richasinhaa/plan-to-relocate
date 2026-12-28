@@ -23,7 +23,7 @@
     },
     {
       "label": "Private home occupancy cap",
-      "quote": "the cap there is 6 unrelated people per property, raised to 8 for homes of 90 square metres or more",
+      "quote": "MOM caps occupancy at 6 unrelated people per property, or 8 for homes of 90 square metres or more",
       "value": "6 / 8 (90 m² or more)",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/housing/various-types-of-housing",
@@ -33,7 +33,7 @@
     },
     {
       "label": "HDB non-citizen block and neighbourhood quota",
-      "quote": "subject to a block quota of 11% and a neighbourhood quota of 8%",
+      "quote": "Those applications face a block quota of 11% and a neighborhood quota of 8%",
       "value": "11% / 8%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-na-15591",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Minimum Occupation Period before letting whole flat",
-      "quote": "Singapore Citizen households may rent out the whole flat only after the Minimum Occupation Period",
+      "quote": "Singapore Citizen households can only do so after the Minimum Occupation Period",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://sprs.parl.gov.sg/search/#/sprs3topic?reportid=written-answer-11812",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Island-wide HDB median rents, Q3 2026",
-      "quote": "the median was S$2,900 for a 3-room flat (2,955 approvals), S$3,400 for a 4-room flat (3,247) and S$3,500 for a 5-room flat (1,939)",
+      "quote": "you'd have paid a median S$2,900 for a 3-room flat (2,955 approvals), S$3,400 for a 4-room flat (3,247) and S$3,500 for a 5-room flat (1,939)",
       "value": "S$2,900 / S$3,400 / S$3,500",
       "asOf": "2026-12-21",
       "sourceUrl": "https://data.gov.sg/datasets/d_c9f57187485a850908655db0e8cfe651/view",
@@ -163,7 +163,7 @@
     },
     {
       "label": "URA private rental index, non-landed",
-      "quote": "was 164.5 in Q3 2026 against 161.5 a year earlier, up about 1.9%",
+      "quote": "stood at 164.5 in Q3 2026, compared with 161.5 a year earlier, a rise of about 1.9%",
       "value": "164.5",
       "asOf": "2026-12-21",
       "sourceUrl": "https://data.gov.sg/datasets/d_8e4c50283fb7052a391dfb746a05c853/view",
@@ -173,7 +173,7 @@
     },
     {
       "label": "SP Group average household electricity consumption",
-      "quote": "376 kWh for an HDB 4-room flat, 445 kWh for a 5-room flat and 566 kWh for a private apartment",
+      "quote": "an HDB 4-room flat used 376 kWh on average, a 5-room flat 445 kWh and a private apartment 566 kWh",
       "value": "376 / 445 / 566 kWh",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
@@ -193,7 +193,7 @@
     },
     {
       "label": "Lease stamp duty rates",
-      "quote": "0.4% of the total rent for leases of four years or less",
+      "quote": "- 0.4% of the total rent on leases of four years or less",
       "value": "0.4% (nil at S$1,000 or less)",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.iras.gov.sg/taxes/stamp-duty/for-property/renting-a-property",
@@ -203,7 +203,7 @@
     },
     {
       "label": "Stamp duty deadline",
-      "quote": "within 14 days of signing if you sign in Singapore, or within 30 days of receiving it in Singapore if you sign abroad",
+      "quote": "Sign in Singapore and you'll have 14 days to stamp the agreement; sign abroad and it's 30 days from receiving it in Singapore",
       "value": "14 days / 30 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.iras.gov.sg/docs/default-source/stamp-duty/educational-poster---for-tenants.pdf?sfvrsn=41e262e0_11",
@@ -213,7 +213,7 @@
     },
     {
       "label": "Who pays lease stamp duty",
-      "quote": "the tenant pays the duty unless the agreement says otherwise",
+      "quote": "it's you as the tenant who pays the duty",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.iras.gov.sg/docs/default-source/stamp-duty/educational-poster---for-tenants.pdf?sfvrsn=41e262e0_11",

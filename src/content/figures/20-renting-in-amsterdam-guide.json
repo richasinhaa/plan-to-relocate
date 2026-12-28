@@ -53,7 +53,7 @@
     },
     {
       "label": "Huurcommissie fee",
-      "quote": "most proceedings cost €25 for a private person and €500 for a company or organisation",
+      "quote": "most proceedings cost €25 for a private person and €500 for a company or organization",
       "value": "€25 / €500",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.government.nl/themes/building-and-housing/housing/rented-housing",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Deposit return deadlines",
-      "quote": "return it within 14 days of the tenancy ending, or within 30 days",
+      "quote": "the landlord has 14 days to give it back, or 30 days",
       "value": "14 / 30 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/woning-huren-waarborgsom",
@@ -93,7 +93,7 @@
     },
     {
       "label": "No agency fee when agent acts for landlord",
-      "quote": "if the agent works for the landlord, you pay no agency fee",
+      "quote": "When the agent works for the landlord, you pay no agency fee",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/woning-huren/welke-extra-kosten-mag-verhuurder-bij-een-huurcontract-vragen",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Permanent contracts by default",
-      "quote": "new tenants get a permanent (indefinite) contract in almost all cases",
+      "quote": "As a new tenant since 1 July 2024, you'll get a permanent (indefinite) contract in almost all cases.",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/huurwoning-zoeken/wanneer-kan-ik-tijdelijk-huren",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Temporary contract maximum",
-      "quote": "Temporary contracts last at most two years",
+      "quote": "A temporary contract can run for two years at most",
       "value": "2 years",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-huren/vraag-en-antwoord/huurwoning-zoeken/wanneer-kan-ik-tijdelijk-huren",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Proposed short-stay limit",
-      "quote": "limiting the short-stay exception",
+      "quote": "the cabinet proposed capping the short-stay exception at 30 nights",
       "value": "30 nights (proposal)",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/meer-ruimte-voor-tijdelijke-verhuur-waar-het-knelt-vast-huurcontract-blijft-norm",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Amsterdam recent movers' average rent",
-      "quote": "households that had recently moved paid an average basic rent of €1,213",
+      "quote": "recently moved households paid an average basic rent of €1,213",
       "value": "€1,213",
       "asOf": "2026-12-21",
       "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
@@ -183,7 +183,7 @@
     },
     {
       "label": "Recent movers' rent share of income",
-      "quote": "Recent movers spent 32% of household income on rent",
+      "quote": "They spent 32% of household income on rent.",
       "value": "32%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
@@ -193,7 +193,7 @@
     },
     {
       "label": "Annual rent rise (CBS)",
-      "quote": "rents in July 2026 were 4.4% higher than a year earlier nationally, 4.5% higher in the free sector and 4.3% higher in the municipality of Amsterdam",
+      "quote": "they were 4.4% higher than a year earlier nationally, 4.5% higher in the free sector and 4.3% higher in the municipality of Amsterdam",
       "value": "4.4% / 4.5% / 4.3%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.cbs.nl/nl-nl/nieuws/2026/36/woninghuur-stijgt-gemiddeld-met-4-4-procent",
@@ -203,7 +203,7 @@
     },
     {
       "label": "BRP registration deadline",
-      "quote": "must register in the BRP within five days of arriving",
+      "quote": "the law asks you to register in the BRP within five days of arriving",
       "value": "4 months / 5 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.government.nl/themes/government-and-democracy/personal-data/question-and-answer/when-should-i-register-with-the-personal-records-database-as-a-resident",

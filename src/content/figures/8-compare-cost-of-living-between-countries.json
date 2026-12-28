@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Price levels: total household consumption",
-      "quote": "the price level was 137.9 in Ireland, 125.4 in the United Kingdom, 116.2 in the Netherlands and 85.9 in Portugal",
+      "quote": "Eurostat put the price level at 137.9 in Ireland, 125.4 in the United Kingdom, 116.2 in the Netherlands and 85.9 in Portugal",
       "value": "137.9 / 125.4 / 116.2 / 85.9",
       "asOf": "2026-12-21",
       "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Average spending shares (food, restaurants)",
-      "quote": "food and non-alcoholic beverages accounted for 18% of household spending and restaurants and hotels for 10%",
+      "quote": "food and non-alcoholic beverages averaged 18% of household spending, and restaurants and hotels 10%",
       "value": "18% / 10%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Comparative_price_levels_of_consumer_goods_and_services",
@@ -83,7 +83,7 @@
     },
     {
       "label": "UK average private rents",
-      "quote": "average UK private rent was £1,415 a month in November 2026",
+      "quote": "[average UK private rent at £1,415 a month in November 2026]",
       "value": "£1,415 (England £1,476, Scotland £1,017, Wales £849)",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",

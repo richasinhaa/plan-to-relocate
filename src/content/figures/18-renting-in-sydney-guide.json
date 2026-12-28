@@ -53,7 +53,7 @@
     },
     {
       "label": "Holding fee cap",
-      "quote": "A holding fee is no more than 1 week's rent",
+      "quote": "A holding fee can't be more than 1 week's rent",
       "value": "1 week's rent",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Holding fee exclusivity period",
-      "quote": "the landlord cannot sign a lease with anyone else for 7 days",
+      "quote": "the landlord can't sign a lease with anyone else for 7 days",
       "value": "7 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Bond cap",
-      "quote": "The bond is capped at 4 weeks' rent and rent in advance at 2 weeks",
+      "quote": "Your bond is capped at 4 weeks' rent and rent in advance at 2 weeks, and a lease registration fee only applies to fixed terms of more than 3 years.",
       "value": "4 weeks' rent",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Rent in advance cap",
-      "quote": "Rent in advance stops at two weeks.",
+      "quote": "rent in advance is limited to two weeks",
       "value": "2 weeks",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Lease registration fee threshold",
-      "quote": "A lease registration fee applies only to fixed terms of more than 3 years",
+      "quote": "a lease registration fee only applies to fixed terms of more than 3 years",
       "value": "more than 3 years",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/signing-a-lease-and-moving",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Ban on charging for background/credit checks",
-      "quote": "Charging you for a background or credit check breaches the Act.",
+      "quote": "Nobody can charge you for a background or credit check; doing so breaches the Act.",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/rental-forms-surveys-and-data/resources/fair-trading-commissioners-guidance/when-a-prospective-tenant-applies-for-a-property",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Applicant information rules (sight ID, savings statements accepted)",
-      "quote": "agents should collect only what is reasonably needed to confirm your identity",
+      "quote": "Only what's reasonably needed, says the [Fair Trading Commissioner's guidance]",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/rental-forms-surveys-and-data/resources/fair-trading-commissioners-guidance/when-a-prospective-tenant-applies-for-a-property",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Rental Bonds Online must be offered first",
-      "quote": "Agents and self-managing landlords must offer [Rental Bonds Online]",
+      "quote": "Agents and self-managing landlords have to offer you [Rental Bonds Online]",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/rental-bonds-online-for-tenants",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Smart Rental Bonds move-out window",
-      "quote": "you must leave the old home within 4 weeks of moving into the new one",
+      "quote": "you'll have 4 weeks after moving into the new home to leave the old one",
       "value": "4 weeks",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/smart-rental-bonds",
@@ -223,7 +223,7 @@
     },
     {
       "label": "Tenant notice on periodic lease",
-      "quote": "A tenant on a periodic lease can leave with 21 days' notice.",
+      "quote": "On a periodic lease, you can leave with 21 days' notice yourself.",
       "value": "21 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/rules/minimum-notice-periods-for-ending-a-residential-tenancy",
@@ -233,7 +233,7 @@
     },
     {
       "label": "Bond claim acceptance window",
-      "quote": "The landlord or agent has up to 14 days to accept",
+      "quote": "which they have up to 14 days to do",
       "value": "14 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/getting-your-bond-back",

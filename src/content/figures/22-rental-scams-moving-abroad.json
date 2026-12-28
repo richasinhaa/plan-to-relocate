@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "NSW holding fee cap",
-      "quote": "a [holding fee](https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/finding-and-applying-for-a-rental-property) can be no more than one week's rent",
+      "quote": "in New South Wales can't exceed one week's rent",
       "value": "one week's rent",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/starting-a-residential-tenancy/finding-and-applying-for-a-rental-property",
@@ -13,7 +13,7 @@
     },
     {
       "label": "England holding deposit cap",
-      "quote": "a holding deposit is capped at one week's rent",
+      "quote": "England caps a holding deposit at one week's rent",
       "value": "one week's rent",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants",
@@ -23,7 +23,7 @@
     },
     {
       "label": "England deposit protection deadline",
-      "quote": "within 30 days of receiving it",
+      "quote": "Your English landlord has 30 days from receiving your deposit",
       "value": "30 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
@@ -33,7 +33,7 @@
     },
     {
       "label": "England tenancy deposit cap",
-      "quote": "The tenancy deposit itself is capped at five weeks' rent where annual rent is below £50,000.",
+      "quote": "The tenancy deposit is capped at five weeks' rent where annual rent is below £50,000.",
       "value": "five weeks' rent / £50,000",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
@@ -63,7 +63,7 @@
     },
     {
       "label": "NSW bond cap",
-      "quote": "the bond cannot be more than four weeks' rent",
+      "quote": "the bond is capped at four weeks' rent",
       "value": "four weeks' rent",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/rental-bonds-online-for-tenants",
@@ -73,7 +73,7 @@
     },
     {
       "label": "NSW bond must be offered via Rental Bonds Online first",
-      "quote": "must be registered with Rental Bonds Online and offer it as the first option",
+      "quote": "agents and self-managing landlords have to be registered with Rental Bonds Online and offer it first",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/renting-a-place-to-live/residential-rental-bonds/rental-bonds-online-for-tenants",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Dubai Madmoun QR code on adverts",
-      "quote": "real estate companies in Dubai have been expected to put a [Madmoun QR code]",
+      "quote": "real estate companies have been expected to put on their adverts since 24 April 2023",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://mediaoffice.ae/en/news/2023/April/18-04/Dubai-Land-department-barcode-check",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Singapore agents may not charge to view",
-      "quote": "property agents are not permitted to demand payment to view or rent a property",
+      "quote": "property agents aren't permitted to demand payment for you to view or rent a property",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.police.gov.sg/media-hub/news/2024/11/20241121_police_advisory_on_rental_scams_involving_the_impersonation_of_property_agents",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Canadian Anti-Fraud Centre toll-free line status",
-      "quote": "said its toll-free line was unavailable and asked people to report online",
+      "quote": "said its toll-free line was unavailable, so report online instead",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm",

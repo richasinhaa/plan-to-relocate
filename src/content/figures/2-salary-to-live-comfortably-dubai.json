@@ -23,7 +23,7 @@
     },
     {
       "label": "UAE VAT rate",
-      "quote": "lists value added tax at 5%",
+      "quote": "Value added tax is 5%, as listed by the [Federal Tax Authority](https://tax.gov.ae/en/taxes/vat.aspx).",
       "value": "5%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://tax.gov.ae/en/taxes/vat.aspx",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Rent increases tied to Rental Index",
-      "quote": "that comparison is the basis for rent increases under Dubai Law No. 43 of 2013",
+      "quote": "Rent increases under Dubai Law No. 43 of 2013 are based on that comparison",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Q1 2026 rental contracts",
-      "quote": "reported 118,385 new rental contracts and 135,607 renewals in the first quarter of 2026",
+      "quote": "In the first quarter of 2026 alone, Dubai saw 118,385 new rental contracts and 135,607 renewals, as the [Dubai Media",
       "value": "118,385 / 135,607",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.mediaoffice.ae/en/news/2026/april/19-04/dubai-rental-market-shows-stability-amid-strong-regulation-and-confidence",
@@ -133,7 +133,7 @@
     },
     {
       "label": "nol Silver 30-day pass, two zones",
-      "quote": "a two-zone 30-day pass costs AED 230",
+      "quote": "With a shorter commute, you could drop to a two-zone 30-day pass at AED 230.",
       "value": "AED 230",
       "asOf": "2026-12-21",
       "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",

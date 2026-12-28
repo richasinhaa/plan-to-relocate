@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "UK income tax allowance and bands 2026/27",
-      "quote": "a £12,570 Personal Allowance, 20% up to £50,270, 40% up to £125,140 and 45% above that",
+      "quote": "lists a £12,570 Personal Allowance, then 20% up to £50,270, 40% up to £125,140 and 45% above that",
       "value": "£12,570 / £50,270 / £125,140",
       "asOf": "2026-04-06",
       "sourceUrl": "https://www.gov.uk/income-tax-rates",
@@ -53,7 +53,7 @@
     },
     {
       "label": "UK auto-enrolment qualifying earnings band",
-      "quote": "contributions are based on earnings between £6,240 and £50,270 a year",
+      "quote": "most schemes base contributions on earnings between £6,240 and £50,270 a year",
       "value": "£6,240–£50,270",
       "asOf": "2026-04-06",
       "sourceUrl": "https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Netherlands: mandatory standard health insurance",
-      "quote": "Everyone who lives or works in the Netherlands must take out [standard health insurance]",
+      "quote": "the law asks you to take out [standard health insurance]",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.government.nl/topics/health-insurance/standard-health-insurance",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Dutch average health insurance premium",
-      "quote": "[average premium at €1,884 for 2026](https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering) (about €157 a month) and €2,038 for 2027",
+      "quote": "Expect an [average premium of €1,884 for 2026](https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering) (about €157 a month) and €2,038 for 2027, according to",
       "value": "€1,884 (2026), €2,038 (2027)",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Dutch compulsory health insurance excess",
-      "quote": "with a compulsory annual excess of €385",
+      "quote": "plus a compulsory annual excess of €385",
       "value": "€385",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
@@ -93,7 +93,7 @@
     },
     {
       "label": "UAE: sponsors must insure resident dependants",
-      "quote": "sponsors must insure their resident dependants",
+      "quote": "sponsors are responsible for insuring their resident dependants",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
@@ -103,7 +103,7 @@
     },
     {
       "label": "PPP conversion factors, UK and Netherlands (2025)",
-      "quote": "are 0.70 pounds per international dollar for the UK and 0.77 euros for the Netherlands",
+      "quote": "the UK comes in at 0.70 pounds per international dollar and the Netherlands at 0.77 euros, compared with [2025 average market",
       "value": "0.70 GBP / 0.77 EUR",
       "asOf": "2026-12-21",
       "sourceUrl": "https://api.worldbank.org/v2/country/GBR;ARE;CAN;AUS;NLD;PRT;IRL;SGP/indicator/PA.NUS.PRVT.PP?format=json&mrv=3&per_page=100",

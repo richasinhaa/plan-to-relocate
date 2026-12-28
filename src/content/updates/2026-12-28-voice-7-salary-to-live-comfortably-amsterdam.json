@@ -1,0 +1,128 @@
+{
+  "article": "7-salary-to-live-comfortably-amsterdam",
+  "date": "2026-12-28",
+  "voice": true,
+  "note": "Warmer, friendlier wording; same facts and figures.",
+  "replacements": [
+    {
+      "from": "In the municipality's 2025 housing survey, 34% of Amsterdam households that had recently moved were renting in the expensive segment, twice that segment's 17% share of the housing stock. That is where many new arrivals end up, so we price the salary needed to live comfortably in Amsterdam from the free sector, where the average basic rent was €1,787 a month. Split that with one other person and you need about EUR 37,100 a year before tax on the rates the Belastingdienst lists for 2027. A couple paying the whole rent needs the same each; one person living alone in such a home needs about €103,000.",
+      "to": "If you're new to Amsterdam, there's a good chance you'll end up renting in the expensive segment. In the municipality's 2025 housing survey, 34% of recently moved households were renting there, twice that segment's 17% share of the housing stock. So we base the salary needed to live comfortably in Amsterdam on the free sector, where the average basic rent was €1,787 a month. Share that with one other person and you'll want about EUR 37,100 a year before tax on the rates the Belastingdienst lists for 2027. As a couple paying the whole rent, you'd each need the same, while living alone in a home like that takes about €103,000."
+    },
+    {
+      "from": "Every step is set out below, so you can replace our rent with your own or run the numbers in our [salary and living expense calculator](/tools/salary-living-expense-calculator/).",
+      "to": "We walk through every step below, so you can swap in your own rent or run the numbers in our [salary and living expense calculator](/tools/salary-living-expense-calculator/)."
+    },
+    {
+      "from": "The City of Amsterdam's research and statistics office (Onderzoek en Statistiek) runs a large housing survey every two years. Its [2025 factsheet for Amsterdam](https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf), from a questionnaire completed between April and July 2025 and published in June 2026, reports these average monthly basic rents (kale huur, excluding service charges and energy):",
+      "to": "Every two years, the City of Amsterdam's research and statistics office (Onderzoek en Statistiek) carries out a big housing survey. Here are the average monthly basic rents (kale huur, which leaves out service charges and energy) from its [2025 factsheet for Amsterdam](https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf), published in June 2026 and based on a questionnaire people filled in between April and July 2025:"
+    },
+    {
+      "from": "The expensive-segment average reflects the part of the market most open to new arrivals, which is why we use it. It is an average across everyone in that segment, including people who signed years ago, so a newly listed flat may well cost more. The gap between the mid-rent and expensive averages alone is €748 a month.",
+      "to": "We use the expensive-segment average because it reflects the part of the market you're most likely to be able to get into as a new arrival. Keep in mind it's an average across everyone in that segment, including people who signed years ago, so a newly listed flat may well cost more. The gap between the mid-rent and expensive averages alone is €748 a month."
+    },
+    {
+      "from": "Rents have also moved on since the survey. Statistics Netherlands (CBS) [reported](https://www.cbs.nl/nl-nl/nieuws/2026/36/woninghuur-stijgt-gemiddeld-met-4-4-procent) that free-sector rents rose by an average of 4.5% in the year to July 2026, and that rents in the municipality of Amsterdam as a whole rose 4.3%. Registration, the points system and how to avoid scams are covered in our guide to [renting in Amsterdam](/housing/renting-in-amsterdam-guide/).",
+      "to": "And rents haven't stood still since the survey. In the year to July 2026, free-sector rents went up by an average of 4.5%, and rents across the municipality of Amsterdam by 4.3%, as Statistics Netherlands (CBS) [reported](https://www.cbs.nl/nl-nl/nieuws/2026/36/woninghuur-stijgt-gemiddeld-met-4-4-procent). For registration, the points system and how to spot scams, our guide to [renting in Amsterdam](/housing/renting-in-amsterdam-guide/) is a good next read."
+    },
+    {
+      "from": "Our test is that **rent should take no more than a third of take-home pay**, with the other two-thirds left for energy, health insurance, transport, food, saving and the rest.",
+      "to": "Here's the yardstick we use: **rent should take no more than a third of take-home pay**. That way, you keep two-thirds for energy, health insurance, transport, food, saving and everything else."
+    },
+    {
+      "from": "That is our assumption, not a Dutch standard, and it is a little tighter than what many Amsterdam renters manage. The same survey found tenants in the city spend 28% of household income on rent on average, and recent movers 32%. Our [methodology page](/methodology/) explains how we use stated assumptions across the site.",
+      "to": "It's our own assumption rather than a Dutch standard, and it's a touch stricter than what plenty of Amsterdam renters manage: according to the same survey, tenants in the city put 28% of household income toward rent on average, and recent movers 32%. You can read how we use assumptions like this on our [methodology page](/methodology/)."
+    },
+    {
+      "from": "The Belastingdienst's page on [rates and credits for the 2027 provisional assessment](https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen) lists these Box 1 rates for people below state pension (AOW) age:",
+      "to": "If you're below state pension (AOW) age, these are the Box 1 rates you'll pay, as set out on the Belastingdienst's page on [rates and credits for the 2027 provisional assessment](https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen):"
+    },
+    {
+      "from": "The first-band rate includes the state pension (AOW) contribution; the Belastingdienst lists a lower first-band rate for people who have reached AOW age because they no longer pay it. Two tax credits then cut the bill. The general tax credit (algemene heffingskorting) is €3,164 for income up to €30,910 and tapers to nothing at €80,819. The labour tax credit (arbeidskorting) peaks at €5,791 for work income of €47,784 and falls to zero at €136,740.",
+      "to": "Built into that first-band rate is the state pension (AOW) contribution, which is why people who've reached AOW age, and no longer pay it, get a lower first-band rate. After that, two tax credits trim your bill. With the general tax credit (algemene heffingskorting), you get €3,164 off for income up to €30,910, tapering to nothing at €80,819. The labour tax credit (arbeidskorting) is worth most, €5,791, at work income of €47,784, and drops to zero at €136,740."
+    },
+    {
+      "from": "Run those through for an employee below AOW age, with no pension contributions, no 30% ruling and no other deductions, and you get the take-home figures below. An employee contribution to your employer's pension scheme would lower them, so check your contract.",
+      "to": "Run those through for an employee below AOW age, with no pension contributions, no 30% ruling and no other deductions, and you get the take-home figures below. If you pay into your employer's pension scheme, your take-home would be lower, so your contract is worth a look."
+    },
+    {
+      "from": "Because the credits shrink as income rises, the effective rate climbs faster than the bands alone suggest. Between €80,000 and €103,000, each extra €1,000 of salary adds only about €440 to take-home pay.",
+      "to": "Those shrinking credits mean your effective rate rises faster than the bands alone would suggest. Earn somewhere between €80,000 and €103,000, and you'll keep only about €440 of every extra €1,000 of salary."
+    },
+    {
+      "from": "Then there is the expat ruling. Rijksoverheid [states](https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers) that the tax-free allowance for qualifying foreign employees stays at a maximum of 30% in 2025 and 2026 and falls to a maximum of 27% from 2027, with a higher salary threshold and transition rules for people who started earlier. The 2026 threshold was €48,013. The employer applies for the ruling, and our figures leave it out; if you qualify, a 27% allowance can raise your take-home pay a lot.",
+      "to": "You may have heard about the expat ruling. If you qualify as a foreign employee, you can get a tax-free allowance of up to 30% in 2025 and 2026, dropping to a maximum of 27% from 2027 with a higher salary threshold and transition rules for people who started earlier, as Rijksoverheid [explains](https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers). In 2026, the threshold was €48,013. It's your employer who applies, and we've left the ruling out of our figures, but if you do qualify, a 27% allowance can give your take-home pay a real lift."
+    },
+    {
+      "from": "Take-home pay must be at least three times the rent. At the €1,787 expensive-segment average:",
+      "to": "Under our rule, your take-home pay needs to be at least three times the rent. At the €1,787 expensive-segment average, that looks like this:"
+    },
+    {
+      "from": "**Sharing.** Your half is €893.50. Three times that is €2,680.50 a month, or €32,166 a year after tax, which needs a gross salary of about **€37,100**.",
+      "to": "**Sharing.** With a flatmate, you'd pay €893.50. Our rule asks for three times that, so €2,680.50 a month or €32,166 a year after tax, and you'd reach it on a gross salary of about **€37,100**."
+    },
+    {
+      "from": "**A couple.** Paying the full €1,787 takes €5,361 a month between them, or €64,332 a year. Two earners on about €37,100 each meet the rule. One earner would need about **€103,000**, because the credits fall away and the 49.50% band applies above €80,819.",
+      "to": "**A couple.** Covering the full €1,787 together, you'll want €5,361 a month between you, or €64,332 a year. If you both earn about €37,100, you're there. On a single income, though, it takes about **€103,000**, since the credits fade away and the 49.50% band kicks in above €80,819."
+    },
+    {
+      "from": "**Living alone.** The take-home needed is the same €64,332 as the couple's, so about €103,000 gross for one person. No wonder so many single newcomers share, or rent at the lower end of the free sector.",
+      "to": "**Living alone.** You'd need the same €64,332 take-home as the couple, so about €103,000 gross for one person. It's no surprise so many single newcomers share, or rent at the lower end of the free sector."
+    },
+    {
+      "from": "**A family.** The €1,787 average covers every size of home in the segment, so a family flat will often cost more. Even at €1,787, two earners need about €37,100 each, before childcare and the extra health and household costs of children. Our guide to [childcare costs abroad](/education/childcare-costs-abroad/) covers what to budget for under-3s.",
+      "to": "**A family.** Since the €1,787 average spans every size of home in the segment, expect a family flat to cost more in many cases. Even at €1,787, you'd both need about €37,100, and that's before childcare and the extra health and household costs that kids bring. To budget for under-3s, see our guide to [childcare costs abroad](/education/childcare-costs-abroad/)."
+    },
+    {
+      "from": "One cost hits every resident. [Rijksoverheid says](https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/ben-ik-verplicht-een-zorgverzekering-af-te-sluiten) anyone who lives or works in the Netherlands must take out a basic health insurance policy; children under 18 pay no premium. The Dutch Healthcare Authority (NZa) [information sheet on 2027 policies](https://www.tweedekamer.nl/downloads/document?id=2026D66920), published on 15 December 2026, puts the average premium at €173 a month in 2027, and the compulsory excess rises from €385 to €400.",
+      "to": "Whoever you live with, there's one cost you'll share with every resident. If you live or work in the Netherlands, the law asks you to take out a basic health insurance policy, [Rijksoverheid says](https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/ben-ik-verplicht-een-zorgverzekering-af-te-sluiten), though children under 18 pay no premium. Expect an average premium of €173 a month in 2027, with the compulsory excess going up from €385 to €400, according to the Dutch Healthcare Authority (NZa) [information sheet on 2027 policies](https://www.tweedekamer.nl/downloads/document?id=2026D66920) (published 15 December 2026)."
+    },
+    {
+      "from": "Take one employee below AOW age, sharing a free-sector home at the €1,787 average, earning €37,100 gross under the 2027 rates and credits, with no pension and no 30% ruling, and paying the average premium:",
+      "to": "Picture yourself below AOW age, sharing a free-sector home at the €1,787 average and earning €37,100 gross under the 2027 rates and credits. You have no pension and no 30% ruling, and you pay the average premium. Here's your month:"
+    },
+    {
+      "from": "- Take-home pay (€32,166 ÷ 12): €2,680.50\n- Basic rent, half of €1,787: −€893.50\n- Health insurance at the 2027 average premium: −€173.00\n- **Left for energy, service charges, transport, food and saving: €1,614.00**",
+      "to": "- What you take home (€32,166 ÷ 12): €2,680.50\n- Your half of the €1,787 basic rent: −€893.50\n- Health insurance, at the 2027 average premium: −€173.00\n- **Left for energy, service charges, transport, food and saving: €1,614.00**"
+    },
+    {
+      "from": "About €1,600 a month remains. Service charges and energy are not in the basic rent and come out of that remainder, so this is a starting point rather than a generous margin.",
+      "to": "That leaves about €1,600 a month. Service charges and energy aren't in the basic rent and come out of that remainder, so think of this as a starting point rather than a generous cushion."
+    },
+    {
+      "from": "For comparison, CBS's [employment and wages table](https://www.cbs.nl/nl-nl/cijfers/detail/81431NED) shows full-time jobs paid an average of €69,380 a year in 2025, including special payments such as bonuses (€59,050 without them). That is a national mean, not an Amsterdam figure, and high earners pull it up. On it, the same person would take home about €4,081 a month under 2027 rates and have about €3,014 left after rent and health cover.",
+      "to": "How does that compare with what people typically earn? In 2025, full-time jobs paid an average of €69,380 a year including special payments such as bonuses (€59,050 without them), according to CBS's [employment and wages table](https://www.cbs.nl/nl-nl/cijfers/detail/81431NED). Remember, that's a national average rather than an Amsterdam one, and high earners pull it up. On that pay, you'd take home about €4,081 a month under 2027 rates and keep about €3,014 after rent and health cover."
+    },
+    {
+      "from": "The segment you rent in matters most. A mid-rent flat at the €1,039 average needs about €46,100 on one salary; the expensive-segment average needs €103,000. When you signed comes next: recent movers paid €1,213 on average, and free-sector rents rose 4.5% in the year to July 2026, after the survey was taken. The expat ruling, if you qualify, works in your favour, even at the lower 27% maximum from 2027. Pension contributions work against you, because they come out before your pay reaches your account. Children, with childcare and a larger home, sit outside our figures entirely, and for many families they will matter more than any of the above.",
+      "to": "Your biggest lever is the segment you rent in. On one salary, a mid-rent flat at the €1,039 average calls for about €46,100, against €103,000 at the expensive-segment average. Timing comes next: recent movers paid €1,213 on average, and free-sector rents went up 4.5% in the year to July 2026, after the survey was taken. The expat ruling, if you qualify, works in your favor, even at the lower 27% maximum from 2027. Pension contributions work against you, because they come out before your pay reaches your account. Children, with childcare and a larger home, sit outside our figures entirely, and for many families they'll matter more than anything above."
+    },
+    {
+      "from": "Before signing, note the basic rent, service charges and segment of the homes you are considering and put them, with your salary, into the [calculator](/tools/salary-living-expense-calculator/). Our [Amsterdam city guide](/cities/amsterdam/) and the [Amsterdam cost of living data](/cities/amsterdam/cost-of-living/) cover other prices, and the [city comparison tool](/tools/city-comparison/) and our guides to the [salary needed in Dublin](/cost-of-living/salary-to-live-comfortably-dublin/) and [a comfortable salary in Singapore](/cost-of-living/salary-to-live-comfortably-singapore/) let you compare on the same basis. For US offers, our guides to [what San Francisco demands after California tax](/cost-of-living/salary-to-live-comfortably-san-francisco/) and [living comfortably in Austin](/cost-of-living/salary-to-live-comfortably-austin/) do the same. For your own tax position, including the expat ruling, check the Belastingdienst or speak to a qualified tax adviser. This guide is general information only.",
+      "to": "When you've found a few homes you like, note each one's basic rent, service charges and segment, then pop them into the [calculator](/tools/salary-living-expense-calculator/) along with your salary. Our [Amsterdam city guide](/cities/amsterdam/) and the [Amsterdam cost of living data](/cities/amsterdam/cost-of-living/) cover other prices, and the [city comparison tool](/tools/city-comparison/) and our guides to the [salary needed in Dublin](/cost-of-living/salary-to-live-comfortably-dublin/) and [a comfortable salary in Singapore](/cost-of-living/salary-to-live-comfortably-singapore/) let you compare on the same basis. Weighing a US offer? Our guides to [what San Francisco demands after California tax](/cost-of-living/salary-to-live-comfortably-san-francisco/) and [living comfortably in Austin](/cost-of-living/salary-to-live-comfortably-austin/) do the same. For your own tax position, including the expat ruling, the Belastingdienst or a qualified tax adviser can help. This guide is general information only."
+    },
+    {
+      "from": "- Sharing a free-sector home at Amsterdam's average rent of €1,787 takes a gross salary of about €37,100 on 2027 tax rates, if rent is to stay within a third of take-home pay (our rule).\n- A couple paying the full €1,787 needs about €37,100 each, but one person living alone, or a one-income couple, needs about €103,000.\n- The rent figure is the 2025 average basic rent in Amsterdam's expensive segment from the city's housing survey; new contracts may cost more, and free-sector rents rose 4.5% in the year to July 2026.\n- Basic health insurance averages €173 a month in 2027, and the expat ruling falls to a maximum of 27% from 2027.",
+      "to": "- Sharing a free-sector home at Amsterdam's average rent of €1,787 takes a gross salary of about €37,100 on 2027 tax rates if you'd like rent to stay within a third of take-home pay (our rule).\n- As a couple paying the full €1,787, you'd need about €37,100 each, but living alone, or as a one-income couple, it's about €103,000.\n- Our rent figure is the 2025 average basic rent in Amsterdam's expensive segment from the city's housing survey; new contracts may cost more, and free-sector rents rose 4.5% in the year to July 2026.\n- Basic health insurance averages €173 a month in 2027, and the expat ruling drops to a maximum of 27% from 2027."
+    },
+    {
+      "from": "On the Belastingdienst's 2027 rates and tax credits, a €50,000 salary leaves about €3,287 a month for an employee below AOW age with no pension contribution. Under our one-third rule that supports basic rent of about €1,100, close to the mid-rent average of €1,039 in the city's 2025 survey but well below the €1,787 expensive-segment average. Sharing makes the free sector affordable.",
+      "to": "On the Belastingdienst's 2027 rates and tax credits, a €50,000 salary leaves you about €3,287 a month as an employee below AOW age with no pension contribution. Under our one-third rule, that supports basic rent of about €1,100, close to the mid-rent average of €1,039 in the city's 2025 survey but well below the €1,787 expensive-segment average. Sharing is what makes the free sector work on this salary."
+    },
+    {
+      "from": "Yes, if you qualify. Rijksoverheid says the expat ruling lets an employer pay part of the salary tax-free, up to 30% in 2026 and up to 27% from 2027, with a higher salary threshold from 2027 and transition rules for earlier starters. Our tables leave it out, so qualifying employees would take home more at the same gross salary. Your employer applies for it.",
+      "to": "Yes, if you qualify. Rijksoverheid says the expat ruling lets an employer pay part of your salary tax-free, up to 30% in 2026 and up to 27% from 2027, with a higher salary threshold from 2027 and transition rules for earlier starters. Our tables leave it out, so if you qualify you'd take home more at the same gross salary. Your employer is the one who applies for it."
+    },
+    {
+      "from": "Our €1,787 figure is the average basic rent paid by all tenants in Amsterdam's expensive segment in the municipality's 2025 survey, including people on older contracts. It excludes service charges and energy. Newly advertised homes can cost more, and CBS reported free-sector rents rising 4.5% in the year to July 2026. Put the rent you are actually quoted into our calculator.",
+      "to": "Our €1,787 figure is the average basic rent paid by all tenants in Amsterdam's expensive segment in the municipality's 2025 survey, including people on older contracts. It leaves out service charges and energy. Newly advertised homes can cost more, and CBS reported free-sector rents rising 4.5% in the year to July 2026. For the clearest picture, put the rent you're actually quoted into our calculator."
+    },
+    {
+      "from": "No. Rijksoverheid says anyone who lives or works in the Netherlands must take out basic health insurance, so the premium is an extra monthly cost on top of rent. The NZa puts the 2027 average at €173 a month, with a compulsory excess of €400. We deduct the premium in our illustrative example but not in the take-home pay table.",
+      "to": "No. Rijksoverheid says anyone who lives or works in the Netherlands needs basic health insurance, so the premium is an extra monthly cost on top of rent. The NZa puts the 2027 average at €173 a month, with a compulsory excess of €400. We deduct the premium in our worked example but not in the take-home pay table."
+    },
+    {
+      "from": "Tax rates and credits usually change every January, health insurance premiums are set for each calendar year, and CBS reports the annual July rent increase every year. The municipality's housing survey runs every two years, so its rent averages age quickly. Before signing a lease or accepting an offer, check the Belastingdienst's current rates and the latest rent data.",
+      "to": "Tax rates and credits usually change every January, health insurance premiums are set for each calendar year, and CBS reports the annual July rent increase every year. The municipality's housing survey runs every two years, so its rent averages age quickly. Before you sign a lease or accept an offer, it's worth checking the Belastingdienst's current rates and the latest rent data."
+    }
+  ]
+}

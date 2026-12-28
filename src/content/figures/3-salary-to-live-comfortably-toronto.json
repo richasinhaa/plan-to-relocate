@@ -63,7 +63,7 @@
     },
     {
       "label": "GTA purpose-built vacancy rate",
-      "quote": "The GTA purpose-built vacancy rate rose to 3.5% in 2026",
+      "quote": "the GTA purpose-built vacancy rate climbed to 3.5%",
       "value": "3.5%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
@@ -73,7 +73,7 @@
     },
     {
       "label": "GTA condo rental vacancy rate",
-      "quote": "Condo rentals were tighter, at 1.1% vacancy",
+      "quote": "condo rentals stayed tighter at 1.1% vacancy",
       "value": "1.1%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Two-bedroom purpose-built rent by zone (central Toronto / central Scarborough)",
-      "quote": "CAD 2,710 in central Toronto (zone 1) and CAD 1,752 in central Scarborough (zone 10)",
+      "quote": "in October 2026, an average purpose-built two-bedroom cost CAD 2,710 in central Toronto (zone 1) but CAD 1,752 in central Scarborough (zone 10).",
       "value": "CAD 2,710 / CAD 1,752",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
@@ -103,7 +103,7 @@
     },
     {
       "label": "CMHC affordability threshold",
-      "quote": "counts rent as affordable at up to 30% of monthly income",
+      "quote": "rent counts as affordable at up to 30% of monthly income",
       "value": "30%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Ontario basic personal amount",
-      "quote": "The Ontario basic personal amount for 2026 is CAD 12,989",
+      "quote": "Ontario's basic personal amount is CAD 12,989",
       "value": "CAD 12,989",
       "asOf": "2026-12-21",
       "sourceUrl": "https://data.ontario.ca/dataset/personal-income-tax-rates-and-credits",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Ontario surtax thresholds",
-      "quote": "a surtax adds 20% to basic Ontario tax above CAD 5,818, rising to 56% on basic tax above CAD 7,446",
+      "quote": "For 2026, Ontario's basic personal amount is CAD 12,989, and a surtax adds 20% to basic Ontario tax above CAD 5,818, climbing to 56% on basic tax above CAD 7,446.",
       "value": "CAD 5,818 / CAD 7,446",
       "asOf": "2026-12-21",
       "sourceUrl": "https://data.ontario.ca/dataset/personal-income-tax-rates-and-credits",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Canada average hourly wage",
-      "quote": "average hourly wages for employees across Canada of CAD 37.88, up 2.4% on a year earlier",
+      "quote": "employees earned an average CAD 37.88 an hour, 2.4% more than a year earlier",
       "value": "CAD 37.88",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
@@ -183,7 +183,7 @@
     },
     {
       "label": "Ontario unemployment rate",
-      "quote": "put Ontario's unemployment rate at 7.2%",
+      "quote": "Ontario's unemployment rate stood at 7.2% in the same release.",
       "value": "7.2%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
@@ -193,7 +193,7 @@
     },
     {
       "label": "Canada CPI annual inflation",
-      "quote": "rose 2.4% year over year, down from 3.1% in October",
+      "quote": "was up 2.4%, compared with 3.1% in October",
       "value": "2.4%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",

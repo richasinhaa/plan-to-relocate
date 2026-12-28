@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Right to Rent checks required in England",
-      "quote": "must check that every adult who will live in the property has the [right to rent]",
+      "quote": "has to check that every adult moving in has the [right to rent]",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/prove-right-to-rent",
@@ -13,7 +13,7 @@
     },
     {
       "label": "Biometric residence permits not accepted for Right to Rent",
-      "quote": "cannot accept biometric residence permits or cards",
+      "quote": "can't accept biometric residence permits or cards",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/check-tenant-right-to-rent-documents",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Home Office Right to Rent check response time",
-      "quote": "the answer comes within two working days",
+      "quote": "GOV.UK says they'll hear back within two working days",
       "value": "two working days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/prove-right-to-rent",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Right to Rent check timing and repeat check",
-      "quote": "the landlord must check within the 28 days before the tenancy starts and again later, at the later of 12 months or the end of your permission",
+      "quote": "With time-limited permission to stay, expect a check within the 28 days before the tenancy starts and another later on, at the later of 12 months or the end of your permission.",
       "value": "28 days / 12 months",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/check-tenant-right-to-rent-documents",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Right to Rent civil penalty",
-      "quote": "fines of up to £20,000 per tenant",
+      "quote": "Landlords can be fined up to £20,000 per tenant",
       "value": "£20,000",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/check-tenant-right-to-rent-documents",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Referencing and credit-check fees banned",
-      "quote": "You cannot be charged for referencing or credit checks",
+      "quote": "nobody can charge you for referencing or credit checks",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/government/publications/tenant-fees-act-2019-guidance",
@@ -83,7 +83,7 @@
     },
     {
       "label": "ONS UK average private rent",
-      "quote": "At the UK average rent of £1,415 a month",
+      "quote": "Renting at the UK average of £1,415 a month instead (also November 2026)?",
       "value": "£1,415",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
@@ -93,7 +93,7 @@
     },
     {
       "label": "ONS Scotland average private rent",
-      "quote": "The ONS average Scottish rent was £1,017 in November 2026",
+      "quote": "In November 2026, the ONS average Scottish rent was £1,017.",
       "value": "£1,017",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Deposit return after agreement",
-      "quote": "return the deposit within 10 days of you both agreeing the amount",
+      "quote": "once you both agree the amount, the landlord has 10 days to pay it back",
       "value": "10 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
@@ -163,7 +163,7 @@
     },
     {
       "label": "County court fee for deposit claim",
-      "quote": "The court fee is £387",
+      "quote": "You'll pay a £387 court fee",
       "value": "£387",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
@@ -203,7 +203,7 @@
     },
     {
       "label": "Section 8 notice period",
-      "quote": "usually with at least two and up to four months' notice depending on the ground",
+      "quote": "usually giving you at least two and up to four months depending on the reason",
       "value": "2 to 4 months",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants",
@@ -223,7 +223,7 @@
     },
     {
       "label": "Rental bidding fine",
-      "quote": "Councils can fine them up to £7,000",
+      "quote": "councils can fine them up to £7,000.",
       "value": "£7,000",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants",
@@ -233,7 +233,7 @@
     },
     {
       "label": "Pet request reply deadline",
-      "quote": "the landlord has 28 days to reply",
+      "quote": "The landlord has 28 days to reply",
       "value": "28 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/assured-periodic-tenancies-tenants",
@@ -243,7 +243,7 @@
     },
     {
       "label": "Landlord database registration fee and London window",
-      "quote": "London landlords must register between 15 July and 14 October 2027, at £65 per property",
+      "quote": "London landlords have to register between 15 July and 14 October 2027, at £65 per property",
       "value": "£65 / 15 July–14 October 2027",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/register-your-rental-property",
@@ -253,7 +253,7 @@
     },
     {
       "label": "Landlord ombudsman start",
-      "quote": "with landlords expected to join the ombudsman in 2028",
+      "quote": "which landlords are expected to join in 2028",
       "value": "2028",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap/implementing-the-renters-rights-act-2025-our-roadmap-for-reforming-the-private-rented-sector",
@@ -263,7 +263,7 @@
     },
     {
       "label": "Scotland deposit cap, protection and rent in advance",
-      "quote": "Deposits are capped at two months' rent",
+      "quote": "[deposit is capped at two months' rent]",
       "value": "two months / 30 working days / six months in advance",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.mygov.scot/tenant-new-tenancy",
@@ -273,7 +273,7 @@
     },
     {
       "label": "Northern Ireland deposit cap and rent increase rules",
-      "quote": "A deposit cannot exceed one month's rent",
+      "quote": "[Your deposit can't be more than one month's rent](https://www.nidirect.gov.uk/articles/private-rent-and-tenancies) and has to be protected within 28 days.",
       "value": "one month / 28 days / once in 12 months",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nidirect.gov.uk/articles/private-rent-and-tenancies",

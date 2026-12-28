@@ -1,0 +1,136 @@
+{
+  "article": "1-salary-to-live-comfortably-london",
+  "date": "2026-12-28",
+  "voice": true,
+  "note": "Warmer, friendlier wording; same facts and figures.",
+  "replacements": [
+    {
+      "from": "Split a flat at London's average rent of £2,351 a month and your half comes to £1,175.50. Keep that to a third of what reaches your bank account and you need a gross salary of about £54,800 a year in 2026/27. That is our answer to the salary needed to live comfortably in London for a sharer, and it is the same amount each for a couple renting a whole home together. Taking on that average rent alone is another matter: the figure climbs above £100,000.",
+      "to": "Split a flat at London's average rent of £2,351 a month and your half comes to £1,175.50. To keep that within a third of what actually lands in your bank account, you'd need a gross salary of about £54,800 a year in 2026/27. That's our answer to the salary needed to live comfortably in London if you're sharing, and it's the same for each of you if you're a couple renting a whole home together. Taking on that average rent alone is a different story: the figure climbs above £100,000."
+    },
+    {
+      "from": "Three inputs sit behind the number, and all of them can be checked: the ONS average private rent for November 2026, the 2026/27 Income Tax and National Insurance rates, and our own test for \"comfortable\", set out next. You can run the same steps with your own rent in our [salary and living expense calculator](/tools/salary-living-expense-calculator/).",
+      "to": "You can check every piece of this yourself. There are three inputs: the ONS average private rent for November 2026, the 2026/27 Income Tax and National Insurance rates, and our own test for \"comfortable\", which we'll explain next. Want to try it with your own rent? Our [salary and living expense calculator](/tools/salary-living-expense-calculator/) runs the same steps."
+    },
+    {
+      "from": "There is no official line for a comfortable income, which is why London salary figures differ so wildly from one website to the next. We apply a single rule and state it openly: **rent should take no more than a third of your take-home pay**. Bills, travel, food, saving and the rest come out of the other two-thirds.",
+      "to": "Nobody has drawn an official line for a comfortable income, which is why London salary figures vary so wildly from one website to the next. We use one rule and we're upfront about it: **rent should take no more than a third of your take-home pay**. Bills, travel, food, saving and everything else come out of the other two-thirds."
+    },
+    {
+      "from": "It is our assumption, not a government standard, and a cautious one. Plenty of people pay more to live in Zone 1; others want a fatter savings cushion. Change the rule and the answer changes with it. Our [methodology page](/methodology/) explains how we use assumptions like this across the site.",
+      "to": "This is our assumption, not a government standard, and it's on the cautious side. Plenty of people happily pay more to live in Zone 1; others like a bigger savings cushion. Change the rule and the answer moves with it. If you're curious how we use assumptions like this across the site, our [methodology page](/methodology/) has the details."
+    },
+    {
+      "from": "A floor already exists. Trust for London and Loughborough University publish the [Minimum Income Standard for London](https://trustforlondon.org.uk/research/minimum-income-standard-for-london-2025/), and the 2025 report found a single working-age adult in London now needs around twice as much as in 2014 to reach that minimum acceptable standard. Comfortable, by definition, sits somewhere above it.",
+      "to": "It helps to know where the floor is. In their 2025 report on the [Minimum Income Standard for London](https://trustforlondon.org.uk/research/minimum-income-standard-for-london-2025/), Trust for London and Loughborough University found that a single working-age adult in the capital now needs around twice what they needed in 2014 just to reach a minimum acceptable standard. A comfortable life, of course, sits somewhere above that."
+    },
+    {
+      "from": "The Office for National Statistics (ONS) put the [average private rent in London at £2,351 a month in November 2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026), the highest of any English region, in a bulletin published on 16 December 2026. The UK average was £1,415, a provisional estimate 3.6% higher than a year earlier.",
+      "to": "Our rent figure comes straight from the Office for National Statistics (ONS). In its bulletin of 16 December 2026, London's [average private rent for November 2026 was £2,351 a month](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026), higher than in any other English region. Across the UK as a whole, renters paid £1,415 on average, a provisional figure that's up 3.6% on a year before."
+    },
+    {
+      "from": "That London figure blends studios with family houses and Kensington and Chelsea with the outer boroughs. Kensington and Chelsea was the most expensive local area in the UK, at £3,759 a month in November 2026; outer boroughs generally come in cheaper. Use £2,351 as a reference point, not a quote for the flat you have your eye on. Deposits and the money you need up front are covered in our guide to [renting in the UK as a newcomer](/housing/renting-in-the-uk-newcomers/).",
+      "to": "Keep in mind that the London figure blends studios with family houses, and Kensington and Chelsea with the outer boroughs. Kensington and Chelsea was the priciest local area in the UK, at £3,759 a month in November 2026, while outer boroughs generally come in cheaper. So treat £2,351 as a reference point rather than a quote for the flat you've got your eye on. For deposits and the cash you'll need up front, have a look at our guide to [renting in the UK as a newcomer](/housing/renting-in-the-uk-newcomers/)."
+    },
+    {
+      "from": "London is in England, so English bands apply. For the 2026/27 tax year (6 April 2026 to 5 April 2027), [GOV.UK lists](https://www.gov.uk/income-tax-rates) these:",
+      "to": "As a London earner, you'll pay tax on the English bands. Here's what [GOV.UK lists](https://www.gov.uk/income-tax-rates) for the 2026/27 tax year, which runs from 6 April 2026 to 5 April 2027:"
+    },
+    {
+      "from": "The Personal Allowance shrinks once income passes £100,000. The government has also said the Personal Allowance and basic rate limit [stay frozen until 5 April 2031](https://www.gov.uk/government/publications/maintaining-income-tax-and-equivalent-national-insurance-contributions-thresholds-until-5-april-2031/income-tax-maintaining-the-personal-allowance-and-the-basic-rate-limit-for-income-tax-and-equivalent-national-insurance-contributions-thresholds-unt), so pay rises will drag more income into the higher band as the years go by.",
+      "to": "The Personal Allowance starts shrinking once income passes £100,000. The government has also said the Personal Allowance and basic rate limit [stay frozen until 5 April 2031](https://www.gov.uk/government/publications/maintaining-income-tax-and-equivalent-national-insurance-contributions-thresholds-until-5-april-2031/income-tax-maintaining-the-personal-allowance-and-the-basic-rate-limit-for-income-tax-and-equivalent-national-insurance-contributions-thresholds-unt), so as your pay rises over the years, more of it will slip into the higher band."
+    },
+    {
+      "from": "Class 1 National Insurance comes off as well. [HMRC's rates for employers](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027) show employees paying 8% on earnings between £12,570 and £50,270 a year in 2026/27, and 2% above that.",
+      "to": "Then there's Class 1 National Insurance. In 2026/27, you'll pay 8% on earnings between £12,570 and £50,270 a year and 2% on anything above, going by [HMRC's rates for employers](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027)."
+    },
+    {
+      "from": "Put together, those rates give the following annual take-home pay in England for an employee with no pension contributions, no student loan and the standard Personal Allowance. Your own payslip will differ.",
+      "to": "Put those rates together and you get the annual take-home pay below for an employee in England with no pension contributions, no student loan and the standard Personal Allowance. Your own payslip will look a little different."
+    },
+    {
+      "from": "The table hides a sting. Above £50,270, each extra £1,000 of salary adds only £580 to take-home pay, because 40% tax and 2% National Insurance both bite. Pension contributions made through salary sacrifice cut tax and take-home pay together, so find out how your employer's scheme is set up before you compare offers.",
+      "to": "Here's the catch hiding in that table. Above £50,270, each extra £1,000 of salary adds only £580 to your take-home pay, because 40% tax and 2% National Insurance both take their share. Pension contributions made through salary sacrifice lower your tax and your take-home pay together, so it's worth finding out how your employer's scheme works before you compare offers."
+    },
+    {
+      "from": "Our test means take-home pay has to be at least three times the rent. At £2,351 a month, that plays out very differently depending on who you live with.",
+      "to": "Under our test, your take-home pay needs to be at least three times your rent. At £2,351 a month, that works out very differently depending on who you live with."
+    },
+    {
+      "from": "**Sharing with one other person.** Your half of the rent is £1,175.50 a month. Three times that is £3,526.50 a month, or £42,318 a year after tax, which takes a gross salary of roughly **£54,800** in 2026/27.",
+      "to": "**Sharing with one other person.** Splitting the rent leaves you with £1,175.50 a month to cover. Triple it and your take-home pay needs to hit £3,526.50 a month, which is £42,318 a year after tax. In 2026/27, you'd get there on a gross salary of roughly **£54,800**."
+    },
+    {
+      "from": "**A couple with the whole home.** Combined take-home pay needs to reach £7,053 a month, or £84,636 a year. Split across two earners, that is the same £54,800 or so each. On one salary it would take about £137,500 gross, because the Personal Allowance shrinks above £100,000 and disappears at £125,140. A single earner in that bracket should put exact figures into the calculator rather than rely on our estimate.",
+      "to": "**A couple with the whole home.** Your combined take-home pay needs to reach £7,053 a month, or £84,636 a year. Split across two earners, that's the same £54,800 or so each. On one salary it would take about £137,500 gross, because the Personal Allowance shrinks above £100,000 and disappears at £125,140. If you're a single earner in that bracket, the calculator will give you a much sharper answer than our estimate."
+    },
+    {
+      "from": "**A family with children.** The London average includes small flats, so a family-sized home will often cost more than £2,351. Even at that rent, two earners need about £54,800 each to pass our test, and that is **before childcare**, which can be the biggest bill after rent. Our [monthly budget for a family of four in London](/cost-of-living/family-budget-london/) and our guide to [childcare costs abroad](/education/childcare-costs-abroad/) take those costs line by line.",
+      "to": "**A family with children.** Since small flats pull the London average down, expect a home with room for kids to cost more than £2,351 in many cases. Even if you found one at that price, you'd both need to earn about £54,800 to pass our test, and that's **before childcare**, which may well be your biggest bill after rent. For the line-by-line costs, see our [monthly budget for a family of four in London](/cost-of-living/family-budget-london/) and our guide to [childcare costs abroad](/education/childcare-costs-abroad/)."
+    },
+    {
+      "from": "The rent you actually sign for changes everything:",
+      "to": "So much depends on the rent you end up signing for:"
+    },
+    {
+      "from": "Rent is the big number, but three other bills arrive whatever you earn.",
+      "to": "Rent takes the biggest bite, but whatever your salary, three other bills will find you too."
+    },
+    {
+      "from": "- **Council Tax:** government statistics put the [average area Band D Council Tax across London at £2,068 for 2026/27](https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027). Your bill depends on the borough and your home's band; Wandsworth's area average, the lowest in England, was £1,028. If you are the only adult in the home, councils such as [Islington](https://www.islington.gov.uk/council-tax/get-money-off-your-bill/living-alone-discount) take 25% off.\n- **Energy:** Ofgem's [price cap for 1 January to 31 March 2027](https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027), announced on 25 November 2026, puts a typical dual-fuel household paying by Direct Debit at £2,166 a year if that level held for 12 months, up from £1,723. The cap limits unit rates and standing charges, not your total bill, so a bigger or draughtier home costs more.\n- **Travel:** Transport for London's [2026 adult fares](https://content.tfl.gov.uk/adult-fares.pdf) list a Zones 1–2 monthly Travelcard at £171.70 and a weekly pay-as-you-go cap of £44.70.",
+      "to": "- **Council Tax:** across London, the [average area Band D Council Tax for 2026/27 is £2,068](https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027), according to government statistics. Your own bill turns on your borough and your home's band, and Wandsworth's area average, the lowest in England, was just £1,028. If you live alone, councils such as [Islington](https://www.islington.gov.uk/council-tax/get-money-off-your-bill/living-alone-discount) knock 25% off.\n- **Energy:** for a typical dual-fuel household paying by Direct Debit, Ofgem's [price cap for 1 January to 31 March 2027](https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027) works out at £2,166 a year if that level held for 12 months, up from £1,723 (announced on 25 November 2026). Because the cap limits unit rates and standing charges, not your total bill, a bigger or draughtier home will cost you more.\n- **Travel:** if you're commuting by Tube, a Zones 1–2 monthly Travelcard costs £171.70, and weekly pay-as-you-go is capped at £44.70, per Transport for London's [2026 adult fares](https://content.tfl.gov.uk/adult-fares.pdf)."
+    },
+    {
+      "from": "Here is how the money falls for one adult sharing a two-person home at the London average rent of £2,351 (November 2026, ONS), earning £54,760 gross under England's 2026/27 tax and National Insurance, with no pension or student loan. Council Tax is the London average Band D of £2,068 a year, split two ways with no single-person discount. Energy is the Ofgem cap of £2,166 a year (January–March 2027), also split two ways, and travel is a Zones 1–2 monthly Travelcard at £171.70.",
+      "to": "Picture yourself sharing a two-person home at the London average rent of £2,351 (November 2026, ONS) and earning £54,760 gross, taxed under England's 2026/27 Income Tax and National Insurance, with no pension or student loan. You and your flatmate split the London average Band D Council Tax of £2,068 a year (no single-person discount) and the Ofgem cap of £2,166 a year for energy (January–March 2027), and you buy a Zones 1–2 monthly Travelcard at £171.70. Here's where your money goes:"
+    },
+    {
+      "from": "Roughly £2,000 a month is left for everything else, saving included. That margin is the whole point of the one-third test.",
+      "to": "That leaves you roughly £2,000 a month for everything else, saving included. That breathing room is the whole point of the one-third test."
+    },
+    {
+      "from": "Now drop the salary to the typical UK level. The ONS [Annual Survey of Hours and Earnings](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/2026), published on 22 October 2026, found median weekly earnings for full-time UK employees of £811.20 in April 2026, up 5.8% on a year earlier, with London showing the fastest growth of any region at 8.2%. Those 2026 figures are provisional. Paid for 52 weeks, £811.20 a week is roughly £42,200 a year. The same sharer on that wage would take home about £2,824 a month and have around £1,300 left after the same four costs. Manageable, but noticeably tighter.",
+      "to": "What if you're on a more typical UK wage? In April 2026, full-time UK employees earned a median £811.20 a week, 5.8% more than a year earlier, and London's pay grew fastest of any region at 8.2%, according to the ONS [Annual Survey of Hours and Earnings](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/2026) (published 22 October 2026; the 2026 figures are still provisional). Over 52 weeks, £811.20 a week comes to roughly £42,200 a year. As the same sharer, you'd take home about £2,824 a month and keep around £1,300 after those four costs. You can make it work, but you'll feel the squeeze."
+    },
+    {
+      "from": "Your borough is the first lever. Rents run from Kensington and Chelsea down to much cheaper outer boroughs, and a longer commute can cost more in fares while saving far more in rent. Who you live with is the second, and the bigger one: sharing cuts rent and bills per person more than any other decision you make.",
+      "to": "Where you live in London is the first big lever. Rents fall a long way between Kensington and Chelsea and the cheaper outer boroughs, and while a longer commute may add to your fares, it can save you far more in rent. The second lever, and the bigger one, is who you live with: nothing trims your rent and bills like sharing."
+    },
+    {
+      "from": "Then come the deductions that offer letters leave out. Pension contributions and student loan repayments both shrink take-home pay, so judge an offer by the payslip, not the headline salary. Children change the sums most of all, since childcare and a larger home can more than double the salary needed.",
+      "to": "Then there are the deductions offer letters tend to leave out. Pension contributions and student loan repayments both shrink your take-home pay, so it helps to judge an offer by the payslip rather than the headline salary. Children change the sums most of all, since childcare and a larger home can more than double the salary you'd need."
+    },
+    {
+      "from": "Prices also move. UK average rents rose 3.6% in the year to November 2026, and the energy cap rose 26% for January to March 2027. Recheck the figures before you sign a tenancy or accept a job.",
+      "to": "Keep in mind that these numbers won't sit still. In the year to November 2026, UK average rents climbed 3.6%, and for January to March 2027, the energy cap jumped 26%. A quick recheck before you sign a tenancy or accept a job can save you a nasty surprise."
+    },
+    {
+      "from": "Weighing London against somewhere else? Our [city comparison tool](/tools/city-comparison/) and the guide to the [salary needed in Manchester](/cost-of-living/salary-to-live-comfortably-manchester/) use exactly the same method. Also weighing an offer abroad? Compare [a comfortable salary in Dublin](/cost-of-living/salary-to-live-comfortably-dublin/), [what Sydney renters need to earn](/cost-of-living/salary-to-live-comfortably-sydney/) and [the Singapore salary for foreigners](/cost-of-living/salary-to-live-comfortably-singapore/). For prices beyond rent, see our [London city guide](/cities/london/) and the [London cost of living data](/cities/london/cost-of-living/), then pull real listings from the boroughs you are considering and put that rent, your household and your salary into the [calculator](/tools/salary-living-expense-calculator/). If pensions, benefits or tax outside the UK come into it, check GOV.UK or speak to a regulated adviser; this guide is general information only.",
+      "to": "Thinking about somewhere other than London? We've used exactly the same method in our [city comparison tool](/tools/city-comparison/) and our guide to the [salary needed in Manchester](/cost-of-living/salary-to-live-comfortably-manchester/). Got an offer abroad too? You can compare [a comfortable salary in Dublin](/cost-of-living/salary-to-live-comfortably-dublin/), [what Sydney renters need to earn](/cost-of-living/salary-to-live-comfortably-sydney/) and [the Singapore salary for foreigners](/cost-of-living/salary-to-live-comfortably-singapore/). For prices beyond rent, see our [London city guide](/cities/london/) and the [London cost of living data](/cities/london/cost-of-living/), then pull real listings from the boroughs you're considering and pop that rent, your household and your salary into the [calculator](/tools/salary-living-expense-calculator/). If pensions, benefits or tax outside the UK come into it, GOV.UK or a regulated adviser can help with your own situation; this guide is general information only."
+    },
+    {
+      "from": "- Sharing a two-person home at London's average rent takes a gross salary of about £54,800 in 2026/27, if rent is to stay within a third of take-home pay (our rule).\n- A couple renting a whole home at the average rent of £2,351 a month (ONS, November 2026) needs about £54,800 each, or well over £100,000 on one salary.\n- Families need more: the average rent includes small flats, and childcare is not included in our figures.\n- Above £50,270, every extra £1,000 of salary adds only about £580 to take-home pay because of 40% tax and 2% National Insurance.",
+      "to": "- If you're sharing a two-person home at London's average rent, you'll want a gross salary of about £54,800 in 2026/27 so rent stays within a third of your take-home pay (our rule).\n- Renting a whole home as a couple at the average rent of £2,351 a month (ONS, November 2026)? That's about £54,800 each, or well over £100,000 on one salary.\n- Families will need more: the average rent includes small flats, and our figures leave childcare out.\n- Above £50,270, every extra £1,000 of salary adds only about £580 to your take-home pay, thanks to 40% tax and 2% National Insurance."
+    },
+    {
+      "from": "On 2026/27 rates, £40,000 gives an English employee with no pension or student loan about £2,693 a month after tax. Under our one-third rule that supports rent of roughly £900 a month, well below half of the London average of £2,351 recorded by the ONS for November 2026. It can work in a larger shared house or with a cheaper room, but it leaves less room for saving.",
+      "to": "On 2026/27 rates, £40,000 gives an employee in England with no pension or student loan about £2,693 a month after tax. Under our one-third rule, that supports rent of roughly £900 a month, well below half of the London average of £2,351 the ONS recorded for November 2026. It can work in a larger shared house or with a cheaper room, but you'll have less left over for saving."
+    },
+    {
+      "from": "No. Our take-home figures assume no pension contributions and no student loan. Most employees are enrolled in a workplace pension, and contributions reduce the pay that reaches your bank account, although salary sacrifice also reduces tax and National Insurance. Check a recent payslip or ask your employer how the scheme is set up, then enter your real net pay in our calculator.",
+      "to": "No. Our take-home figures assume no pension contributions and no student loan. Most employees are enrolled in a workplace pension, and contributions reduce the pay that reaches your bank account, although salary sacrifice also cuts your tax and National Insurance. A recent payslip or a quick question to your employer will tell you how your scheme works; then you can enter your real net pay in our calculator."
+    },
+    {
+      "from": "Most do not say what 'comfortable' means or which rent they assume. Some use a single person living alone in central London, others a shared house in an outer borough, and many use older tax bands. We state our rule, use the ONS London average rent for November 2026 and 2026/27 tax rates, so you can see exactly where the number comes from and change it.",
+      "to": "Most of them don't say what \"comfortable\" means or which rent they're assuming. Some picture a single person living alone in central London, others a shared house in an outer borough, and many use older tax bands. We tell you our rule and use the ONS London average rent for November 2026 and 2026/27 tax rates, so you can see exactly where our number comes from and change it to fit your life."
+    },
+    {
+      "from": "The Living Wage Foundation, which sets this voluntary rate, put the London Living Wage at £15.45 an hour for 2026–27 (announced 15 October 2026), against £14.10 elsewhere in the UK. At 37.5 hours a week for 52 weeks that is about £30,130 a year before tax (£15.45 × 1,950 hours), a little over half the £54,800 our rule suggests for a sharer at London's average rent. It is designed to cover basic living costs, not comfort.",
+      "to": "The Living Wage Foundation, which sets this voluntary rate, put the London Living Wage at £15.45 an hour for 2026–27 (announced 15 October 2026), compared with £14.10 elsewhere in the UK. At 37.5 hours a week for 52 weeks, that's about £30,130 a year before tax (£15.45 × 1,950 hours), a little over half the £54,800 our rule suggests for a sharer at London's average rent. It's designed to cover basic living costs rather than comfort."
+    },
+    {
+      "from": "Rents are published monthly by the ONS, the energy price cap changes every three months, and tax rates usually change each April. Before signing a tenancy or accepting an offer, check the latest ONS rent release, the current Ofgem cap and GOV.UK's Income Tax page. We update this guide when the underlying figures change.",
+      "to": "The ONS publishes rents monthly, the energy price cap changes every three months, and tax rates usually change each April. Before you sign a tenancy or accept an offer, it's worth a quick look at the latest ONS rent release, the current Ofgem cap and GOV.UK's Income Tax page. We update this guide whenever the underlying figures change."
+    }
+  ]
+}

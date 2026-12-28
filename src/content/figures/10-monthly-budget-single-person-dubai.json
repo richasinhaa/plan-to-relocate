@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "DLD average residential rent per sq m (2025)",
-      "quote": "residential freehold unit rents averaged **AED 1,141 per square metre per year in 2025**",
+      "quote": "the average rent for residential freehold units at **AED 1,141 per square metre per year in 2025**",
       "value": "AED 1,141",
       "asOf": "2025-12-31",
       "sourceUrl": "https://dubailand.gov.ae/media/gpzjz0se/dubai-real-estate-market-annual-data-review-2025-english.pdf",
@@ -13,7 +13,7 @@
     },
     {
       "label": "Annual rent change 2024–2025",
-      "quote": "up 13.5% on 2024",
+      "quote": "**AED 1,141 per square metre per year in 2025**, 13.5% higher than in 2024",
       "value": "13.5%",
       "asOf": "2025-12-31",
       "sourceUrl": "https://dubailand.gov.ae/media/gpzjz0se/dubai-real-estate-market-annual-data-review-2025-english.pdf",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Dubai consumer price index 2025",
-      "quote": "Dubai's consumer price index rose from 103.2 in 2021 to 116.8 in 2025",
+      "quote": "Dubai's consumer price index going from 103.2 in 2021 to 116.8 in 2025",
       "value": "116.8",
       "asOf": "2025-12-31",
       "sourceUrl": "https://dubailand.gov.ae/media/gpzjz0se/dubai-real-estate-market-annual-data-review-2025-english.pdf",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Smart Rental Index coverage and annual update",
-      "quote": "the index covers all residential areas, including free zones, except the Dubai International Financial Centre, and is updated annually",
+      "quote": "It's updated every year and covers all residential areas, free zones included, apart from the Dubai International Financial Centre, according to its",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://dubailand.gov.ae/media/thwlcxn4/smart_rental_index_en.pdf",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Dubai housing fee",
-      "quote": "Tenants pay Dubai Municipality a **housing fee** of 5% of the yearly rent",
+      "quote": "you'll pay Dubai Municipality a **housing fee** of 5% of the yearly rent",
       "value": "5%",
       "asOf": "2026-10-27",
       "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Ejari registration needed to connect utilities",
-      "quote": "registration is compulsory to connect utilities",
+      "quote": "Your landlord has to **register the lease** with the DLD, and until that's done, you can't connect utilities.",
       "value": "rule",
       "asOf": "2026-10-27",
       "sourceUrl": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Registered card needed for longer passes",
-      "quote": "The 30-, 90- and 365-day passes need a registered card.",
+      "quote": "You'll need a registered card for the 30-, 90- and 365-day passes.",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en",
@@ -163,7 +163,7 @@
     },
     {
       "label": "UAE VAT rate",
-      "quote": "Most purchases carry [VAT at 5%]",
+      "quote": "You'll pay [VAT at 5%]",
       "value": "5%",
       "asOf": "2026-10-28",
       "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Employer-provided health insurance in Dubai",
-      "quote": "employers in Dubai must provide health insurance for their employees",
+      "quote": "employers in Dubai are required to provide health insurance for their employees",
       "value": "rule",
       "asOf": "2026-12-17",
       "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",

@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Skilled Worker visa fee from outside UK",
-      "quote": "lists a Skilled Worker application from outside the UK at £819 per person where the certificate of sponsorship covers three years or less",
+      "quote": "Applying for a Skilled Worker visa from outside the UK costs £819 per person when the certificate of sponsorship covers three years or less",
       "value": "£819 / £1,618",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
@@ -13,7 +13,7 @@
     },
     {
       "label": "Immigration Health Surcharge",
-      "quote": "£1,035 a year for most applicants, and £776 a year for students",
+      "quote": "£1,035 a year for most applicants, or £776 a year for students, Youth Mobility Scheme applicants and anyone under 18.",
       "value": "£1,035 / £776",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Skilled Worker extension fee inside UK",
-      "quote": "Extending a Skilled Worker visa from inside the UK costs £943 (three years or less) or £1,865 (more than three years)",
+      "quote": "To extend a Skilled Worker visa from inside the UK, you'll pay £943 (three years or less) or £1,865 (more than three years), and the surcharge again.",
       "value": "£943 / £1,865",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Indefinite leave to remain fee",
-      "quote": "Settlement through indefinite leave to remain is £3,226 per person.",
+      "quote": "Settling through indefinite leave to remain costs £3,226 per person.",
       "value": "£3,226",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Priority visa service outside UK",
-      "quote": "The priority visa service outside the UK adds £500 if you want it.",
+      "quote": "If you'd like the priority visa service outside the UK, that's another £500.",
       "value": "£500",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Dutch mandatory health insurance",
-      "quote": "everyone who lives or works there must take out [standard health insurance]",
+      "quote": "the law asks you to take out [standard health insurance]",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.government.nl/topics/health-insurance/standard-health-insurance",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Dutch average health premium 2026/2027",
-      "quote": "average premium at €1,884 a year in 2026](https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering), rising to €2,038 in 2027",
+      "quote": "[average premium is €1,884 a year in 2026]",
       "value": "€1,884 / €2,038",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Dutch compulsory excess (eigen risico)",
-      "quote": "with a compulsory excess (*eigen risico*) of €385 a year",
+      "quote": "there's a compulsory excess (*eigen risico*) of €385 a year",
       "value": "€385",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Dutch children insured free",
-      "quote": "Children under 18 are insured free for the standard package.",
+      "quote": "The good news for families is that children under 18 are insured free for the standard package.",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/premie-zorgverzekering",
@@ -103,7 +103,7 @@
     },
     {
       "label": "UAE sponsors must insure dependants",
-      "quote": "employers must insure their employees, while sponsors must insure their resident dependants",
+      "quote": "employers are required to insure their employees, while sponsors are responsible for insuring their resident dependants",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://u.ae/en/information-and-services/health-and-fitness/Healthcare-access-and-insurance/getting-a-health-insurance",
@@ -113,7 +113,7 @@
     },
     {
       "label": "England tenancy deposit cap",
-      "quote": "caps a tenancy deposit at five weeks' rent where annual rent is under £50,000",
+      "quote": "your tenancy deposit can't be more than five weeks' rent where annual rent is under £50,000 (six weeks between £50,000 and £100,000;",
       "value": "5 weeks / 6 weeks",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/government/publications/tenant-fees-act-2019-guidance",
@@ -123,7 +123,7 @@
     },
     {
       "label": "England holding deposit cap",
-      "quote": "a holding deposit at one week's rent",
+      "quote": "a holding deposit is capped at one week's rent",
       "value": "1 week",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/government/publications/tenant-fees-act-2019-guidance",
@@ -133,7 +133,7 @@
     },
     {
       "label": "England deposit protection requirement",
-      "quote": "The landlord must protect the deposit in a [government-approved scheme]",
+      "quote": "Your landlord also has to protect your deposit in a [government-approved scheme](https://www.gov.uk/tenancy-deposit-protection).",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/tenancy-deposit-protection",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Netherlands deposit return deadline",
-      "quote": "must be returned within 14 days of the tenancy ending",
+      "quote": "landlords have 14 days after the tenancy ends to return it",
       "value": "14 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/vraag-en-antwoord/woning-huren/welke-extra-kosten-mag-verhuurder-bij-een-huurcontract-vragen",
@@ -163,7 +163,7 @@
     },
     {
       "label": "Netherlands ban on double agency fees",
-      "quote": "an agent hired by the landlord cannot also charge the tenant",
+      "quote": "an agent hired by the landlord can't also charge you",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.volkshuisvestingnederland.nl/onderwerpen/huren-en-wonen/wet-goed-verhuurderschap/landelijke-regels-van-goed-verhuurderschap",
@@ -183,7 +183,7 @@
     },
     {
       "label": "Singapore non-ASEAN international school fees 2026",
-      "quote": "in 2026 a non-ASEAN international student pays SGD 1,035 a month at a government primary school and SGD 2,190 at secondary",
+      "quote": "in 2026, a non-ASEAN international student pays SGD 1,035 a month at a government primary school and SGD 2,190 at secondary",
       "value": "SGD 1,035 / SGD 2,190",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.moe.gov.sg/news/press-releases/20231018-revised-school-fees-for-non-citizens-in-government-and-government-aided-schools-for-2024-to-2026",
@@ -203,7 +203,7 @@
     },
     {
       "label": "US taxes citizens on worldwide income",
-      "quote": "[taxed on worldwide income wherever they live]",
+      "quote": "[taxed on worldwide income wherever you live]",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",
@@ -223,7 +223,7 @@
     },
     {
       "label": "UK Foreign Tax Credit Relief",
-      "quote": "you can usually claim [Foreign Tax Credit Relief](https://www.gov.uk/tax-foreign-income/taxed-twice) where income is taxed abroad",
+      "quote": "Where income is taxed abroad, GOV.UK explains, you can usually claim [Foreign Tax Credit Relief](https://www.gov.uk/tax-foreign-income/taxed-twice), though you may not get all of it back.",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/tax-foreign-income/taxed-twice",
@@ -233,7 +233,7 @@
     },
     {
       "label": "GB pet entry requirements",
-      "quote": "you need a [microchip, a rabies vaccination](https://www.gov.uk/bring-pet-to-great-britain) given at least 21 days before travel",
+      "quote": "you'll need a [microchip, a rabies vaccination](https://www.gov.uk/bring-pet-to-great-britain) given at least 21 days before travel",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/bring-pet-to-great-britain",

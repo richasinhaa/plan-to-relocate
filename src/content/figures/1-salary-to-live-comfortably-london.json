@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "ONS average private rent, London",
-      "quote": "average private rent in London at £2,351 a month in November 2026",
+      "quote": "[average private rent for November 2026 was £2,351 a month]",
       "value": "£2,351",
       "asOf": "2026-12-16",
       "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
@@ -13,7 +13,7 @@
     },
     {
       "label": "ONS average private rent, UK",
-      "quote": "The UK average was £1,415, a provisional estimate 3.6% higher than a year earlier.",
+      "quote": "Across the UK as a whole, renters paid £1,415 on average, a provisional figure that's up 3.6% on a year before.",
       "value": "£1,415",
       "asOf": "2026-12-16",
       "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
@@ -23,7 +23,7 @@
     },
     {
       "label": "UK annual rent growth",
-      "quote": "UK average rents rose 3.6% in the year to November 2026",
+      "quote": "In the year to November 2026, UK average rents climbed 3.6%, and for January to March 2027, the energy cap jumped 26%.",
       "value": "3.6%",
       "asOf": "2026-12-16",
       "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Kensington and Chelsea average rent",
-      "quote": "Kensington and Chelsea was the most expensive local area in the UK, at £3,759 a month in November 2026",
+      "quote": "Kensington and Chelsea was the priciest local area in the UK, at £3,759 a month in November 2026",
       "value": "£3,759",
       "asOf": "2026-12-16",
       "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Personal Allowance taper above £100,000",
-      "quote": "The Personal Allowance shrinks once income passes £100,000.",
+      "quote": "The Personal Allowance starts shrinking once income passes £100,000.",
       "value": "£100,000",
       "asOf": "2026-04-06",
       "sourceUrl": "https://www.gov.uk/income-tax-rates",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Employee Class 1 National Insurance rates 2026/27",
-      "quote": "employees paying 8% on earnings between £12,570 and £50,270 a year in 2026/27, and 2% above that",
+      "quote": "In 2026/27, you'll pay 8% on earnings between £12,570 and £50,270 a year and 2% on anything above, going by [HMRC's rates for",
       "value": "8% / 2%",
       "asOf": "2026-04-06",
       "sourceUrl": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
@@ -83,7 +83,7 @@
     },
     {
       "label": "London average Band D Council Tax 2026/27",
-      "quote": "average area Band D Council Tax across London at £2,068 for 2026/27",
+      "quote": "[average area Band D Council Tax for 2026/27 is £2,068]",
       "value": "£2,068",
       "asOf": "2026-04-01",
       "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Wandsworth average Band D Council Tax 2026/27",
-      "quote": "Wandsworth's area average, the lowest in England, was £1,028",
+      "quote": "Your own bill turns on your borough and your home's band, and Wandsworth's area average, the lowest in England, was just £1,028.",
       "value": "£1,028",
       "asOf": "2026-04-01",
       "sourceUrl": "https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Single person Council Tax discount",
-      "quote": "If you are the only adult in the home, councils such as [Islington](https://www.islington.gov.uk/council-tax/get-money-off-your-bill/living-alone-discount) take 25% off.",
+      "quote": "If you live alone, councils such as [Islington](https://www.islington.gov.uk/council-tax/get-money-off-your-bill/living-alone-discount) knock 25% off.",
       "value": "25%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.islington.gov.uk/council-tax/get-money-off-your-bill/living-alone-discount",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Ofgem energy price cap, typical dual fuel (Jan–Mar 2027)",
-      "quote": "puts a typical dual-fuel household paying by Direct Debit at £2,166 a year",
+      "quote": "works out at £2,166 a year if that level held for 12 months",
       "value": "£2,166",
       "asOf": "2026-11-25",
       "sourceUrl": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
@@ -133,7 +133,7 @@
     },
     {
       "label": "TfL Zones 1–2 weekly pay-as-you-go cap",
-      "quote": "weekly pay-as-you-go cap of £44.70",
+      "quote": "- **Travel:** if you're commuting by Tube, a Zones 1–2 monthly Travelcard costs £171.70, and weekly pay-as-you-go is capped at £44.70, per Transport for London's [2026 adult",
       "value": "£44.70",
       "asOf": "2026-03-01",
       "sourceUrl": "https://content.tfl.gov.uk/adult-fares.pdf",
@@ -143,7 +143,7 @@
     },
     {
       "label": "ONS ASHE median full-time weekly earnings",
-      "quote": "median weekly earnings for full-time UK employees of £811.20 in April 2026",
+      "quote": "full-time UK employees earned a median £811.20 a week",
       "value": "£811.20",
       "asOf": "2026-10-22",
       "sourceUrl": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/2026",
@@ -153,7 +153,7 @@
     },
     {
       "label": "ASHE earnings growth (UK and London)",
-      "quote": "up 5.8% on a year earlier, with London showing the fastest growth of any region at 8.2%",
+      "quote": "5.8% more than a year earlier, and London's pay grew fastest of any region at 8.2%",
       "value": "5.8% / 8.2%",
       "asOf": "2026-10-22",
       "sourceUrl": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/annualsurveyofhoursandearnings/2026",
@@ -173,7 +173,7 @@
     },
     {
       "label": "UK Living Wage outside London 2026–27",
-      "quote": "against £14.10 elsewhere in the UK",
+      "quote": "compared with £14.10 elsewhere in the UK",
       "value": "£14.10",
       "asOf": "2026-10-15",
       "sourceUrl": "https://www.livingwage.org.uk/what-real-living-wage",

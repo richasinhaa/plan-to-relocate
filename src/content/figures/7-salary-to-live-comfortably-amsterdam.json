@@ -53,7 +53,7 @@
     },
     {
       "label": "Share of income spent on rent in Amsterdam",
-      "quote": "tenants in the city spend 28% of household income on rent on average, and recent movers 32%",
+      "quote": "according to the same survey, tenants in the city put 28% of household income toward rent on average, and recent movers 32%.",
       "value": "28% / 32%",
       "asOf": "2026-06-01",
       "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",
@@ -63,7 +63,7 @@
     },
     {
       "label": "CBS free-sector rent increase",
-      "quote": "free-sector rents rose by an average of 4.5% in the year to July 2026",
+      "quote": "free-sector rents went up by an average of 4.5%",
       "value": "4.5%",
       "asOf": "2026-09-01",
       "sourceUrl": "https://www.cbs.nl/nl-nl/nieuws/2026/36/woninghuur-stijgt-gemiddeld-met-4-4-procent",
@@ -73,7 +73,7 @@
     },
     {
       "label": "CBS rent increase, Amsterdam municipality",
-      "quote": "rents in the municipality of Amsterdam as a whole rose 4.3%",
+      "quote": "rents across the municipality of Amsterdam by 4.3%",
       "value": "4.3%",
       "asOf": "2026-09-01",
       "sourceUrl": "https://www.cbs.nl/nl-nl/nieuws/2026/36/woninghuur-stijgt-gemiddeld-met-4-4-procent",
@@ -93,7 +93,7 @@
     },
     {
       "label": "General tax credit (algemene heffingskorting) 2027",
-      "quote": "The general tax credit (algemene heffingskorting) is €3,164 for income up to €30,910 and tapers to nothing at €80,819.",
+      "quote": "With the general tax credit (algemene heffingskorting), you get €3,164 off for income up to €30,910, tapering to nothing at €80,819.",
       "value": "€3,164",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Labour tax credit (arbeidskorting) 2027",
-      "quote": "The labour tax credit (arbeidskorting) peaks at €5,791 for work income of €47,784 and falls to zero at €136,740.",
+      "quote": "The labour tax credit (arbeidskorting) is worth most, €5,791, at work income of €47,784, and drops to zero at €136,740.",
       "value": "€5,791",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Expat ruling maximum from 2027",
-      "quote": "falls to a maximum of 27% from 2027",
+      "quote": "dropping to a maximum of 27% from 2027",
       "value": "27%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Expat ruling salary threshold",
-      "quote": "The 2026 threshold was €48,013.",
+      "quote": "In 2026, the threshold was €48,013.",
       "value": "€48,013",
       "asOf": "2026-01-01",
       "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Mandatory basic health insurance",
-      "quote": "anyone who lives or works in the Netherlands must take out a basic health insurance policy; children under 18 pay no premium",
+      "quote": "though children under 18 pay no premium",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/zorgverzekering/vraag-en-antwoord/ben-ik-verplicht-een-zorgverzekering-af-te-sluiten",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Average basic health insurance premium 2027",
-      "quote": "puts the average premium at €173 a month in 2027",
+      "quote": "Expect an average premium of €173 a month in 2027",
       "value": "€173",
       "asOf": "2026-12-15",
       "sourceUrl": "https://www.tweedekamer.nl/downloads/document?id=2026D66920",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Compulsory health insurance excess 2027",
-      "quote": "the compulsory excess rises from €385 to €400",
+      "quote": "the compulsory excess going up from €385 to €400",
       "value": "€400",
       "asOf": "2026-12-15",
       "sourceUrl": "https://www.tweedekamer.nl/downloads/document?id=2026D66920",
@@ -163,7 +163,7 @@
     },
     {
       "label": "CBS average full-time annual wage 2025",
-      "quote": "full-time jobs paid an average of €69,380 a year in 2025",
+      "quote": "full-time jobs paid an average of €69,380 a year",
       "value": "€69,380",
       "asOf": "2026-10-08",
       "sourceUrl": "https://www.cbs.nl/nl-nl/cijfers/detail/81431NED",

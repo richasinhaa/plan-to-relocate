@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "UAE passport validity on entry",
-      "quote": "your passport must expire [at least six months after you arrive]",
+      "quote": "the UK government's travel advice says your passport has to be valid for [at least six months after you arrive](https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements), or",
       "value": "6 months",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements",
@@ -83,7 +83,7 @@
     },
     {
       "label": "FCDO courier return fees",
-      "quote": "Courier return costs £42 per 1.5kg outside Europe and £32 to most European countries.",
+      "quote": "Getting documents back by courier costs £42 per 1.5kg outside Europe and £32 to most European countries.",
       "value": "£42 / £32",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/get-document-legalised",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Documents excluded from e-Apostille",
-      "quote": "birth, marriage and other General Register Office certificates, ACRO police certificates and DBS certificates cannot have an e-Apostille",
+      "quote": "The office only legalizes UK-issued documents, and birth, marriage and other General Register Office certificates, ACRO police certificates and DBS certificates can't have an e-Apostille, so they go",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/get-document-legalised",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Pet rabies vaccination wait before travel",
-      "quote": "travel can only happen at least 21 full days after the first vaccination",
+      "quote": "Britain, your dog, cat or ferret needs to be [microchipped before or at the rabies vaccination](https://www.gov.uk/taking-your-pet-abroad), and it can only travel at least 21 full days after the first",
       "value": "21 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/taking-your-pet-abroad",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Animal health certificate validity",
-      "quote": "which is valid for entry for only 10 days after issue",
+      "quote": "Heading to an EU country, you'll then need an animal health certificate from your vet, and since it's valid for entry for only 10 days after issue, that appointment belongs close to departure.",
       "value": "10 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/taking-your-pet-abroad",
@@ -123,7 +123,7 @@
     },
     {
       "label": "HMRC must be told when leaving the UK",
-      "quote": "HMRC says you [must tell it]",
+      "quote": "HMRC asks you to [tell it]",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/tax-right-retire-abroad-return-to-uk",
@@ -133,7 +133,7 @@
     },
     {
       "label": "P85 must be posted if not yet left",
-      "quote": "you must [print and post the P85]",
+      "quote": "Then HMRC says the [P85 has to be printed and posted]",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/government/publications/income-tax-leaving-the-uk-getting-your-tax-right-p85",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Child Benefit abroad limit",
-      "quote": "Child Benefit normally carries on for only [up to eight weeks abroad]",
+      "quote": "Child Benefit usually only continues for [up to eight weeks abroad](https://www.gov.uk/child-benefit-abroad) (12 weeks for medical treatment or a death in the family), with exceptions for some",
       "value": "8 weeks / 12 weeks",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/child-benefit-abroad",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Overseas voter registration renewal",
-      "quote": "must renew the registration every three years",
+      "quote": "you're a British citizen who's lived in the UK, you can [register as an overseas voter](https://www.gov.uk/register-to-vote) using your last UK address, and you'll need to renew it every three years.",
       "value": "3 years",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/register-to-vote",
@@ -163,7 +163,7 @@
     },
     {
       "label": "UAE prior approval for controlled medicines",
-      "quote": "for medicines it classes as controlled, normally processed within five working days",
+      "quote": "from its Ministry of Health](https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements) for medicines it treats as controlled, normally processed within five working days, and",
       "value": "rule; 5 working days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements",
@@ -173,7 +173,7 @@
     },
     {
       "label": "DVLA will not record a foreign address",
-      "quote": "DVLA will not put a foreign address on a British licence",
+      "quote": "DVLA won't put a foreign address on a British licence; once you've moved abroad",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/change-address-driving-licence",
@@ -183,7 +183,7 @@
     },
     {
       "label": "No IDP for people moving abroad",
-      "quote": "GOV.UK says [not to apply for one if you are moving abroad]",
+      "quote": "GOV.UK advises [against applying for one when you're moving abroad]",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/driving-abroad/getting-an-international-driving-permit",
@@ -193,7 +193,7 @@
     },
     {
       "label": "NHS entitlement ends on moving abroad",
-      "quote": "you are [no longer automatically entitled to NHS treatment]",
+      "quote": "NHS is residence-based, a permanent move means you're [no longer automatically entitled to NHS treatment](https://www.nhs.uk/using-the-nhs/healthcare-abroad/moving-abroad/planning-your-healthcare/).",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.nhs.uk/using-the-nhs/healthcare-abroad/moving-abroad/planning-your-healthcare/",
@@ -203,7 +203,7 @@
     },
     {
       "label": "Transfer of residence relief conditions",
-      "quote": "if you lived outside the UK for at least 12 months, owned the goods for at least six months and import them within 12 months",
+      "quote": "lets you bring household goods in free of import duty if you've lived outside the UK for at least 12 months, owned the goods for at least six months and import them within 12 months;",
       "value": "12 months / 6 months / 12 months",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
