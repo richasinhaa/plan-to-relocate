@@ -861,10 +861,10 @@ model PushConfig {
   vapidPrivate   String
   promptEnabled  Boolean  @default(true)
   promptDelaySec Int      @default(10)
-  promptTitle    String   @default("Get new relocation guides first")
-  promptText     String   @default("A short note when there's a new guide, at most once a day. You can turn it off anytime.")
-  allowText      String   @default("Allow")
-  laterText      String   @default("Not now")
+  promptTitle    String   @default("Moving abroad? Get one useful guide a day")
+  promptText     String   @default("Visa steps, real costs and checklists, checked against official sources. One a day at most, and you can switch off anytime.")
+  allowText      String   @default("Yes, send them")
+  laterText      String   @default("Maybe later")
   laterDays      Int      @default(3) // how long "Not now" hides the prompt
   dailyAuto      Boolean  @default(true) // one automatic push a day: the newest guide not pushed yet
   dailyAtMinute  Int      @default(270) // minute of the UTC day to send it (270 = 04:30 UTC = 10:00 in India)
