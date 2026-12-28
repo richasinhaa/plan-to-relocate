@@ -1,0 +1,20 @@
+{
+  "article": "14-dewa-bills-explained",
+  "pillar": "COST_OF_LIVING",
+  "slug": "dewa-bills-explained",
+  "type": "compare",
+  "title": "One Dubai flat's DEWA bill in a cooler month and in summer",
+  "subtitle": "Our worked example: AED 60,000-a-year rent, cooling on the DEWA meter. Rates via third-party guides citing DEWA.",
+  "columns": ["Cooler month", "Summer month"],
+  "rows": [
+    { "label": "Use", "a": "900 kWh, 15 m³", "b": "2,600 kWh, 18 m³" },
+    { "label": "Electricity", "a": "AED 207.00", "b": "AED 628.00" },
+    { "label": "Electricity fuel surcharge", "a": "AED 54.00", "b": "AED 156.00" },
+    { "label": "Water", "a": "AED 115.50", "b": "AED 138.60" },
+    { "label": "Sewerage (2 fils a gallon)", "a": "AED 65.99", "b": "AED 79.19" },
+    { "label": "Housing fee (5% of rent)", "a": "AED 250.00", "b": "AED 250.00" },
+    { "label": "Total, with VAT and meters", "a": "AED 739.14", "b": "AED 1,329.21" }
+  ],
+  "source": "u.ae, Property Finder, EGSH, HiDubai",
+  "asOf": "October 2026 tariff"
+}

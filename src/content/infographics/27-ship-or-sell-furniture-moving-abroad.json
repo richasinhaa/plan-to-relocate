@@ -1,0 +1,20 @@
+{
+  "article": "27-ship-or-sell-furniture-moving-abroad",
+  "pillar": "RELOCATION",
+  "slug": "ship-or-sell-furniture-moving-abroad",
+  "type": "checklist",
+  "title": "Ship it or sell it? Checks for each big piece of furniture",
+  "subtitle": "Ship what is costly or impossible to replace. Sell bulky, mass-market pieces that are cheap to buy again.",
+  "items": [
+    { "text": "Bulky but cheap? Items with a low value per cubic metre are the first to cut" },
+    { "text": "Price a replacement you would accept at your destination, in its currency" },
+    { "text": "UK, Ireland, Netherlands relief: 12 months living outside, goods owned 6 months" },
+    { "text": "Australia: furniture owned and used for 12 months; clean wooden pieces well" },
+    { "text": "Canada: list later shipments as goods to follow on Form B4 when you arrive" },
+    { "text": "Don't sell relieved goods within 12 months, or duty can become payable" },
+    { "text": "Read each appliance's rating label: Great Britain is 230 volts at 50 hertz" },
+    { "text": "Ship if replacement cost minus resale value beats its shipping share plus duty" }
+  ],
+  "source": "HMRC, Revenue, Dutch Customs, CBSA, Australian Border Force",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,18 @@
+{
+  "article": "32-moving-us-to-portugal",
+  "pillar": "RELOCATION",
+  "slug": "moving-us-to-portugal",
+  "type": "steps",
+  "title": "US to Portugal in the right order, from NIF to IRS filing",
+  "subtitle": "Our suggested order, not an official timetable. Your consulate appointment sets the real dates.",
+  "items": [
+    { "title": "Get your NIF first", "text": "A representative can request it online before you leave. Contracts and bank accounts need it." },
+    { "title": "Get a residence visa from the consulate", "text": "The expression of interest scheme ended on June 3, 2024. Ask about apostilles and translations." },
+    { "title": "Arrive and apply to AIMA", "text": "The residence visa is valid for 4 months; the residence permit is issued in Portugal. Request a NISS." },
+    { "title": "Name a fiscal representative within 15 days", "text": "Once you have a Portuguese job, home or business, or sign up for electronic tax notifications instead." },
+    { "title": "Report your address and join the SNS", "text": "Report within 60 days of becoming tax resident. Show residence certificate, passport and NIF for the SNS." },
+    { "title": "Keep filing with the IRS", "text": "Automatic extension to June 15. 2026 exclusion: $132,900. FBAR if foreign accounts top $10,000." }
+  ],
+  "source": "Portuguese tax authority, gov.pt, GOV.UK, IRS, FinCEN",
+  "asOf": "December 2026"
+}

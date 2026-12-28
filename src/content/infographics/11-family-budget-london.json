@@ -1,0 +1,18 @@
+{
+  "article": "11-family-budget-london",
+  "pillar": "COST_OF_LIVING",
+  "slug": "family-budget-london",
+  "type": "stats",
+  "title": "A London family of four's month, line by line",
+  "subtitle": "Our illustration: two working parents, a two-year-old in nursery, a six-year-old at state school, a two-bedroom flat.",
+  "items": [
+    { "value": "£5,550", "label": "Net monthly cost after Child Benefit", "note": "About £5,740 before it" },
+    { "value": "£2,253", "label": "Average London two-bedroom rent", "note": "£2,666 for three bedrooms" },
+    { "value": "£769.93", "label": "Nursery after 30 funded hours and Tax-Free Childcare", "note": "At the 2025 London average of £8.92 an hour" },
+    { "value": "£403.20", "label": "Two Zones 1–3 monthly Travelcards" },
+    { "value": "£180.50", "label": "Energy at Ofgem's typical bill", "note": "Price cap for January–March 2027" },
+    { "value": "£1,895.84", "label": "Food, clothes, leisure and other flexible spending", "note": "UK averages, so London families often spend more" }
+  ],
+  "source": "ONS, Department for Education, Ofgem, TfL, GOV.UK",
+  "asOf": "November 2026"
+}

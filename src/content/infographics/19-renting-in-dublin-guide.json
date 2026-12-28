@@ -1,0 +1,20 @@
+{
+  "article": "19-renting-in-dublin-guide",
+  "pillar": "HOUSING",
+  "slug": "renting-in-dublin-guide",
+  "type": "checklist",
+  "title": "Before you sign a Dublin lease: what to ask for and check",
+  "subtitle": "Under national rent control since 1 March 2026, rent in a tenancy can rise once a year by 2% or CPI, if lower.",
+  "items": [
+    { "text": "The landlord's name and contact details, even if an agent manages the home" },
+    { "text": "A written tenancy agreement before the tenancy starts" },
+    { "text": "The rent setting notice, with three comparable rents if market rent is charged" },
+    { "text": "An inventory signed by both sides, backed by your own dated photos" },
+    { "text": "Receipts for the deposit and any rent not paid by bank transfer" },
+    { "text": "Pay no more than one month's deposit plus one month's rent in advance" },
+    { "text": "Never transfer money before you have viewed the property" },
+    { "text": "An RT number: the landlord must register the tenancy with the RTB within one month" }
+  ],
+  "source": "Residential Tenancies Board, Residential Tenancies Act 2004",
+  "asOf": "December 2026"
+}

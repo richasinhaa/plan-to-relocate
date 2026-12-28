@@ -1,0 +1,20 @@
+{
+  "article": "13-hidden-costs-living-abroad",
+  "pillar": "COST_OF_LIVING",
+  "slug": "hidden-costs-living-abroad",
+  "type": "checklist",
+  "title": "Hidden costs of living abroad to put in your budget",
+  "subtitle": "In our illustration, a London family of three owes about £13,794 in these costs before rent or flights.",
+  "items": [
+    { "text": "Visa renewals: a UK Skilled Worker extension is £943 or £1,865 per person" },
+    { "text": "Health surcharge: £1,035 a year per adult and £776 per child, paid up front" },
+    { "text": "Health cover: a €1,884 average Dutch premium in 2026; Dubai sponsors insure dependants" },
+    { "text": "Deposits: up to five weeks' rent in England, two months' basic rent in the Netherlands" },
+    { "text": "Transfer fees: sending USD 200 home cost 4.0% to 5.5% on average in 2025" },
+    { "text": "School fees for foreign residents: SGD 1,035 a month at a Singapore primary in 2026" },
+    { "text": "Licence exchange: £43 in Great Britain, or tests if your country isn't designated" },
+    { "text": "A second tax return, and pet microchip, rabies vaccination and travel papers" }
+  ],
+  "source": "Home Office, Rijksoverheid, u.ae, World Bank, Singapore MOE, DVLA, IRS",
+  "asOf": "December 2026"
+}

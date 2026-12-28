@@ -1,0 +1,17 @@
+{
+  "article": "8-compare-cost-of-living-between-countries",
+  "pillar": "COST_OF_LIVING",
+  "slug": "compare-cost-of-living-between-countries",
+  "type": "steps",
+  "title": "Five steps to compare the cost of living between two countries",
+  "subtitle": "The same basket, real price levels, rent on its own and pay after tax, with every figure dated.",
+  "items": [
+    { "title": "Write down your own basket", "text": "List what you really spend each month and roughly what share each category takes." },
+    { "title": "Compare price levels, not single prices", "text": "Use Eurostat price level indices (EU = 100). In 2025 the UK stood at 125.4 and Portugal at 85.9." },
+    { "title": "Work out housing on its own", "text": "Rent varies far more within a country than national indices show. Add the rent where you would really live." },
+    { "title": "Compare take-home pay, not gross salary", "text": "Tax systems differ too much for gross pay to compare. Subtract your basket from the net amount." },
+    { "title": "Date every figure and refresh it", "text": "CPIs and rents change monthly, price levels and tax bands yearly. Update inputs before you sign." }
+  ],
+  "source": "Eurostat, ONS, World Bank ICP",
+  "asOf": "December 2026"
+}

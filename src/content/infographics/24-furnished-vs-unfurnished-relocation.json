@@ -1,0 +1,19 @@
+{
+  "article": "24-furnished-vs-unfurnished-relocation",
+  "pillar": "HOUSING",
+  "slug": "furnished-vs-unfurnished-relocation",
+  "type": "compare",
+  "title": "Furnished or unfurnished in London: the break-even month",
+  "subtitle": "Our illustration with stated assumptions: a £200 monthly furnished premium against £3,000 net furnishing cost.",
+  "columns": ["Furnished", "Unfurnished"],
+  "rows": [
+    { "label": "Monthly rent", "a": "£2,551 (assumed)", "b": "£2,351 (ONS London average)" },
+    { "label": "Deposit at five weeks' rent", "a": "£2,943.46", "b": "£2,712.69" },
+    { "label": "Furnishing, net of resale", "a": "None", "b": "£3,000 (£4,000 less £1,000)" },
+    { "label": "Extra cost over 12 months", "a": "£2,400 in extra rent", "b": "£3,000" },
+    { "label": "Extra cost over 24 months", "a": "£4,800 in extra rent", "b": "£3,000" },
+    { "label": "Cheaper if you stay", "a": "Under 15 months", "b": "Over 15 months" }
+  ],
+  "source": "ONS, GOV.UK Tenant Fees Act guidance",
+  "asOf": "November 2026"
+}

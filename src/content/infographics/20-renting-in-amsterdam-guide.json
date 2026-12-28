@@ -1,0 +1,18 @@
+{
+  "article": "20-renting-in-amsterdam-guide",
+  "pillar": "HOUSING",
+  "slug": "renting-in-amsterdam-guide",
+  "type": "stats",
+  "title": "Is your Amsterdam rent legal? The limits to check",
+  "subtitle": "Run any home through the Huurcommissie's free Rent Check before you sign. Amounts are basic rent.",
+  "items": [
+    { "value": "€1,228.07", "label": "Free-sector line for 2026 contracts", "note": "With 187+ points; below it, points set the maximum rent" },
+    { "value": "144–186 points", "label": "Mid-rent homes with a legal maximum rent", "note": "For contracts from 1 July 2024" },
+    { "value": "2 months", "label": "Maximum deposit, in basic rent", "note": "No agency fee when the agent works for the landlord" },
+    { "value": "6 months", "label": "To challenge a free-sector starting rent", "note": "Most Huurcommissie cases cost a private person €25" },
+    { "value": "5 days", "label": "To register in the BRP after you arrive", "note": "If staying more than four months; check you can register" },
+    { "value": "4.1%", "label": "Maximum free-sector rent rise from 1 January 2027" }
+  ],
+  "source": "Rijksoverheid, Huurcommissie",
+  "asOf": "December 2026"
+}

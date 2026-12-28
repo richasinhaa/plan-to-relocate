@@ -1,0 +1,20 @@
+{
+  "article": "34-first-week-in-the-uk-checklist",
+  "pillar": "RELOCATION",
+  "slug": "first-week-in-the-uk-checklist",
+  "type": "checklist",
+  "title": "Your first week in the UK: the things to do, in order",
+  "subtitle": "For adults arriving to live in England. The days are our suggested order, not official deadlines.",
+  "items": [
+    { "text": "Day 1: sign in to your UKVI account and check your eVisa details are correct" },
+    { "text": "Get a share code for your employer or landlord; each one lasts 90 days" },
+    { "text": "Register with a GP online: about 15 minutes, no ID or proof of address needed" },
+    { "text": "Apply online for a National Insurance number; it can take up to 4 weeks" },
+    { "text": "Open a bank account; designated banks must offer a basic account if you're eligible" },
+    { "text": "Once you have a home, register for Council Tax with your local council" },
+    { "text": "Get a TV Licence (£180) if you watch live TV or use BBC iPlayer" },
+    { "text": "Note your residence date: a US or Indian license is valid for 12 months after it" }
+  ],
+  "source": "GOV.UK, NHS, Payment Accounts Regulations 2015",
+  "asOf": "December 2026"
+}

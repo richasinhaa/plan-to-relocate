@@ -1,0 +1,17 @@
+{
+  "article": "4-salary-to-live-comfortably-sydney",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-sydney",
+  "type": "stats",
+  "title": "Gross salary needed to live comfortably in Sydney",
+  "subtitle": "Rent within a third of take-home pay (our rule), on 2026–27 resident tax rates and the 2% Medicare levy.",
+  "items": [
+    { "value": "AUD 76,700", "label": "Sharing a median two-bedroom", "note": "Paying AUD 395 a week, half of AUD 790" },
+    { "value": "AUD 148,000", "label": "Alone in a median one-bedroom", "note": "At AUD 700 a week" },
+    { "value": "AUD 76,700 each", "label": "Couple in a median two-bedroom", "note": "About AUD 171,000 on one salary" },
+    { "value": "AUD 82,400 each", "label": "Family in a median three-bedroom", "note": "Before childcare" },
+    { "value": "AUD 54,900", "label": "Couple each, outer-ring two-bedroom", "note": "AUD 100,800 each in the inner ring" }
+  ],
+  "source": "NSW DCJ rent tables, Income Tax Rates Act, Medicare Levy Act",
+  "asOf": "July–September 2026 rents"
+}

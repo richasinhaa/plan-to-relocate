@@ -1,0 +1,19 @@
+{
+  "article": "21-hdb-vs-condo-expats",
+  "pillar": "HOUSING",
+  "slug": "hdb-vs-condo-expats",
+  "type": "compare",
+  "title": "HDB flat or condo: what an expat renting in Singapore gets",
+  "subtitle": "Both need a lease stamped with IRAS: 0.4% of total rent for leases of four years or less.",
+  "columns": ["HDB flat", "Condo"],
+  "rows": [
+    { "label": "Who can rent the whole home", "a": "EP, S Pass, some Work Permits", "b": "All foreign employees" },
+    { "label": "Non-citizen quota", "a": "11% of block, 8% of area", "b": "None to clear" },
+    { "label": "Typical rent, Q3 2026", "a": "S$3,400 (4-room median)", "b": "Varies by project" },
+    { "label": "Rent change in a year", "a": "About 3% (4-room)", "b": "About 1.9% (URA index)" },
+    { "label": "Electricity a month", "a": "About S$117 (4-room)", "b": "About S$176 (apartment)" },
+    { "label": "Facilities", "a": "Town pools, hawker centres", "b": "Pool, gym, security on site" }
+  ],
+  "source": "MOM, HDB, MND, URA, SP Group, IRAS",
+  "asOf": "Q3 2026"
+}

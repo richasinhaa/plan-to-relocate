@@ -1,0 +1,19 @@
+{
+  "article": "10-monthly-budget-single-person-dubai",
+  "pillar": "COST_OF_LIVING",
+  "slug": "monthly-budget-single-person-dubai",
+  "type": "compare",
+  "title": "A single person's month in Dubai: studio or shared room",
+  "subtitle": "Priced at the DLD 2025 average of AED 1,141 per sq m a year. Unit sizes are our assumptions, for illustration.",
+  "columns": ["Studio (40 sq m)", "Shared room (35 sq m share)"],
+  "rows": [
+    { "label": "Rent a month", "a": "AED 3,803.33", "b": "AED 3,327.92" },
+    { "label": "Housing fee (5% of rent)", "a": "AED 190.17", "b": "AED 166.40" },
+    { "label": "Nol 30-day pass, 2 zones", "a": "AED 230.00", "b": "AED 230.00" },
+    { "label": "Subtotal of verified lines", "a": "AED 4,223.50", "b": "AED 3,724.32" },
+    { "label": "DEWA, groceries, phone", "a": "Your estimate", "b": "Your share or estimate" },
+    { "label": "Pay for housing at a third", "a": "About AED 11,980", "b": "About AED 10,483" }
+  ],
+  "source": "Dubai Land Department, RTA, UAE Government portal",
+  "asOf": "2025 rents, December 2026 fares"
+}

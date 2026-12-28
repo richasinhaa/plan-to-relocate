@@ -1,0 +1,18 @@
+{
+  "article": "30-moving-uk-to-australia",
+  "pillar": "RELOCATION",
+  "slug": "moving-uk-to-australia",
+  "type": "stats",
+  "title": "UK to Australia: the numbers behind visas, super and your pension",
+  "subtitle": "Working Holiday rules for UK passport holders since 1 July 2024, plus the money facts to know early.",
+  "items": [
+    { "value": "18 to 35", "label": "Age to apply for a UK Working Holiday visa", "note": "Apply before the day you turn 36, Australian Eastern time" },
+    { "value": "Up to three years", "label": "Of 12-month Working Holiday visas, no farm work needed", "note": "The years need not be consecutive" },
+    { "value": "AUD 5,000", "label": "Funds usually needed for your initial stay", "note": "Plus the fare out; processing takes around three months" },
+    { "value": "12%", "label": "Superannuation employers pay on qualifying earnings", "note": "Check if an offer is quoted with or without super" },
+    { "value": "0.39%", "label": "Charge to pay your UK State Pension into an Australian bank", "note": "And no yearly increases while you live in Australia" },
+    { "value": "Six weeks", "label": "To open a bank account with only your passport", "note": "After that, banks want at least two documents" }
+  ],
+  "source": "Department of Home Affairs, GOV.UK, DWP, Superannuation Guarantee Act",
+  "asOf": "December 2026"
+}

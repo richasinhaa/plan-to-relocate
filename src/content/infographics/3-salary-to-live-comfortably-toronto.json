@@ -1,0 +1,17 @@
+{
+  "article": "3-salary-to-live-comfortably-toronto",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-toronto",
+  "type": "stats",
+  "title": "Take-home pay needed to live comfortably in Toronto",
+  "subtitle": "A year, after tax, with rent at no more than a third of take-home pay (our rule). GTA condo rents.",
+  "items": [
+    { "value": "CAD 50,900", "label": "Single, sharing a two-bedroom condo", "note": "Half of the CAD 2,829 average rent" },
+    { "value": "CAD 82,300", "label": "Single, alone in a one-bedroom condo", "note": "At CAD 2,285 a month" },
+    { "value": "CAD 101,800", "label": "Couple, two-bedroom condo", "note": "Between them, or CAD 50,900 each" },
+    { "value": "CAD 114,900", "label": "Family, three-bedroom-plus condo", "note": "Childcare not included" },
+    { "value": "CAD 2,446", "label": "Turnover rent for a GTA purpose-built two-bedroom", "note": "What a new lease costs, closer than older averages" }
+  ],
+  "source": "CMHC 2026 Rental Market Report",
+  "asOf": "October 2026"
+}

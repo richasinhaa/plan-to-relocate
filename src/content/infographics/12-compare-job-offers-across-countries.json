@@ -1,0 +1,18 @@
+{
+  "article": "12-compare-job-offers-across-countries",
+  "pillar": "COST_OF_LIVING",
+  "slug": "compare-job-offers-across-countries",
+  "type": "steps",
+  "title": "How to compare two job offers in different countries",
+  "subtitle": "Net pay, plus guaranteed benefits, minus costs you now carry, in one unit, with the currency risk noted.",
+  "items": [
+    { "title": "Work out net pay, not gross", "text": "At the 2025 average wage, tax and employee contributions ran from 23.1% (UK) to 38.7% (Germany) of gross." },
+    { "title": "Note what the employer pays on top", "text": "Write down what goes into your pension each year and who pays it. UK employers pay at least 3% of qualifying earnings." },
+    { "title": "Put a yearly value on allowances", "text": "Housing, schooling, flights, bonus: ask of each whether it is guaranteed and whether it is taxed." },
+    { "title": "Subtract costs the offer hands to you", "text": "Such as health premiums (a Dutch average of €1,884 in 2026) or insuring dependants in Dubai." },
+    { "title": "Convert at market rates and at PPP", "text": "PPP shows what the pay buys; price housing separately from local rents." },
+    { "title": "Allow for currency swings", "text": "USD 100,000 was worth about £4,500 less at 2025 average rates than at 2023 rates." }
+  ],
+  "source": "OECD Taxing Wages, World Bank, GOV.UK, Rijksoverheid",
+  "asOf": "2025 data"
+}

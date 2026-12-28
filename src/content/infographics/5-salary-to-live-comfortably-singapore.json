@@ -1,0 +1,17 @@
+{
+  "article": "5-salary-to-live-comfortably-singapore",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-singapore",
+  "type": "stats",
+  "title": "Gross salary a foreigner needs to live comfortably in Singapore",
+  "subtitle": "Rent within a third of take-home pay (our rule), on HDB median rents and IRAS resident rates, with no CPF.",
+  "items": [
+    { "value": "S$53,600", "label": "Sharing a three-room HDB flat in Tampines", "note": "Half of the S$2,900 median, S$1,450 each" },
+    { "value": "S$111,200", "label": "Couple with the whole Tampines three-room, one income", "note": "Or about S$53,600 each with two earners" },
+    { "value": "S$136,200", "label": "Family in a Tampines four-room flat, one salary", "note": "Before school fees and childcare" },
+    { "value": "S$192,400", "label": "Central Area four-room flat, one earner", "note": "At the S$4,800 median" },
+    { "value": "S$67,000", "label": "The Tampines sharer as a citizen or PR paying CPF", "note": "On IRAS's 20% example rate" }
+  ],
+  "source": "HDB, IRAS, Ministry of Manpower",
+  "asOf": "Q3 2026 rents"
+}

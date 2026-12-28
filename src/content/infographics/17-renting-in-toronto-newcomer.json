@@ -1,0 +1,20 @@
+{
+  "article": "17-renting-in-toronto-newcomer",
+  "pillar": "HOUSING",
+  "slug": "renting-in-toronto-newcomer",
+  "type": "checklist",
+  "title": "Toronto rental application checklist for newcomers with no credit file",
+  "subtitle": "What to bring when you have no Canadian credit history, and what an Ontario landlord can and cannot ask for.",
+  "items": [
+    { "text": "An employment offer or contract with salary and start date, plus any recent pay slips" },
+    { "text": "Bank statements showing savings; you can black out day-to-day transactions" },
+    { "text": "A reference from your previous landlord or agent abroad, and an employer reference" },
+    { "text": "A home-country credit report, if available, with a short explanation" },
+    { "text": "A guarantor in Canada with a credit history, if the landlord asks it of all tenants" },
+    { "text": "Photo ID, and your immigration document if relevant" },
+    { "text": "Cash for move-in: CAD 4,612 for first month and rent deposit on a CAD 2,306 one-bed" },
+    { "text": "Refuse damage or pet deposits: only a rent deposit and a key deposit are allowed" }
+  ],
+  "source": "Ontario RTA, Ontario Human Rights Commission, CMHC",
+  "asOf": "December 2026"
+}

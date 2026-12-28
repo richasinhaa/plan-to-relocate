@@ -1,0 +1,19 @@
+{
+  "article": "9-purchasing-power-parity-explained",
+  "pillar": "COST_OF_LIVING",
+  "slug": "purchasing-power-parity-explained",
+  "type": "compare",
+  "title": "PPP or the exchange rate: which one to use when you move",
+  "subtitle": "On Eurostat's 2025 price levels, the basket EUR 50,000 buys in Ireland cost about EUR 31,150 in Portugal.",
+  "columns": ["Purchasing power parity", "Market exchange rate"],
+  "rows": [
+    { "label": "What it answers", "a": "How far will my salary go?", "b": "What will I get if I convert?" },
+    { "label": "Based on", "a": "Prices of matched baskets", "b": "Currency markets" },
+    { "label": "How fast it moves", "a": "Slowly", "b": "Can swing within weeks" },
+    { "label": "Use it for", "a": "Judging a salary offer", "b": "Moving savings or a deposit" },
+    { "label": "Also use it for", "a": "Seeing where prices differ", "b": "Debts at home, money to family" },
+    { "label": "Leaves out", "a": "Your rent, your tax", "b": "Local price levels" }
+  ],
+  "source": "Eurostat, World Bank ICP, CSO",
+  "asOf": "2025 price levels"
+}

@@ -1,0 +1,18 @@
+{
+  "article": "29-moving-uk-to-canada",
+  "pillar": "RELOCATION",
+  "slug": "moving-uk-to-canada",
+  "type": "steps",
+  "title": "A planning timeline for moving from the UK to Canada",
+  "subtitle": "The order matters more than the dates; your visa decision sets the real timetable.",
+  "items": [
+    { "title": "12 months or more before: pick the route", "text": "Book a language test if needed (results must be under two years old) and check qualification recognition." },
+    { "title": "6 to 12 months: job and employer paperwork", "text": "LMIA, Employer Portal offer or provincial nomination. Ontario's and B.C.'s streams start with a job offer." },
+    { "title": "3 months: pension forecast and health cover", "text": "Canada has no reciprocal healthcare deal with the UK, so arrange private cover for landing day." },
+    { "title": "Final month: tell HMRC, council and bank", "text": "Form P85 or SA109. Keep a UK account open: HMRC sends refunds only within the UK." },
+    { "title": "Week 1 in Canada: SIN, bank, health card", "text": "You need a Social Insurance Number to be paid. Apply for your provincial health card." },
+    { "title": "Months 1 to 3: cover starts, build credit", "text": "B.C. cover begins after the rest of your arrival month plus two months. Ontario has no OHIP wait." }
+  ],
+  "source": "IRCC, Ontario, B.C. government, GOV.UK, HMRC, DWP",
+  "asOf": "December 2026"
+}

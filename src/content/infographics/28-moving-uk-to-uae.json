@@ -1,0 +1,18 @@
+{
+  "article": "28-moving-uk-to-uae",
+  "pillar": "RELOCATION",
+  "slug": "moving-uk-to-uae",
+  "type": "steps",
+  "title": "Moving from the UK to the UAE for a job, in the order it happens",
+  "subtitle": "The weeks are our planning estimates, not official processing times. Your employer runs most of the visa steps.",
+  "items": [
+    { "title": "Offer stage: sign the offer", "text": "It must be in Arabic and English. Your employer uses it to apply to MoHRE for work permit approval." },
+    { "title": "4–8 weeks before: attest your certificates", "text": "FCDO legalisation (£45 a document, up to 25 working days), then UAE Embassy attestation." },
+    { "title": "2–4 weeks before: entry permit and HMRC", "text": "Employer gets the entry permit. You tell HMRC on form P85 or SA109 and get approval for controlled medicines." },
+    { "title": "Week 1 in the UAE: contract, medical, biometrics", "text": "The contract is registered within 14 days of arrival. Medical test and Emirates ID biometrics follow." },
+    { "title": "Weeks 2–4: residence visa, bank and lease", "text": "Open a bank account and register a Dubai lease on Ejari (AED 177.75 online)." },
+    { "title": "After residence: licence and family", "text": "Swap to a UAE driving licence and sponsor family. In Dubai, sponsors insure their dependants." }
+  ],
+  "source": "UAE Government portal, FCDO, UAE Embassy London, HMRC, DLD",
+  "asOf": "December 2026"
+}

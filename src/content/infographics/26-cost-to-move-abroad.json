@@ -1,0 +1,17 @@
+{
+  "article": "26-cost-to-move-abroad",
+  "pillar": "RELOCATION",
+  "slug": "cost-to-move-abroad",
+  "type": "stats",
+  "title": "The published costs of moving abroad, before flights and shipping",
+  "subtitle": "Government fees are per person. Flights, shipping and temporary housing have no official price: get dated quotes.",
+  "items": [
+    { "value": "£3,924", "label": "UK three-year Skilled Worker visa plus surcharge", "note": "£819 fee and £3,105 surcharge, per adult" },
+    { "value": "£1,270", "label": "Savings to show for 28 days in a row", "note": "Unless your employer certifies your first month" },
+    { "value": "CAD 1,590", "label": "Canada economic permanent residence, per adult", "note": "CAD 270 per child, biometrics extra" },
+    { "value": "5 weeks' rent", "label": "Maximum tenancy deposit in England", "note": "Where annual rent is under £50,000" },
+    { "value": "£10,223", "label": "One adult moving to the UK, in our planner", "note": "Our illustration, before flights, shipping and living costs" }
+  ],
+  "source": "Home Office, IRCC, GOV.UK, ONS",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,20 @@
+{
+  "article": "22-rental-scams-moving-abroad",
+  "pillar": "HOUSING",
+  "slug": "rental-scams-moving-abroad",
+  "type": "checklist",
+  "title": "Rental scam checks before you send a deposit abroad",
+  "subtitle": "The Home Office cited nearly £9 million lost across around 5,000 reported UK rental fraud cases in a year.",
+  "items": [
+    { "text": "Rent lower than similar homes? Reverse image search the photos and check Street View" },
+    { "text": "Walk away from a landlord who is overseas or cannot show you the home in person" },
+    { "text": "Refuse any fee to view, or a holding fee before your application is approved" },
+    { "text": "Never pay cash, crypto, or into a foreign or personal account" },
+    { "text": "Check an official record: RTB, Scottish Landlord Register, Madmoun QR or CEA register" },
+    { "text": "No money moves until contract, verified landlord and account name all match" },
+    { "text": "Pay by card or bank transfer and get a written receipt" },
+    { "text": "Already paid? Call your bank first, then report. Ignore paid recovery offers" }
+  ],
+  "source": "Home Office, CCPC, RCMP, Fraudehelpdesk, Singapore Police Force, DLD",
+  "asOf": "December 2026"
+}

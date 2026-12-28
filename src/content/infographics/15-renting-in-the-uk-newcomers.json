@@ -1,0 +1,18 @@
+{
+  "article": "15-renting-in-the-uk-newcomers",
+  "pillar": "HOUSING",
+  "slug": "renting-in-the-uk-newcomers",
+  "type": "steps",
+  "title": "Renting in England as a newcomer, from Right to Rent to the keys",
+  "subtitle": "England's rules since 1 May 2026. A London two-bed at the average rent needs about £4,850 before move-in.",
+  "items": [
+    { "title": "Prove your right to rent", "text": "Share a share code or show original documents. Every adult is checked, British citizens included." },
+    { "title": "Pass referencing without a UK credit file", "text": "Offer a job contract, payslips from abroad, bank statements and an overseas landlord reference. No referencing fee." },
+    { "title": "Line up a guarantor if asked", "text": "Often a UK relative or friend. A landlord cannot charge extra fees because you need one." },
+    { "title": "Pay a holding deposit of up to 1 week's rent", "text": "It reserves the home while checks run and is held for 15 days unless you agree otherwise." },
+    { "title": "Sign, then pay at most one month's rent", "text": "No rent can be taken before you sign, and no more than one month in advance after signing." },
+    { "title": "Check your deposit is protected", "text": "Up to 5 weeks' rent (annual rent under £50,000), protected in an approved scheme within 30 days." }
+  ],
+  "source": "GOV.UK, Home Office, ONS, Shelter",
+  "asOf": "December 2026"
+}

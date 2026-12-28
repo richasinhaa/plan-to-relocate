@@ -1,0 +1,18 @@
+{
+  "article": "16-renting-in-dubai-guide",
+  "pillar": "HOUSING",
+  "slug": "renting-in-dubai-guide",
+  "type": "stats",
+  "title": "Renting in Dubai: the numbers to know before you sign",
+  "subtitle": "From Ejari registration to the cap on rent rises at renewal.",
+  "items": [
+    { "value": "AED 177.75", "label": "Ejari registration online", "note": "AED 220 at a Real Estate Services Trustee Centre" },
+    { "value": "Up to 5%", "label": "Broker commission some agents charge", "note": "Of the annual rent" },
+    { "value": "AED 21,177.75", "label": "Due before utilities on an AED 60,000 lease", "note": "Our example: four cheques, 5% commission and deposit" },
+    { "value": "0% to 20%", "label": "Cap on a renewal rise under Decree No. 43 of 2013", "note": "Set by how far you sit below the DLD rental index" },
+    { "value": "90 days", "label": "Notice needed before expiry to change rent or terms", "note": "Unless the contract says otherwise" },
+    { "value": "30 days", "label": "Time the Rental Disputes Center has to rule", "note": "From receiving the case file, extendable" }
+  ],
+  "source": "Dubai Land Department, UAE Government portal",
+  "asOf": "December 2026"
+}

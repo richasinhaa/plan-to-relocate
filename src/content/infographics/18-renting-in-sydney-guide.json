@@ -1,0 +1,18 @@
+{
+  "article": "18-renting-in-sydney-guide",
+  "pillar": "HOUSING",
+  "slug": "renting-in-sydney-guide",
+  "type": "steps",
+  "title": "Renting in Sydney with no Australian rental history, step by step",
+  "subtitle": "NSW limits on what you pay up front: AUD 4,920 at most on a median two-bedroom flat at AUD 820 a week.",
+  "items": [
+    { "title": "Inspect, then build your application", "text": "Job offer, savings statements with transactions blacked out, an overseas landlord reference, passport sighted." },
+    { "title": "Know what agents cannot do", "text": "No fee for credit or background checks, no demand for your credit report, no inviting rent bids." },
+    { "title": "Pay a holding fee once approved", "text": "No more than 1 week's rent. It goes towards rent, and the home is held for you for 7 days." },
+    { "title": "Lodge the bond with NSW Fair Trading", "text": "Capped at 4 weeks' rent, paid through Rental Bonds Online, plus up to 2 weeks' rent in advance." },
+    { "title": "Return the condition report within 7 days", "text": "Fill it in, take photos and keep a copy. It is your main evidence if the bond is disputed." },
+    { "title": "Know your rights once in", "text": "Rent can rise only once every 12 months, with 60 days' notice. Landlords need a reason to end any lease." }
+  ],
+  "source": "NSW Fair Trading, NSW DCJ",
+  "asOf": "December 2026"
+}

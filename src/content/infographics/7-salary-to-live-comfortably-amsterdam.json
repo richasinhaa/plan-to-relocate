@@ -1,0 +1,18 @@
+{
+  "article": "7-salary-to-live-comfortably-amsterdam",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-amsterdam",
+  "type": "stats",
+  "title": "What it takes to live comfortably in Amsterdam's free sector",
+  "subtitle": "Gross salary with rent at a third of take-home pay (our rule), on 2027 tax rates, no 30% ruling and no pension.",
+  "items": [
+    { "value": "€1,787", "label": "Average free-sector basic rent", "note": "2025 survey; new contracts may cost more" },
+    { "value": "€37,100", "label": "Gross salary to share that home", "note": "Paying €893.50, half the rent" },
+    { "value": "€103,000", "label": "Gross salary to live there alone, or one-income couple" },
+    { "value": "€46,100", "label": "Gross salary, one earner, at the €1,039 mid-rent average" },
+    { "value": "€173", "label": "Average basic health insurance a month in 2027", "note": "Compulsory, on top of rent" },
+    { "value": "27%", "label": "Maximum expat ruling from 2027", "note": "Down from 30% in 2025 and 2026" }
+  ],
+  "source": "City of Amsterdam O&S, Belastingdienst, NZa, Rijksoverheid",
+  "asOf": "2027 tax rates"
+}

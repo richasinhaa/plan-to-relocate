@@ -1,0 +1,18 @@
+{
+  "article": "23-upfront-rent-costs-moving-abroad",
+  "pillar": "HOUSING",
+  "slug": "upfront-rent-costs-moving-abroad",
+  "type": "stats",
+  "title": "Rental deposit limits abroad, country by country",
+  "subtitle": "Legal caps on the deposit, plus what else you pay at the start. Each is a summary; the rules have exceptions.",
+  "items": [
+    { "value": "5 weeks' rent", "label": "England deposit cap, annual rent under £50,000", "note": "Plus up to 1 month's rent after signing" },
+    { "value": "4 weeks' rent", "label": "New South Wales bond cap", "note": "Plus up to 2 weeks' rent in advance" },
+    { "value": "1 month's rent", "label": "Ireland and Ontario deposit cap", "note": "Ireland also allows 1 month's rent in advance" },
+    { "value": "2 months' rent", "label": "Netherlands cap, in basic rent", "note": "Contracts from 1 July 2023" },
+    { "value": "No amount set", "label": "Dubai deposit in law", "note": "Rent by cheques; brokers may charge up to 5% commission" },
+    { "value": "S$10,836", "label": "Cash at signing, Tampines 4-room at S$3,500", "note": "Our example: 2 months' deposit, 1 in advance, stamp duty" }
+  ],
+  "source": "GOV.UK, NSW Fair Trading, RTB, Ontario RTA, Rijksoverheid, DLD, IRAS",
+  "asOf": "December 2026"
+}

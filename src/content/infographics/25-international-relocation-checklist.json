@@ -1,0 +1,31 @@
+{
+  "article": "25-international-relocation-checklist",
+  "pillar": "RELOCATION",
+  "slug": "international-relocation-checklist",
+  "type": "steps",
+  "title": "Leaving the UK: a 12-week countdown to moving day and after",
+  "subtitle": "Start with the slow jobs: passports, apostilles and the pet timetable set the pace for everything else.",
+  "items": [
+    {
+      "title": "Weeks 12–10: passports and visas",
+      "text": "Check validity against the destination's rule (the UAE wants six months on arrival). Start the visa."
+    },
+    {
+      "title": "Weeks 9–7: certificates, schools and pets",
+      "text": "A standard UK apostille takes up to 25 working days. Pets travel at least 21 full days after the rabies jab."
+    },
+    {
+      "title": "Weeks 6–4: notice, tax and paperwork",
+      "text": "Give notice on contracts, post HMRC form P85 if you haven't left, tell the council, register to vote abroad."
+    },
+    {
+      "title": "Weeks 3–1: money, medicines, licence, GP",
+      "text": "Plan cash for the first weeks, check medicine rules, plan a licence exchange, deregister from your GP."
+    },
+    {
+      "title": "First month abroad: register in order",
+      "text": "Residence ID, then bank, healthcare, tax number, licence exchange and shipment clearance."
+    }
+  ],
+  "source": "GOV.UK, HMRC, FCDO Legalisation Office, NHS"
+}

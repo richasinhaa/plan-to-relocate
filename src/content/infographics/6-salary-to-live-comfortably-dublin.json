@@ -1,0 +1,18 @@
+{
+  "article": "6-salary-to-live-comfortably-dublin",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-dublin",
+  "type": "compare",
+  "title": "Dublin rent and salary: a new tenancy vs an existing one",
+  "subtitle": "Gross salary for a single sharer, with rent at a third of take-home pay (our rule), on 2026 tax, USC and PRSI.",
+  "columns": ["New tenancy", "Existing tenancy"],
+  "rows": [
+    { "label": "Average monthly rent", "a": "€2,449", "b": "€2,008" },
+    { "label": "Change on a year earlier", "a": "+10.4%", "b": "+3.8%" },
+    { "label": "Sharer's half of the rent", "a": "€1,224.50", "b": "€1,004" },
+    { "label": "Gross salary needed to share", "a": "About €58,500", "b": "About €43,600" },
+    { "label": "Alone, whole home", "a": "About €149,800", "b": "Not calculated" }
+  ],
+  "source": "RTB Rent Index (ESRI), Revenue",
+  "asOf": "Q2 2026 rents"
+}

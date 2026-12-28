@@ -1,0 +1,18 @@
+{
+  "article": "31-moving-us-to-uk",
+  "pillar": "RELOCATION",
+  "slug": "moving-us-to-uk",
+  "type": "stats",
+  "title": "Moving from the US to the UK: the British bill and the IRS one",
+  "subtitle": "Skilled Worker visa costs paid before you fly, and the US tax rules that follow you to Britain.",
+  "items": [
+    { "value": "£819", "label": "Skilled Worker visa, up to three years, per person", "note": "Plus a health surcharge of £1,035 a year (£3,105)" },
+    { "value": "£41,700", "label": "Usual minimum Skilled Worker salary", "note": "Or the job's going rate, whichever is higher" },
+    { "value": "£7,848", "label": "Government fees for a couple on a three-year visa", "note": "Our example: application fees plus surcharge for two" },
+    { "value": "12 months", "label": "Driving on a US license after you become resident", "note": "Then pass the British theory and practical tests" },
+    { "value": "$132,900", "label": "Foreign earned income exclusion, tax year 2026", "note": "Only if you file a US return claiming it" },
+    { "value": "$10,000", "label": "Foreign account total that triggers an FBAR", "note": "At any point in the calendar year" }
+  ],
+  "source": "GOV.UK, Home Office, IRS, FinCEN",
+  "asOf": "December 2026"
+}
