@@ -1,5 +1,4 @@
-import sharp from "sharp";
-import { inRenderQueue } from "@/lib/render-queue";
+import { storedImage, toJpeg } from "@/lib/image-store";
 import { prisma } from "@/lib/db";
 import { guideCountry } from "@/lib/guide-country";
 import { renderPin } from "@/lib/pin";
@@ -7,10 +6,8 @@ import { pillarBySlug } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
-// Recently made pins, so a page full of previews doesn't redraw the same image. A new title or photo makes a new key.
-const cache = new Map<string, ArrayBuffer>();
-// Every guide's image fits (a few hundred KB each), so each is drawn once per server start.
-const KEEP = 450;
+const DESIGN = "pin-1";
+
 
 /** /pin/<section>/<guide>.jpg (or .png): a 1000×1500 Pinterest image for a published guide. */
 export async function GET(_req: Request, { params }: { params: Promise<{ pillar: string; file: string }> }) {
@@ -28,22 +25,12 @@ export async function GET(_req: Request, { params }: { params: Promise<{ pillar:
   // A guide about one country says so on the pin; a guide covering several doesn't name any.
   // Same rule as the label on the guide's photo: its country journey, else the place in its address.
   const country = guideCountry(`${pillar}/${slug}`);
-  const key = `${ext}|${info.pillar}/${slug}|${a.title}|${a.featuredImageId ?? ""}|${country ?? ""}`;
-  let body = cache.get(key);
-  if (!body) {
-    body = await inRenderQueue(async (): Promise<ArrayBuffer> => {
-      const hit = cache.get(key);
-      if (hit) return hit;
-      const png = await (await renderPin({ title: a.title, category: info.title, country, imageId: a.featuredImageId })).arrayBuffer();
-      if (ext === "jpg") {
-        const jpg = await sharp(Buffer.from(png)).jpeg({ quality: 86, mozjpeg: true }).toBuffer();
-        body = jpg.buffer.slice(jpg.byteOffset, jpg.byteOffset + jpg.byteLength) as ArrayBuffer;
-      } else body = png;
-      return body!;
-    });
-    cache.set(key, body);
-    if (cache.size > KEEP) cache.delete(cache.keys().next().value!);
-  }
+  // DESIGN: change it when the drawing changes, so saved images are drawn again.
+  const key = `${DESIGN}|${ext}|${info.pillar}/${slug}|${a.title}|${a.featuredImageId ?? ""}|${country ?? ""}`;
+  const body = await storedImage(key, async () => {
+    const png = await (await renderPin({ title: a.title, category: info.title, country, imageId: a.featuredImageId })).arrayBuffer();
+    return ext === "jpg" ? toJpeg(png, 86) : png;
+  });
   return new Response(body, {
     headers: {
       "Content-Type": ext === "jpg" ? "image/jpeg" : "image/png",

@@ -150,7 +150,7 @@ export default async function PinterestPage({ searchParams }: { searchParams: Pr
           const img = ig ? infographicPath(p.slug, a.slug) : pinPath(p.slug, a.slug);
           const c = counts.get(a.id);
           return (
-            <div key={a.id} id={`g-${a.id}`} className="scroll-mt-24 overflow-hidden rounded-2xl border border-slate-200 bg-white">
+            <div key={`${kind}-${a.id}`} id={`g-${a.id}`} className="scroll-mt-24 overflow-hidden rounded-2xl border border-slate-200 bg-white">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={img} alt={ig ? `Infographic: ${ig.title}` : a.title} loading="lazy" width={1000} height={1500} className="aspect-[2/3] w-full bg-slate-100 object-cover" />
               <div className="px-2.5 pt-2.5">

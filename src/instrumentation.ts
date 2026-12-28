@@ -17,4 +17,14 @@ export async function register() {
   };
   g.__courseTimer = setInterval(run, 15 * 60_000);
   setTimeout(run, 60_000);
+  // Have every pin and infographic image ready shortly after a start (production only).
+  if (process.env.NODE_ENV === "production")
+    setTimeout(async () => {
+      try {
+        const { warmImages } = await import("@/lib/warm-images");
+        await warmImages();
+      } catch (err) {
+        console.error("image warm-up failed", err);
+      }
+    }, 20_000);
 }

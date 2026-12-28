@@ -788,3 +788,10 @@ model PartnerApplication {
   @@index([status, createdAt])
   @@index([ipHash, createdAt])
 }
+
+/// A drawn Pinterest or infographic image, keyed by a hash of everything drawn on it, so a restart doesn't redraw it.
+model RenderedImage {
+  id        String   @id
+  body      Bytes
+  createdAt DateTime @default(now())
+}
