@@ -92,7 +92,7 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith(".json")).sort((a, b) 
   const prose = [a.title, a.metaTitle, a.metaDescription, a.summary, body, ...(a.faqs ?? []).flatMap((q) => [q.q, q.a])].join("\n");
   BANNED.forEach((re) => re.test(prose) && p.push(`sounds mass-produced: ${re}`));
   FAKE_EXPERIENCE.forEach((re) => re.test(prose) && p.push(`claims first-hand experience the site doesn't have: ${re}`));
-  if (Number(a.n) >= WARM_FROM) BOSSY.forEach((re) => re.test(prose) && p.push(`bossy or textbook phrasing (be warm, explain and suggest): ${re}`));
+  if (Number(a.n) >= WARM_FROM || process.env.WARM) BOSSY.forEach((re) => re.test(prose) && p.push(`bossy or textbook phrasing (be warm, explain and suggest): ${re}`));
   // Not templated: own title shape, own headings, own opening.
   const others = ALL.filter((o) => o.n !== a.n);
   const head = (t) => norm(t ?? "").split(" ").slice(0, 4).join(" ");

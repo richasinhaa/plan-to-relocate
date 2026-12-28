@@ -1,0 +1,132 @@
+{
+  "article": "70-buy-or-rent-after-moving-abroad",
+  "date": "2026-12-28",
+  "voice": true,
+  "note": "Warmer, friendlier wording; same facts and figures.",
+  "replacements": [
+    {
+      "from": "Buying a £450,000 London flat costs £12,500 in Stamp Duty Land Tax if you are UK resident, have owned a home before and it will be your only one. Buy the same flat in your first months in the country, while you still own a house back home, and the bill is £44,000. Nothing about the flat has changed; only your status has. That gap is the best short answer to whether you should buy or rent after moving abroad: in most of the countries we cover, newcomers pay more to buy than settled residents do, and some of the extra disappears if you wait.",
+      "to": "Buying a £450,000 London flat costs £12,500 in Stamp Duty Land Tax if you're UK resident, have owned a home before and it'll be your only one. Buy the same flat in your first months in the country, while you still own a house back home, and the bill jumps to £44,000. The flat hasn't changed; only your status has. That gap is the short answer to whether to buy or rent after moving abroad: in most of the countries we cover, newcomers pay more to buy than settled residents do, and some of that extra goes away if you wait."
+    },
+    {
+      "from": "This guide is for people who have moved, or are about to, and are weighing up buying a home in the new country. It sets out a way to think about the decision, then summarizes the purchase taxes and foreign-buyer rules that newcomers meet in the UK, Canada, Singapore, Dubai, Australia and the US, each with a link to the official page. It does not cover mortgages in detail, rental property as an investment, or your tax position at home, and it is general information, not financial or tax advice.",
+      "to": "If you've moved, or are about to, and you're wondering about buying a home in your new country, this is for you. We'll walk through a simple way to think about the decision, then sum up the purchase taxes and foreign-buyer rules newcomers meet in the UK, Canada, Singapore, Dubai, Australia and the US, each with a link to the official page. We don't cover mortgages in detail, rental property as an investment, or your tax position at home, and this is general information, not financial or tax advice."
+    },
+    {
+      "from": "Rent buys flexibility, and you pay for it in full each month. Buying turns part of the monthly cost into equity, but it charges you twice in one-off costs: purchase taxes and fees when you buy, and agent, legal and sometimes tax costs when you sell. None of those come back.",
+      "to": "Renting buys flexibility, and you pay for it in full each month. Buying turns part of the monthly cost into equity, but it charges you twice in one-off costs: purchase taxes and fees when you buy, and agent, legal and sometimes tax costs when you sell. None of those come back."
+    },
+    {
+      "from": "So the first test is not price growth or interest rates. It is this:",
+      "to": "So the first test isn't price growth or interest rates. It's this:"
+    },
+    {
+      "from": "If that number is larger than the time you can be confident of staying, renting usually wins, whatever happens to prices. People on two- or three-year assignments can fail this test on purchase tax alone. Interest, maintenance, property tax and the lost return on your down payment then add to the buying side; they vary too much to put figures on here.",
+      "to": "If that number is bigger than the time you can be confident of staying, renting usually wins, whatever prices do. People on two- or three-year assignments can fail this test on purchase tax alone. Interest, maintenance, property tax and the lost return on your down payment then add to the buying side; they vary too much to put figures on here."
+    },
+    {
+      "from": "Checked on the official pages on December 23, 2026; these rules often change in budgets, so check again before you make an offer.",
+      "to": "Checked on the official pages on December 23, 2026. Budgets often change these rules, so it's worth rechecking before you make an offer."
+    },
+    {
+      "from": "The US is different: the main federal rule aimed at foreign owners bites when you sell, not when you buy (see below).",
+      "to": "The US works differently: the main federal rule aimed at foreign owners applies when you sell, not when you buy (see below)."
+    },
+    {
+      "from": "Ontario's NRST page also points to a separate federal measure: a prohibition on the purchase of certain residential property in Canada by non-Canadians, which took effect on January 1, 2023, and whose exceptions do not exempt you from Ontario's tax. A [law passed December 16, 2026](https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html) extends the ban on buying existing homes to January 1, 2029; Ottawa plans to exempt new homes by regulation, so check [CMHC](https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/housing-research/consultations/prohibition-purchase-residential-property-non-canadians-act) first.",
+      "to": "Ontario's NRST page also points to a separate federal measure: a prohibition on the purchase of certain residential property in Canada by non-Canadians, in effect since January 1, 2023. Even if one of its exceptions fits you, Ontario's tax still applies. A [law passed December 16, 2026](https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html) extends the ban on buying existing homes to January 1, 2029; Ottawa plans to exempt new homes by regulation, so check [CMHC](https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/housing-research/consultations/prohibition-purchase-residential-property-non-canadians-act) first."
+    },
+    {
+      "from": "Several of these charges depend on your status on the day you buy, and status changes with time.",
+      "to": "Several of these charges hinge on your status on the day you buy, and status changes with time."
+    },
+    {
+      "from": "**UK.** The 2% non-resident surcharge uses its own test: whether you were present in the UK for at least 183 days in the 12 months before the purchase, according to [HMRC's guidance](https://www.gov.uk/guidance/rates-of-stamp-duty-land-tax-for-non-uk-residents) (updated April 1, 2025). Nationality, visas and the statutory residence test used for income tax are irrelevant; our guide to the [UK statutory residence test](/money/uk-statutory-residence-test/) covers that separate test. If you buy early and pay it, you can claim it back once you have spent 183 days in the UK in any continuous 365-day period between 364 days before and 365 days after the purchase. The claim is made by amending your SDLT return, within two years of the purchase.",
+      "to": "**UK.** The 2% non-resident surcharge has its own test, set out in [HMRC's guidance](https://www.gov.uk/guidance/rates-of-stamp-duty-land-tax-for-non-uk-residents) (updated April 1, 2025): were you present in the UK for at least 183 days in the 12 months before the purchase? Nationality, visas and the statutory residence test used for income tax don't come into it; our guide to the [UK statutory residence test](/money/uk-statutory-residence-test/) covers that separate test. If you buy early and pay it, you can claim it back once you've spent 183 days in the UK in any continuous 365-day period between 364 days before and 365 days after the purchase. You claim by amending your SDLT return, within two years of the purchase."
+    },
+    {
+      "from": "The 5% higher rate works differently. It applies if the new home will not be the only residential property worth £40,000 or more that you own anywhere in the world, unless you have sold or given away your previous main home. Selling the house you left behind before you complete removes it; HMRC also allows a refund if you sell your old main residence within 36 months.",
+      "to": "The 5% higher rate works differently. It applies if the new home won't be the only residential property worth £40,000 or more that you own anywhere in the world, unless you've sold or given away your previous main home. Selling the house you left behind before you complete removes it, and HMRC also allows a refund if you sell your old main residence within 36 months."
+    },
+    {
+      "from": "**Ontario.** The NRST is paid by people who are not Canadian citizens or permanent residents when the purchase closes. If you become a permanent resident within four years of the transfer being registered, Ontario offers a rebate, but you pay the 25% first and wait.",
+      "to": "**Ontario.** The NRST applies to people who aren't Canadian citizens or permanent residents when the purchase closes. If you become a permanent resident within four years of the transfer being registered, Ontario offers a rebate, though you pay the 25% up front and wait."
+    },
+    {
+      "from": "**British Columbia.** The 20% additional tax is waived for a confirmed B.C. Provincial Nominee buying a principal residence, once only. The province warns that holding a work permit or student visa does not necessarily mean you are a nominee.",
+      "to": "**British Columbia.** The 20% additional tax is waived, once only, for a confirmed B.C. Provincial Nominee buying a principal residence. The province points out that holding a work permit or student visa doesn't necessarily make you a nominee."
+    },
+    {
+      "from": "**Singapore.** ABSD depends on your profile at the date of purchase. A permanent resident's first home attracts 5% ABSD rather than 60%; you must already hold the status on the purchase date, according to IRAS.",
+      "to": "**Singapore.** ABSD depends on your profile on the date of purchase. A permanent resident's first home attracts 5% ABSD rather than 60%, and IRAS says you'll need to hold that status already on the purchase date."
+    },
+    {
+      "from": "Illustrative example, using HMRC's [single-property rates](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates) for England (0% to £125,000, 2% to £250,000, 5% to £925,000) and a hypothetical price of £450,000. We compare it with the average London rent for a two-bedroom home, £2,253 a month in November 2026 according to the Office for National Statistics' [Price Index of Private Rents](https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx).",
+      "to": "Here's an illustration using HMRC's [single-property rates](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates) for England (0% to £125,000, 2% to £250,000, 5% to £925,000) and a hypothetical price of £450,000. We'll compare it with the average London rent for a two-bedroom home, £2,253 a month in November 2026 according to the Office for National Statistics' [Price Index of Private Rents](https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx)."
+    },
+    {
+      "from": "The working: £0 on the first £125,000, £2,500 on the next £125,000 and £10,000 on the remaining £200,000 gives £12,500. The 2% surcharge adds £9,000 and the 5% higher rate adds £22,500. First-time buyer relief, which can lower the bill, is left out.",
+      "to": "Here's the working: £0 on the first £125,000, £2,500 on the next £125,000 and £10,000 on the remaining £200,000 gives £12,500. The 2% surcharge adds £9,000 and the 5% higher rate adds £22,500. We've left out first-time buyer relief, which can lower the bill."
+    },
+    {
+      "from": "That is purchase tax alone, before solicitor's fees, a survey, mortgage costs and the agent's fee when you sell. The best case needs over five months of rent just to cover tax; the worst, more than a year and a half.",
+      "to": "That's purchase tax alone, before solicitor's fees, a survey, mortgage costs and the agent's fee when you sell. The best case takes over five months of rent just to cover the tax; the worst, more than a year and a half."
+    },
+    {
+      "from": "Illustrative example, using B.C.'s [property transfer tax rates](https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax) (1% on the first CAD 200,000 and 2% up to CAD 2 million) on a hypothetical CAD 900,000 condo:",
+      "to": "Another illustration, using B.C.'s [property transfer tax rates](https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax) (1% on the first CAD 200,000 and 2% up to CAD 2 million) on a hypothetical CAD 900,000 condo:"
+    },
+    {
+      "from": "We left out B.C.'s first-time buyer exemptions, which we did not check for this guide. For a renter's view of the same city, see our guide to [renting in Vancouver](/housing/renting-in-vancouver-guide/).",
+      "to": "We left out B.C.'s first-time buyer exemptions, since we didn't check them for this guide. For a renter's view of the same city, see our guide to [renting in Vancouver](/housing/renting-in-vancouver-guide/)."
+    },
+    {
+      "from": "The round trip matters because many relocations end early. A few exit rules to know before you buy:",
+      "to": "The round trip matters because many relocations end early. A few exit rules worth knowing before you buy:"
+    },
+    {
+      "from": "- **British Columbia's home flipping tax.** Selling a home you have owned for less than 730 days can trigger a tax of 20% of the profit within the first 365 days, falling to zero at 730 days, under the Residential Property (Short-Term Holding) Profit Tax Act. Where a return is required, it is due within 90 days of the sale. For a primary residence there is an [eligible relocation exemption](https://www2.gov.bc.ca/gov/content/taxes/income-taxes/bc-home-flipping-tax/exemptions/life-circumstance) if the home you are selling is at least 40 km farther from your new job or school than your new home is, but you must still file a return to claim it.\n- **Dubai.** The DLD's sale registration page lists 2% of the sale value for the seller, so it applies to you on the way out as well as on the way in.\n- **United States.** Under FIRPTA, a buyer purchasing from a foreign person generally has to withhold 15% of the amount realized and send it to the IRS, according to the [IRS](https://www.irs.gov/individuals/international-taxpayers/firpta-withholding). Sales of up to US$300,000 can need no withholding, and up to US$1 million 10%, if the IRS residence-use requirements are met. This catches people who bought while in the US and sell after leaving, when they may count as foreign for tax purposes.\n- **Australia.** A foreign owner whose home is neither lived in nor genuinely available for rent for more than 183 days in a year owes an annual vacancy fee, so moving on and leaving a property empty has a running cost.",
+      "to": "- **British Columbia's home flipping tax.** Selling a home you've owned for less than 730 days can trigger a tax of 20% of the profit within the first 365 days, falling to zero at 730 days, under the Residential Property (Short-Term Holding) Profit Tax Act. Where a return is required, it is due within 90 days of the sale. For a primary residence there's an [eligible relocation exemption](https://www2.gov.bc.ca/gov/content/taxes/income-taxes/bc-home-flipping-tax/exemptions/life-circumstance) if the home you're selling is at least 40 km farther from your new job or school than your new home is, but you'll still need to file a return to claim it.\n- **Dubai.** The DLD's sale registration page lists 2% of the sale value for the seller, so the fee meets you on the way out as well as on the way in.\n- **United States.** Under FIRPTA, a buyer purchasing from a foreign person generally has to withhold 15% of the amount realized and send it to the IRS, according to the [IRS](https://www.irs.gov/individuals/international-taxpayers/firpta-withholding). Sales of up to US$300,000 can need no withholding, and up to US$1 million 10%, if the IRS residence-use requirements are met. This catches people who bought while in the US and sell after leaving, when they may count as foreign for tax purposes.\n- **Australia.** A foreign owner whose home is neither lived in nor genuinely available for rent for more than 183 days in a year owes an annual vacancy fee, so moving on and leaving a property empty comes with a running cost."
+    },
+    {
+      "from": "Keeping a house in your home country can make buying in the new one dearer, as the UK's worldwide count shows. Singapore is the opposite: IRAS excludes residential property outside Singapore from the ABSD property count.",
+      "to": "Keeping a house in your home country can make buying in the new one pricier, as the UK's worldwide count shows. Singapore goes the other way: IRAS excludes residential property outside Singapore from the ABSD property count."
+    },
+    {
+      "from": "It also ties up the money you might use as a deposit. Before you move savings or retirement funds across borders, read about [moving money abroad and the fees involved](/money/sending-money-abroad-fees/) and [what happens to your pension when you move](/money/pensions-moving-abroad/), because early access and transfers can carry their own tax costs. Keep a cash buffer you can live on separately; our guide to [how much to save before moving abroad](/money/emergency-fund-moving-abroad/) suggests how to size it.",
+      "to": "It also ties up money you might use as a deposit. Before you move savings or retirement funds across borders, it helps to read about [moving money abroad and the fees involved](/money/sending-money-abroad-fees/) and [what happens to your pension when you move](/money/pensions-moving-abroad/), because early access and transfers can carry their own tax costs. A separate cash buffer to live on helps too; our guide to [how much to save before moving abroad](/money/emergency-fund-moving-abroad/) suggests how to size it."
+    },
+    {
+      "from": "Renting is the safer default when your contract is fixed-term, your visa is tied to one employer, you don't yet know which neighborhood suits you, or the purchase tax alone equals more than a year of rent. Renting first is not wasted money in that case: it is the price of finding out where you want to live. The upfront cash for a rental is far smaller, and our guide to [upfront rent costs abroad](/housing/upfront-rent-costs-moving-abroad/) sets out the deposit rules by country. The [Renting abroad](/housing/) series covers the rest, city by city.",
+      "to": "Renting is the safer default when your contract is fixed-term, your visa is tied to one employer, you don't yet know which neighborhood suits you, or the purchase tax alone equals more than a year of rent. In that case, renting first isn't wasted money: it's the price of finding out where you'd like to live. The upfront cash for a rental is far smaller, and our guide to [upfront rent costs abroad](/housing/upfront-rent-costs-moving-abroad/) sets out the deposit rules by country. The [Renting abroad](/housing/) series covers the rest, city by city."
+    },
+    {
+      "from": "When you are close to a decision, speak to a regulated mortgage adviser and a tax adviser in the new country, and use the official calculators linked above for your actual price and status.",
+      "to": "When you're close to a decision, it's worth talking to a regulated mortgage adviser and a tax adviser in the new country, and running your actual price and status through the official calculators linked above."
+    },
+    {
+      "from": "- Turn the decision into one number: round-trip buying and selling costs divided by the monthly rent on a similar home. If you may leave before that many months, renting usually wins.\n- Newcomers often pay more to buy than settled residents: England adds a 2% non-resident surcharge and a 5% higher rate if you still own a home anywhere else; B.C. charges foreign nationals an extra 20% in Metro Vancouver, Ontario 25%, and Singapore 60% ABSD for most foreigners.\n- On a hypothetical £450,000 London flat, SDLT ranges from £12,500 to £44,000, or about 5.5 to 19.5 months of the £2,253 average London two-bed rent.\n- Some surcharges can be refunded or avoided once your status changes, such as the UK's after 183 days of presence or Ontario's for new permanent residents, so renting for the first months can cut the bill.\n- Check exit costs too: B.C.'s home flipping tax, Dubai's 2% seller fee and 15% FIRPTA withholding when a foreign person sells a US home.",
+      "to": "- Turn the decision into one number: round-trip buying and selling costs divided by the monthly rent on a similar home. If you might leave before that many months, renting usually comes out ahead.\n- Newcomers often pay more to buy than settled residents: England adds a 2% non-resident surcharge and a 5% higher rate if you still own a home anywhere else; B.C. charges foreign nationals an extra 20% in Metro Vancouver, Ontario 25%, and Singapore 60% ABSD for most foreigners.\n- On a hypothetical £450,000 London flat, SDLT ranges from £12,500 to £44,000, or about 5.5 to 19.5 months of the £2,253 average London two-bed rent.\n- Some surcharges can be refunded or avoided once your status changes, such as the UK's after 183 days of presence or Ontario's for new permanent residents, so renting for your first months can lower the bill.\n- It's worth checking exit costs too: B.C.'s home flipping tax, Dubai's 2% seller fee and 15% FIRPTA withholding when a foreign person sells a US home."
+    },
+    {
+      "from": "Often, yes. HMRC treats you as non-resident for Stamp Duty Land Tax if you were in the UK for fewer than 183 days in the 12 months before buying, which adds 2 percentage points. You can reclaim it by amending your return if you later spend 183 days in the UK in a continuous 365-day period within the window HMRC sets. Owning another home anywhere in the world can add 5% more.",
+      "to": "Often, yes. HMRC treats you as non-resident for Stamp Duty Land Tax if you were in the UK for fewer than 183 days in the 12 months before buying, and that adds 2 percentage points. The good news is that you can reclaim it by amending your return if you later spend 183 days in the UK in a continuous 365-day period within the window HMRC sets. Owning another home anywhere in the world can add 5% more."
+    },
+    {
+      "from": "Foreigners can buy private residential property, but most pay Additional Buyer's Stamp Duty of 60% of the price or market value, on top of Buyer's Stamp Duty, according to IRAS. Nationals of the United States, and nationals or permanent residents of Iceland, Liechtenstein, Norway and Switzerland, get the same stamp duty treatment as Singapore citizens under free trade agreements. Permanent residents pay 5% ABSD on a first home.",
+      "to": "Yes, foreigners can buy private residential property, though most pay Additional Buyer's Stamp Duty of 60% of the price or market value, on top of Buyer's Stamp Duty, according to IRAS. Nationals of the United States, and nationals or permanent residents of Iceland, Liechtenstein, Norway and Switzerland, get the same stamp duty treatment as Singapore citizens under free trade agreements. Permanent residents pay 5% ABSD on a first home."
+    },
+    {
+      "from": "On top of B.C.'s general property transfer tax, a foreign national pays an additional 20% of the fair market value of their share of a residential property in Metro Vancouver and four other regions. On a CAD 900,000 condo, that is CAD 180,000 more. Confirmed B.C. Provincial Nominees buying a principal residence can claim a one-time exemption.",
+      "to": "On top of B.C.'s general property transfer tax, a foreign national pays an additional 20% of the fair market value of their share of a residential property in Metro Vancouver and four other regions. On a CAD 900,000 condo, that's CAD 180,000 more. If you're a confirmed B.C. Provincial Nominee buying a principal residence, you can claim a one-time exemption."
+    },
+    {
+      "from": "There is no fixed rule, but two clocks matter. One is status: surcharges in the UK, Ontario, B.C. and Singapore depend on residence or immigration status on the purchase date, and some can be refunded later. The other is your break-even point: buying and selling costs divided by monthly rent. If you might leave before then, renting is usually cheaper.",
+      "to": "There's no fixed rule, but two clocks are worth watching. One is your status: surcharges in the UK, Ontario, B.C. and Singapore depend on residence or immigration status on the purchase date, and some can be refunded later. The other is your break-even point: buying and selling costs divided by monthly rent. If you might leave before then, renting usually costs less."
+    },
+    {
+      "from": "It depends on the country. In British Columbia, profit on a home sold within 730 days can be taxed at up to 20% under the home flipping tax, with exemptions that include some job relocations. In the US, a buyer from a foreign person must generally withhold 15% of the amount realized under FIRPTA. Dubai's Land Department lists a 2% fee for the seller.",
+      "to": "It depends on the country. In British Columbia, profit on a home sold within 730 days can be taxed at up to 20% under the home flipping tax, with exemptions that include some job relocations. In the US, a buyer from a foreign person generally has to withhold 15% of the amount realized under FIRPTA. Dubai's Land Department lists a 2% fee for the seller."
+    }
+  ]
+}

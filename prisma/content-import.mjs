@@ -278,7 +278,9 @@ export async function importFigures(prisma) {
 /**
  * Corrections to published articles from the monthly figure refresh (src/content/updates/*.json):
  *   { "article": "<n>-<slug>", "date": "YYYY-MM-DD", "note": "...", "replacements": [{ "from": "...", "to": "..." }],
- *     "addSources": [ { title, publisher, url, sourceType, accessedOn } ], "linksOnly"?: true }
+ *     "addSources": [ { title, publisher, url, sourceType, accessedOn } ], "linksOnly"?: true, "voice"?: true }
+ * "voice" updates (wording only, the same facts: the December 2026 warmer voice) apply paragraph by paragraph: a
+ * paragraph the owner has edited keeps the owner's text, the rest take the new wording, and no dates move.
  * Drafts take fixes from their article JSON instead, so only articles past draft are touched. An update is applied
  * once (recorded as a revision), only if every "from" text is still in the article exactly; if the owner has edited one of those sentences,
  * nothing is changed and the update is reported as skipped (the figures stay due on the dashboard).
@@ -309,9 +311,12 @@ export async function importUpdates(prisma) {
     if (await prisma.revision.count({ where: { articleId: row.id, note: { startsWith: `Figure update ${f}` } } })) { counts.alreadyApplied++; continue; }
     // Already in the text (e.g. the draft took the same change from its article file before it was published).
     if (reps.length && reps.every((r) => !where(r.from) && where(r.to))) { counts.alreadyApplied++; continue; }
+    const voice = u.voice === true;
     const missing = reps.filter((r) => !where(r.from));
-    if (missing.length) { counts.skipped.push(`${f}: text edited in admin, ${missing.length} change(s) not found`); continue; }
-    for (const r of reps) {
+    if (missing.length && !voice) { counts.skipped.push(`${f}: text edited in admin, ${missing.length} change(s) not found`); continue; }
+    if (voice && missing.length === reps.length) { counts.skipped.push(`${f}: every paragraph edited in admin or already reworded`); continue; }
+    if (voice && missing.length) counts.skipped.push(`${f}: ${missing.length} of ${reps.length} paragraphs kept as edited in admin`);
+    for (const r of reps.filter((x) => where(x.from))) {
       const k = where(r.from);
       if (k === "faqs") faqs = faqs.map((q) => Object.fromEntries(Object.entries(q).map(([key, v]) => [key, typeof v === "string" ? v.split(r.from).join(r.to) : v])));
       else fields[k] = fields[k].split(r.from).join(r.to);
@@ -319,8 +324,8 @@ export async function importUpdates(prisma) {
     const date = new Date(u.date);
     await prisma.$transaction(async (tx) => {
       // "linksOnly" updates (new internal links, no facts changed) keep the article's Last updated and fact-checked dates.
-      const linksOnly = u.linksOnly === true;
-      await tx.revision.create({ data: { articleId: row.id, body: row.body, title: row.title, substantive: !linksOnly, createdById: admin.id, note: `Figure update ${f} (text before the change): ${u.note ?? ""}` } });
+      const linksOnly = u.linksOnly === true || voice;
+      await tx.revision.create({ data: { articleId: row.id, body: row.body, title: row.title, substantive: !linksOnly, createdById: admin.id, note: `Figure update ${f} (text before the change): ${voice ? "Wording update, same facts. " : ""}${u.note ?? ""}` } });
       await tx.article.update({ where: { id: row.id }, data: { ...fields, faqs, ...(linksOnly ? {} : { lastSubstantiveAt: date, factCheckedAt: date }) } });
       const have = new Set((await tx.source.findMany({ where: { articleId: row.id }, select: { url: true } })).map((s) => s.url));
       const add = sourceRows((u.addSources ?? []).filter((s) => !have.has(s.url)), { articleId: row.id });
