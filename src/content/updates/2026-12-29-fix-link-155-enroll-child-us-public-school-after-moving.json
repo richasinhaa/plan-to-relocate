@@ -1,0 +1,12 @@
+{
+  "article": "155-enroll-child-us-public-school-after-moving",
+  "date": "2026-12-29",
+  "linksOnly": true,
+  "note": "Fix a broken link to 20 U.S.C. 6312(e)(3).",
+  "replacements": [
+    {
+      "from": "[20 U.S.C. 6312(e)(3)] (2024 edition of the US Code)(https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap70-subchapI-partA-subpart1-sec6312.htm)",
+      "to": "[20 U.S.C. 6312(e)(3)](https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap70-subchapI-partA-subpart1-sec6312.htm) (2024 edition of the US Code)"
+    }
+  ]
+}
