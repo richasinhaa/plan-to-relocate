@@ -1,0 +1,20 @@
+{
+  "article": "186-healthcare-ireland-newcomers",
+  "pillar": "LIFESTYLE",
+  "slug": "healthcare-ireland-newcomers",
+  "type": "checklist",
+  "title": "Setting up healthcare in Ireland: a newcomer's checklist",
+  "subtitle": "HSE cards need you to live in Ireland and plan to stay at least a year. Figures checked December 27, 2026.",
+  "items": [
+    { "text": "Get your PPS number first: every HSE card application asks for it" },
+    { "text": "Register with a GP practice; without a card you pay each visit as a private patient" },
+    { "text": "Apply for a Drugs Payment Scheme card: medicines capped at €80 a month, no means test" },
+    { "text": "Check the GP visit card limit: basic rate €418 a week for a single person living alone" },
+    { "text": "Add rent, childcare and travel to work: allowable costs raise your income limit" },
+    { "text": "Expect a €100 emergency department charge unless you have a medical card or GP referral" },
+    { "text": "Buy private cover within nine months to avoid a 2% loading per year over age 34" },
+    { "text": "Keep receipts: health expenses relief is generally at the 20% standard rate" }
+  ],
+  "source": "HSE, Health Insurance Authority, Revenue",
+  "asOf": "December 2026"
+}

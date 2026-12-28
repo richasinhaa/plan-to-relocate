@@ -1,0 +1,18 @@
+{
+  "article": "194-monthly-budget-single-person-sydney",
+  "pillar": "COST_OF_LIVING",
+  "slug": "monthly-budget-single-person-sydney",
+  "type": "stats",
+  "title": "Living alone in Sydney: monthly rent by postcode, and the rest",
+  "subtitle": "Median one-bedroom rents on new bonds, September to November 2026 (our calculation from NSW Fair Trading data).",
+  "items": [
+    { "value": "AUD 3,813", "label": "One-bedroom in the city center (2000)", "note": "AUD 880 a week" },
+    { "value": "AUD 2,817", "label": "One-bedroom in Parramatta (2150)", "note": "Half a two-bedroom: AUD 1,560" },
+    { "value": "AUD 2,600", "label": "One-bedroom in Marrickville (2204)" },
+    { "value": "AUD 2,383", "label": "One-bedroom in Penrith (2750)", "note": "Half a two-bedroom: AUD 1,192" },
+    { "value": "AUD 217", "label": "Most you pay for public transport", "note": "Adult Opal weekly cap of AUD 50" },
+    { "value": "AUD 5,890", "label": "Monthly take-home on AUD 90,000", "note": "2026–27 resident rates plus 2% Medicare levy" }
+  ],
+  "source": "NSW Fair Trading, Transport for NSW, Federal Register of Legislation",
+  "asOf": "December 2026"
+}

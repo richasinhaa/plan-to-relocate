@@ -1,0 +1,18 @@
+{
+  "article": "190-portugal-tax-regime-new-residents",
+  "pillar": "MONEY",
+  "slug": "portugal-tax-regime-new-residents",
+  "type": "stats",
+  "title": "Portugal tax for new residents: the 2026 numbers after the NHR",
+  "subtitle": "The NHR is closed to people first resident in 2025 or later. IFICI, IRS Jovem or the general rates apply instead.",
+  "items": [
+    { "value": "20%", "label": "IFICI rate on eligible work income", "note": "For 10 years, if not resident in the previous five" },
+    { "value": "January 15, 2027", "label": "IFICI registration deadline for 2026 arrivals", "note": "Our reading of the rule" },
+    { "value": "12.20% to 48%", "label": "General IRS rates for 2026", "note": "After Decree-Law 212/2026" },
+    { "value": "2.5%", "label": "Solidarity surcharge from €80,000", "note": "5% above €250,000" },
+    { "value": "100%", "label": "IRS Jovem exemption in the first earning year", "note": "Aged 35 or under; falls to 25% by years 8 to 10" },
+    { "value": "183 days", "label": "Stay above this in 12 months and you are resident", "note": "Or keep a home as your habitual residence" }
+  ],
+  "source": "Autoridade Tributária e Aduaneira",
+  "asOf": "2026 tax year"
+}

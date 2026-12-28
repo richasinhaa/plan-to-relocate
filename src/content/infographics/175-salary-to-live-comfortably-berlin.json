@@ -1,0 +1,18 @@
+{
+  "article": "175-salary-to-live-comfortably-berlin",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-berlin",
+  "type": "compare",
+  "title": "Berlin salary needed: living alone vs a family of three",
+  "subtitle": "Rent with charges kept to a third of take-home pay (our rule). Gross salaries are our estimates on 2026 rates.",
+  "columns": ["One person, 50 m²", "Couple and child, 80 m²"],
+  "rows": [
+    { "label": "Rent with charges, citywide", "a": "€970.50 a month", "b": "€1,552.80 a month" },
+    { "label": "Gross salary needed", "a": "About €55,000", "b": "€82,500; €42,000 each if two" },
+    { "label": "Rent with charges, inner city", "a": "€1,142.50 a month", "b": "€1,828.00 a month" },
+    { "label": "Gross needed, inner city", "a": "About €67,000", "b": "€98,500; €51,000 each if two" },
+    { "label": "Left after rent and basics", "a": "€1,608.34 a month", "b": "€2,554.24 a month" }
+  ],
+  "source": "IBB, Berlin Mietspiegel, Federal Ministry of Health, Destatis",
+  "asOf": "December 2026"
+}

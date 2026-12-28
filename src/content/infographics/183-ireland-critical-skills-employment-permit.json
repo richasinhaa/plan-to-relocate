@@ -1,0 +1,20 @@
+{
+  "article": "183-ireland-critical-skills-employment-permit",
+  "pillar": "RELOCATION",
+  "slug": "ireland-critical-skills-employment-permit",
+  "type": "compare",
+  "title": "Ireland's Critical Skills vs General Employment Permit",
+  "subtitle": "Thresholds in force since March 1, 2026. Bonuses don't count toward the salary.",
+  "columns": ["Critical Skills", "General"],
+  "rows": [
+    { "label": "Salary floor", "a": "€40,904 (listed job, degree)", "b": "€36,605 general minimum" },
+    { "label": "Any eligible job from", "a": "€68,911", "b": "Most jobs, if not ineligible" },
+    { "label": "Minimum job offer", "a": "2 years", "b": "12 months" },
+    { "label": "Labour Market Needs Test", "a": "No", "b": "Usually yes" },
+    { "label": "New-permit fee", "a": "€1,000", "b": "€500 or €1,000" },
+    { "label": "Spouse or partner working", "a": "Can work on Stamp 1", "b": "Needs own permit" },
+    { "label": "When the permit ends", "a": "Stamp 4, for two years", "b": "Long-term residence, 5 years" }
+  ],
+  "source": "Department of Enterprise, Tourism and Employment (DETE)",
+  "asOf": "December 2026"
+}

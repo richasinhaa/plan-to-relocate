@@ -1,0 +1,18 @@
+{
+  "article": "205-singapore-permanent-residence-application",
+  "pillar": "RELOCATION",
+  "slug": "singapore-permanent-residence-application",
+  "type": "stats",
+  "title": "Singapore PR from an Employment Pass: the published numbers",
+  "subtitle": "ICA publishes its factors but no points table, pass mark, minimum salary or approval rate.",
+  "items": [
+    { "value": "S$100", "label": "Application fee per applicant", "note": "Non-refundable; no sponsor needed on an EP or S Pass" },
+    { "value": "Within 6 months", "label": "ICA's usual decision time", "note": "Once every required document is in" },
+    { "value": "Age 16½", "label": "PR sons register for national service", "note": "Under the Enlistment Act 1970" },
+    { "value": "180 days", "label": "To apply for a re-entry permit after leaving without one", "note": "Miss it and PR status is lost" },
+    { "value": "S$10", "label": "Re-entry permit, per year granted" },
+    { "value": "5%", "label": "ABSD on a PR's first home", "note": "Against 60% for foreigners" }
+  ],
+  "source": "ICA, IRAS",
+  "asOf": "December 2026"
+}

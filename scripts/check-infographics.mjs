@@ -62,7 +62,7 @@ for (const f of targets) {
   const text = [a.title, a.summary, a.body, ...(a.faqs ?? []).flatMap((q) => [q.q, q.a])].join("\n");
   const flat = text.replace(/\u00a0/g, " ");
   const strings = JSON.stringify({ ...ig, article: "", slug: "" });
-  const nums = new Set(strings.match(/\d[\d,]*(?:\.\d+)?/g) ?? []);
+  const nums = new Set(strings.match(/\d+(?:,\d{3})*(?:\.\d+)?/g) ?? []);
   for (const n of nums) {
     if (/^(19|20)\d\d$/.test(n) && flat.includes(n)) continue;
     if (!flat.includes(n)) problems.push(`number ${n} is not in the guide's text`);

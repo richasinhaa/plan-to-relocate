@@ -1,0 +1,20 @@
+{
+  "article": "192-first-week-in-portugal-checklist",
+  "pillar": "RELOCATION",
+  "slug": "first-week-in-portugal-checklist",
+  "type": "checklist",
+  "title": "Your first week in Lisbon or Porto, ticked off in order",
+  "subtitle": "Our suggested order. A NIF and an address you can prove unlock almost everything else.",
+  "items": [
+    { "text": "Get a Portuguese SIM card: the number links to your digital ID" },
+    { "text": "Request your NIF at a tax office by appointment if you arrived without one" },
+    { "text": "Open a basic services bank account: total yearly charges capped at €5.37 in 2026" },
+    { "text": "Buy a Navegante Metropolitano pass in Lisbon: €40 for the calendar month" },
+    { "text": "Non-EU: gather your visa documents for the AIMA residence card step" },
+    { "text": "Activate the Chave Móvel Digital at a counter with your phone and passport" },
+    { "text": "Keep your lease or first utility bill: it proves your Portuguese address" },
+    { "text": "EU citizens: request the CRUE within 30 days after your first three months" }
+  ],
+  "source": "gov.pt, Banco de Portugal, CP, GOV.UK",
+  "asOf": "December 2026"
+}

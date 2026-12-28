@@ -1,0 +1,18 @@
+{
+  "article": "178-netherlands-highly-skilled-migrant-permit",
+  "pillar": "RELOCATION",
+  "slug": "netherlands-highly-skilled-migrant-permit",
+  "type": "stats",
+  "title": "Dutch highly skilled migrant salary floors from January 2027",
+  "subtitle": "Gross a month, without holiday allowance. The amount in force on the application date counts.",
+  "items": [
+    { "value": "€6,168", "label": "Aged 30 or over", "note": "€5,942 for applications through December 31, 2026" },
+    { "value": "€4,523", "label": "Under 30", "note": "€4,357 in 2026" },
+    { "value": "€3,241", "label": "Reduced criterion for recent graduates", "note": "€3,122 in 2026" },
+    { "value": "€423", "label": "Permit application fee, paid by the employer", "note": "2026 fee; fees rise 3.6% from January 1, 2027" },
+    { "value": "€254", "label": "Partner permit fee", "note": "2026 fee; partners may work freely" },
+    { "value": "90 days", "label": "IND decision period", "note": "Only an IND-recognized sponsor can apply" }
+  ],
+  "source": "IND",
+  "asOf": "December 2026"
+}

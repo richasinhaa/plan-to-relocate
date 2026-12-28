@@ -1,0 +1,19 @@
+{
+  "article": "201-singapore-income-tax-foreigners",
+  "pillar": "MONEY",
+  "slug": "singapore-income-tax-foreigners",
+  "type": "compare",
+  "title": "Singapore tax resident vs non-resident on the same salary",
+  "subtitle": "Income earned in 2026, assessed in YA 2027. The S$120,000 example is our arithmetic, with only Earned Income Relief.",
+  "columns": ["Tax resident", "Non-resident employee"],
+  "rows": [
+    { "label": "How you get there", "a": "183 days in a calendar year", "b": "Fewer days, no concession" },
+    { "label": "Rate on employment income", "a": "0% to 24%, progressive", "b": "15% or the scale, if higher" },
+    { "label": "Personal reliefs", "a": "Yes", "b": "None" },
+    { "label": "Tax on a S$120,000 salary", "a": "S$7,835", "b": "S$18,000" },
+    { "label": "Share of salary", "a": "6.5%", "b": "15%" },
+    { "label": "CPF on an Employment Pass", "a": "None for foreigners", "b": "None for foreigners" }
+  ],
+  "source": "IRAS, Ministry of Manpower",
+  "asOf": "YA 2027"
+}

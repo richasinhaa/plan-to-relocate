@@ -1,0 +1,18 @@
+{
+  "article": "181-health-insurance-netherlands-newcomers",
+  "pillar": "LIFESTYLE",
+  "slug": "health-insurance-netherlands-newcomers",
+  "type": "stats",
+  "title": "Dutch health insurance in 2027: the numbers newcomers need",
+  "subtitle": "Take out a Dutch basic policy within 4 months of arriving and it is backdated to your arrival date.",
+  "items": [
+    { "value": "€2,038", "label": "Average yearly premium", "note": "Government estimate; under-18s pay no premium" },
+    { "value": "€400", "label": "Compulsory deductible (eigen risico)", "note": "Up from €385 in 2026; GP visits exempt" },
+    { "value": "6.27%", "label": "Income-related levy paid by employers", "note": "On salary up to €82,543" },
+    { "value": "€43,017", "label": "Zorgtoeslag income limit, single person", "note": "€54,290 for couples" },
+    { "value": "€140", "label": "Top monthly zorgtoeslag for a single person", "note": "On income up to €30,500" },
+    { "value": "€529.74", "label": "CAK fine if still uninsured 3 months after its letter", "note": "Based on 2026 averages" }
+  ],
+  "source": "Rijksoverheid, Belastingdienst, Dienst Toeslagen, CAK",
+  "asOf": "December 2026"
+}

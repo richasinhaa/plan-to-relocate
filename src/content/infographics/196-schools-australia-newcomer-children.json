@@ -1,0 +1,18 @@
+{
+  "article": "196-schools-australia-newcomer-children",
+  "pillar": "EDUCATION",
+  "slug": "schools-australia-newcomer-children",
+  "type": "steps",
+  "title": "Enrolling a temporary visa child in a NSW public school",
+  "subtitle": "In 2027 most temporary residents pay AUD 6,600 a year for primary, plus a AUD 150 application fee. Victoria works differently.",
+  "items": [
+    { "title": "Check your visa subclass in the TRP table", "text": "482 and 485 children pay tuition; 491 and 494 children pay the application fee only." },
+    { "title": "Apply online once you are in Australia", "text": "You need an Australian residential address before the Temporary Residents Program will take the application." },
+    { "title": "Pay the tuition invoice if one is due", "text": "The TRP checks the visa first. Fees are invoiced by school term." },
+    { "title": "Choose a school in your local catchment", "text": "If it is full, you are offered schools outside it." },
+    { "title": "Meet the school with every family member's passport and visa", "text": "The school may also ask for proof of address and immunization records." },
+    { "title": "Wait for the Authority to Enrol", "text": "Your child cannot attend any NSW government school without one." }
+  ],
+  "source": "DE International, NSW Department of Education",
+  "asOf": "2027 school year"
+}

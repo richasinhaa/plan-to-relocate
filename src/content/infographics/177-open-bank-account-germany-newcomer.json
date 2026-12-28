@@ -1,0 +1,20 @@
+{
+  "article": "177-open-bank-account-germany-newcomer",
+  "pillar": "MONEY",
+  "slug": "open-bank-account-germany-newcomer",
+  "type": "checklist",
+  "title": "Opening a German bank account before your Anmeldung",
+  "subtitle": "Anyone legally resident in the EU has a right to a basic account (Basiskonto), registered address or not.",
+  "items": [
+    { "text": "Ask specifically for a Basiskonto, not the account the bank advertises" },
+    { "text": "Bring a valid passport: BaFin says a Fiktionsbescheinigung is not accepted as ID" },
+    { "text": "Give a postal address, such as relatives or friends; registration isn't required" },
+    { "text": "Use BaFin's application form and note the date: the bank has ten business days" },
+    { "text": "Ask which card you get: 73% of surveyed retailers accepted girocard" },
+    { "text": "Expect no overdraft, and fees that must be reasonable under section 41 ZKG" },
+    { "text": "Refused without a listed reason? BaFin reviews it free apart from postage" },
+    { "text": "Once registered, give the bank your permanent address" }
+  ],
+  "source": "BaFin, Deutsche Bundesbank, EU Payment Accounts Directive",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,19 @@
+{
+  "article": "179-dutch-30-percent-ruling",
+  "pillar": "MONEY",
+  "slug": "dutch-30-percent-ruling",
+  "type": "compare",
+  "title": "The Dutch 30% ruling in 2026 and after the 2027 cut",
+  "subtitle": "The 2027 column is for people who started using the scheme from 2025. Norms count salary without the tax-free part.",
+  "columns": ["2026", "2027"],
+  "rows": [
+    { "label": "Maximum tax-free share", "a": "30%", "b": "27%" },
+    { "label": "Standard salary norm", "a": "€48,013", "b": "€53,887" },
+    { "label": "Under 30 with a master's", "a": "€36,497", "b": "€40,961" },
+    { "label": "Salary cap for the allowance", "a": "€262,000", "b": "€273,000 (our reading)" },
+    { "label": "Maximum allowance", "a": "€78,600", "b": "€73,710 (provisional)" },
+    { "label": "Package for the full share", "a": "About €68,590 (our math)", "b": "About €73,818 (our math)" }
+  ],
+  "source": "Belastingdienst, Rijksoverheid, Ondernemersplein, Staatscourant",
+  "asOf": "December 2026"
+}

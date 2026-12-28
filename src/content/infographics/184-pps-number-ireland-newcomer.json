@@ -1,0 +1,19 @@
+{
+  "article": "184-pps-number-ireland-newcomer",
+  "pillar": "RELOCATION",
+  "slug": "pps-number-ireland-newcomer",
+  "type": "steps",
+  "title": "PPS number to first payslip: avoiding emergency tax in Ireland",
+  "subtitle": "Without a PPSN, Revenue's 2026 emergency rules tax all pay at 40% plus 8% USC.",
+  "items": [
+    { "title": "Create a basic MyGovID", "text": "A basic account is enough to apply for a PPS number." },
+    { "title": "Apply on MyWelfare and book an appointment", "text": "Starting a job is a valid reason; looking for work is not. Everyone applying attends in person." },
+    { "title": "Wait for the number by post", "text": "It goes through further checks after the appointment, so use an address where post arrives." },
+    { "title": "Give your PPSN to your employer", "text": "With a PPSN but no registered job, the 20% band lasts only four weeks." },
+    { "title": "Register your first job in myAccount", "text": "Use your employer's Tax Registration Number, start date and pay frequency." },
+    { "title": "Check your next payslip for a refund", "text": "On a cumulative basis, overpaid income tax and USC come back on the next payday." },
+    { "title": "Non-EEA? Register your immigration permission", "text": "A separate step from the PPSN; DETE advises doing it as soon as possible after arrival." }
+  ],
+  "source": "Department of Social Protection, Revenue, DETE",
+  "asOf": "2026 tax year"
+}

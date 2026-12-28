@@ -1,0 +1,18 @@
+{
+  "article": "206-moving-belongings-to-eu-transfer-of-residence",
+  "pillar": "RELOCATION",
+  "slug": "moving-belongings-to-eu-transfer-of-residence",
+  "type": "stats",
+  "title": "EU transfer of residence relief: the dates that decide it",
+  "subtitle": "Forms differ: Zoll form 0350 in Germany, a mover's relief code in the Netherlands, C&E 1076 in Ireland, code C01 in Portugal.",
+  "items": [
+    { "value": "12 months", "label": "Lived outside the EU, continuously", "note": "Article 5 of Regulation 1186/2009" },
+    { "value": "6 months", "label": "Owned and used the goods before you left", "note": "Receipts and invoices are the usual proof" },
+    { "value": "12 months", "label": "To bring the goods in after you move", "note": "Several shipments are allowed" },
+    { "value": "12 months", "label": "No selling, lending or hiring without telling customs", "note": "Doing so makes the import duty payable" },
+    { "value": "6 months", "label": "Goods may arrive before you move in", "note": "With an undertaking backed by a security" },
+    { "value": "30 days", "label": "Ireland: register a relieved car after arrival", "note": "Cars face separate taxes: BPM, VRT and ISV" }
+  ],
+  "source": "EUR-Lex, Zoll, Dutch Customs, Revenue, Autoridade Tributária",
+  "asOf": "December 2026"
+}

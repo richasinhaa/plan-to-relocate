@@ -1,0 +1,18 @@
+{
+  "article": "200-overseas-driving-licence-australia",
+  "pillar": "LIFESTYLE",
+  "slug": "overseas-driving-licence-australia",
+  "type": "stats",
+  "title": "How long your overseas license lasts in NSW, Queensland and Victoria",
+  "subtitle": "Each state sets its own rule. US, UK and Canadian licenses usually convert without tests in NSW and Queensland.",
+  "items": [
+    { "value": "3 months", "label": "NSW: permanent residents, from arrival" },
+    { "value": "6 months", "label": "NSW: temporary visa holders staying longer", "note": "Then a temporary NSW license" },
+    { "value": "3 months", "label": "Queensland: citizens and permanent visa holders", "note": "From the grant if you moved there first" },
+    { "value": "6 months", "label": "Victoria: residence limit in the 2019 regulations", "note": "VicRoads' own guidance couldn't be checked" },
+    { "value": "AUD 74", "label": "NSW unrestricted license, 1 year", "note": "Fees effective July 1, 2026" },
+    { "value": "AUD 94.65", "label": "Queensland license, 1 year", "note": "Fees as at July 1, 2026" }
+  ],
+  "source": "Transport for NSW, Service NSW, Queensland Government, Victorian Legislation",
+  "asOf": "December 2026"
+}

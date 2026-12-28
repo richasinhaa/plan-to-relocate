@@ -1,0 +1,18 @@
+{
+  "article": "198-tax-file-number-bank-account-australia",
+  "pillar": "MONEY",
+  "slug": "tax-file-number-bank-account-australia",
+  "type": "stats",
+  "title": "TFN, bank and super: the numbers behind your first Australian pay",
+  "subtitle": "Withholding rates from the ATO schedules in force from July 1, 2026.",
+  "items": [
+    { "value": "28 days", "label": "For the TFN to arrive by mail", "note": "Apply online soon after arriving, per Home Affairs" },
+    { "value": "47%", "label": "Withheld from a resident with no TFN after 28 days", "note": "45% for foreign residents" },
+    { "value": "15%", "label": "Working holiday maker rate with a TFN", "note": "On the first $45,000; 45% without a TFN" },
+    { "value": "Six weeks", "label": "Passport alone opens a bank account", "note": "After that, two documents, per Home Affairs" },
+    { "value": "12%", "label": "Super your employer pays on top of pay", "note": "Of qualifying earnings, tied to each payday" },
+    { "value": "35%", "label": "Tax on the taxed element of super when you leave", "note": "65% where working holiday contributions are included" }
+  ],
+  "source": "Department of Home Affairs, Federal Register of Legislation",
+  "asOf": "December 2026"
+}

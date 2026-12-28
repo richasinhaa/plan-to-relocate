@@ -1,0 +1,18 @@
+{
+  "article": "185-irish-tax-newcomers-usc-prsi",
+  "pillar": "MONEY",
+  "slug": "irish-tax-newcomers-usc-prsi",
+  "type": "stats",
+  "title": "Irish payslip numbers for a single newcomer in 2026",
+  "subtitle": "Revenue's 2026 figures. The 2027 amounts in the notes come from a Finance Bill not yet shown as signed into law.",
+  "items": [
+    { "value": "€44,000", "label": "Standard rate band at 20%, single person", "note": "€46,500 for 2027 under the Bill" },
+    { "value": "€2,000", "label": "Personal Tax Credit, plus €2,000 Employee credit", "note": "€2,125 each for 2027 under the Bill" },
+    { "value": "€13,000", "label": "USC exemption limit", "note": "Above it, USC is due on all income" },
+    { "value": "4.35%", "label": "Employee PRSI from October 1, 2026", "note": "4.5% from October 1, 2027, already in law" },
+    { "value": "€1,000", "label": "Maximum Rent Tax Credit, single person", "note": "You claim it in myAccount; €1,150 under the Bill" },
+    { "value": "€3,746", "label": "Monthly net pay on €60,000 at 2026 rates", "note": "Our arithmetic; about €3,802 under the Bill" }
+  ],
+  "source": "Revenue, Houses of the Oireachtas",
+  "asOf": "2026 tax year"
+}

@@ -1,0 +1,18 @@
+{
+  "article": "203-moving-belongings-to-singapore-gst-relief",
+  "pillar": "RELOCATION",
+  "slug": "moving-belongings-to-singapore-gst-relief",
+  "type": "steps",
+  "title": "Shipping to Singapore without paying 9% GST on your furniture",
+  "subtitle": "Conditions as summarized by the International Association of Movers, a trade body. Confirm them with Singapore Customs.",
+  "items": [
+    { "title": "Wait for your IPA letter or work pass", "text": "IAM lists it among the documents customs agents ask for." },
+    { "title": "Ship goods you have owned and used for 3 months", "text": "Alcohol, tobacco and motor vehicles never get the relief." },
+    { "title": "Pack out prohibited items", "text": "Chewing gum, e-vaporizers and flick knives are banned; toy guns and walkie-talkies need a license." },
+    { "title": "Apply for relief before the shipment arrives", "text": "Your mover's agent files a Declaration of Facts with Singapore Customs." },
+    { "title": "Land it within 6 months of your first arrival", "text": "IAM says a late shipment pays 9% GST on its full cost, insurance and freight value." },
+    { "title": "Keep the goods for 3 months after import", "text": "You undertake not to dispose of them within that time." }
+  ],
+  "source": "IRAS, International Association of Movers, ICA",
+  "asOf": "December 2026"
+}

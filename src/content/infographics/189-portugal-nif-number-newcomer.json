@@ -1,0 +1,18 @@
+{
+  "article": "189-portugal-nif-number-newcomer",
+  "pillar": "MONEY",
+  "slug": "portugal-nif-number-newcomer",
+  "type": "steps",
+  "title": "Portugal's NIF from first request to resident address",
+  "subtitle": "The nine-digit number never changes; the deadlines that come with it do catch people out.",
+  "items": [
+    { "title": "Request the NIF from abroad or in person", "text": "Online only through a legal representative on e-balcão, or book a tax office or Loja do Cidadão." },
+    { "title": "Skip the fiscal representative for now", "text": "The AT says none is required just to get a NIF as a non-resident." },
+    { "title": "Register for a Portal das Finanças password", "text": "Sent only by post to your address on record, on average within 5 working days." },
+    { "title": "Job, property, car or freelancing: 15 days", "text": "A non-EU non-resident must appoint a representative or join electronic notifications." },
+    { "title": "Tax resident: report your address within 60 days", "text": "Show your passport and a residence permit or AIMA paperwork stating the address." },
+    { "title": "Request your NISS for social security", "text": "Online, by you, a legal representative or an employer that is hiring you." }
+  ],
+  "source": "Autoridade Tributária e Aduaneira, gov.pt",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,18 @@
+{
+  "article": "176-schools-germany-expat-children",
+  "pillar": "EDUCATION",
+  "slug": "schools-germany-expat-children",
+  "type": "steps",
+  "title": "Getting your child into a German school, step by step",
+  "subtitle": "School is compulsory from the year a child turns six, and public schools charge no tuition.",
+  "items": [
+    { "title": "Register your address (Anmeldung)", "text": "School offices and Kita vouchers work from it, so it comes first." },
+    { "title": "Find your catchment school", "text": "Pupils attend their local primary school in principle; a few states allow a choice." },
+    { "title": "Contact the school office", "text": "In Berlin, the district coordinating office tests German and names the school; Bavaria runs Deutschklassen." },
+    { "title": "Book the school medical", "text": "Berlin requires a school doctor's examination before a child starts." },
+    { "title": "Bring proof of measles protection", "text": "One shot after the first birthday and two after the second, or proof of immunity." },
+    { "title": "Under six? Apply for a Kita place", "text": "A legal right from the first birthday. Berlin care is free apart from a €23 monthly lunch contribution." }
+  ],
+  "source": "KMK, Berlin Senate Department for Education, Bavarian education ministry, IfSG",
+  "asOf": "December 2026"
+}

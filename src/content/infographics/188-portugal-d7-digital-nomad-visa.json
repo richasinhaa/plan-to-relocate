@@ -1,0 +1,19 @@
+{
+  "article": "188-portugal-d7-digital-nomad-visa",
+  "pillar": "RELOCATION",
+  "slug": "portugal-d7-digital-nomad-visa",
+  "type": "compare",
+  "title": "Portugal's D7 vs D8 digital nomad visa: the income bars",
+  "subtitle": "Both are pegged to the minimum wage: €920 in 2026, €970 approved from January 1, 2027 once published.",
+  "columns": ["D7 (own income)", "D8 (digital nomad)"],
+  "rows": [
+    { "label": "Who it suits", "a": "Pensions, rents, investments", "b": "Remote work for foreign firms" },
+    { "label": "One adult, 2026", "a": "€920 a month", "b": "€3,680 a month" },
+    { "label": "If the €970 wage applies", "a": "€970 a month", "b": "€3,880 a month" },
+    { "label": "How income is tested", "a": "Covered for 12 months", "b": "Last three months' average" },
+    { "label": "Each extra adult, child", "a": "Plus 50%, plus 30%", "b": "Same shares (our reading)" },
+    { "label": "Legal basis", "a": "Article 24, DR 84/2007", "b": "Article 61-B, Law 23/2007" }
+  ],
+  "source": "Law 23/2007; DR 84/2007; Portaria 1563/2007; gov.pt",
+  "asOf": "December 2026"
+}

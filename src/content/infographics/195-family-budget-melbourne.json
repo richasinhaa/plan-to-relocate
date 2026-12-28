@@ -1,0 +1,19 @@
+{
+  "article": "195-family-budget-melbourne",
+  "pillar": "COST_OF_LIVING",
+  "slug": "family-budget-melbourne",
+  "type": "compare",
+  "title": "A Melbourne family's month with and without the Child Care Subsidy",
+  "subtitle": "Two parents, a toddler in day care three days a week and a four-year-old at Free Kinder. The subsidy depends mostly on visa.",
+  "columns": ["No subsidy", "With subsidy (illustration)"],
+  "rows": [
+    { "label": "Rent at the median", "a": "AUD 2,778", "b": "AUD 2,778" },
+    { "label": "Day care, 30 hours a week", "a": "AUD 1,872", "b": "About AUD 378 (our estimate)" },
+    { "label": "Free Kinder, 15 hours a week", "a": "AUD 0", "b": "AUD 0" },
+    { "label": "Two adult myki passes", "a": "AUD 410", "b": "AUD 410" },
+    { "label": "Children's travel", "a": "AUD 0 (AUD 5 Youth myki)", "b": "AUD 0 (AUD 5 Youth myki)" },
+    { "label": "Monthly subtotal", "a": "About AUD 5,060", "b": "About AUD 3,570" }
+  ],
+  "source": "Productivity Commission, Victorian Government, Cotality",
+  "asOf": "December 2026"
+}

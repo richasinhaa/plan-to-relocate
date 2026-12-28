@@ -1,0 +1,20 @@
+{
+  "article": "202-family-budget-singapore",
+  "pillar": "COST_OF_LIVING",
+  "slug": "family-budget-singapore",
+  "type": "compare",
+  "title": "A Singapore family of four: MOE schools vs an international school",
+  "subtitle": "Two parents on an Employment Pass, children aged 8 and 12. Our arithmetic from official data; tax, insurance and phones excluded.",
+  "columns": ["MOE schools (district 19)", "GESS (district 10)"],
+  "rows": [
+    { "label": "Condo rent, 1,000 sq ft", "a": "S$4,560", "b": "S$5,780" },
+    { "label": "School fees", "a": "S$3,260.97", "b": "S$6,898.33 from year two" },
+    { "label": "Utilities (SP average bill)", "a": "S$171.46", "b": "S$171.46" },
+    { "label": "Parents' fares", "a": "S$129.92", "b": "S$129.92" },
+    { "label": "Children's travel passes", "a": "S$88", "b": "School bus, not included" },
+    { "label": "Food", "a": "S$627.94", "b": "S$627.94" },
+    { "label": "Monthly total", "a": "S$8,838.29", "b": "S$13,607.65" }
+  ],
+  "source": "URA, MOE, SP Group, LTA, SingStat, GESS",
+  "asOf": "December 2026"
+}

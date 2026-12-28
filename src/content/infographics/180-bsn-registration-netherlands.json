@@ -1,0 +1,18 @@
+{
+  "article": "180-bsn-registration-netherlands",
+  "pillar": "RELOCATION",
+  "slug": "bsn-registration-netherlands",
+  "type": "steps",
+  "title": "From landing to BSN: your first days in the Netherlands",
+  "subtitle": "Staying more than 4 months? Register at your municipality within 5 days of arriving.",
+  "items": [
+    { "title": "Before you fly: apostille your certificates", "text": "Birth and marriage certificates, with a sworn translation unless in Dutch, English, French or German." },
+    { "title": "Secure an address you can register", "text": "An original, active rental contract, or a consent form signed by the main occupant." },
+    { "title": "Register within 5 days, whole family", "text": "In Amsterdam, City Offices take walk-in visitors and registration is free." },
+    { "title": "Leave with your BSN", "text": "Amsterdam hands over a confirmation letter and your BSN during the visit." },
+    { "title": "Give payroll your BSN and apply for DigiD", "text": "The activation code arrives by post, usually within 3 business days." },
+    { "title": "Take out Dutch health insurance within 4 months", "text": "The policy must cover you from the day you arrived." }
+  ],
+  "source": "Government.nl, NetherlandsWorldwide, DigiD",
+  "asOf": "December 2026"
+}

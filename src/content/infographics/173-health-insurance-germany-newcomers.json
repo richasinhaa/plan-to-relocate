@@ -1,0 +1,18 @@
+{
+  "article": "173-health-insurance-germany-newcomers",
+  "pillar": "LIFESTYLE",
+  "slug": "health-insurance-germany-newcomers",
+  "type": "compare",
+  "title": "Statutory vs private health insurance in Germany",
+  "subtitle": "Employees earning up to €77,400 in 2026 (€84,150 in 2027) must join a statutory fund.",
+  "columns": ["Statutory (GKV)", "Private (PKV)"],
+  "rows": [
+    { "label": "Who can join", "a": "Compulsory up to €77,400", "b": "Only above €77,400 (2026)" },
+    { "label": "Cost depends on", "a": "Income", "b": "Age, health and tariff" },
+    { "label": "Rate in 2026", "a": "14.6% plus avg 2.9%, split", "b": "No official figure" },
+    { "label": "Spouse and children", "a": "Co-insured, no contribution", "b": "Own policy each (our reading)" },
+    { "label": "Changing later", "a": "Can go private above limit", "b": "Return usually not possible" }
+  ],
+  "source": "Federal Ministry of Health, German federal government",
+  "asOf": "December 2026"
+}

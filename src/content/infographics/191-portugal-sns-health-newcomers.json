@@ -1,0 +1,19 @@
+{
+  "article": "191-portugal-sns-health-newcomers",
+  "pillar": "LIFESTYLE",
+  "slug": "portugal-sns-health-newcomers",
+  "type": "compare",
+  "title": "Who still has no family doctor in Portugal, by region",
+  "subtitle": "Share of eligible people registered with the SNS but without a family doctor, September 2026. Our totals from SNS data.",
+  "columns": ["Foreign nationals", "Portuguese nationals"],
+  "rows": [
+    { "label": "Mainland Portugal", "a": "44.9%", "b": "9.3%" },
+    { "label": "Lisbon and Tagus Valley", "a": "64.1%", "b": "20.5%" },
+    { "label": "Algarve", "a": "50.9%", "b": "10.7%" },
+    { "label": "Alentejo", "a": "49.6%", "b": "14.7%" },
+    { "label": "Centro", "a": "19.4%", "b": "3.9%" },
+    { "label": "Norte (includes Porto)", "a": "10.9%", "b": "0.9%" }
+  ],
+  "source": "SNS Transparency Portal",
+  "asOf": "September 2026"
+}

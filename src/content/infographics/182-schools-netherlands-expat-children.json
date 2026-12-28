@@ -1,0 +1,18 @@
+{
+  "article": "182-schools-netherlands-expat-children",
+  "pillar": "EDUCATION",
+  "slug": "schools-netherlands-expat-children",
+  "type": "stats",
+  "title": "Dutch schooling for expat children: ages, classes and fees",
+  "subtitle": "Dutch schools charge no tuition. Fees below are single-school examples the schools publish for 2026-27.",
+  "items": [
+    { "value": "Age 5", "label": "School becomes compulsory", "note": "From the month after the fifth birthday; most start at 4" },
+    { "value": "About 40 weeks", "label": "Amsterdam newcomer group, primary age", "note": "For children who don't yet speak Dutch" },
+    { "value": "1 to 2 years", "label": "International transition class, secondary age", "note": "Amsterdam's ISK, focused on Dutch" },
+    { "value": "€6,110", "label": "International School Utrecht, first-year primary", "note": "Up to €8,370 for the Diploma Programme" },
+    { "value": "€22,815", "label": "International School of Amsterdam, from", "note": "Up to €32,755 for Grades 11 and 12" },
+    { "value": "96%", "label": "Capped childcare costs refunded in 2027", "note": "For joint income up to €71,903" }
+  ],
+  "source": "Rijksoverheid, Government.nl, Amsterdam School Finder, ISU, ISA",
+  "asOf": "2026-27 school year"
+}

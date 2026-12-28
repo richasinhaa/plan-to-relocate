@@ -1,0 +1,18 @@
+{
+  "article": "187-schools-ireland-newcomer-children",
+  "pillar": "EDUCATION",
+  "slug": "schools-ireland-newcomer-children",
+  "type": "steps",
+  "title": "Getting a school place in Ireland after the admissions window",
+  "subtitle": "A state-funded Irish school with room must admit your child. Our suggested order, not an official timetable.",
+  "items": [
+    { "title": "Read admission policies before you sign a lease", "text": "Check two or three schools near each address; your area decides your options." },
+    { "title": "Apply to several schools at once", "text": "Full schools rank by their published criteria, never by interview, fees or date within the window." },
+    { "title": "Bring school reports and assessments", "text": "Translated if needed. They help the school plan English support and any Irish exemption." },
+    { "title": "Ask the school about an Irish exemption", "text": "Circulars 0054/2022 and 0055/2022 include a ground for students moving from abroad." },
+    { "title": "No offer? Contact your regional TESS office", "text": "Cases without a place are prioritized, and a refusal can be appealed under section 29." },
+    { "title": "Under 5? Use ECCE and the National Childcare Scheme", "text": "Up to two free preschool years, and a universal subsidy of €2.14 an hour at approved providers." }
+  ],
+  "source": "Irish Statute Book, Dáil written answers, Tusla",
+  "asOf": "December 2026"
+}

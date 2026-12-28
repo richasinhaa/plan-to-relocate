@@ -1,0 +1,20 @@
+{
+  "article": "204-open-bank-account-singapore-newcomer",
+  "pillar": "MONEY",
+  "slug": "open-bank-account-singapore-newcomer",
+  "type": "checklist",
+  "title": "Banking in Singapore on an Employment Pass: a checklist",
+  "subtitle": "IRAS processes a foreigner's tax refunds against the FIN, so the ID you open with matters.",
+  "items": [
+    { "text": "Open the account with your FIN once the pass is issued, not with your passport" },
+    { "text": "Bring your passport, pass or MOM notification letter, proof of address and a local number" },
+    { "text": "Get Singpass at your MOM registration appointment if your letter calls for one" },
+    { "text": "Check IRAS's list: seven banks offer PayNow on a FIN for individuals" },
+    { "text": "Link your FIN to PayNow: tax refunds go only to an NRIC or FIN" },
+    { "text": "SDIC covers Singapore-dollar deposits up to S$100,000 per depositor per bank" },
+    { "text": "Declare cash over S$20,000 within 72 hours before entering or leaving" },
+    { "text": "Keep the account open until your tax is settled when you leave" }
+  ],
+  "source": "IRAS, MOM, SDIC, ICA, Singpass",
+  "asOf": "December 2026"
+}
