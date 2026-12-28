@@ -1,0 +1,144 @@
+{
+  "article": "61-salary-to-live-comfortably-manchester",
+  "date": "2026-12-28",
+  "voice": true,
+  "note": "Warmer, friendlier wording; same facts and figures.",
+  "replacements": [
+    {
+      "from": "A one-bedroom home in the City of Manchester rented for an average of £1,015 a month in November 2026. To keep that rent within a third of what lands in your bank account, you need a gross salary of about £45,900 under England's 2026/27 tax rates. That is our answer to the salary needed to live comfortably in Manchester if you live alone. Share a two-bedroom and the figure falls to about £26,400 each; a couple in that two-bedroom needs about £26,400 each too, and a family renting a three-bedroom needs roughly £31,500 per earner before nursery fees.",
+      "to": "Picture yourself in a one-bedroom in the City of Manchester: one rented for an average of £1,015 a month in November 2026. Keeping that rent to a third of what reaches your bank account would take a gross salary of about £45,900 under England's 2026/27 tax rates. That's our answer to the salary needed to live comfortably in Manchester on your own. Share a two-bedroom and it drops to about £26,400 each; as a couple in that two-bedroom you'd each need about £26,400 too, and a family renting a three-bedroom needs roughly £31,500 per earner before nursery fees."
+    },
+    {
+      "from": "These numbers are for people weighing a job offer or a move to Manchester who want to see how the sum is built. They do not cover benefits, Scottish tax rates, student loan repayments or buying a home. Every figure can be rerun with your own rent in our [salary and living expense calculator](/tools/salary-living-expense-calculator/).",
+      "to": "Weighing a job offer or a move to Manchester and curious how the sum works? These numbers are for you. Benefits, Scottish tax rates, student loan repayments and buying a home are outside what we cover. Want to try your own rent? Every figure can be rerun in our [salary and living expense calculator](/tools/salary-living-expense-calculator/)."
+    },
+    {
+      "from": "No government body defines a comfortable income. We use a single rule across our [salary-to-live-comfortably series](/cost-of-living/#salary-you-need-city-by-city): **rent should take no more than a third of take-home pay**. Council Tax, energy, travel, food and saving all come out of the remaining two-thirds.",
+      "to": "Since no government body defines a comfortable income, we stick to one simple rule across our [salary-to-live-comfortably series](/cost-of-living/#salary-you-need-city-by-city): **rent should take no more than a third of take-home pay**. Everything else, Council Tax, energy, travel, food and saving, comes out of the remaining two-thirds."
+    },
+    {
+      "from": "That is our assumption, and a cautious one. Plenty of people choose to pay more than a third to live in the city center; others want more room to save. The rule matters less than the fact that it is stated, so you can move it and see what happens. Our [methodology page](/methodology/) explains how we use assumptions like this.",
+      "to": "It's our own assumption, and a careful one. Lots of people are happy paying more than a third to live centrally; others want more room to save. The point is that you can see the rule, change it, and watch what happens. How we use assumptions like this is explained on our [methodology page](/methodology/)."
+    },
+    {
+      "from": "We keep the method identical to our guide on [how much you need to earn in London](/cost-of-living/salary-to-live-comfortably-london/), so the two cities can be compared directly.",
+      "to": "Because the method matches our guide on [how much you need to earn in London](/cost-of-living/salary-to-live-comfortably-london/), you can set the two cities side by side."
+    },
+    {
+      "from": "The Office for National Statistics (ONS) publishes average private rents for every local authority in its [Price Index of Private Rents](https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx) (Table 1, December 16, 2026 edition). These are averages across all private tenancies, new and existing, so a fresh listing will often ask more. The ONS says the index moved from \"official statistics in development\" to official statistics on May 20, 2026.",
+      "to": "For every local authority, the Office for National Statistics (ONS) publishes average private rents in its [Price Index of Private Rents](https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx) (Table 1, December 16, 2026 edition). They average all private tenancies, new and existing, so expect fresh listings to ask a bit more. The ONS says the index became official statistics, rather than \"official statistics in development\", on May 20, 2026."
+    },
+    {
+      "from": "Two things stand out. Manchester's average rent of £1,393 is close to the UK average of £1,415 that the ONS reported in its [December 2026 rent bulletin](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). And rents are climbing faster here than elsewhere: the same bulletin put North West rent inflation at 5.2% in the 12 months to November 2026, the highest of any English region. The City of Manchester itself was up 4.7%.",
+      "to": "A couple of things stand out. At £1,393, Manchester's average rent is close to the UK average of £1,415 reported in the ONS [December 2026 rent bulletin](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026). But rents are climbing faster here: that bulletin put North West rent inflation at 5.2% in the 12 months to November 2026, the highest of any English region. The City of Manchester itself was up 4.7%."
+    },
+    {
+      "from": "The ONS figures cover the whole local authority, from city-center apartments to outer wards, so they are a reference point rather than a quote. Neighboring boroughs such as Salford and Stockport sit inside Greater Manchester and are often within a bus or tram ride of the center. Deposits, referencing and holding fees are covered in our guide to [renting in the UK as a newcomer](/housing/renting-in-the-uk-newcomers/).",
+      "to": "Because the ONS figures span the whole local authority, from city-center apartments to outer wards, treat them as a benchmark rather than a quote. Salford and Stockport, next door, are part of Greater Manchester and often only a bus or tram ride from the center. For deposits, referencing and holding fees, see our guide to [renting in the UK as a newcomer](/housing/renting-in-the-uk-newcomers/)."
+    },
+    {
+      "from": "Manchester is in England, so English Income Tax bands apply. For the tax year April 6, 2026 to April 5, 2027, [GOV.UK lists](https://www.gov.uk/income-tax-rates) a Personal Allowance of £12,570, a 20% basic rate on income from £12,571 to £50,270 and a 40% higher rate from £50,271 to £125,140. The allowance shrinks by £1 for every £2 earned above £100,000.",
+      "to": "Living in Manchester means English Income Tax bands. For the tax year April 6, 2026 to April 5, 2027, [GOV.UK lists](https://www.gov.uk/income-tax-rates) a Personal Allowance of £12,570, a 20% basic rate on income from £12,571 to £50,270 and a 40% higher rate from £50,271 to £125,140. Earn above £100,000 and the allowance shrinks by £1 for every £2."
+    },
+    {
+      "from": "Employees also pay Class 1 National Insurance. [HMRC's 2026 to 2027 rates for employers](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027) show 8% on earnings between £12,570 and £50,270 a year and 2% above that.",
+      "to": "On top of that, as an employee you pay Class 1 National Insurance: 8% on earnings between £12,570 and £50,270 a year and 2% above that, per [HMRC's 2026 to 2027 rates for employers](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027)."
+    },
+    {
+      "from": "Applied to the salaries used in this guide, for an employee with no pension contributions and no student loan, those rates give:",
+      "to": "Here's what those rates mean for the salaries we use, assuming you're an employee with no pension contributions and no student loan:"
+    },
+    {
+      "from": "Most employees are also auto-enrolled into a workplace pension, which lowers take-home pay. Judge an offer by the payslip it produces, not the headline figure.",
+      "to": "Most employees are auto-enrolled into a workplace pension too, which trims take-home pay. That's why it pays to judge an offer by the payslip it gives you, not the headline number."
+    },
+    {
+      "from": "Working backward from the rents above, take-home pay has to be at least three times the rent:",
+      "to": "Working back from the rents above, your take-home pay needs to be at least three times your rent:"
+    },
+    {
+      "from": "- **Sharing a two-bedroom in the City of Manchester.** Your half of £1,250 is £625. Take-home of £1,875 a month needs a gross salary of about **£26,400**.\n- **Living alone in a one-bedroom.** At £1,015, you need £3,045 a month after tax, or about **£45,900** gross. Move to Stockport, where the average one-bedroom was £820, and the figure drops to about **£36,100**.\n- **A couple in a two-bedroom.** Combined take-home must reach £3,750 a month. Split evenly that is about £26,400 each; on one salary it takes about **£59,400**, because part of it falls into the 40% band.\n- **A family in a three-bedroom.** At £1,455, two earners need about £31,500 each and a single earner about **£72,100**. In Stockport, at £1,283, those become about £27,200 each or £61,400 on one salary.",
+      "to": "- **Sharing a two-bedroom in the City of Manchester.** Your half of £1,250 comes to £625. For take-home of £1,875 a month, you'd need a gross salary of about **£26,400**.\n- **Living alone in a one-bedroom.** At £1,015, you'd want £3,045 a month after tax, or about **£45,900** gross. Choose Stockport, where the average one-bedroom was £820, and it falls to about **£36,100**.\n- **A couple in a two-bedroom.** Together, your take-home needs to reach £3,750 a month. Split evenly, that's about £26,400 each; on one salary, about **£59,400**, since part of it lands in the 40% band.\n- **A family in a three-bedroom.** At £1,455, two earners need about £31,500 each and a single earner about **£72,100**. In Stockport, at £1,283, that becomes about £27,200 each or £61,400 on one salary."
+    },
+    {
+      "from": "The single-earner family figure looks steep, and it leaves out the cost most likely to break a young family's budget: childcare, covered below.",
+      "to": "Yes, the single-earner family number looks steep, and it still doesn't include the cost most likely to stretch a young family: childcare, which we get to below."
+    },
+    {
+      "from": "Three bills arrive whatever you earn.",
+      "to": "Whatever you earn, three bills will find you."
+    },
+    {
+      "from": "**Council Tax.** Government statistics on [Council Tax levels for 2026 to 2027](https://assets.publishing.service.gov.uk/media/69de1fa63e81003ae0422508/Tables_1-9_2026-27.ods) (Table 9) put the Manchester area charge, including the police and combined authority precepts, at £1,541.36 for Band A, £1,798.25 for Band B and £2,312.04 for Band D. Your band depends on the property; check it before signing. [GOV.UK confirms](https://www.gov.uk/council-tax/who-has-to-pay) a 25% discount if you live on your own.",
+      "to": "**Council Tax.** In government statistics on [Council Tax levels for 2026 to 2027](https://assets.publishing.service.gov.uk/media/69de1fa63e81003ae0422508/Tables_1-9_2026-27.ods) (Table 9), the Manchester area charge, police and combined authority precepts included, comes to £1,541.36 for Band A, £1,798.25 for Band B and £2,312.04 for Band D. Bands go by property, so check yours before you sign. Living alone? [GOV.UK confirms](https://www.gov.uk/council-tax/who-has-to-pay) a 25% discount if you live on your own."
+    },
+    {
+      "from": "**Energy.** Ofgem's [price cap for January 1 to March 31, 2027](https://www.ofgem.gov.uk/sites/default/files/2026-11/energy-price-cap-levels-1-January-to-31-March-2027.pdf) sets maximum annual charges by region at typical use (2,500 kWh of electricity and 9,500 kWh of gas). For North West England, in the cap's \"other payment method\" column (the Direct Debit level, in our reading), that is £987.75 for electricity and £1,085.55 for gas, excluding VAT. Ofgem's [regional rates page](https://www.ofgem.gov.uk/information-consumers/energy-advice-households/get-energy-price-cap-standing-charges-and-unit-rates-region) says 5% VAT applies to gas and none to electricity until June 30, 2027, which gives about £2,128 a year, or £177 a month (our arithmetic). The GB-wide typical bill under the same cap is £2,166, [up 26%](https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027). A small apartment will often use less than Ofgem's typical household.",
+      "to": "**Energy.** For January 1 to March 31, 2027, Ofgem's [price cap](https://www.ofgem.gov.uk/sites/default/files/2026-11/energy-price-cap-levels-1-January-to-31-March-2027.pdf) sets maximum annual charges by region at typical use (2,500 kWh of electricity and 9,500 kWh of gas). In North West England, under the cap's \"other payment method\" column (the Direct Debit level, as we read it), you're looking at £987.75 for electricity and £1,085.55 for gas, excluding VAT. Ofgem's [regional rates page](https://www.ofgem.gov.uk/information-consumers/energy-advice-households/get-energy-price-cap-standing-charges-and-unit-rates-region) notes 5% VAT applies to gas and none to electricity until June 30, 2027, so it comes to about £2,128 a year, or £177 a month (our arithmetic). The GB-wide typical bill under the same cap is £2,166, [up 26%](https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027). In a small apartment, you'll often use less than Ofgem's typical household."
+    },
+    {
+      "from": "**Getting around.** The Greater Manchester Combined Authority's [2026/27 transport budget](https://democracy.greatermanchester-ca.gov.uk/documents/s42231/Paper%20D%20-%20GMCA%20Transport%20Revenue%20Budget%20202627%20Final.pdf) (February 13, 2026) funds a £2 single Bee Network bus fare and an £80 bus ticket that the paper calls \"monthly\". The same paper also refers to 28-day Bee Bus tickets, so check how long the ticket lasts when you buy it. These are bus-only prices; Metrolink trams and trains cost extra.",
+      "to": "**Getting around.** In its [2026/27 transport budget](https://democracy.greatermanchester-ca.gov.uk/documents/s42231/Paper%20D%20-%20GMCA%20Transport%20Revenue%20Budget%20202627%20Final.pdf) (February 13, 2026), the Greater Manchester Combined Authority funds a £2 single Bee Network bus fare and an £80 bus ticket that the paper calls \"monthly\". Since the paper also mentions 28-day Bee Bus tickets, check how long yours lasts when you buy it. Those prices are bus-only; Metrolink trams and trains are extra."
+    },
+    {
+      "from": "Illustrative example. One adult rents a one-bedroom in the City of Manchester at the ONS average of £1,015 (November 2026) and earns £45,900 gross with no pension or student loan deductions. We assume a Band A home with the 25% single-person discount, energy at the North West cap at typical use and an £80 bus ticket.",
+      "to": "Let's walk through an illustrative example. You rent a one-bedroom in the City of Manchester at the ONS average of £1,015 (November 2026) and earn £45,900 gross, with no pension or student loan deductions. We assume a Band A home with the 25% single-person discount, energy at the North West cap at typical use, and an £80 bus ticket."
+    },
+    {
+      "from": "About £1,680 is left for everything else. That margin is what the one-third rule is designed to protect.",
+      "to": "You'd have about £1,680 left for everything else, and that breathing room is just what the one-third rule is meant to protect."
+    },
+    {
+      "from": "Coram Family and Childcare's [Childcare Survey 2026](https://www.coramfamilyandchildcare.org.uk/wp-content/uploads/sites/4/2026/03/Childcare-Survey-2026-120326-compressed-final-1.pdf), a third-party report based on surveys of local authorities, puts the England average for 50 hours a week of nursery care for a child under two at £372.06 a week without the funded hours for working parents. That is about £1,612 a month (our arithmetic: × 52 ÷ 12). With the working-parent entitlement taken into account, the England average for the same 50 hours is £148.82 a week, and Coram's North West figure is £135.54 a week, or about £587 a month.",
+      "to": "According to Coram Family and Childcare's [Childcare Survey 2026](https://www.coramfamilyandchildcare.org.uk/wp-content/uploads/sites/4/2026/03/Childcare-Survey-2026-120326-compressed-final-1.pdf), a third-party report built on surveys of local authorities, 50 hours a week of nursery care for a child under two costs an England average of £372.06 a week without the funded hours for working parents. That's about £1,612 a month (our arithmetic: × 52 ÷ 12). With the working-parent entitlement, the England average for those 50 hours is £148.82 a week, and Coram's North West figure is £135.54 a week, or about £587 a month."
+    },
+    {
+      "from": "Illustrative example, using only figures above: two parents earning £31,500 each take home £4,366.60 a month between them. Rent on a three-bedroom (£1,455), Band B Council Tax (£149.85 a month), energy at the cap (£177.30), two bus tickets (£160) and nursery for one under-two with funded hours (£587.34) leave £1,837.11. Without funded hours, nursery at the England average would leave about £812. Eligibility rules are on GOV.UK; our guide to [childcare costs abroad](/education/childcare-costs-abroad/) compares systems.",
+      "to": "Here's an illustrative example using only those figures. As two parents earning £31,500 each, you'd take home £4,366.60 a month between you. After rent on a three-bedroom (£1,455), Band B Council Tax (£149.85 a month), energy at the cap (£177.30), two bus tickets (£160) and nursery for one under-two with funded hours (£587.34), you'd have £1,837.11 left. Without funded hours, nursery at the England average would leave you about £812. GOV.UK sets out who's eligible, and our guide to [childcare costs abroad](/education/childcare-costs-abroad/) compares systems."
+    },
+    {
+      "from": "The ONS Annual Survey of Hours and Earnings ([Table 7, 2026 provisional](https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/placeofworkbylocalauthorityashetable7/2026provisional/ashetable72026provisional.zip)) gives a median gross annual pay of £42,553 for full-time jobs based in the City of Manchester, for the year to April 2026. On 2026/27 rates that takes home about £2,846 a month, enough to keep rent of about £949 within our rule.",
+      "to": "For full-time jobs based in the City of Manchester, the ONS Annual Survey of Hours and Earnings ([Table 7, 2026 provisional](https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/placeofworkbylocalauthorityashetable7/2026provisional/ashetable72026provisional.zip)) gives a median gross annual pay of £42,553 for the year to April 2026. Under 2026/27 rates, you'd take home about £2,846 a month, enough to keep rent of about £949 inside our rule."
+    },
+    {
+      "from": "So the typical full-time worker in Manchester comfortably passes the test in a shared home or a one-bedroom in Salford or Stockport, and falls just short for a one-bedroom inside the city boundary. Compared with London, where the same one-third rule puts a sharer at about £54,800, Manchester asks for roughly half as much.",
+      "to": "In other words, if you're a typical full-time worker in Manchester, you comfortably pass the test in a shared home or a one-bedroom in Salford or Stockport, and fall just short for a one-bedroom inside the city boundary. Compare London, where the same rule puts a sharer at about £54,800: Manchester asks for roughly half."
+    },
+    {
+      "from": "The floor is lower still. The National Living Wage for workers aged 21 and over is £12.71 an hour from April 1, 2026, [according to GOV.UK](https://www.gov.uk/national-minimum-wage-rates), rising to £13.21 in April 2027. At that rate, a full-time worker would need to share to keep rent near a third of pay.",
+      "to": "The floor sits lower still. The National Living Wage for workers aged 21 and over is £12.71 an hour from April 1, 2026, [according to GOV.UK](https://www.gov.uk/national-minimum-wage-rates), going up to £13.21 in April 2027. On that rate, working full time, you'd need to share to keep rent near a third of pay."
+    },
+    {
+      "from": "Rents here are rising about as fast as anywhere in England, so check the latest ONS release and live listings in the area you want before you commit. Ask your employer whether pension contributions go through salary sacrifice, because that changes both tax and take-home pay. If you are weighing Manchester against another city, our [city comparison tool](/tools/city-comparison/) uses the same sources, and [what a £50,000 salary buys in different cities](/where-to-live/where-can-i-afford-50000-salary/) puts the numbers side by side. Our [Manchester city guide](/cities/manchester/) covers neighborhoods and transport, and the [Manchester cost of living data](/cities/manchester/cost-of-living/) lists everyday prices.",
+      "to": "Manchester rents are rising about as fast as anywhere in England, so check the latest ONS release and live listings in the area you like before committing. Ask your employer, too, whether pension contributions go through salary sacrifice, since that changes both tax and take-home pay. Comparing Manchester with another city? Our [city comparison tool](/tools/city-comparison/) uses the same sources, and [what a £50,000 salary buys in different cities](/where-to-live/where-can-i-afford-50000-salary/) lines the numbers up. For neighborhoods and transport, see our [Manchester city guide](/cities/manchester/); everyday prices are in the [Manchester cost of living data](/cities/manchester/cost-of-living/)."
+    },
+    {
+      "from": "This is general information, not tax or financial advice. For a personal tax question, use GOV.UK or a regulated adviser.",
+      "to": "Please treat this as general information, not tax or financial advice. For a personal tax question, GOV.UK or a regulated adviser can help."
+    },
+    {
+      "from": "- Renting a one-bedroom alone in the City of Manchester at the ONS average of £1,015 a month (November 2026) takes a gross salary of about £45,900 in 2026/27, if rent is to stay within a third of take-home pay (our rule).\n- Sharing a two-bedroom (£1,250) cuts that to about £26,400 each; a couple in the same home needs about £26,400 each or £59,400 on one salary.\n- A family renting a three-bedroom (£1,455) needs about £31,500 per earner before nursery fees, which can add £587 to £1,612 a month for a child under two.\n- The median full-time salary for jobs in Manchester, £42,553 (ONS, April 2026, provisional), passes the test for sharing or a one-bedroom in Salford or Stockport, but not for a one-bedroom inside the city.",
+      "to": "- To rent a one-bedroom on your own in the City of Manchester at the ONS average of £1,015 a month (November 2026), you'd want a gross salary of about £45,900 in 2026/27, if rent is to stay within a third of take-home pay (our rule).\n- Sharing a two-bedroom (£1,250) brings your number down to about £26,400 each; as a couple in the same home, you'd need about £26,400 each or £59,400 on one salary.\n- As a family renting a three-bedroom (£1,455), you'd need about £31,500 per earner before nursery fees, which can add £587 to £1,612 a month for a child under two.\n- At £42,553 (ONS, April 2026, provisional), the median full-time salary for Manchester jobs passes the test for sharing or a one-bedroom in Salford or Stockport, but falls just short for a one-bedroom inside the city."
+    },
+    {
+      "from": "Under England's 2026/27 tax rates, £40,000 gives an employee with no pension or student loan about £2,693 a month. A third of that is roughly £898, which covers the November 2026 ONS average one-bedroom rent in Salford (£894) or Stockport (£820), but not the City of Manchester average of £1,015. In a shared home it leaves plenty of room to save.",
+      "to": "On England's 2026/27 tax rates, £40,000 gives you about £2,693 a month as an employee with no pension or student loan. A third of that is roughly £898: enough for the November 2026 ONS average one-bedroom rent in Salford (£894) or Stockport (£820), though not the City of Manchester average of £1,015. In a shared home, you'd have plenty left to save."
+    },
+    {
+      "from": "There is no official definition of a comfortable income, so we pick one transparent rule and use it in every city guide. Keeping rent to a third leaves two-thirds for Council Tax, energy, travel, food, childcare and saving. It is cautious, and you can change it: enter your own rent and pay into our calculator to see how the answer moves.",
+      "to": "Nobody officially defines a comfortable income, so we choose one clear rule and apply it in every city guide. With rent at a third, you keep two-thirds for Council Tax, energy, travel, food, childcare and saving. It's cautious, and you're welcome to change it: put your own rent and pay into our calculator and watch the answer move."
+    },
+    {
+      "from": "No. Manchester is in England, so the English Income Tax bands and UK-wide National Insurance rates apply. Scotland sets its own Income Tax bands, but England does not. Council Tax does vary by borough: the 2026/27 Band D area charge was £2,312.04 in Manchester, £2,594.45 in Salford and £2,618.90 in Stockport, according to government statistics.",
+      "to": "No. Being in England, Manchester uses the English Income Tax bands and UK-wide National Insurance rates. Scotland has its own Income Tax bands; England doesn't. Council Tax does differ by borough, though: government statistics put the 2026/27 Band D area charge at £2,312.04 in Manchester, £2,594.45 in Salford and £2,618.90 in Stockport."
+    },
+    {
+      "from": "Not exactly. The ONS Price Index of Private Rents averages all private tenancies, including long-running ones, so new listings often ask more. Use the November 2026 averages as a benchmark, then compare real listings in the areas you are considering. The ONS publishes a new edition every month; the next is due January 20, 2027.",
+      "to": "Not exactly. Because the ONS Price Index of Private Rents averages every private tenancy, long-running ones included, new listings often ask more. Use the November 2026 averages as a benchmark to hold real listings against in the areas you're looking at. A new edition comes out every month; the next is due January 20, 2027."
+    },
+    {
+      "from": "Rents are published monthly by the ONS, Ofgem updates the energy price cap every three months (the current cap runs to March 31, 2027), Council Tax and the National Living Wage change each April, and Income Tax rates are set for each tax year. Recheck the sources linked in this guide before you sign a tenancy or accept an offer.",
+      "to": "The ONS publishes rents monthly, Ofgem updates the energy price cap every three months (the current cap runs to March 31, 2027), Council Tax and the National Living Wage change each April, and Income Tax rates are set per tax year. Before you sign a tenancy or accept an offer, it's worth a quick recheck of the sources linked here."
+    }
+  ]
+}

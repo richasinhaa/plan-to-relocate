@@ -1,0 +1,132 @@
+{
+  "article": "76-singapore-schools-expat",
+  "date": "2026-12-28",
+  "voice": true,
+  "note": "Warmer, friendlier wording; same facts and figures.",
+  "replacements": [
+    {
+      "from": "A child from outside ASEAN at a government primary school in Singapore pays S$1,049.17 (Singapore dollars) a month in 2027, GST included, according to the Ministry of Education's [school fees checker](https://www.moe.gov.sg/financial-matters/fees). That is a fraction of what most international schools charge. Cost is rarely what decides between schools in Singapore for expats, though. The real limits are a placement test, a fixed calendar that runs from January, and the priority that citizens and permanent residents get for every vacancy.",
+      "to": "For a child from outside ASEAN, a government primary school in Singapore costs S$1,049.17 (Singapore dollars) a month in 2027, GST included, per the Ministry of Education's [school fees checker](https://www.moe.gov.sg/financial-matters/fees). That's a fraction of what most international schools charge. Even so, cost is rarely what settles the choice between schools in Singapore for expats. What really limits you is a placement test, a fixed calendar that starts in January, and the priority citizens and permanent residents have for every vacancy."
+    },
+    {
+      "from": "This guide is for families moving to Singapore with children aged 6 to 16, usually on an Employment Pass or S Pass with children on a Dependant's Pass. It covers how foreign children get into MOE mainstream schools, what those schools charge international students, the pass and vaccination checks, and how to read an international school's fee schedule. It doesn't cover preschool, special education schools or universities. Figures were checked on MOE and ICA pages and two schools' own fee pages on December 23, 2026.",
+      "to": "This is for you if you're moving to Singapore with children aged 6 to 16, most likely on an Employment Pass or S Pass with your children on a Dependant's Pass. We'll show you how foreign children get into MOE mainstream schools, what those schools charge international students, the pass and vaccination checks, and how to read an international school's fee schedule. Preschool, special education schools and universities aren't covered. We checked figures on MOE and ICA pages and two schools' own fee pages on December 23, 2026."
+    },
+    {
+      "from": "MOE sorts international applicants by age on January 1 of the year they would start, using its [studying in Singapore](https://www.moe.gov.sg/international-students/studying-in-singapore) table. A child should not be more than two years older than the usual age for the level.",
+      "to": "MOE groups international applicants by their age on January 1 of the year they'd start, using its [studying in Singapore](https://www.moe.gov.sg/international-students/studying-in-singapore) table, and your child shouldn't be more than two years older than the usual age for the level."
+    },
+    {
+      "from": "MOE says new students are generally not admitted to Primary 6, Secondary 4 or 5, or the later pre-university years. In our reading, that leaves a child arriving at 11 or 15 with few ways into the local system, and it is often at those ages that families end up choosing an international school, whatever the cost.",
+      "to": "New students generally aren't admitted to Primary 6, Secondary 4 or 5, or the later pre-university years, MOE says. As we read it, a child arriving at 11 or 15 has few ways into the local system, and those are often the ages when families choose an international school, whatever it costs."
+    },
+    {
+      "from": "Placement through either test route is not guaranteed. MOE's [admissions process page](https://www.moe.gov.sg/international-students/admission) says it depends on your child's test performance, then on vacancies and, where possible, on the home address you declare. You don't choose the school.",
+      "to": "Neither test route guarantees a place. According to MOE's [admissions process page](https://www.moe.gov.sg/international-students/admission), it depends on your child's test performance, then on vacancies and, where possible, on the home address you declare. MOE picks the school, not you."
+    },
+    {
+      "from": "The Admissions Exercise for International Students (AEIS) is the main route for Primary 2 to 5 and Secondary 1 to 3. According to MOE's [AEIS overview](https://www.moe.gov.sg/international-students/aeis), it typically opens in July and successful children start school the following January. The 2026 exercise, for places from January 2027, ran like this:",
+      "to": "For Primary 2 to 5 and Secondary 1 to 3, the main route is the Admissions Exercise for International Students (AEIS). MOE's [AEIS overview](https://www.moe.gov.sg/international-students/aeis) says it usually opens in July, and successful children start school the following January. Here's how the 2026 exercise, for places from January 2027, played out:"
+    },
+    {
+      "from": "- **Tests:** Secondary 1 on September 1, Secondary 2 and 3 on September 2, and Primary 2 to 5 on September 3, 2026, all sat in Singapore.\n- **Results:** released between December 10 and December 25, 2026, depending on level.\n- **Reporting:** successful applicants had to contact the offered school by dates running from December 30, 2026 to January 5, 2027, or risk losing the place. MOE says the school posting is final and transfer requests are not considered.",
+      "to": "- **Tests:** Secondary 1 on September 1, Secondary 2 and 3 on September 2, and Primary 2 to 5 on September 3, 2026, all taken in Singapore.\n- **Results:** out between December 10 and December 25, 2026, depending on level.\n- **Reporting:** if your child was successful, you had to contact the offered school by dates from December 30, 2026 to January 5, 2027, or risk losing the place. The school posting is final, MOE says, and transfer requests aren't considered."
+    },
+    {
+      "from": "The application is made online in the Candidates Portal. MOE's [how to apply page](https://www.moe.gov.sg/international-students/aeis/apply) lists the documents: the birth certificate (with an English translation if needed), a passport valid for at least 6 months, and for primary applicants a Cambridge English Qualifications (CEQ) statement of results. The non-refundable fees are S$340 for AEIS Primary and S$630 for AEIS Secondary, plus GST.",
+      "to": "Applications go through the online Candidates Portal. You'll need the documents on MOE's [how to apply page](https://www.moe.gov.sg/international-students/aeis/apply): the birth certificate (translated into English if needed), a passport valid for at least 6 months, and, for primary applicants, a Cambridge English Qualifications (CEQ) statement of results. The non-refundable fees are S$340 for AEIS Primary and S$630 for AEIS Secondary, plus GST."
+    },
+    {
+      "from": "The tests check content from the level below the one applied for, in English, against Singapore's own syllabus. MOE's [test details](https://www.moe.gov.sg/international-students/aeis/test-details) list only the mathematics topics of the previous level for primary applicants, who send the CEQ result with the application, while secondary applicants need both English and mathematics. A child arriving from a system with a different math sequence may need several months of preparation, which is worth knowing before you agree a start date with your employer.",
+      "to": "The tests cover the level below the one your child is applying for, in English, against Singapore's own syllabus. According to MOE's [test details](https://www.moe.gov.sg/international-students/aeis/test-details), primary applicants, who send the CEQ result with the application, are tested only on the previous level's mathematics topics, while secondary applicants sit English and mathematics. Coming from a system with a different math sequence? Your child may need several months of preparation, so factor that in before agreeing a start date with your employer."
+    },
+    {
+      "from": "If you arrive after the September tests, the Supplementary AEIS (S-AEIS) is the second chance. MOE's [S-AEIS page](https://www.moe.gov.sg/international-students/s-aeis) says applications for 2027 open in early January 2027, with tests tentatively at the end of February or early March and successful children starting in April or May.",
+      "to": "Arriving after the September tests? Don't worry, there's a second chance: the Supplementary AEIS (S-AEIS). On MOE's [S-AEIS page](https://www.moe.gov.sg/international-students/s-aeis), applications for 2027 open in early January 2027, with tests tentatively at the end of February or early March and successful children starting in April or May."
+    },
+    {
+      "from": "Six-year-olds don't sit a test. They go through [P1 registration for international students](https://www.moe.gov.sg/primary/p1-registration/international-students), which MOE says gives no guarantee of a place because citizens and permanent residents come first. For the 2026 exercise, for children born between January 2, 2020 and January 1, 2021, parents had to register interest online between May 19 and May 25, 2026, with outcomes by email by the end of October. MOE states it won't consider appeals from anyone who misses the window. Families without an offer are pointed to private schools or to the AEIS for Primary 2 the following year.",
+      "to": "At six, there's no test. Your child goes through [P1 registration for international students](https://www.moe.gov.sg/primary/p1-registration/international-students), which, MOE says, doesn't guarantee a place, since citizens and permanent residents come first. For the 2026 exercise, covering children born between January 2, 2020 and January 1, 2021, parents registered interest online between May 19 and May 25, 2026, and heard by email by the end of October. Miss the window and MOE won't consider an appeal; families without an offer are pointed to private schools or to the AEIS for Primary 2 the following year."
+    },
+    {
+      "from": "That timeline matters if your move is still being negotiated: a family landing in June has already missed the Primary 1 window for the next January.",
+      "to": "That timing matters if your move is still being negotiated: land in June and you've already missed the Primary 1 window for the next January."
+    },
+    {
+      "from": "Fees for international students depend on whether the child holds an ASEAN passport. MOE's checker gives these monthly amounts for government and government-aided schools in 2027. International students' fees include GST; permanent residents' fees exclude it because MOE subsidizes the GST:",
+      "to": "What you'll pay depends on whether your child holds an ASEAN passport. Here are MOE's checker's monthly amounts for government and government-aided schools in 2027. International students' fees include GST; permanent residents' fees don't, because MOE covers the GST for them:"
+    },
+    {
+      "from": "Each amount is the school fee plus the standard miscellaneous fee; some secondary schools add an autonomous-school fee, which the checker shows. The 2027 rates for international students are the same as in 2026. Assuming 12 monthly payments (MOE's page doesn't state the number of billed months), the non-ASEAN rates add up to about S$12,590 a year for a primary pupil and S$26,542 for a secondary pupil (our arithmetic). Independent and specialized independent schools set their own fees.",
+      "to": "Each figure is the school fee plus the standard miscellaneous fee; some secondary schools add an autonomous-school fee, shown in the checker. International students pay the same 2027 rates as in 2026. If you pay 12 months a year (MOE's page doesn't say how many months are billed), the non-ASEAN rates come to about S$12,590 a year for a primary pupil and S$26,542 for a secondary pupil (our arithmetic). Independent and specialized independent schools set their own fees."
+    },
+    {
+      "from": "Our guide to the [salary needed to live comfortably in Singapore](/cost-of-living/salary-to-live-comfortably-singapore/) leaves school fees out, so add these on top of rent.",
+      "to": "School fees aren't in our guide to the [salary needed to live comfortably in Singapore](/cost-of-living/salary-to-live-comfortably-singapore/), so add these on top of rent."
+    },
+    {
+      "from": "Checked on December 23, 2026, ICA's [Student's Pass page](https://www.ica.gov.sg/reside/STP/apply) says a child holding a valid Dependant's Pass, Long-Term Visit Pass or Immigration Exemption Order does not need a Student's Pass for full-time, non-religious study. MOE's [AEIS outcome page](https://www.moe.gov.sg/international-students/aeis/outcome) adds that for these children admission can be confirmed when they report to the school. A child without one of those passes needs a Student's Pass, applied for with ICA after the school issues a registration acknowledgement letter.",
+      "to": "If your child holds a valid Dependant's Pass, Long-Term Visit Pass or Immigration Exemption Order, ICA's [Student's Pass page](https://www.ica.gov.sg/reside/STP/apply), checked on December 23, 2026, says they don't need a Student's Pass for full-time, non-religious study. For these children, MOE's [AEIS outcome page](https://www.moe.gov.sg/international-students/aeis/outcome) adds, admission can be confirmed when they report to the school. Without one of those passes, your child needs a Student's Pass, applied for with ICA once the school issues a registration acknowledgement letter."
+    },
+    {
+      "from": "Foreign-born children aged 12 and below must meet diphtheria and measles vaccination requirements. ICA now directs families to submit vaccination information to the Communicable Diseases Agency, while MOE's page still refers to the Health Promotion Board. Follow whichever body ICA names when you apply. The parent's own work pass is a separate application; our guide to [COMPASS points for the Employment Pass](/career/singapore-compass-framework/) covers that side.",
+      "to": "Foreign-born children aged 12 and below must meet diphtheria and measles vaccination requirements. ICA now asks you to send vaccination information to the Communicable Diseases Agency, while MOE's page still mentions the Health Promotion Board, so simply follow whichever body ICA names when you apply. Your own work pass is a separate application; our guide to [COMPASS points for the Employment Pass](/career/singapore-compass-framework/) covers it."
+    },
+    {
+      "from": "*Rules change often. Check the official page before you apply; this is general information, not immigration advice.*",
+      "to": "*Rules change often, so please check the official page before you apply. This is general information, not immigration advice.*"
+    },
+    {
+      "from": "Three MOE rules catch expat families by surprise:",
+      "to": "Three MOE rules often catch expat families by surprise:"
+    },
+    {
+      "from": "- **Mother Tongue is compulsory.** Every mainstream student takes Chinese, Malay or Tamil. Exemption is possible, but you apply to the principal after admission and it is decided case by case.\n- **The PSLE is the only way into secondary.** International students in a local primary school must sit the Primary School Leaving Examination to move up to a mainstream secondary school.\n- **A named caregiver is required.** It must be a parent who is in Singapore or a citizen or PR above 21, and the school must be able to reach them.",
+      "to": "- **Mother Tongue is compulsory.** Every mainstream student studies Chinese, Malay or Tamil. You can ask for an exemption, but only by applying to the principal after admission, and it's decided case by case.\n- **The PSLE is the only route to secondary.** As an international student at a local primary school, your child sits the Primary School Leaving Examination to move up to a mainstream secondary school.\n- **You'll need a named caregiver.** It has to be a parent who is in Singapore, or a citizen or PR above 21, and the school must be able to reach them."
+    },
+    {
+      "from": "Children who join through the AEIS or S-AEIS for secondary also lose access to later Direct School Admission exercises. None of this is a reason to avoid the local system; it is a reason to decide early. Our comparison of [international vs local schools](/education/international-vs-local-schools/) sets out the trade-offs in general.",
+      "to": "If your child joins secondary through the AEIS or S-AEIS, they also can't take part in later Direct School Admission exercises. None of this is a reason to avoid the local system; it's a reason to decide early. For the broader trade-offs, see our comparison of [international vs local schools](/education/international-vs-local-schools/)."
+    },
+    {
+      "from": "International schools in Singapore publish their own fees, and the headline tuition is only part of the bill. The German European School Singapore's [2026/27 fee page](https://www.gess.sg/en/admissions/school-fees/), all inclusive of GST, shows how the layers stack up for its IB Primary Years Programme (Grades 1 to 5):",
+      "to": "Every international school in Singapore publishes its own fees, and the headline tuition is only part of what you'll pay. To see how the layers stack up, take the German European School Singapore's [2026/27 fee page](https://www.gess.sg/en/admissions/school-fees/), all inclusive of GST, for its IB Primary Years Programme (Grades 1 to 5):"
+    },
+    {
+      "from": "That makes about S$46,185 in the first year and S$39,170 in the second (our arithmetic), before English as an Additional Language support where needed (S$3,090 a semester at the regular level) and compulsory class trips, which the school lists as estimates by grade. We use this school only because its schedule is public and itemized, not as a recommendation, and other schools charge more or less.",
+      "to": "That's about S$46,185 in the first year and S$39,170 in the second (our arithmetic), before English as an Additional Language support if needed (S$3,090 a semester at the regular level) and compulsory class trips, which the school lists as estimates by grade. We've used this school only because its schedule is public and itemized, not as a recommendation; others charge more or less."
+    },
+    {
+      "from": "Before paying a deposit at any private school, ask for three things in writing: the full fee schedule with refund terms, how the school supports a mid-year arrival, and whether it handles the Student's Pass if your child needs one. Also look for a private education institution (PEI) registration number and its period of validity: the Canadian International School's site, for instance, prints both on its [fees page](https://www.cis.edu.sg/admissions/fees).",
+      "to": "Before paying a deposit at any private school, ask for three things in writing: the full fee schedule with refund terms, how the school supports a mid-year arrival, and whether it handles the Student's Pass if your child needs one. Look, too, for a private education institution (PEI) registration number and its validity period; the Canadian International School's site, for example, prints both on its [fees page](https://www.cis.edu.sg/admissions/fees)."
+    },
+    {
+      "from": "MOE places AEIS children near the home address you declare where it can, and the daily trip to an international school depends just as much on where you rent. So choose the school and the home together. Our guide to [HDB vs condo for expats](/housing/hdb-vs-condo-expats/) covers which passes allow an HDB rental. If you are coming from Britain, [moving from the UK to Singapore](/relocation/moving-uk-to-singapore/) sets out the order of the rest of the move, and the [checklist for moving abroad with children](/education/moving-abroad-with-kids/) handles the documents children need for any destination.",
+      "to": "Where possible, MOE places AEIS children near the home address you declare, and the daily trip to an international school depends just as much on where you rent. So choose the school and the home together. Our guide to [HDB vs condo for expats](/housing/hdb-vs-condo-expats/) explains which passes allow an HDB rental. Moving from Britain? [Moving from the UK to Singapore](/relocation/moving-uk-to-singapore/) sets out the order of the rest of the move, and the [checklist for moving abroad with children](/education/moving-abroad-with-kids/) covers the documents children need wherever you go."
+    },
+    {
+      "from": "- Foreign children enter MOE mainstream schools through P1 registration at age 6, or through the AEIS or S-AEIS placement tests for later levels; places aren't guaranteed and MOE picks the school.\n- The AEIS opens around July, tests are sat in Singapore in early September, and successful children start in January; the 2026 test fees were S$340 (primary) and S$630 (secondary) plus GST.\n- In 2027 a non-ASEAN international student at a government or government-aided school pays S$1,049.17 a month at primary and S$2,211.80 at secondary, GST included (MOE fee checker).\n- Children on a Dependant's Pass don't need a Student's Pass for full-time study, but foreign-born children aged 12 and below must meet vaccination requirements.\n- International school bills include entrance fees and levies on top of tuition; read the full schedule before paying a deposit.",
+      "to": "- Your child can join an MOE mainstream school through P1 registration at age 6, or through the AEIS or S-AEIS placement tests for later levels; a place isn't guaranteed and MOE chooses the school.\n- The AEIS opens around July, tests are sat in Singapore in early September, and successful children start in January; the 2026 test fees were S$340 (primary) and S$630 (secondary) plus GST.\n- In 2027, as a non-ASEAN international student at a government or government-aided school, your child pays S$1,049.17 a month at primary and S$2,211.80 at secondary, GST included (MOE fee checker).\n- On a Dependant's Pass, your child doesn't need a Student's Pass for full-time study, but foreign-born children aged 12 and below have vaccination requirements to meet.\n- International school bills add entrance fees and levies to tuition, so read the full schedule before you pay a deposit."
+    },
+    {
+      "from": "Yes, if a place is available. International students can be admitted to MOE mainstream primary and secondary schools through P1 registration at age 6 or the AEIS and S-AEIS tests for later levels. Citizens and permanent residents get priority, admission is not guaranteed, and MOE decides the school based on vacancies and, where possible, your declared home address.",
+      "to": "Yes, if there's a place. International students can join MOE mainstream primary and secondary schools through P1 registration at age 6, or the AEIS and S-AEIS tests for later levels. Citizens and permanent residents come first, admission isn't guaranteed, and MOE chooses the school based on vacancies and, where possible, your declared home address."
+    },
+    {
+      "from": "MOE does not release test results or accept transfer requests, and the outcome is final for that exercise. Families can try the Supplementary AEIS, which opens in January for Primary 2 to 4 and Secondary 1 to 2, or enroll in a private or international school. Check the eligibility criteria on MOE's AEIS and S-AEIS pages first, since the right level depends on your child's age on January 1.",
+      "to": "MOE doesn't release test results or accept transfer requests, and the outcome is final for that exercise. You do still have options, though: the Supplementary AEIS, which opens in January for Primary 2 to 4 and Secondary 1 to 2, or a private or international school. Check the eligibility criteria on MOE's AEIS and S-AEIS pages first, since the right level depends on your child's age on January 1."
+    },
+    {
+      "from": "Not for full-time, non-religious study, according to ICA's Student's Pass page checked on December 23, 2026. If the Dependant's Pass expires or is cancelled during the course, the child must apply for a Student's Pass to continue. Children without a Dependant's Pass, Long-Term Visit Pass or Immigration Exemption Order need a Student's Pass after the school accepts them.",
+      "to": "Not for full-time, non-religious study, according to ICA's Student's Pass page checked on December 23, 2026. If the Dependant's Pass expires or is cancelled mid-course, your child will need a Student's Pass to continue. Without a Dependant's Pass, Long-Term Visit Pass or Immigration Exemption Order, a child needs a Student's Pass once the school accepts them."
+    },
+    {
+      "from": "Yes. MOE's fee checker lists lower monthly fees for international students from ASEAN countries than for other international students. In 2027 the primary school fee is S$609.17 a month for ASEAN students against S$1,049.17 for others, and at secondary level S$1,111.80 against S$2,211.80, with GST included in all four amounts.",
+      "to": "Yes. On MOE's fee checker, international students from ASEAN countries pay lower monthly fees than other international students. In 2027, primary school costs S$609.17 a month for ASEAN students against S$1,049.17 for others, and secondary S$1,111.80 against S$2,211.80, with GST included in all four amounts."
+    },
+    {
+      "from": "It depends on when you land. Primary 1 registration for international students runs in May for the following January. The AEIS opens around July with tests in early September for a January start. If you arrive later, the S-AEIS opens in January with a start in April or May. Missing all three usually means a private school until the next exercise.",
+      "to": "That depends on when you land. Primary 1 registration for international students runs in May for the following January. The AEIS opens around July, with tests in early September for a January start. Arriving later? The S-AEIS opens in January, with a start in April or May. If you miss all three, a private school until the next exercise is the usual answer."
+    }
+  ]
+}

@@ -83,7 +83,7 @@
     },
     {
       "label": "Salary needed, sharer",
-      "quote": "needs a gross salary of about **£26,400**",
+      "quote": "you'd need a gross salary of about **£26,400**",
       "value": "£26,400 (derived)",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.ons.gov.uk/file?uri=/economy/inflationandpriceindices/datasets/priceindexofprivaterentsukmonthlypricestatistics/16december2026/priceindexofprivaterentsukmonthlypricestatistics.xlsx",
@@ -163,7 +163,7 @@
     },
     {
       "label": "Nursery cost without funded hours",
-      "quote": "at £372.06 a week without the funded hours for working parents",
+      "quote": "£372.06 a week without the funded hours for working parents",
       "value": "£372.06/week (England, under two, 50 hours)",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.coramfamilyandchildcare.org.uk/wp-content/uploads/sites/4/2026/03/Childcare-Survey-2026-120326-compressed-final-1.pdf",

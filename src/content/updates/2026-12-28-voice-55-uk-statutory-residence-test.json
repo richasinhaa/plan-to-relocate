@@ -1,0 +1,144 @@
+{
+  "article": "55-uk-statutory-residence-test",
+  "date": "2026-12-28",
+  "voice": true,
+  "note": "Warmer, friendlier wording; same facts and figures.",
+  "replacements": [
+    {
+      "from": "Spend 183 days or more in the UK between April 6 and April 5 and you are UK resident for that tax year, full stop. Below that number, the statutory residence test works through a fixed order: first three automatic overseas tests that can make you non-resident, then three automatic UK tests that can make you resident, and finally a \"sufficient ties\" test that weighs your days against your connections. Each tax year is judged on its own, so you can be resident one year and not the next.",
+      "to": "The easy case first: spend 183 days or more in the UK between April 6 and April 5 and you're UK resident for that tax year. Under that, the statutory residence test runs in a set order: three automatic overseas tests that can make you non-resident, three automatic UK tests that can make you resident, then a \"sufficient ties\" test weighing your days against your connections. Each tax year is judged alone, so you could be resident one year and not the next."
+    },
+    {
+      "from": "This is for people leaving the UK who want to know when HMRC stops treating them as resident, part of the \"before you leave\" stage of our [moving abroad from the UK series](/guides/moving-abroad-from-the-uk/). It follows HMRC's [RDR3 guidance note on the Statutory Residence Test](https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3) (last updated June 11, 2026) and HMRC's Residence and FIG regime manual, read on December 23, 2026. The law is Schedule 45 to the Finance Act 2013, in force since April 6, 2013. We leave out the rules for deceased persons and for jobs on ships, aircraft or vehicles, and your new country's own residence rules. This is general information, not tax advice.",
+      "to": "If you're leaving and wondering when HMRC stops seeing you as resident, this is for you; it's part of the \"before you leave\" stage of our [moving abroad from the UK series](/guides/moving-abroad-from-the-uk/). We follow HMRC's [RDR3 guidance note on the Statutory Residence Test](https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3) (last updated June 11, 2026) and its Residence and FIG regime manual, read on December 23, 2026. The rules sit in Schedule 45 to the Finance Act 2013, in force since April 6, 2013. We leave out deceased persons, jobs on ships, aircraft or vehicles, and your new country's rules. General information only, not tax advice."
+    },
+    {
+      "from": "1. **183 days or more in the UK?** Resident; stop there.\n2. **Any automatic overseas test met?** Non-resident, even if a UK test would also fit.\n3. **Any automatic UK test, or the sufficient ties test, met?** Resident. Otherwise non-resident.",
+      "to": "1. **183 days or more in the UK?** Then you're resident, and you're done.\n2. **Do you meet any automatic overseas test?** Then you're non-resident, even if a UK test would also fit.\n3. **Do you meet an automatic UK test, or the sufficient ties test?** Resident. If not, non-resident."
+    },
+    {
+      "from": "Meet an overseas test and UK homes or ties don't matter. The stakes, per GOV.UK's page on [UK residence and tax](https://www.gov.uk/tax-foreign-income/residence): residents normally pay UK tax on worldwide income, non-residents only on UK income.",
+      "to": "An overseas test trumps everything after it, homes and ties included. Why it's worth getting right, per GOV.UK's page on [UK residence and tax](https://www.gov.uk/tax-foreign-income/residence): residents normally pay UK tax on worldwide income, non-residents only on UK income."
+    },
+    {
+      "from": "**First automatic overseas test.** You were UK resident in one or more of the previous three tax years and spend fewer than 16 days in the UK this year.",
+      "to": "**First automatic overseas test.** The usual route for leavers. Were you UK resident in one or more of the previous three tax years? Then you'd spend fewer than 16 days in the UK this year."
+    },
+    {
+      "from": "**Second automatic overseas test.** You were resident in none of the previous three tax years and spend fewer than 46 days here. It helps people who have already been non-resident for three full tax years, and newcomers, not people in their first years away.",
+      "to": "**Second automatic overseas test.** For anyone resident in none of the previous three tax years: spend fewer than 46 days here. Handy for newcomers and people already gone three full tax years, less so in your first years away."
+    },
+    {
+      "from": "**Third automatic overseas test.** You work full-time overseas across the tax year, spend fewer than 91 days in the UK, work more than three hours a day in the UK on fewer than 31 days, and have no \"significant break\" from overseas work. A significant break is 31 days in a row without a day of more than three hours' overseas work, leave days aside.",
+      "to": "**Third automatic overseas test.** Built for people with a job abroad, it asks for four things: full-time overseas work across the tax year; you spend fewer than 91 days in the UK, work more than three hours a day in the UK on fewer than 31 days; and no \"significant break\" from that overseas work. A significant break is 31 days in a row without a single day of more than three hours' overseas work, leave aside."
+    },
+    {
+      "from": "\"Full-time\" has its own arithmetic. HMRC's manual page [RFIG20150](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig20150) divides your actual overseas hours (not contracted hours) by the weeks in a reference period and needs an average of 35 or more. Days with more than three hours' UK work come out of both sides of the sum.",
+      "to": "\"Full-time\" has its own math. HMRC's manual page [RFIG20150](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig20150) divides your real overseas hours (not contracted ones) by the weeks in a reference period and needs an average of 35 or more. Days with over three hours' UK work drop out of both sides."
+    },
+    {
+      "from": "Contract workers should watch gaps: in HMRC's own example, 36 days without overseas work between two jobs is a significant break that fails the third test for the year (RFIG20140).",
+      "to": "Working on contracts? Gaps are where people get caught: HMRC's own example treats 36 days without overseas work between two jobs as a significant break, which fails the third test for the year (RFIG20140)."
+    },
+    {
+      "from": "Working remotely for a UK employer? In our reading of RDR3, what counts is where you physically do the work: hours abroad are overseas work, and three-hour-plus workdays during UK visits count toward the 31-day limit. Our guide to [working remotely from another country](/career/working-remotely-from-abroad/) covers the employment and visa side.",
+      "to": "Remote work for a UK employer? In our reading of RDR3, it's where you physically sit that counts: hours abroad are overseas work, and three-hour-plus workdays on UK visits eat into the 31-day limit. For employment and visas, see [working remotely from another country](/career/working-remotely-from-abroad/)."
+    },
+    {
+      "from": "- **183 days** in the UK in the tax year.\n- **The only-home test.** You had a UK home for at least 91 consecutive days, at least 30 of them in the tax year, you were present there on at least 30 days, and you either had no overseas home or spent fewer than 30 days in it during the year. Keeping the family house while renting short-term abroad can trip this one.\n- **Full-time UK work** for a 365-day period with at least one UK workday in the tax year, where more than 75% of your three-hour-plus workdays in that period are in the UK.",
+      "to": "- **183 days** in the UK in the tax year.\n- **The only-home test.** It catches you if you had a UK home for at least 91 consecutive days, at least 30 of them in the tax year, were there on at least 30 days, and either had no overseas home or spent fewer than 30 days in it during the year. Hanging on to the family house while renting short-term abroad is the classic way to trip it.\n- **Full-time UK work** over a 365-day period, with at least one UK workday in the tax year and more than 75% of that period's three-hour-plus workdays done in the UK."
+    },
+    {
+      "from": "The sufficient ties test is where most borderline cases land. HMRC's manual defines five ties, each with its own threshold:",
+      "to": "Most borderline cases end up here. HMRC's manual sets out five ties, each with a threshold:"
+    },
+    {
+      "from": "Then match your day count to RDR3's tables. Leavers (resident in any of the previous three tax years) use the stricter column:",
+      "to": "Then take your day count to RDR3's tables. Leaving the UK (resident in any of the previous three tax years)? The stricter column is yours:"
+    },
+    {
+      "from": "Gaps of fewer than 16 days in a home's availability still count toward the 91-day run, per RFIG20550.",
+      "to": "And if a home has gaps of fewer than 16 days when it isn't available, they still count toward the 91-day run (RFIG20550)."
+    },
+    {
+      "from": "A day counts as a UK day if you are in the UK at the end of it, which means midnight. Day trips don't count, with one exception.",
+      "to": "You have a UK day when you're in the UK at the end of the day, meaning midnight. So day trips don't count, with one exception."
+    },
+    {
+      "from": "The deeming rule in [RFIG20720](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig20720) applies if you were resident in one or more of the previous three tax years, have at least three UK ties, and are in the UK on more than 30 days without staying until midnight. Then every such day after the first 30 is added to your count. Weekly day trips can push a count into a higher band of the ties table. The rule doesn't apply to the 91-day limit in the third automatic overseas test.",
+      "to": "That's the deeming rule ([RFIG20720](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig20720)): resident in one or more of the previous three tax years, with at least three UK ties, and in the UK on more than 30 days without staying until midnight? Then every such day after the first 30 is added to your count. Regular day trips can lift you into a higher band of the ties table; the third overseas test's 91-day limit isn't affected."
+    },
+    {
+      "from": "Transit is narrow. Under [RFIG20730](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig20730), an arrival day doesn't count if you pass through on a through ticket and leave the next day, but HMRC's examples show that meeting friends, a theater trip or a work meeting during the stopover makes it a UK day.",
+      "to": "Transit rarely helps. Under [RFIG20730](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig20730), arriving doesn't make a UK day if you're on a through ticket and leave the next day, yet HMRC's examples show that seeing friends, going to the theater or holding a work meeting on the stopover turns it into one."
+    },
+    {
+      "from": "Residence covers a whole tax year, but if you leave partway through, the year can be split into a UK part and an overseas part, taxed for most purposes as a non-resident's. It isn't optional: [RFIG21010](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig21010) says that if you meet a case's conditions, it applies.",
+      "to": "Leave partway through and your year can split into a UK part and an overseas part, the latter taxed mostly as a non-resident's. You don't choose it: meet a case's conditions and it applies ([RFIG21010](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig21010))."
+    },
+    {
+      "from": "Three cases cover departures:",
+      "to": "If you're leaving, three cases can fit:"
+    },
+    {
+      "from": "- **Case 1, starting full-time work overseas ([RFIG21040](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig21040)).** You were resident last year and this year, and are non-resident next year because you meet the third automatic overseas test. From the first day you work more than three hours abroad to April 5, you must work full-time overseas and stay within permitted limits on UK days and UK workdays.\n- **Case 2, joining a partner who meets Case 1 ([RFIG21090](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig21090)).** You lived together in the UK, move abroad to live with them, have no UK home after your move (or spend more time in the overseas one), and keep within the permitted UK days.\n- **Case 3, ceasing to have a UK home.** You give up every UK home, spend fewer than 16 days in the UK for the rest of the tax year, and within six months become tax resident in one country, or are present there at every midnight, or have your only home there ([RFIG21130](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig21130)).",
+      "to": "- **Case 1, starting full-time work overseas ([RFIG21040](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig21040)).** It fits if you're resident last year and this year, then non-resident next year thanks to the third automatic overseas test. From your first day of more than three hours' work abroad to April 5, you'd work full-time overseas and keep inside the permitted UK days and workdays.\n- **Case 2, joining a partner who meets Case 1 ([RFIG21090](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig21090)).** For couples who lived together in the UK: you follow them abroad, keep no UK home afterward (or spend more time in the overseas one), and stay inside the permitted UK days.\n- **Case 3, ceasing to have a UK home.** It fits once you give up every UK home, spend fewer than 16 days in the UK for the rest of the tax year, and within six months become tax resident in one country, or are there at every midnight, or have your only home there ([RFIG21130](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig21130))."
+    },
+    {
+      "from": "The permitted limits shrink the later in the tax year you start. A few rows from HMRC's [Case 1 table](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig21070):",
+      "to": "Starting later in the tax year means tighter limits. Here are a few rows from HMRC's [Case 1 table](https://www.gov.uk/hmrc-internal-manuals/residence-and-fig-regime-manual/rfig21070):"
+    },
+    {
+      "from": "**A Dubai start date (our illustration, not HMRC's).** Assume you have lived and worked in London for years, are UK resident for 2026-27, start a full-time job in Dubai on October 1, 2026 (your first day of more than three hours' overseas work), and stay there through 2027-28. Assume you work at least 35 hours a week there, with no break of 31 days. For 2026-27, Case 1 would let you spend up to 45 days in the UK between October 1 and April 5, with no more than 15 days of more than three hours' UK work. For 2027-28 you would need the third automatic overseas test: fewer than 91 UK days and fewer than 31 UK workdays. Miss the second year and Case 1 fails too, because it needs you to be non-resident the following year. Whether the UAE taxes that salary is covered in [does the UAE have income tax](/money/uae-income-tax-explained/); the order of the move is in [moving from the UK to the UAE](/relocation/moving-uk-to-uae/).",
+      "to": "**A Dubai start date (our illustration, not HMRC's).** Say you've lived and worked in London for years, are resident for 2026-27, and start a full-time Dubai job on October 1, 2026 (your first day of more than three hours' overseas work), staying through 2027-28. You work 35-plus hours a week with no 31-day break. For 2026-27, Case 1 would allow up to 45 UK days between October 1 and April 5, with no more than 15 days of more than three hours' UK work. For 2027-28 you'd need the third automatic overseas test: fewer than 91 UK days and fewer than 31 UK workdays. Miss it, and Case 1 fails too, because it needs you non-resident the next year. On whether the UAE taxes that salary, see [does the UAE have income tax](/money/uae-income-tax-explained/); for the order of the move, [moving from the UK to the UAE](/relocation/moving-uk-to-uae/)."
+    },
+    {
+      "from": "HMRC's RDR3 says you are temporarily non-resident if you had sole UK residence in at least 4 of the 7 tax years before you left and your period abroad lasts 5 years or less. Return within that window and some income and gains received while away, including capital gains and certain pension payments and lump sums, can be taxed in the year you come back. To fall outside the rules the period must exceed five years: five years and one day.",
+      "to": "HMRC's RDR3 treats you as temporarily non-resident if you had sole UK residence in at least 4 of the 7 tax years before you left and your period abroad lasts 5 years or less. Come back inside that window and some income and gains from your time away, capital gains and certain pension payments and lump sums among them, can be taxed in your return year. Staying clear means being away longer than five years: five years and one day."
+    },
+    {
+      "from": "Planning to sell shares or take a pension lump sum while away? See [what happens to your pension when you move abroad](/money/pensions-moving-abroad/).",
+      "to": "If you might sell shares or draw a pension lump sum while abroad, take a look at [what happens to your pension when you move abroad](/money/pensions-moving-abroad/)."
+    },
+    {
+      "from": "GOV.UK's guidance on [tax if you leave the UK](https://www.gov.uk/tax-right-retire-abroad-return-to-uk) says to tell HMRC if you are leaving to live abroad permanently or to work full-time abroad for at least one full tax year. Non-filers use form P85, with parts 2 and 3 of any P45. Self Assessment filers complete the residence pages (SA109) and send the return by post, since HMRC's online services can't report leaving; the paper deadline is October 31. Our [international relocation checklist](/relocation/international-relocation-checklist/) puts this in week-by-week order.",
+      "to": "Moving abroad permanently, or to work full-time abroad for at least one full tax year? GOV.UK's guidance on [tax if you leave the UK](https://www.gov.uk/tax-right-retire-abroad-return-to-uk) asks you to let HMRC know. No tax return? Use form P85, with parts 2 and 3 of any P45. On Self Assessment, you'll fill in the residence pages (SA109) and post the return, as HMRC's online services can't report leaving; the paper deadline is October 31. Our [international relocation checklist](/relocation/international-relocation-checklist/) puts it in week-by-week order."
+    },
+    {
+      "from": "HMRC sends refund cheques only within the UK, one reason to [keep a UK bank account after you move](/money/keep-home-bank-account-abroad/).",
+      "to": "Refund cheques from HMRC only go to UK addresses, which is a good reason to [keep a UK bank account after you move](/money/keep-home-bank-account-abroad/)."
+    },
+    {
+      "from": "- **UK income stays taxable.** Non-residents still pay UK tax on UK income, and GOV.UK gives rent from a UK property as the example.\n- **Dual residence is possible.** GOV.UK's [page on being taxed twice](https://www.gov.uk/tax-foreign-income/taxed-twice) points to the double taxation agreement and HMRC's dual-resident guidance; split-year treatment doesn't change treaty residence (RFIG21020).\n- **Visits can restart residence.** GOV.UK says full-time workers abroad can usually visit for up to 90 days with no more than 30 workdays, but new UK activities, such as buying a property, can make you resident again.",
+      "to": "- **UK income stays in the net.** You'll still pay UK tax on UK income as a non-resident; GOV.UK's example is rent from a UK property.\n- **You can be resident in two places.** GOV.UK's [page on being taxed twice](https://www.gov.uk/tax-foreign-income/taxed-twice) points you to the double taxation agreement and HMRC's dual-resident guidance; split-year treatment doesn't change treaty residence (RFIG21020).\n- **Visits can bring residence back.** GOV.UK says full-time workers abroad can usually visit for up to 90 days with no more than 30 workdays; take on something new in the UK, such as buying a property, and you can become resident again."
+    },
+    {
+      "from": "HMRC's online residence status checker covers the current tax year and the six before it and gives an indication, not a ruling. If your answer is close, keep a day-by-day travel log and speak to a qualified tax adviser before the tax year ends, not after.",
+      "to": "HMRC's online residence status checker covers the current tax year and the six before it, and gives you an indication rather than a ruling. Close call? A day-by-day travel log and a word with a qualified tax adviser before the year ends, not after, can save you a headache."
+    },
+    {
+      "from": "- You are UK resident for a tax year (April 6 to April 5) if you spend 183 days or more in the UK; below that, HMRC's three automatic overseas tests come first.\n- Leavers are non-resident with fewer than 16 UK days, or with full-time work abroad, fewer than 91 UK days and fewer than 31 UK workdays.\n- Otherwise five ties (family, accommodation, work, 90-day, country) set how many UK days you can spend; for someone resident in any of the last three years, four ties make 16 UK days enough to be resident.\n- Split-year treatment can make the year you leave part non-resident, but only if you meet one of HMRC's cases, and returning within five years can bring some gains back into UK tax.",
+      "to": "- Spend 183 days or more in the UK in a tax year (April 6 to April 5) and you're UK resident; below that, HMRC checks its three automatic overseas tests first.\n- Leaving? You're non-resident with fewer than 16 UK days, or with full-time work abroad, fewer than 91 UK days and fewer than 31 UK workdays.\n- If neither fits, five ties (family, accommodation, work, 90-day, country) decide how many UK days you can spend; if you were resident in any of the last three years, four ties make 16 UK days enough to be resident.\n- The year you leave can be split into a resident and a non-resident part, but only if you fit one of HMRC's cases, and returning within five years can bring some gains back into UK tax."
+    },
+    {
+      "from": "Only if you are still in the UK at midnight. HMRC counts a day as a UK day when you are present at the end of it, so a morning departure usually isn't one. The exception is the deeming rule: if you were recently resident, have three or more UK ties and are in the UK on more than 30 days without staying until midnight, each such day after the first 30 is added to your count.",
+      "to": "Only if you're still here at midnight. HMRC treats a day as a UK day when you're present at the end of it, so a morning flight out usually doesn't count. The exception is the deeming rule: if you were recently resident, have three or more UK ties and are in the UK on more than 30 days without staying until midnight, each such day after the first 30 is added to your count."
+    },
+    {
+      "from": "Yes, in many cases. If you meet an automatic overseas test, such as full-time work abroad with fewer than 91 UK days, owning a UK home doesn't matter. Without an overseas test, a UK property you stay in can give you an accommodation tie and, if it is your only home, can bring in the second automatic UK test, so check both before you decide.",
+      "to": "Yes, often you can. Meet an automatic overseas test, like full-time work abroad with fewer than 91 UK days, and owning a UK home makes no difference. Without one, a UK property you stay in can give you an accommodation tie and, if it's your only home, can bring in the second automatic UK test, so check both before you decide."
+    },
+    {
+      "from": "No. GOV.UK describes it as giving an indication of whether you were UK resident in a tax year, for the current year or any of the previous six. It relies on what you enter about days, work hours, family and homes. For a borderline year, keep travel records and take advice from a qualified tax adviser.",
+      "to": "No. GOV.UK says it gives an indication of whether you were UK resident in a tax year, for the current year or any of the previous six, based on what you tell it about days, work hours, family and homes. For a borderline year, your travel records and a qualified tax adviser will give you a firmer answer."
+    },
+    {
+      "from": "Generally no. GOV.UK says Self Assessment filers report leaving on the residence pages, form SA109, sent by post. There is one exception: if you will work full-time abroad for a UK-based employer for at least a full tax year, GOV.UK asks for the P85 as well as the return and SA109.",
+      "to": "Usually not. On Self Assessment, GOV.UK says, you report leaving on the residence pages, form SA109, sent by post. One exception: if you'll work full-time abroad for a UK-based employer for at least a full tax year, GOV.UK wants the P85 as well as the return and SA109."
+    },
+    {
+      "from": "No. HMRC's manual says split-year treatment doesn't affect whether you are UK resident for the purposes of a double taxation agreement. Treaty residence follows the treaty's own tie-breaker rules, so someone resident in two countries still needs to check the specific agreement between the UK and their new country.",
+      "to": "No. HMRC's manual says split-year treatment leaves your UK residence for double taxation agreement purposes unchanged. Treaty residence follows the treaty's own tie-breaker rules, so if two countries see you as resident, look at the specific agreement between the UK and your new country."
+    }
+  ]
+}

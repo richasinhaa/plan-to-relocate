@@ -1,0 +1,132 @@
+{
+  "article": "59-first-three-months-abroad-budget",
+  "date": "2026-12-28",
+  "voice": true,
+  "note": "Warmer, friendlier wording; same facts and figures.",
+  "replacements": [
+    {
+      "from": "The money problem in the first three months abroad is timing more than size. A landlord in England can take a deposit and a month's rent before you move in, a UAE employer pays last month's salary on the first of the next month, and a new resident of British Columbia waits roughly three months for public health cover. So the useful way to budget your first months abroad is as a cash-flow calendar: what leaves your account each week, and when money starts coming back in.",
+      "to": "When you budget your first three months abroad, timing tends to cause more stress than the total. In England, a landlord can take a deposit and a month's rent before you've moved in; in the UAE, last month's salary arrives on the first of the next month; and in British Columbia, you'll wait roughly three months for public health cover. So the most useful way to budget your first months abroad is as a cash-flow calendar: what leaves your account each week, and when money starts flowing back in."
+    },
+    {
+      "from": "This guide is for people moving for a job who will live on savings until the first paycheck and then on a new local salary. It sets out a week-by-week method and checks it against official rules in a handful of countries: England, the UAE, Canada (British Columbia and Ontario) and the US. It doesn't cover visa fees or shipping, which our guide to [what it costs to move abroad](/relocation/cost-to-move-abroad/) prices, and it isn't financial advice. Figures were checked on December 23, 2026.",
+      "to": "This is for you if you're moving for a job and will live on savings until your first paycheck, then on a new local salary. We'll show you a week-by-week method and test it against official rules in a few places: England, the UAE, Canada (British Columbia and Ontario) and the US. Visa fees and shipping are priced separately in our guide to [what it costs to move abroad](/relocation/cost-to-move-abroad/), and please treat this as general information rather than financial advice. We checked the figures on December 23, 2026."
+    },
+    {
+      "from": "Most moving budgets are a single total. That hides the question that actually decides whether you run short: how much cash you need on hand on the worst day, before any salary arrives.",
+      "to": "A typical moving budget is one big total. The trouble is, that hides the question that decides whether you run short: how much cash you'll need on hand on your worst day, before any salary lands."
+    },
+    {
+      "from": "Start with a simple grid. Put weeks 0 to 13 across the top, with week 0 as the week you land. Then add rows for:",
+      "to": "Begin with a simple grid, weeks 0 to 13 across the top, where week 0 is the week you arrive. Then give yourself rows for:"
+    },
+    {
+      "from": "- **Temporary housing**, from arrival until your lease starts.\n- **Lease start costs**: holding deposit, tenancy deposit, rent in advance and any fees.\n- **Recurring rent**, on the due dates in your lease.\n- **Setup purchases**: bedding, kitchen basics, a phone plan, a transit card.\n- **Health cover** you have to buy privately during any waiting period.\n- **Everyday spending**: food, transport, phone.\n- **Money in**: each payday, and any relocation allowance your employer pays.",
+      "to": "- **Temporary housing**, from the day you land until your lease begins.\n- **Lease start costs**: holding deposit, tenancy deposit, rent in advance and any fees.\n- **Ongoing rent**, on the due dates your lease sets.\n- **Setup purchases**: bedding, kitchen basics, a phone plan, a transit card.\n- **Health cover** you'll buy privately during any waiting period.\n- **Everyday spending**: food, transport, phone.\n- **Money coming in**: every payday, plus any relocation allowance from your employer."
+    },
+    {
+      "from": "Fill each cell with the amount and the date it's due, then keep a running balance. The lowest point on that balance line is your real cash requirement for the first three months. It's usually somewhere in weeks 2 to 6, after the lease is signed and before the first full paycheck lands.",
+      "to": "Put the amount and due date in each cell, then keep a running balance. Wherever that line dips lowest is the cash you really need for the first three months. You'll usually find it somewhere in weeks 2 to 6, once the lease is signed and before the first full paycheck turns up."
+    },
+    {
+      "from": "The [relocation budget planner](/tools/relocation-budget-planner/) does the totals for one-off and monthly costs. The calendar adds the dates.",
+      "to": "Our [relocation budget planner](/tools/relocation-budget-planner/) totals your one-off and monthly costs; your calendar adds the dates."
+    },
+    {
+      "from": "Your start date is not your first payday. The gap depends on the pay cycle, and pay cycles are set differently from country to country.",
+      "to": "Starting work doesn't mean getting paid that week. How long the gap is depends on the pay cycle, and every country sets those its own way."
+    },
+    {
+      "from": "The UAE rule shows how this plays out. If you start work on January 5, the wages for those January days fall due on February 1. That first payment covers a part month, so the first full salary arrives on March 1. For about eight weeks you're living on what you brought.",
+      "to": "Here's how the UAE rule plays out. Start work on January 5, and your January wages fall due on February 1. Because that first payment only covers part of the month, your first full salary comes on March 1. That's about eight weeks of living on what you brought."
+    },
+    {
+      "from": "Where the official guidance leaves frequency open, as the GOV.UK page does, ask HR for the exact first pay date and whether a part month is paid in the first run or rolled into the second. Payroll cut-off dates mean a start late in the month can push your first pay a full cycle later. In the US, a biweekly or semi-monthly cycle shortens the gap, but ask whether the first check covers a full period or only the days since your start date.",
+      "to": "Where official guidance doesn't pin down frequency, as the GOV.UK page doesn't, ask HR for your exact first pay date and whether a part month goes in the first run or the second. Thanks to payroll cut-off dates, starting late in the month can push your first pay back a whole cycle. US biweekly or semi-monthly cycles shorten the gap, but it's still worth checking whether your first check covers a full period or just the days since you started."
+    },
+    {
+      "from": "The biggest single outflow is usually the lease. How big depends on the local rules, which our guide to [upfront rent costs abroad](/housing/upfront-rent-costs-moving-abroad/) compares across seven countries. In England, the [GOV.UK tenant guidance](https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants) caps a holding deposit at one week's rent, caps the tenancy deposit at five weeks' rent where annual rent is below £50,000, and lets a landlord ask for at most one month's rent in advance once the agreement is signed. A holding deposit must be returned within 7 days, or you can agree to have it put toward the first month's rent or the tenancy deposit.",
+      "to": "Your lease is usually the biggest single payment, and local rules decide its size; our guide to [upfront rent costs abroad](/housing/upfront-rent-costs-moving-abroad/) compares seven countries. For England, the [GOV.UK tenant guidance](https://www.gov.uk/guidance/tenant-fees-act-2019-guidance-for-tenants) caps a holding deposit at one week's rent, caps the tenancy deposit at five weeks' rent where annual rent is below £50,000, and allows a landlord at most one month's rent in advance once the agreement is signed. A holding deposit must be returned within 7 days, unless you agree to put it toward the first month's rent or the tenancy deposit."
+    },
+    {
+      "from": "In Dubai the number of rent checks the landlord accepts decides the upfront bill. A one-check lease means paying a year's rent up front, so this single line can dwarf everything else in your three-month budget. Ask your employer whether it advances a housing allowance, and put the answer in writing before you sign.",
+      "to": "In Dubai, your upfront bill depends on how many rent checks the landlord will take. With a one-check lease you pay a year's rent at once, which can dwarf everything else in your three-month budget. Ask your employer whether it advances a housing allowance, and get the answer in writing before you sign."
+    },
+    {
+      "from": "Two timing points matter more than the amounts:",
+      "to": "Two timing points matter even more than the amounts:"
+    },
+    {
+      "from": "1. **Deposits are refundable but not liquid.** Money in a protected deposit scheme won't come back during your first three months, so treat it as spent.\n2. **Rent in advance plus month two's rent can fall before payday.** With a lease starting in week 2 and the first full paycheck arriving in week 8, you may pay rent twice before your salary covers it once.",
+      "to": "1. **Deposits come back, but you can't spend them.** Money in a protected deposit scheme won't return in your first three months, so it's easiest to count it as gone.\n2. **Rent in advance and month two's rent may both land before payday.** If your lease starts in week 2 and your first full paycheck comes in week 8, you could pay rent twice before your salary covers it once."
+    },
+    {
+      "from": "No statistics office publishes an official price for a month of serviced apartment or hotel living, and prices swing with season and neighborhood. Get two or three dated quotes for the exact weeks you need. Include cleaning fees, taxes and the deposit some serviced apartments hold.",
+      "to": "Sadly, there's no official price for a month in a serviced apartment or hotel, and rates jump around by season and neighborhood. Get two or three dated quotes for the exact weeks you need and you'll have a real number. Remember cleaning fees, taxes and the deposit some serviced apartments hold."
+    },
+    {
+      "from": "Then decide how many weeks to book. Viewing and signing a lease often takes longer from abroad than people expect, especially if a landlord or agent wants local references, a local bank account or a credit check. In our view, booking one or two weeks more than you think you need, with a free cancellation option, costs less than an emergency extension booked at short notice.",
+      "to": "Then decide how many weeks to book. Finding and signing a lease from abroad often takes longer than you'd expect, especially if a landlord or agent wants local references, a local bank account or a credit check. In our view, an extra week or two booked with free cancellation costs less than a last-minute extension."
+    },
+    {
+      "from": "Before you book, read our guide to [rental scams when moving abroad](/housing/rental-scams-moving-abroad/). Paying a deposit for an apartment you haven't seen, before you arrive, is the setup scammers rely on.",
+      "to": "Before booking anything, take a look at our guide to [rental scams when moving abroad](/housing/rental-scams-moving-abroad/). Sending a deposit before you arrive for an apartment you haven't seen is exactly what scammers hope you'll do."
+    },
+    {
+      "from": "Some public health systems make newcomers wait. In British Columbia, the [provincial MSP page](https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol) says coverage begins after a wait made up of the rest of the month you establish residence plus two months, and tells newcomers from abroad to buy private health insurance while they wait. Arrive in BC on January 10 and that wait runs to the end of March.",
+      "to": "A few public health systems make newcomers wait. According to British Columbia's [provincial MSP page](https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol), coverage starts after a wait of the rest of the month you establish residence plus two months, and newcomers from abroad are encouraged to buy private health insurance in the meantime. Land in BC on January 10, and you'll wait until the end of March."
+    },
+    {
+      "from": "That private policy is a cost you only carry in the first three months, so it belongs in this budget rather than your long-run monthly one. Our article on [international versus local health insurance](/money/expat-health-insurance-local-vs-international/) explains the choice, and the first-week checklists for the [UK](/relocation/first-week-in-the-uk-checklist/) and [Canada](/relocation/first-week-in-canada-checklist/) cover when each registration can start.",
+      "to": "Since you'll only need that private policy for the first three months, it fits in this budget rather than your long-term monthly one. To weigh up the options, see our article on [international versus local health insurance](/money/expat-health-insurance-local-vs-international/); the first-week checklists for the [UK](/relocation/first-week-in-the-uk-checklist/) and [Canada](/relocation/first-week-in-canada-checklist/) show when each registration can begin."
+    },
+    {
+      "from": "Illustrative example. A single person moves to England and starts work in week 1. We take rent at the average for England from the ONS, £1,476 a month in November 2026 ([ONS, Private rent and house prices, December 2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026)), and the deposit limits from the GOV.UK guidance above. We assume the lease starts in week 2, the employer pays monthly, and the first full salary arrives in week 8. Temporary housing, setup costs and everyday spending are left as your own quotes and estimates, because no official source prices them.",
+      "to": "Let's try an illustrative example. You're single, moving to England, and you start work in week 1. We use the ONS average rent for England, £1,476 a month in November 2026 ([ONS, Private rent and house prices, December 2026](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026)), and the GOV.UK deposit limits above. Your lease starts in week 2, you're paid monthly, and your first full salary lands in week 8. We leave temporary housing, setup costs and everyday spending to your own quotes and estimates, since no official source prices them."
+    },
+    {
+      "from": "If you agree to put the holding deposit toward those payments, the lease alone takes £4,655.08 out of savings before payday. Add your temporary-housing quote, setup costs and roughly two months of everyday spending, and that total is the low point on your balance line. The arithmetic is ours and the rent is an average: London's average was £2,351 in the same ONS release, so a London lease would push every line up by about 60%.",
+      "to": "Agree to put the holding deposit toward those payments, and the lease alone takes £4,655.08 from your savings before payday. Add your temporary-housing quote, setup costs and about two months of everyday spending, and you've found the low point on your balance line. The arithmetic is ours and the rent is an average: London's average was £2,351 in the same ONS release, so in London every line would be roughly 60% higher."
+    },
+    {
+      "from": "For the first weeks you'll often hold money in two places: savings at home and a new local account that may take time to open fully. Each transfer between them costs a fee and an exchange-rate margin. Our guide to [how international money transfer fees work](/money/sending-money-abroad-fees/) shows how to compare the total cost, and [currency risk for expats](/money/currency-risk-expats/) covers what happens if the rate moves while your savings are still at home.",
+      "to": "In the first weeks, your money will often sit in two places: savings back home and a new local account that may take a while to get fully working. Every transfer between them costs a fee plus an exchange-rate margin. To compare the full cost, see our guide to [how international money transfer fees work](/money/sending-money-abroad-fees/), and for what happens if the rate shifts while your savings are still at home, [currency risk for expats](/money/currency-risk-expats/)."
+    },
+    {
+      "from": "Two habits help. Move the lease money in one planned transfer once you know the exact amount, rather than in several small ones. And keep a working card from home until the local account is fully usable; our guide to [opening a bank account before you move](/relocation/open-bank-account-before-moving-abroad/) explains how far you can get before arrival.",
+      "to": "Two small habits make a big difference. Once you know the exact lease amount, send it in one planned transfer instead of several small ones. And keep a working card from home until your local account is fully up and running; our guide to [opening a bank account before you move](/relocation/open-bank-account-before-moving-abroad/) shows how much you can set up before you land."
+    },
+    {
+      "from": "The calendar gives you a minimum. Life adds to it: a deposit that has to be paid twice because the first apartment fell through, a delayed first payroll, a flight home. How large a buffer to hold is the subject of our guide to [how much to save before moving abroad](/money/emergency-fund-moving-abroad/). The short version for this budget: work out your low point, then decide how many extra weeks of rent and spending you want behind it.",
+      "to": "Your calendar shows the minimum, and real life usually adds to it: paying a deposit twice because the first apartment fell through, a delayed first payroll, a flight home. For how much buffer to hold, see our guide to [how much to save before moving abroad](/money/emergency-fund-moving-abroad/). In short: find your low point, then decide how many extra weeks of rent and spending would let you sleep easy."
+    },
+    {
+      "from": "Revisit the calendar once you have your lease and your employer's first pay date in writing. Those two dates decide most of the shape. This guide is part of our series on [planning an international move](/relocation/#planning-and-checklists), where the earlier guides cover the [hidden costs of living abroad](/cost-of-living/hidden-costs-living-abroad/) that a three-month budget can miss.",
+      "to": "When your lease and your employer's first pay date arrive in writing, come back to the calendar, since those two dates shape most of it. This guide is part of our series on [planning an international move](/relocation/#planning-and-checklists), and the earlier guides cover the [hidden costs of living abroad](/cost-of-living/hidden-costs-living-abroad/) a three-month budget can miss."
+    },
+    {
+      "from": "- Budget your first months abroad as a calendar, not a total: the lowest point on your running balance, usually in weeks 2 to 6, is the cash you really need.\n- Pay timing varies: UAE private-sector wages for one month fall due on the first day of the next (Ministerial Resolution No. 340 of 2026), so a January 5 start means a part-month payment on February 1.\n- In England a landlord can take a 5-week deposit (rent under £50,000 a year) and one month's rent in advance; at the ONS average rent for England (£1,476 in November 2026) the lease takes about £4,655 before a week-8 payday in our illustration.\n- British Columbia's MSP makes newcomers wait the rest of the arrival month plus two months, so private health cover is a first-three-months cost there.",
+      "to": "- Try budgeting your first months abroad as a calendar rather than a total: the lowest point on your running balance, usually in weeks 2 to 6, is the cash you really need.\n- Pay timing differs: UAE private-sector wages for one month fall due on the first day of the next (Ministerial Resolution No. 340 of 2026), so if you start on January 5 you'll get a part-month payment on February 1.\n- An English landlord can take a 5-week deposit (rent under £50,000 a year) and one month's rent in advance; at the ONS average rent for England (£1,476 in November 2026), the lease costs you about £4,655 before a week-8 payday in our illustration.\n- New arrivals in British Columbia wait the rest of the arrival month plus two months for MSP, so private health cover is a first-three-months cost there."
+    },
+    {
+      "from": "There's no single figure, because it depends on local rent rules, your pay date and how long you stay in temporary housing. List every payment by the week it falls due, add your expected paydays, and keep a running balance. The lowest point on that balance before your first full salary is your minimum. Then add a buffer for delays, such as a lease that falls through.",
+      "to": "There isn't one figure for everyone, because local rent rules, your pay date and your time in temporary housing all change it. Write down every payment by the week it's due, add your expected paydays and keep a running balance. Your minimum is the lowest point on that balance before your first full salary. Then add a buffer for delays, like a lease that falls through."
+    },
+    {
+      "from": "Ask your employer for the exact date, because pay cycles differ. In the UAE, private-sector wages for a month fall due on the first day of the next month. In the UK, your written statement must say how often you'll be paid. Ontario requires a regular pay day, and US states each set their own minimum frequency.",
+      "to": "Ask your employer for the exact date, because pay cycles vary. UAE private-sector wages for a month fall due on the first day of the next month. In the UK, your written statement has to say how often you'll be paid. Ontario requires a regular pay day, and each US state sets its own minimum frequency."
+    },
+    {
+      "from": "For budgeting the first three months, no. A tenancy deposit is normally refundable at the end of the tenancy, often a year or more away, so it won't help with rent or groceries while you wait for your first paycheck. Treat it as money spent in the week you pay it and record it separately as an asset you expect back later.",
+      "to": "Not for your first-three-months budget. A tenancy deposit usually comes back when the tenancy ends, often a year or more away, so it can't help with rent or groceries while you wait for that first paycheck. Count it as spent in the week you pay it and jot it down separately as an asset you'll get back later."
+    },
+    {
+      "from": "Long enough to view apartments in person, pass the landlord's checks and wait for the lease start date. Checks can take longer when you have no local references, bank account or credit history. A booking with free cancellation lets you add a week or two of margin without paying for days you don't use.",
+      "to": "Long enough to see apartments in person, pass the landlord's checks and wait for the lease to start. Without local references, a bank account or credit history, those checks can take longer. Book with free cancellation and you can build in a week or two of margin without paying for days you don't use."
+    },
+    {
+      "from": "It depends on the destination. Some public systems cover new residents straight away; others make you wait. British Columbia, for example, starts MSP coverage only after the rest of your arrival month plus two months and advises newcomers to buy private insurance meanwhile. Check the health ministry page for your destination before you book flights.",
+      "to": "That depends on your destination. Some public systems cover new residents straight away, while others make you wait. British Columbia, for example, only starts MSP coverage after the rest of your arrival month plus two months and suggests private insurance in the meantime. Check your destination's health ministry page before you book flights."
+    }
+  ]
+}
