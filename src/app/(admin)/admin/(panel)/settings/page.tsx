@@ -5,7 +5,7 @@ import { categoryLabel } from "@/lib/services";
 import { prisma } from "@/lib/db";
 import { currentUser, can } from "@/lib/auth";
 import { isIndexable } from "@/lib/site";
-import { saveSettings, testEmail } from "../misc-actions";
+import { saveSettings, submitSitemapToIndexNow, testEmail } from "../misc-actions";
 import { emailConfig } from "@/lib/email";
 
 const POSITIONS: [string, string][] = [
@@ -106,6 +106,16 @@ export default async function Settings({ searchParams }: { searchParams: Promise
             </div>
             <Button>Send test email</Button>
           </div>
+        </Panel>
+      </form>
+      <form action={submitSitemapToIndexNow} id="search-engines" className="mt-6 max-w-3xl scroll-mt-24">
+        <Panel title="Search engines">
+          <p className="mb-4 text-sm text-slate-700">
+            New and substantively updated articles, cities, countries and comparisons are sent to Bing and the other IndexNow engines automatically when
+            they go live. Use this after a batch change, such as the weekly figure refresh, to send every page in the sitemap at once. Google does not
+            use IndexNow: it reads the sitemap, which Search Console should have on file.
+          </p>
+          <Button>Send all pages to IndexNow</Button>
         </Panel>
       </form>
     </AdminPage>
