@@ -124,14 +124,15 @@ function labelCells(rows: ReactNode, head: string[]): ReactNode {
   });
 }
 
-export function Table({ head, children }: { head: string[]; children: ReactNode }) {
+/** headCells, when given, replaces what each header shows (e.g. sort links); head stays the plain labels used on phones. */
+export function Table({ head, headCells, children }: { head: string[]; headCells?: ReactNode[]; children: ReactNode }) {
   return (
     <div className="admin-table overflow-x-auto rounded-2xl border border-slate-200 bg-white">
       <table className="w-full text-sm md:min-w-[640px]">
         <thead>
           <tr className="border-b border-slate-200 text-left text-xs uppercase tracking-wide text-slate-500">
-            {head.map((h) => (
-              <th key={h} className="px-4 py-3 font-semibold">{h}</th>
+            {head.map((h, i) => (
+              <th key={h} className="px-4 py-3 font-semibold">{headCells?.[i] ?? h}</th>
             ))}
           </tr>
         </thead>

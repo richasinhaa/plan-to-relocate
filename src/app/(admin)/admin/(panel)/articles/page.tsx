@@ -7,10 +7,26 @@ import { prisma } from "@/lib/db";
 import { PILLARS, pillarInfo } from "@/lib/site";
 import { formatDate } from "@/lib/format";
 
+const SORTS = [
+  { key: "title", label: "Title", first: "asc" },
+  { key: "section", label: "Section", first: "asc" },
+  { key: "keyword", label: "Keyword", first: "asc" },
+  { key: "author", label: "Author", first: "asc" },
+  { key: "status", label: "Status", first: "asc" },
+  { key: "views", label: "Views", first: "desc" },
+  { key: "updated", label: "Updated", first: "desc" },
+] as const satisfies { key: string; label: string; first: "asc" | "desc" }[];
+type SortKey = (typeof SORTS)[number]["key"];
+// Sorting covers every matching article, then the first 200 are shown.
+const LIMIT = 2000;
+
 const STATUSES: ContentStatus[] = ["DRAFT", "IN_REVIEW", "FACT_CHECKED", "PUBLISHED", "NEEDS_REVIEW", "ARCHIVED"];
 
-export default async function ArticlesPage({ searchParams }: { searchParams: Promise<{ status?: string; pillar?: string; q?: string; sort?: string }> }) {
-  const { status, pillar, q, sort } = await searchParams;
+export default async function ArticlesPage({ searchParams }: { searchParams: Promise<{ status?: string; pillar?: string; q?: string; sort?: string; dir?: string }> }) {
+  const { status, pillar, q, sort: sortParam, dir: dirParam } = await searchParams;
+  const sort: SortKey = SORTS.some((c) => c.key === sortParam) ? (sortParam as SortKey) : "updated";
+  // Text columns start A to Z; numbers and dates start with the highest or newest.
+  const dir: "asc" | "desc" = dirParam === "asc" || dirParam === "desc" ? dirParam : SORTS.find((c) => c.key === sort)!.first;
   const validStatus = status && STATUSES.includes(status as ContentStatus) ? (status as ContentStatus) : null;
   const validPillar = pillar && PILLARS.some((p) => p.pillar === pillar) ? (pillar as Pillar) : null;
   const where = {
@@ -23,7 +39,7 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
     where,
     include: { author: { select: { name: true } }, keyword: { select: { keyword: true } } },
     orderBy: { updatedAt: "desc" },
-    take: 200,
+    take: LIMIT,
   });
   // Views come from the daily totals counted on live guides (bots and signed-in team excluded).
   const ids = articles.map((a) => a.id);
@@ -35,14 +51,48 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
   ]);
   const total = new Map(allTime.map((r) => [r.articleId, { views: r._sum.views ?? 0, reads: r._sum.reads ?? 0 }]));
   const recent = new Map(last30.map((r) => [r.articleId, r._sum.views ?? 0]));
-  if (sort === "views") articles.sort((x, y) => (recent.get(y.id) ?? 0) - (recent.get(x.id) ?? 0) || (total.get(y.id)?.views ?? 0) - (total.get(x.id)?.views ?? 0));
+  const text = (v: string | null | undefined) => (v ?? "").toLocaleLowerCase("en-US");
+  const value: Record<SortKey, (a: (typeof articles)[number]) => string | number> = {
+    title: (a) => text(a.title),
+    section: (a) => text(pillarInfo(a.pillar).short),
+    keyword: (a) => text(a.keyword?.keyword),
+    author: (a) => text(a.author?.name),
+    status: (a) => STATUSES.indexOf(a.status),
+    views: (a) => (a.status === "PUBLISHED" ? (recent.get(a.id) ?? 0) * 1e9 + (total.get(a.id)?.views ?? 0) : -1),
+    updated: (a) => a.updatedAt.getTime(),
+  };
+  const sign = dir === "asc" ? 1 : -1;
+  articles.sort((x, y) => {
+    const [a, b] = [value[sort](x), value[sort](y)];
+    // Empty text (no keyword or author) always goes last.
+    if (a === "" || b === "") return a === b ? 0 : a === "" ? 1 : -1;
+    const c = typeof a === "number" ? a - (b as number) : a.localeCompare(b as string, "en-US", { numeric: true });
+    return c * sign || y.updatedAt.getTime() - x.updatedAt.getTime();
+  });
+  const shown = articles.slice(0, 200);
+  const sortHref = (key: SortKey) => {
+    const p = new URLSearchParams();
+    if (status) p.set("status", status);
+    if (pillar) p.set("pillar", pillar);
+    if (q) p.set("q", q);
+    p.set("sort", key);
+    p.set("dir", key === sort ? (dir === "asc" ? "desc" : "asc") : SORTS.find((c) => c.key === key)!.first);
+    return `/admin/articles/?${p}`;
+  };
+  const headCells = SORTS.map((c) => (
+    <Link key={c.key} href={sortHref(c.key)} className={`inline-flex items-center gap-1 hover:text-navy-900 ${c.key === sort ? "text-navy-900" : ""}`} aria-sort={c.key === sort ? (dir === "asc" ? "ascending" : "descending") : undefined} title={`Sort by ${c.label.toLowerCase()}`}>
+      {c.label}
+      <span aria-hidden className={c.key === sort ? "" : "opacity-30"}>{c.key === sort ? (dir === "asc" ? "▲" : "▼") : "↕"}</span>
+    </Link>
+  ));
   return (
     <AdminPage title="Articles" actions={<div className="flex gap-2"><LinkButton href="/admin/articles/queue/" variant="secondary">Publish queue</LinkButton><LinkButton href="/admin/articles/new/">New article</LinkButton></div>}>
       <form className="mb-4 grid grid-cols-2 gap-2 text-sm sm:flex sm:flex-wrap">
         <input name="q" defaultValue={q} placeholder="Search titles" className="col-span-2 rounded-lg border border-slate-300 bg-white px-3 py-2.5 sm:py-2" />
         <Dropdown name="status" ariaLabel="Status" defaultValue={status ?? ""} options={[{ value: "", label: "All (excl. archived)" }, ...STATUSES.map((s) => ({ value: s, label: s.replace("_", " ").toLowerCase() }))]} className="rounded-lg px-3 py-2.5 sm:py-2" />
         <Dropdown name="pillar" ariaLabel="Section" defaultValue={pillar ?? ""} options={[{ value: "", label: "All sections" }, ...PILLARS.map((p) => ({ value: p.pillar, label: p.title }))]} className="rounded-lg px-3 py-2.5 sm:py-2" />
-        <Dropdown name="sort" ariaLabel="Sort" defaultValue={sort ?? ""} options={[{ value: "", label: "Recently updated" }, { value: "views", label: "Most viewed (30 days)" }]} className="rounded-lg px-3 py-2.5 sm:py-2" />
+        <input type="hidden" name="sort" value={sort} />
+        <input type="hidden" name="dir" value={dir} />
         <button className="col-span-2 rounded-lg border border-slate-300 bg-white px-3 py-2.5 font-medium sm:py-2">Filter</button>
       </form>
       <ResultCount
@@ -56,8 +106,8 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
           q && `matching “${q}”`,
         ]}
       />
-      <Table head={["Title", "Section", "Keyword", "Author", "Status", "Views", "Updated"]}>
-        {articles.map((a) => (
+      <Table head={SORTS.map((c) => c.label)} headCells={headCells}>
+        {shown.map((a) => (
           <tr key={a.id}>
             <td className="px-4 py-3">
               <div className="flex items-start justify-between gap-2">
