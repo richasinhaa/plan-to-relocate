@@ -1,0 +1,20 @@
+{
+  "article": "152-first-week-in-germany-checklist",
+  "pillar": "RELOCATION",
+  "slug": "first-week-in-germany-checklist",
+  "type": "checklist",
+  "title": "Your first weeks in Germany: what to tick off",
+  "subtitle": "Registration comes first, because the tax ID, bank and permit steps depend on it.",
+  "items": [
+    { "text": "Register your address (Anmeldung) within two weeks of moving in" },
+    { "text": "Bring your passport and the landlord's move-in confirmation, which is not your lease" },
+    { "text": "Have health insurance from the start of residence" },
+    { "text": "Non-EU: apply at the immigration office; US citizens within 90 days of entry" },
+    { "text": "Watch for the tax ID letter; ask the BZSt if nothing comes within three months" },
+    { "text": "Open a bank account; a basic account must be offered within ten business days" },
+    { "text": "Expect the broadcasting fee letter: €18.36 a month per household" },
+    { "text": "Exchange a non-EU driver's license within six months of taking up residence" }
+  ],
+  "source": "BMG, AufenthV, BZSt, BaFin, Beitragsservice, FeV",
+  "asOf": "December 2026"
+}

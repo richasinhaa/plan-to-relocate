@@ -1,0 +1,18 @@
+{
+  "article": "162-canada-work-permit-to-permanent-residence",
+  "pillar": "RELOCATION",
+  "slug": "canada-work-permit-to-permanent-residence",
+  "type": "compare",
+  "title": "Work permit to PR: Canadian Experience Class vs Atlantic program",
+  "subtitle": "A permit never converts on its own. The third route, an enhanced provincial nomination, adds 600 Express Entry points.",
+  "columns": ["Canadian Experience Class", "Atlantic Immigration Program"],
+  "rows": [
+    { "label": "Legal basis", "a": "IRPR s. 87.1", "b": "IRPR s. 87.3" },
+    { "label": "Skill level of work", "a": "TEER 0, 1, 2 or 3", "b": "TEER 0 to 4" },
+    { "label": "Work experience", "a": "1 year in Canada in 3 years", "b": "1 year within 5 years" },
+    { "label": "Job offer", "a": "Not required", "b": "From a designated employer" },
+    { "label": "Who controls the intake", "a": "IRCC invitations", "b": "Province endorses, then IRCC" }
+  ],
+  "source": "IRCC, Justice Canada (IRPR), Government of Alberta",
+  "asOf": "December 2026"
+}

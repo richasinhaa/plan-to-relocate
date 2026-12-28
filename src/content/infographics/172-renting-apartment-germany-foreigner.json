@@ -1,0 +1,17 @@
+{
+  "article": "172-renting-apartment-germany-foreigner",
+  "pillar": "HOUSING",
+  "slug": "renting-apartment-germany-foreigner",
+  "type": "stats",
+  "title": "Renting in Germany: the legal caps that protect tenants",
+  "subtitle": "Listings lead with the cold rent; operating-cost advances come on top and are settled once a year.",
+  "items": [
+    { "value": "3 months", "label": "Deposit cap, in base (cold) rent", "note": "Operating-cost advances are left out (section 551 BGB)" },
+    { "value": "3 installments", "label": "How a cash deposit can be paid", "note": "The first is due at the start of the tenancy, not at signing" },
+    { "value": "2 months' rent", "label": "Broker fee cap, plus VAT", "note": "Only if you commissioned the search yourself" },
+    { "value": "10%", "label": "Rent brake: most a starting rent can exceed local rents", "note": "Only in designated areas, until 2029" },
+    { "value": "Free", "label": "Your SCHUFA data copy under Article 15 GDPR", "note": "A newcomer's file is often empty" }
+  ],
+  "source": "BGB, Housing Brokerage Act, Federal Ministry of Justice, SCHUFA",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,16 @@
+{
+  "article": "142-hsa-after-moving-abroad",
+  "pillar": "MONEY",
+  "slug": "hsa-after-moving-abroad",
+  "type": "stats",
+  "title": "HSA limits and HDHP tests if you live abroad",
+  "subtitle": "You keep the HSA either way; contributing needs HDHP cover and no other disqualifying coverage.",
+  "items": [
+    { "value": "$4,400", "label": "2026 HSA limit, self-only coverage", "note": "$4,500 for 2027 (Rev. Proc. 2026-24)" },
+    { "value": "$8,750", "label": "2026 HSA limit, family coverage", "note": "$9,000 for 2027" },
+    { "value": "$1,700", "label": "2026 minimum HDHP deductible, self-only", "note": "$3,400 for family coverage" },
+    { "value": "$8,500", "label": "2026 HDHP out-of-pocket cap, self-only", "note": "$17,000 for family coverage" }
+  ],
+  "source": "IRS Publication 969, Rev. Proc. 2026-24",
+  "asOf": "December 2026"
+}

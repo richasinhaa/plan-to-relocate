@@ -1,0 +1,46 @@
+{
+  "article": "147-us-work-visa-options",
+  "pillar": "RELOCATION",
+  "slug": "us-work-visa-options",
+  "type": "compare",
+  "title": "H-1B or L-1: two employer-petition routes compared",
+  "subtitle": "Both need an employer's petition first. Each H-1B registration costs $215 and H and L time count together.",
+  "columns": [
+    "H-1B",
+    "L-1A / L-1B"
+  ],
+  "rows": [
+    {
+      "label": "Who files",
+      "a": "US employer",
+      "b": "Employer in the same group"
+    },
+    {
+      "label": "What the law asks",
+      "a": "Bachelor's or higher job",
+      "b": "One year with the group abroad"
+    },
+    {
+      "label": "Maximum stay",
+      "a": "6 years",
+      "b": "7 years (L-1A), 5 years (L-1B)"
+    },
+    {
+      "label": "Annual cap",
+      "a": "65,000, plus 20,000",
+      "b": "None in the statute"
+    },
+    {
+      "label": "Length",
+      "a": "Up to 3 years at first",
+      "b": "Extensions in 2-year steps"
+    },
+    {
+      "label": "After the maximum",
+      "a": "A year outside the US",
+      "b": "A year outside the US"
+    }
+  ],
+  "source": "8 CFR 214.2, US Code, DHS",
+  "asOf": "December 2026"
+}

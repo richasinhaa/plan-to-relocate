@@ -1,0 +1,17 @@
+{
+  "article": "139-401k-ira-after-moving-abroad",
+  "pillar": "MONEY",
+  "slug": "401k-ira-after-moving-abroad",
+  "type": "stats",
+  "title": "Your 401(k) and IRA abroad: the numbers to know",
+  "subtitle": "Moving overseas doesn't force a cash-out, but limits, penalties and withholding still apply.",
+  "items": [
+    { "value": "$7,500", "label": "IRA contribution limit for 2026 and 2027", "note": "$8,600 if you're 50 or older in 2026; FEIE wages don't count" },
+    { "value": "10%", "label": "Additional tax on early withdrawals", "note": "Generally before 59½; 55 after leaving a job, for workplace plans" },
+    { "value": "10%", "label": "Minimum withholding on IRA payments sent abroad", "note": "For US citizens, under the 2027 Form W-4R" },
+    { "value": "20%", "label": "Withholding on a 401(k) rollover-eligible payout to you", "note": "Can't be reduced" },
+    { "value": "30%", "label": "Withholding on pensions paid to nonresident aliens", "note": "Or a lower treaty rate (Publication 519)" }
+  ],
+  "source": "IRS",
+  "asOf": "December 2026"
+}

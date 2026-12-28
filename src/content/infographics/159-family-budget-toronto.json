@@ -1,0 +1,18 @@
+{
+  "article": "159-family-budget-toronto",
+  "pillar": "COST_OF_LIVING",
+  "slug": "family-budget-toronto",
+  "type": "stats",
+  "title": "A Toronto family of four: the monthly budget in six lines",
+  "subtitle": "Two adults, a 3-year-old in capped child care and an 8-year-old in school, renting a two-bedroom with no car.",
+  "items": [
+    { "value": "CAD 2,445", "label": "Rent, two-bedroom recently on the market", "note": "CMHC, October 2026" },
+    { "value": "CAD 477", "label": "Full-time care for the 3-year-old", "note": "At the CAD 22 daily cap" },
+    { "value": "CAD 623", "label": "Before-and-after school care for the 8-year-old", "note": "School-age care is not capped" },
+    { "value": "CAD 1,242", "label": "Food basket for a family of four" },
+    { "value": "CAD 286", "label": "Two adult TTC passes", "note": "Children 12 and under ride free" },
+    { "value": "CAD 5,073", "label": "Total for these lines, a month", "note": "About CAD 5,643 with a three-bedroom (our arithmetic)" }
+  ],
+  "source": "CMHC, Government of Ontario, City of Toronto, TTC",
+  "asOf": "October 2026"
+}

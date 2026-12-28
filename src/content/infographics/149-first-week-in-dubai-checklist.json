@@ -1,0 +1,19 @@
+{
+  "article": "149-first-week-in-dubai-checklist",
+  "pillar": "RELOCATION",
+  "slug": "first-week-in-dubai-checklist",
+  "type": "steps",
+  "title": "Your first month in Dubai, deadline by deadline",
+  "subtitle": "Much of it waits on the Emirates ID, which comes at the end of the visa process.",
+  "items": [
+    { "title": "Day 1: a SIM on your passport", "text": "Update the line with the original Emirates ID once the card arrives." },
+    { "title": "Within 14 days: your contract to MoHRE", "text": "Sign the job offer so your employer can submit it as your contract." },
+    { "title": "Weeks 1 to 4: medical test and Emirates ID", "text": "Employer files; you attend. It must already hold your health insurance." },
+    { "title": "Within one month: residence visa done", "text": "Residence visa procedures must be completed within one month of entry." },
+    { "title": "Once the Emirates ID arrives: bank account", "text": "Banks commonly require the Emirates ID and residence visa; salary follows." },
+    { "title": "Once you sign a lease: Ejari, then DEWA", "text": "Ejari costs AED 177.75 online or AED 220 at a trustee center; DEWA then emails your account." },
+    { "title": "After the residence visa: license and school", "text": "Exchange a driving license and register children for school." }
+  ],
+  "source": "UAE Government portal, Dubai Land Department, e&",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,17 @@
+{
+  "article": "158-exchange-foreign-drivers-license-canada",
+  "pillar": "LIFESTYLE",
+  "slug": "exchange-foreign-drivers-license-canada",
+  "type": "stats",
+  "title": "Driving on a foreign license in Ontario, B.C. and Alberta",
+  "subtitle": "The clock starts when you start living in the province, not when you first entered Canada.",
+  "items": [
+    { "value": "60 days", "label": "Ontario: driving on a valid foreign license after you settle" },
+    { "value": "90 days", "label": "B.C. and Alberta: the same grace period" },
+    { "value": "Two years", "label": "Proven experience for a full license in B.C. and Alberta", "note": "Less means graduated licensing" },
+    { "value": "CAD 31", "label": "ICBC first two-year license for experienced drivers", "note": "Fees checked December 27, 2026" },
+    { "value": "$50", "label": "B.C. Class 5 road test", "note": "Knowledge test attempts cost $15 each" }
+  ],
+  "source": "Government of Ontario, ICBC, Government of Alberta",
+  "asOf": "December 2026"
+}

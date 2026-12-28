@@ -1,0 +1,18 @@
+{
+  "article": "165-national-insurance-number-newcomers-uk",
+  "pillar": "RELOCATION",
+  "slug": "national-insurance-number-newcomers-uk",
+  "type": "stats",
+  "title": "National Insurance for UK newcomers: rates and pension years",
+  "subtitle": "Check your eVisa or old BRP for a number first; you can start work before one arrives.",
+  "items": [
+    { "value": "Up to 4 weeks", "label": "Wait for a number after your identity is proved" },
+    { "value": "8%", "label": "Employee rate on £242 to £967 a week", "note": "2026 to 2027, category A" },
+    { "value": "2%", "label": "Employee rate on earnings over £967 a week" },
+    { "value": "15%", "label": "Employer contributions, on top of your pay" },
+    { "value": "10 years", "label": "Qualifying years for any new State Pension" },
+    { "value": "£241.30", "label": "Full new State Pension a week", "note": "Needs 35 qualifying years" }
+  ],
+  "source": "GOV.UK, HMRC, DWP",
+  "asOf": "2026 to 2027 tax year"
+}

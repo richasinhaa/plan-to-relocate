@@ -1,0 +1,17 @@
+{
+  "article": "154-free-language-classes-immigrants",
+  "pillar": "LIFESTYLE",
+  "slug": "free-language-classes-immigrants",
+  "type": "stats",
+  "title": "Language classes for newcomers: free, paid or time-limited",
+  "subtitle": "What five countries' official programs cost and the eligibility catches to know first.",
+  "items": [
+    { "value": "Free", "label": "Canada's LINC, for permanent residents and protected persons", "note": "Most work and study permit holders aren't on IRCC's list" },
+    { "value": "6 months", "label": "Australia's AMEP: free, but register within this window", "note": "If your visa started after October 1, 2020" },
+    { "value": "EUR 2.29", "label": "Germany's integration course, per teaching unit", "note": "€1,603 for the 700-unit course unless BAMF exempts you" },
+    { "value": "£26,800", "label": "England: ESOL to level 2 fully funded below this a year", "note": "2026 to 2027; not for Skilled Worker, student or graduate visas" },
+    { "value": "State-paid", "label": "Netherlands civic integration: asylum permit holders only", "note": "Most other non-EU nationals settling long term pay" }
+  ],
+  "source": "IRCC, Home Affairs, BAMF, GOV.UK, Government of the Netherlands",
+  "asOf": "December 2026"
+}

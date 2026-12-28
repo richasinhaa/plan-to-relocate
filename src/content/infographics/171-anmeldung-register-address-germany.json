@@ -1,0 +1,18 @@
+{
+  "article": "171-anmeldung-register-address-germany",
+  "pillar": "RELOCATION",
+  "slug": "anmeldung-register-address-germany",
+  "type": "steps",
+  "title": "The Anmeldung: registering your German address in two weeks",
+  "subtitle": "You must register within two weeks of moving in, and not before the move-in date.",
+  "items": [
+    { "title": "Before you arrive: ask for the landlord's confirmation", "text": "The Wohnungsgeberbestätigung; a lease does not replace it, Berlin Mitte says." },
+    { "title": "Move-in day: book the appointment", "text": "Online or by phone; Berlin also books in person or via 115." },
+    { "title": "At the citizens' office", "text": "Bring passports for everyone, the signed confirmation and the form if your office wants it in advance." },
+    { "title": "Within a month: watch for the tax ID letter", "text": "It comes by post, in about two to four weeks in Munich." },
+    { "title": "After three months without it: contact the BZSt", "text": "The Federal Central Tax Office asks you to get in touch." },
+    { "title": "When you leave: deregister", "text": "Within two weeks of moving out, and at the earliest one week before." }
+  ],
+  "source": "Berlin Mitte District Office, City of Munich, BZSt",
+  "asOf": "December 2026"
+}

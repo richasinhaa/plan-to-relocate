@@ -1,0 +1,18 @@
+{
+  "article": "166-council-tax-newcomers-uk",
+  "pillar": "COST_OF_LIVING",
+  "slug": "council-tax-newcomers-uk",
+  "type": "stats",
+  "title": "Council tax in England for 2026-27 in six numbers",
+  "subtitle": "Tenants who live in the home usually pay; bills depend on the home's band and your council.",
+  "items": [
+    { "value": "£2,392", "label": "England's average Band D", "note": "London's area average is lower, at £2,068" },
+    { "value": "£1,594.67", "label": "Band A at the England average", "note": "6/9 of Band D (our arithmetic)" },
+    { "value": "£4,784.00", "label": "Band H at the England average", "note": "Twice Band D (our arithmetic)" },
+    { "value": "25%", "label": "Single person discount", "note": "Not automatic: you have to apply" },
+    { "value": "6 months", "label": "New taxpayers' window to challenge a band as of right" },
+    { "value": "10 or 12", "label": "Monthly instalments a year", "note": "12 on request" }
+  ],
+  "source": "MHCLG, Valuation Office Agency",
+  "asOf": "2026-27"
+}

@@ -1,0 +1,18 @@
+{
+  "article": "157-provincial-health-card-newcomers-canada",
+  "pillar": "LIFESTYLE",
+  "slug": "provincial-health-card-newcomers-canada",
+  "type": "compare",
+  "title": "OHIP or MSP: when a newcomer's health cover starts",
+  "subtitle": "Health cards come from the province. Ontario has no wait; B.C. makes most newcomers wait close to three months.",
+  "columns": ["Ontario (OHIP)", "British Columbia (MSP)"],
+  "rows": [
+    { "label": "Waiting period", "a": "None", "b": "Rest of the month + two months" },
+    { "label": "Time in the province", "a": "153 of the first 183 days", "b": "Six months in a calendar year" },
+    { "label": "Work permit holders", "a": "Full time for 6 months", "b": "Some, with a six-month+ permit" },
+    { "label": "How to apply", "a": "In person at ServiceOntario", "b": "Online, in person or by mail" },
+    { "label": "Routine dental care", "a": "Not covered", "b": "Not covered" }
+  ],
+  "source": "Government of Ontario, Government of British Columbia",
+  "asOf": "November 2026"
+}

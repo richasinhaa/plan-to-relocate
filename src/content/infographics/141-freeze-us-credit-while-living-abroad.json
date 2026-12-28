@@ -1,0 +1,17 @@
+{
+  "article": "141-freeze-us-credit-while-living-abroad",
+  "pillar": "MONEY",
+  "slug": "freeze-us-credit-while-living-abroad",
+  "type": "steps",
+  "title": "Freezing your US credit before you move abroad",
+  "subtitle": "Identity checks match you to US addresses, so the easy route is to do this before you leave.",
+  "items": [
+    { "title": "Pull all three credit reports", "text": "Free weekly reports through AnnualCreditReport.com show what's on file." },
+    { "title": "Open online accounts at each bureau", "text": "Do it while you still have a US address, US phone number and recent US documents." },
+    { "title": "Freeze at Equifax, Experian and TransUnion", "text": "Free by law and placed within 1 business day online or by phone. Bureaus don't pass requests on." },
+    { "title": "Check you can sign in from abroad", "text": "If a bureau texts codes to a US number, sort that out before you go. Save the confirmations." },
+    { "title": "Lift the freeze when you need credit", "text": "Online or by phone it lifts within 1 hour; by mail, within 3 business days of arriving." }
+  ],
+  "source": "15 U.S.C. 1681c-1, CFPB, Equifax, Experian",
+  "asOf": "December 2026"
+}

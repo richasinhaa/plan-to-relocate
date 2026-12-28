@@ -1,0 +1,41 @@
+{
+  "article": "170-germany-work-visa-blue-card-opportunity-card",
+  "pillar": "RELOCATION",
+  "slug": "germany-work-visa-blue-card-opportunity-card",
+  "type": "compare",
+  "title": "EU Blue Card or Opportunity Card: Germany's two main routes",
+  "subtitle": "The Opportunity Card also needs six points and A1 German or B2 English. 2027 Blue Card floors: our estimate €53,100 and €48,108.60.",
+  "columns": [
+    "EU Blue Card",
+    "Opportunity Card"
+  ],
+  "rows": [
+    {
+      "label": "Job offer needed",
+      "a": "Yes, for at least six months",
+      "b": "No"
+    },
+    {
+      "label": "Qualification",
+      "a": "Degree or equivalent program",
+      "b": "Recognized degree or training"
+    },
+    {
+      "label": "2026 salary floor",
+      "a": "€50,700, or €45,934.20",
+      "b": "Not applicable"
+    },
+    {
+      "label": "Federal Employment Agency",
+      "a": "Not for the standard floor",
+      "b": "Yes, for the follow-on card"
+    },
+    {
+      "label": "Length",
+      "a": "Up to four years",
+      "b": "Up to one year, then two more"
+    }
+  ],
+  "source": "Residence Act, Federal Gazette, Bundesregierung",
+  "asOf": "December 2026"
+}

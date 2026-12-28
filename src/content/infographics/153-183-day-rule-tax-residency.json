@@ -1,0 +1,17 @@
+{
+  "article": "153-183-day-rule-tax-residency",
+  "pillar": "MONEY",
+  "slug": "183-day-rule-tax-residency",
+  "type": "stats",
+  "title": "What 183 days really means in four tax systems",
+  "subtitle": "Day counts mostly decide when newcomers become resident, not when leavers stop.",
+  "items": [
+    { "value": "183 days", "label": "UK: resident outright in a tax year", "note": "A UK home or ties can make you resident with far fewer" },
+    { "value": "183 days", "label": "US substantial presence test, weighted over 3 years", "note": "Non-citizens only, with at least 31 days in the current year" },
+    { "value": "330 full days", "label": "US physical presence test for the FEIE", "note": "In 12 consecutive months; decides the exclusion, not residence" },
+    { "value": "More than half", "label": "Australia: days in the country in the year of income", "note": "In our reading this limb only ever adds people" },
+    { "value": "Six months", "label": "Germany: a continuous stay of more than six months", "note": "A home there is enough, with no day count at all" }
+  ],
+  "source": "HMRC, IRS, Australian and German tax law",
+  "asOf": "December 2026"
+}

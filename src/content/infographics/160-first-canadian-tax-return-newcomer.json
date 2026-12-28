@@ -1,0 +1,20 @@
+{
+  "article": "160-first-canadian-tax-return-newcomer",
+  "pillar": "MONEY",
+  "slug": "first-canadian-tax-return-newcomer",
+  "type": "checklist",
+  "title": "Your first Canadian tax return after arriving in 2026",
+  "subtitle": "The residency date splits your first year in two; this is what follows from it.",
+  "items": [
+    { "text": "Note your residency date: usually the day you arrived to live and set up ties" },
+    { "text": "Report world income from that date, plus Canadian-source income before it" },
+    { "text": "Foreign income from before you arrived is generally not taxed in Canada" },
+    { "text": "Expect the basic personal amount to be prorated by your days as a resident" },
+    { "text": "Claim benefits early with Form RC151 or RC66 before your first return" },
+    { "text": "File by April 30, 2027, or June 15 if you or your partner are self-employed" },
+    { "text": "No SIN near the deadline? The CRA says file on paper with a note, not late" },
+    { "text": "TFSA room starts on day one (CAD 7,000 for 2026); Form T1135 waits a year" }
+  ],
+  "source": "Canada Revenue Agency",
+  "asOf": "December 2026"
+}

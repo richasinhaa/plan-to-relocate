@@ -1,0 +1,20 @@
+{
+  "article": "155-enroll-child-us-public-school-after-moving",
+  "pillar": "EDUCATION",
+  "slug": "enroll-child-us-public-school-after-moving",
+  "type": "checklist",
+  "title": "US public school enrollment: what to have ready",
+  "subtitle": "Enrollment runs through the local district, and your home address usually decides the school.",
+  "items": [
+    { "text": "Check the exact address in the district's school lookup before you sign a lease" },
+    { "text": "Parent photo ID or passport" },
+    { "text": "Two proofs of address: NYC wants utility bills within 60 days, Seattle within eight weeks" },
+    { "text": "Proof of the child's age, such as a birth certificate or passport" },
+    { "text": "Vaccination records, checked against the state's list" },
+    { "text": "Recent school reports or transcripts, with translations" },
+    { "text": "Kindergarten cutoff: August 31 in Seattle and September 1 in California" },
+    { "text": "Immigration status is not an enrollment condition under Plyler v. Doe (1982)" }
+  ],
+  "source": "NYC Public Schools, Seattle Public Schools, FCPS, CDC, US Supreme Court",
+  "asOf": "December 2026"
+}

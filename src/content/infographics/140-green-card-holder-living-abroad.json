@@ -1,0 +1,17 @@
+{
+  "article": "140-green-card-holder-living-abroad",
+  "pillar": "RELOCATION",
+  "slug": "green-card-holder-living-abroad",
+  "type": "stats",
+  "title": "Green card holders abroad: the time limits that matter",
+  "subtitle": "How long one trip can last before your entry, citizenship clock or taxes are affected.",
+  "items": [
+    { "value": "180 days", "label": "Trip length after which you're treated as seeking admission", "note": "Over six months can also break citizenship continuity" },
+    { "value": "Under one year", "label": "Longest absence the green card alone covers", "note": "Then you need a re-entry permit or a returning resident visa" },
+    { "value": "Two years", "label": "Maximum length of a re-entry permit", "note": "File Form I-131 while you are still in the US" },
+    { "value": "8 of 15 years", "label": "Long-term resident test for the expatriation tax", "note": "Counted in tax years as a permanent resident" },
+    { "value": "$10,000", "label": "Possible penalty for not filing Form 8854 when required" }
+  ],
+  "source": "8 CFR 211.1, INA, IRS",
+  "asOf": "December 2026"
+}

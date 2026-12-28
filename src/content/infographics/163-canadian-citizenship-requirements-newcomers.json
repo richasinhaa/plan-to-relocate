@@ -1,0 +1,17 @@
+{
+  "article": "163-canadian-citizenship-requirements-newcomers",
+  "pillar": "RELOCATION",
+  "slug": "canadian-citizenship-requirements-newcomers",
+  "type": "stats",
+  "title": "Canadian citizenship for adults: the numbers to meet",
+  "subtitle": "Physical presence, language, the test and the fee, as IRCC sets them for adult applicants.",
+  "items": [
+    { "value": "1,095 days", "label": "Physical presence in the five years before you sign", "note": "At least 730 of them as a permanent resident" },
+    { "value": "Half days", "label": "Credit for each day in Canada before PR", "note": "As a worker, student, visitor or protected person, up to 365 days" },
+    { "value": "CLB/NCLC 4", "label": "Language proof for applicants aged 18 to 54", "note": "55 and over are exempt" },
+    { "value": "15 of 20", "label": "Correct answers needed to pass the citizenship test" },
+    { "value": "CAD 653", "label": "Adult fee", "note": "Includes the CAD 123 right of citizenship fee" }
+  ],
+  "source": "IRCC, Canada Revenue Agency",
+  "asOf": "December 2026"
+}

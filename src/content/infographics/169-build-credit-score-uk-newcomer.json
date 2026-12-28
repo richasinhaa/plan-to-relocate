@@ -1,0 +1,19 @@
+{
+  "article": "169-build-credit-score-uk-newcomer",
+  "pillar": "MONEY",
+  "slug": "build-credit-score-uk-newcomer",
+  "type": "steps",
+  "title": "Building a UK credit file from nothing in your first year",
+  "subtitle": "A history built abroad doesn't carry over. Our reading of the agencies' published guidance, in order.",
+  "items": [
+    { "title": "Open a UK current account", "text": "If refused, ask the largest banks for a basic bank account by name." },
+    { "title": "Register to vote, if you can", "text": "Commonwealth and Irish citizens anywhere; most others only in Scotland or Wales." },
+    { "title": "Put regular bills in your name", "text": "Pay them by Direct Debit from your UK account so none are missed." },
+    { "title": "Open one small credit account", "text": "Use a little and repay in full and on time each month." },
+    { "title": "Keep balances below 30% of the limit", "text": "Experian's rule of thumb: on a £500 limit, under £150 at statement time." },
+    { "title": "Space out applications", "text": "No more than one every three months, and avoid moving address repeatedly." },
+    { "title": "Check all three free reports", "text": "Equifax, Experian and TransUnion; lenders don't always report to every one." }
+  ],
+  "source": "Experian UK, Equifax UK, FCA, GOV.UK",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,18 @@
+{
+  "article": "144-register-birth-abroad-us-citizen",
+  "pillar": "RELOCATION",
+  "slug": "register-birth-abroad-us-citizen",
+  "type": "steps",
+  "title": "Baby born abroad to a US parent: the paperwork in order",
+  "subtitle": "From the local birth certificate to the first US tax return with your child on it.",
+  "items": [
+    { "title": "Register the birth locally", "text": "Get the official local birth record first." },
+    { "title": "Gather the US parent's evidence", "text": "Proof of citizenship and, if needed, US presence (with one foreign parent: five years, two after age 14)." },
+    { "title": "Apply for the CRBA and first passport", "text": "The CRBA costs $100; a first passport under 16 costs $135 and needs both parents or written consent." },
+    { "title": "Request the SSN at the embassy", "text": "Apply once the passport arrives, at the US embassy or consulate." },
+    { "title": "Book US travel only with the passport", "text": "A US citizen needs a US passport to enter or leave the US." },
+    { "title": "File with your child on the return", "text": "Attach Schedule 8812; the SSN must come by the due date for the credit of up to $2,200 for 2026." }
+  ],
+  "source": "US Code and CFR, IRS",
+  "asOf": "December 2026"
+}

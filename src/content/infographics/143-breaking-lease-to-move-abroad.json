@@ -1,0 +1,17 @@
+{
+  "article": "143-breaking-lease-to-move-abroad",
+  "pillar": "HOUSING",
+  "slug": "breaking-lease-to-move-abroad",
+  "type": "stats",
+  "title": "Deposit deadlines when you leave a US lease early",
+  "subtitle": "How long landlords have to return your deposit or list deductions, and Florida's fee cap.",
+  "items": [
+    { "value": "21 days", "label": "California: deposit or itemized statement", "note": "Deductions over $125 need invoices or receipts" },
+    { "value": "14 days", "label": "New York: itemized statement and balance", "note": "Miss it and the landlord can't keep any part" },
+    { "value": "30 days", "label": "Texas: deposit due on or before the 30th day", "note": "Only after you give a written forwarding address" },
+    { "value": "15 or 30 days", "label": "Florida: 15 days if no claim, 30 to notify a claim", "note": "You then have 15 days to object in writing" },
+    { "value": "2 months' rent", "label": "Florida cap on a signed early-termination fee", "note": "Only if you accepted it in a separate signed addendum" }
+  ],
+  "source": "California Courts, NY Senate, Texas Legislature, Florida Legislature",
+  "asOf": "December 2026"
+}

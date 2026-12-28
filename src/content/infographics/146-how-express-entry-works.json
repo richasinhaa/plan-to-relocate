@@ -1,0 +1,17 @@
+{
+  "article": "146-how-express-entry-works",
+  "pillar": "RELOCATION",
+  "slug": "how-express-entry-works",
+  "type": "steps",
+  "title": "Express Entry from profile to permanent residence application",
+  "subtitle": "Two separate tests: eligibility for a federal program, then your CRS rank in the pool.",
+  "items": [
+    { "title": "Qualify for one of three federal programs", "text": "Federal Skilled Worker, Federal Skilled Trades or Canadian Experience Class." },
+    { "title": "Check proof of funds", "text": "Half of Statistics Canada's low income cut-off for your family size; the CEC has no funds rule." },
+    { "title": "Enter the pool and get a CRS score", "text": "Invitations go by CRS rank, in rounds open to all, to one program or to a category." },
+    { "title": "Do the medical exam", "text": "IRCC says the immigration medical exam comes before you apply." },
+    { "title": "Apply, decline or let it lapse", "text": "The window is 60 days, per Alberta's nominee page. Declining in time doesn't count against you." }
+  ],
+  "source": "IRPA, IRPR, IRCC Help Centre, Government of Alberta",
+  "asOf": "December 2026"
+}

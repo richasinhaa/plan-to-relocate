@@ -1,0 +1,18 @@
+{
+  "article": "168-indefinite-leave-to-remain-skilled-worker",
+  "pillar": "RELOCATION",
+  "slug": "indefinite-leave-to-remain-skilled-worker",
+  "type": "stats",
+  "title": "Settling on a Skilled Worker visa: the ILR numbers",
+  "subtitle": "The rules as GOV.UK reads on December 27, 2026, and the changes already announced for 2027.",
+  "items": [
+    { "value": "5 years", "label": "Qualifying period under the current rules", "note": "Becomes 10 years by default from January 27, 2027 (HC 791)" },
+    { "value": "£50,271", "label": "Sponsor salary that keeps 5 years open from 2027", "note": "Some public service, care, health and education jobs too" },
+    { "value": "180 days", "label": "Most time outside the UK in any 12 months" },
+    { "value": "£3,226", "label": "ILR fee per person" },
+    { "value": "£50", "label": "Life in the UK Test", "note": "24 questions, 75% pass mark" },
+    { "value": "B2", "label": "English for settlement applications", "note": "Applications made on or after March 26, 2027" }
+  ],
+  "source": "GOV.UK (Home Office)",
+  "asOf": "December 2026"
+}

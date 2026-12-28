@@ -1,0 +1,36 @@
+{
+  "article": "164-social-insurance-number-newcomers-canada",
+  "pillar": "RELOCATION",
+  "slug": "social-insurance-number-newcomers-canada",
+  "type": "compare",
+  "title": "Getting a SIN: in person or online?",
+  "subtitle": "A SIN is free. Mail is the third route, at about 20 business days, with your original documents in the post.",
+  "columns": [
+    "In person",
+    "Online"
+  ],
+  "rows": [
+    {
+      "label": "How long",
+      "a": "During the visit, if complete",
+      "b": "About 5 business days"
+    },
+    {
+      "label": "How you get the number",
+      "a": "Given to you at the counter",
+      "b": "In My Service Canada Account"
+    },
+    {
+      "label": "Your documents",
+      "a": "Originals, which you keep",
+      "b": "Digital copies of both sides"
+    },
+    {
+      "label": "Why choose it",
+      "a": "Quickest for new arrivals",
+      "b": "Faster than applying by mail"
+    }
+  ],
+  "source": "Service Canada",
+  "asOf": "December 2026"
+}

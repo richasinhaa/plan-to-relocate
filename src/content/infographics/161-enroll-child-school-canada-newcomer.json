@@ -1,0 +1,18 @@
+{
+  "article": "161-enroll-child-school-canada-newcomer",
+  "pillar": "EDUCATION",
+  "slug": "enroll-child-school-canada-newcomer",
+  "type": "steps",
+  "title": "Enrolling your child in school in Ontario, B.C. or Alberta",
+  "subtitle": "There is no national school system: you register with the local board where you live.",
+  "items": [
+    { "title": "Find your board and designated school", "text": "Most boards assign a school by street, so the lease largely decides it." },
+    { "title": "Check whether fees apply", "text": "Ontario exempts children of work-permit holders, but not of visitors." },
+    { "title": "Check the study permit question", "text": "With a parent on a work or study permit a child can study without one; IRCC recommends getting it." },
+    { "title": "Gather the documents", "text": "Passport and birth certificate, parents' permits, a lease or utility bill, immunization records." },
+    { "title": "Register with the board", "text": "Ontario confirms newcomers can register at any point in the school year." },
+    { "title": "Expect a language and placement assessment", "text": "Ontario places elementary English learners with their age group." }
+  ],
+  "source": "Government of Ontario, BC Ministry of Education, Government of Alberta, IRCC",
+  "asOf": "December 2026"
+}

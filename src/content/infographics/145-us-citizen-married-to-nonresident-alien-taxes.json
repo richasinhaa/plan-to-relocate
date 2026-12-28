@@ -1,0 +1,19 @@
+{
+  "article": "145-us-citizen-married-to-nonresident-alien-taxes",
+  "pillar": "MONEY",
+  "slug": "us-citizen-married-to-nonresident-alien-taxes",
+  "type": "compare",
+  "title": "Married to a nonresident alien: separate or joint return?",
+  "subtitle": "Filing separately is the default; filing jointly needs the 6013(g) election to treat your spouse as resident.",
+  "columns": ["Married filing separately", "Joint, with 6013(g) election"],
+  "rows": [
+    { "label": "When it's open", "a": "Always", "b": "Only after making the election" },
+    { "label": "Income on the return", "a": "Generally only yours", "b": "Both spouses' worldwide income" },
+    { "label": "Standard deduction 2026", "a": "$16,100", "b": "$32,200" },
+    { "label": "Standard deduction 2027", "a": "$16,600", "b": "$33,200" },
+    { "label": "Spouse with no SSN or ITIN", "a": "Enter \"NRA\" on the return", "b": "Spouse needs a number" },
+    { "label": "How long it lasts", "a": "No election to undo", "b": "Every later year until ended" }
+  ],
+  "source": "IRS",
+  "asOf": "December 2026"
+}

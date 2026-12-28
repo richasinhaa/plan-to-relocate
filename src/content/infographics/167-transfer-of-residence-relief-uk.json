@@ -1,0 +1,20 @@
+{
+  "article": "167-transfer-of-residence-relief-uk",
+  "pillar": "RELOCATION",
+  "slug": "transfer-of-residence-relief-uk",
+  "type": "checklist",
+  "title": "Bringing your belongings to the UK free of duty and VAT",
+  "subtitle": "HMRC's conditions for transfer of residence relief, and what follows the claim.",
+  "items": [
+    { "text": "You lived outside the UK for at least 12 consecutive months before the move" },
+    { "text": "You owned each item for at least 6 months before moving" },
+    { "text": "Everything comes in within 12 months of coming to live in the UK" },
+    { "text": "Apply online with form ToR1 before anything is shipped" },
+    { "text": "Your mover puts the reference on the declaration, with customs code 40 00 C01" },
+    { "text": "Alcohol, tobacco, commercial vehicles and non-portable work equipment are never relieved" },
+    { "text": "Don't sell, lend or hire out relieved goods for 12 months" },
+    { "text": "A car needs a NOVA within 14 days, approval and DVLA registration (£55) before you drive" }
+  ],
+  "source": "HM Revenue & Customs, GOV.UK",
+  "asOf": "December 2026"
+}

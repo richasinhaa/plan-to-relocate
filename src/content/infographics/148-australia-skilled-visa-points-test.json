@@ -1,0 +1,18 @@
+{
+  "article": "148-australia-skilled-visa-points-test",
+  "pillar": "RELOCATION",
+  "slug": "australia-skilled-visa-points-test",
+  "type": "stats",
+  "title": "Australia's skilled visa points test in six numbers",
+  "subtitle": "One table for subclass 189, 190 and 491, for applications made before July 1, 2027.",
+  "items": [
+    { "value": "65", "label": "Minimum points to be invited", "note": "October 15, 2026 round minimums ran from 65 to 100 by occupation" },
+    { "value": "Under 45", "label": "Age when the invitation is issued" },
+    { "value": "30", "label": "Most age points, for ages 25 to 32" },
+    { "value": "0 / 10 / 20", "label": "Competent, proficient and superior English" },
+    { "value": "5 or 15", "label": "Nomination points for subclass 190 or 491" },
+    { "value": "20", "label": "Cap on work experience points", "note": "Overseas and Australian years combined" }
+  ],
+  "source": "Department of Home Affairs, Migration Regulations 1994",
+  "asOf": "December 2026"
+}
