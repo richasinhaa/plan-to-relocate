@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { CircleCheck, CircleAlert, ImagePlus } from "lucide-react";
-import { AdminPage, LinkButton } from "@/components/admin/ui";
+import { AdminPage, Button, Flash, LinkButton } from "@/components/admin/ui";
+import { currentUser, can } from "@/lib/auth";
+import { bulkSchedule, clearAllSchedules } from "../actions";
 import { CopyButton } from "@/components/admin/copy-button";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
@@ -8,7 +10,7 @@ import { prisma } from "@/lib/db";
 import { CLUSTERS, GENERAL_STAGE, MIN_ARTICLES_FOR_CLUSTER, TOPICS, ownRefs, publishedRefs, refOf } from "@/lib/clusters";
 import { MIN_ARTICLES_FOR_HUB, PILLARS, pillarInfo } from "@/lib/site";
 import { publishProblemsFor } from "@/lib/publish-checks";
-import { LocalTime } from "@/components/admin/local-time";
+import { BulkScheduleFields, LocalTime } from "@/components/admin/local-time";
 
 export const metadata = { title: "Publish queue" };
 
@@ -29,7 +31,9 @@ async function lastImport(): Promise<SeedReport | null> {
   }
 }
 
-export default async function PublishQueuePage() {
+export default async function PublishQueuePage({ searchParams }: { searchParams: Promise<{ ok?: string; error?: string }> }) {
+  const { ok, error } = await searchParams;
+  const user = (await currentUser())!;
   const report = await lastImport();
   const [drafts, live, perPillar] = await Promise.all([
     prisma.article.findMany({
@@ -73,13 +77,55 @@ export default async function PublishQueuePage() {
   const ready = rows.filter((r) => r.problems.length === 0).length;
   const imageOnly = rows.filter((r) => r.onlyImage).length;
   const scheduled = rows.filter((r) => r.a.scheduledAt).length;
+  // Ready and not yet scheduled, in queue order: what bulk scheduling picks from.
+  const schedulable = rows.filter((r) => r.problems.length === 0 && !r.a.scheduledAt);
+  const sel = "rounded-lg border border-slate-300 bg-white px-3 py-2";
 
   return (
     <AdminPage
       title="Publish queue"
       actions={<span className="whitespace-nowrap"><LinkButton href="/admin/articles/?status=DRAFT" variant="secondary">All drafts</LinkButton></span>}
-      intro={<>Drafts in the order that helps the site most: guides that open a journey or a section come first. {rows.length} drafts: {ready} ready to publish{scheduled ? ` (${scheduled} scheduled)` : ""}, {imageOnly} need only their image. Open a draft to schedule it.</>}
+      intro={<>Drafts in the order that helps the site most: guides that open a journey or a section come first. {rows.length} drafts: {ready} ready to publish{scheduled ? ` (${scheduled} scheduled)` : ""}, {imageOnly} need only their image. Open a draft to schedule it on its own.</>}
     >
+      <Flash message={ok} />
+      <Flash message={error} tone="error" />
+      {can.publish(user.role) && (
+        <div className="mb-4 rounded-2xl border border-violet-200 bg-violet-50/50 p-4">
+          <h2 className="text-sm font-semibold text-navy-900">Schedule in bulk</h2>
+          <p className="mt-1 text-sm text-slate-600">
+            Takes the next ready drafts in the order below (best for the site first) and spaces them out. {schedulable.length} ready and not yet scheduled
+            {scheduled ? `; ${scheduled} already scheduled` : ""}. Each one goes through the publish checks again at its time.
+          </p>
+          {schedulable.length > 0 ? (
+            <form action={bulkSchedule} className="mt-3 flex flex-wrap items-end gap-2">
+              {schedulable.map((r) => <input key={r.a.id} type="hidden" name="id" value={r.a.id} />)}
+              <label className="flex flex-col gap-1 text-sm">
+                <span className="font-medium text-slate-700">How many</span>
+                <input type="number" name="count" min={1} max={Math.min(100, schedulable.length)} defaultValue={Math.min(7, schedulable.length)} required className={`${sel} w-24`} />
+              </label>
+              <label className="flex flex-col gap-1 text-sm">
+                <span className="font-medium text-slate-700">One every</span>
+                <select name="every" defaultValue="1" className={sel}>
+                  <option value="0.5">12 hours</option>
+                  <option value="1">day</option>
+                  <option value="2">2 days</option>
+                  <option value="3">3 days</option>
+                  <option value="7">week</option>
+                </select>
+              </label>
+              <BulkScheduleFields after={rows.reduce<Date | null>((m, r) => (r.a.scheduledAt && (!m || r.a.scheduledAt > m) ? r.a.scheduledAt : m), null)?.toISOString() ?? null} />
+              <Button>Schedule</Button>
+            </form>
+          ) : (
+            <p className="mt-2 text-sm text-slate-500">Nothing to schedule: no draft is ready, or every ready draft is already scheduled.</p>
+          )}
+          {scheduled > 0 && (
+            <form action={clearAllSchedules} className="mt-3">
+              <Button variant="secondary">Cancel all {scheduled} schedules</Button>
+            </form>
+          )}
+        </div>
+      )}
       {report && (
         <div className={`mb-4 rounded-xl border px-4 py-3 text-sm ${report.ok ? "border-slate-200 bg-white text-slate-600" : "border-red-200 bg-red-50 text-red-800"}`}>
           <p>

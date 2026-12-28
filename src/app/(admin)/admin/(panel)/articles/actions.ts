@@ -190,3 +190,51 @@ export async function cancelSchedule(fd: FormData) {
   await audit(user.id, "article.unschedule", "Article", id);
   redirect(`/admin/articles/${id}/?ok=${encodeURIComponent("Schedule cancelled. The article stays a draft.")}`);
 }
+
+function queueFail(msg: string): never {
+  redirect(`/admin/articles/queue/?error=${encodeURIComponent(msg)}`);
+}
+
+/**
+ * Bulk scheduling from the publish queue: the next "count" ready drafts, in queue order (the page sends their ids
+ * in that order), one every "every" days from the start date at the chosen time of day, in the editor's time zone.
+ * Each draft is checked again here; one that no longer passes is left out and named.
+ */
+export async function bulkSchedule(fd: FormData) {
+  const user = await requireUser(can.publish);
+  const ids = fd.getAll("id").map(String).filter(Boolean);
+  const count = Math.floor(Number(str(fd, "count")));
+  const every = Number(str(fd, "every"));
+  const date = str(fd, "date").match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  const time = str(fd, "time").match(/^(\d{2}):(\d{2})$/);
+  const tz = Number(str(fd, "tz"));
+  if (!date || !time || !str(fd, "tz") || !Number.isFinite(tz)) queueFail("Pick a start date and time (reload the page if this keeps happening).");
+  if (!(count >= 1 && count <= 100)) queueFail("Choose between 1 and 100 guides.");
+  if (![0.5, 1, 2, 3, 7].includes(every)) queueFail("Choose how often to publish.");
+  if (!ids.length) queueFail("No ready drafts to schedule.");
+  const first = Date.UTC(+date[1], +date[2] - 1, +date[3], +time[1], +time[2]) + tz * 60_000;
+  if (first < Date.now() + 60_000) queueFail("Pick a start time at least a minute from now.");
+  const done: string[] = [];
+  const skipped: string[] = [];
+  for (const id of ids) {
+    if (done.length >= count) break;
+    const a = await prisma.article.findUnique({ where: { id }, select: { title: true, status: true, scheduledAt: true } });
+    if (!a || a.scheduledAt || a.status === "PUBLISHED" || a.status === "ARCHIVED") continue;
+    const problems = await publishProblems(id);
+    if (problems.length) { skipped.push(a.title); continue; }
+    const at = new Date(first + done.length * every * 86_400_000);
+    await prisma.article.update({ where: { id }, data: { scheduledAt: at, scheduledById: user.id, scheduleError: null } });
+    done.push(id);
+  }
+  await audit(user.id, "article.bulk-schedule", "Article", done[0] ?? "-", { ids: done, every, first: new Date(first).toISOString() });
+  const msg = `Scheduled ${done.length} guide${done.length === 1 ? "" : "s"}.${skipped.length ? ` Left out (no longer ready): ${skipped.join("; ")}.` : ""}`;
+  redirect(`/admin/articles/queue/?ok=${encodeURIComponent(msg)}`);
+}
+
+/** Cancels every schedule on drafts (published guides stay published). */
+export async function clearAllSchedules() {
+  const user = await requireUser(can.publish);
+  const r = await prisma.article.updateMany({ where: { scheduledAt: { not: null }, status: { notIn: ["PUBLISHED", "ARCHIVED"] } }, data: { scheduledAt: null, scheduledById: null } });
+  await audit(user.id, "article.unschedule-all", "Article", "-", { count: r.count });
+  redirect(`/admin/articles/queue/?ok=${encodeURIComponent(`Cancelled ${r.count} schedule${r.count === 1 ? "" : "s"}. Those guides stay drafts.`)}`);
+}
