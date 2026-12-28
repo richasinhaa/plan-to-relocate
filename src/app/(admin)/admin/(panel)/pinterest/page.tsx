@@ -161,7 +161,7 @@ export default async function PinterestPage({ searchParams }: { searchParams: Pr
               {(() => {
                 const o = otherCounts.get(a.id);
                 const label = kind === "guide" ? "Infographic" : "Guide pin";
-                return <p className={`px-2.5 pt-1 text-[11px] ${o ? "font-semibold text-orange-600" : "text-slate-500"}`}>{label}: {o ? `pinned ${o.n}× · last ${o.last ? o.last.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : ""}` : "not pinned yet"}</p>;
+                return <p className="px-2.5 pt-1 text-[11px] text-slate-500">{label}: {o ? `pinned ${o.n}× · last ${o.last ? o.last.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : ""}` : "not pinned yet"}</p>;
               })()}
               <PinCardActions id={a.id} kind={kind} img={img} board={p.title} connected={Boolean(conn)} count={c?.n ?? 0} last={c?.last?.toISOString() ?? null} />
               {!ig && !a.featuredImageId && <p className="px-2.5 pb-2.5 text-[11px] text-amber-700">No photo yet: add one for a better pin.</p>}
