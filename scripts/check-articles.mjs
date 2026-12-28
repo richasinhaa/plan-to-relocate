@@ -22,6 +22,10 @@ const BANNED = [
 ];
 // Invented first-hand experience (writing-spec "E-E-A-T"): the site never claims experiences it didn't have.
 const FAKE_EXPERIENCE = [/\b(when|after) (i|we) (moved|relocated|arrived|landed)\b/i, /\b(i|we) (moved|relocated|lived) (to|in|from)\b/i, /\bin my (own )?experience\b/i, /\b(a|one of our) readers? (told|wrote to|emailed) us\b/i, /\bour (own )?move to\b/i];
+// Bossy or textbook phrasing (writing-spec "Warm, friendly voice", December 28, 2026): checked on guides written
+// from then on (number WARM_FROM and up); earlier guides were written to the older, more formal voice.
+const WARM_FROM = 207;
+const BOSSY = [/\byou (must|should)\b/i, /\bone (must|should)\b/i, /\bensure\b/i, /\bmake sure\b/i, /\bit is (advisable|essential|recommended|necessary|imperative)\b/i, /(^|[.!?]\s+)(do not|never) /im];
 const GENERIC_H2 = /^(next steps|illustrative examples?|conclusion|final thoughts|key takeaways|summary|overview|at a glance|faqs?|what we mean by|how we define|what (changes|moves|pushes) the (number|figure|answer))/i;
 const BAD_OPENING = /^(on our (numbers|figures|illustration)|in this (guide|article)|this (guide|article)|if you'?re (thinking|planning)|moving abroad is)/i;
 const norm = (t) => t.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim();
@@ -88,6 +92,7 @@ for (const f of readdirSync(dir).filter((f) => f.endsWith(".json")).sort((a, b) 
   const prose = [a.title, a.metaTitle, a.metaDescription, a.summary, body, ...(a.faqs ?? []).flatMap((q) => [q.q, q.a])].join("\n");
   BANNED.forEach((re) => re.test(prose) && p.push(`sounds mass-produced: ${re}`));
   FAKE_EXPERIENCE.forEach((re) => re.test(prose) && p.push(`claims first-hand experience the site doesn't have: ${re}`));
+  if (Number(a.n) >= WARM_FROM) BOSSY.forEach((re) => re.test(prose) && p.push(`bossy or textbook phrasing (be warm, explain and suggest): ${re}`));
   // Not templated: own title shape, own headings, own opening.
   const others = ALL.filter((o) => o.n !== a.n);
   const head = (t) => norm(t ?? "").split(" ").slice(0, 4).join(" ");

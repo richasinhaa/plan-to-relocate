@@ -39,7 +39,7 @@ Run `node scripts/check-articles.mjs` and fix everything it reports.
 - Do not copy text from any source. Paraphrase and add analysis; short quotations of law or official wording are fine if quoted and linked.
 
 ## Writing and SEO
-- American English for all new pages (owner decision, 21 December 2026; see "Market priority and spelling" below). Natural, calm, precise. Short paragraphs (2–4 sentences). No hype.
+- American English for all new pages (owner decision, 21 December 2026; see "Market priority and spelling" below). Warm, friendly and precise (see "Warm, friendly voice" below). Short paragraphs (2–4 sentences). No hype.
 - Use the **primary keyword** naturally in: the title, the first 100 words, at least one `##` heading, and the meta title. Use secondary keywords where they read naturally. No stuffing.
 - Structure: opening paragraph that answers the question directly → `##` sections (H3 `###` allowed) → practical steps/checklists or a table where useful → "Illustrative example" where relevant → a short "Next steps" section linking our tools.
 - No H1 in the body (the page title is the H1). No raw HTML. Markdown tables are fine.
@@ -98,7 +98,7 @@ Only articles with `result: PASS` are committed.
 - **Titles** carry a long-tail phrase a real person searches for, worked in naturally, and are specific (a reader, a situation, a number, a year where the data supports it). No two titles share an opening pattern; no "X explained", "complete/ultimate guide", "everything you need to know". The meta title uses different wording from the title.
 - **Openings** start with the concrete answer, a specific fact or the reader's situation. Never "On our numbers", "In this guide", "This article", "If you're thinking of", or the keyword as the first words.
 - **Headings** are specific to the article. No generic headings ("Next steps", "Illustrative example", "Conclusion", "Key takeaways", "What we mean by…", "How we define…") and no heading used in another article.
-- **Voice**: an experienced relocation journalist: concrete, plain, varied sentence length, structure that differs from sibling articles. Internal links sit where they help in the text rather than in a closing list.
+- **Voice**: a friend who knows this move well and has checked every number: warm, concrete, plain, varied sentence length, structure that differs from sibling articles (see "Warm, friendly voice" below). Internal links sit where they help in the text rather than in a closing list.
 - **Banned words**: delve, navigate, landscape, realm, tapestry, embark, journey, seamless, robust, crucial, unlock, game-changer, in today's, it's important/worth noting, whether you're, look no further, rest assured, comprehensive, ultimate, moreover, furthermore, in conclusion, plays a key role.
 
 `scripts/check-articles.mjs` enforces these, including duplicate titles patterns and headings across all articles.
@@ -170,3 +170,14 @@ Pinterest or download (`/infographic/<section>/<slug>.jpg`). Write it with the g
   (`node scripts/check-infographics.mjs {n}` fails otherwise). No new figures, no advice the guide doesn't give.
 - Keep the guide's own caveats short ("our estimate", "2026 rates"), American English, no mention of AI.
 - When a figure in the guide changes, change it in the infographic too.
+
+## Warm, friendly voice (owner rule, December 28, 2026)
+
+Write like a friendly, knowledgeable person talking to someone in the middle of a big move: warm and encouraging, never a textbook and never bossy. Accuracy rules don't change; only the way we say things does.
+
+- **Talk with the reader, not at them.** Use "you" and "we", and contractions (you'll, it's, don't, we've). Acknowledge how the reader may feel where it's natural ("This part trips a lot of people up", "Good news first").
+- **Guide, don't order.** No "you must", "you should", "one must", "ensure", "make sure", "it is advisable/essential", and no sentences opening with "Do not" or "Never". Explain the reason and offer the step: "Germany gives you 14 days to register your address, so it helps to book the appointment before you fly" rather than "You must register within 14 days."
+- **Legal requirements stay clear, said kindly.** Say who requires it and what happens: "The law asks you to…", "The office won't issue the permit until…", "You'll need…".
+- **Plain words over formal ones.** Explain a term the first time in everyday language, then use it. Cite the law in the link or in brackets, not as the subject of the sentence ("Germany lets you apply after you arrive ([section 41 AufenthV](…))", not "Section 41 AufenthV provides that…").
+- **Encouraging, not salesy.** No hype, no exclamation marks in runs, no fake cheer; reassurance comes from clear facts and next steps.
+- Still general information, never personal advice: "many people in your position…", "it's worth asking an adviser if…" (not "you should do X").
