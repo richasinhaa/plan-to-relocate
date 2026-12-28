@@ -1,0 +1,17 @@
+{
+  "article": "135-us-credit-card-foreign-billing-address",
+  "pillar": "MONEY",
+  "slug": "us-credit-card-foreign-billing-address",
+  "type": "stats",
+  "title": "Your US credit card after you move abroad: the rules in numbers",
+  "subtitle": "No federal rule makes an issuer close a card when you move, but most reserve the right to close at any time.",
+  "items": [
+    { "value": "30 days", "label": "For written notice of a move-related closure", "note": "Regulation B, unless the agreement covers moving away" },
+    { "value": "45 days", "label": "Written notice before a higher APR or new fee", "note": "Regulation Z; a lower limit or closure needs none" },
+    { "value": "3%", "label": "Citi's generic fee on non-dollar purchases", "note": "One example; check your own card's pricing table" },
+    { "value": "7 years", "label": "How long most negative information can be reported", "note": "One missed statement abroad can cost you for years" },
+    { "value": "1 business day", "label": "For a free security freeze to be placed", "note": "After an online or phone request to each bureau" }
+  ],
+  "source": "CFPB, Regulation B, Regulation Z, Citi card agreement",
+  "asOf": "December 2026"
+}

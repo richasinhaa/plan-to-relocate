@@ -1,0 +1,20 @@
+{
+  "article": "136-working-remotely-for-us-company-abroad-taxes",
+  "pillar": "MONEY",
+  "slug": "working-remotely-for-us-company-abroad-taxes",
+  "type": "compare",
+  "title": "Remote for a US company abroad: employee vs contractor taxes",
+  "subtitle": "Pay for work done abroad is foreign earned income even if paid into a US account. Federal rules only; not tax advice.",
+  "columns": ["Employee of a US company", "Independent contractor"],
+  "rows": [
+    { "label": "Form you give", "a": "W-4, plus Form 673", "b": "W-9, not a W-8BEN" },
+    { "label": "FEIE cap, tax year 2026", "a": "$132,900", "b": "$132,900" },
+    { "label": "US income tax withholding", "a": "Continues unless Form 673", "b": "None; 24% backup if no TIN" },
+    { "label": "Social Security and Medicare", "a": "Usually still withheld", "b": "15.3% self-employment tax" },
+    { "label": "Does the FEIE reduce it?", "a": "No, it's an income tax rule", "b": "No, excluded income counts" },
+    { "label": "Way out of double payments", "a": "Totalization agreement", "b": "Totalization agreement" },
+    { "label": "Year-end form", "a": "Form W-2", "b": "Form 1099-NEC" }
+  ],
+  "source": "IRS, Publication 54",
+  "asOf": "December 2026"
+}

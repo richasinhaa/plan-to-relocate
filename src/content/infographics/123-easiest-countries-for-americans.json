@@ -1,0 +1,18 @@
+{
+  "article": "123-easiest-countries-for-americans",
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "easiest-countries-for-americans",
+  "type": "stats",
+  "title": "Six routes abroad for Americans, and the bar each one sets",
+  "subtitle": "Published thresholds and fees on official pages checked December 22, 2026. Not a ranking.",
+  "items": [
+    { "value": "€28,800 a year", "label": "Spain non-lucrative visa, one person, 2026", "note": "No job offer needed, but no work at all, even remote" },
+    { "value": "€2,442 a month", "label": "Spain telework visa, one person, 2026", "note": "Remote job or clients outside Spain" },
+    { "value": "€4,500", "label": "Dutch-American Friendship Treaty capital", "note": "For most business forms; fee €423" },
+    { "value": "90 days", "label": "Germany: apply for a permit after visa-free entry", "note": "First residence permit fee €100" },
+    { "value": "€40,904 a year", "label": "Ireland Critical Skills permit, listed jobs", "note": "Needs a 2-year offer; fee €1,000" },
+    { "value": "CAD 155", "label": "Canada work permit for CUSMA professionals", "note": "Needs documented professional work; apply before travel" }
+  ],
+  "source": "Spanish consulate, IND, AufenthV, Irish DETE, IRCC",
+  "asOf": "December 2026"
+}

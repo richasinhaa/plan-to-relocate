@@ -1,0 +1,20 @@
+{
+  "article": "129-cost-of-living-toronto-international-students",
+  "pillar": "COST_OF_LIVING",
+  "slug": "cost-of-living-toronto-international-students",
+  "type": "compare",
+  "title": "A month in Toronto for a student: off campus or U of T residence",
+  "subtitle": "Our monthly build from 2026–27 university figures, before tuition. Residence covers the academic year only. ₹64.10 per CAD.",
+  "columns": ["Off campus (TMU estimates)", "U of T residence (UC)"],
+  "rows": [
+    { "label": "Housing", "a": "CAD 1,250 to 1,750", "b": "CAD 2,069 to 2,655 with meals" },
+    { "label": "Food", "a": "CAD 696 to 946", "b": "Included in meal plan" },
+    { "label": "TTC student monthly pass", "a": "CAD 128.15", "b": "Not included" },
+    { "label": "Personal expenses", "a": "CAD 400 to 700", "b": "CAD 400 to 700" },
+    { "label": "UHIP health insurance", "a": "CAD 79", "b": "CAD 79" },
+    { "label": "Total a month", "a": "CAD 2,553 to 3,604", "b": "CAD 2,548 to 3,434" },
+    { "label": "In rupees", "a": "₹1,63,600 to ₹2,31,000", "b": "₹1,63,300 to ₹2,20,100" }
+  ],
+  "source": "TMU, University of Toronto, TTC, UHIP, ECB",
+  "asOf": "2026–27 academic year"
+}

@@ -1,0 +1,35 @@
+{
+  "article": "88-how-to-choose-a-country-to-move-to",
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "how-to-choose-a-country-to-move-to",
+  "type": "steps",
+  "title": "Choosing a country to move to with a scoring matrix",
+  "subtitle": "A simple, repeatable method. Base each score on an official source and note its date.",
+  "items": [
+    {
+      "title": "Apply the pass-or-fail gates",
+      "text": "A legal route for every adult in the household, health care from the first month, your non-negotiables."
+    },
+    {
+      "title": "Pick six to eight criteria",
+      "text": "Earnings after tax, housing costs, residence path, language, safety, climate, flights home, schools."
+    },
+    {
+      "title": "Set weights that total 100",
+      "text": "Before you score anything, so you can't nudge them toward a favorite."
+    },
+    {
+      "title": "Score each country from 1 to 5",
+      "text": "Multiply each score by its weight and add up the row."
+    },
+    {
+      "title": "Stress-test the winner",
+      "text": "Move 10 points of weight. If the winner changes, gather more evidence on that criterion."
+    },
+    {
+      "title": "Check for hidden low scores and old evidence",
+      "text": "Would you tolerate a 1 for three years? Recheck any figure more than a year old."
+    }
+  ],
+  "source": "GOV.UK, Home Affairs, MOM Singapore, FCDO, IRS"
+}

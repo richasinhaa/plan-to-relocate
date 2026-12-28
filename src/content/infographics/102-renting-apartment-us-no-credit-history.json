@@ -1,0 +1,19 @@
+{
+  "article": "102-renting-apartment-us-no-credit-history",
+  "pillar": "HOUSING",
+  "slug": "renting-apartment-us-no-credit-history",
+  "type": "checklist",
+  "title": "Renting in the US with no credit history: what to offer",
+  "subtitle": "With no US score, you show the landlord you can pay, and will, with documents.",
+  "items": [
+    { "text": "A signed offer letter or contract showing salary and start date, plus an HR contact" },
+    { "text": "Recent statements from your home bank showing savings and bills paid" },
+    { "text": "A reference letter from your current or last landlord, with contact details" },
+    { "text": "Proof of on-time rent payments at home, such as bank transfers" },
+    { "text": "A passport or foreign driver's license as photo ID if you have no SSN yet" },
+    { "text": "A guarantor or co-signer with US credit, if you can" },
+    { "text": "A bigger deposit only where allowed: New York caps deposits at one month's rent" }
+  ],
+  "source": "CFPB, HUD, California DRE, New York Attorney General",
+  "asOf": "December 2026"
+}

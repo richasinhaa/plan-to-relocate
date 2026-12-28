@@ -1,0 +1,18 @@
+{
+  "article": "91-quality-of-life-index-explained",
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "quality-of-life-index-explained",
+  "type": "stats",
+  "title": "What sits inside the Human Development Index",
+  "subtitle": "The UN's HDI, and the wider frameworks beside it. Gaps near the top of the table are tiny.",
+  "items": [
+    { "value": "4", "label": "Statistics in the HDI", "note": "Life expectancy, two schooling measures, income per person" },
+    { "value": "$75,000", "label": "Income cap in the HDI calculation" },
+    { "value": "0.025", "label": "Gap between Germany (6th) and Canada (19th)", "note": "0.963 vs 0.938, 2026 report figures for 2025" },
+    { "value": "80-plus", "label": "Indicators in the OECD well-being framework", "note": "Across 11 dimensions" },
+    { "value": "8+1", "label": "Eurostat quality of life dimensions", "note": "A scoreboard, with no single score" },
+    { "value": "4", "label": "Survey questions behind UK well-being figures", "note": "Each scored 0 to 10" }
+  ],
+  "source": "UNDP, OECD, Eurostat, ONS",
+  "asOf": "2026 HDI report"
+}

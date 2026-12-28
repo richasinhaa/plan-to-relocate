@@ -1,0 +1,17 @@
+{
+  "article": "97-moving-us-to-canada",
+  "pillar": "RELOCATION",
+  "slug": "moving-us-to-canada",
+  "type": "stats",
+  "title": "Moving from the US to Canada: fees, waits and the tax number",
+  "subtitle": "IRCC fees in Canadian dollars (list modified December 16, 2026), and the US filing that continues.",
+  "items": [
+    { "value": "CAD 155", "label": "Work permit fee" },
+    { "value": "CAD 1,590", "label": "Express Entry permanent residence, per adult", "note": "Including the right of permanent residence fee" },
+    { "value": "CAD 270", "label": "Express Entry permanent residence, per child" },
+    { "value": "No wait", "label": "Ontario OHIP waiting period", "note": "B.C.'s MSP: rest of the arrival month plus two months" },
+    { "value": "$132,900", "label": "2026 US foreign earned income exclusion", "note": "US citizens keep filing with the IRS" }
+  ],
+  "source": "IRCC, Ontario, British Columbia, CBSA, IRS",
+  "asOf": "December 2026"
+}

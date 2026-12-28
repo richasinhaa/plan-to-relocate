@@ -1,0 +1,18 @@
+{
+  "article": "76-singapore-schools-expat",
+  "pillar": "EDUCATION",
+  "slug": "singapore-schools-expat",
+  "type": "steps",
+  "title": "Into a Singapore government school via the AEIS",
+  "subtitle": "The route for Primary 2 to 5 and Secondary 1 to 3, as the 2026 exercise ran for places from January 2027.",
+  "items": [
+    { "title": "Apply online when the AEIS opens, typically in July", "text": "Birth certificate, a passport valid for at least 6 months and, for primary, a CEQ statement of results." },
+    { "title": "Pay the non-refundable test fee", "text": "S$340 for AEIS Primary and S$630 for AEIS Secondary, plus GST (2026)." },
+    { "title": "Sit the tests in Singapore in early September", "text": "In English, on content from the level below, against Singapore's own syllabus." },
+    { "title": "Get results in December", "text": "Released between December 10 and December 25, 2026, depending on level. MOE picks the school." },
+    { "title": "Contact the offered school by the reporting date", "text": "Or risk losing the place. Successful children start in January." },
+    { "title": "Missed September? Try the S-AEIS", "text": "Applications open in early January 2027; successful children start in April or May." }
+  ],
+  "source": "Ministry of Education, Singapore",
+  "asOf": "December 2026"
+}

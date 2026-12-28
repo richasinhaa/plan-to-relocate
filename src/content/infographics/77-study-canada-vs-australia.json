@@ -1,0 +1,20 @@
+{
+  "article": "77-study-canada-vs-australia",
+  "pillar": "EDUCATION",
+  "slug": "study-canada-vs-australia",
+  "type": "compare",
+  "title": "Studying in Canada or Australia: the official numbers",
+  "subtitle": "In each country's own currency. Home Affairs warns real living costs may be much higher.",
+  "columns": ["Canada", "Australia"],
+  "rows": [
+    { "label": "Application fee", "a": "CAD 150", "b": "From AUD 2,500" },
+    { "label": "Living money for a year", "a": "Budget at least CAD 23,000", "b": "AUD 29,710" },
+    { "label": "Work while classes run", "a": "24 hours a week", "b": "48 hours a fortnight" },
+    { "label": "Work in scheduled breaks", "a": "Unlimited, within limits", "b": "Unlimited" },
+    { "label": "Post-study permit", "a": "PGWP, 8 months to 3 years", "b": "485, usually 2 to 3 years" },
+    { "label": "Post-study permit fee", "a": "CAD 155 plus CAD 100", "b": "From AUD 5,750" },
+    { "label": "Post-study age limit", "a": "None stated", "b": "35 or under for most" }
+  ],
+  "source": "IRCC, EduCanada, Australian Department of Home Affairs",
+  "asOf": "December 2026"
+}

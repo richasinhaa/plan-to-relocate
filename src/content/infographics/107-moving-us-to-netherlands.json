@@ -1,0 +1,19 @@
+{
+  "article": "107-moving-us-to-netherlands",
+  "pillar": "RELOCATION",
+  "slug": "moving-us-to-netherlands",
+  "type": "compare",
+  "title": "DAFT or highly skilled migrant: two Dutch permits for Americans",
+  "subtitle": "US citizens need no MVV entry visa; the residence permit is what counts. IND figures for applications in 2026.",
+  "columns": ["Highly skilled migrant", "DAFT"],
+  "rows": [
+    { "label": "Who applies", "a": "Recognized sponsor employer", "b": "You, for your own business" },
+    { "label": "Money test", "a": "€5,942 a month, 30 or over", "b": "At least €4,500 invested" },
+    { "label": "Under 30", "a": "€4,357 a month", "b": "Same €4,500 minimum" },
+    { "label": "Application fee", "a": "€423", "b": "€423" },
+    { "label": "Deadline to watch", "a": "Apply within 3 months", "b": "KvK and capital in 6 months" },
+    { "label": "At renewal", "a": "Job and salary still meet it", "b": "Accounts showing real business" }
+  ],
+  "source": "IND",
+  "asOf": "December 2026"
+}

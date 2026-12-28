@@ -1,0 +1,19 @@
+{
+  "article": "124-cost-to-move-to-europe-from-usa",
+  "pillar": "RELOCATION",
+  "slug": "cost-to-move-to-europe-from-usa",
+  "type": "compare",
+  "title": "Move-in cash for an American: Amsterdam vs Dublin",
+  "subtitle": "Illustrations for one adult at official average rents and the legal maximum deposit. Flights and shipping not included.",
+  "columns": ["Amsterdam, DAFT", "Dublin, Critical Skills"],
+  "rows": [
+    { "label": "Permit fee", "a": "€423", "b": "€1,000, paid by the employer" },
+    { "label": "Average rent used", "a": "€1,787 (expensive segment)", "b": "€2,449 (new tenancies)" },
+    { "label": "Deposit cap", "a": "2 months' basic rent", "b": "1 month plus 1 in advance" },
+    { "label": "Rent cash at signing", "a": "€5,361", "b": "€4,898" },
+    { "label": "Your total", "a": "€5,784 ($6,192.93)", "b": "€4,898 ($5,244.29)" },
+    { "label": "Apostilles, per state document", "a": "$10 in New York", "b": "$20 in California" }
+  ],
+  "source": "IND, Irish DETE, Rijksoverheid, RTB, NY and CA Secretaries of State",
+  "asOf": "December 2026"
+}

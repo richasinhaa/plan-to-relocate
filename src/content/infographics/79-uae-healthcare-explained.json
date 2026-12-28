@@ -1,0 +1,19 @@
+{
+  "article": "79-uae-healthcare-explained",
+  "pillar": "LIFESTYLE",
+  "slug": "uae-healthcare-explained",
+  "type": "compare",
+  "title": "Health insurance for expats: Dubai vs Abu Dhabi",
+  "subtitle": "Who must pay for cover, and what the cheapest plans include.",
+  "columns": ["Dubai", "Abu Dhabi"],
+  "rows": [
+    { "label": "Main law", "a": "Law No. 11 of 2013", "b": "Law No. 23 of 2005" },
+    { "label": "Employee cover", "a": "Employer pays, in full", "b": "Employer or sponsor" },
+    { "label": "Spouse and children", "a": "Sponsor pays", "b": "One spouse, three under 18" },
+    { "label": "Lowest-tier plan", "a": "Essential Benefits Plan", "b": "Flexible policy, AED 750" },
+    { "label": "Annual limit on that plan", "a": "AED 150,000", "b": "AED 150,000" },
+    { "label": "Medicines co-insurance", "a": "30%", "b": "30%" }
+  ],
+  "source": "DHA, DoH Abu Dhabi, UAE government portal",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,19 @@
+{
+  "article": "115-cost-of-living-seattle-for-indians",
+  "pillar": "COST_OF_LIVING",
+  "slug": "cost-of-living-seattle-for-indians",
+  "type": "compare",
+  "title": "Seattle on one $150,000 H-1B salary: single vs family of four",
+  "subtitle": "Our 2027 estimate. Excludes health premiums, childcare, phone and car. Rupees at ₹92.38 per dollar.",
+  "columns": ["Single, one-bedroom", "Family of four, two-bedroom"],
+  "rows": [
+    { "label": "Rent, 2024 median gross", "a": "$1,917", "b": "$2,435" },
+    { "label": "Groceries (USDA moderate)", "a": "$480", "b": "$1,401" },
+    { "label": "ORCA transit passes", "a": "$108", "b": "$216 (children ride free)" },
+    { "label": "Core costs a month", "a": "$2,505", "b": "$4,052" },
+    { "label": "In rupees", "a": "₹2,31,400", "b": "₹3,74,300" },
+    { "label": "Take-home a month", "a": "$9,334", "b": "$10,134 (married, jointly)" }
+  ],
+  "source": "IRS, Census Bureau ACS, USDA, King County Metro, ECB",
+  "asOf": "2027 tax year"
+}

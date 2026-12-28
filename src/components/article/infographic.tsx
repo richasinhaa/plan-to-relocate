@@ -73,7 +73,7 @@ export function InfographicFigure({ ig, imageUrl, pinUrl, className }: { ig: Inf
         </div>
 
         <figcaption className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 bg-white px-5 py-3 text-xs text-slate-500 sm:px-8">
-          <span>Source: {ig.source} · As of {ig.asOf}</span>
+          <span>Source: {ig.source}{ig.asOf ? ` · As of ${ig.asOf}` : ""}</span>
           <span className="flex items-center gap-1.5 font-semibold text-navy-900">
             <Image src="/brand/plantorelocate-emblem.svg" alt="" width={22} height={18} />
             plantorelocate.com

@@ -1,0 +1,18 @@
+{
+  "article": "92-work-life-balance-abroad",
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "work-life-balance-abroad",
+  "type": "stats",
+  "title": "Minimum paid annual leave by law, country by country",
+  "subtitle": "Statutory floors for a full-time employee. Contracts can give more.",
+  "items": [
+    { "value": "None required", "label": "United States (federal)", "note": "A matter of agreement with the employer" },
+    { "value": "5.6 weeks", "label": "United Kingdom", "note": "28 days for a 5-day week; may include bank holidays" },
+    { "value": "4 weeks", "label": "European Union floor", "note": "National law can set more" },
+    { "value": "4 weeks", "label": "Australia", "note": "5 for some shiftworkers" },
+    { "value": "30 days", "label": "UAE private sector", "note": "After one year of service" },
+    { "value": "7 days", "label": "Singapore, in year one", "note": "Rising to 14 from year eight" }
+  ],
+  "source": "US DOL, GOV.UK, European Commission, Fair Work Act, MOM, u.ae",
+  "asOf": "December 2026"
+}

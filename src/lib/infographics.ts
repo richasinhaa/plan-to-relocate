@@ -15,8 +15,8 @@ type Base = {
   subtitle?: string;
   /** Short attribution, e.g. "IRS and SSA". */
   source: string;
-  /** When the figures were true, e.g. "December 2026". */
-  asOf: string;
+  /** When the figures were true, e.g. "December 2026"; left out for a guide with no dated figures. */
+  asOf?: string;
 };
 
 export type Infographic =

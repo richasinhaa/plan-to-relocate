@@ -1,0 +1,19 @@
+{
+  "article": "94-relocation-scouting-trip-checklist",
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "relocation-scouting-trip-checklist",
+  "type": "steps",
+  "title": "A seven-day scouting trip before you sign a lease",
+  "subtitle": "Weekdays test the commute and schools; the weekend tells you whether you'd enjoy living there.",
+  "items": [
+    { "title": "Day 1: arrive", "text": "Get a local transit card and SIM; walk the area around where you're staying. Keep receipts as a price record." },
+    { "title": "Day 2: rush-hour commute from neighborhood A", "text": "Door to door to the office, counting changes. Evening walk in A." },
+    { "title": "Day 3: rush-hour commute from neighborhood B", "text": "The same notes for B, plus a school visit or call to ask about places." },
+    { "title": "Day 4: apartment viewings and a shopping run", "text": "Photos, measurements and a priced basket. Be careful about paying a deposit yet." },
+    { "title": "Day 5: the best commute at the evening peak", "text": "Then a first look at a third area." },
+    { "title": "Day 6: weekend life", "text": "Parks, worship, sport and the places you'd actually go." },
+    { "title": "Day 7: revisit the front-runner", "text": "Score every neighborhood on the same six lines." }
+  ],
+  "source": "Home Office, Home Affairs, U.S. Census Bureau, Ofsted",
+  "asOf": "December 2026"
+}

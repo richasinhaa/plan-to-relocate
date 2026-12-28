@@ -1,0 +1,18 @@
+{
+  "article": "113-first-year-green-card-tax-return",
+  "pillar": "MONEY",
+  "slug": "first-year-green-card-tax-return",
+  "type": "steps",
+  "title": "Your first green card tax year, worked through in order",
+  "subtitle": "Based on IRS Publication 519 as written for 2025 returns. General information, not tax advice.",
+  "items": [
+    { "title": "Find your residency starting date", "text": "Green card test: your first day in the US as a permanent resident. With both tests, the earlier date." },
+    { "title": "Were you a US resident last year?", "text": "If so, for example on an H-1B, you are a resident from January 1 and usually file a normal Form 1040." },
+    { "title": "Otherwise, split the year", "text": "Before the date, US-source income only. From it, worldwide income, including foreign pay received after you land." },
+    { "title": "Married? Weigh the full-year election", "text": "File jointly and drop the dual-status limits, but both spouses are taxed on worldwide income." },
+    { "title": "File the dual-status return", "text": "Form 1040 with a 1040-NR statement, no standard deduction, by mail. Due April 15." },
+    { "title": "Report accounts back home", "text": "FBAR if foreign accounts top $10,000 at any time; Form 8938 above $50,000 at year-end if single." }
+  ],
+  "source": "IRS Publication 519, IRS, FinCEN",
+  "asOf": "2025 returns"
+}

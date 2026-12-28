@@ -1,0 +1,20 @@
+{
+  "article": "138-state-income-tax-after-moving-abroad",
+  "pillar": "MONEY",
+  "slug": "state-income-tax-after-moving-abroad",
+  "type": "compare",
+  "title": "Leaving the state behind when you move abroad: California vs New York",
+  "subtitle": "Moving abroad doesn't end state residency by itself. Domiciliaries stay residents unless they meet an exception.",
+  "columns": ["California", "New York"],
+  "rows": [
+    { "label": "Bright-line exit", "a": "546 days abroad on a contract", "b": "450 days abroad in 548" },
+    { "label": "Visits allowed", "a": "45 days in a tax year", "b": "90 days, family days included" },
+    { "label": "What cancels it", "a": "Over $200,000 intangibles", "b": "Missing any one condition" },
+    { "label": "Otherwise", "a": "Facts and circumstances", "b": "Clear and convincing evidence" },
+    { "label": "Federal FEIE on state return", "a": "Not allowed", "b": "Not addressed in our sources" },
+    { "label": "Credit for foreign tax", "a": "Not allowed", "b": "Foreign taxes not listed" },
+    { "label": "Moving-year return", "a": "Form 540NR", "b": "Form IT-203" }
+  ],
+  "source": "FTB Publication 1031 (2025), NY IT-201 instructions (2025)",
+  "asOf": "2025 tax year"
+}

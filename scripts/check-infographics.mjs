@@ -38,7 +38,8 @@ for (const f of targets) {
   const problems = [];
   if (ig.article !== f.replace(/\.json$/, "")) problems.push(`"article" should be "${f.replace(/\.json$/, "")}"`);
   if (ig.pillar !== a.pillar || ig.slug !== a.slug) problems.push(`pillar/slug must be ${a.pillar}/${a.slug}`);
-  for (const k of ["title", "source", "asOf"]) if (!ig[k] || typeof ig[k] !== "string") problems.push(`missing ${k}`);
+  for (const k of ["title", "source"]) if (!ig[k] || typeof ig[k] !== "string") problems.push(`missing ${k}`);
+  if (ig.asOf !== undefined && (typeof ig.asOf !== "string" || !ig.asOf.trim())) problems.push("asOf must be text, or left out for a guide with no dated figures");
   if (ig.title && ig.title.length > 70) problems.push(`title is ${ig.title.length} characters (max 70)`);
   if (ig.subtitle && ig.subtitle.length > 140) problems.push(`subtitle is ${ig.subtitle.length} characters (max 140)`);
   if (ig.source && ig.source.length > 80) problems.push(`source is ${ig.source.length} characters (max 80)`);

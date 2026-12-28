@@ -1,0 +1,17 @@
+{
+  "article": "89-where-can-i-afford-50000-salary",
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "where-can-i-afford-50000-salary",
+  "type": "stats",
+  "title": "What a £50,000 salary leaves you each month in five cities",
+  "subtitle": "Take-home pay after income tax and social charges, our arithmetic, for an employee with no pension or reliefs.",
+  "items": [
+    { "value": "£3,293", "label": "London or Manchester, 2026/27", "note": "£39,520 a year" },
+    { "value": "€3,725", "label": "Dublin, 2026 rates", "note": "£3,120 at the ECB rate for December 21, 2026" },
+    { "value": "€3,685", "label": "Amsterdam, 2027 rates", "note": "£3,086" },
+    { "value": "AED 19,565", "label": "Dubai, no income tax", "note": "£4,167; about £870 a month more than England" },
+    { "value": "31%", "label": "Manchester average one-bedroom, share of take-home", "note": "The only one-bedroom alone that fits our one-third rule" }
+  ],
+  "source": "HMRC, Revenue, Belastingdienst, u.ae, ONS, RTB, ECB",
+  "asOf": "December 2026"
+}

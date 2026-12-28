@@ -1,0 +1,18 @@
+{
+  "article": "108-moving-uk-to-usa",
+  "pillar": "RELOCATION",
+  "slug": "moving-uk-to-usa",
+  "type": "stats",
+  "title": "UK to USA: the federal visa fees per person",
+  "subtitle": "From the eCFR text current on December 18, 2026. Fees change; confirm before paying. Petition fees are separate.",
+  "items": [
+    { "value": "$205", "label": "H, L, O, P, Q or R visa application" },
+    { "value": "$315", "label": "E (treaty) visa application" },
+    { "value": "$345", "label": "Employment-based immigrant visa" },
+    { "value": "$235", "label": "USCIS immigrant fee", "note": "Green card production after the visa is issued" },
+    { "value": "$1,740", "label": "Family of three, employment-based immigrant visas", "note": "Our arithmetic; before medicals, documents and flights" },
+    { "value": "$250", "label": "Visa integrity fee, at least, fiscal year 2025", "note": "Set by a 2025 law; ask the consulate if it is collected" }
+  ],
+  "source": "22 CFR 22.1, 8 CFR 106.2 (eCFR), Public Law 119-21",
+  "asOf": "December 2026"
+}

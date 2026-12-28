@@ -1,0 +1,17 @@
+{
+  "article": "81-medicare-newcomers-australia",
+  "pillar": "LIFESTYLE",
+  "slug": "medicare-newcomers-australia",
+  "type": "checklist",
+  "title": "Will you get Medicare? Five questions before your visa is granted",
+  "subtitle": "Medicare follows the Health Insurance Act's definition of resident, not simply where you live.",
+  "items": [
+    { "text": "Is my visa permanent or temporary, and will I be living in Australia when it starts?" },
+    { "text": "If temporary, does it carry condition 8501? Check the grant letter or VEVO" },
+    { "text": "Is my visa class on Services Australia's list of visas covered by a ministerial order?" },
+    { "text": "Am I from one of the 11 reciprocal countries, and does the agreement cover students?" },
+    { "text": "Applying for PR onshore: do I have work rights or a citizen or PR spouse, parent or child?" }
+  ],
+  "source": "Federal Register of Legislation, Home Affairs, privatehealth.gov.au",
+  "asOf": "December 2026"
+}

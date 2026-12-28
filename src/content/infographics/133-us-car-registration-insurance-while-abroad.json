@@ -1,0 +1,17 @@
+{
+  "article": "133-us-car-registration-insurance-while-abroad",
+  "pillar": "LIFESTYLE",
+  "slug": "us-car-registration-insurance-while-abroad",
+  "type": "steps",
+  "title": "Leaving a car behind in the US: do it in this order",
+  "subtitle": "Our reading of the California, New York, Texas and Florida rules. Cancel insurance too early and you risk a lapse.",
+  "items": [
+    { "title": "Decide the car's fate", "text": "Sell it, take it off the road on paper (California PNO, $28), or keep it registered and insured." },
+    { "title": "Deal with the plates or DMV record", "text": "Surrender plates in New York and Florida; file an Affidavit of Non-Use or PNO in California." },
+    { "title": "Only then cancel the policy", "text": "NY and Florida require insurance for as long as a car is registered, even if nobody drives it." },
+    { "title": "Keep the paperwork", "text": "A plate surrender receipt or bill of sale is your proof if a lapse letter arrives later." },
+    { "title": "Keeping it registered?", "text": "Keep your DMV address current. Texas self-certifying covers cars that are out of state with you." }
+  ],
+  "source": "California DMV, New York DMV, TxDMV, FLHSMV, TDI",
+  "asOf": "December 2026"
+}

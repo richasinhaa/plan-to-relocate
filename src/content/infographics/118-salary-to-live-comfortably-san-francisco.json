@@ -1,0 +1,18 @@
+{
+  "article": "118-salary-to-live-comfortably-san-francisco",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-san-francisco",
+  "type": "stats",
+  "title": "Is $100,000 enough in San Francisco? The lines by household",
+  "subtitle": "Our test: rent, groceries, transit and health premiums at no more than 60% of take-home pay, after 2027 tax.",
+  "items": [
+    { "value": "About $55,500", "label": "One adult sharing a two-bedroom", "note": "Our estimate" },
+    { "value": "About $81,500", "label": "One adult in a median one-bedroom ($2,431)", "note": "Our estimate; about $39.18 an hour" },
+    { "value": "About $100,600", "label": "One adult at the recent-mover rent ($3,001)", "note": "The more honest figure for a new lease" },
+    { "value": "About $108,900", "label": "Couple, both working, two-bedroom", "note": "Combined, our estimate" },
+    { "value": "$6,094", "label": "What $100,000 leaves a single filer a month", "note": "After federal tax, FICA, California tax and 1.4% SDI" },
+    { "value": "$19.61", "label": "San Francisco minimum wage an hour", "note": "From July 1, 2026" }
+  ],
+  "source": "Census Bureau ACS, IRS, FTB, EDD, USDA, KFF, SFMTA",
+  "asOf": "2027 tax year"
+}

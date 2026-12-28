@@ -1,0 +1,20 @@
+{
+  "article": "134-keep-us-phone-number-abroad-bank-codes",
+  "pillar": "MONEY",
+  "slug": "keep-us-phone-number-abroad-bank-codes",
+  "type": "checklist",
+  "title": "Two weeks before you leave: your phone and bank-code checklist",
+  "subtitle": "Some banks text codes only from US short codes or to carriers on their own list. Do this while your US number works.",
+  "items": [
+    { "text": "List every account that texts you a code: banks, cards, brokerages, IRS, Login.gov, email" },
+    { "text": "Add an authenticator app, passkey or security key where offered; save backup codes offline" },
+    { "text": "Decide which number survives: carrier plan, VoIP port or none" },
+    { "text": "Porting to Google Voice? It costs $20 and must be done from the US; test each bank's code" },
+    { "text": "Ask your carrier for a port-out or number lock on any line you keep" },
+    { "text": "Need Login.gov identity verification? Do it now: it needs a US-based, non-VoIP number" },
+    { "text": "Update each bank with your number and foreign address; note its overseas contact number" },
+    { "text": "Keep banking apps on one phone with biometric sign-in; carry your security key separately" }
+  ],
+  "source": "Google, Login.gov, NIST, FCC, Wells Fargo, Capital One, Chase",
+  "asOf": "December 2026"
+}

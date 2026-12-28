@@ -1,0 +1,17 @@
+{
+  "article": "106-us-taxes-americans-abroad",
+  "pillar": "MONEY",
+  "slug": "us-taxes-americans-abroad",
+  "type": "stats",
+  "title": "US taxes abroad: the numbers to know for 2026",
+  "subtitle": "Citizens are taxed on worldwide income, and the main reliefs only apply if you file a return.",
+  "items": [
+    { "value": "$132,900", "label": "Foreign earned income exclusion, tax year 2026", "note": "Per qualifying person; still counts toward the filing test" },
+    { "value": "330 full days", "label": "Abroad in 12 consecutive months", "note": "The physical presence test for the exclusion" },
+    { "value": "June 15, 2027", "label": "Automatic filing date for 2026 returns abroad", "note": "Interest on unpaid tax runs from April 15" },
+    { "value": "$10,000", "label": "FBAR: combined foreign accounts at any time", "note": "Filed with FinCEN, not the IRS" },
+    { "value": "$200,000", "label": "Form 8938 abroad, single, at year-end", "note": "Or $300,000 at any time during the year" }
+  ],
+  "source": "IRS, FinCEN",
+  "asOf": "December 2026"
+}

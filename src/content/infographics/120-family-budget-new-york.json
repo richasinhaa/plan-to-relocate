@@ -1,0 +1,19 @@
+{
+  "article": "120-family-budget-new-york",
+  "pillar": "COST_OF_LIVING",
+  "slug": "family-budget-new-york",
+  "type": "compare",
+  "title": "A New York family of four: free Pre-K seat vs paid toddler care",
+  "subtitle": "Our illustrated monthly budget: two working parents, a second grader, two-bedroom at HUD's FY2026 Fair Market Rent.",
+  "columns": ["Four-year-old in free Pre-K", "Two-year-old in paid care"],
+  "rows": [
+    { "label": "Two-bedroom rent, utilities in", "a": "$2,910.00", "b": "$2,910.00" },
+    { "label": "Groceries, USDA moderate plan", "a": "$1,270.80", "b": "$1,255.90" },
+    { "label": "Childcare", "a": "$0.00 (our assumption)", "b": "$1,379.25 (MIT estimate)" },
+    { "label": "Monthly total", "a": "$6,137.79", "b": "$7,502.14" },
+    { "label": "On $100,000 joint salary", "a": "About $774 left", "b": "About $548 short" },
+    { "label": "On $125,000 joint salary", "a": "About $2,216 left", "b": "Roughly $893 left" }
+  ],
+  "source": "HUD via NYC Rent Guidelines Board, USDA, MTA, KFF, MIT, IRS, NYS Tax",
+  "asOf": "December 2026"
+}

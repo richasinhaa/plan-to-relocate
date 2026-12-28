@@ -1,0 +1,18 @@
+{
+  "article": "95-moving-uk-to-singapore",
+  "pillar": "RELOCATION",
+  "slug": "moving-uk-to-singapore",
+  "type": "steps",
+  "title": "UK to Singapore: from job offer to Employment Pass card",
+  "subtitle": "British passports need no entry visa, but work needs a MOM pass. Timings are MOM's.",
+  "items": [
+    { "title": "Employer advertises the job and applies for your EP", "text": "S$105 fee. Online cases are processed within 10 business days." },
+    { "title": "Receive the in-principle approval letter", "text": "It acts as a single-entry visa; you have 6 months to enter and get the pass issued." },
+    { "title": "Submit the SG Arrival Card", "text": "Free on ICA's e-service, within 3 days before arrival. Carry a printed IPA letter." },
+    { "title": "Give MOM a Singapore address; the pass is issued", "text": "S$225 per pass. Bring a phone with a local number and the Singpass and SGWorkPass apps." },
+    { "title": "Register fingerprints and photo, if required", "text": "Within 2 weeks of issue. The card arrives within 5 working days." },
+    { "title": "Tell HMRC you've left", "text": "With form P85 or SA109." }
+  ],
+  "source": "MOM, ICA, HMRC",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,33 @@
+{
+  "article": "73-moving-abroad-with-kids",
+  "pillar": "EDUCATION",
+  "slug": "moving-abroad-with-kids",
+  "type": "checklist",
+  "title": "The document folder for each child, in your hand luggage",
+  "subtitle": "Originals plus copies, kept out of the shipment.",
+  "items": [
+    {
+      "text": "Passport, visa grant or eVisa details, and any family linking code"
+    },
+    {
+      "text": "Full birth certificate, translated and apostilled or attested if the destination asks"
+    },
+    {
+      "text": "Signed consent letter or Form 1229, with copies of both parents' IDs and any court order"
+    },
+    {
+      "text": "Vaccination record and the child health record or recent medical letters"
+    },
+    {
+      "text": "Last two school reports and a letter from the current school confirming the grade"
+    },
+    {
+      "text": "Any special educational needs plans"
+    },
+    {
+      "text": "Proof of the new address, which councils and school boards ask for"
+    }
+  ],
+  "source": "Home Office, Australian Home Affairs, DfE, NSW DoE, MOE Singapore",
+  "asOf": "December 2026"
+}

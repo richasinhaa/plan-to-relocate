@@ -1,0 +1,18 @@
+{
+  "article": "93-read-city-crime-statistics",
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "read-city-crime-statistics",
+  "type": "checklist",
+  "title": "Six questions to ask of any city crime figure",
+  "subtitle": "Police figures count only reported, recorded crime: in the 2024 US victim survey, about 48% of violent victimizations reached police.",
+  "items": [
+    { "text": "Police or survey? What share of that offense does the victim survey say is reported?" },
+    { "text": "Which offenses? Does the total include fraud, scams, shoplifting or traffic offenses?" },
+    { "text": "Rate per what? Per 1,000, per 100,000 or per 1 million, and per resident or household?" },
+    { "text": "Which year and which boundary: city proper, metro area or police force area?" },
+    { "text": "Significant or noise? Or did a recording system change that year?" },
+    { "text": "Who is the source: a statistics office or police force, or a site that reprocesses data?" }
+  ],
+  "source": "BJS, ONS, Statistics Canada, ABS, data.police.uk",
+  "asOf": "December 2026"
+}

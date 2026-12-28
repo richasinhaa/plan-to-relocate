@@ -1,0 +1,17 @@
+{
+  "article": "96-moving-uk-to-netherlands",
+  "pillar": "RELOCATION",
+  "slug": "moving-uk-to-netherlands",
+  "type": "steps",
+  "title": "UK to the Netherlands: deadlines in your first 185 days",
+  "subtitle": "Britons living there after December 31, 2020 need an IND residence permit. Our sequence of the official deadlines.",
+  "items": [
+    { "title": "Before you sign a lease", "text": "Confirm in writing that you can register at the address." },
+    { "title": "Within 5 days: register in the BRP", "text": "You get your BSN, needed for work, a bank account, health insurance and a doctor." },
+    { "title": "Within 2 weeks of the employer's positive decision", "text": "Book the IND appointment for biometrics or to collect the permit." },
+    { "title": "Within 4 months: Dutch health insurance", "text": "Backdated to your arrival." },
+    { "title": "Before day 185: exchange your UK driving license", "text": "Through the RDW." }
+  ],
+  "source": "IND, Government.nl, RDW, GOV.UK",
+  "asOf": "December 2026"
+}

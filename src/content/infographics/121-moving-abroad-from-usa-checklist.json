@@ -1,0 +1,20 @@
+{
+  "article": "121-moving-abroad-from-usa-checklist",
+  "pillar": "RELOCATION",
+  "slug": "moving-abroad-from-usa-checklist",
+  "type": "checklist",
+  "title": "Leaving the US: the federal ties to sort before and after you fly",
+  "subtitle": "For US citizens moving abroad for a year or longer, in the order the deadlines fall.",
+  "items": [
+    { "text": "6+ months out: check your passport's expiry and renew in the US if it's close" },
+    { "text": "2–3 months out: read your state's residency rules and decide which ties you keep" },
+    { "text": "Last month: file a change of address in person at a Post Office" },
+    { "text": "Last month: update your address with the IRS (Form 8822) and with Social Security" },
+    { "text": "Last month: decide on Medicare Part B; a later gap can mean 10% for each full year" },
+    { "text": "Before you fly: move two-factor codes off a US number you might lose" },
+    { "text": "First weeks abroad: send a Federal Post Card Application to your last election office" },
+    { "text": "Track foreign balances for the FBAR, due once they top $10,000; file by June 15 abroad" }
+  ],
+  "source": "IRS, FinCEN, USPS, SSA, Medicare.gov, FVAP",
+  "asOf": "December 2026"
+}

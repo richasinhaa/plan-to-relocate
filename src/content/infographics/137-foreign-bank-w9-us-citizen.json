@@ -1,0 +1,20 @@
+{
+  "article": "137-foreign-bank-w9-us-citizen",
+  "pillar": "MONEY",
+  "slug": "foreign-bank-w9-us-citizen",
+  "type": "checklist",
+  "title": "Your foreign bank wants a W-9: what to know before you reply",
+  "subtitle": "Under FATCA, banks abroad report US account holders or face 30% withholding on certain US-source payments.",
+  "items": [
+    { "text": "It isn't the IRS contacting you, and it isn't an accusation or a tax bill" },
+    { "text": "US citizens use a W-9, not a W-8BEN, even dual citizens who never lived in the US" },
+    { "text": "The bank's own self-certification counts if it is substantially similar to the W-9" },
+    { "text": "No Social Security number yet? Write \"Applied For\", sign and return the form" },
+    { "text": "Joint account abroad: each US holder gives a W-9 and is attributed the full balance" },
+    { "text": "A non-American spouse documents their own status separately" },
+    { "text": "Refusing doesn't stop reporting; whether to keep the account is the bank's decision" },
+    { "text": "Check the request is really from your bank before sending your SSN; keep a copy" }
+  ],
+  "source": "IRS, US Treasury, US–Portugal FATCA agreement",
+  "asOf": "December 2026"
+}

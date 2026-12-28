@@ -1,0 +1,39 @@
+{
+  "article": "100-family-budget-dubai",
+  "pillar": "COST_OF_LIVING",
+  "slug": "family-budget-dubai",
+  "type": "stats",
+  "title": "A Dubai family of four: the monthly lines we can price",
+  "subtitle": "Our illustration: a JVC two-bedroom, a Year 3 pupil and a toddler in full-time nursery. Groceries, phones, car and flights come on top.",
+  "items": [
+    {
+      "value": "About AED 18,145",
+      "label": "Total of the lines we can price, a month",
+      "note": "About AED 217,740 a year"
+    },
+    {
+      "value": "About AED 8,579",
+      "label": "Rent plus the 5% housing fee",
+      "note": "JVC estimate of AED 98,051 a year, November 2026"
+    },
+    {
+      "value": "AED 50,099",
+      "label": "Primary tuition a year, one example school",
+      "note": "KHDA-approved 2026-27 fees"
+    },
+    {
+      "value": "AED 45,428",
+      "label": "Full-time nursery a year, same school"
+    },
+    {
+      "value": "91%",
+      "label": "Share of the budget that is rent and schooling"
+    },
+    {
+      "value": "About AED 3,770",
+      "label": "Extra a month for rent and fee in Dubai Hills Estate"
+    }
+  ],
+  "source": "Engel & Völkers, KHDA via school fee sheet, u.ae, DHA, RTA",
+  "asOf": "November 2026"
+}

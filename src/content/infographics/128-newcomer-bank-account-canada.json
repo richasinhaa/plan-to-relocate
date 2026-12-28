@@ -1,0 +1,20 @@
+{
+  "article": "128-newcomer-bank-account-canada",
+  "pillar": "MONEY",
+  "slug": "newcomer-bank-account-canada",
+  "type": "checklist",
+  "title": "Choosing a newcomer bank account in Canada: what to check",
+  "subtitle": "RBC, TD, Scotiabank and CIBC all advertise up to 24 months without a monthly fee. The fine print is what differs.",
+  "items": [
+    { "text": "How long ago did you land? RBC: PRs within 12 months; TD, Scotiabank, CIBC: up to 5 years" },
+    { "text": "What will year three cost? From $12.95 a month at RBC to $17.95 at TD" },
+    { "text": "Is the second free year automatic, or tied to a recurring direct deposit?" },
+    { "text": "Can you meet the bonus conditions? Every cash bonus asks for a direct deposit" },
+    { "text": "Sending money home? A $0 transfer fee says nothing about the exchange rate" },
+    { "text": "Bring one immigration document and one photo ID, as originals" },
+    { "text": "Know your rights: no minimum deposit, and any refusal in writing (Bank Act)" },
+    { "text": "CDIC insures up to $100,000 per category at each member bank" }
+  ],
+  "source": "Bank Act, Canadian Bankers Association, CDIC, RBC, TD, Scotiabank, CIBC",
+  "asOf": "December 2026"
+}

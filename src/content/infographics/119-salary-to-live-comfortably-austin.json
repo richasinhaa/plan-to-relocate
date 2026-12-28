@@ -1,0 +1,18 @@
+{
+  "article": "119-salary-to-live-comfortably-austin",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-austin",
+  "type": "stats",
+  "title": "Austin with no state income tax: what a newcomer needs to earn",
+  "subtitle": "Our test: rent, groceries, transit and health premiums at no more than 60% of take-home pay, after 2027 federal tax.",
+  "items": [
+    { "value": "About $36,600", "label": "One adult sharing a two-bedroom", "note": "Our estimate; about $17.60 an hour" },
+    { "value": "About $52,600", "label": "One adult in a median one-bedroom ($1,593)", "note": "Our estimate; about $25.29 an hour" },
+    { "value": "About $58,100", "label": "One adult at the recent-mover rent ($1,816)", "note": "Our estimate" },
+    { "value": "About $96,700", "label": "Family of four, three-bedroom, one income", "note": "Before childcare; our estimate" },
+    { "value": "$23.69", "label": "MIT living wage an hour, one adult, Travis County", "note": "Third-party estimate; Texas minimum is $7.25" },
+    { "value": "$49.50", "label": "CapMetro local monthly fare cap from January 10, 2027", "note": "Up from $41.25; app or reloadable card only" }
+  ],
+  "source": "Census Bureau ACS, IRS, USDA, KFF, CapMetro, MIT",
+  "asOf": "2027 tax year"
+}

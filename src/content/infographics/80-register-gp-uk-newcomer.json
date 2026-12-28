@@ -1,0 +1,17 @@
+{
+  "article": "80-register-gp-uk-newcomer",
+  "pillar": "LIFESTYLE",
+  "slug": "register-gp-uk-newcomer",
+  "type": "steps",
+  "title": "Registering with a GP in England, in five steps",
+  "subtitle": "No ID, proof of address, proof of immigration status or NHS number needed.",
+  "items": [
+    { "title": "Find surgeries near you", "text": "Search the NHS GP finder by postcode or location." },
+    { "title": "Pick one that offers online registration", "text": "Others take a paper form at the front desk or on their own website." },
+    { "title": "Fill in the form for each person", "text": "About 15 minutes per person. A temporary address or the surgery's own address is fine at first." },
+    { "title": "Use exactly the same details as your visa", "text": "As the NHS asks of people planning to live and work in England." },
+    { "title": "Wait for confirmation", "text": "Usually within 5 days. A refusal must be explained in writing within 14 days." }
+  ],
+  "source": "NHS England",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,19 @@
+{
+  "article": "112-us-drivers-license-foreigner",
+  "pillar": "LIFESTYLE",
+  "slug": "us-drivers-license-foreigner",
+  "type": "compare",
+  "title": "A US license on a foreign one: New York vs Texas",
+  "subtitle": "Licensing is state law. Fees as published on official pages on December 22, 2026; NY fees for 21 and over.",
+  "columns": ["New York", "Texas"],
+  "rows": [
+    { "label": "Driving on a foreign license", "a": "Until you become a resident", "b": "Up to one year from entry" },
+    { "label": "Time to apply as a resident", "a": "30 days (ask DMV from abroad)", "b": "90 days" },
+    { "label": "Written test", "a": "Yes, for the learner permit", "b": "Yes; waived for five places" },
+    { "label": "Road test", "a": "Yes", "b": "Yes; waived for five places" },
+    { "label": "Extra course", "a": "Five-hour pre-licensing", "b": "Impact Texas Driver" },
+    { "label": "License fee", "a": "$64.25 to $77.50", "b": "$33, for eight years" }
+  ],
+  "source": "New York DMV, Texas DPS",
+  "asOf": "December 2026"
+}

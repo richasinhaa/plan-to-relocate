@@ -1,0 +1,18 @@
+{
+  "article": "103-social-security-number-newcomer",
+  "pillar": "RELOCATION",
+  "slug": "social-security-number-newcomer",
+  "type": "compare",
+  "title": "Getting a Social Security number: immigrant visa vs work visa",
+  "subtitle": "The SSA does not issue numbers just for banking, a driver's license or tax. Payroll can run while it's pending.",
+  "columns": ["Immigrant visa", "Work visa (H-1B, L-1, J-1)"],
+  "rows": [
+    { "label": "How you apply", "a": "Box on the DS-260", "b": "Form SS-5" },
+    { "label": "SSA office visit", "a": "None", "b": "In-person interview" },
+    { "label": "Online start", "a": "Not needed", "b": "Finish at an office in 45 days" },
+    { "label": "Card arrives", "a": "By mail after admission", "b": "Within two weeks, 2009 manual" },
+    { "label": "If it's late", "a": "Contact SSA after three weeks", "b": "Checks can take months" }
+  ],
+  "source": "SSA, eCFR, IRS Publication 15",
+  "asOf": "December 2026"
+}

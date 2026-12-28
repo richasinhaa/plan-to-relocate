@@ -1,0 +1,18 @@
+{
+  "article": "126-moving-to-canada-from-india",
+  "pillar": "RELOCATION",
+  "slug": "moving-to-canada-from-india",
+  "type": "steps",
+  "title": "India to Canada: from apostille to health card, in order",
+  "subtitle": "For Indian citizens with a Canadian permit or PR. Quebec is not covered. Rupees at CAD 1 = INR 64.10 (ECB).",
+  "items": [
+    { "title": "Before you fly: apostille what's asked for", "text": "Canada joined the Apostille Convention on January 11, 2024. Ask each office before paying the MEA." },
+    { "title": "Pack originals and a goods list", "text": "Passport, COPR or permit letter, certificates, and a list of belongings in two parts: carried and to follow." },
+    { "title": "At the airport", "text": "Complete CBSA Form B4 on first entry, and report cash of CAD 10,000 or more (about INR 6.41 lakh)." },
+    { "title": "Get your SIN", "text": "The 9-digit number you need to work and be paid. You can apply online." },
+    { "title": "Apply for your health card", "text": "Ontario: no OHIP waiting period. British Columbia: MSP starts after your arrival month plus two months." },
+    { "title": "Budget the first month", "text": "Toronto rent, deposit and transit: about CAD 4,777, or INR 3.06 lakh, before food or flights (our illustration)." }
+  ],
+  "source": "IRCC, CBSA, Ontario, BC government, HCCH, ECB",
+  "asOf": "December 2026"
+}

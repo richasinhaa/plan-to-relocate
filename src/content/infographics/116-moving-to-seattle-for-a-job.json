@@ -1,0 +1,51 @@
+{
+  "article": "116-moving-to-seattle-for-a-job",
+  "pillar": "RELOCATION",
+  "slug": "moving-to-seattle-for-a-job",
+  "type": "compare",
+  "title": "Your first month in Seattle: pay it all, or use installments",
+  "subtitle": "Our example: one adult, 12-month lease at the 2024 recent-mover median rent, no pet. Same total, spread over months.",
+  "columns": [
+    "Paid in full at signing",
+    "Using installments"
+  ],
+  "rows": [
+    {
+      "label": "First month's rent",
+      "a": "$2,126.00",
+      "b": "$2,126.00"
+    },
+    {
+      "label": "Security deposit",
+      "a": "$1,913.40",
+      "b": "$318.90 (1 of 6)"
+    },
+    {
+      "label": "Cleaning and screening fees",
+      "a": "$212.60",
+      "b": "$70.87 (1 of 3)"
+    },
+    {
+      "label": "ORCA card",
+      "a": "$3.00",
+      "b": "$3.00"
+    },
+    {
+      "label": "Monthly PugetPass",
+      "a": "$108.00",
+      "b": "$108.00"
+    },
+    {
+      "label": "Groceries, USDA moderate plan",
+      "a": "$443.40",
+      "b": "$443.40"
+    },
+    {
+      "label": "First-month total",
+      "a": "$4,806.40",
+      "b": "$3,070.17"
+    }
+  ],
+  "source": "Census Bureau ACS, City of Seattle, King County Metro, USDA",
+  "asOf": "December 2026"
+}

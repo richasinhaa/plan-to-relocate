@@ -1,0 +1,17 @@
+{
+  "article": "87-choosing-a-city-english-speakers",
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "choosing-a-city-english-speakers",
+  "type": "steps",
+  "title": "Five checks for English speakers choosing a city abroad",
+  "subtitle": "Run them in this order: the early checks can rule a city out. The city matters more than the country.",
+  "items": [
+    { "title": "Daily-life language", "text": "How much of everyday life happens in English, measured with official survey data, not impressions." },
+    { "title": "Paperwork language", "text": "What authorities, landlords and doctors use, and whether long-term residence requires the language." },
+    { "title": "Right to work", "text": "Whether you, and any partner, can legally earn a living there. Pass or fail." },
+    { "title": "Cost after housing", "text": "Rent first, then everything else, from official rent and price surveys." },
+    { "title": "Climate and health access", "text": "Weather service averages, and how soon you get public health cover." }
+  ],
+  "source": "Statistics Canada, Eurostat, ABS, national weather services",
+  "asOf": "December 2026"
+}

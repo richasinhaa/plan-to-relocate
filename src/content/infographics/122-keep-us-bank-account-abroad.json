@@ -1,0 +1,19 @@
+{
+  "article": "122-keep-us-bank-account-abroad",
+  "pillar": "MONEY",
+  "slug": "keep-us-bank-account-abroad",
+  "type": "checklist",
+  "title": "Keeping your US bank account abroad: what to ask before you go",
+  "subtitle": "In our reading no federal rule forces a closure, but each bank sets its own policy. Ask while you still have a US address.",
+  "items": [
+    { "text": "Does your policy let customers living in my new country keep this account?" },
+    { "text": "Can I record a foreign residential address, plus a separate US mailing address?" },
+    { "text": "Will the app work from abroad, and can codes go to a foreign number or authenticator app?" },
+    { "text": "Will you replace my debit card while I'm abroad, and where will you send it?" },
+    { "text": "What do international wires cost each way, and which exchange rate do you use?" },
+    { "text": "After how long without activity is an account treated as dormant?" },
+    { "text": "If you close my account, how much notice will I get and how is the balance returned?" }
+  ],
+  "source": "FinCEN rules (31 CFR 1020.210, 1020.220), CFPB, FDIC",
+  "asOf": "December 2026"
+}

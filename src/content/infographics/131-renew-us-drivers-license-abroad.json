@@ -1,0 +1,19 @@
+{
+  "article": "131-renew-us-drivers-license-abroad",
+  "pillar": "LIFESTYLE",
+  "slug": "renew-us-drivers-license-abroad",
+  "type": "compare",
+  "title": "Renewing by mail from abroad: New York vs Texas",
+  "subtitle": "Both routes are for residents temporarily away. Fees as published on December 22, 2026; NY is a standard Class D.",
+  "columns": ["New York", "Texas"],
+  "rows": [
+    { "label": "Who can use it", "a": "NY residents away for now", "b": "People with a Texas domicile" },
+    { "label": "Eye test form", "a": "MV-619 in English", "b": "DL-63 only" },
+    { "label": "Renewal fee", "a": "$64.50 ($80.50 in MCTD)", "b": "$32.00, eight-year Class C" },
+    { "label": "How late you can renew", "a": "Up to 2 years after expiry", "b": "Less than 2 years after" },
+    { "label": "Getting the card abroad", "a": "Send a return envelope", "b": "Mail package; PDFs by email" },
+    { "label": "If it lapses too long", "a": "Tests and course again", "b": "Reapply, retake both tests" }
+  ],
+  "source": "New York DMV, Texas DPS",
+  "asOf": "December 2026"
+}

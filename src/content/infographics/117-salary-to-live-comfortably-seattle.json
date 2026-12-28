@@ -1,0 +1,18 @@
+{
+  "article": "117-salary-to-live-comfortably-seattle",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-seattle",
+  "type": "stats",
+  "title": "What you need to earn in Seattle, household by household",
+  "subtitle": "Our test: rent, groceries, transit and health premiums at no more than 60% of take-home pay. 2027 federal tax.",
+  "items": [
+    { "value": "About $45,500", "label": "One adult sharing a two-bedroom", "note": "Our estimate; about $21.88 an hour" },
+    { "value": "About $63,200", "label": "One adult in a median one-bedroom", "note": "Our estimate; about $30.38 an hour" },
+    { "value": "About $68,500", "label": "One-bedroom at the recent-mover rent of $2,126", "note": "The safer figure for a new lease" },
+    { "value": "About $89,100", "label": "Couple, both working, two-bedroom", "note": "Combined, our estimate" },
+    { "value": "About $120,000", "label": "Family of four, three-bedroom", "note": "Before childcare; our estimate" },
+    { "value": "$22.14", "label": "Seattle minimum wage an hour from January 1, 2027", "note": "About $46,051 for a full-time year" }
+  ],
+  "source": "Census Bureau ACS, IRS, USDA, KFF, Washington law, City of Seattle",
+  "asOf": "2027 tax year"
+}

@@ -1,0 +1,18 @@
+{
+  "article": "111-build-credit-after-moving-to-us",
+  "pillar": "MONEY",
+  "slug": "build-credit-after-moving-to-us",
+  "type": "compare",
+  "title": "Starting a US credit file: secured card or credit-builder loan",
+  "subtitle": "The two products the CFPB names for people new to credit. Confirm the lender reports to all three companies.",
+  "columns": ["Secured credit card", "Credit-builder loan"],
+  "rows": [
+    { "label": "How it works", "a": "Cash deposit sets your limit", "b": "You repay, then get the money" },
+    { "label": "Sizes the CFPB mentions", "a": "Deposit from $50 to $300", "b": "Often $300 to $1,000" },
+    { "label": "Term", "a": "Open-ended", "b": "Usually 6 to 24 months" },
+    { "label": "Typical issuer", "a": "Banks and credit unions", "b": "Typically credit unions" },
+    { "label": "Watch for", "a": "Fees and rates can be high", "b": "Late payments are reported" }
+  ],
+  "source": "CFPB",
+  "asOf": "December 2026"
+}

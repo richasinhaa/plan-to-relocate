@@ -1,0 +1,17 @@
+{
+  "article": "104-us-health-insurance-newcomers",
+  "pillar": "LIFESTYLE",
+  "slug": "us-health-insurance-newcomers",
+  "type": "stats",
+  "title": "US health insurance for newcomers: the 2027 numbers",
+  "subtitle": "From January 1, 2027, Marketplace savings are limited to green card holders, Cuban or Haitian entrants and COFA migrants.",
+  "items": [
+    { "value": "90 days", "label": "Longest wait an employer plan may impose", "note": "Ask HR for your start date and plan for the gap" },
+    { "value": "60 days", "label": "To enroll after moving to the US", "note": "Marketplace Special Enrollment Period, usually" },
+    { "value": "$12,000", "label": "Marketplace out-of-pocket cap, individual, 2027", "note": "$24,000 for a family; premiums don't count" },
+    { "value": "10.22%", "label": "Of household income: when a job plan counts as affordable", "note": "2027 test; if it passes, no Marketplace savings" },
+    { "value": "5 years", "label": "Usual wait for full Medicaid or CHIP", "note": "For most qualified non-citizens, with exceptions" }
+  ],
+  "source": "HealthCare.gov, federal regulations",
+  "asOf": "December 2026"
+}

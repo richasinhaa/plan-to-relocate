@@ -1,0 +1,19 @@
+{
+  "article": "98-moving-uk-to-ireland",
+  "pillar": "RELOCATION",
+  "slug": "moving-uk-to-ireland",
+  "type": "checklist",
+  "title": "Moving from the UK to Ireland: what to set up, no visa needed",
+  "subtitle": "The Common Travel Area covers British citizens, not non-British, non-Irish family members.",
+  "items": [
+    { "text": "3 months before: start Irish immigration applications for non-British, non-Irish family" },
+    { "text": "Collect proof of 12 months living in the UK and 6 months owning your belongings" },
+    { "text": "Email form C&E 1076 to Revenue 2 weeks before your goods arrive" },
+    { "text": "Tell HMRC you're leaving on form P85, or the SA109 pages" },
+    { "text": "Get a PPS number and register your job in Revenue myAccount, or face emergency tax" },
+    { "text": "A UK car: NCTS booking and VRT relief claim within seven days, registration within 30" },
+    { "text": "Once settled: exchange your UK license and register with a GP" }
+  ],
+  "source": "Revenue, HMRC, HSE, GOV.UK",
+  "asOf": "December 2026"
+}

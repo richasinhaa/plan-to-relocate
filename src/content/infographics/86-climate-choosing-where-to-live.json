@@ -1,0 +1,18 @@
+{
+  "article": "86-climate-choosing-where-to-live",
+  "pillar": "LIFESTYLE",
+  "slug": "climate-choosing-where-to-live",
+  "type": "stats",
+  "title": "Climate before you move: compare the hardest month",
+  "subtitle": "Official climate normals, not annual averages. Dubai's figures use an older 1974–1991 period.",
+  "items": [
+    { "value": "40.6°C", "label": "Dubai's average daily high in July", "note": "105.1°F" },
+    { "value": "−3.5°C", "label": "Toronto's average daily temperature in January", "note": "25.7°F" },
+    { "value": "12:30pm to 3:00pm", "label": "UAE ban on outdoor work in direct sun", "note": "June 15 to September 15" },
+    { "value": "Around 82%", "label": "Singapore's mean humidity" },
+    { "value": "3,434", "label": "Toronto heating degree days a year", "note": "Against 405.9 cooling degree days" },
+    { "value": "55 hours", "label": "London Heathrow's average December sunshine", "note": "218 in July" }
+  ],
+  "source": "Met Office, ECCC, NCM via WMO, MSS, UAE MOHRE",
+  "asOf": "1991–2020 normals"
+}

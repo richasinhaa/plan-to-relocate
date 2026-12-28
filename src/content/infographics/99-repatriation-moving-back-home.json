@@ -1,0 +1,17 @@
+{
+  "article": "99-repatriation-moving-back-home",
+  "pillar": "RELOCATION",
+  "slug": "repatriation-moving-back-home",
+  "type": "steps",
+  "title": "Moving back home: the return in order",
+  "subtitle": "From six months out to your first year back, covering customs, tax, health cover and banking.",
+  "items": [
+    { "title": "Six months out", "text": "List your goods and when you bought them; check the customs relief rules for duty-free household goods." },
+    { "title": "Three months out", "text": "Book movers, collect proof of your foreign residence, and apply for the UK ToR1 if it applies." },
+    { "title": "The month before", "text": "Give notice, settle the gratuity or final pay, and tell both tax authorities." },
+    { "title": "First week home", "text": "Register with a doctor or health plan, redesignate Indian NRE accounts, and arrange private cover for any wait." },
+    { "title": "First year", "text": "File the split-year or part-year return and rebuild your credit file." }
+  ],
+  "source": "CBP (19 CFR), HMRC, Australian Border Force, IRS, RBI",
+  "asOf": "December 2026"
+}

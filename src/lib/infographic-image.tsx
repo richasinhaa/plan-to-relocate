@@ -102,7 +102,7 @@ export async function renderInfographic(ig: Infographic) {
           <Body ig={ig} />
         </div>
         <div style={{ display: "flex", flexDirection: "column", padding: "0 72px 56px" }}>
-          <div style={{ display: "flex", fontWeight: 600, fontSize: 22, color: "#64748B", marginBottom: 26 }}>{`Source: ${ig.source} · As of ${ig.asOf}`}</div>
+          <div style={{ display: "flex", fontWeight: 600, fontSize: 22, color: "#64748B", marginBottom: 26 }}>{`Source: ${ig.source}${ig.asOf ? ` · As of ${ig.asOf}` : ""}`}</div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", background: NAVY, borderRadius: 999, padding: "16px 34px 16px 16px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: 76, height: 76, borderRadius: 999, background: "white" }}>

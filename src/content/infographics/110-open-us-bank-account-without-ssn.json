@@ -1,0 +1,19 @@
+{
+  "article": "110-open-us-bank-account-without-ssn",
+  "pillar": "MONEY",
+  "slug": "open-us-bank-account-without-ssn",
+  "type": "checklist",
+  "title": "Opening a US bank account without an SSN: what to bring and ask",
+  "subtitle": "Federal rules let a bank accept a passport number instead of an SSN; each bank sets its own list.",
+  "items": [
+    { "text": "Unexpired passport, plus your visa or entry documents" },
+    { "text": "A second document: lease, housing or employer letter, utility bill or birth certificate" },
+    { "text": "Your SSN, ITIN or proof you applied, if any (needed for an interest-bearing account)" },
+    { "text": "In the US under six months? Ask the bank for a Form W-8 instead of giving a TIN" },
+    { "text": "An opening deposit: $25 to $100 is usual, says the CFPB's 2021 guide" },
+    { "text": "Ask about monthly fees, minimum balance, ATM fees and overdraft opt-out" },
+    { "text": "Check the bank on the FDIC's BankFind: deposits insured up to $250,000 per category" }
+  ],
+  "source": "31 CFR 1020.220, CFPB, SSA, FDIC",
+  "asOf": "December 2026"
+}

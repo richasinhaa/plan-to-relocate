@@ -1,0 +1,33 @@
+{
+  "article": "78-choose-neighbourhood-schools",
+  "pillar": "EDUCATION",
+  "slug": "choose-neighbourhood-schools",
+  "type": "checklist",
+  "title": "Before you sign a lease for a school catchment",
+  "subtitle": "In England, B.C., NSW and New York City the address can decide the public school, but the nearest school is not always yours.",
+  "items": [
+    {
+      "text": "Confirm the boundary for the exact address in the official tool; screenshot it, dated"
+    },
+    {
+      "text": "Read the admission arrangements for the year your child starts, not last year's"
+    },
+    {
+      "text": "Ask the council, district or school whether places exist now in your child's year group"
+    },
+    {
+      "text": "Check what proof of address the school accepts and whether a new lease is enough"
+    },
+    {
+      "text": "Price the school run, including any bus fee, before comparing rents"
+    },
+    {
+      "text": "Keep a fallback school in mind if the first choice is full"
+    },
+    {
+      "text": "Never use a borrowed address: offers can be withdrawn"
+    }
+  ],
+  "source": "DfE, BC Laws, NSW DoE, NYC Public Schools, MOE Singapore",
+  "asOf": "December 2026"
+}

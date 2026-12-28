@@ -1,0 +1,19 @@
+{
+  "article": "83-exchange-foreign-driving-licence-uk",
+  "pillar": "LIFESTYLE",
+  "slug": "exchange-foreign-driving-licence-uk",
+  "type": "compare",
+  "title": "Driving in the UK on a foreign license: exchange or retest",
+  "subtitle": "Where you passed your test decides which route you take. Fees as GOV.UK showed them in December 2026.",
+  "columns": ["Designated country", "Not exchangeable (US, India)"],
+  "rows": [
+    { "label": "Drive on own license", "a": "12 months after residence", "b": "12 months after residence" },
+    { "label": "Deadline to act", "a": "Exchange within 5 years", "b": "Pass tests to keep driving" },
+    { "label": "How", "a": "Form D1 by post", "b": "Provisional, theory, practical" },
+    { "label": "Fees", "a": "£43", "b": "£34 + £23 + £62 to £75" },
+    { "label": "Test needed", "a": "No", "b": "Yes, theory and practical" },
+    { "label": "Time", "a": "Usually up to 3 weeks", "b": "Book early: tests in order" }
+  ],
+  "source": "DVLA, DVSA (GOV.UK)",
+  "asOf": "December 2026"
+}

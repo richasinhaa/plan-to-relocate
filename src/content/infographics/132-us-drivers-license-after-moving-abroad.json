@@ -1,0 +1,17 @@
+{
+  "article": "132-us-drivers-license-after-moving-abroad",
+  "pillar": "LIFESTYLE",
+  "slug": "us-drivers-license-after-moving-abroad",
+  "type": "stats",
+  "title": "How long your US license works once you live abroad",
+  "subtitle": "For residents with a valid, ordinary car license. An expired US license loses both the grace period and the exchange.",
+  "items": [
+    { "value": "6 months", "label": "Germany, from taking up residence (FeV section 29)", "note": "Exchange terms depend on your state's Annex 11 entry" },
+    { "value": "37 states", "label": "Plus DC and Puerto Rico on Germany's Annex 11", "note": "Our count; none needs the practical test" },
+    { "value": "185 days", "label": "Netherlands, after you relocate (RDW)", "note": "Exchange only under the 30% expat scheme" },
+    { "value": "12 months", "label": "Great Britain, from becoming resident (GOV.UK)", "note": "No exchange: provisional licence and two tests" },
+    { "value": "Under 60", "label": "Portugal 2022 rule: no exchange needed if you are", "note": "Other official pages conflict; ask IMT" }
+  ],
+  "source": "German FeV, RDW, GOV.UK, gov.pt and IMT",
+  "asOf": "December 2026"
+}

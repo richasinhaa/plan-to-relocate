@@ -1,0 +1,18 @@
+{
+  "article": "127-build-credit-canada-newcomer",
+  "pillar": "MONEY",
+  "slug": "build-credit-canada-newcomer",
+  "type": "steps",
+  "title": "Starting a Canadian credit file from zero, step by step",
+  "subtitle": "Equifax says most people become scoreable after about three months of reported credit: four to five months in total.",
+  "items": [
+    { "title": "Open a bank account first", "text": "It isn't credit, but Equifax calls it the first step." },
+    { "title": "Get a phone plan", "text": "Postpaid needs a Canadian credit check; prepaid needs only money and ID. Some providers report payments." },
+    { "title": "Consider one card made for no history", "text": "A secured card is backed by your own deposit. Ask which bureaus the issuer reports to before applying." },
+    { "title": "Use little of the limit, pay on time", "text": "Equifax's rule of thumb: below 35%, so under CAD 350 on a CAD 1,000 card. At least the minimum, every month." },
+    { "title": "Ask about rent reporting", "text": "Some services let a landlord report rent payments to the bureaus. Not every landlord will." },
+    { "title": "Apply sparingly", "text": "A hard inquiry stays on your Equifax file for three years." }
+  ],
+  "source": "Equifax Canada, Government of Ontario, WelcomeBC",
+  "asOf": "December 2026"
+}

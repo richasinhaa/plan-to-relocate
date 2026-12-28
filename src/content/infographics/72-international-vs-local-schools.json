@@ -1,0 +1,42 @@
+{
+  "article": "72-international-vs-local-schools",
+  "pillar": "EDUCATION",
+  "slug": "international-vs-local-schools",
+  "type": "stats",
+  "title": "Local public school for a newcomer's child: what it costs",
+  "subtitle": "Tuition for most working-visa families in six systems. Conditions vary by visa, state and province.",
+  "items": [
+    {
+      "value": "Free",
+      "label": "New York and New Jersey public schools",
+      "note": "Regardless of immigration status (New Jersey excepts F-1)"
+    },
+    {
+      "value": "Free",
+      "label": "Ontario public schools",
+      "note": "If a parent holds a work permit"
+    },
+    {
+      "value": "Free",
+      "label": "England's state-funded schools",
+      "note": "If the child's immigration status allows school study"
+    },
+    {
+      "value": "Fees",
+      "label": "New South Wales public schools",
+      "note": "Most temporary residents pay, depending on visa subclass"
+    },
+    {
+      "value": "Monthly fees",
+      "label": "Singapore, after the AEIS or S-AEIS tests",
+      "note": "Set by MOE"
+    },
+    {
+      "value": "AED 6,000",
+      "label": "UAE public schools, only in narrow cases",
+      "note": "Teaching in Arabic"
+    }
+  ],
+  "source": "NY Attorney General, NJ DOE, Ontario, DfE, NSW DoE, MOE Singapore, u.ae",
+  "asOf": "December 2026"
+}

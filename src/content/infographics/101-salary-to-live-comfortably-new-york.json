@@ -1,0 +1,31 @@
+{
+  "article": "101-salary-to-live-comfortably-new-york",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-new-york",
+  "type": "compare",
+  "title": "Salary to live comfortably in New York: alone or sharing",
+  "subtitle": "Keeping rent to 30% of gross pay. Alone, take-home is about $5,969 a month on our estimate.",
+  "columns": [
+    "Renting alone",
+    "Sharing with one person"
+  ],
+  "rows": [
+    {
+      "label": "Rent",
+      "a": "$2,538 a month",
+      "b": "$1,269 each"
+    },
+    {
+      "label": "Salary needed",
+      "a": "About $101,520",
+      "b": "About $50,760 each"
+    },
+    {
+      "label": "Vs renter median of $64,866",
+      "a": "Above it",
+      "b": "Below it"
+    }
+  ],
+  "source": "NYC Rent Guidelines Board (ACS), IRS, NYS Tax Department",
+  "asOf": "2027 federal, 2026 NY rates"
+}

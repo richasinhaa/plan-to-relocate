@@ -1,0 +1,18 @@
+{
+  "article": "75-uk-school-admissions-from-abroad",
+  "pillar": "EDUCATION",
+  "slug": "uk-school-admissions-from-abroad",
+  "type": "steps",
+  "title": "Getting a school place in England mid-year from abroad",
+  "subtitle": "An in-year application, using Leeds as the example. Each council runs it slightly differently.",
+  "items": [
+    { "title": "Check the council's vacancy lists", "text": "Include at least one school with spaces among your preferences." },
+    { "title": "Compare schools", "text": "GOV.UK's find and compare schools service shows Ofsted reports and exam results." },
+    { "title": "Read each school's admissions policy", "text": "Catchment, siblings and faith criteria decide who gets the last places." },
+    { "title": "Apply with proof of the move", "text": "A tenancy or employer's transfer letter can do before you have an address. Never use a false address." },
+    { "title": "Get a written decision within 15 school days", "text": "A school with a free place in your child's year group must offer it (other than designated grammar schools)." },
+    { "title": "Appeal a refusal", "text": "Appeals are heard within 30 school days of lodging." }
+  ],
+  "source": "School Admissions Code 2021, DfE, Leeds City Council",
+  "asOf": "December 2026"
+}

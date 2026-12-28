@@ -1,0 +1,18 @@
+{
+  "article": "82-uae-driving-licence-exchange",
+  "pillar": "LIFESTYLE",
+  "slug": "uae-driving-licence-exchange",
+  "type": "stats",
+  "title": "Swapping a foreign license in Dubai: what the RTA charges",
+  "subtitle": "Direct exchange for licenses from listed countries. Residence visa and Emirates ID come first.",
+  "items": [
+    { "value": "60", "label": "Countries on the RTA exchange list", "note": "For most, only that country's citizens qualify" },
+    { "value": "AED 1,050", "label": "Total RTA fees for an exchange", "note": "Using the upper eye-test figure" },
+    { "value": "AED 600", "label": "The driving license itself" },
+    { "value": "AED 140 to 180", "label": "Electronic eye test, depending on the center" },
+    { "value": "AED 200", "label": "Traffic file" },
+    { "value": "20 to 40", "label": "Driving institute sessions if your license isn't listed", "note": "Depending on how long you have held it; India is not listed" }
+  ],
+  "source": "Roads and Transport Authority (RTA), UAE government portal",
+  "asOf": "December 2026"
+}

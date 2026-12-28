@@ -1,0 +1,18 @@
+{
+  "article": "114-cost-of-living-new-york-indian-students",
+  "pillar": "COST_OF_LIVING",
+  "slug": "cost-of-living-new-york-indian-students",
+  "type": "stats",
+  "title": "A month in New York for an Indian student, before tuition",
+  "subtitle": "Rupees at ₹92.38 per dollar, the ECB-derived rate on December 21, 2026. Your bank's rate will differ.",
+  "items": [
+    { "value": "$2,344", "label": "Our lean shared-room budget a month", "note": "About ₹2,16,500; our build from official data" },
+    { "value": "$2,715", "label": "CUNY public health school's 2026–27 budget a month", "note": "About ₹2,50,800" },
+    { "value": "$5,669", "label": "Teachers College, Columbia, 2026–27 a month", "note": "About ₹5,23,600 with health insurance" },
+    { "value": "$1,269", "label": "Half the median recent-mover rent", "note": "Our share for a room, utilities included" },
+    { "value": "$35", "label": "Most you pay for subway and local bus in a week", "note": "$3 a ride with contactless or OMNY" },
+    { "value": "$1,473", "label": "A month at 20 hours a week on campus at $17", "note": "Before income tax; F-1 cap while school is in session" }
+  ],
+  "source": "NYC Rent Guidelines Board, USDA, MTA, CUNY, Teachers College, ECB",
+  "asOf": "December 2026"
+}

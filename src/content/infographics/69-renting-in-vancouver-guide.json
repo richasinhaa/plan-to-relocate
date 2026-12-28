@@ -1,0 +1,18 @@
+{
+  "article": "69-renting-in-vancouver-guide",
+  "pillar": "HOUSING",
+  "slug": "renting-in-vancouver-guide",
+  "type": "stats",
+  "title": "Renting in Vancouver: the numbers B.C. law sets",
+  "subtitle": "Deposit caps, the deposit-return clock, the rent increase limit and what one-bedrooms cost.",
+  "items": [
+    { "value": "Half a month", "label": "Maximum security deposit", "note": "Plus up to half a month more as a pet damage deposit" },
+    { "value": "15 days", "label": "For the landlord to return the deposit or apply to the RTB", "note": "Or pay double" },
+    { "value": "2.2%", "label": "Rent increase limit for existing tenants in 2027", "note": "2.3% for 2026; once every 12 months" },
+    { "value": "Three full months", "label": "Notice of a rent increase, on Form RTB-7" },
+    { "value": "CAD 2,097", "label": "Average vacant one-bedroom, City of Vancouver", "note": "CMHC, October 2026; CAD 1,931 across all purpose-built" },
+    { "value": "CAD 3,145.50", "label": "Cash at move-in at that rent", "note": "First month plus half-month deposit; illustrative" }
+  ],
+  "source": "B.C. Residential Tenancy Act, RTB, CMHC",
+  "asOf": "December 2026"
+}

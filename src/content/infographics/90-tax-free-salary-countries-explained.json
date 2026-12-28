@@ -1,0 +1,17 @@
+{
+  "article": "90-tax-free-salary-countries-explained",
+  "pillar": "WHERE_TO_LIVE",
+  "slug": "tax-free-salary-countries-explained",
+  "type": "stats",
+  "title": "No income tax on salaries, but these taxes still apply",
+  "subtitle": "What the official tax pages say. US citizens remain taxable on worldwide income wherever they live.",
+  "items": [
+    { "value": "5%", "label": "UAE VAT", "note": "Plus Dubai's housing fee on rent" },
+    { "value": "15%", "label": "Saudi Arabia VAT", "note": "Employees are not listed among income taxpayers" },
+    { "value": "10%", "label": "Qatar tax on business profits", "note": "Salaries and wages are not taxed" },
+    { "value": "5%", "label": "Oman personal income tax from January 1, 2028", "note": "On total income above OMR 42,000 a year" },
+    { "value": "0.25% to 12.50%", "label": "Bermuda payroll tax, employee portion", "note": "January 1 to March 31, 2027" }
+  ],
+  "source": "u.ae, Dhareeba, ZATCA, Oman Tax Authority, Bermuda Tax Commissioner",
+  "asOf": "December 2026"
+}
