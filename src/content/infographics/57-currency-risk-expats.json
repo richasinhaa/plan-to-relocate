@@ -1,0 +1,20 @@
+{
+  "article": "57-currency-risk-expats",
+  "pillar": "MONEY",
+  "slug": "currency-risk-expats",
+  "type": "checklist",
+  "title": "Cutting your currency risk as an expat without a financial product",
+  "subtitle": "The risk comes from costs priced in a currency other than your salary's. None of these removes it.",
+  "items": [
+    { "text": "Find the mismatch: commitments left at home, large future bills and your long-term pot" },
+    { "text": "Line up the currency you earn with the currency you owe where you can" },
+    { "text": "Hold each emergency fund in the currency of the emergency it covers" },
+    { "text": "Convert large sums on a schedule, in equal monthly slices, rather than on a hunch" },
+    { "text": "Compare the rate you're given with that day's ECB reference rate" },
+    { "text": "Understand a fixed-rate contract before using one: it cuts both ways" },
+    { "text": "Stress-test your budget at a rate 10% and 20% worse" },
+    { "text": "Know that exchange gains can be taxable; the UK and US exempt most personal spending money" }
+  ],
+  "source": "ECB, HMRC, US Code",
+  "asOf": "December 2026"
+}

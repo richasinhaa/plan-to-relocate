@@ -1,0 +1,18 @@
+{
+  "article": "68-renting-in-lisbon-guide",
+  "pillar": "HOUSING",
+  "slug": "renting-in-lisbon-guide",
+  "type": "steps",
+  "title": "Signing a Lisbon lease: what you pay and what happens next",
+  "subtitle": "Example: 60 m² at the new-lease median of €17.79 per m², about €1,067 a month.",
+  "items": [
+    { "title": "Get your NIF first", "text": "The lease registration form takes the tenant's Portuguese tax number whenever one exists." },
+    { "title": "Pay the first month's rent: €1,067.40", "text": "Due at signing." },
+    { "title": "Up to two months in advance: €2,134.80", "text": "Only with a written agreement (Civil Code, Article 1076)." },
+    { "title": "A deposit of up to two months: €2,134.80", "text": "So in our reading the most due at signing is €5,337.00, five months' rent." },
+    { "title": "Landlord files Modelo 2", "text": "By the end of the month after the lease starts, and pays 10% of one month's rent in stamp duty." },
+    { "title": "The lease runs at least a year", "text": "Permanent-home leases renew automatically. The 2027 update coefficient is 2.56%." }
+  ],
+  "source": "Portuguese Civil Code, Autoridade Tributária e Aduaneira, INE via ECO",
+  "asOf": "December 2026"
+}

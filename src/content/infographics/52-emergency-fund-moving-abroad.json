@@ -1,0 +1,18 @@
+{
+  "article": "52-emergency-fund-moving-abroad",
+  "pillar": "MONEY",
+  "slug": "emergency-fund-moving-abroad",
+  "type": "stats",
+  "title": "The cushion to save for your first three months abroad",
+  "subtitle": "One adult: deposit at the legal maximum plus three months of rent, transit, food at home and phone.",
+  "items": [
+    { "value": "£8,577.10", "label": "London three-month cushion", "note": "Average one-bedroom rent, so treat it as a floor" },
+    { "value": "CAD 9,170.30", "label": "Toronto three-month cushion", "note": "Average one-bedroom rent, so treat it as a floor" },
+    { "value": "$12,048.72", "label": "New York three-month cushion", "note": "Recent-mover median rent, all sizes; no phone line" },
+    { "value": "£2,176.70", "label": "London monthly essentials" },
+    { "value": "CAD 2,474.10", "label": "Toronto monthly essentials" },
+    { "value": "$3,170.24", "label": "New York monthly essentials" }
+  ],
+  "source": "ONS, CMHC, Statistics Canada, NYC Rent Guidelines Board, USDA",
+  "asOf": "Late 2026"
+}

@@ -1,0 +1,36 @@
+{
+  "article": "61-salary-to-live-comfortably-manchester",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-manchester",
+  "type": "compare",
+  "title": "Manchester: the salary for sharing vs renting alone",
+  "subtitle": "Gross pay needed if rent stays within a third of take-home pay (our rule), City of Manchester, 2026/27 tax rates.",
+  "columns": [
+    "Sharing a two-bedroom",
+    "Alone in a one-bedroom"
+  ],
+  "rows": [
+    {
+      "label": "Average rent",
+      "a": "Your half of £1,250",
+      "b": "£1,015 a month"
+    },
+    {
+      "label": "Take-home needed",
+      "a": "£1,875 a month",
+      "b": "£3,045 a month"
+    },
+    {
+      "label": "Gross salary needed",
+      "a": "About £26,400",
+      "b": "About £45,900"
+    },
+    {
+      "label": "On the median, £42,553?",
+      "a": "Passes",
+      "b": "Falls short"
+    }
+  ],
+  "source": "ONS, HMRC",
+  "asOf": "November 2026"
+}

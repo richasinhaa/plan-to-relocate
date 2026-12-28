@@ -1,0 +1,18 @@
+{
+  "article": "54-uae-income-tax-explained",
+  "pillar": "MONEY",
+  "slug": "uae-income-tax-explained",
+  "type": "stats",
+  "title": "No income tax in the UAE, but these numbers still apply",
+  "subtitle": "Nothing is withheld from a salary. Home-country rules may still tax you, depending on your days and ties.",
+  "items": [
+    { "value": "None", "label": "UAE income tax on individuals' salaries" },
+    { "value": "5%", "label": "VAT on most spending", "note": "Plus excise on tobacco and some drinks" },
+    { "value": "AED 1 million", "label": "Yearly business turnover that brings in corporate tax", "note": "Wages and personal investments don't count" },
+    { "value": "AED 375,000", "label": "Taxable supplies a year that make VAT registration mandatory", "note": "For a UAE business" },
+    { "value": "183 days", "label": "Presence for a UAE tax residency certificate", "note": "In the relevant 12 consecutive months" },
+    { "value": "90 days", "label": "Alternative test for a tax residency certificate", "note": "With a residence permit and a home or job" }
+  ],
+  "source": "UAE government portal, Federal Tax Authority",
+  "asOf": "December 2026"
+}

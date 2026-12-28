@@ -1,0 +1,18 @@
+{
+  "article": "44-job-in-dubai-from-uk",
+  "pillar": "CAREER",
+  "slug": "job-in-dubai-from-uk",
+  "type": "steps",
+  "title": "From the UK to a Dubai job: the paperwork in order",
+  "subtitle": "Only a MoHRE work permit lets you work in the UAE, and for a salaried job your employer applies for it.",
+  "items": [
+    { "title": "Apostille your degree at the FCDO", "text": "After a UK notary or solicitor certifies it. GBP 45 per document on paper, or GBP 35 for an e-Apostille." },
+    { "title": "Attest it at the UAE Embassy in London", "text": "The embassy accepts UK documents only after FCDO legalisation." },
+    { "title": "Check you meet skilled-worker status", "text": "A level 1 to 5 job, an attested post-secondary certificate and at least AED 4,000 a month." },
+    { "title": "Interview in person on a visitor visa", "text": "Free for British citizens, up to 90 days in a 180-day period. Working on it is illegal." },
+    { "title": "Check the MoHRE job offer", "text": "Genuine offers can be checked by reference number. Any recruitment fee charged to you is illegal." },
+    { "title": "Your employer applies for the work permit", "text": "And pays the recruitment costs (Article 6 of the UAE Labour Law)." }
+  ],
+  "source": "MoHRE, UAE Labour Law, FCDO, UAE Embassy London",
+  "asOf": "December 2026"
+}

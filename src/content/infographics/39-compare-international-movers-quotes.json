@@ -1,0 +1,20 @@
+{
+  "article": "39-compare-international-movers-quotes",
+  "pillar": "RELOCATION",
+  "slug": "compare-international-movers-quotes",
+  "type": "checklist",
+  "title": "Check these lines on every international mover's quote",
+  "subtitle": "Compare quotes only once each covers the same inventory and services.",
+  "items": [
+    { "text": "Volume or weight quoted, in the same unit for every firm, after an on-site survey" },
+    { "text": "Service level: door-to-door, door-to-port or port-to-port" },
+    { "text": "Destination charges such as port handling, delivery and unpacking: included or excluded" },
+    { "text": "Who handles customs clearance at each end, and whether duties are excluded" },
+    { "text": "Storage: free days included, then the daily or monthly rate" },
+    { "text": "Protection: included cover, the limit per item or box, the deductible" },
+    { "text": "Payment terms, and whether a credit card is accepted" },
+    { "text": "Cancellation fee and deadline; the FMC lists a penalty above 30% as a red flag" }
+  ],
+  "source": "Federal Maritime Commission",
+  "asOf": "December 2026"
+}

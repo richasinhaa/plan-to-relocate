@@ -1,0 +1,18 @@
+{
+  "article": "42-uae-end-of-service-gratuity",
+  "pillar": "CAREER",
+  "slug": "uae-end-of-service-gratuity",
+  "type": "stats",
+  "title": "UAE end-of-service gratuity: the numbers in Article 51",
+  "subtitle": "For expatriates on full-time private-sector contracts, calculated on last basic pay only.",
+  "items": [
+    { "value": "One year", "label": "Continuous service before any gratuity is due" },
+    { "value": "21 days", "label": "Basic pay for each of the first five years", "note": "Pro rata for part years" },
+    { "value": "30 days", "label": "Basic pay for each year after five" },
+    { "value": "Two years' wage", "label": "Cap on the total gratuity" },
+    { "value": "14 days", "label": "Employer must pay after the contract ends", "note": "Article 53" },
+    { "value": "AED 29,400", "label": "3.5 years on a basic AED 12,000 a month", "note": "Our worked example, using monthly basic ÷ 30" }
+  ],
+  "source": "UAE Labour Law (Decree-Law No. 33 of 2021), MoHRE",
+  "asOf": "December 2026"
+}

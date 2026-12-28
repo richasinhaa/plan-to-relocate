@@ -1,0 +1,19 @@
+{
+  "article": "46-singapore-compass-framework",
+  "pillar": "CAREER",
+  "slug": "singapore-compass-framework",
+  "type": "compare",
+  "title": "Singapore EP qualifying salary rises on January 1, 2027",
+  "subtitle": "Monthly minimum for new applications in most sectors, before the 40-point COMPASS test.",
+  "columns": ["Now", "From Jan 1, 2027"],
+  "rows": [
+    { "label": "Age 23 or below", "a": "S$5,600", "b": "S$6,000" },
+    { "label": "Age 30", "a": "S$7,223", "b": "S$7,750" },
+    { "label": "Age 35", "a": "S$8,382", "b": "S$9,000" },
+    { "label": "Age 40", "a": "S$9,541", "b": "S$10,250" },
+    { "label": "Age 45 or above", "a": "S$10,700", "b": "S$11,500" },
+    { "label": "Financial services, from 2027", "a": "n/a", "b": "S$6,600 to S$12,700" }
+  ],
+  "source": "Ministry of Manpower (MOM)",
+  "asOf": "December 2026"
+}

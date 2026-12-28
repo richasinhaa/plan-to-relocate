@@ -1,0 +1,19 @@
+{
+  "article": "51-sending-money-abroad-fees",
+  "pillar": "MONEY",
+  "slug": "sending-money-abroad-fees",
+  "type": "compare",
+  "title": "Why a $15 fee can beat \"no fee\" on a $2,000 transfer",
+  "subtitle": "Our hypothetical example, measured against an ECB rate of 0.9355. Compare quotes on the amount delivered.",
+  "columns": ["Quote A: \"no fee\"", "Quote B: low fee"],
+  "rows": [
+    { "label": "Transfer fee", "a": "$0", "b": "$15" },
+    { "label": "Rate offered (€ per $1)", "a": "0.9120", "b": "0.9310" },
+    { "label": "Margin against benchmark", "a": "2.5%", "b": "0.5%" },
+    { "label": "You pay", "a": "$2,000", "b": "$2,015" },
+    { "label": "Recipient gets", "a": "€1,824.00", "b": "€1,862.00" },
+    { "label": "Total cost", "a": "$50.14 (2.5%)", "b": "$24.52 (1.2%)" }
+  ],
+  "source": "ECB reference rate, CFPB, World Bank",
+  "asOf": "December 2026"
+}

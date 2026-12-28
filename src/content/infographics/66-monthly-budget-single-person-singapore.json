@@ -1,0 +1,51 @@
+{
+  "article": "66-monthly-budget-single-person-singapore",
+  "pillar": "COST_OF_LIVING",
+  "slug": "monthly-budget-single-person-singapore",
+  "type": "compare",
+  "title": "Singapore on your own: a shared HDB room vs a one-bedroom flat",
+  "subtitle": "A careful month for one person; totals include a S$35 phone plan and S$30 gym. The home decides the budget.",
+  "columns": [
+    "Shared room, Tampines",
+    "One-bedroom flat, Sengkang"
+  ],
+  "rows": [
+    {
+      "label": "Rent",
+      "a": "S$1,450.00",
+      "b": "S$2,280.00"
+    },
+    {
+      "label": "Utilities",
+      "a": "S$56.42",
+      "b": "S$88.89"
+    },
+    {
+      "label": "Train and bus fares",
+      "a": "S$89.32",
+      "b": "S$89.32"
+    },
+    {
+      "label": "Food",
+      "a": "S$357.78",
+      "b": "S$357.78"
+    },
+    {
+      "label": "Monthly total",
+      "a": "S$2,018.52",
+      "b": "S$2,880.99"
+    },
+    {
+      "label": "Take-home needed a month",
+      "a": "S$4,350",
+      "b": "S$6,840"
+    },
+    {
+      "label": "Gross a year (approx.)",
+      "a": "S$53,600",
+      "b": "S$86,000"
+    }
+  ],
+  "source": "HDB, SP Group, LTA, SingStat, Singtel, Sport Singapore, IRAS",
+  "asOf": "December 2026"
+}

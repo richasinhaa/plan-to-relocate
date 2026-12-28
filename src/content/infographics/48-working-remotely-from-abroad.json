@@ -1,0 +1,30 @@
+{
+  "article": "48-working-remotely-from-abroad",
+  "pillar": "CAREER",
+  "slug": "working-remotely-from-abroad",
+  "type": "checklist",
+  "title": "Six questions to settle in writing before you work from abroad",
+  "subtitle": "Where you sit decides the rules, not where your employer is based.",
+  "items": [
+    {
+      "text": "Will my employer or clients allow it, and from which date? Get written approval."
+    },
+    {
+      "text": "Does my status in the destination allow remote work? Check its visitor or visa rules."
+    },
+    {
+      "text": "Will I become tax-resident there and stay resident at home? Check residence tests."
+    },
+    {
+      "text": "Which country collects social security? A certificate of coverage or A1 form shows it."
+    },
+    {
+      "text": "Who withholds tax, and where? Ask about payroll registration in each country."
+    },
+    {
+      "text": "Does my health cover work there? Check the policy terms and any visa insurance rules."
+    }
+  ],
+  "source": "UK Immigration Rules, Spanish consulate, tax and social security agencies",
+  "asOf": "December 2026"
+}

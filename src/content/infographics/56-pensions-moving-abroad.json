@@ -1,0 +1,18 @@
+{
+  "article": "56-pensions-moving-abroad",
+  "pillar": "MONEY",
+  "slug": "pensions-moving-abroad",
+  "type": "stats",
+  "title": "UK pensions after you move abroad: the key numbers",
+  "subtitle": "The State Pension is paid worldwide, but it rises each year only in the EEA, Switzerland and listed agreement countries.",
+  "items": [
+    { "value": "£18.40 a week", "label": "Voluntary Class 3 contributions in 2026-27", "note": "Needs 10 years of UK residence or contributions" },
+    { "value": "55", "label": "Earliest age to draw a workplace or personal pension", "note": "57 from April 6, 2028" },
+    { "value": "25%", "label": "Overseas transfer charge on a move to a QROPS", "note": "Unless you are exempt" },
+    { "value": "£1,073,100", "label": "Usual overseas transfer allowance" },
+    { "value": "60 days", "label": "To supply APSS 263 paperwork, or pay 25%" },
+    { "value": "Five years", "label": "Move away from the QROPS country within this and 25% applies" }
+  ],
+  "source": "DWP, HMRC, GOV.UK, FCA",
+  "asOf": "2026/27 tax year"
+}

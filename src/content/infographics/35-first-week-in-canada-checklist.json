@@ -1,0 +1,18 @@
+{
+  "article": "35-first-week-in-canada-checklist",
+  "pillar": "RELOCATION",
+  "slug": "first-week-in-canada-checklist",
+  "type": "steps",
+  "title": "Your first weeks in Canada, in the order that works",
+  "subtitle": "Sorted by what each task needs, with Ontario, B.C. and Alberta detail.",
+  "items": [
+    { "title": "Get your SIN in person (days 1–3)", "text": "Bring your passport and immigration document. A Service Canada Centre can issue it the same day." },
+    { "title": "Start on a prepaid phone plan (day 1)", "text": "No credit check, just money and ID. Postpaid plans check your Canadian credit." },
+    { "title": "Open a bank account (days 1–5)", "text": "Two pieces of ID; an address helps. Order a chequebook, as some landlords want rent by cheque." },
+    { "title": "Apply for your health card once you have an address", "text": "Ontario has no waiting period. B.C.'s MSP starts after the rest of your arrival month plus two months." },
+    { "title": "Alberta: apply within three months", "text": "You may be covered from your residency date if you apply in time with your IRCC document." },
+    { "title": "Exchange your driver's license", "text": "Ontario lets you drive on a valid foreign license for 60 days; after that you need an Ontario license." }
+  ],
+  "source": "Ontario, B.C., Alberta, WelcomeBC, Settlement.Org",
+  "asOf": "December 2026"
+}

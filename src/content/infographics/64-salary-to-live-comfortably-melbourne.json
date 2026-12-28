@@ -1,0 +1,18 @@
+{
+  "article": "64-salary-to-live-comfortably-melbourne",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-melbourne",
+  "type": "compare",
+  "title": "Melbourne: gross salary each weekly rent needs",
+  "subtitle": "Keeping rent within a third of take-home pay (our rule), 2026–27 resident tax scale.",
+  "columns": ["One earner", "Each of two earners"],
+  "rows": [
+    { "label": "AUD 400 a week", "a": "About AUD 77,800", "b": "About AUD 34,300" },
+    { "label": "AUD 500 a week", "a": "About AUD 100,800", "b": "About AUD 43,700" },
+    { "label": "AUD 641 (June 2026 median)", "a": "About AUD 133,100", "b": "About AUD 59,600" },
+    { "label": "AUD 750 a week", "a": "About AUD 160,800", "b": "About AUD 72,100" },
+    { "label": "AUD 900 a week", "a": "About AUD 200,500", "b": "About AUD 89,300" }
+  ],
+  "source": "Cotality, Federal Register of Legislation",
+  "asOf": "June 2026"
+}

@@ -1,0 +1,19 @@
+{
+  "article": "60-keep-home-bank-account-abroad",
+  "pillar": "MONEY",
+  "slug": "keep-home-bank-account-abroad",
+  "type": "checklist",
+  "title": "Questions to ask your UK bank before you move abroad",
+  "subtitle": "No UK law gives you a right to keep the account. Call while you're still in the UK and note who you spoke to.",
+  "items": [
+    { "text": "Does your policy let customers in my destination country keep this account?" },
+    { "text": "Will you close it if I give an overseas address? Any exception for my situation?" },
+    { "text": "Can I keep using the app and online banking abroad, and how will security codes reach me?" },
+    { "text": "Will my debit card be replaced while I'm abroad, and where will you send it?" },
+    { "text": "What do international payments cost, in and out, and what exchange rate do you use?" },
+    { "text": "When was my account opened? That decides two months' or 90 days' notice." },
+    { "text": "Does a separate account of mine count as a basic bank account?" }
+  ],
+  "source": "FCA, Payment Accounts Regulations 2015, Financial Ombudsman Service",
+  "asOf": "December 2026"
+}

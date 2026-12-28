@@ -1,0 +1,32 @@
+{
+  "article": "59-first-three-months-abroad-budget",
+  "pillar": "MONEY",
+  "slug": "first-three-months-abroad-budget",
+  "type": "steps",
+  "title": "Rent you can pay before your first paycheck in England",
+  "subtitle": "Our illustration at the ONS average rent for England of £1,476 a month, with a lease from week 2 and payday in week 8.",
+  "items": [
+    {
+      "title": "Week 1: holding deposit, £340.62",
+      "text": "One week's rent; it can go toward the first rent or deposit if you agree."
+    },
+    {
+      "title": "Week 2: tenancy deposit, £1,703.08",
+      "text": "5 weeks' rent, the cap when rent is under £50,000 a year. Refundable, but not liquid."
+    },
+    {
+      "title": "Week 2: rent in advance, £1,476.00",
+      "text": "One month, due as the lease starts."
+    },
+    {
+      "title": "Week 6: second month's rent, £1,476.00",
+      "text": "Still before the first full paycheck arrives."
+    },
+    {
+      "title": "Week 8: first full payday",
+      "text": "Rent paid before it, weeks 2 to 6: £4,655.08. Set your buffer on top of this low point."
+    }
+  ],
+  "source": "ONS, GOV.UK",
+  "asOf": "November 2026"
+}

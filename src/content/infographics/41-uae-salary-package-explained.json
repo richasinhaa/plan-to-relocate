@@ -1,0 +1,20 @@
+{
+  "article": "41-uae-salary-package-explained",
+  "pillar": "CAREER",
+  "slug": "uae-salary-package-explained",
+  "type": "compare",
+  "title": "Same AED 17,500 a month, different payout at the end",
+  "subtitle": "Our illustration: gratuity and leave cash follow basic salary, not the total package.",
+  "columns": ["Offer A", "Offer B"],
+  "rows": [
+    { "label": "Basic salary", "a": "AED 10,000", "b": "AED 14,000" },
+    { "label": "Housing allowance", "a": "AED 6,000", "b": "AED 3,500" },
+    { "label": "Transport allowance", "a": "AED 1,500", "b": "None" },
+    { "label": "Monthly total", "a": "AED 17,500", "b": "AED 17,500" },
+    { "label": "Gratuity after 3 years", "a": "AED 21,000", "b": "AED 29,400" },
+    { "label": "Gratuity after 7 years", "a": "AED 55,000", "b": "AED 77,000" },
+    { "label": "Cash for 10 unused leave days", "a": "AED 3,333.33", "b": "AED 4,666.67" }
+  ],
+  "source": "UAE Labour Law (Decree-Law No. 33 of 2021)",
+  "asOf": "December 2026"
+}

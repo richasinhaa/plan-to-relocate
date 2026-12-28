@@ -1,0 +1,36 @@
+{
+  "article": "53-build-credit-history-new-country",
+  "pillar": "MONEY",
+  "slug": "build-credit-history-new-country",
+  "type": "steps",
+  "title": "Building credit from an empty file in a new country",
+  "subtitle": "Credit files are national, so your score from home doesn't follow you. Steps that work in all five countries we cover.",
+  "items": [
+    {
+      "title": "Open a local current account in your first weeks",
+      "text": "It isn't credit, but your bills and repayments will run through it."
+    },
+    {
+      "title": "Put a recurring bill in your own name",
+      "text": "In the UAE it feeds AECB directly; elsewhere, ask the provider whether it reports."
+    },
+    {
+      "title": "Take one small credit product",
+      "text": "Ask where it reports: all three agencies in the UK, both bureaus in Canada and Australia."
+    },
+    {
+      "title": "Pay in full and on time",
+      "text": "One missed payment stands out more on a file with only a few months of history, in our reading."
+    },
+    {
+      "title": "Check your report for free where the law allows",
+      "text": "Use the statutory routes, not paid monitoring."
+    },
+    {
+      "title": "Keep your home file alive",
+      "text": "If you plan to return, a home account and card in good standing protect your old score."
+    }
+  ],
+  "source": "CFPB, FCA, Equifax Canada, Australian Privacy Act, UAE government portal",
+  "asOf": "December 2026"
+}

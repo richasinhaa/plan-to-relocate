@@ -1,0 +1,18 @@
+{
+  "article": "62-salary-to-live-comfortably-abu-dhabi",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-abu-dhabi",
+  "type": "stats",
+  "title": "Abu Dhabi: monthly income needed, area by area",
+  "subtitle": "Our estimate: rent plus the 5% municipality fee within a third of pay. Bayut asking rents, first half of 2026.",
+  "items": [
+    { "value": "AED 10,238", "label": "Single, studio in Khalifa City" },
+    { "value": "AED 19,425", "label": "Single, one-bedroom on Hamdan Street" },
+    { "value": "AED 24,675", "label": "Single, one-bedroom on Al Reem Island" },
+    { "value": "AED 17,325", "label": "Couple, one-bedroom in Al Nahyan" },
+    { "value": "AED 18,375", "label": "Family, two-bedroom in Al Shamkha", "note": "School fees come on top" },
+    { "value": "AED 38,063", "label": "Family, three-bedroom in the Corniche Area", "note": "School fees come on top" }
+  ],
+  "source": "Bayut, UAE Government portal",
+  "asOf": "First half of 2026"
+}

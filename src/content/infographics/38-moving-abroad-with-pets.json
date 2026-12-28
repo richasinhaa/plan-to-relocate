@@ -1,0 +1,18 @@
+{
+  "article": "38-moving-abroad-with-pets",
+  "pillar": "RELOCATION",
+  "slug": "moving-abroad-with-pets",
+  "type": "steps",
+  "title": "Taking a dog to Great Britain from an unlisted country",
+  "subtitle": "Our own illustrative countdown from the GOV.UK rules: four months at the fastest, with no slack for a failed test.",
+  "items": [
+    { "title": "Microchip first", "text": "A rabies vaccine given before the chip is treated as invalid, so the timeline restarts." },
+    { "title": "March 1: rabies vaccination", "text": "The dog must be at least 12 weeks old." },
+    { "title": "April 1: blood sample", "text": "31 days after vaccination (the minimum is 30), sent to an EU-approved lab." },
+    { "title": "July 1 or later: earliest entry", "text": "3 months after the April 1 sample, if the result is at least 0.5 IU/ml." },
+    { "title": "Within 10 days before entry: health certificate", "text": "An official vet issues the Great Britain pet health certificate." },
+    { "title": "1 to 5 days before arrival: tapeworm treatment", "text": "Required for a dog." }
+  ],
+  "source": "GOV.UK",
+  "asOf": "December 2026"
+}

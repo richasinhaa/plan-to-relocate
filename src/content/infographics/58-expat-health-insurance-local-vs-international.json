@@ -1,0 +1,41 @@
+{
+  "article": "58-expat-health-insurance-local-vs-international",
+  "pillar": "MONEY",
+  "slug": "expat-health-insurance-local-vs-international",
+  "type": "stats",
+  "title": "Local health cover rules that decide before you compare plans",
+  "subtitle": "In several countries the law settles local vs international cover. The real choice is what to add on top.",
+  "items": [
+    {
+      "value": "Four months",
+      "label": "Netherlands: buy Dutch insurance within this",
+      "note": "Even if you hold an international plan"
+    },
+    {
+      "value": "£1,035 a year",
+      "label": "UK Immigration Health Surcharge for most",
+      "note": "£776 for students, dependents and under-18s"
+    },
+    {
+      "value": "Up to three months",
+      "label": "British Columbia MSP wait for newcomers",
+      "note": "Private cover advised during the wait"
+    },
+    {
+      "value": "None",
+      "label": "Ontario OHIP waiting period"
+    },
+    {
+      "value": "Law No. 11 of 2013",
+      "label": "Dubai: employers must insure employees",
+      "note": "Not necessarily their families"
+    },
+    {
+      "value": "12 months",
+      "label": "Usual private waiting period for pre-existing conditions",
+      "note": "Most Australian insurers; some exclude them"
+    }
+  ],
+  "source": "Government of the Netherlands, DHA, GOV.UK, privatehealth.gov.au, B.C., Ontario",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,18 @@
+{
+  "article": "65-salary-to-live-comfortably-lisbon",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-lisbon",
+  "type": "stats",
+  "title": "Lisbon: the gross salary each household needs",
+  "subtitle": "Our estimate: rent within a third of take-home pay, after 11% social security and IRS. IRS Jovem not included.",
+  "items": [
+    { "value": "€17.79", "label": "Median rent per m² a month on new Lisbon leases", "note": "INE, Q2 2026" },
+    { "value": "€33,500", "label": "Sharer, half a 75 m² two-bedroom", "note": "Rent about €667 a month" },
+    { "value": "€33,500 each", "label": "Couple, two earners, whole 75 m² two-bedroom" },
+    { "value": "€67,900", "label": "Couple, one earner filing jointly" },
+    { "value": "€93,400", "label": "Family, one earner, 100 m² three-bedroom", "note": "Before school fees" },
+    { "value": "€46,700 each", "label": "Family, two earners, same home" }
+  ],
+  "source": "INE, Autoridade Tributária e Aduaneira",
+  "asOf": "Q2 2026"
+}

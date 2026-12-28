@@ -1,0 +1,18 @@
+{
+  "article": "67-monthly-budget-single-person-toronto",
+  "pillar": "COST_OF_LIVING",
+  "slug": "monthly-budget-single-person-toronto",
+  "type": "stats",
+  "title": "Toronto for one: rent, transit and food each month",
+  "subtitle": "The three lines that make up most of the month. Bills, tenant insurance and phone sit on top.",
+  "items": [
+    { "value": "CAD 1,993.50", "label": "Sharing a two-bedroom condo", "note": "Rent CAD 1,414.50 for your half" },
+    { "value": "CAD 2,212", "label": "Alone, one-bed purpose-built outside the core", "note": "Rent CAD 1,633" },
+    { "value": "CAD 2,864", "label": "Alone, one-bedroom condo", "note": "Rent CAD 2,285" },
+    { "value": "CAD 143", "label": "TTC Adult 12-Month Pass, a month", "note": "Pays only if you ride about 44 times every month" },
+    { "value": "CAD 155.10", "label": "TTC monthly cap, reached at 47 adult fares" },
+    { "value": "CAD 436", "label": "City of Toronto food basket for one adult", "note": "2025 figure" }
+  ],
+  "source": "CMHC, TTC, City of Toronto",
+  "asOf": "October 2026"
+}

@@ -1,0 +1,32 @@
+{
+  "article": "49-cv-format-by-country",
+  "pillar": "CAREER",
+  "slug": "cv-format-by-country",
+  "type": "steps",
+  "title": "Turn one CV into five versions: UK, US, Canada, Australia, UAE",
+  "subtitle": "What official guidance in each market says, from length to photos and age.",
+  "items": [
+    {
+      "title": "Strip the personal block",
+      "text": "Name, phone, email and a profile link only. Add nationality or a photo for a UAE role only if the ad asks."
+    },
+    {
+      "title": "Set the length",
+      "text": "Two pages for the UK and US federal jobs. Elsewhere, cut older material before recent results."
+    },
+    {
+      "title": "Match the name and spelling",
+      "text": "\"CV\" in the UK and UAE, \"resume\" in the US and Canada, either in Australia."
+    },
+    {
+      "title": "Add the detail the market expects",
+      "text": "Dates and weekly hours for US federal roles; context for overseas employers in Canada; selection criteria in Australia."
+    },
+    {
+      "title": "Make it readable by software",
+      "text": "One column, standard headings, no text boxes, a plain file name, PDF unless the ad asks for Word."
+    }
+  ],
+  "source": "National Careers Service, US Treasury, EEOC, Ontario HRC, Equal Opportunity SA",
+  "asOf": "December 2026"
+}

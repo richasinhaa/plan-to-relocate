@@ -1,0 +1,18 @@
+{
+  "article": "36-first-week-in-australia-checklist",
+  "pillar": "RELOCATION",
+  "slug": "first-week-in-australia-checklist",
+  "type": "stats",
+  "title": "Australia's first-weeks clock: the deadlines that matter",
+  "subtitle": "Timings from Home Affairs and NSW pages; check the page for your visa and state.",
+  "items": [
+    { "value": "Six weeks", "label": "Open a bank account on your passport alone", "note": "Undated settlement page; confirm with your bank" },
+    { "value": "Seven days", "label": "Students tell their provider their address", "note": "Visa condition 8533" },
+    { "value": "Seven to 10 days", "label": "When to visit a Medicare Service Centre", "note": "If your visa gives you access" },
+    { "value": "28 days", "label": "TFN arrives by mail within this time", "note": "Apply online with your passport and an Australian address" },
+    { "value": "Three months", "label": "NSW licence deadline for permanent residents", "note": "Temporary visitors staying over six months: six months" },
+    { "value": "AUD 50 a week", "label": "Sydney Opal fare cap", "note": "Tap a contactless bank card from the airport" }
+  ],
+  "source": "Home Affairs, Study Australia, NSW Government, Transport for NSW",
+  "asOf": "December 2026"
+}

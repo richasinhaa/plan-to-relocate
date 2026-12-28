@@ -1,0 +1,19 @@
+{
+  "article": "55-uk-statutory-residence-test",
+  "pillar": "MONEY",
+  "slug": "uk-statutory-residence-test",
+  "type": "compare",
+  "title": "UK days vs ties: when you count as UK tax resident",
+  "subtitle": "Sufficient ties test, applied only after the automatic tests. Tax year runs April 6 to April 5.",
+  "columns": ["UK resident in last 3 years", "Not resident in last 3 years"],
+  "rows": [
+    { "label": "Fewer than 16 UK days", "a": "Non-resident", "b": "Non-resident" },
+    { "label": "16 to 45 days", "a": "At least 4 ties", "b": "Non-resident" },
+    { "label": "46 to 90 days", "a": "At least 3 ties", "b": "All 4 ties" },
+    { "label": "91 to 120 days", "a": "At least 2 ties", "b": "At least 3 ties" },
+    { "label": "Over 120 days", "a": "At least 1 tie", "b": "At least 2 ties" },
+    { "label": "183 days or more", "a": "Resident", "b": "Resident" }
+  ],
+  "source": "HMRC, GOV.UK",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,18 @@
+{
+  "article": "37-open-bank-account-before-moving-abroad",
+  "pillar": "RELOCATION",
+  "slug": "open-bank-account-before-moving-abroad",
+  "type": "stats",
+  "title": "How much of a lump sum each country's deposit insurance protects",
+  "subtitle": "Limits per person, per bank, checked December 23, 2026. Check which kind of firm holds your balance.",
+  "items": [
+    { "value": "US$250,000", "label": "United States (FDIC)", "note": "Per depositor, per bank, per ownership category" },
+    { "value": "CAD 100,000", "label": "Canada (CDIC)", "note": "Per category, per member institution" },
+    { "value": "GBP 120,000", "label": "United Kingdom (FSCS)", "note": "Does not protect e-money or payment services firms" },
+    { "value": "AUD 250,000", "label": "Australia (Financial Claims Scheme)", "note": "Australian-dollar deposits only" },
+    { "value": "SGD 100,000", "label": "Singapore (SDIC)", "note": "Aggregated per member bank or finance company" },
+    { "value": "EUR 100,000", "label": "EU countries (national schemes)", "note": "Or the local-currency equivalent" }
+  ],
+  "source": "FDIC, CDIC, FSCS, APRA, SDIC, European Commission",
+  "asOf": "December 2026"
+}

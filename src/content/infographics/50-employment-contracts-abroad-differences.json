@@ -1,0 +1,40 @@
+{
+  "article": "50-employment-contracts-abroad-differences",
+  "pillar": "CAREER",
+  "slug": "employment-contracts-abroad-differences",
+  "type": "stats",
+  "title": "Minimum notice an employer must give, by country",
+  "subtitle": "Legal floors only; your contract can set more. The clause you signed at home rarely matches.",
+  "items": [
+    {
+      "value": "1 week",
+      "label": "UK, up to 2 years' service",
+      "note": "Then 1 week per year, capped at 12 weeks"
+    },
+    {
+      "value": "30 to 90 days",
+      "label": "UAE mainland private sector, as agreed",
+      "note": "Probation up to 6 months"
+    },
+    {
+      "value": "1 day to 4 weeks",
+      "label": "Singapore, only if the contract is silent"
+    },
+    {
+      "value": "1 to 4 weeks",
+      "label": "Australia, by length of service",
+      "note": "+1 week if over 45 with 2 years' service"
+    },
+    {
+      "value": "1 to 8 weeks",
+      "label": "Ontario, after the first 3 months"
+    },
+    {
+      "value": "None",
+      "label": "At-will US states such as Washington and Texas",
+      "note": "Except mass layoffs and some other cases"
+    }
+  ],
+  "source": "GOV.UK, MoHRE, MOM, Fair Work Act, Ontario, Washington L&I",
+  "asOf": "December 2026"
+}

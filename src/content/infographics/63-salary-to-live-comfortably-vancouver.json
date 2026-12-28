@@ -1,0 +1,18 @@
+{
+  "article": "63-salary-to-live-comfortably-vancouver",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-vancouver",
+  "type": "compare",
+  "title": "Vancouver on a new lease: sharing vs renting alone",
+  "subtitle": "Take-home pay needed if rent stays within a third of it (our rule). Vacant purpose-built units, Metro Vancouver.",
+  "columns": ["Sharing a two-bedroom", "Alone in a one-bedroom"],
+  "rows": [
+    { "label": "Monthly rent", "a": "CAD 1,394.50 (half)", "b": "CAD 1,965" },
+    { "label": "Take-home needed a month", "a": "CAD 4,183.50", "b": "CAD 5,895" },
+    { "label": "Take-home needed a year", "a": "CAD 50,202", "b": "CAD 70,740" },
+    { "label": "In a rented condo instead", "a": "CAD 53,280 a year", "b": "CAD 75,888 a year" },
+    { "label": "West End/Downtown, alone", "a": "n/a", "b": "CAD 82,188 a year" }
+  ],
+  "source": "CMHC, Government of British Columbia",
+  "asOf": "October 2026"
+}

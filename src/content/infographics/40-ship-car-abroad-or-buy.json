@@ -1,0 +1,18 @@
+{
+  "article": "40-ship-car-abroad-or-buy",
+  "pillar": "RELOCATION",
+  "slug": "ship-car-abroad-or-buy",
+  "type": "stats",
+  "title": "Shipping a car abroad: the rules to check before any quote",
+  "subtitle": "Admissibility, deadlines and import charges that decide whether shipping beats selling.",
+  "items": [
+    { "value": "15 years", "label": "Canada bars most cars under this age", "note": "If built for a market other than the US or Mexico" },
+    { "value": "25 years", "label": "US safety-law exception for cars at least this old", "note": "Emission standards still apply" },
+    { "value": "14 days", "label": "UK: tell HMRC the car has arrived", "note": "Then vehicle approval before registering" },
+    { "value": "10%", "label": "Australia GST on an imported car", "note": "Import approval needed before shipping" },
+    { "value": "33%", "label": "Australia luxury car tax", "note": "On the amount above the threshold" },
+    { "value": "5%", "label": "Dubai customs tariff on the CIF value", "note": "Confirm vehicle-specific rules with the emirate" }
+  ],
+  "source": "CBSA, US Code, GOV.UK, ABF, UAE government portal",
+  "asOf": "December 2026"
+}

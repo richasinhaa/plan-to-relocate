@@ -1,0 +1,18 @@
+{
+  "article": "45-uk-skilled-worker-salary-threshold",
+  "pillar": "CAREER",
+  "slug": "uk-skilled-worker-salary-threshold",
+  "type": "stats",
+  "title": "UK Skilled Worker visa: the salary numbers to know",
+  "subtitle": "Only guaranteed basic pay counts. You need the floor or the going rate, whichever is higher.",
+  "items": [
+    { "value": "£41,700", "label": "General floor for most first-time applicants", "note": "Option A; not reduced for part-time work, in our reading" },
+    { "value": "£54,700", "label": "Going rate, programmers and software developers", "note": "Code 2134; pro-rated to your weekly hours" },
+    { "value": "£37,500", "label": "Floor for a relevant non-STEM PhD" },
+    { "value": "£33,400", "label": "Floor for new entrants and STEM PhDs" },
+    { "value": "January 1, 2027", "label": "Immigration Salary List closes to new certificates", "note": "Per HC 791" },
+    { "value": "£50,271", "label": "Needed to settle after five years", "note": "From January 27, 2027; otherwise the path is ten years" }
+  ],
+  "source": "GOV.UK, Appendix Skilled Worker, HC 791",
+  "asOf": "December 2026"
+}

@@ -1,0 +1,20 @@
+{
+  "article": "47-negotiate-relocation-package",
+  "pillar": "CAREER",
+  "slug": "negotiate-relocation-package",
+  "type": "checklist",
+  "title": "Relocation package: what to ask for, and get in writing",
+  "subtitle": "Price each item from quotes or official fee lists, and ask how each one is paid and taxed.",
+  "items": [
+    { "text": "Flights: one-way fares for every family member, plus pets" },
+    { "text": "Shipping and storage: a door-to-door move and storage for what stays behind" },
+    { "text": "Temporary housing and a home-finding trip to view homes and schools" },
+    { "text": "Rent deposit and advance rent, as an advance or a loan" },
+    { "text": "Visa and document fees, school fees and tax return help for the move year" },
+    { "text": "Each item's cap, and whether it is paid directly, reimbursed or as a lump sum" },
+    { "text": "Whether any of it is grossed up for tax, and the deadline for receipts" },
+    { "text": "Repayment terms if you leave early, and who pays for the move home" }
+  ],
+  "source": "GOV.UK, IRS, IRAS, Belastingdienst",
+  "asOf": "December 2026"
+}
