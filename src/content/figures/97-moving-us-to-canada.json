@@ -103,7 +103,7 @@
     },
     {
       "label": "OHIP waiting period and presence rule",
-      "quote": "be physically present for at least 153 of your first 183 days",
+      "quote": "physically present for at least 153 of your first 183 days",
       "value": "no wait; 153 of 183 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Ontario driving on out-of-province licence",
-      "quote": "Ontario lets you drive on a valid license from another state or country for [60 days]",
+      "quote": "drive on a valid license from another state or country for [60 days]",
       "value": "60 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.ontario.ca/page/exchange-out-province-drivers-licence",
@@ -203,7 +203,7 @@
     },
     {
       "label": "US filing extensions for taxpayers abroad",
-      "quote": "Living abroad on April 15 gives you an automatic extension to June 15, and Form 4868 can push filing to October 15",
+      "quote": "living abroad on April 15, you get an automatic extension to June 15, and with Form 4868 you can push filing to October 15",
       "value": "June 15 / October 15",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/us-citizens-and-resident-aliens-abroad",

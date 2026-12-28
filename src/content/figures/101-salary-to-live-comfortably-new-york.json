@@ -133,7 +133,7 @@
     },
     {
       "label": "NYC resident income tax rates",
-      "quote": "set city rates from 3.078% to 3.876%",
+      "quote": "run from 3.078% to 3.876%",
       "value": "3.078%–3.876%",
       "asOf": "2026-01-01",
       "sourceUrl": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
@@ -213,7 +213,7 @@
     },
     {
       "label": "NY security deposit cap",
-      "quote": "New York State law caps the security deposit at one month's rent",
+      "quote": "the security deposit can't exceed one month's rent",
       "value": "one month's rent",
       "asOf": "2026-12-21",
       "sourceUrl": "https://ag.ny.gov/publications/residential-tenants-rights-guide",

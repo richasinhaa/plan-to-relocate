@@ -33,7 +33,7 @@
     },
     {
       "label": "Registration confirmation time",
-      "quote": "You should usually hear within 5 days",
+      "quote": "You'll usually hear within 5 days",
       "value": "5 days",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
@@ -123,7 +123,7 @@
     },
     {
       "label": "NHS debt reporting threshold",
-      "quote": "unpaid NHS debts of £500 or more, outstanding for at least 2 months",
+      "quote": "NHS debts of £500 or more, outstanding for at least 2 months",
       "value": "£500; 2 months",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.nhs.uk/nhs-services/visiting-or-moving-to-england/visitors-from-outside-the-european-economic-area-eea/",
