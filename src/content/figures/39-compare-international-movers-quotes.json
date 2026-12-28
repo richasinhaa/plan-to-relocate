@@ -23,7 +23,7 @@
     },
     {
       "label": "Ontario written contract threshold",
-      "quote": "moving contracts over CAD 50 must be in writing",
+      "quote": "Moving contracts over CAD 50 must be in writing and list the mover's details, an itemized price list, the total, dates and payment terms, the province says.",
       "value": "CAD 50",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.ontario.ca/page/hiring-mover",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Ontario cooling-off period",
-      "quote": "carries a 10-day cooling-off period",
+      "quote": "Sign in person at home and you get a 10-day cooling-off period (section 43), starting once you hold your written copy.",
       "value": "10 days",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.ontario.ca/laws/statute/02c30",

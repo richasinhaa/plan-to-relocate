@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Work permit fee",
-      "quote": "charges CAD 155 (Canadian dollars) per person for a work permit",
+      "quote": "CAD 155 (Canadian dollars) per person for a work permit",
       "value": "CAD 155",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.cic.gc.ca/english/information/fees/fees.asp",
@@ -33,7 +33,7 @@
     },
     {
       "label": "IEC age range",
-      "quote": "which it mentions for people aged 18 to 35",
+      "quote": "which IRCC mentions for people aged 18 to 35",
       "value": "18 to 35",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/questions-answers-by-topic.asp?top=17",

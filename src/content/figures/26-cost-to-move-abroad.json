@@ -33,7 +33,7 @@
     },
     {
       "label": "UK priority visa services",
-      "quote": "The priority visa service adds £500, super priority £1,000",
+      "quote": "Super priority adds £1,000, and the priority visa service adds £500",
       "value": "£500 / £1,000",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Skilled Worker maintenance funds",
-      "quote": "[at least £1,270 in the bank](https://www.gov.uk/skilled-worker-visa/how-much-it-costs), held for 28 days in a row",
+      "quote": "[at least £1,270 in the bank](https://www.gov.uk/skilled-worker-visa/how-much-it-costs)",
       "value": "£1,270 for 28 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Canada economic PR fee",
-      "quote": "costs CAD 1,590 for the principal applicant and the same for a spouse or partner",
+      "quote": "you pay CAD 1,590 as principal applicant",
       "value": "CAD 1,590",
       "asOf": "2026-12-21",
       "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Canada PR dependent child fee",
-      "quote": "plus CAD 270 per dependent child",
+      "quote": "each dependent child adds CAD 270",
       "value": "CAD 270",
       "asOf": "2026-12-21",
       "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Canada work permit fee",
-      "quote": "A work permit is CAD 155 per person",
+      "quote": "Work permits cost CAD 155 per person",
       "value": "CAD 155",
       "asOf": "2026-12-21",
       "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Canada biometrics fee",
-      "quote": "Biometrics cost CAD 85 per person, or CAD 170 at most for a family",
+      "quote": "it's CAD 85 a person, capped at CAD 170 when a family applies together",
       "value": "CAD 85 / CAD 170",
       "asOf": "2026-12-21",
       "sourceUrl": "https://ircc.canada.ca/english/information/fees/fees.asp",
@@ -93,7 +93,7 @@
     },
     {
       "label": "UK adult passport renewal",
-      "quote": "an adult passport renewal is [£102 online](https://www.gov.uk/passport-fees) (£66.50 for a child)",
+      "quote": "renewing an adult passport online costs [£102](https://www.gov.uk/passport-fees)",
       "value": "£102 / £66.50",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/passport-fees",
@@ -103,7 +103,7 @@
     },
     {
       "label": "GRO certificate fee",
-      "quote": "[£12.50](https://www.gov.uk/order-copy-birth-death-marriage-certificate), or £38.50 for next-day priority",
+      "quote": "[£12.50](https://www.gov.uk/order-copy-birth-death-marriage-certificate)",
       "value": "£12.50 / £38.50",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/order-copy-birth-death-marriage-certificate",
@@ -113,7 +113,7 @@
     },
     {
       "label": "FCDO apostille fee",
-      "quote": "[£45 per paper document or £35 as an e-Apostille]",
+      "quote": "[£45 to apostille a paper document or £35 for an e-Apostille]",
       "value": "£45 / £35",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/get-document-legalised",
@@ -123,7 +123,7 @@
     },
     {
       "label": "FCDO apostille courier return",
-      "quote": "£42 per 1.5kg to anywhere outside Europe (£32 to most European countries)",
+      "quote": "£42 per 1.5kg outside Europe (£32 to most European countries)",
       "value": "£42 / £32",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/get-document-legalised",
@@ -143,7 +143,7 @@
     },
     {
       "label": "England tenancy deposit cap",
-      "quote": "caps a tenancy deposit at five weeks' rent where annual rent is under £50,000, six weeks between £50,000 and £100,000",
+      "quote": "more than five weeks' rent as a tenancy deposit where annual rent is under £50,000",
       "value": "5 / 6 weeks' rent",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/guidance/fees-you-can-charge-as-part-of-a-tenancy",
@@ -153,7 +153,7 @@
     },
     {
       "label": "England holding deposit cap",
-      "quote": "a holding deposit at one week's rent",
+      "quote": "a holding deposit tops out at one week's rent",
       "value": "1 week's rent",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/guidance/fees-you-can-charge-as-part-of-a-tenancy",
@@ -163,7 +163,7 @@
     },
     {
       "label": "England rent in advance limit",
-      "quote": "can then ask for at most one month in advance",
+      "quote": "one month in advance is the most they can ask",
       "value": "1 month",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/guidance/fees-you-can-charge-as-part-of-a-tenancy",
@@ -183,7 +183,7 @@
     },
     {
       "label": "UK average private rent",
-      "quote": "[average UK private rent at £1,415 a month in November 2026]",
+      "quote": "[average UK private rent was £1,415 a month]",
       "value": "£1,415",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2026",

@@ -63,7 +63,7 @@
     },
     {
       "label": "Medical test age",
-      "quote": "Everyone aged 18 or over needs a medical fitness certificate",
+      "quote": "everyone aged 18 or over needs a medical fitness certificate",
       "value": "18+",
       "asOf": "2026-12-23",
       "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Dubai Health premium turnaround",
-      "quote": "Its premium service returns results in 6 to 24 hours",
+      "quote": "Results come back in 6 to 24 hours with its premium service",
       "value": "6-24 hours",
       "asOf": "2026-12-23",
       "sourceUrl": "https://dubaihealth.ae/medical-fitness-centers",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Lost card reporting deadline",
-      "quote": "report the loss to ICP within 7 days",
+      "quote": "let ICP know within 7 days",
       "value": "7 days",
       "asOf": "2026-12-23",
       "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Change of details deadline",
-      "quote": "tell ICP within one month of the change",
+      "quote": "update ICP within one month of the change",
       "value": "1 month",
       "asOf": "2026-12-23",
       "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Early renewal window",
-      "quote": "possible up to six months before expiry",
+      "quote": "you can renew up to six months before expiry",
       "value": "6 months",
       "asOf": "2026-12-23",
       "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id",
@@ -183,7 +183,7 @@
     },
     {
       "label": "Overstay fine",
-      "quote": "overstaying fines are standardized at AED 50 a day",
+      "quote": "Overstaying fines are standardized at AED 50 a day",
       "value": "AED 50/day",
       "asOf": "2026-12-23",
       "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",

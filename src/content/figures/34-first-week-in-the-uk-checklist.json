@@ -53,7 +53,7 @@
     },
     {
       "label": "GP registration turnaround",
-      "quote": "usually within 5 days of the surgery receiving your details",
+      "quote": "usually hear back within 5 days of the surgery receiving your details",
       "value": "5 days",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Basic bank account duty",
-      "quote": "designated banks must offer a \"payment account with basic features\"",
+      "quote": "Designated banks must offer a \"payment account with basic features\"",
       "value": "statutory duty",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.legislation.gov.uk/uksi/2015/2038/regulation/22",

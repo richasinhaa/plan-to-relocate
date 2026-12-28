@@ -13,7 +13,7 @@
     },
     {
       "label": "GB wait after rabies blood sample",
-      "quote": "then a wait of 3 months from the sample date",
+      "quote": "followed by a wait of 3 months from the sample date",
       "value": "3 months",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.gov.uk/bring-pet-to-great-britain/print",
@@ -23,7 +23,7 @@
     },
     {
       "label": "GB health certificate entry window",
-      "quote": "must be used to enter within 10 days of being issued",
+      "quote": "has to be used to enter within 10 days of being issued",
       "value": "10 days",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.gov.uk/bring-pet-to-great-britain/print",

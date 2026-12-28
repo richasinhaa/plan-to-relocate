@@ -33,7 +33,7 @@
     },
     {
       "label": "UK 12-month bar on transferring relieved goods",
-      "quote": "you cannot lend, hire out, use as security or transfer them for 12 months after moving",
+      "quote": "for 12 months after moving you can't lend, hire out, use as security or transfer the goods",
       "value": "12 months",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Netherlands exemption claimed only by removal company",
-      "quote": "cannot file the declaration yourself",
+      "quote": "can't file the declaration yourself",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.douane.nl/en/private-individuals/moving-to-the-netherlands",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Canada 36-month employment exclusion from settler status",
-      "quote": "employment of 36 months or less is not a \"settler\" under the memorandum",
+      "quote": "employment of 36 months or less, you're not a \"settler\" under the memorandum",
       "value": "36 months",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Canada sufferance warehouse holding period",
-      "quote": "held in a sufferance warehouse for 40 days",
+      "quote": "Arrive after your goods, and they wait in a sufferance warehouse for 40 days",
       "value": "40 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Australia UPE concession ownership period",
-      "quote": "only if you have owned and used them for 12 months before leaving for Australia",
+      "quote": "only get the concession if you have owned and used them for 12 months before leaving for Australia",
       "value": "12 months",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.abf.gov.au/entering-and-leaving-australia/moving-to-australia/upe",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Australia shipment must be arranged before arrival",
-      "quote": "You must arrange the shipment before you arrive",
+      "quote": "The shipment has to be arranged before you arrive",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.abf.gov.au/entering-and-leaving-australia/moving-to-australia/upe",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Dubai customs tariff",
-      "quote": "is 5% of the CIF (cost, insurance and freight) value for most goods",
+      "quote": "is 5% of the CIF (cost, insurance and freight) value, according to the UAE government portal (page updated 28 Oct",
       "value": "5%",
       "asOf": "2026-12-21",
       "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/clearing-the-customs-and-paying-customs-duty",

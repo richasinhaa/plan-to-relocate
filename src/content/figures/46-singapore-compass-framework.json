@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "COMPASS pass mark",
-      "quote": "Forty points. That is the pass mark",
+      "quote": "Forty points. That's the pass mark",
       "value": "40 points",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Financial services floor 2027",
-      "quote": "from S$6,200 to S$6,600 in financial services",
+      "quote": "from S$6,200 to S$6,600 if you work in financial services",
       "value": "S$6,200 → S$6,600",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Small firm default",
-      "quote": "Firms with fewer than 25 PMETs get 10 points by default",
+      "quote": "If the firm has fewer than 25 PMETs, it gets 10 points by default on both.",
       "value": "25 PMETs / 10 points",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",

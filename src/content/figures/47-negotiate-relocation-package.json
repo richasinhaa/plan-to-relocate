@@ -23,7 +23,7 @@
     },
     {
       "label": "US supplemental wage withholding",
-      "quote": "the flat withholding rate on supplemental wages remains 22% (37% once supplemental wages paid to an employee in a calendar year exceed $1 million)",
+      "quote": "The flat withholding rate on supplemental wages remains 22% (37% once supplemental wages paid to an employee in a calendar year exceed $1 million)",
       "value": "22% / 37%",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.irs.gov/publications/p15b",
@@ -113,7 +113,7 @@
     },
     {
       "label": "NL border distance rule",
-      "quote": "lived more than 150 kilometers from the Dutch border for more than 16 of the previous 24 months",
+      "quote": "living more than 150 kilometers from the Dutch border for more than 16 of the previous 24 months",
       "value": "150 km; 16 of 24 months",
       "asOf": "2026-12-23",
       "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",

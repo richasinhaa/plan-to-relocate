@@ -13,7 +13,7 @@
     },
     {
       "label": "Work permit validity",
-      "quote": "a permit to recruit a worker from outside the UAE is valid for two years",
+      "quote": "A permit to recruit a worker from outside the UAE is valid for two years",
       "value": "two years",
       "asOf": "2026-10-19",
       "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Attested certificates needed for certain jobs",
-      "quote": "certain jobs need attested academic certificates",
+      "quote": "Certain jobs need attested academic certificates",
       "value": "rule",
       "asOf": "2026-09-24",
       "sourceUrl": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/preparing-to-work",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Entry permit validity and residence deadline",
-      "quote": "an entry permit is valid for two months from issue, and within one month of entering you must complete the procedures for a residence visa, which is valid for two years",
+      "quote": "an entry permit is valid for two months from issue, and within one month of entering you'll need to complete the procedures for a residence visa, which is valid for two years",
       "value": "2 months / 1 month / 2 years",
       "asOf": "2026-12-21",
       "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Medical fitness test age",
-      "quote": "Applicants aged 18 and over must pass a medical fitness test.",
+      "quote": "- **Medical test.** Applicants aged 18 and over must pass a medical fitness test, which, the portal says, covers HIV, hepatitis B, leprosy, syphilis and tuberculosis.",
       "value": "18+",
       "asOf": "2026-12-21",
       "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",
@@ -163,7 +163,7 @@
     },
     {
       "label": "Certified lease needed to sponsor dependants",
-      "quote": "The portal lists a certified housing lease contract, or proof that you own a home, among the documents for sponsoring dependants.",
+      "quote": "the portal lists a certified housing lease contract, or proof that you own a home, among the documents for sponsoring dependants",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa",
@@ -193,7 +193,7 @@
     },
     {
       "label": "UK licence valid until residence permit issued",
-      "quote": "you can drive on a UK photocard licence while your residence is being processed",
+      "quote": "you can drive on a UK photocard licence",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/safety-and-security",
@@ -223,7 +223,7 @@
     },
     {
       "label": "UAE does not tax salaries",
-      "quote": "the UAE does not tax salaries or wages",
+      "quote": "Salaries and wages aren't taxed in the UAE",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/guidance/living-in-the-united-arab-emirates",
@@ -233,7 +233,7 @@
     },
     {
       "label": "Tell HMRC via P85 when leaving for a full tax year",
-      "quote": "you must tell HMRC if you are going to work abroad full time for at least one full tax year",
+      "quote": "tell HMRC if you are going to work abroad full time for at least one full tax year",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.gov.uk/tax-right-retire-abroad-return-to-uk",
