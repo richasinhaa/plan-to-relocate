@@ -23,7 +23,7 @@
     },
     {
       "label": "Short-stay exception",
-      "quote": "only have to register once a stay passes three months",
+      "quote": "registration only kicks in once your stay passes three months, and then within the same",
       "value": "3 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://stadt.muenchen.de/service/info/hauptabteilung-ii-buergerangelegenheiten/1063475/",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Berlin services per appointment",
-      "quote": "one appointment can handle at most three services",
+      "quote": "One appointment covers three services at most",
       "value": "3 services",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/amt-fuer-buergerdienste/buergeraemter/artikel.244730.php",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Tax ID follow-up threshold",
-      "quote": "If nothing has arrived after three months",
+      "quote": "Nothing after three months?",
       "value": "3 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bzst.de/EN/Private_individuals/Tax_identification_number/FAQ/faq_tin_node.html",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Earliest deregistration",
-      "quote": "at the earliest one week before you leave",
+      "quote": "no earlier than one week before you leave",
       "value": "1 week",
       "asOf": "2026-12-27",
       "sourceUrl": "https://stadt.muenchen.de/service/info/wohnsitz-abmelden/1063486/",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Persons per deregistration form",
-      "quote": "up to four people per form",
+      "quote": "up to four people each",
       "value": "4 people",
       "asOf": "2026-12-27",
       "sourceUrl": "https://stadt.muenchen.de/service/info/wohnsitz-abmelden/1063486/",

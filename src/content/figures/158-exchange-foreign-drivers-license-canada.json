@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Ontario foreign license period",
-      "quote": "Ontario gives new residents 60 days",
+      "quote": "foreign license for 60 days in Ontario",
       "value": "60 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ontario.ca/page/exchange-out-province-drivers-licence",
@@ -13,7 +13,7 @@
     },
     {
       "label": "B.C. foreign license period",
-      "quote": "British Columbia and Alberta give 90",
+      "quote": "British Columbia and Alberta give you 90",
       "value": "90 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.icbc.com/driver-licensing/moving-bc/moving-from-another-country",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Ontario experience credit start",
-      "quote": "since July 1, 2026 you can get credit for up to one year",
+      "quote": "since July 1, 2026 you can be credited with up to one year",
       "value": "Up to 12 months, from 2026-07-01",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ontario.ca/page/exchange-out-province-drivers-licence",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Ontario G road test wait",
-      "quote": "wait at least 12 months before the G road test",
+      "quote": "at least 12 months before the G road test",
       "value": "12 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ontario.ca/page/exchange-out-province-drivers-licence",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Ontario residence declaration",
-      "quote": "Since May 11, 2026, applicants for a Class G license must declare",
+      "quote": "Since May 11, 2026, Class G applicants are asked to declare",
       "value": "From 2026-05-11",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ontario.ca/page/exchange-out-province-drivers-licence",
@@ -73,7 +73,7 @@
     },
     {
       "label": "B.C. GLP experience threshold",
-      "quote": "at least two years of driving on a full, non-learner license",
+      "quote": "Two years of driving on a full, non-learner license",
       "value": "2 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.icbc.com/driver-licensing/moving-bc/Proving-your-driving-experience",
@@ -83,7 +83,7 @@
     },
     {
       "label": "B.C. knowledge test pass mark",
-      "quote": "needing 40 of 50 correct",
+      "quote": "you need 40 of 50 correct",
       "value": "40/50",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.icbc.com/driver-licensing/moving-bc/moving-from-another-country",
@@ -103,7 +103,7 @@
     },
     {
       "label": "ICBC insurance experience credit",
-      "quote": "credits up to 15 years of driving experience",
+      "quote": "credits up to 15 years of experience",
       "value": "15 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.icbc.com/driver-licensing/moving-bc/moving-from-another-country",
@@ -123,7 +123,7 @@
     },
     {
       "label": "ICBC first two-year licence fee",
-      "quote": "non-learner drivers moving to B.C. costs CAD 31",
+      "quote": "CAD 31 for a first two-year license",
       "value": "CAD 31",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.icbc.com/driver-licensing/visit-dl-office/Fees",
@@ -133,7 +133,7 @@
     },
     {
       "label": "ICBC knowledge test fee",
-      "quote": "each knowledge test attempt costs $15",
+      "quote": "$15 per knowledge test attempt",
       "value": "CAD 15",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.icbc.com/driver-licensing/visit-dl-office/Fees",
@@ -143,7 +143,7 @@
     },
     {
       "label": "ICBC Class 5 road test fee",
-      "quote": "a Class 5 road test costs $50",
+      "quote": "$50 for a Class 5 road test",
       "value": "CAD 50",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.icbc.com/driver-licensing/visit-dl-office/Fees",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Alberta GDL experience threshold",
-      "quote": "Proof of two or more years is needed for a full Class 5 license",
+      "quote": "A full Class 5 license needs proof of two or more years",
       "value": "2 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.alberta.ca/exchange-non-alberta-licences",
@@ -163,7 +163,7 @@
     },
     {
       "label": "Alberta GDL course reduction",
-      "quote": "can cut the probation period by up to 6 months",
+      "quote": "can shorten the probation period by up to 6 months",
       "value": "6 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.alberta.ca/exchange-non-alberta-licences",

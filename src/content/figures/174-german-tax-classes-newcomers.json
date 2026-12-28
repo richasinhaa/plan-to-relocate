@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Tax ID follow-up after 3 months",
-      "quote": "If nothing has arrived three months after you register",
+      "quote": "Nothing three months after you register?",
       "value": "3 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bzst.de/EN/Private_individuals/Tax_identification_number/FAQ/faq_tin_node.html",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Example net pay",
-      "quote": "That leaves €32,337 a year, about €2,694.75 a month",
+      "quote": "You're left with €32,337 a year, about €2,694.75 a month",
       "value": "€32,337 / €2,694.75",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bmf-steuerrechner.de/jakarta.faces.resource/daten/xmls/Lohnsteuer2026.xml.xhtml",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Care rates",
-      "quote": "the payroll program applies 2.3% instead of 1.8% in Saxony",
+      "quote": "the payroll program uses 2.3% rather than 1.8%",
       "value": "1.8% / 2.3% Saxony; +0.6 childless; −0.25 per child",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bmf-steuerrechner.de/jakarta.faces.resource/daten/xmls/Lohnsteuer2026.xml.xhtml",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Church tax rates",
-      "quote": "puts it at 8% or 9% of wage and income tax, depending on the state",
+      "quote": "It's 8% or 9% of wage and income tax, depending on the state",
       "value": "8% or 9% by state",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bmf-steuerrechner.de/bl/bl2026/eingabeformbl2026.xhtml",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Church tax state split (third party)",
-      "quote": "lists 8% in Bavaria and Baden-Württemberg and 9% in the other states",
+      "quote": "lists 8% in Bavaria and Baden-Württemberg and 9% elsewhere",
       "value": "8% BY/BW; 9% elsewhere",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.test.de/FAQ-Kirchensteuer-Antworten-auf-Ihre-Fragen-4965421-0/",
@@ -123,7 +123,7 @@
     },
     {
       "label": "2027 ceilings",
-      "quote": "rises to €76,500 a year (€6,375 a month) in 2027",
+      "quote": "rises to €76,500 a year (€6,375 a month)",
       "value": "€76,500 health/care; €106,200 general pension",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638",
@@ -133,7 +133,7 @@
     },
     {
       "label": "2027 average additional rate",
-      "quote": "at 2.9% on October 30, 2026",
+      "quote": "at 2.9%, the same as 2026",
       "value": "2.9%",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Childless care surcharge 2027",
-      "quote": "says the childless surcharge rises from 0.6 to 0.9 percentage points on January 1, 2027",
+      "quote": "the childless surcharge goes up from 0.6 to 0.9 percentage points on January 1, 2027",
       "value": "0.9 points; +€150 a year in the example",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege",
@@ -153,7 +153,7 @@
     },
     {
       "label": "2027 reform proposals",
-      "quote": "proposes raising the basic allowance from €12,348 to €12,564 and the employee lump sum to €1,430",
+      "quote": "would raise the basic allowance from €12,348 to €12,564 and the employee lump sum to €1,430",
       "value": "€12,564 / €1,430 (pending)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Voluntary filing deadline",
-      "quote": "**December 31, 2030** for employees filing voluntarily",
+      "quote": "**December 31, 2030** if you're filing voluntarily",
       "value": "December 31, 2030",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.lfst.bayern.de/aktuelles/termine-und-fristen",
@@ -183,7 +183,7 @@
     },
     {
       "label": "Class change deadline",
-      "quote": "as long as they apply by November 30",
+      "quote": "as long as you apply by November 30",
       "value": "November 30",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.lfst.bayern.de/steuerinfos/haeufig-gestellte-fragen/lohnsteuerabzug-und-lohnsteuerermaessigung",

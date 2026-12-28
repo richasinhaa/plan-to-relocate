@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Residence outside UK",
-      "quote": "at least 12 consecutive months living outside the UK",
+      "quote": "you've lived outside the UK for at least 12 consecutive months before the move",
       "value": "12 consecutive months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
@@ -13,7 +13,7 @@
     },
     {
       "label": "Possession period",
-      "quote": "having each item in your possession for at least 6 months",
+      "quote": "owned each item for at least 6 months",
       "value": "6 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Import window",
-      "quote": "import within 12 months of coming to live here",
+      "quote": "bring it in within 12 months of coming to live here",
       "value": "12 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
@@ -33,7 +33,7 @@
     },
     {
       "label": "No lending or sale period",
-      "quote": "within 12 months of the date you moved",
+      "quote": "For 12 months from the date you moved",
       "value": "12 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Wedding gift limit",
-      "quote": "each wedding gift must be worth no more than £900 (GBP)",
+      "quote": "each wedding gift can be worth no more than £900 (GBP)",
       "value": "£900",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/guidance/transfer-of-residence-to-great-britain",
@@ -93,7 +93,7 @@
     },
     {
       "label": "NOVA deadline",
-      "quote": "tell HMRC within 14 days that the vehicle has arrived",
+      "quote": "tell HMRC within 14 days that it's arrived",
       "value": "14 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/importing-vehicles-into-the-uk",

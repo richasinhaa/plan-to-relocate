@@ -1,0 +1,152 @@
+{
+  "article": "164-social-insurance-number-newcomers-canada",
+  "date": "2026-12-28",
+  "voice": true,
+  "note": "Warmer, friendlier wording; same facts and figures.",
+  "replacements": [
+    {
+      "from": "A Social Insurance Number costs nothing, and if you walk into a Service Canada Centre with complete documents you leave with the number the same day. That makes it the easiest official task for a newcomer's first week, and the one that matters most if you are about to start a job: under Service Canada's rules, a newcomer must give an employer their SIN within three days of starting work or within three days of receiving it.",
+      "to": "Here's a welcome bit of news for your first week: getting a Social Insurance Number is free, and if you walk into a Service Canada Centre with complete documents, you'll walk out with your number that same day. It's probably the easiest official task you'll have, and if you're starting a job soon, it's the one that matters most: Service Canada's rules have newcomers give their employer their SIN within three days of starting work or within three days of receiving it."
+    },
+    {
+      "from": "The SIN is a 9-digit number you need to work in Canada or to get government programs and benefits, according to Service Canada's [apply page](https://www.canada.ca/en/employment-social-development/services/sin/apply.html) (modified July 15, 2026). This explainer is for permanent residents, work permit holders and international students applying for their first SIN. It is based on Service Canada pages read on December 27, 2026, and it doesn't cover SINs for children, deceased people's estates or people applying from outside Canada. For where the SIN fits among the other first-week tasks, see our [first week in Canada checklist](/relocation/first-week-in-canada-checklist/).",
+      "to": "According to Service Canada's [apply page](https://www.canada.ca/en/employment-social-development/services/sin/apply.html) (modified July 15, 2026), the SIN is a 9-digit number you'll need to work in Canada or to get government programs and benefits. This guide is for you if you're a permanent resident, work permit holder or international student applying for your first SIN. We based it on Service Canada pages we read on December 27, 2026, and we've left out SINs for children, deceased people's estates and people applying from outside Canada. Curious where the SIN sits among your other early tasks? Our [first week in Canada checklist](/relocation/first-week-in-canada-checklist/) lays it out."
+    },
+    {
+      "from": "Service Canada's [eligibility page](https://www.canada.ca/en/employment-social-development/services/sin/eligibility.html) (October 9, 2026) splits applicants into two groups, and the difference shows up in the number itself:",
+      "to": "There are two groups of applicants on Service Canada's [eligibility page](https://www.canada.ca/en/employment-social-development/services/sin/eligibility.html) (October 9, 2026), and the number itself tells you which one you're in:"
+    },
+    {
+      "from": "- **Permanent residents (and citizens):** the SIN is permanent and does not expire.\n- **Temporary residents:** you can apply if you hold a work or study permit that authorizes you to work. Your SIN starts with 9 and expires with your immigration document.",
+      "to": "- **Permanent residents (and citizens):** your SIN is yours for good and never expires.\n- **Temporary residents:** you can apply if your work or study permit lets you work. Your SIN begins with 9 and expires along with your immigration document."
+    },
+    {
+      "from": "The apply page adds that anyone aged 12 or older can apply for their own SIN, and that parents or legal guardians can apply for children. A visitor record only qualifies if it authorizes work.",
+      "to": "From age 12, you can apply for your own SIN, the apply page adds, and parents or legal guardians can apply on behalf of children. If you hold a visitor record, it only qualifies when it authorizes work."
+    },
+    {
+      "from": "Every applicant needs one primary document, which proves identity and status in Canada, and one secondary document. Service Canada's [required documents page](https://www.canada.ca/en/employment-social-development/services/sin/required-documents.html) (May 20, 2026) lists these:",
+      "to": "You'll bring two things: one primary document, proving your identity and status in Canada, and one secondary document. Here's what Service Canada's [required documents page](https://www.canada.ca/en/employment-social-development/services/sin/required-documents.html) (May 20, 2026) accepts:"
+    },
+    {
+      "from": "The secondary document must be valid and show your full legal name and date of birth: a passport from any country, a Canadian driver's license, a provincial or territorial ID card, or other Canadian government ID. For most newcomers, that means the passport.",
+      "to": "Your secondary document has to be valid and show your full legal name and date of birth: a passport from any country, a Canadian driver's license, a provincial or territorial ID card, or other Canadian government ID. For most newcomers, your passport does the job."
+    },
+    {
+      "from": "If your name differs between documents, for instance after marriage, bring a supporting document such as a marriage certificate or legal change-of-name document. All documents must be in English or French and must be valid.",
+      "to": "Does your name differ between documents, maybe after marriage? Then bring something that links them, like a marriage certificate or legal change-of-name document. All of it has to be in English or French and valid."
+    },
+    {
+      "from": "Service Canada offers three channels. Timings below come from its [status page](https://www.canada.ca/en/employment-social-development/services/sin/status.html) (June 2, 2026) and assume a complete application.",
+      "to": "There are three ways to apply. We took the timings below from Service Canada's [status page](https://www.canada.ca/en/employment-social-development/services/sin/status.html) (June 2, 2026), and they assume your application is complete."
+    },
+    {
+      "from": "**In person.** Service Canada asks you to request an appointment through its online service request form, then bring your originals. The apply page says that if the application is complete, you receive your SIN during the visit and don't leave your documents behind. For someone who arrived last week with a passport and a work permit, this is the quickest route.",
+      "to": "**In person.** First you request an appointment through Service Canada's online service request form, then you bring your originals along. With a complete application, the apply page says, you'll get your SIN during the visit and take your documents home with you. Just arrived last week with a passport and a work permit? This is your fastest route."
+    },
+    {
+      "from": "**Online.** You apply through Service Canada's [SIN online application](https://sin-nas.canada.ca/en/Sin/). The required documents page asks for clear digital copies of both sides of each document, showing the whole document including its borders. The apply page says online is the route for faster processing than mail. If more than 10 business days pass without your SIN, the status page says to contact the SIN Program.",
+      "to": "**Online.** Your application goes through Service Canada's [SIN online application](https://sin-nas.canada.ca/en/Sin/). The required documents page asks for clear digital copies of both sides of each document, showing the whole thing, borders included. Online is faster than mail, according to the apply page. And if more than 10 business days go by without your SIN, the status page suggests getting in touch with the SIN Program."
+    },
+    {
+      "from": "**By mail.** You send the application form (NAS2120) and your original documents to Service Canada's Social Insurance Registration Office, PO Box 7000, Bathurst NB E2A 4T1. Service Canada says it is not responsible for documents lost in the mail, which is a strong reason not to post a passport and permit you need. The contact point is after 25 business days.",
+      "to": "**By mail.** You post the application form (NAS2120) with your original documents to Service Canada's Social Insurance Registration Office, PO Box 7000, Bathurst NB E2A 4T1. Since Service Canada says it isn't responsible for documents lost in the mail, you may want to think twice before posting a passport and permit you rely on. Follow-up comes after 25 business days."
+    },
+    {
+      "from": "The apply page is blunt about errors: if you make a mistake or leave out a document, you can't edit the application. You submit a new one with every document again. Check, before you press submit, that the permit you upload carries the \"may work\" wording and that the names on both documents match.",
+      "to": "Here's the step that catches people out: once you've submitted, a mistake or missing document can't be fixed by editing. You'd have to send a brand-new application, with every document again. So before you hit submit, check that the permit you've uploaded carries the \"may work\" wording and that the names on both documents match."
+    },
+    {
+      "from": "Service Canada also says it can't give you your SIN over the phone, so don't expect a call center to read out a number from a pending application.",
+      "to": "And since Service Canada can't give out a SIN over the phone, a call center won't be able to read you a number from a pending application."
+    },
+    {
+      "from": "A SIN for a temporary resident starts with 9 and, per Service Canada's [temporary residents page](https://www.canada.ca/en/employment-social-development/services/sin/temporary-residents.html) (June 2, 2026), expires on the same date as your work permit, study permit or visitor record. Three situations follow from that:",
+      "to": "If you're a temporary resident, your SIN starts with 9 and expires on the same date as your work permit, study permit or visitor record, according to Service Canada's [temporary residents page](https://www.canada.ca/en/employment-social-development/services/sin/temporary-residents.html) (June 2, 2026). That leads to three situations:"
+    },
+    {
+      "from": "1. **You get a new permit with a new expiry date.** Update your SIN record so its expiry matches. The same applies if you change your name or need to correct an error.\n2. **You applied to extend your permit before it expired.** The page says that while you have maintained status you can keep working with your expired SIN until IRCC decides. Once you receive the extended SIN, destroy the old document, because it is no longer valid.\n3. **You become a permanent resident.** A change of status is listed as a reason to update your record. In our reading, this is what turns a 9-series number into a permanent one; Service Canada's eligibility page confirms that permanent residents' SINs do not expire.",
+      "to": "1. **You get a new permit with a new expiry date.** You'll update your SIN record so the expiry dates match. The same applies if you change your name or spot an error.\n2. **You applied to extend your permit before it expired.** While you're on maintained status, the page says, you can keep working with your expired SIN until IRCC decides. When your extended SIN arrives, the old document is no longer valid, so it's time to destroy it.\n3. **You become a permanent resident.** A change of status is one of the listed reasons to update your record. In our reading, that's how a 9-series number becomes a permanent one; the eligibility page confirms that permanent residents' SINs don't expire."
+    },
+    {
+      "from": "Employers have a duty here too. Service Canada's [Code of Practice](https://www.canada.ca/en/employment-social-development/services/sin/reports/code-of-practice.html) (March 24, 2026) tells employers to make sure employees whose SIN begins with 9 are authorized to work in Canada and to check the terms and conditions on the work permit before hiring. In our reading, that means payroll will want to see each new permit when the old one runs out.",
+      "to": "Your employer has a role here as well. Under Service Canada's [Code of Practice](https://www.canada.ca/en/employment-social-development/services/sin/reports/code-of-practice.html) (March 24, 2026), employers are asked to confirm that staff whose SIN begins with 9 are authorized to work in Canada and to look over the terms and conditions on the work permit before hiring. In our reading, payroll will want a copy of each new permit when your old one runs out."
+    },
+    {
+      "from": "Our guides to [getting a job in Canada from abroad](/career/job-in-canada-from-abroad/) and the [routes from a work permit to permanent residence](/relocation/canada-work-permit-to-permanent-residence/) cover the permits behind a 9-series number.",
+      "to": "For more on the permits behind a 9-series number, see our guides to [getting a job in Canada from abroad](/career/job-in-canada-from-abroad/) and the [routes from a work permit to permanent residence](/relocation/canada-work-permit-to-permanent-residence/)."
+    },
+    {
+      "from": "*Rules change often. Check the official page before you apply; this is general information, not immigration advice.*",
+      "to": "*Rules change often, so it's worth checking the official page before you apply; this is general information, not immigration advice.*"
+    },
+    {
+      "from": "You don't have to wait for the number before you start. The temporary residents page says you can begin working as soon as you apply.",
+      "to": "You don't have to wait for your number to start work. As the temporary residents page explains, you can begin as soon as you've applied."
+    },
+    {
+      "from": "The Code of Practice sets the timing on both sides:",
+      "to": "Here's how the Code of Practice sets the timing on each side:"
+    },
+    {
+      "from": "- **The employee** must give the SIN to the employer no later than three days after the start date. A newcomer who doesn't have it yet must provide it within three days of beginning work or within three days of receiving it.\n- **The employer** must request each new employee's SIN no more than three days after employment begins.\n- **Before hiring,** the employer should not ask for it. The Code of Practice tells employers not to ask for the SIN on a job application or during an interview, and Service Canada's protection page says your SIN is only required after hiring and once you earn income.",
+      "to": "- **You,** the employee, give your employer your SIN no later than three days after your start date. Don't have it yet? Then you pass it on within three days of beginning work or within three days of receiving it.\n- **Your employer** asks for every new employee's SIN no more than three days after employment begins.\n- **Before you're hired,** your employer shouldn't ask. The Code of Practice tells employers to keep SIN requests off job applications and out of interviews, and Service Canada's protection page says the SIN is only needed after hiring and once you're earning income."
+    },
+    {
+      "from": "So a job ad or recruiter asking for your SIN with your resume is out of line with federal guidance. In our view, treat that as a warning sign rather than a formality. Once you are on payroll, the SIN is how your income is reported for tax and benefits, and the government uses it to process your [first Canadian tax return](/money/first-canadian-tax-return-newcomer/). To see what a Canadian salary leaves after deductions, try our [take-home pay calculator](/tools/take-home-pay-calculator/).",
+      "to": "So a job ad or recruiter asking for your SIN along with your resume is out of step with federal guidance. In our view, treat that as a warning sign, not a formality. Once you're on payroll, your SIN is how your income gets reported for tax and benefits, and the government uses it to process your [first Canadian tax return](/money/first-canadian-tax-return-newcomer/). Want to know what a Canadian salary leaves you after deductions? Try our [take-home pay calculator](/tools/take-home-pay-calculator/)."
+    },
+    {
+      "from": "Service Canada no longer issues plastic SIN cards, according to the apply page. Depending on how you applied, your record is a confirmation letter or the number shown in My Service Canada Account. Its [protection page](https://www.canada.ca/en/employment-social-development/services/sin/protection.html) (May 20, 2026) says to share the number only when the law requires it, and lists who does need it:",
+      "to": "You won't get a plastic SIN card; Service Canada stopped issuing them, the apply page says. Depending on how you applied, your proof is a confirmation letter or the number in My Service Canada Account. Its [protection page](https://www.canada.ca/en/employment-social-development/services/sin/protection.html) (May 20, 2026) suggests sharing the number only when the law requires it, and lists who genuinely needs it:"
+    },
+    {
+      "from": "- **Employers,** to report your income for tax and social benefits.\n- **Financial institutions,** to report income such as interest and dividends.\n- **Government,** for tax returns, benefits and programs such as employment insurance, student loans and public pensions.",
+      "to": "- **Employers,** to report your income for tax and social benefits.\n- **Financial institutions,** to report income such as interest and dividends.\n- **Government,** for tax returns, benefits and programs like employment insurance, student loans and public pensions."
+    },
+    {
+      "from": "The same page lists situations where you don't have to give it, several of which newcomers meet in their first month:",
+      "to": "It also lists times you're not required to give it, and you'll likely run into several in your first month:"
+    },
+    {
+      "from": "- renting a home, including the application and lease negotiation;\n- applying for a credit card, mortgage or line of credit, or cashing a cheque;\n- signing up for phone, internet or cable (Hydro-Québec is the exception, because Quebec law requires it);\n- filling in a job application or requesting a credit report.",
+      "to": "- renting a home, from the application through lease negotiation;\n- applying for a credit card, mortgage or line of credit, or cashing a cheque;\n- signing up for phone, internet or cable (except Hydro-Québec, because Quebec law requires it);\n- filling in a job application or requesting a credit report."
+    },
+    {
+      "from": "Service Canada notes that a business asking for your SIN when it isn't required is \"strongly discouraged, but not illegal\". Its advice is to explain politely and offer other ID, such as a passport or driver's license. Landlords in particular ask for a lot from applicants with no Canadian history; our guide to [renting in Toronto as a newcomer](/housing/renting-in-toronto-newcomer/) covers what they can lawfully require.",
+      "to": "A business asking for your SIN when it isn't required is \"strongly discouraged, but not illegal\", Service Canada notes. Its suggestion is to explain politely and offer other ID instead, such as a passport or driver's license. Landlords especially tend to ask applicants with no Canadian history; our guide to [renting in Toronto as a newcomer](/housing/renting-in-toronto-newcomer/) covers what they're lawfully allowed to request."
+    },
+    {
+      "from": "At the bank, the protection page says financial institutions need your SIN to report income like interest and dividends for tax purposes; our [newcomer bank account comparison](/money/newcomer-bank-account-canada/) covers what you need to open an account. Once you have both, building a [Canadian credit history](/money/build-credit-canada-newcomer/) is the next long project, and the protection page lists requesting a credit report among the cases where you don't have to give your SIN.",
+      "to": "When you open a bank account, financial institutions need your SIN to report income like interest and dividends for tax, according to the protection page; our [newcomer bank account comparison](/money/newcomer-bank-account-canada/) explains what else you'll need. With both sorted, your next long project is a [Canadian credit history](/money/build-credit-canada-newcomer/), and requesting a credit report is one of the cases where the protection page says your SIN isn't required."
+    },
+    {
+      "from": "Service Canada's protection tips are practical: don't carry your confirmation letter in a wallet or bag, keep SIN documents locked away or on a password-protected device, shred papers that show the number, and never give it over the phone unless you placed the call and know it's legally required. If you think the number has been misused, Service Canada has a separate page on SIN fraud and data breaches.",
+      "to": "Service Canada's tips for keeping your number safe are practical: leave your confirmation letter out of your wallet or bag, keep SIN documents locked away or on a password-protected device, shred papers that show the number, and only share it by phone if you made the call and know it's legally required. Worried it's been misused? Service Canada has a separate page on SIN fraud and data breaches."
+    },
+    {
+      "from": "The SIN is one of several first-month tasks in our [newcomer to Canada series](/guides/moving-to-canada/), alongside a provincial health card and a bank account.",
+      "to": "Getting your SIN sits alongside a provincial health card and a bank account among the first-month tasks in our [newcomer to Canada series](/guides/moving-to-canada/)."
+    },
+    {
+      "from": "- A SIN is free; at a Service Canada Centre with complete documents you get it during the visit, online takes about 5 business days and mail about 20 (Service Canada, 2026).\n- Permanent residents bring a PR card or a COPR less than a year old; workers and students need a permit that says they may work, plus a passport as the second document.\n- Temporary residents get a SIN starting with 9 that expires with their permit; update the record when the permit is renewed or you become a permanent resident.\n- You can start a job as soon as you apply; give your employer the number within three days of starting work or of receiving it.\n- Landlords, phone companies and credit card applications don't require your SIN, and employers shouldn't ask for it before hiring.",
+      "to": "- A SIN is free; at a Service Canada Centre with complete documents you get it during the visit, online takes about 5 business days and mail about 20 (Service Canada, 2026).\n- As a permanent resident, bring a PR card or a COPR less than a year old; as a worker or student, bring a permit that says you may work, plus your passport as the second document.\n- Temporary residents get a SIN starting with 9 that expires with their permit; you'll update the record when the permit is renewed or you become a permanent resident.\n- You can start a job as soon as you apply; give your employer the number within three days of starting work or of receiving it.\n- Landlords, phone companies and credit card applications don't need your SIN, and employers shouldn't ask for it before hiring."
+    },
+    {
+      "from": "No. Service Canada's apply page, modified July 15, 2026, says there is no fee to apply for a SIN. That covers all three routes: online, by mail and in person. Be wary of websites that charge to submit a SIN application for you; the official online application runs on Service Canada's own site, and in-person appointments are requested through Service Canada.",
+      "to": "No. Service Canada's apply page, modified July 15, 2026, says there's no fee to apply for a SIN. That covers all three routes: online, by mail and in person. It's worth being wary of websites that charge to submit a SIN application for you; the official online application runs on Service Canada's own site, and in-person appointments are requested through Service Canada."
+    },
+    {
+      "from": "Service Canada's page for temporary residents says you can start working as soon as you apply, without waiting for the number. Under the SIN Code of Practice, a newcomer then has three days from receiving the SIN to give it to the employer. Your permit must still authorize the work you are doing; the SIN itself doesn't give you that right.",
+      "to": "Yes. Service Canada's page for temporary residents says you can start working as soon as you apply, without waiting for the number. Under the SIN Code of Practice, you then have three days from receiving the SIN to give it to your employer. Your permit still needs to authorize the work you're doing; the SIN itself doesn't give you that right."
+    },
+    {
+      "from": "Service Canada lists a change of immigration status, such as moving from temporary to permanent resident, as a reason to update your SIN record. Permanent residents' SINs do not expire. Bring your PR card or a Confirmation of Permanent Residence issued within the past year as your primary document when you make the update.",
+      "to": "Service Canada lists a change of immigration status, such as moving from temporary to permanent resident, as a reason to update your SIN record. Permanent residents' SINs don't expire. Bring your PR card or a Confirmation of Permanent Residence issued within the past year as your primary document when you update it."
+    },
+    {
+      "from": "No. Service Canada no longer issues plastic SIN cards. Online applicants can view or print the number in My Service Canada Account, and mail applicants receive a confirmation letter. Keep any SIN letter at home rather than in your wallet, as Service Canada advises, and use the online account when an employer or bank needs proof.",
+      "to": "No. Service Canada no longer issues plastic SIN cards. If you applied online, you can view or print the number in My Service Canada Account, and if you applied by mail, you'll get a confirmation letter. Service Canada suggests keeping any SIN letter at home rather than in your wallet, and the online account is handy when an employer or bank needs proof."
+    }
+  ]
+}

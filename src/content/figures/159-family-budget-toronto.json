@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Vacant 2-bed rent, City of Toronto",
-      "quote": "CAD 2,063 on average across all units, but CAD 2,445 for units that were vacant",
+      "quote": "CAD 2,063 averaged over all units, yet CAD 2,445",
       "value": "2,063 avg / 2,445 vacant",
       "asOf": "2026-10-01",
       "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
@@ -13,7 +13,7 @@
     },
     {
       "label": "Vacant 3-bed rent, City of Toronto",
-      "quote": "CAD 2,363 on average, against CAD 3,015 for vacant units",
+      "quote": "CAD 2,363 on average, against CAD 3,015 for vacant ones",
       "value": "2,363 avg / 3,015 vacant",
       "asOf": "2026-10-01",
       "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Rented condo 2- and 3-bed rent",
-      "quote": "CAD 2,880 for a two-bedroom and CAD 3,286 for three bedrooms or more",
+      "quote": "a two-bedroom averaged CAD 2,880, and three bedrooms or more CAD 3,286",
       "value": "2,880 / 3,286",
       "asOf": "2026-10-01",
       "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Vacant 3-bed rent by area",
-      "quote": "averaged CAD 2,736 in Scarborough (zones 10 to 12) against CAD 3,916",
+      "quote": "averaged CAD 2,736 in Scarborough (zones 10 to 12) but CAD 3,916",
       "value": "2,736 / 3,916",
       "asOf": "2026-10-01",
       "sourceUrl": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx?rev=47f53718-bcfd-4c87-964d-387bbe9440fb",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Ontario average CWELCC fee",
-      "quote": "putting the provincial average at CAD 19 a day",
+      "quote": "brought the provincial average to CAD 19 a day",
       "value": "CAD 19/day",
       "asOf": "2026-10-23",
       "sourceUrl": "https://www.ontario.ca/page/canada-ontario-early-years-and-child-care-agreement",
@@ -63,7 +63,7 @@
     },
     {
       "label": "CWELCC enrolled share",
-      "quote": "93% of licensed spaces for children aged 0 to 5 were in enrolled programs as of June 2026",
+      "quote": "as of June 2026, 93% of licensed spaces for ages 0 to 5 were",
       "value": "93%",
       "asOf": "2026-06-30",
       "sourceUrl": "https://www.ontario.ca/page/canada-ontario-early-years-and-child-care-agreement",
@@ -73,7 +73,7 @@
     },
     {
       "label": "TELCCS school-age fees",
-      "quote": "charges CAD 29.52 a day for school-age care during the school year and CAD 41.02",
+      "quote": "charges CAD 29.52 a day for school-age care in term time and CAD 41.02",
       "value": "29.52 / 41.02 per day",
       "asOf": "2026-05-15",
       "sourceUrl": "https://www.toronto.ca/community-people/children-parenting/children-programs-activities/licensed-child-care/toronto-early-learning-and-child-care-services/early-learning-child-care-centres/",
@@ -83,7 +83,7 @@
     },
     {
       "label": "School-age care monthly cost",
-      "quote": "put care for an eight-year-old at **CAD 623 a month**",
+      "quote": "care for an eight-year-old runs **CAD 623 a month**",
       "value": "CAD 623/month (2025)",
       "asOf": "2025-11-30",
       "sourceUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/52182614-1f0b-42be-aca4-3f86dc8e004c/resource/6e6502dc-e5e8-4540-8cd4-42b56f2a414e/download/2025-income-scenarios-with-canada-mortgage-and-housing-corporation-average-rent.xlsx",
@@ -103,7 +103,7 @@
     },
     {
       "label": "TTC Adult 12-Month Pass",
-      "quote": "The Adult 12-Month Pass costs CAD 143 a month",
+      "quote": "the Adult 12-Month Pass costs CAD 143 a month",
       "value": "CAD 143/month",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
@@ -113,7 +113,7 @@
     },
     {
       "label": "TTC adult PRESTO fare and cap",
-      "quote": "At the CAD 3.30 PRESTO fare that caps at CAD 155.10",
+      "quote": "With the CAD 3.30 PRESTO fare, that tops out at CAD 155.10",
       "value": "3.30 fare; 47-fare cap",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ttc.ca/Fares-and-passes",
@@ -123,7 +123,7 @@
     },
     {
       "label": "OEB tiered price",
-      "quote": "the Tiered price is 11.2¢ per kWh for the first 1,000 kWh",
+      "quote": "the Tiered price is 11.2¢ per kWh for your first 1,000 kWh",
       "value": "11.2¢/kWh",
       "asOf": "2026-11-01",
       "sourceUrl": "https://www.oeb.ca/consumer-information-and-protection/electricity-rates",
@@ -153,7 +153,7 @@
     },
     {
       "label": "CCB two-child upper reduction",
-      "quote": "CAD 6,022 plus 5.7% of the income over CAD 82,847",
+      "quote": "CAD 6,022 plus 5.7% of whatever you earn over CAD 82,847",
       "value": "6,022 + 5.7%",
       "asOf": "2026-07-01",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",

@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Length of compulsory schooling",
-      "quote": "nine years of full-time school, ten in Berlin, Brandenburg, Bremen and Thüringen",
+      "quote": "nine years of full-time school, or ten in Berlin, Brandenburg, Bremen and Thüringen",
       "value": "9 years (10 in four states)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.kmk.org/fileadmin/Dateien/pdf/Eurydice/EN/organisation_and_governance.pdf",
@@ -13,7 +13,7 @@
     },
     {
       "label": "School start cutoff window",
-      "quote": "cutoff date that each state sets between June 30 and September 30",
+      "quote": "cutoff date each state sets between June 30 and September 30",
       "value": "June 30 to September 30",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.kmk.org/fileadmin/Dateien/pdf/Eurydice/EN/primary_education.pdf",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Berlin welcome class duration",
-      "quote": "Older children normally stay for up to one year",
+      "quote": "Older children usually stay for up to one year",
       "value": "Up to 1 year",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.berlin.de/sen/bjf/gefluechtete/elternbooklet_neuzugewanderte_en.pdf",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Berlin first-language lessons",
-      "quote": "two extra hours a week in the child's first language",
+      "quote": "two extra hours a week in your child's first language",
       "value": "2 hours/week",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.berlin.de/sen/bjf/gefluechtete/elternbooklet_neuzugewanderte_en.pdf",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Bavaria Deutschklassen duration",
-      "quote": "usually ends after one school year and at the latest after two",
+      "quote": "Most children leave after one school year, and two at the latest",
       "value": "1 year, max 2",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.km.bayern.de/lernen/unterstuetzung/integration",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Bavaria grades 5-6 Deutschklassen start",
-      "quote": "since the 2024/2025 school year",
+      "quote": "Since the 2024/2025 school year",
       "value": "2024/2025",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.km.bayern.de/lernen/unterstuetzung/integration",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Kita entitlement start",
-      "quote": "from their first birthday since August 1, 2013",
+      "quote": "Since August 1, 2013, section 24 of Book VIII of the Social Code (SGB VIII) has given every child a legal right to early education in a Kita or with a childminder from their first birthday",
       "value": "From age 1 (since Aug 1, 2013)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bildungsserver.de/rechtsanspruch-auf-kindertagesbetreuung-1850-de.html",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Kita contribution staggering",
-      "quote": "staggered, for example by income or number of children, since August 1, 2019",
+      "quote": "since August 1, 2019, has to be staggered, for instance by income or number of children",
       "value": "Since August 1, 2019",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.kmk.org/fileadmin/Dateien/pdf/Eurydice/EN/funding.pdf",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Berlin Kita meal contribution",
-      "quote": "who pay only €23 (EUR) a month toward lunch",
+      "quote": "who pay just €23 (EUR) a month toward lunch",
       "value": "€23/month",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/",

@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "No fee",
-      "quote": "A Social Insurance Number costs nothing",
+      "quote": "getting a Social Insurance Number is free",
       "value": "$0",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/apply.html",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Online follow-up point",
-      "quote": "If more than 10 business days pass without your SIN",
+      "quote": "if more than 10 business days go by without your SIN",
       "value": "10 business days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/status.html",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Mail follow-up point",
-      "quote": "The contact point is after 25 business days",
+      "quote": "Follow-up comes after 25 business days",
       "value": "25 business days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/status.html",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Minimum age to apply",
-      "quote": "anyone aged 12 or older can apply for their own SIN",
+      "quote": "From age 12, you can apply for your own SIN",
       "value": "12",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/employment-social-development/services/sin/apply.html",

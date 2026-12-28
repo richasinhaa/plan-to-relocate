@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Physical presence minimum",
-      "quote": "at least 1,095 days in the five years before they sign",
+      "quote": "1,095 days: that's how long you'll need to have been physically present in Canada in the five years",
       "value": "1,095 days in 5 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
@@ -13,7 +13,7 @@
     },
     {
       "label": "Minimum days as PR",
-      "quote": "at least 730 of those days must be as a permanent resident",
+      "quote": "at least 730 of those days have to be as a permanent resident",
       "value": "730 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Language/test age band",
-      "quote": "Both apply only to applicants aged 18 to 54 on the day they sign",
+      "quote": "These two only apply if you're 18 to 54 on the day you sign",
       "value": "18 to 54",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Test attempts and window",
-      "quote": "You get three chances to pass, and an invitation to the online test gives you 30 days",
+      "quote": "You have three chances to pass, and once you're invited to the online test, you have 30 days",
       "value": "3 attempts, 30 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/test/how-it-works.html",
@@ -113,7 +113,7 @@
     },
     {
       "label": "First return deadline example",
-      "quote": "someone who arrived in 2026 has until April 30, 2027 for the 2026 return",
+      "quote": "arrive in 2026, and your 2026 return is due by April 30, 2027",
       "value": "April 30, 2027",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",

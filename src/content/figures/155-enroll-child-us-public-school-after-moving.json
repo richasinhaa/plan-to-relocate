@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Plyler v. Doe decision date",
-      "quote": "decided June 15, 1982",
+      "quote": "on June 15, 1982",
       "value": "June 15, 1982",
       "asOf": "2026-12-27",
       "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep457/usrep457202/usrep457202.pdf",
@@ -83,7 +83,7 @@
     },
     {
       "label": "NYC kindergarten cutoff",
-      "quote": "children can start kindergarten in the calendar year they turn five",
+      "quote": "kindergarten can start in the calendar year your child turns five",
       "value": "calendar year of 5th birthday",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.schools.nyc.gov/enrollment/enrollment-help/new-students",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Seattle kindergarten cutoff",
-      "quote": "a child who is 5 by August 31 can enroll in kindergarten",
+      "quote": "a child who's 5 by August 31 can enroll in kindergarten",
       "value": "5 by August 31",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.seattleschools.org/enroll/",
@@ -103,7 +103,7 @@
     },
     {
       "label": "California kindergarten cutoff",
-      "quote": "five years of age on or before September 1",
+      "quote": "five years old on or before September 1",
       "value": "September 1",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.cde.ca.gov/ci/gs/em/kinderinfo.asp",
@@ -113,7 +113,7 @@
     },
     {
       "label": "California TK window",
-      "quote": "fifth birthday between September 2 and December 2",
+      "quote": "fifth birthday falls between September 2 and December 2",
       "value": "Sept 2 to Dec 2",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.cde.ca.gov/ci/gs/em/kinderinfo.asp",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Fairfax kindergarten cutoff",
-      "quote": "turn five on or before September 30",
+      "quote": "turning five on or before September 30",
       "value": "September 30",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.fcps.edu/registration",
@@ -133,7 +133,7 @@
     },
     {
       "label": "EL parent notice deadline",
-      "quote": "not later than 30 days after the beginning of the school year",
+      "quote": "no later than 30 days after the school year begins",
       "value": "30 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap70-subchapI-partA-subpart1-sec6312.htm",

@@ -13,7 +13,7 @@
     },
     {
       "label": "Employment exclusion threshold",
-      "quote": "employment of 36 months or less",
+      "quote": "a job of 36 months or less",
       "value": "36 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Wedding exemption window",
-      "quote": "married within three months before arriving or will marry within three months after",
+      "quote": "if you married within three months before arriving or will within three months after",
       "value": "3 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-2-1-eng.html",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Alcohol import ages",
-      "quote": "18 in Alberta, Manitoba and Quebec and 19 elsewhere",
+      "quote": "18 in Alberta, Manitoba and Quebec, 19 everywhere else",
       "value": "18 / 19",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.cbsa-asfc.gc.ca/travel-voyage/declare-eng.html",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Maximum storage extension",
-      "quote": "extended to a maximum of four years",
+      "quote": "can stretch to a maximum of four years",
       "value": "4 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d4/d4-1-7-eng.html",
@@ -93,7 +93,7 @@
     },
     {
       "label": "E44 claim window",
-      "quote": "claimed within 30 calendar days",
+      "quote": "you have 30 calendar days to claim the goods",
       "value": "30 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d4/d4-1-5-eng.html",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Retention period",
-      "quote": "sell or otherwise dispose of within 12 months",
+      "quote": "Sell or otherwise part with goods imported under 9807.00.00 within 12 months",
       "value": "12 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/00/ch98-eng.html",
@@ -113,7 +113,7 @@
     },
     {
       "label": "RIV age threshold",
-      "quote": "Most vehicles less than 15 years old",
+      "quote": "Most vehicles under 15 years old",
       "value": "15 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Air conditioning excise tax",
-      "quote": "pay a CAD $100 excise tax",
+      "quote": "a CAD $100 excise tax",
       "value": "CAD 100",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Vehicle sale restriction for settlers",
-      "quote": "cannot be sold for up to 12 months after arrival",
+      "quote": "can't be sold for up to 12 months after arrival",
       "value": "up to 12 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Currency reporting threshold",
-      "quote": "CAN$10,000 or more must be declared on arrival",
+      "quote": "worth CAN$10,000 or more?",
       "value": "CAN$10,000",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.cbsa-asfc.gc.ca/travel-voyage/declare-eng.html",

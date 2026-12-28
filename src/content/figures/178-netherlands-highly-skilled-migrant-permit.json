@@ -53,7 +53,7 @@
     },
     {
       "label": "2027 overview page update",
-      "quote": "the IND says the overview page will show the new amounts from January 1, 2027",
+      "quote": "from January 1, 2027, the IND says, its overview page will show the new amounts",
       "value": "overview updated Jan 1, 2027",
       "asOf": "2026-12-27",
       "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Recognition fee",
-      "quote": "is €5,080, or €2,539 for small businesses",
+      "quote": "at €5,080, or €2,539 for small businesses",
       "value": "€5,080 / €2,539 (2026)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Register update frequency",
-      "quote": "The IND updates the register once a month",
+      "quote": "the IND only updates the register once a month",
       "value": "monthly",
       "asOf": "2026-12-27",
       "sourceUrl": "https://ind.nl/en/public-register-recognised-sponsors",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Blue Card recognized sponsor decision period",
-      "quote": "has a 30-day decision period",
+      "quote": "the decision period is 30 days",
       "value": "30 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://ind.nl/en/residence-permits/work/european-blue-card-residence-permit",
@@ -163,7 +163,7 @@
     },
     {
       "label": "HSM application fee 2026",
-      "quote": "The highly skilled migrant application fee is €423 in 2026",
+      "quote": "In 2026, the highly skilled migrant application fee is €423",
       "value": "€423 (2026)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Fee increase 2027",
-      "quote": "fees rise by 3.6% from January 1, 2027",
+      "quote": "Fees go up by 3.6% from January 1, 2027",
       "value": "3.6%",
       "asOf": "2026-12-27",
       "sourceUrl": "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
@@ -183,7 +183,7 @@
     },
     {
       "label": "HSM decision period",
-      "quote": "The IND must decide within 90 days",
+      "quote": "The IND has 90 days to decide",
       "value": "90 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
@@ -193,7 +193,7 @@
     },
     {
       "label": "MVV embassy visit window",
-      "quote": "you have three months to visit the Dutch embassy",
+      "quote": "you have three months to pick up the visa sticker",
       "value": "3 months; MVV valid 90 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
@@ -203,7 +203,7 @@
     },
     {
       "label": "Biometrics appointment window",
-      "quote": "within two weeks of that decision",
+      "quote": "Within two weeks of that decision",
       "value": "2 weeks",
       "asOf": "2026-12-27",
       "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
@@ -233,7 +233,7 @@
     },
     {
       "label": "Job search period",
-      "quote": "the IND gives six months if you've held the permit for two years",
+      "quote": "six months if you've held the permit for two years",
       "value": "3 months; 6 months after 2 years (from May 22, 2026)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",

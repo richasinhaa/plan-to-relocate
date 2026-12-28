@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "OHIP waiting period",
-      "quote": "there is no longer a waiting period",
+      "quote": "there's no longer a waiting period",
       "value": "None",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
@@ -13,7 +13,7 @@
     },
     {
       "label": "OHIP physical presence test",
-      "quote": "at least 153 of the first 183 days",
+      "quote": "at least 153 of your first 183 days",
       "value": "153 of first 183 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
@@ -33,7 +33,7 @@
     },
     {
       "label": "OHIP absence limit",
-      "quote": "more than 212 days in any 12-month period",
+      "quote": "more than 212 days outside Ontario in any 12-month period",
       "value": "212 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
@@ -43,7 +43,7 @@
     },
     {
       "label": "OHIP appeal deadline",
-      "quote": "within 30 days of the committee's written decision",
+      "quote": "within 30 days of its written decision",
       "value": "30 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
@@ -53,7 +53,7 @@
     },
     {
       "label": "MSP wait period",
-      "quote": "the balance of the month in which you establish residence, plus two months",
+      "quote": "the rest of the month in which you establish residence, plus two months",
       "value": "Balance of month + 2 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp/bc-residents/eligibility-and-enrolment/how-to-enrol",
@@ -83,7 +83,7 @@
     },
     {
       "label": "AHCIP application window from abroad",
-      "quote": "provided you apply within three months",
+      "quote": "as long as you apply within three months",
       "value": "3 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.alberta.ca/ahcip-moving-to-alberta",
@@ -93,7 +93,7 @@
     },
     {
       "label": "AHCIP temporary resident document validity",
-      "quote": "at least 6 months left before it expires",
+      "quote": "at least 6 months before it expires",
       "value": "6 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.alberta.ca/ahcip-temporary-residents",
@@ -103,7 +103,7 @@
     },
     {
       "label": "AHCIP temporary resident intended stay",
-      "quote": "intend to stay at least 12 consecutive months",
+      "quote": "planning to stay at least 12 consecutive months",
       "value": "12 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.alberta.ca/ahcip-temporary-residents",
@@ -113,7 +113,7 @@
     },
     {
       "label": "AHCIP coverage extension",
-      "quote": "a first extension of cover of up to 90 days",
+      "quote": "extend your cover once, by up to 90 days",
       "value": "90 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.alberta.ca/ahcip-temporary-residents",
@@ -133,7 +133,7 @@
     },
     {
       "label": "OHIP+ drug count",
-      "quote": "covers more than 5,900 medications",
+      "quote": "pays for more than 5,900 medications",
       "value": "5,900+ medications",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ontario.ca/page/learn-about-ohip-plus",
@@ -153,7 +153,7 @@
     },
     {
       "label": "IRCC wait warning",
-      "quote": "wait up to 3 months for public cover",
+      "quote": "may take up to 3 months to start",
       "value": "Up to 3 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/new-life-canada/health-care/universal-system.html",

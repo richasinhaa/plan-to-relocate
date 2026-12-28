@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Berlin median asking rent 2025",
-      "quote": "median asking rent of €15.78 (EUR) per square meter",
+      "quote": "median asking rent was €15.78 (EUR) per square meter",
       "value": "€15.78/m² net cold (2025)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ibb.de/media/dokumente/publikationen/berliner-wohnungsmarkt/wohnungsmarktbericht/2025/ibb-housing-market-report-2025.pdf",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Mietspiegel weighted median",
-      "quote": "puts the weighted median at €7.71 per square meter net cold",
+      "quote": "a weighted median of €7.71 per square meter net cold",
       "value": "€7.71/m² (Sept 1, 2025)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://mietspiegel.berlin.de/wp-content/uploads/2026/07/260707-Mietspiegeldokumentation-Berlin-2026.pdf",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Basic tax-free allowance 2026",
-      "quote": "leaves the first €12,348 of taxable income tax-free",
+      "quote": "your first €12,348 of taxable income is tax-free",
       "value": "€12,348 (2026)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.recht.bund.de/bgbl/1/2024/449/regelungstext.pdf?__blob=publicationFile&v=1",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Solidarity surcharge threshold",
-      "quote": "exceeds €20,350 for a single person or €40,700",
+      "quote": "tops €20,350 for a single person or €40,700",
       "value": "€20,350 / €40,700 income tax",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.recht.bund.de/bgbl/1/2024/449/regelungstext.pdf?__blob=publicationFile&v=1",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Health contribution and average add-on 2026",
-      "quote": "general rate of 14.6% plus an average fund add-on of 2.9% for 2026",
+      "quote": "general rate of 14.6% plus an average fund add-on of 2.9%",
       "value": "14.6% + 2.9%",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesgesundheitsministerium.de/beitraege",
@@ -153,7 +153,7 @@
     },
     {
       "label": "2027 contribution ceilings",
-      "quote": "health contribution ceiling rises to €76,500 and the pension ceiling to €106,200",
+      "quote": "a health contribution ceiling of €76,500 and a pension ceiling of €106,200",
       "value": "€76,500 / €106,200 (2027)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/beitragsbemessungsgrenzen-2027-2454638",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Proposed 2027 tax-free amount",
-      "quote": "would raise the tax-free amount to €12,564 and the employee allowance to €1,430",
+      "quote": "would lift the tax-free amount to €12,564 and the employee allowance to €1,430",
       "value": "€12,564 / €1,430 (bill)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundestag.de/presse/hib/kurzmeldungen-1221672",
@@ -223,7 +223,7 @@
     },
     {
       "label": "Deutschlandticket price 2027",
-      "quote": "The Deutschlandticket costs €66.80 a month from January 1, 2027",
+      "quote": "From January 1, 2027, the Deutschlandticket costs €66.80 a month",
       "value": "€66.80/month (2027)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/115/index.php",
@@ -253,7 +253,7 @@
     },
     {
       "label": "Berlin Kita meal contribution",
-      "quote": "pay only a €23 monthly contribution toward lunch",
+      "quote": "you pay just a €23 monthly contribution toward lunch",
       "value": "€23/month",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.berlin.de/sen/jugend/familie-und-kinder/kindertagesbetreuung/kita-gutschein/",

@@ -13,7 +13,7 @@
     },
     {
       "label": "Self-employed filing deadline",
-      "quote": "the filing deadline is June 15",
+      "quote": "you have until June 15 to file",
       "value": "June 15",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Assessment times online vs paper",
-      "quote": "generally assessed within 2 weeks and paper returns within 8 to 12 weeks",
+      "quote": "generally assessed within 2 weeks, and paper ones within 8 to 12 weeks",
       "value": "2 weeks / 8-12 weeks",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
@@ -103,7 +103,7 @@
     },
     {
       "label": "TFSA 2026 dollar limit",
-      "quote": "sets the dollar limit for 2026 at CAD 7,000",
+      "quote": "For 2026, the dollar limit is CAD 7,000",
       "value": "CAD 7,000",
       "asOf": "2026-02-20",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html",
@@ -113,7 +113,7 @@
     },
     {
       "label": "TFSA non-resident contribution tax",
-      "quote": "contributions while you are a non-resident are taxed at 1% a month",
+      "quote": "while you're a non-resident, contributions are taxed at 1% a month",
       "value": "1% a month",
       "asOf": "2026-02-20",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html",
@@ -123,7 +123,7 @@
     },
     {
       "label": "RRSP 2026 annual limit",
-      "quote": "which is CAD 33,810 for 2026",
+      "quote": "CAD 33,810 for 2026",
       "value": "CAD 33,810",
       "asOf": "2026-11-17",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
@@ -143,7 +143,7 @@
     },
     {
       "label": "RRSP overcontribution buffer",
-      "quote": "Contributions more than CAD 2,000 over your limit are taxed at 1% a month",
+      "quote": "Go more than CAD 2,000 over your limit, and the excess is taxed at 1% a month",
       "value": "CAD 2,000; 1% a month",
       "asOf": "2026-11-17",
       "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",

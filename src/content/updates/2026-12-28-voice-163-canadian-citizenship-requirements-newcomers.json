@@ -1,0 +1,172 @@
+{
+  "article": "163-canadian-citizenship-requirements-newcomers",
+  "date": "2026-12-28",
+  "voice": true,
+  "note": "Warmer, friendlier wording; same facts and figures.",
+  "replacements": [
+    {
+      "from": "Most newcomers can apply for Canadian citizenship once they have been physically present in Canada for at least 1,095 days in the five years before they sign the application, and at least 730 of those days must be as a permanent resident. That is the core of the Canadian citizenship requirements on IRCC's [eligibility page](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html) (last modified April 21, 2026), and it is why people who worked or studied in Canada before getting permanent residence can often apply sooner than three years after landing.",
+      "to": "For most newcomers, the big milestone is 1,095 days: that's how long you'll need to have been physically present in Canada in the five years before you sign your citizenship application, and at least 730 of those days have to be as a permanent resident. It's the core of the Canadian citizenship requirements on IRCC's [eligibility page](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility.html) (last modified April 21, 2026). And if you worked or studied here before getting permanent residence, it often means you can apply sooner than three years after landing."
+    },
+    {
+      "from": "The other conditions are shorter to state: filed tax returns where you had to, language proof and a citizenship test if you are 18 to 54, a fee, and no prohibition such as a current criminal charge. We cover each below, along with how dual citizenship works.",
+      "to": "Everything else is a shorter list: tax returns filed where you had to file them, language proof and a citizenship test if you're 18 to 54, a fee, and no prohibition such as a current criminal charge. We'll walk through each, plus how dual citizenship works."
+    },
+    {
+      "from": "This explainer is for adult permanent residents planning their application, with a short note on children. It summarizes IRCC's published rules as we read them on December 27, 2026. It doesn't cover proof of citizenship for people born to Canadian parents abroad, the Crown servant rules in any detail, or how an officer weighs an individual file. It is general information, not immigration advice.",
+      "to": "If you're an adult permanent resident getting ready to apply, this is for you, with a short note on children. It sums up IRCC's published rules as we read them on December 27, 2026. Proof of citizenship for people born abroad to Canadian parents, the Crown servant rules in detail and how an officer weighs a particular file are outside what we cover. Please treat it as general information, not immigration advice."
+    },
+    {
+      "from": "Your eligibility period is the five years immediately before the date you sign the application. IRCC counts days of physical presence inside that window, not years since landing. Two numbers matter:",
+      "to": "The five years right before the day you sign make up your eligibility period. Inside that window, IRCC counts the days you were physically present, not the years since you landed. Two numbers matter:"
+    },
+    {
+      "from": "- **1,095 days in total** (three years) of physical presence in Canada.\n- **At least 730 of them as a permanent resident.** Whatever else you count, two years as a PR are the floor.",
+      "to": "- **1,095 days in total** (three years) physically present in Canada.\n- **At least 730 of them as a permanent resident.** However you build your count, you can't go below two years as a PR."
+    },
+    {
+      "from": "Some days never count. The eligibility page says time spent in prison, on parole or on probation does not count toward physical presence, and neither does time spent waiting for a decision on a refugee claim. In our reading, days spent outside Canada on holiday, on business trips or visiting family are simply not days of physical presence, which is why a complete list of your trips matters.",
+      "to": "Some days will never count. According to the eligibility page, time in prison, on parole or on probation doesn't add to your physical presence, and neither does time spent waiting for a decision on a refugee claim. In our reading, days you're out of Canada on holiday, on business or visiting family just aren't days of physical presence, which is why keeping a full list of your trips helps so much."
+    },
+    {
+      "from": "The window also moves. Because it runs back from your signature date, a long trip four years ago can drop out of the count if you wait a few months longer to sign. In our reading, that is the single most useful thing to know if your first calculation comes out a few weeks short.",
+      "to": "Here's some good news: the window moves with you. It counts back from the day you sign, so a long trip four years ago can fall out of the count if you sign a few months later. In our reading, that's the most useful thing to know if your first tally comes out a few weeks short."
+    },
+    {
+      "from": "Days you spent in Canada as a temporary resident (a worker, student or visitor) or as a protected person, inside the five-year window, earn half credit. IRCC caps that credit at 365 days of physical presence, which it illustrates as \"730 calendar days (730 days x 0.5 = 365 days of physical presence)\". Protected-person time counts only from the date the claim was approved until the day before permanent residence began.",
+      "to": "Inside the five-year window, every day you spent in Canada as a temporary resident (a worker, student or visitor) or as a protected person earns half credit. IRCC caps that credit at 365 days of physical presence, and shows it like this: \"730 calendar days (730 days x 0.5 = 365 days of physical presence)\". Protected-person time only counts from the day your claim was approved until the day before you became a permanent resident."
+    },
+    {
+      "from": "So pre-PR time can cover up to one of the three years, never more. The [route from a work permit to permanent residence](/relocation/canada-work-permit-to-permanent-residence/) matters here: two years on a work permit before landing can bring citizenship a full year closer than landing directly from abroad.",
+      "to": "So your time before PR can cover up to one of the three years, but never more. That's where your [route from a work permit to permanent residence](/relocation/canada-work-permit-to-permanent-residence/) really pays off: two years on a work permit before landing can bring citizenship a full year closer than landing straight from abroad."
+    },
+    {
+      "from": "**Illustrative example.** Assume a reader lived in Canada on a work permit for two full years, became a permanent resident, then stayed two full years without leaving the country, and signs the application the day after the second PR year ends. Their pre-PR days (730 or more) earn the maximum 365 days of credit; their PR days come to 730. That gives 730 + 365 = 1,095, exactly the minimum. Every day abroad in either period would push the signing date later. This is our own arithmetic from the rules above, not an IRCC calculation; only the official calculator gives the count IRCC uses.",
+      "to": "**Illustrative example.** Imagine you spent two full years in Canada on a work permit, became a permanent resident, then stayed two more full years without leaving, and you sign the day after your second PR year ends. Your pre-PR days (730 or more) earn the maximum 365 days of credit, and your PR days add up to 730. Together that's 730 + 365 = 1,095, right on the minimum. Each day abroad in either stretch would push your signing date back. This is our own arithmetic from the rules above, not an IRCC calculation; only the official calculator gives you the count IRCC uses."
+    },
+    {
+      "from": "Someone who landed as a permanent resident straight from abroad has no half-day credit and needs 1,095 days as a PR, roughly three years in Canada after landing.",
+      "to": "Landed as a permanent resident straight from abroad? Then there's no half-day credit, and you'll need 1,095 days as a PR, roughly three years in Canada after landing."
+    },
+    {
+      "from": "IRCC's [physical presence page](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/how/physical-presence.html) (modified December 7, 2026) sets out how to do the count:",
+      "to": "How do you do the count? IRCC's [physical presence page](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/how/physical-presence.html) (modified December 7, 2026) explains:"
+    },
+    {
+      "from": "- **Applying online:** you complete the calculator inside your online citizenship account, which you need to create first. You can check your eligibility beforehand with the stand-alone calculator, but the count inside the account is the one you submit.\n- **Applying on paper:** print the online calculator's results and include them, or fill in form CIT 0407 if you can't or don't want to use the online version.\n- **Travel journal:** IRCC offers an optional journal to record your trips outside Canada. It isn't sent with the application.",
+      "to": "- **Applying online:** you complete the calculator in your online citizenship account, which you'll set up first. You're welcome to check your eligibility with the stand-alone calculator beforehand, but you submit the count from inside your account.\n- **Applying on paper:** print your results from the online calculator and include them, or complete form CIT 0407 if you can't or would rather not use the online one.\n- **Travel journal:** if you'd like, IRCC offers a journal for recording trips outside Canada. You don't send it with your application."
+    },
+    {
+      "from": "The page doesn't spell out how partial days are treated, so rely on the calculator rather than a spreadsheet. Before you start, gather every passport you used during the window and any travel records you kept, so the trips you enter are complete.",
+      "to": "The page doesn't explain how partial days are handled, so you're safer with the calculator than with a spreadsheet. Before starting, gather every passport you used in the window and any travel records you kept, so your list of trips is complete."
+    },
+    {
+      "from": "IRCC says you may need to have filed Canadian income taxes for at least three of the five years before you apply. The word \"may\" is doing real work: the eligibility page links to a Canada Revenue Agency page so you can check whether you needed to file at all. On the online or paper application you then say whether you had to file and whether you actually did.",
+      "to": "You may need to have filed Canadian income taxes for at least three of the five years before you apply, IRCC says. Notice the \"may\": the eligibility page links to a Canada Revenue Agency page where you can check whether you had to file at all. Then, on the online or paper application, you say whether you were required to file and whether you did."
+    },
+    {
+      "from": "Newcomers are often surprised by the timing. The Canada Revenue Agency's [newcomers page](https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html) (dated December 21, 2026) says you generally don't have to file until the year after you become resident for tax purposes; someone who arrived in 2026 has until April 30, 2027 for the 2026 return. Our guide to the [first Canadian tax return for newcomers](/money/first-canadian-tax-return-newcomer/) covers part-year residency and what goes on that return. Late or missing returns are worth sorting out well before you sign.",
+      "to": "The timing surprises lots of newcomers. You generally don't have to file until the year after you become resident for tax purposes, according to the Canada Revenue Agency's [newcomers page](https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html) (dated December 21, 2026); arrive in 2026, and your 2026 return is due by April 30, 2027. Part-year residency and what goes on that return are covered in our guide to the [first Canadian tax return for newcomers](/money/first-canadian-tax-return-newcomer/). If any returns are late or missing, it's best to sort them out well before you sign."
+    },
+    {
+      "from": "Both apply only to applicants aged 18 to 54 on the day they sign. Applicants 55 and over are exempt from both.",
+      "to": "These two only apply if you're 18 to 54 on the day you sign. At 55 or over, you're exempt from both."
+    },
+    {
+      "from": "**Language.** You must show speaking and listening skills at Canadian Language Benchmark (CLB) or Niveaux de compétence linguistique canadiens (NCLC) level 4. IRCC's [adult forms and documents page](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/how/adult-forms-documents.html) (April 21, 2026) lists the proof it accepts, and you send only one:",
+      "to": "**Language.** You'll show speaking and listening skills at Canadian Language Benchmark (CLB) or Niveaux de compétence linguistique canadiens (NCLC) level 4. The accepted proof is listed on IRCC's [adult forms and documents page](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/how/adult-forms-documents.html) (April 21, 2026), and just one item is enough:"
+    },
+    {
+      "from": "- proof of secondary or post-secondary education in English or French;\n- an approved English test: CELPIP-G, CELPIP-General LS, PTE Core or IELTS General Training;\n- an approved French test, such as TEF, TEF Intégration, Résidence et Nationalité, TCF, DELF or DALF;\n- a certificate from a LINC or CLIC language course, with rules depending on when it was completed;\n- results from certain provincial language programs (British Columbia, Manitoba, Nova Scotia, Ontario, Quebec and Saskatchewan are listed).",
+      "to": "- proof of secondary or post-secondary education in English or French;\n- an approved English test: CELPIP-G, CELPIP-General LS, PTE Core or IELTS General Training;\n- an approved French test, such as TEF, TEF Intégration, Résidence et Nationalité, TCF, DELF or DALF;\n- a certificate from a LINC or CLIC language course, under rules that depend on when you finished it;\n- results from certain provincial language programs (British Columbia, Manitoba, Nova Scotia, Ontario, Quebec and Saskatchewan are listed)."
+    },
+    {
+      "from": "In our reading, many people already hold qualifying proof from their PR application, such as an approved test result or a degree taught in English or French. Check the page for each document's exact conditions before you rely on it.",
+      "to": "In our reading, plenty of people already hold qualifying proof from their PR application, like an approved test result or a degree taught in English or French. Still, check each document's exact conditions on the page before counting on it."
+    },
+    {
+      "from": "IRCC's [\"Study for the test\" page](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/test/study.html) (March 31, 2026) says the test has 20 multiple-choice or true-or-false questions, lasts 45 minutes and needs at least 15 correct answers to pass. Every question comes from the free study guide, *Discover Canada: The Rights and Responsibilities of Citizenship*, available online, as a PDF or eBook, as audio and on paper. The test checks knowledge, not your English or French.",
+      "to": "The test itself is short: 20 multiple-choice or true-or-false questions in 45 minutes, and you pass with at least 15 correct, according to IRCC's [\"Study for the test\" page](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/test/study.html) (March 31, 2026). Every question comes from the free study guide, *Discover Canada: The Rights and Responsibilities of Citizenship*, which you'll find online, as a PDF or eBook, as audio and on paper. It's testing what you know, not your English or French."
+    },
+    {
+      "from": "According to IRCC's page on [how the test works](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/test/how-it-works.html), the test is normally taken online, in English or French, from anywhere, with webcam supervision; IRCC may ask some people to take it in person or on Microsoft Teams. You get three chances to pass, and an invitation to the online test gives you 30 days to take it. The [online test page](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/test/online.html) adds that the timer can't be stopped once it starts, that a permanent resident card (even an expired one) is accepted as ID, and that you can't take the test on a mobile phone or through a VPN.",
+      "to": "Most people take it online, in English or French, from wherever they are, with webcam supervision, per IRCC's page on [how the test works](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/test/how-it-works.html); some may be asked to sit it in person or on Microsoft Teams. You have three chances to pass, and once you're invited to the online test, you have 30 days to take it. A few practical points from the [online test page](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/test/online.html): the timer can't be paused once it starts, a permanent resident card (even an expired one) works as ID, and you can't use a mobile phone or a VPN."
+    },
+    {
+      "from": "IRCC's [fee list](https://ircc.canada.ca/english/information/fees/fees.asp) (modified December 16, 2026) shows:",
+      "to": "Here's what IRCC's [fee list](https://ircc.canada.ca/english/information/fees/fees.asp) (modified December 16, 2026) shows:"
+    },
+    {
+      "from": "IRCC's [how-to-apply page](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/how.html) says an application paid only in part is returned to you. Fees change, so recheck the list on the day you pay.",
+      "to": "Pay only part of the fee, and your application comes back to you, says IRCC's [how-to-apply page](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/how.html). Since fees change, it's worth checking the list again on the day you pay."
+    },
+    {
+      "from": "The same page says most applicants can now apply online, and that paper applications take longer to start processing. Paper is required if your count includes time abroad as a Crown servant or a family member of one, or if you want a representative to submit for you. Three practical rules from that page catch people out:",
+      "to": "Most people can apply online now, the same page says, and paper applications take longer to get started. Paper is the only option if your count includes time abroad as a Crown servant or a Crown servant's family member, or if you'd like a representative to submit for you. Three practical rules there tend to trip people up:"
+    },
+    {
+      "from": "1. Date the form on the day you sign it, never a past or future date.\n2. The signature date must match the application date in your physical presence calculation.\n3. You must still be eligible on the day before you sign.",
+      "to": "1. Date the form on the day you actually sign it, not earlier or later.\n2. Your signature date has to match the application date in your physical presence calculation.\n3. You'll still need to be eligible on the day before you sign."
+    },
+    {
+      "from": "A paper adult application also needs form CIT 0002, the checklist CIT 0007, color copies of passport identity pages covering the eligibility period, two pieces of personal ID, two identical citizenship photos and the fee receipt, plus police certificates for some applicants.",
+      "to": "On paper, an adult application also includes form CIT 0002, the CIT 0007 checklist, color copies of the passport identity pages covering your eligibility period, two pieces of personal ID, two identical citizenship photos and the fee receipt, plus police certificates for some applicants."
+    },
+    {
+      "from": "The eligibility page warns that IRCC can't approve an application while a criminal or security prohibition applies. Some prohibitions last only a set period, so the answer may be to wait. IRCC keeps a separate page on situations that may prevent you from becoming a citizen, linked from the eligibility page; read it before you apply, and IRCC's advice is to wait until the situation no longer affects your eligibility.",
+      "to": "While a criminal or security prohibition applies, IRCC can't approve your application, the eligibility page explains. Some prohibitions only last a set time, so sometimes the answer is just to wait. IRCC also has a separate page, linked from the eligibility page, on situations that may stop you from becoming a citizen; it's worth a read before you apply, and IRCC's advice is to wait until the situation no longer affects your eligibility."
+    },
+    {
+      "from": "Two other points from the eligibility page:",
+      "to": "The eligibility page makes two more points:"
+    },
+    {
+      "from": "- You must hold valid permanent resident status and must not have a removal order.\n- Marrying a Canadian does not make you a citizen. A spouse applies under the same rules as anyone else.",
+      "to": "- You'll need valid permanent resident status and no removal order.\n- Marrying a Canadian won't make you a citizen. Spouses apply under the same rules as everyone else."
+    },
+    {
+      "from": "Children under 18 have no language or test requirement. A child with a Canadian parent, or whose parent is applying at the same time, applies under subsection 5(2) of the Citizenship Act and doesn't need to meet the physical presence count. Other minors apply under subsection 5(1), with the same 1,095-day rule. Only children aged 14 to 17 take the oath.",
+      "to": "For children under 18, there's no language or test requirement. If a child has a Canadian parent, or a parent applying at the same time, they apply under subsection 5(2) of the Citizenship Act and don't need to meet the physical presence count. Other minors apply under subsection 5(1), with the same 1,095-day rule. Only children aged 14 to 17 take the oath."
+    },
+    {
+      "from": "IRCC puts it plainly: \"Canada allows dual citizenship, but not every country allows this.\" The same page warns that you may lose your current citizenship if you become a Canadian citizen, because that depends on your other country's rules. If you are unsure, IRCC says to contact that country's embassy, high commission or consulate.",
+      "to": "In IRCC's words: \"Canada allows dual citizenship, but not every country allows this.\" The same page notes that becoming Canadian may cost you your current citizenship, since that's up to your other country's rules. Not sure where you stand? IRCC suggests contacting that country's embassy, high commission or consulate."
+    },
+    {
+      "from": "Check this early if you come from a country that restricts dual nationality; our guide to [moving to Canada from India](/relocation/moving-to-canada-from-india/) covers the wider move for one large group of newcomers. Losing your original nationality can have consequences back home, so get the answer from that government directly.",
+      "to": "From a country that restricts dual nationality? Check this early. Our guide to [moving to Canada from India](/relocation/moving-to-canada-from-india/) covers the wider move for one large group of newcomers. Losing your original nationality can have ripple effects back home, so it's best to hear the answer from that government directly."
+    },
+    {
+      "from": "Citizenship is the last step in our [newcomer to Canada series](/guides/moving-to-canada/). If you are still at the start, see [how Express Entry works](/relocation/how-express-entry-works/) and the [work visa finder](/tools/work-visa-finder/), and keep a record of every day you spend outside Canada from the moment you arrive: it's the one piece of evidence you can't rebuild later.",
+      "to": "Citizenship is the final step in our [newcomer to Canada series](/guides/moving-to-canada/). Just starting out? Take a look at [how Express Entry works](/relocation/how-express-entry-works/) and the [work visa finder](/tools/work-visa-finder/), and from the day you arrive, keep a record of every day you spend outside Canada: it's the one piece of evidence you can't recreate later."
+    },
+    {
+      "from": "*Rules change often. Check the official page before you apply; this is general information, not immigration advice.*",
+      "to": "*Rules change often, so it's worth checking the official page before you apply; this is general information, not immigration advice.*"
+    },
+    {
+      "from": "- Adults need at least 1,095 days of physical presence in the five years before signing, with at least 730 days as a permanent resident (IRCC, April 21, 2026).\n- Days in Canada as a worker, student, visitor or protected person before PR count as half days, up to 365 days of credit.\n- Applicants aged 18 to 54 need CLB/NCLC 4 language proof and must pass a 20-question test (15 correct to pass); 55 and over are exempt.\n- The adult fee was CAD 653 on IRCC's fee list modified December 16, 2026, including the CAD 123 right of citizenship fee.\n- Canada allows dual citizenship, but your current country may not: check with its embassy or consulate first.",
+      "to": "- As an adult, you'll need at least 1,095 days of physical presence in the five years before you sign, with at least 730 days as a permanent resident (IRCC, April 21, 2026).\n- Days in Canada as a worker, student, visitor or protected person before PR count as half days, up to 365 days of credit.\n- If you're 18 to 54, you'll need CLB/NCLC 4 language proof and a pass on a 20-question test (15 correct to pass); if you're 55 or over, you're exempt.\n- The adult fee was CAD 653 on IRCC's fee list modified December 16, 2026, including the CAD 123 right of citizenship fee.\n- Canada allows dual citizenship, but your current country may not, so it's worth checking with its embassy or consulate first."
+    },
+    {
+      "from": "Possibly. IRCC requires 1,095 days of physical presence in the five years before you sign, but only 730 of them must be as a permanent resident. Time you spent in Canada as a temporary resident or protected person inside that window counts at half a day each, up to 365 days. Use IRCC's physical presence calculator to see your own date rather than counting by hand.",
+      "to": "Possibly. IRCC asks for 1,095 days of physical presence in the five years before you sign, but only 730 of them need to be as a permanent resident. Time you spent in Canada as a temporary resident or protected person inside that window counts at half a day each, up to 365 days. IRCC's physical presence calculator will show your own date more reliably than counting by hand."
+    },
+    {
+      "from": "No. Physical presence means days you were actually in Canada, so every trip outside the country reduces your count, whatever its purpose. The exception IRCC describes is employment abroad as a Crown servant, or as a family member of one, where each day can count as a full day; those applicants must use the paper application.",
+      "to": "No. Physical presence means days you were actually in Canada, so every trip outside the country lowers your count, whatever its purpose. The exception IRCC describes is working abroad as a Crown servant, or as a family member of one, where each day can count as a full day; those applicants apply on paper."
+    },
+    {
+      "from": "IRCC's study page, dated March 31, 2026, says the test has 20 multiple-choice or true-or-false questions, lasts 45 minutes and needs at least 15 correct answers. All questions come from the free guide Discover Canada. Most people take it online with webcam supervision and get three chances to pass. Applicants aged 55 and over, and all children under 18, don't take it.",
+      "to": "IRCC's study page, dated March 31, 2026, says the test has 20 multiple-choice or true-or-false questions, lasts 45 minutes and needs at least 15 correct answers. All questions come from the free guide Discover Canada. Most people take it online with webcam supervision and get three chances to pass. If you're 55 or over, or under 18, you won't take it."
+    },
+    {
+      "from": "On IRCC's fee list modified December 16, 2026, an adult pays CAD 653, which combines the processing fee with the CAD 123 right of citizenship fee. A child under 18 pays CAD 100, the processing fee only. IRCC returns an application paid only in part, so check the current fee list on the day you pay rather than relying on an older figure.",
+      "to": "On IRCC's fee list modified December 16, 2026, an adult pays CAD 653, which combines the processing fee with the CAD 123 right of citizenship fee. A child under 18 pays CAD 100, the processing fee only. IRCC sends back an application paid only in part, so it's worth checking the current fee list on the day you pay rather than going by an older figure."
+    },
+    {
+      "from": "Canada itself allows dual citizenship, but IRCC warns that not every country does, and that you may lose your current citizenship when you become Canadian. That depends on your other country's law, not Canada's. IRCC tells applicants who are unsure to contact their country's embassy, high commission or consulate before relying on keeping both.",
+      "to": "Canada itself allows dual citizenship, but IRCC points out that not every country does, and that you may lose your current citizenship when you become Canadian. That depends on your other country's law, not Canada's. If you're unsure, IRCC suggests contacting your country's embassy, high commission or consulate before counting on keeping both."
+    }
+  ]
+}

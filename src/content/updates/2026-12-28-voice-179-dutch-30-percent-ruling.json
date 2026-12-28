@@ -1,0 +1,156 @@
+{
+  "article": "179-dutch-30-percent-ruling",
+  "date": "2026-12-28",
+  "voice": true,
+  "note": "Warmer, friendlier wording; same facts and figures.",
+  "replacements": [
+    {
+      "from": "An employer in the Netherlands can pay up to 30% of a recruited-from-abroad employee's salary tax-free in 2026, and that ceiling drops to 27% on January 1, 2027, for most people who started using it from 2024. That, in short, is the 30 percent ruling in the Netherlands, which the Tax and Customs Administration (Belastingdienst) now calls the Expat Scheme. To get it in 2026 you need a taxable salary above €48,013 (EUR), a home more than 150 kilometers from the Dutch border before you started, and an employer willing to apply with you.",
+      "to": "Moving to the Netherlands for work? Your employer can pay up to 30% of your salary tax-free in 2026 if you were recruited from abroad, and for most people who started using it from 2024, that ceiling falls to 27% on January 1, 2027. In short, that's the 30 percent ruling in the Netherlands, which the Tax and Customs Administration (Belastingdienst) now calls the Expat Scheme. In 2026 you'll need a taxable salary above €48,013 (EUR), a home more than 150 kilometers from the Dutch border before you started, and an employer willing to apply with you."
+    },
+    {
+      "from": "This page is for people weighing or starting a Dutch job offer who want to know whether the ruling is realistic for them. It covers the official conditions, the 2027 changes and the application deadline. It does not cover self-employment, the highly skilled migrant residence permit itself, or your full Dutch tax return, and it is general information, not tax advice. All figures were checked on December 27, 2026.",
+      "to": "If you're weighing or starting a Dutch job offer and wondering whether the ruling is realistic for you, this is for you. We cover the official conditions, the 2027 changes and the application deadline. Self-employment, the highly skilled migrant residence permit itself and your full Dutch tax return aren't covered, and please read this as general information, not tax advice. We checked all figures on December 27, 2026."
+    },
+    {
+      "from": "The Belastingdienst's [Expat Scheme page](https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility) lists the conditions. You must meet all of them.",
+      "to": "You'll find the conditions on the Belastingdienst's [Expat Scheme page](https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility), and you'll need to meet every one."
+    },
+    {
+      "from": "1. **You are an employee.** Freelancers without an employer are outside it.\n2. **You have \"specific expertise\".** The tax office does not judge your skills directly. It uses salary as the test (details below), with two exceptions: scientific researchers at a designated research institution and doctors training to become specialists qualify whatever they earn.\n3. **You were recruited from outside the Netherlands.** Living on Aruba, Curaçao, Sint Maarten or the BES islands counts as outside.\n4. **You lived far enough from the border.** More than 16 of the 24 months before your first working day must have been spent more than 150 kilometers, as the crow flies, from the Dutch border.\n5. **Your employer applies with you**, using the official form, and the tax office issues a decision.\n6. **The decision is still running.** It lasts up to five years, minus certain earlier periods in the Netherlands.",
+      "to": "1. **You're an employee.** Freelancers without an employer don't qualify.\n2. **You have \"specific expertise\".** Rather than judging your skills, the tax office uses salary as the test (details below), with two exceptions: scientific researchers at a designated research institution and doctors training as specialists qualify whatever they earn.\n3. **You were recruited from outside the Netherlands.** Aruba, Curaçao, Sint Maarten and the BES islands count as outside.\n4. **You lived far enough from the border.** For more than 16 of the 24 months before your first working day, you lived more than 150 kilometers, as the crow flies, from the Dutch border.\n5. **Your employer applies with you** on the official form, and the tax office issues a decision.\n6. **The decision is still running.** It lasts up to five years, minus certain earlier periods in the Netherlands."
+    },
+    {
+      "from": "The scheme exists to cover \"extraterritorial costs\", such as double housing, trips home, permit fees and language lessons. Instead of reimbursing receipts, the employer may pay a fixed percentage of salary untaxed. The Belastingdienst states plainly that the employer is not obliged to pay the full 30%, so the percentage is something to agree in your contract before anyone files.",
+      "to": "The idea is to cover your \"extraterritorial costs\", like double housing, trips home, permit fees and language lessons. Rather than reimbursing receipts, your employer can pay a fixed percentage of salary untaxed. It isn't obliged to pay the full 30%, the Belastingdienst says plainly, so agree the percentage in your contract before anyone files."
+    },
+    {
+      "from": "The salary test compares your annual salary, *not counting* the tax-free allowance, with a yearly norm. The Belastingdienst lists these amounts:",
+      "to": "For the salary test, your annual salary, *not counting* the tax-free allowance, is compared with a yearly norm. Here are the Belastingdienst's amounts:"
+    },
+    {
+      "from": "The lower norm applies if you are younger than 30 and hold a Dutch academic master's degree or an equivalent title from another country.",
+      "to": "If you're under 30 and hold a Dutch academic master's degree or an equivalent title from abroad, the lower norm applies."
+    },
+    {
+      "from": "The phrase \"not counting the allowance\" matters more than most offer letters admit. The Belastingdienst's [employer page on how the scheme works](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/internationaal/personeel/u_bent_niet_in_nederland_gevestigd_loonheffingen_inhouden/als_u_loonheffingen_gaat_inhouden/extraterritoriale_kosten_en_de_30procentregeling/inhoud_van_de_regeling/inhoud_van_de_regeling) (in Dutch) defines the 30% as a share of pay *including* the allowance, so with the full 30% only 70% of the package is taxable salary, and that 70% must clear the norm. Its own 2026 example: on €50,000 including the allowance, the tax-free part can be at most €1,986, because the rest must stay above €48,013. Our arithmetic: in 2026 a package of about €68,590 (€48,013 divided by 0.70) is the lowest that leaves room for the full 30%, or about €52,139 on the under-30 norm. Below that, an employer can still pay a smaller percentage, as long as the taxable part stays above the norm; the 2026 application form strongly recommends agreeing exactly that in advance, because pay that falls below the norm ends eligibility. Ask your employer or a tax adviser to confirm the split for your offer.",
+      "to": "That \"not counting the allowance\" matters more than most offer letters let on. On its [employer page on how the scheme works](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/internationaal/personeel/u_bent_niet_in_nederland_gevestigd_loonheffingen_inhouden/als_u_loonheffingen_gaat_inhouden/extraterritoriale_kosten_en_de_30procentregeling/inhoud_van_de_regeling/inhoud_van_de_regeling) (in Dutch), the Belastingdienst defines the 30% as a share of pay *including* the allowance, so with the full 30%, only 70% of your package is taxable salary, and that 70% has to clear the norm. Its own 2026 example: on €50,000 including the allowance, the tax-free part can be at most €1,986, since the rest has to stay above €48,013. By our arithmetic, in 2026 a package of about €68,590 (€48,013 divided by 0.70) is the lowest with room for the full 30%, or about €52,139 on the under-30 norm. Below that, your employer can still pay a smaller percentage, as long as the taxable part stays above the norm; the 2026 application form strongly recommends agreeing that in advance, because pay falling below the norm ends eligibility. Your employer or a tax adviser can confirm the split for your offer."
+    },
+    {
+      "from": "The 150 km rule for the 30 ruling is the condition that most often surprises people from neighboring countries. The Belastingdienst says applicants cannot have lived in Belgium or Luxembourg, or in parts of Germany, France or the United Kingdom, for that 16-out-of-24-month stretch. London, for example, sits on the wrong side of the line for many applicants, which our guide to [moving from the UK to the Netherlands](/relocation/moving-uk-to-netherlands/) looks at in more detail.",
+      "to": "If you're coming from a neighboring country, the 150 km rule for the 30 ruling is the condition most likely to surprise you. For that 16-out-of-24-month stretch, you can't have lived in Belgium or Luxembourg, or in parts of Germany, France or the United Kingdom, the Belastingdienst says. London, for one, falls on the wrong side of the line for many applicants, as our guide to [moving from the UK to the Netherlands](/relocation/moving-uk-to-netherlands/) explains in more detail."
+    },
+    {
+      "from": "Two exceptions soften the rule:",
+      "to": "Two exceptions ease the rule:"
+    },
+    {
+      "from": "- **Returning workers.** If you used the scheme before, moved away and came back, you do not have to meet the distance test again, provided your previous Dutch work started no more than five years ago, you met the distance test back then, and you had a valid decision (or can show you met the conditions) during that earlier period.\n- **PhD graduates.** The distance test is applied to the 24 months before your PhD research in the Netherlands started. Living in the Netherlands or near the border during the PhD, and between graduating and starting work, does not count against you.",
+      "to": "- **Returning workers.** Used the scheme before, moved away and came back? You don't have to meet the distance test again, as long as your previous Dutch work started no more than five years ago, you met the distance test then, and you had a valid decision (or can show you met the conditions) during that earlier period.\n- **PhD graduates.** The distance test looks at the 24 months before your PhD research in the Netherlands began. Living in the Netherlands or near the border during the PhD, and between graduating and starting work, doesn't count against you."
+    },
+    {
+      "from": "Our guide for [Americans moving to the Netherlands](/relocation/moving-us-to-netherlands/) covers the permit and registration steps that run alongside it.",
+      "to": "For the permit and registration steps that run alongside it, see our guide for [Americans moving to the Netherlands](/relocation/moving-us-to-netherlands/)."
+    },
+    {
+      "from": "A decision runs for up to five years, and the end date is printed on it. The Belastingdienst shortens that period by any earlier time you worked or lived in the Netherlands, with three exceptions:",
+      "to": "Your decision runs for up to five years, with the end date printed on it. Any earlier time you worked or lived in the Netherlands shortens that period, the Belastingdienst says, with three exceptions:"
+    },
+    {
+      "from": "- the earlier period ended more than 25 years before your current job started;\n- you worked in the Netherlands only occasionally in the past 25 years, for fewer than 20 days a year in total, such as business trips;\n- you only visited, for holidays or family reasons, for no more than 6 weeks a year in total or a single stretch of 3 consecutive months.",
+      "to": "- the earlier period ended more than 25 years before your current job began;\n- you only worked in the Netherlands now and then in the past 25 years, for fewer than 20 days a year in total, like business trips;\n- you only visited, for holidays or family reasons, for no more than 6 weeks a year in total or a single stretch of 3 consecutive months."
+    },
+    {
+      "from": "The government's [expat scheme page on Rijksoverheid.nl](https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers) (in Dutch) confirms that the tax-free allowance stays at a maximum of 30% in 2025 and 2026 and falls to a maximum of 27% from 2027. What you get from 2027 depends on when your employer first applied the scheme to you. Ondernemersplein, the government's information site for employers, [publishes the 2027 norms](https://ondernemersplein.overheid.nl/vergoeding-30-procent-regeling-expats-wordt-27-procent) (in Dutch):",
+      "to": "On the government's [expat scheme page on Rijksoverheid.nl](https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers) (in Dutch), you can see that the tax-free allowance stays at a maximum of 30% in 2025 and 2026 and drops to a maximum of 27% from 2027. What you'll get from 2027 depends on when your employer first applied the scheme to you. Ondernemersplein, the government's information site for employers, [publishes the 2027 norms](https://ondernemersplein.overheid.nl/vergoeding-30-procent-regeling-expats-wordt-27-procent) (in Dutch):"
+    },
+    {
+      "from": "The norms are indexed for inflation every year. The jump for newer arrivals is the bigger change: the standard norm rises by €5,874 compared with 2026 (our arithmetic), not only by inflation.",
+      "to": "Every year, the norms are indexed for inflation. But the bigger change hits newer arrivals: the standard norm goes up by €5,874 compared with 2026 (our arithmetic), well beyond inflation."
+    },
+    {
+      "from": "Applying the same logic as before, the lowest package that leaves room for the full 27% in 2027 is about €73,818 for someone who started from 2025 (€53,887 divided by 0.73), and about €67,482 for someone who started in 2024. Those are our own calculations, not official thresholds.",
+      "to": "Using the same logic, the lowest package with room for the full 27% in 2027 is about €73,818 if you started from 2025 (€53,887 divided by 0.73), and about €67,482 if you started in 2024. These are our own calculations, not official thresholds."
+    },
+    {
+      "from": "The allowance can only be calculated on salary up to a ceiling. Rijksoverheid explains that the ceiling is the top-pay limit from the Wet normering topinkomens (WNT), the law that caps pay for senior public-sector officials, and that it applies to every expat from January 1, 2026.",
+      "to": "There's a ceiling on the salary the allowance can be calculated on. Rijksoverheid explains that it's the top-pay limit from the Wet normering topinkomens (WNT), the law capping pay for senior public-sector officials, and that it's applied to every expat since January 1, 2026."
+    },
+    {
+      "from": "For 2026 the Belastingdienst puts the maximum untaxed allowance at €78,600, reached on a salary of €262,000 or more for a full year. Part-year use is reduced in proportion.",
+      "to": "In 2026, the Belastingdienst puts the maximum untaxed allowance at €78,600, which you'd reach on a salary of €262,000 or more for a full year. If you use it for part of the year, it's reduced in proportion."
+    },
+    {
+      "from": "For 2027, a [ministerial regulation in the Staatscourant of August 24, 2026](https://zoek.officielebekendmakingen.nl/stcrt-2026-29611.pdf) raises the WNT amount in article 2.3 of that law from €262,000 to €273,000 from January 1, 2027. In our reading, that lifts the expat cap too, giving a maximum allowance of €73,710 for someone on 27% (27% of €273,000, our arithmetic). The Belastingdienst had not yet published its own 2027 maximum, or the 2027 norms, on the pages we checked on December 27, 2026, so treat the €73,710 figure as provisional.",
+      "to": "For 2027, a [ministerial regulation in the Staatscourant of August 24, 2026](https://zoek.officielebekendmakingen.nl/stcrt-2026-29611.pdf) lifts the WNT amount in article 2.3 of that law from €262,000 to €273,000 from January 1, 2027. In our reading, that raises the expat cap too, for a maximum allowance of €73,710 on 27% (27% of €273,000, our arithmetic). On the pages we checked on December 27, 2026, the Belastingdienst hadn't yet published its own 2027 maximum or 2027 norms, so treat €73,710 as provisional."
+    },
+    {
+      "from": "There is no individual application route. Your employer and you complete the [Expat Scheme application form](https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/themaoverstijgend/applications_and_forms/application-income-tax-and-national-insurance-30-facility) together, both sign it, and it goes by post with supporting documents to the Belastingdienst's Kennis- en Expertisecentrum Buitenland in Heerlen. The tax office says it will reply within 8 weeks.",
+      "to": "You can't apply on your own. You and your employer fill in the [Expat Scheme application form](https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/themaoverstijgend/applications_and_forms/application-income-tax-and-national-insurance-30-facility) together, both sign it, and it's posted with supporting documents to the Belastingdienst's Kennis- en Expertisecentrum Buitenland in Heerlen. Expect a reply within 8 weeks, the tax office says."
+    },
+    {
+      "from": "The 2026 form says the Belastingdienst must receive the application **within 4 months of your first working day** if you want the scheme to apply from that day. If it arrives later, the employer can only reimburse actual extraterritorial costs tax-free until the decision's start date.",
+      "to": "Timing matters here. According to the 2026 form, the application has to reach the Belastingdienst **within 4 months of your first working day** for the scheme to apply from that day. If it's later, your employer can only reimburse actual extraterritorial costs tax-free until the decision's start date."
+    },
+    {
+      "from": "The form asks where you lived when the contract was signed. If you were already in the Netherlands when you signed, the employer must send evidence that the contract was agreed before you entered the country, such as emails.",
+      "to": "You'll be asked where you lived when you signed the contract. If you were already in the Netherlands at signing, your employer sends evidence, such as emails, that the contract was agreed before you entered the country."
+    },
+    {
+      "from": "A practical order of events:",
+      "to": "Here's an order that works in practice:"
+    },
+    {
+      "from": "1. Agree the percentage (up to 30% now, 27% from 2027 for most) in writing before you sign.\n2. Keep proof of where you lived for the 24 months before your first working day, and of when the contract was signed.\n3. Start work, then make sure the form is posted well inside the 4-month window.\n4. Check your payslips once the decision arrives; the employer applies the allowance through payroll.",
+      "to": "1. Agree the percentage (up to 30% now, 27% from 2027 for most) in writing before you sign.\n2. Keep proof of where you lived for the 24 months before your first working day, and of when you signed the contract.\n3. Start work, and get the form in the post well inside the 4-month window.\n4. Once the decision arrives, check your payslips; your employer applies the allowance through payroll."
+    },
+    {
+      "from": "**Changing employers.** Moving within the same group of related employers keeps your decision valid if you still meet the conditions. Moving to an unrelated employer can keep it alive if you start the new job within 3 months of leaving the old one; the new employer must apply within 4 months of your start date for the scheme to run from day one.",
+      "to": "**Changing employers.** If you move within the same group of related employers, your decision stays valid as long as you still meet the conditions. Moving to an unrelated employer can keep it alive if you start the new job within 3 months of leaving the old one; for the scheme to run from day one, your new employer applies within 4 months of your start date."
+    },
+    {
+      "from": "**International school fees.** On top of the percentage, an employer can reimburse fees for an international school, or the international department of a regular school, tax-free. The Belastingdienst says the education must follow a foreign system and the school or department must be mainly for children of expatriate workers.",
+      "to": "**International school fees.** On top of the percentage, your employer can reimburse fees for an international school, or a regular school's international department, tax-free. The Belastingdienst says the education has to follow a foreign system and the school or department has to be mainly for expatriate workers' children."
+    },
+    {
+      "from": "**Your tax return.** You report the salary on your annual statement from your employer, which already reflects the ruling. The old option of \"partial foreign tax liability\", which let ruling holders be treated as non-resident for savings and investments (box 3) and substantial shareholdings (box 2), ended from the 2025 tax return; people who started using the scheme before 2024 keep it until the 2026 return under transitional rules. Whether you are a Dutch tax resident at all, and how the move affects your home country's tax, is a separate question; our guide to the [183-day rule and tax residency](/money/183-day-rule-tax-residency/) explains why day counts rarely settle it alone.",
+      "to": "**Your tax return.** You'll report the salary on your annual statement from your employer, which already reflects the ruling. The old \"partial foreign tax liability\" option, which let ruling holders be treated as non-resident for savings and investments (box 3) and substantial shareholdings (box 2), ended from the 2025 tax return; if you started using the scheme before 2024, transitional rules keep it for you until the 2026 return. Are you a Dutch tax resident at all, and how does the move affect your home country's tax? That's a separate question; our guide to the [183-day rule and tax residency](/money/183-day-rule-tax-residency/) explains why day counts rarely settle it alone."
+    },
+    {
+      "from": "Illustrative example, assuming an employee who first uses the scheme in 2026 (so the \"from January 1, 2025\" row applies in 2027), a total package of €70,000, and an employer willing to pay the maximum percentage the rules allow. These are our calculations from the norms above.",
+      "to": "Illustrative example: you first use the scheme in 2026 (so the \"from January 1, 2025\" row applies in 2027), your total package is €70,000, and your employer is willing to pay the maximum percentage the rules allow. These are our calculations from the norms above."
+    },
+    {
+      "from": "- **2026:** 30% tax-free is €21,000. The taxable €49,000 clears the €48,013 norm, so the full 30% works.\n- **2027:** 27% tax-free would be €18,900, leaving €51,100 taxable, below the €53,887 norm. The employer would have to keep the tax-free part below about €16,113 (around 23%) so the taxable salary stays above the norm. A pay rise changes the picture.",
+      "to": "- **2026:** 30% tax-free is €21,000. The taxable €49,000 clears the €48,013 norm, so you get the full 30%.\n- **2027:** 27% tax-free would be €18,900, leaving €51,100 taxable, under the €53,887 norm. Your employer would need to keep the tax-free part below about €16,113 (around 23%) so your taxable salary stays above the norm. A pay rise changes the picture."
+    },
+    {
+      "from": "To see what a Dutch salary leaves after tax, with and without the ruling, try our [take-home pay calculator](/tools/take-home-pay-calculator/), then compare the result against rent in our guide to [the salary needed to live comfortably in Amsterdam](/cost-of-living/salary-to-live-comfortably-amsterdam/). The ruling is a tax matter, separate from your residence permit; the [highly skilled migrant permit](/relocation/netherlands-highly-skilled-migrant-permit/) has its own salary thresholds set by the IND. The full sequence, from permits to the first weeks after arrival, is laid out in our [Moving to Europe guides](/guides/moving-to-europe/).",
+      "to": "Want to see what a Dutch salary leaves after tax, with and without the ruling? Try our [take-home pay calculator](/tools/take-home-pay-calculator/), then compare the result with rent in our guide to [the salary needed to live comfortably in Amsterdam](/cost-of-living/salary-to-live-comfortably-amsterdam/). The ruling is a tax matter, separate from your residence permit; the IND sets its own salary thresholds for the [highly skilled migrant permit](/relocation/netherlands-highly-skilled-migrant-permit/). Our [Moving to Europe guides](/guides/moving-to-europe/) lay out the full sequence, from permits to your first weeks after arrival."
+    },
+    {
+      "from": "- In 2026 the Expat Scheme (30% ruling) needs a taxable salary above €48,013, or €36,497 if you are under 30 with a master's degree, plus more than 16 of the previous 24 months lived over 150 km from the Dutch border.\n- From January 1, 2027, the maximum tax-free share falls to 27% for people who started using the scheme from 2024, and the norm rises to €53,887 for those who started from 2025.\n- The allowance is calculated on salary up to the public-sector pay cap: €262,000 in 2026, giving a maximum of €78,600; the public-sector pay cap it is tied to rises to €273,000 on January 1, 2027, which in our reading lifts the expat cap too.\n- Your employer applies with you; to use the scheme from your first working day, the Belastingdienst must receive the form within 4 months of that day.",
+      "to": "- In 2026, the Expat Scheme (30% ruling) needs a taxable salary above €48,013, or €36,497 if you're under 30 with a master's degree, plus more than 16 of the previous 24 months lived over 150 km from the Dutch border.\n- From January 1, 2027, the maximum tax-free share drops to 27% if you started using the scheme from 2024, and the norm goes up to €53,887 if you started from 2025.\n- The allowance is calculated on salary up to the public-sector pay cap: €262,000 in 2026, for a maximum of €78,600; the public-sector pay cap it's tied to rises to €273,000 on January 1, 2027, which in our reading lifts the expat cap too.\n- You and your employer apply together; to use the scheme from your first working day, the form has to reach the Belastingdienst within 4 months of that day."
+    },
+    {
+      "from": "No. The Belastingdienst's application form has to be completed and signed by both the employer and the employee, and the tax-free allowance is paid through the employer's payroll. If your employer will not apply, you cannot get the scheme. The employer also decides, with you, what percentage up to the maximum it pays tax-free, so the amount belongs in your contract negotiations.",
+      "to": "No, you can't. Both you and your employer complete and sign the Belastingdienst's application form, and the tax-free allowance is paid through your employer's payroll. If your employer won't apply, the scheme isn't available to you. Your employer also decides with you what percentage, up to the maximum, it pays tax-free, so the amount is worth raising in your contract negotiations."
+    },
+    {
+      "from": "No. The Belastingdienst measures the norm against your annual salary without the tax-free allowance. That means a package only just above €48,013 in 2026 cannot carry a full 30% allowance, because the taxable remainder would drop below the norm. The 2026 application form recommends that employer and employee agree the allowance may be lower than the maximum for exactly this reason, so the taxable salary stays above the line.",
+      "to": "No, it doesn't. The Belastingdienst measures the norm against your annual salary without the tax-free allowance. So a package only just above €48,013 in 2026 can't carry a full 30% allowance, because the taxable remainder would fall below the norm. For exactly this reason, the 2026 application form recommends that you and your employer agree the allowance may be lower than the maximum, keeping your taxable salary above the line."
+    },
+    {
+      "from": "According to the government's transition table, people whose ruling was first applied by December 31, 2023, keep a maximum of 30% in 2027 and later, with the standard norm set at €49,262 for 2027. Those who started during 2024 keep that norm but move to 27%.",
+      "to": "Going by the government's transition table, if your ruling was first applied by December 31, 2023, you keep a maximum of 30% in 2027 and later, with the standard norm at €49,262 for 2027. If you started during 2024, you keep that norm but move to 27%."
+    },
+    {
+      "from": "Not on the standard route, going by the Belastingdienst's conditions. It excludes anyone who lived within 150 kilometers of the Dutch border for 8 or more of the 24 months before starting work, and it names Belgium and Luxembourg as outside the limit entirely. The exceptions are for returning workers whose earlier Dutch work period started no more than five years ago, and for certain PhD graduates. General information only; your employer and the Belastingdienst assess your own case.",
+      "to": "Not on the standard route, based on the Belastingdienst's conditions. They exclude anyone who lived within 150 kilometers of the Dutch border for 8 or more of the 24 months before starting work, and they name Belgium and Luxembourg as entirely outside the limit. The exceptions cover returning workers whose earlier Dutch work period started no more than five years ago, and certain PhD graduates. This is general information only; your employer and the Belastingdienst assess your own case."
+    },
+    {
+      "from": "No. The ruling is a tax arrangement handled by the Belastingdienst; the highly skilled migrant permit is a residence permit handled by the IND, with its own salary thresholds. The Belastingdienst's conditions for the ruling do not mention nationality or a residence permit, and holding a permit does not by itself give you the ruling. Each has its own application.",
+      "to": "No, they're separate. The ruling is a tax arrangement run by the Belastingdienst, while the highly skilled migrant permit is a residence permit run by the IND, with its own salary thresholds. The Belastingdienst's conditions for the ruling don't mention nationality or a residence permit, and having a permit doesn't give you the ruling by itself. Each has its own application."
+    }
+  ]
+}

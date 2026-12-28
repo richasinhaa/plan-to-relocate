@@ -43,7 +43,7 @@
     },
     {
       "label": "Experian electoral data timing",
-      "quote": "should appear on your Experian report within 30 days",
+      "quote": "should show on your Experian report within 30 days",
       "value": "30 days; Dec 1 after canvass",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.experian.co.uk/consumer/guides/electoral-roll.html",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Designated basic bank account providers",
-      "quote": "the 9 largest personal current account providers must offer them",
+      "quote": "the 9 largest personal current account providers have to offer them",
       "value": "9",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.fca.org.uk/publications/good-and-poor-practice/basic-bank-accounts-problems-industry-committing-change",
@@ -63,7 +63,7 @@
     },
     {
       "label": "FCA mystery shop: no clear route",
-      "quote": "found that 62% of shoppers weren't given a clear route",
+      "quote": "62% of shoppers weren't shown a clear way to apply directly",
       "value": "62%",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.fca.org.uk/publications/good-and-poor-practice/basic-bank-accounts-problems-industry-committing-change",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Experian utilization rule of thumb",
-      "quote": "keep credit utilization (balance as a share of your limit) below 30%",
+      "quote": "credit utilization (your balance as a share of your limit) below 30%",
       "value": "30%",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.experian.co.uk/consumer/guides/improve-credit-score.html",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Experian statutory report delivery",
-      "quote": "reports usually take up to 7 working days",
+      "quote": "Reports usually take up to 7 working days",
       "value": "up to 7 working days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.experian.co.uk/consumer/statutory-report.html",
@@ -133,7 +133,7 @@
     },
     {
       "label": "CCA s159 reply period",
-      "quote": "The agency must reply within 28 days",
+      "quote": "it has 28 days to reply",
       "value": "28 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.legislation.gov.uk/ukpga/1974/39/section/159",

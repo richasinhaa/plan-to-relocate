@@ -63,7 +63,7 @@
     },
     {
       "label": "Study permit short programs",
-      "quote": "minors do not need a permit for programs of 6 months or less",
+      "quote": "For programs of 6 months or less, minors don't need a permit",
       "value": "6 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/minor-children.html",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Age of majority",
-      "quote": "The age of majority is 18 in Ontario and Alberta and 19 in BC",
+      "quote": "That age is 18 in Ontario and Alberta and 19 in BC",
       "value": "18 / 19",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/minor-children.html",
@@ -83,7 +83,7 @@
     },
     {
       "label": "BC funding work permit condition",
-      "quote": "is authorized to work for a period of one year or more, and is or will be employed for at least 20 hours per week",
+      "quote": "can work for one year or more, and are or will be working at least 20 hours per week",
       "value": "1 year; 20 hours/week",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www2.gov.bc.ca/gov/content/education-training/k-12/administration/legislation-policy/public-schools/eligibility-of-students-for-operating-grant-funding",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Ontario 2026-27 winter break",
-      "quote": "the winter break as December 21 to January 1",
+      "quote": "winter break is December 21 to January 1",
       "value": "Dec 21, 2026 - Jan 1, 2027",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ontario.ca/page/school-year-calendars",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Ontario 2027 mid-winter break",
-      "quote": "mid-winter break as March 15 to March 19, 2027",
+      "quote": "mid-winter break is March 15 to March 19, 2027",
       "value": "Mar 15-19, 2027",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ontario.ca/page/school-year-calendars",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Ontario minimum school days",
-      "quote": "with a minimum of 194 school days",
+      "quote": "with at least 194 school days",
       "value": "194",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ontario.ca/page/school-year-calendars",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Edmonton designated school deadline",
-      "quote": "if they choose it by 4 p.m. on March 22, 2027",
+      "quote": "if they pick it by 4 p.m. on March 22, 2027",
       "value": "March 22, 2027",
       "asOf": "2026-12-27",
       "sourceUrl": "https://epsb.ca/schools/register/newstudentregistration/",
@@ -133,7 +133,7 @@
     },
     {
       "label": "BC immersion entry adjustment",
-      "quote": "allowing 4 to 8 weeks to adjust",
+      "quote": "after 4 to 8 weeks to settle in",
       "value": "4-8 weeks",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www2.gov.bc.ca/gov/content/education-training/k-12/administration/legislation-policy/public-schools/french-immersion-program",

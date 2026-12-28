@@ -23,7 +23,7 @@
     },
     {
       "label": "Five-year salary threshold",
-      "quote": "only those paid at least £50,271 by their sponsor",
+      "quote": "only people paid at least £50,271 by their sponsor",
       "value": "£50,271",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Absence limit",
-      "quote": "more than 180 days in any 12-month period",
+      "quote": "no more than 180 days outside the UK in any 12-month period",
       "value": "180 days in any 12 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-continuous-residence",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Settlement salary ISL",
-      "quote": "£33,400 for a job on the Immigration Salary List",
+      "quote": "£33,400 if your most recent permission was for a job on the Immigration Salary List",
       "value": "£33,400",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Settlement salary pre-2024",
-      "quote": "£31,300 for people covered by the pre-April 4, 2024 transitional rules",
+      "quote": "£31,300 if you're covered by the pre-April 4, 2024 transitional rules",
       "value": "£31,300",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker",
@@ -133,7 +133,7 @@
     },
     {
       "label": "ILR fee",
-      "quote": "lists indefinite leave to remain at £3,226",
+      "quote": "Indefinite leave to remain costs £3,226",
       "value": "£3,226",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026",
@@ -173,7 +173,7 @@
     },
     {
       "label": "ILR lost after absence",
-      "quote": "more than 2 years at a time can end it",
+      "quote": "more than 2 years at a time outside the UK can end it",
       "value": "2 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa",

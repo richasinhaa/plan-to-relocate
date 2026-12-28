@@ -13,7 +13,7 @@
     },
     {
       "label": "Distance test",
-      "quote": "More than 16 of the 24 months before your first working day",
+      "quote": "For more than 16 of the 24 months before your first working day, you lived more than 150 kilometers",
       "value": "150 km, 16 of 24 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Maximum duration",
-      "quote": "A decision runs for up to five years",
+      "quote": "Your decision runs for up to five years",
       "value": "5 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Decision time",
-      "quote": "The tax office says it will reply within 8 weeks",
+      "quote": "Expect a reply within 8 weeks",
       "value": "8 weeks",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
@@ -43,7 +43,7 @@
     },
     {
       "label": "2026 maximum allowance",
-      "quote": "maximum untaxed allowance at €78,600, reached on a salary of €262,000",
+      "quote": "maximum untaxed allowance at €78,600, which you'd reach on a salary of €262,000",
       "value": "€78,600 at €262,000",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/content/coming-to-work-in-the-netherlands-30-percent-facility",
@@ -63,7 +63,7 @@
     },
     {
       "label": "2027 maximum percentage",
-      "quote": "stays at a maximum of 30% in 2025 and 2026 and falls to a maximum of 27% from 2027",
+      "quote": "stays at a maximum of 30% in 2025 and 2026 and drops to a maximum of 27% from 2027",
       "value": "30% → 27% from 2027",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.rijksoverheid.nl/onderwerpen/inkomstenbelasting/belastingvoordeel-buitenlandse-werknemers",
@@ -93,7 +93,7 @@
     },
     {
       "label": "WNT cap 2027",
-      "quote": "raises the WNT amount in article 2.3 of that law from €262,000 to €273,000",
+      "quote": "lifts the WNT amount in article 2.3 of that law from €262,000 to €273,000",
       "value": "€273,000",
       "asOf": "2026-12-27",
       "sourceUrl": "https://zoek.officielebekendmakingen.nl/stcrt-2026-29611.pdf",
@@ -103,7 +103,7 @@
     },
     {
       "label": "2027 maximum allowance (our arithmetic)",
-      "quote": "giving a maximum allowance of €73,710 for someone on 27%",
+      "quote": "for a maximum allowance of €73,710 on 27%",
       "value": "€73,710",
       "asOf": "2026-12-27",
       "sourceUrl": "https://zoek.officielebekendmakingen.nl/stcrt-2026-29611.pdf",

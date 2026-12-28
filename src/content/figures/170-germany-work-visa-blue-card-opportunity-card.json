@@ -23,7 +23,7 @@
     },
     {
       "label": "Pension contribution ceiling 2027",
-      "quote": "rises to €106,200 a year from January 1, 2027",
+      "quote": "goes up to €106,200 a year from January 1, 2027",
       "value": "€106,200",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/beitragsbemessungsgrenzen-2027-2454638",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Blue Card 2027 derived thresholds",
-      "quote": "gives an estimated **€53,100** (50%) and **€48,108.60** (45.3%)",
+      "quote": "we estimate **€53,100** (50%) and **€48,108.60** (45.3%)",
       "value": "€53,100 / €48,108.60 (our estimate)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/beitragsbemessungsgrenzen-2027-2454638",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Over-45 salary 2026",
-      "quote": "gives that as €55,770 for 2026",
+      "quote": "puts that at €55,770 for 2026",
       "value": "€55,770",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.frankfurt-main.ihk.de/hauptnavigation/wirtschaftspolitik/fachkraefte-demografie-und-arbeitsmarkt/auslaendische-fachkraefte/aufenthaltstitel-fuer-arbeitskraefte-mit-fachkraftstatus-6573826",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Blue Card minimum job length",
-      "quote": "The job offer must run for at least six months",
+      "quote": "Your job offer has to run for at least six months",
       "value": "6 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2004/s1950/2026-10-22/1/deu/2026-12-03/regelungstext-1.html",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Opportunity Card work hours",
-      "quote": "part-time work averaging up to 20 hours a week",
+      "quote": "part-time, averaging up to 20 hours a week",
       "value": "20 hours/week",
       "asOf": "2026-12-27",
       "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2004/s1950/2026-10-22/1/deu/2026-12-03/regelungstext-1.html",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Statement of Comparability fee",
-      "quote": "gives the fee as €208",
+      "quote": "it costs €208",
       "value": "€208",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.anerkennung-in-deutschland.de/html/en/Institute-of-higher-education.php",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Statement of Comparability time",
-      "quote": "usual processing time as three months",
+      "quote": "usually takes three months",
       "value": "3 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.anerkennung-in-deutschland.de/html/en/Institute-of-higher-education.php",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Recognition decision time",
-      "quote": "decision within three to four months at most",
+      "quote": "decides within three to four months at most",
       "value": "3-4 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.anerkennung-in-deutschland.de/html/en/getting-recognition.php",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Accelerated procedure fee",
-      "quote": "The fee is €411 (section 47(1) no. 15 AufenthV)",
+      "quote": "for a €411 fee (section 47(1) no. 15 AufenthV)",
       "value": "€411",
       "asOf": "2026-12-27",
       "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2004/s2945/2026-10-22/2/deu/2026-10-27/regelungstext-1.html",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Accelerated procedure visa appointment",
-      "quote": "visa appointment within three weeks of your request",
+      "quote": "visa appointment at the mission within three weeks of asking",
       "value": "3 weeks",
       "asOf": "2026-12-27",
       "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2004/s2945/2026-10-22/2/deu/2026-10-27/regelungstext-1.html",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Accelerated recognition",
-      "quote": "this can be cut to two months",
+      "quote": "can shorten to two months",
       "value": "2 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.frankfurt-main.ihk.de/hauptnavigation/wirtschaftspolitik/fachkraefte-demografie-und-arbeitsmarkt/auslaendische-fachkraefte/das-beschleunigte-fachkraefteverfahren-81a-aufenthg--6602812",

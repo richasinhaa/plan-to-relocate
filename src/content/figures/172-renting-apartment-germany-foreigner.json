@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Operating cost categories",
-      "quote": "Section 2 lists 17 categories",
+      "quote": "In section 2, it lists 17 categories",
       "value": "17",
       "asOf": "2026-12-27",
       "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2003/s2347/2023-10-16/1/deu/2023-10-19/regelungstext-1.html",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Rent due date",
-      "quote": "at the latest on the third working day",
+      "quote": "by the third working day at the latest",
       "value": "3rd working day",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bmjv.de/DE/themen/kaufen_reisen_wohnen/mietrecht/mietrecht_node.html",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Deposit cap",
-      "quote": "may not exceed three times the monthly base rent",
+      "quote": "it can't top three times the monthly base rent",
       "value": "3 x base rent",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bmjv.de/DE/themen/kaufen_reisen_wohnen/mietrecht/mietrecht_node.html",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Deposit installments",
-      "quote": "can be paid in three equal monthly installments",
+      "quote": "A cash deposit can be paid in three equal monthly installments",
       "value": "3 installments",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.berliner-mieterverein.de/?p=1167",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Deposit arrears termination",
-      "quote": "equal to two months' net cold rent allows the landlord to end the lease",
+      "quote": "equal to two months' net cold rent lets the landlord end the lease",
       "value": "2 months' net cold rent",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.berliner-mieterverein.de/?p=1167",
@@ -73,7 +73,7 @@
     },
     {
       "label": "GDPR response time",
-      "quote": "the GDPR allows a company one month to respond",
+      "quote": "a company has one month to respond",
       "value": "1 month",
       "asOf": "2026-12-27",
       "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Fixed-term written form",
-      "quote": "a lease for longer than a year must be in written form",
+      "quote": "if it runs longer than a year, it has to be in written form",
       "value": "over 1 year",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bmjv.de/DE/themen/kaufen_reisen_wohnen/mietrecht/mietrecht_node.html",

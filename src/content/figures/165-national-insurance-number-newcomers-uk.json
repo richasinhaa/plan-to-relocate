@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "NI number wait",
-      "quote": "the number can take up to 4 weeks from that point",
+      "quote": "From that point, the number can take up to 4 weeks",
       "value": "up to 4 weeks",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/apply-national-insurance-number/how-to-apply",
@@ -133,7 +133,7 @@
     },
     {
       "label": "State Pension minimum years",
-      "quote": "10 qualifying years on your record to get any new State Pension",
+      "quote": "you'll need 10 qualifying years on your record",
       "value": "10 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.uk/new-state-pension/eligibility",

@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Compulsory insurance limit 2026",
-      "quote": "puts the limit at €77,400 a year (€6,450 a month) for 2026",
+      "quote": "sets the limit at €77,400 a year (€6,450 a month)",
       "value": "€77,400 / €6,450 a month",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wechsel-zwischen-gkv-und-pkv",
@@ -13,7 +13,7 @@
     },
     {
       "label": "Compulsory insurance limit 2027",
-      "quote": "For 2027 the government overview gives €84,150 a year (€7,012.50 a month)",
+      "quote": "For 2027, the government overview gives €84,150 a year (€7,012.50 a month)",
       "value": "€84,150 / €7,012.50 a month",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Return to GKV age bar",
-      "quote": "people aged 55 or over who have not been in statutory insurance in the last five years",
+      "quote": "if you're 55 or over, haven't been in statutory insurance in the last five years",
       "value": "55+ / 5 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wechsel-zwischen-gkv-und-pkv",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Care insurance employee shares",
-      "quote": "applies an employee share of 1.8% outside Saxony and 2.3% in Saxony, plus 0.6 points",
+      "quote": "uses an employee share of 1.8% outside Saxony and 2.3% in Saxony, plus 0.6 points",
       "value": "1.8% / 2.3% Saxony; +0.6; −0.25 per child",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bmf-steuerrechner.de/jakarta.faces.resource/daten/xmls/Lohnsteuer2026.xml.xhtml",
@@ -93,7 +93,7 @@
     },
     {
       "label": "Childless care surcharge 2027",
-      "quote": "rises from 0.6 to 0.9 percentage points on January 1, 2027",
+      "quote": "goes up from 0.6 to 0.9 percentage points on January 1, 2027",
       "value": "0.9 points from January 1, 2027",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesgesundheitsministerium.de/ministerium/meldungen/das-aendert-sich-2027-bei-der-pflege",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Fund lock-in",
-      "quote": "you are normally bound for 12 months",
+      "quote": "you're normally with that fund for 12 months",
       "value": "12 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wahl-und-wechsel-der-krankenkasse",
@@ -123,7 +123,7 @@
     },
     {
       "label": "Opportunity Card work limit",
-      "quote": "allows work of up to 20 hours a week on average and trial jobs of up to two weeks",
+      "quote": "work up to 20 hours a week on average and do trial jobs of up to two weeks",
       "value": "20 h/week; 2-week trials",
       "asOf": "2026-12-27",
       "sourceUrl": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/2004/s1950/2026-10-22/1/deu/2026-12-03/regelungstext-1.html",

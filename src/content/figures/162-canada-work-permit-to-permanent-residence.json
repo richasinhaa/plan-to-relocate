@@ -33,7 +33,7 @@
     },
     {
       "label": "Language test validity",
-      "quote": "Results must be less than 2 years old",
+      "quote": "Your results have to be less than 2 years old",
       "value": "2 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-requirements.html",
@@ -43,7 +43,7 @@
     },
     {
       "label": "PNP Express Entry points",
-      "quote": "IRCC says you get 600 extra points",
+      "quote": "adds 600 points to your score",
       "value": "600",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees/works.html",
@@ -93,7 +93,7 @@
     },
     {
       "label": "AIP recent graduate",
-      "quote": "with at least 16 months spent in the province during the two years before it was issued",
+      "quote": "with at least 16 months spent in the province in the two years before it was issued",
       "value": "16 months in 2 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
@@ -103,7 +103,7 @@
     },
     {
       "label": "AIP settlement funds",
-      "quote": "one-eighth of Statistics Canada's most recent low-income cut-off for urban areas of 500,000 people or more",
+      "quote": "one-eighth of Statistics Canada's latest low-income cut-off for urban areas of 500,000 people or more",
       "value": "1/8 of LICO",
       "asOf": "2026-12-27",
       "sourceUrl": "https://raw.githubusercontent.com/justicecanada/laws-lois-xml/main/eng/regulations/SOR-2002-227.xml",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Maintained status cut-off",
-      "quote": "before midnight Coordinated Universal Time (UTC) on the day the permit expires",
+      "quote": "before midnight Coordinated Universal Time (UTC) on the expiry day",
       "value": "midnight UTC on expiry day",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/extend/apply.html",
