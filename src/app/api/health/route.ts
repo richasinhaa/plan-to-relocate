@@ -31,5 +31,12 @@ export async function GET() {
   const byStatus = checks.database
     ? Object.fromEntries((await prisma.article.groupBy({ by: ["status"], _count: true })).map((g) => [g.status, g._count]))
     : null;
-  return Response.json({ ok, checks, version, contentImport, articles: byStatus, pages: smoke.checks.map(({ path, ok, status }) => ({ path, ok, status })) }, { status: ok ? 200 : 503 });
+  // Pin records by image type: a quick way to see the Pinterest history is intact.
+  const pins = checks.database
+    ? await prisma.pinterestPin
+        .groupBy({ by: ["kind"], _count: { _all: true } })
+        .then((rows) => Object.fromEntries(rows.map((r) => [r.kind, r._count._all])))
+        .catch(() => null)
+    : null;
+  return Response.json({ ok, checks, version, contentImport, articles: byStatus, pins, pages: smoke.checks.map(({ path, ok, status }) => ({ path, ok, status })) }, { status: ok ? 200 : 503 });
 }

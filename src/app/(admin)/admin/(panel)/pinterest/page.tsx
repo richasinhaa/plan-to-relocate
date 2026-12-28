@@ -17,9 +17,14 @@ export default async function PinterestPage({ searchParams }: { searchParams: Pr
   const cat = PILLARS.some((p) => p.slug === sp.cat) ? sp.cat : undefined;
   const [conn, pinned] = await Promise.all([
     connection(),
-    prisma.pinterestPin.groupBy({ by: ["articleId"], where: { kind }, _count: { _all: true }, _max: { createdAt: true } }),
+    prisma.pinterestPin.groupBy({ by: ["articleId", "kind"], _count: { _all: true }, _max: { createdAt: true } }),
   ]);
-  const counts = new Map(pinned.map((r) => [r.articleId, { n: r._count._all, last: r._max.createdAt }]));
+  // Pin history for both images of every guide: this tab's drives the card, the other is shown beside it.
+  const byKind = (k: string) => new Map(pinned.filter((r) => (r.kind ?? "guide") === k).map((r) => [r.articleId, { n: r._count._all, last: r._max.createdAt }]));
+  const counts = byKind(kind);
+  const otherCounts = byKind(kind === "guide" ? "infographic" : "guide");
+  const guidePinned = byKind("guide").size;
+  const igPinned = byKind("infographic").size;
   const configured = pinterestConfigured();
   const articles = await prisma.article.findMany({
     where: { status: "PUBLISHED", noindex: false },
@@ -127,8 +132,8 @@ export default async function PinterestPage({ searchParams }: { searchParams: Pr
       </Panel>
 
       <div className="mb-3 flex flex-wrap items-center gap-2">
-        <Link href={href("guide", cat)} className={tab(kind === "guide")}>Guide pins ({articles.length})</Link>
-        <Link href={href("infographic", cat)} className={tab(kind === "infographic")}>Infographics ({articles.filter((a) => infographicFor(a.pillar, a.slug)).length})</Link>
+        <Link href={href("guide", cat)} className={tab(kind === "guide")}>Guide pins ({articles.length} · {guidePinned} pinned)</Link>
+        <Link href={href("infographic", cat)} className={tab(kind === "infographic")}>Infographics ({articles.filter((a) => infographicFor(a.pillar, a.slug)).length} · {igPinned} pinned)</Link>
       </div>
       <div className="mb-4 flex flex-wrap gap-1.5">
         <Link href={href(kind)} className={chip(!cat)}>All categories</Link>
@@ -153,6 +158,11 @@ export default async function PinterestPage({ searchParams }: { searchParams: Pr
                 <p className="mt-1 line-clamp-2 text-xs font-medium text-slate-800">{ig ? ig.title : a.title}</p>
                 {ig && <p className="line-clamp-1 text-[11px] text-slate-500">From: {a.title}</p>}
               </div>
+              {(() => {
+                const o = otherCounts.get(a.id);
+                const label = kind === "guide" ? "Infographic" : "Guide pin";
+                return <p className="px-2.5 pt-1 text-[11px] text-slate-500">{label}: {o ? `pinned ${o.n}× · last ${o.last ? o.last.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : ""}` : "not pinned yet"}</p>;
+              })()}
               <PinCardActions id={a.id} kind={kind} img={img} board={p.title} connected={Boolean(conn)} count={c?.n ?? 0} last={c?.last?.toISOString() ?? null} />
               {!ig && !a.featuredImageId && <p className="px-2.5 pb-2.5 text-[11px] text-amber-700">No photo yet: add one for a better pin.</p>}
             </div>
