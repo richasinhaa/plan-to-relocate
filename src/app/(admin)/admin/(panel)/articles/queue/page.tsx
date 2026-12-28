@@ -8,6 +8,7 @@ import { prisma } from "@/lib/db";
 import { CLUSTERS, GENERAL_STAGE, MIN_ARTICLES_FOR_CLUSTER, TOPICS, ownRefs, publishedRefs, refOf } from "@/lib/clusters";
 import { MIN_ARTICLES_FOR_HUB, PILLARS, pillarInfo } from "@/lib/site";
 import { publishProblemsFor } from "@/lib/publish-checks";
+import { LocalTime } from "@/components/admin/local-time";
 
 export const metadata = { title: "Publish queue" };
 
@@ -71,12 +72,13 @@ export default async function PublishQueuePage() {
 
   const ready = rows.filter((r) => r.problems.length === 0).length;
   const imageOnly = rows.filter((r) => r.onlyImage).length;
+  const scheduled = rows.filter((r) => r.a.scheduledAt).length;
 
   return (
     <AdminPage
       title="Publish queue"
       actions={<span className="whitespace-nowrap"><LinkButton href="/admin/articles/?status=DRAFT" variant="secondary">All drafts</LinkButton></span>}
-      intro={<>Drafts in the order that helps the site most: guides that open a journey or a section come first. {rows.length} drafts: {ready} ready to publish, {imageOnly} need only their image.</>}
+      intro={<>Drafts in the order that helps the site most: guides that open a journey or a section come first. {rows.length} drafts: {ready} ready to publish{scheduled ? ` (${scheduled} scheduled)` : ""}, {imageOnly} need only their image. Open a draft to schedule it.</>}
     >
       {report && (
         <div className={`mb-4 rounded-xl border px-4 py-3 text-sm ${report.ok ? "border-slate-200 bg-white text-slate-600" : "border-red-200 bg-red-50 text-red-800"}`}>
@@ -115,7 +117,9 @@ export default async function PublishQueuePage() {
                     </ul>
                   )}
                   <div className="mt-2 text-sm">
-                    {problems.length === 0 ? (
+                    {a.scheduledAt ? (
+                      <span className="inline-flex items-center gap-1.5 font-medium text-violet-700"><CircleCheck className="h-4 w-4" aria-hidden /> Scheduled · <LocalTime iso={a.scheduledAt.toISOString()} /></span>
+                    ) : problems.length === 0 ? (
                       <span className="inline-flex items-center gap-1.5 font-medium text-emerald-700"><CircleCheck className="h-4 w-4" aria-hidden /> Ready to publish</span>
                     ) : onlyImage ? (
                       <span className="inline-flex items-center gap-1.5 font-medium text-sky-700"><ImagePlus className="h-4 w-4" aria-hidden /> Needs only {problems[0]}</span>

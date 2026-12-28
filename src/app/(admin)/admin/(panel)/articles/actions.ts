@@ -6,9 +6,9 @@ import { prisma } from "@/lib/db";
 import { can, requireUser } from "@/lib/auth";
 import { audit, bool, json, optStr, reviewByFrom, SLUG_RE, str } from "@/lib/admin";
 import { slugify } from "@/lib/markdown";
-import { publishProblemsFor } from "@/lib/publish-checks";
+import { publishArticle, publishProblems } from "@/lib/publish";
 import { pingIndexNow } from "@/lib/indexnow";
-import { MIN_ARTICLES_FOR_HUB, PILLARS, pillarInfo } from "@/lib/site";
+import { PILLARS, pillarInfo } from "@/lib/site";
 
 type SourceRow = { title: string; publisher: string; url: string; sourceType: string; accessedOn: string };
 type FaqRow = { q: string; a: string };
@@ -17,67 +17,11 @@ function fail(id: string | null, msg: string): never {
   redirect(`/admin/articles/${id ?? "new"}/?error=${encodeURIComponent(msg)}`);
 }
 
-/** Checks a page must pass before it can be published (Phase 3 §9.2). */
-async function publishProblems(articleId: string): Promise<string[]> {
-  const a = await prisma.article.findUnique({ where: { id: articleId }, include: { sources: true, keyword: true, featuredImage: { select: { alt: true } } } });
-  if (!a) return ["Article not found"];
-  return publishProblemsFor(a);
-}
-
-/** Byline used when no named author/reviewer is set: the site's editorial team (an organisation, not an invented person). */
-async function editorialTeamId() {
-  const t = await prisma.author.upsert({
-    where: { slug: "plantorelocate-editorial-team" },
-    update: { isTeam: true },
-    create: {
-      slug: "plantorelocate-editorial-team",
-      isTeam: true,
-      name: "PlanToRelocate Editorial Team",
-      role: "Research and editorial team",
-      bio: "Guides by the PlanToRelocate editorial team are researched from official sources such as government statistics agencies, tax authorities and regulators. Every figure is dated and sourced, and we correct errors openly. Read our editorial and fact-checking policies for how we work.",
-      expertise: ["cost of living", "relocation", "housing"],
-    },
-  });
-  return t.id;
-}
-
-/** Draft → live in one step: fills the byline if empty, runs the publish checks, publishes, and opens the section once it has enough articles. */
-async function publishNow(id: string, userId: string) {
-  const a = await prisma.article.findUnique({ where: { id } });
-  if (!a) fail(id, "Not found");
-  if (!a.authorId || !a.reviewerId) {
-    const team = await editorialTeamId();
-    await prisma.article.update({ where: { id }, data: { authorId: a.authorId ?? team, reviewerId: a.reviewerId ?? a.authorId ?? team } });
-  }
-  const problems = await publishProblems(id);
-  if (problems.length) fail(id, `Saved as a draft. Before publishing, add: ${problems.join(", ")}`);
-  const now = new Date();
-  await prisma.article.update({
-    where: { id },
-    data: {
-      status: "PUBLISHED",
-      publishedAt: a.publishedAt ?? now,
-      lastSubstantiveAt: a.lastSubstantiveAt ?? now,
-      reviewBy: reviewByFrom(now, a.hasImmigrationInfo ? 1 : 6),
-    },
-  });
-  await audit(userId, "article.publish", "Article", id);
-  await pingIndexNow([`/${pillarInfo(a.pillar).slug}/${a.slug}/`, `/${pillarInfo(a.pillar).slug}/`, "/llms.txt"]);
-
-  // Open the section automatically once it has enough published articles and an intro.
-  let note = "";
-  const hub = await prisma.pillarHub.findUnique({ where: { pillar: a.pillar } });
-  if (hub && !hub.published && hub.intro?.trim()) {
-    const n = await prisma.article.count({ where: { pillar: a.pillar, status: "PUBLISHED" } });
-    if (n >= MIN_ARTICLES_FOR_HUB) {
-      await prisma.pillarHub.update({ where: { pillar: a.pillar }, data: { published: true } });
-      await audit(userId, "section.autopublish", "PillarHub", a.pillar);
-      note = ` The ${pillarInfo(a.pillar).title} section is now live too.`;
-    } else {
-      note = ` ${n} of ${MIN_ARTICLES_FOR_HUB} articles published in ${pillarInfo(a.pillar).title}; the section goes live at ${MIN_ARTICLES_FOR_HUB}.`;
-    }
-  }
-  redirect(`/admin/articles/${id}/?ok=${encodeURIComponent(`Published.${note}`)}`);
+/** Draft → live (see src/lib/publish.ts); back to the editor with the result. */
+async function publishNow(id: string, userId: string): Promise<never> {
+  const r = await publishArticle(id, userId);
+  if (!r.ok) fail(id, `Saved as a draft. Before publishing, add: ${r.problems.join(", ")}`);
+  redirect(`/admin/articles/${id}/?ok=${encodeURIComponent(`Published.${r.note}`)}`);
 }
 
 export async function saveArticle(fd: FormData) {
@@ -194,6 +138,7 @@ export async function transitionArticle(fd: FormData) {
     where: { id },
     data: {
       status: t.to,
+      ...(t.to === "ARCHIVED" || t.to === "DRAFT" ? { scheduledAt: null, scheduledById: null } : {}),
       ...(t.to === "PUBLISHED"
         ? { publishedAt: a.publishedAt ?? now, lastSubstantiveAt: a.lastSubstantiveAt ?? now, reviewBy: reviewByFrom(now, a.hasImmigrationInfo ? 1 : 6) }
         : {}),
@@ -211,4 +156,37 @@ export async function markReviewed(fd: FormData) {
   await prisma.article.update({ where: { id }, data: { reviewBy: reviewByFrom(new Date(), a.hasImmigrationInfo ? 1 : 6) } });
   await audit(user.id, "article.reviewed", "Article", id);
   redirect(`/admin/articles/${id}/?ok=Review date reset`);
+}
+
+/**
+ * Schedules a draft to publish by itself. "when" is the browser's local date and time (datetime-local) and "tz"
+ * the browser's offset from UTC in minutes (Date.getTimezoneOffset), so the time means what the editor typed.
+ * The publish checks run now too, so a schedule is only accepted for an article that could publish today.
+ */
+export async function scheduleArticle(fd: FormData) {
+  const user = await requireUser(can.publish);
+  const id = str(fd, "id");
+  const a = await prisma.article.findUnique({ where: { id } });
+  if (!a) fail(id, "Not found");
+  if (a.status === "PUBLISHED" || a.status === "ARCHIVED") fail(id, `Can't schedule an article that is ${a.status.toLowerCase()}`);
+  const when = str(fd, "when");
+  const tz = Number(str(fd, "tz"));
+  const m = when.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/);
+  if (!m || !str(fd, "tz") || !Number.isFinite(tz)) fail(id, "Pick a date and time to publish (reload the page if this keeps happening).");
+  const at = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]) + tz * 60_000);
+  if (Number.isNaN(at.getTime()) || at.getTime() < Date.now() + 60_000) fail(id, "Pick a time at least a minute from now.");
+  if (at.getTime() > Date.now() + 366 * 86_400_000) fail(id, "Pick a time within the next year.");
+  const problems = await publishProblems(id);
+  if (problems.length) fail(id, `Not scheduled. Before publishing, add: ${problems.join(", ")}`);
+  await prisma.article.update({ where: { id }, data: { scheduledAt: at, scheduledById: user.id, scheduleError: null } });
+  await audit(user.id, "article.schedule", "Article", id, { at: at.toISOString() });
+  redirect(`/admin/articles/${id}/?ok=${encodeURIComponent("Scheduled. It publishes by itself at the time shown.")}`);
+}
+
+export async function cancelSchedule(fd: FormData) {
+  const user = await requireUser(can.publish);
+  const id = str(fd, "id");
+  await prisma.article.update({ where: { id }, data: { scheduledAt: null, scheduledById: null, scheduleError: null } });
+  await audit(user.id, "article.unschedule", "Article", id);
+  redirect(`/admin/articles/${id}/?ok=${encodeURIComponent("Schedule cancelled. The article stays a draft.")}`);
 }

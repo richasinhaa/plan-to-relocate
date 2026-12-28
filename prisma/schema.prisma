@@ -119,6 +119,9 @@ model Article {
   publishedAt        DateTime?
   lastSubstantiveAt  DateTime? // drives "Last updated" + sitemap lastmod
   reviewBy           DateTime? // review queue
+  scheduledAt        DateTime? // publishes by itself at this time (src/lib/scheduled-publish.ts)
+  scheduledById      String? // who scheduled it (the publish is recorded under this user)
+  scheduleError      String? // why a scheduled publish could not go ahead
   createdAt          DateTime       @default(now())
   updatedAt          DateTime       @updatedAt
   keyword            KeywordTarget?
@@ -132,6 +135,7 @@ model Article {
 
   @@unique([pillar, slug])
   @@index([status, pillar])
+  @@index([scheduledAt])
 }
 
 model Tag {

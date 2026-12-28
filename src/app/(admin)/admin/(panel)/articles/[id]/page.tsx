@@ -11,7 +11,8 @@ import { countInternalLinks } from "@/lib/admin";
 import { MIN_ARTICLE_WORDS, PILLARS, pillarInfo } from "@/lib/site";
 import { formatDate } from "@/lib/format";
 import { keywordHints, keywordProblems } from "@/lib/keyword-checks";
-import { markReviewed, saveArticle, transitionArticle } from "../actions";
+import { cancelSchedule, markReviewed, saveArticle, scheduleArticle, transitionArticle } from "../actions";
+import { LocalTime, ScheduleFields } from "@/components/admin/local-time";
 
 type Props = { params: Promise<{ id: string }>; searchParams: Promise<{ ok?: string; error?: string }> };
 
@@ -63,6 +64,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
         a && (
           <span className="flex flex-wrap items-center gap-2">
             <StatusPill status={a.status} />
+            {a.scheduledAt && a.status !== "PUBLISHED" && <span className="rounded-full bg-violet-50 px-2 py-0.5 text-xs font-semibold text-violet-700">Scheduled · <LocalTime iso={a.scheduledAt.toISOString()} /></span>}
             <CopyButton text={a.title} />
             {a.status === "PUBLISHED" && publicUrl && <Link href={publicUrl} target="_blank" className="underline">{publicUrl}</Link>}
             {a.reviewBy && <span>Review by {formatDate(a.reviewBy)}</span>}
@@ -115,6 +117,32 @@ export default async function EditArticle({ params, searchParams }: Props) {
               <Button variant="secondary" formAction={markReviewed}>Mark reviewed today</Button>
             )}
           </form>
+          {can.publish(user.role) && !["PUBLISHED", "ARCHIVED"].includes(a.status) && (
+            <div className="mt-4 border-t border-slate-100 pt-4">
+              <h3 className="text-sm font-semibold text-navy-900">Schedule</h3>
+              {a.scheduleError && (() => {
+                const [when, msg] = a.scheduleError.includes("|") ? a.scheduleError.split("|") : ["", a.scheduleError];
+                return (
+                  <p className="mt-2 rounded-lg bg-red-50 p-3 text-sm text-red-800">
+                    {when && <>Scheduled for <LocalTime iso={when} />: </>}{msg} Fix it, then schedule again or publish now.
+                  </p>
+                );
+              })()}
+              {a.scheduledAt ? (
+                <p className="mt-2 text-sm text-slate-700">
+                  Publishes by itself on <strong className="text-navy-900"><LocalTime iso={a.scheduledAt.toISOString()} /></strong>, with the same checks as Publish now. Save any edits before then.
+                </p>
+              ) : (
+                <p className="mt-2 text-sm text-slate-600">Pick a date and time and it goes live by itself. The publish checks run now and again at that time.</p>
+              )}
+              <form action={scheduleArticle} className="mt-3 flex flex-wrap items-end gap-2">
+                <input type="hidden" name="id" value={a.id} />
+                <ScheduleFields current={a.scheduledAt?.toISOString() ?? null} />
+                <Button variant="secondary">{a.scheduledAt ? "Change time" : "Schedule"}</Button>
+                {a.scheduledAt && <Button variant="secondary" formAction={cancelSchedule}>Cancel schedule</Button>}
+              </form>
+            </div>
+          )}
           <details className="mt-3 text-xs text-slate-500">
             <summary className="cursor-pointer py-1 font-medium">What publishing needs</summary>
             Publishing needs a featured image, a primary keyword, meta title (≤60) and description (≤155), 3+ sources (2+ official),

@@ -1,5 +1,5 @@
 /**
- * Runs once when the server starts. Sends due journey course emails every 15 minutes. Any failure is logged and
+ * Runs once when the server starts. Sends due journey course emails every 15 minutes and publishes scheduled articles every minute. Any failure is logged and
  * never affects the site itself.
  */
 export async function register() {
@@ -16,6 +16,17 @@ export async function register() {
     }
   };
   g.__courseTimer = setInterval(run, 15 * 60_000);
+  // Scheduled articles: checked every minute.
+  const publishDue = async () => {
+    try {
+      const { publishDueArticles } = await import("@/lib/scheduled-publish");
+      await publishDueArticles();
+    } catch (err) {
+      console.error("scheduled publish run failed", err);
+    }
+  };
+  setInterval(publishDue, 60_000);
+  setTimeout(publishDue, 15_000);
   setTimeout(run, 60_000);
   // Have every pin and infographic image ready shortly after a start (production only).
   if (process.env.NODE_ENV === "production")

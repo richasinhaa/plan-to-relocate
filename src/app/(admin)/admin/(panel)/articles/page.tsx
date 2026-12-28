@@ -6,6 +6,7 @@ import { CopyButton } from "@/components/admin/copy-button";
 import { prisma } from "@/lib/db";
 import { PILLARS, pillarInfo } from "@/lib/site";
 import { formatDate } from "@/lib/format";
+import { LocalTime } from "@/components/admin/local-time";
 
 const SORTS = [
   { key: "title", label: "Title", first: "asc" },
@@ -28,9 +29,11 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
   // Text columns start A to Z; numbers and dates start with the highest or newest.
   const dir: "asc" | "desc" = dirParam === "asc" || dirParam === "desc" ? dirParam : SORTS.find((c) => c.key === sort)!.first;
   const validStatus = status && STATUSES.includes(status as ContentStatus) ? (status as ContentStatus) : null;
+  const scheduledOnly = status === "SCHEDULED";
   const validPillar = pillar && PILLARS.some((p) => p.pillar === pillar) ? (pillar as Pillar) : null;
   const where = {
     ...(validStatus ? { status: validStatus } : { status: { not: "ARCHIVED" as const } }),
+    ...(scheduledOnly ? { scheduledAt: { not: null }, status: { notIn: ["PUBLISHED" as const, "ARCHIVED" as const] } } : {}),
     ...(validPillar ? { pillar: validPillar } : {}),
     ...(q ? { title: { contains: q, mode: "insensitive" as const } } : {}),
   };
@@ -89,7 +92,7 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
     <AdminPage title="Articles" actions={<div className="flex gap-2"><LinkButton href="/admin/articles/queue/" variant="secondary">Publish queue</LinkButton><LinkButton href="/admin/articles/new/">New article</LinkButton></div>}>
       <form className="mb-4 grid grid-cols-2 gap-2 text-sm sm:flex sm:flex-wrap">
         <input name="q" defaultValue={q} placeholder="Search titles" className="col-span-2 rounded-lg border border-slate-300 bg-white px-3 py-2.5 sm:py-2" />
-        <Dropdown name="status" ariaLabel="Status" defaultValue={status ?? ""} options={[{ value: "", label: "All (excl. archived)" }, ...STATUSES.map((s) => ({ value: s, label: s.replace("_", " ").toLowerCase() }))]} className="rounded-lg px-3 py-2.5 sm:py-2" />
+        <Dropdown name="status" ariaLabel="Status" defaultValue={status ?? ""} options={[{ value: "", label: "All (excl. archived)" }, { value: "SCHEDULED", label: "scheduled" }, ...STATUSES.map((s) => ({ value: s, label: s.replace("_", " ").toLowerCase() }))]} className="rounded-lg px-3 py-2.5 sm:py-2" />
         <Dropdown name="pillar" ariaLabel="Section" defaultValue={pillar ?? ""} options={[{ value: "", label: "All sections" }, ...PILLARS.map((p) => ({ value: p.pillar, label: p.title }))]} className="rounded-lg px-3 py-2.5 sm:py-2" />
         <input type="hidden" name="sort" value={sort} />
         <input type="hidden" name="dir" value={dir} />
@@ -102,6 +105,7 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
         shownLimit={200}
         filters={[
           validStatus && validStatus.replace("_", " ").toLowerCase().replace(/^./, (c) => c.toUpperCase()),
+          scheduledOnly && "Scheduled",
           validPillar && pillarInfo(validPillar).title,
           q && `matching “${q}”`,
         ]}
@@ -118,7 +122,11 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
             <td className="px-4 py-3 text-slate-600">{pillarInfo(a.pillar).short}</td>
             <td className="px-4 py-3 text-slate-600">{a.keyword?.keyword ?? <span className="text-red-600">none</span>}</td>
             <td className="px-4 py-3 text-slate-600">{a.author?.name ?? "–"}</td>
-            <td className="px-4 py-3"><StatusPill status={a.status} /></td>
+            <td className="px-4 py-3">
+              <StatusPill status={a.status} />
+              {a.scheduledAt && a.status !== "PUBLISHED" && <div className="mt-1 text-xs font-medium text-violet-700">Scheduled · <LocalTime iso={a.scheduledAt.toISOString()} /></div>}
+              {a.scheduleError && !a.scheduledAt && <div className="mt-1 text-xs font-medium text-red-700">Scheduled publish failed</div>}
+            </td>
             <td className="px-4 py-3 tabular-nums">
               {a.status === "PUBLISHED" ? (
                 <Link href={`/${pillarInfo(a.pillar).slug}/${a.slug}/`} className="hover:underline" title="Open the live guide to see full statistics">
@@ -137,7 +145,7 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
           </tr>
         ))}
       </Table>
-      {articles.length === 0 && <p className="mt-4 text-sm text-slate-500">{q || validStatus || validPillar ? "No articles match these filters." : "No articles yet."}</p>}
+      {articles.length === 0 && <p className="mt-4 text-sm text-slate-500">{q || validStatus || validPillar || scheduledOnly ? "No articles match these filters." : "No articles yet."}</p>}
     </AdminPage>
   );
 }
