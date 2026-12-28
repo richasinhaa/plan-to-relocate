@@ -13,7 +13,7 @@
     },
     {
       "label": "Dubai duty rate",
-      "quote": "Dubai's rate as 5% of the CIF value, except for alcohol, which carries 50%, and cigarettes, which carry 100%",
+      "quote": "sets duty at 5% of the CIF value, with alcohol at 50% and cigarettes at 100%",
       "value": "5% / 50% / 100%",
       "asOf": "2026-10-28",
       "sourceUrl": "https://u.ae/en/information-and-services/finance-and-investment/taxation/clearing-the-customs-and-paying-customs-duty",

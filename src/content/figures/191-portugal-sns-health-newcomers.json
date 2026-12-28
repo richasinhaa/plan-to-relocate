@@ -13,7 +13,7 @@
     },
     {
       "label": "Portuguese nationals without family doctor (mainland)",
-      "quote": "For Portuguese nationals the figure was 9.3%",
+      "quote": "against 9.3% of Portuguese nationals",
       "value": "9.3% (Sept 2026)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://transparencia.sns.gov.pt/explore/dataset/inscritoscuidadosdesaudeprimarios/",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Combined numbers service start date",
-      "quote": "Since March 14, 2025",
+      "quote": "since March 14, 2025",
       "value": "March 14, 2025",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.gov.pt/noticias/lancado-novo-servico-de-numeros-de-identificacao-para-estrangeiros",

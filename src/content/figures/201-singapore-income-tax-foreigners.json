@@ -13,7 +13,7 @@
     },
     {
       "label": "Work pass of a year treated as resident",
-      "quote": "with a work pass valid for at least a year will also be treated as resident",
+      "quote": "Hold a work pass valid for at least a year and you're treated as resident too",
       "value": "1-year work pass",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/working-out-my-tax-residency",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Payment due",
-      "quote": "tax is due within one month of the bill's date",
+      "quote": "Tax is due within one month of the bill's date",
       "value": "1 month",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/employees/basic-guide-for-new-individual-taxpayers",
@@ -203,7 +203,7 @@
     },
     {
       "label": "IR21 notice",
-      "quote": "at least one month before your last day or departure",
+      "quote": "At least one month before your last day or departure",
       "value": "1 month",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/employees/basic-guide-for-new-individual-taxpayers",
@@ -223,7 +223,7 @@
     },
     {
       "label": "Directive to Pay Tax",
-      "quote": "which the employer must pay within 10 days",
+      "quote": "which the employer pays within 10 days",
       "value": "10 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.iras.gov.sg/taxes/individual-income-tax/employers/tax-clearance-for-foreign-spr-employees-(ir21)/clearance-directives",

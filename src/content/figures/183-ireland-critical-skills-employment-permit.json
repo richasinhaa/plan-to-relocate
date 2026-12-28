@@ -43,7 +43,7 @@
     },
     {
       "label": "Indexation rise",
-      "quote": "grew 7.66% in the Central Statistics Office's Q1 2025 data",
+      "quote": "up 7.66% in the Central Statistics Office's Q1 2025 data",
       "value": "7.66%",
       "asOf": "2025-12-02",
       "sourceUrl": "https://enterprise.gov.ie/en/publications/publication-files/employment-permits-minimum-annual-remuneration-outcome-of-the-roadmap-review-2025.pdf",
@@ -53,7 +53,7 @@
     },
     {
       "label": "GEP general threshold",
-      "quote": "the general minimum is €36,605 a year",
+      "quote": "is €36,605 a year",
       "value": "€36,605",
       "asOf": "2026-03-01",
       "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
@@ -63,7 +63,7 @@
     },
     {
       "label": "GEP Irish graduate threshold",
-      "quote": "It is €34,009 for someone with a relevant degree",
+      "quote": "It's €34,009 if you have a relevant degree",
       "value": "€34,009",
       "asOf": "2026-03-01",
       "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Refund share",
-      "quote": "90% is refunded if the application is refused",
+      "quote": "you get 90% back if the application is refused",
       "value": "90%",
       "asOf": "2026-12-27",
       "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
@@ -153,7 +153,7 @@
     },
     {
       "label": "CSEP processing date",
-      "quote": "processing Critical Skills applications received on December 8, 2026",
+      "quote": "Critical Skills applications received on December 8, 2026 were being processed",
       "value": "December 8, 2026",
       "asOf": "2026-12-22",
       "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Review queue date",
-      "quote": "Reviews of refused applications were at June 20, 2026",
+      "quote": "reviews of refused applications had reached June 20, 2026",
       "value": "June 20, 2026",
       "asOf": "2026-12-22",
       "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/current-application-processing-dates/",
@@ -203,7 +203,7 @@
     },
     {
       "label": "Spouse work rule date",
-      "quote": "since March 6, 2019, spouses and de facto partners",
+      "quote": "employment permit since March 6, 2019",
       "value": "March 6, 2019",
       "asOf": "2026-12-27",
       "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/dependant-partner-spouse-employment-permit/",
@@ -213,7 +213,7 @@
     },
     {
       "label": "Stamp 4 support letter",
-      "quote": "Since November 30, 2023, the Stamp 4 support letter",
+      "quote": "Since November 30, 2023, you no longer need the Stamp 4 support letter",
       "value": "November 30, 2023",
       "asOf": "2026-12-27",
       "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
@@ -223,7 +223,7 @@
     },
     {
       "label": "Stamp 4 duration",
-      "quote": "receives permission for two years",
+      "quote": "you get permission for two years",
       "value": "2 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
@@ -233,7 +233,7 @@
     },
     {
       "label": "Long-term residence",
-      "quote": "After 60 months of residence permission",
+      "quote": "Once you've had 60 months of residence permission",
       "value": "60 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",

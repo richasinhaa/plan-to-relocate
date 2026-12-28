@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "NSW permanent resident period",
-      "quote": "can drive on a current overseas license for up to 3 months from the date they arrive",
+      "quote": "you can drive on a current overseas license for up to 3 months from the date you arrive",
       "value": "3 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-moving-nsw/visiting-from-overseas-or-interstate",
@@ -103,7 +103,7 @@
     },
     {
       "label": "NSW older driver age",
-      "quote": "Drivers aged 75 or over may also face a medical review",
+      "quote": "If you're 75 or over, you may also face a medical review",
       "value": "75",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.service.nsw.gov.au/transaction/transfer-an-overseas-driver-licence",
@@ -163,7 +163,7 @@
     },
     {
       "label": "VIC residence cut-off",
-      "quote": "once you have resided in Victoria for 6 months or more",
+      "quote": "once you've lived in Victoria for 6 months or more",
       "value": "6 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.legislation.vic.gov.au/in-force/statutory-rules/road-safety-drivers-regulations-2019",

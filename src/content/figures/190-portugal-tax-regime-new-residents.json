@@ -63,7 +63,7 @@
     },
     {
       "label": "IFICI export threshold",
-      "quote": "export at least 50% of turnover",
+      "quote": "exports of at least 50% of turnover",
       "value": "50%",
       "asOf": "2026-12-27",
       "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/apoio_contribuinte/Folhetos_informativos/Documents/incentivos_investigacao.pdf",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Illustrative tax on €40,000",
-      "quote": "Tax before credits: about **€9,588**",
+      "quote": "Tax before credits comes to about **€9,588**",
       "value": "€9,588",
       "asOf": "2026-12-27",
       "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs68.aspx",
@@ -133,7 +133,7 @@
     },
     {
       "label": "IRS Jovem cap multiple",
-      "quote": "capped at **55 times the IAS**",
+      "quote": "Capped at **55 times the IAS**",
       "value": "55 × IAS",
       "asOf": "2026-12-27",
       "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs12b.aspx",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Residence day test",
-      "quote": "stayed in Portugal **more than 183 days**",
+      "quote": "spent **more than 183 days** in Portugal",
       "value": "183 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/Cirs_Rep/Pages/irs16.aspx",

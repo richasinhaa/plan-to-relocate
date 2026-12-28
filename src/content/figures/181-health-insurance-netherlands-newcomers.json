@@ -43,7 +43,7 @@
     },
     {
       "label": "Number of basic policies 2027",
-      "quote": "counted 55 basic policies on offer for 2027",
+      "quote": "For 2027 there are 55 basic policies to pick from",
       "value": "55 (34 in-kind, 21 combination)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.tweedekamer.nl/downloads/document?id=2026D66920",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Zvw own contribution 2027",
-      "quote": "a 5.02% contribution where it is withheld from a wage or benefit or paid through a Zvw assessment",
+      "quote": "a 5.02% contribution where it's withheld from a wage or benefit or paid through a Zvw assessment",
       "value": "5.02%",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/werk_en_inkomen/zorgverzekeringswet/veranderingen-bijdrage-zvw",
@@ -143,7 +143,7 @@
     },
     {
       "label": "CAK response window",
-      "quote": "you get 3 months from that letter",
+      "quote": "you have 3 months to take out a policy",
       "value": "3 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.government.nl/themes/family-health-and-care/health-insurance/question-and-answer/health-insurance/more-qas-about-health-insurance-in-the-netherlands",
@@ -153,7 +153,7 @@
     },
     {
       "label": "CAK fine",
-      "quote": "three times €176.58",
+      "quote": "it takes €176.58",
       "value": "€529.74 (2026 basis)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.hetcak.nl/onverzekerden/boete-gekregen/waarom-boete-hoog/",

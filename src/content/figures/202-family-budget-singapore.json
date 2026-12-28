@@ -213,7 +213,7 @@
     },
     {
       "label": "Security bond",
-      "quote": "you must buy a S$5,000",
+      "quote": "the rules ask you to buy a S$5,000",
       "value": "S$5,000",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-domestic-worker/eligibility-and-requirements/security-bond",
@@ -333,7 +333,7 @@
     },
     {
       "label": "SingStat chicken rice",
-      "quote": "chicken rice a week at S$4.25",
+      "quote": "chicken rice at S$4.25 each",
       "value": "S$4.25",
       "asOf": "2026-12-27",
       "sourceUrl": "https://tablebuilder.singstat.gov.sg/table/TS/M213761",

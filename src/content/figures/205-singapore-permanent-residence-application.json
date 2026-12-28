@@ -123,7 +123,7 @@
     },
     {
       "label": "REP 180-day window",
-      "quote": "you must apply for one within 180 days of departure",
+      "quote": "apply for one within 180 days of departure",
       "value": "180 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/re-entry-permit/application-renewal",
@@ -153,7 +153,7 @@
     },
     {
       "label": "REP payment window",
-      "quote": "approved fees must be paid within 14 days",
+      "quote": "once approved, fees are due within 14 days",
       "value": "14 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/re-entry-permit/application-renewal",
@@ -163,7 +163,7 @@
     },
     {
       "label": "REP renewal opening",
-      "quote": "renewals open three months before expiry",
+      "quote": "Renewals open three months before expiry",
       "value": "3 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/re-entry-permit/application-renewal",

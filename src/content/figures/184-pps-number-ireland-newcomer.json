@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "No-PPSN emergency rate",
-      "quote": "that means 40% income tax on all your pay",
+      "quote": "that's 40% income tax on all your pay",
       "value": "40%",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/emergency-tax-rules.aspx",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Weekly emergency rate band",
-      "quote": "The weekly rate band in Revenue's example is €846.16",
+      "quote": "the weekly rate band is €846.16",
       "value": "€846.16",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/emergency-tax-rules.aspx",
@@ -43,7 +43,7 @@
     },
     {
       "label": "Example weeks 1-4 tax",
-      "quote": "income tax of €190.77 a week",
+      "quote": "income tax works out at €190.77 a week",
       "value": "€190.77",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/emergency-tax-rules.aspx",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Example week 5 tax",
-      "quote": "it is €360 a week (40% of €900)",
+      "quote": "it's €360 a week (40% of €900)",
       "value": "€360",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/emergency-tax-rules.aspx",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Example USC (own arithmetic)",
-      "quote": "emergency USC at 8% adds €72 a week",
+      "quote": "emergency USC at 8%, and on our arithmetic that's another €72 a week",
       "value": "€72",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/emergency-tax-rules.aspx",
@@ -93,7 +93,7 @@
     },
     {
       "label": "PSC app age limit",
-      "quote": "residents aged 16 or over who hold a current Irish passport",
+      "quote": "residents aged 16 or over with a current Irish passport",
       "value": "16+",
       "asOf": "2026-12-27",
       "sourceUrl": "https://services.mywelfare.ie/en/topics/identity-services/get-a-public-services-card/",

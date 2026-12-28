@@ -153,7 +153,7 @@
     },
     {
       "label": "DPS emergency registration window",
-      "quote": "you must then apply within three months",
+      "quote": "you then have three months to apply",
       "value": "3 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www2.hse.ie/services/schemes-allowances/drugs-payment-scheme/apply/",
@@ -163,7 +163,7 @@
     },
     {
       "label": "ED charge",
-      "quote": "state a charge of €100 to attend",
+      "quote": "list a charge of €100 to attend",
       "value": "€100",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www2.hse.ie/services/find-urgent-emergency-care/st-jamess-hospital-dublin-emergency-department/",
@@ -203,7 +203,7 @@
     },
     {
       "label": "LCR newcomer window",
-      "quote": "within nine months of making Ireland their principal residence",
+      "quote": "within nine months of making Ireland your principal residence",
       "value": "9 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.hia.ie/moving-to-ireland",

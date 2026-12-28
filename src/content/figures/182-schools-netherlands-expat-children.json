@@ -13,7 +13,7 @@
     },
     {
       "label": "Primary registration age",
-      "quote": "register a child with a primary school (basisschool) from age 3",
+      "quote": "From age 3 you can register your child with a primary school (basisschool)",
       "value": "3",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.government.nl/themes/education/primary-education/registering-a-child-with-a-primary-school",
@@ -33,7 +33,7 @@
     },
     {
       "label": "Newcomer group length Amsterdam",
-      "quote": "After about 40 weeks",
+      "quote": "Roughly 40 weeks later",
       "value": "about 40 weeks",
       "asOf": "2026-12-27",
       "sourceUrl": "https://schoolwijzer.amsterdam.nl/en/primary-education-for-newcomers/",
@@ -43,7 +43,7 @@
     },
     {
       "label": "ISK length Amsterdam",
-      "quote": "pupils spend about 1 to 2 years there",
+      "quote": "pupils usually stay about 1 to 2 years",
       "value": "about 1 to 2 years",
       "asOf": "2026-12-27",
       "sourceUrl": "https://schoolwijzer.amsterdam.nl/en/secondary-education-for-newcomers/",
@@ -53,7 +53,7 @@
     },
     {
       "label": "Amsterdam priority schools",
-      "quote": "priority at the 8 schools closest",
+      "quote": "priority at the 8 schools nearest",
       "value": "8 schools",
       "asOf": "2026-12-27",
       "sourceUrl": "https://schoolwijzer.amsterdam.nl/en/po/procedure/",
@@ -113,7 +113,7 @@
     },
     {
       "label": "TTO share of lessons",
-      "quote": "at least 50% of lessons in the lower years of HAVO and VWO",
+      "quote": "In the lower years of HAVO and VWO, at least 50% of lessons",
       "value": "50% (HAVO/VWO), 30% (VMBO)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.rijksoverheid.nl/themas/onderwijs/onderwijs-en-internationalisering/vraag-en-antwoord/onderwijs-en-internationalisering/wat-is-tweetalig-onderwijs-tto-in-het-voortgezet-onderwijs",
@@ -143,7 +143,7 @@
     },
     {
       "label": "Kinderopvangtoeslag 96% threshold 2027",
-      "quote": "joint assessment income up to €71,903 get 96%",
+      "quote": "joint assessment income is up to €71,903, you get 96%",
       "value": "96% up to €71,903",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/kinderopvangtoeslag/bedragen-kinderopvangtoeslag-2027",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Kinderopvangtoeslag floor first child",
-      "quote": "falls step by step to 39.1%",
+      "quote": "drops step by step to 39.1%",
       "value": "39.1%",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/kinderopvangtoeslag/bedragen-kinderopvangtoeslag-2027",
@@ -163,7 +163,7 @@
     },
     {
       "label": "Kinderopvangtoeslag application window",
-      "quote": "Apply within 3 months of starting care",
+      "quote": "apply within 3 months of starting care",
       "value": "3 months",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/tot-wanneer-kan-ik-toeslag-aanvragen",

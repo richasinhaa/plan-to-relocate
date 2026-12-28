@@ -13,7 +13,7 @@
     },
     {
       "label": "Minimum wage 2026",
-      "quote": "needs to show income of at least EUR 920 a month in 2026",
+      "quote": "you'll need to show income of at least EUR 920 a month in 2026",
       "value": "€920",
       "asOf": "2026-12-27",
       "sourceUrl": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/governo-aumenta-salario-minimo-para-920-euros-em-2026",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Residence visa validity",
-      "quote": "a residence visa allows two entries and a stay of four months",
+      "quote": "allows two entries and a stay of four months",
       "value": "4 months, 2 entries",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=920&tabela=leis",
@@ -103,7 +103,7 @@
     },
     {
       "label": "Renewal deadline",
-      "quote": "request it at least 30 days before expiry",
+      "quote": "you ask for it at least 30 days before expiry",
       "value": "30 days",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=920&pagina=2&tabela=leis&nversao=&so_miolo=",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Family reunification wait",
-      "quote": "requires the resident to have held a residence permit for **at least two years**",
+      "quote": "asks the resident to have held a residence permit for **at least two years**",
       "value": "2 years (15 months for some spouses)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?ficha=101&artigo_id=&nid=920&pagina=2&tabela=leis&nversao=&so_miolo=",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Citizenship residence period",
-      "quote": "applicants must have lived legally in Portugal for at least **10 years**",
+      "quote": "you'll need to have lived legally in Portugal for at least **10 years**",
       "value": "10 years (7 for CPLP/EU)",
       "asOf": "2026-12-27",
       "sourceUrl": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=614&tabela=leis",

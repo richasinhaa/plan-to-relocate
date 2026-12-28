@@ -43,7 +43,7 @@
     },
     {
       "label": "Opening CBD one-bedroom",
-      "quote": "went for a median AUD 880 a week on new rental bonds lodged from September to November 2026",
+      "quote": "it went for a median AUD 880 a week",
       "value": "AUD 880/wk",
       "asOf": "2026-11-30",
       "sourceUrl": "https://www.nsw.gov.au/housing-and-construction/rental-forms-surveys-and-data/rental-bond-data",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Opal weekly cap",
-      "quote": "you never pay more than **AUD 50 a week**",
+      "quote": "you'll never pay more than **AUD 50 a week**",
       "value": "AUD 50",
       "asOf": "2026-12-27",
       "sourceUrl": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
