@@ -318,6 +318,8 @@ export async function importUpdates(prisma) {
     if (voice && missing.length) counts.skipped.push(`${f}: ${missing.length} of ${reps.length} paragraphs kept as edited in admin`);
     for (const r of reps.filter((x) => where(x.from))) {
       const k = where(r.from);
+      // Already replaced by an earlier change (the same passage appeared twice): nothing left to do.
+      if (!k) continue;
       if (k === "faqs") faqs = faqs.map((q) => Object.fromEntries(Object.entries(q).map(([key, v]) => [key, typeof v === "string" ? v.split(r.from).join(r.to) : v])));
       else fields[k] = fields[k].split(r.from).join(r.to);
     }
