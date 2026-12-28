@@ -13,7 +13,7 @@
     },
     {
       "label": "Seattle recent-mover median rent",
-      "quote": "median gross rent was **$2,126**, against $2,007 for all tenants",
+      "quote": "median gross rent of **$2,126**, against $2,007 for all tenants",
       "value": "$2,126 / $2,007",
       "asOf": "2026-12-22",
       "sourceUrl": "https://api.censusreporter.org/1.0/data/show/latest?table_ids=B25113,B25119&geo_ids=16000US5363000",
@@ -43,7 +43,7 @@
     },
     {
       "label": "PugetPass monthly price",
-      "quote": "A monthly PugetPass with a $3.00 trip value, $108 per adult",
+      "quote": "a monthly PugetPass with a $3.00 trip value, $108 per adult",
       "value": "$108",
       "asOf": "2026-12-22",
       "sourceUrl": "https://kingcounty.gov/en/dept/metro/fares-and-payment/prices",

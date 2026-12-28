@@ -43,7 +43,7 @@
     },
     {
       "label": "IND application fee (highly skilled migrant and DAFT)",
-      "quote": "The fee listed on the page is €423",
+      "quote": "The page lists a fee of €423",
       "value": "€423",
       "asOf": "2026-01-01",
       "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
@@ -153,7 +153,7 @@
     },
     {
       "label": "Amsterdam average rent, recent movers",
-      "quote": "Households that had recently moved paid €1,213 on average across all rentals.",
+      "quote": "Households that had recently moved paid €1,213 on average across all rentals",
       "value": "€1,213",
       "asOf": "2025-12-31",
       "sourceUrl": "https://cms.onderzoek-en-statistiek.nl/uploads/2026_05_factsheet_Amsterdam_Wi_MRA_2025_ac13bf5826.pdf",

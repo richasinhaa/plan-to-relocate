@@ -13,7 +13,7 @@
     },
     {
       "label": "Substantial presence test day counts",
-      "quote": "needs at least 31 days in the current year and a weighted total of 183 days over three years",
+      "quote": "you need at least 31 days in the current year and a weighted total of 183 days over three years",
       "value": "31 / 183 days",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test",
@@ -23,7 +23,7 @@
     },
     {
       "label": "Exempt individuals (F, J, M, Q) and Form 8843",
-      "quote": "they generally file Form 8843 to exclude them",
+      "quote": "you generally file Form 8843 to exclude them",
       "value": "rule",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test",
@@ -73,7 +73,7 @@
     },
     {
       "label": "Nonresident spouse election once in a lifetime",
-      "quote": "The IRS calls that election once in a lifetime",
+      "quote": "the IRS calls that election once in a lifetime",
       "value": "rule",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/nonresident-spouse",

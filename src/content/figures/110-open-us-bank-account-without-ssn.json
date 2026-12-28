@@ -33,7 +33,7 @@
     },
     {
       "label": "CIP: account can open after applying for a TIN",
-      "quote": "The CIP rule lets a bank open the account if it confirms you have applied for a TIN, and then collect the number within a reasonable period.",
+      "quote": "it lets a bank open the account if it confirms you have applied for a TIN, and then collect the number within a reasonable period",
       "value": "rule",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.ecfr.gov/current/title-31/section-1020.220",

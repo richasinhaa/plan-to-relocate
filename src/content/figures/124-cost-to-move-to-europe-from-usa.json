@@ -193,7 +193,7 @@
     },
     {
       "label": "Dublin average rent for new tenancies",
-      "quote": "put the average rent for new Dublin tenancies at €2,449 a month in the second quarter of 2026",
+      "quote": "put the average rent for new Dublin tenancies at €2,449 a month",
       "value": "€2,449",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.esri.ie/system/files/publications/RIQ22026.pdf",
@@ -223,7 +223,7 @@
     },
     {
       "label": "Spain non-lucrative visa health insurance requirement",
-      "quote": "requires a full year of Spanish-authorized health insurance before you apply",
+      "quote": "asks for a full year of Spanish-authorized health insurance before you apply",
       "value": "rule",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx",

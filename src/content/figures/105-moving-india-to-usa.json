@@ -143,7 +143,7 @@
     },
     {
       "label": "Form 8843 to exclude student days",
-      "quote": "you must file Form 8843 to exclude those days",
+      "quote": "the IRS asks you to file Form 8843 to exclude those days",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test",
@@ -163,7 +163,7 @@
     },
     {
       "label": "SSN application is free",
-      "quote": "Applying for an SSN and card is free",
+      "quote": "applying for an SSN and card is free",
       "value": "free",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.usa.gov/social-security-card",
@@ -173,7 +173,7 @@
     },
     {
       "label": "AnnualCreditReport.com free reports",
-      "quote": "free credit reports from Equifax, Experian and TransUnion",
+      "quote": "Free credit reports from Equifax, Experian and TransUnion",
       "value": "free",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.usa.gov/credit-reports",

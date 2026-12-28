@@ -223,7 +223,7 @@
     },
     {
       "label": "Texas reciprocity country list (UK not on it)",
-      "quote": "is France, Germany, South Korea, the United Arab Emirates and Taiwan",
+      "quote": "are France, Germany, South Korea, the United Arab Emirates and Taiwan",
       "value": "rule",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.dps.texas.gov/section/driver-license/moving-texas",
@@ -233,7 +233,7 @@
     },
     {
       "label": "California driving test for foreign licence holders; retest fee",
-      "quote": "must also pass a driving test, bringing an accompanying driver; a retest costs $7",
+      "quote": "pass a driving test, bringing an accompanying driver; a retest costs $7",
       "value": "$7",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/driver-licenses-dl/",
@@ -243,7 +243,7 @@
     },
     {
       "label": "SSN card by mail: contact SSA after three weeks",
-      "quote": "you should contact the SSA if it hasn't arrived within three weeks",
+      "quote": "suggests you contact the SSA if it hasn't arrived within three weeks",
       "value": "3 weeks",
       "asOf": "2026-12-22",
       "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110205600",

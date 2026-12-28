@@ -23,7 +23,7 @@
     },
     {
       "label": "TMU international tuition",
-      "quote": "runs from CAD 38,693 to CAD 44,675 a year",
+      "quote": "CAD 38,693 to CAD 44,675 a year",
       "value": "CAD 38,693–44,675",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.torontomu.ca/international/admissions/paying-for-your-education/tuition-fees/",
@@ -83,7 +83,7 @@
     },
     {
       "label": "U of T first-year residence guarantee deadlines",
-      "quote": "apply on the residence portal by March 31 and accept their offer by June 2",
+      "quote": "apply on the residence portal by March 31 and accept your offer by June 2",
       "value": "March 31 / June 2",
       "asOf": "2026-12-22",
       "sourceUrl": "https://future.utoronto.ca/housing",
@@ -133,7 +133,7 @@
     },
     {
       "label": "CAD/INR exchange rate",
-      "quote": "We converted at **₹64.10 per CAD**",
+      "quote": "uses **₹64.10 per CAD**",
       "value": "₹64.10",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
@@ -143,7 +143,7 @@
     },
     {
       "label": "TTC adult fare (PRESTO/bank card)",
-      "quote": "an adult fare is CAD 3.30",
+      "quote": "An adult fare by PRESTO or a tapped debit or credit card is CAD 3.30",
       "value": "CAD 3.30",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.ttc.ca/Fares-and-passes/Fares-types-and-discounts",

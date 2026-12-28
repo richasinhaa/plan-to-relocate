@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "Change of address reporting deadline (8 U.S.C. 1305)",
-      "quote": "must tell the federal government about each change of address within ten days",
+      "quote": "tell the federal government about each change of address within ten days",
       "value": "10 days",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title8/html/USCODE-2024-title8-chap12-subchapII-partVII-sec1305.htm",
@@ -13,7 +13,7 @@
     },
     {
       "label": "SSN request on DS-260 (Enumeration at Entry)",
-      "quote": "you can apply for a Social Security number on the immigrant visa application itself (Form DS-260)",
+      "quote": "You can apply for a Social Security number on the immigrant visa application itself (Form DS-260)",
       "value": "rule",
       "asOf": "2026-12-22",
       "sourceUrl": "https://secure.ssa.gov/poms.nsf/lnx/0110205600",
@@ -43,7 +43,7 @@
     },
     {
       "label": "SSN card is free",
-      "quote": "Applying for a number and card is free",
+      "quote": "applying for a number and card is free",
       "value": "rule",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.usa.gov/social-security-card",
@@ -63,7 +63,7 @@
     },
     {
       "label": "Marketplace Open Enrollment dates",
-      "quote": "runs November 1 to January 31 for 2027 coverage",
+      "quote": "Open Enrollment (November 1 to January 31 for 2027 coverage)",
       "value": "Nov 1 – Jan 31",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Marketplace savings limited to certain statuses from 2027",
-      "quote": "from that date, only certain statuses can get savings on Marketplace plans",
+      "quote": "only certain statuses can get savings on Marketplace plans",
       "value": "rule",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.healthcare.gov/immigrants/lawfully-present-immigrants/",

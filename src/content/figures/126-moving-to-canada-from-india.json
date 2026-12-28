@@ -3,7 +3,7 @@
   "figures": [
     {
       "label": "CAD to INR cross rate (ECB)",
-      "quote": "One Canadian dollar was worth INR 64.10 on December 21, 2026",
+      "quote": "one Canadian dollar was worth INR 64.10",
       "value": "INR 64.10",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
@@ -153,7 +153,7 @@
     },
     {
       "label": "PR card address deadline",
-      "quote": "you have 180 days to send it through IRCC's online tool",
+      "quote": "You have 180 days to send it through IRCC's online tool",
       "value": "180 days",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.cic.gc.ca/english/helpcentre/questions-answers-by-topic.asp?top=10",
@@ -193,7 +193,7 @@
     },
     {
       "label": "OHIP: no waiting period",
-      "quote": "There is [no waiting period for OHIP]",
+      "quote": "there is [no waiting period for OHIP]",
       "value": "no wait",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
@@ -203,7 +203,7 @@
     },
     {
       "label": "OHIP physical presence rule",
-      "quote": "be physically present for at least 153 of your first 183 days",
+      "quote": "physically present for at least 153 of your first 183 days",
       "value": "153 of 183 days",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",
@@ -213,7 +213,7 @@
     },
     {
       "label": "OHIP work permit holder eligibility",
-      "quote": "A work permit holder qualifies when working full time in Ontario for an Ontario employer for at least six months",
+      "quote": "a work permit holder working full time in Ontario for an Ontario employer for at least six months",
       "value": "6 months",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.ontario.ca/page/apply-ohip-and-get-health-card",

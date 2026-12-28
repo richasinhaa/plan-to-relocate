@@ -103,7 +103,7 @@
     },
     {
       "label": "MTA subway and bus fare",
-      "quote": "puts the standard fare at **$3** on subways and local, limited and Select Bus Service buses",
+      "quote": "the standard fare is **$3** on subways and local, limited and Select Bus Service buses",
       "value": "$3",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.mta.info/fares-tolls/subway-bus",
@@ -123,7 +123,7 @@
     },
     {
       "label": "MetroCard sales ended",
-      "quote": "Since January 1, 2026, MetroCards can no longer be bought or refilled",
+      "quote": "since January 1, 2026, MetroCards can no longer be bought or refilled",
       "value": "rule",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.mta.info/fares-tolls/subway-bus",
@@ -163,7 +163,7 @@
     },
     {
       "label": "Teachers College tuition per credit",
-      "quote": "Teachers College estimates **$2,216 per credit** for 2026–27",
+      "quote": "the estimate is **$2,216 per credit** for 2026–27",
       "value": "$2,216",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.tc.columbia.edu/admission/financial-aid/cost-of-attendance--tuition/your-cost-of-attendance/",
@@ -183,7 +183,7 @@
     },
     {
       "label": "F-1 on-campus start limit",
-      "quote": "a new student may not start an on-campus job more than 30 days before classes begin",
+      "quote": "as a new student you can't start an on-campus job more than 30 days before classes begin",
       "value": "30 days",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2",

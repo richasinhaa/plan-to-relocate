@@ -103,7 +103,7 @@
     },
     {
       "label": "Federal standard deduction, tax year 2027",
-      "quote": "The IRS set the standard deduction at $16,600 for single filers and $33,200 for married couples filing jointly",
+      "quote": "the IRS set the standard deduction at $16,600 for single filers and $33,200 for married couples filing jointly",
       "value": "$16,600 / $33,200",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
@@ -113,7 +113,7 @@
     },
     {
       "label": "Federal single brackets, tax year 2027",
-      "quote": "Single rates are 10% up to $12,800 of taxable income, then 12%, 22% above $52,025 and 24% above $109,125",
+      "quote": "you'd pay 10% up to $12,800 of taxable income, then 12%, 22% above $52,025 and 24% above $109,125",
       "value": "$12,800 / $52,025 / $109,125",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Social Security and Medicare rates and 2027 wage base",
-      "quote": "Employees pay 6.2% and 1.45%, with Social Security stopping at $192,300 of 2027 wages",
+      "quote": "you pay 6.2% and 1.45% as an employee, with Social Security stopping at $192,300 of 2027 wages",
       "value": "6.2% / 1.45% / $192,300",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.irs.gov/taxtopics/tc751",
@@ -163,7 +163,7 @@
     },
     {
       "label": "California personal exemption credit",
-      "quote": "a personal exemption credit of $153 per adult and $475 per dependent",
+      "quote": "personal exemption credit of $153 per adult and $475 per dependent",
       "value": "$153 / $475",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.ftb.ca.gov/forms/2025/2025-540.pdf",

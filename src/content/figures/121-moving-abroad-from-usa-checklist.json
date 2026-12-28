@@ -93,7 +93,7 @@
     },
     {
       "label": "States requiring full SSN on FPCA",
-      "quote": "New Mexico, Tennessee and Virginia ask for a full Social Security number on the form",
+      "quote": "New Mexico, Tennessee or Virginia, those states ask for a full Social Security number on the form",
       "value": "NM, TN, VA",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.fvap.gov/uploads/FVAP/Forms/fpca.pdf",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Standard Medicare Part B premium",
-      "quote": "The standard Part B premium is $202.90 a month in 2026 and $209.40 in 2027",
+      "quote": "standard Part B premium at $202.90 a month in 2026 and $209.40 in 2027",
       "value": "$202.90 (2026), $209.40 (2027)",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties",
@@ -203,7 +203,7 @@
     },
     {
       "label": "USPS: in-person change of address for international moves",
-      "quote": "you must go to a Post Office before you leave to verify your identity and submit the change of address in person",
+      "quote": "USPS asks you to go to a Post Office before you leave to verify your identity and submit the change of address in person",
       "value": "rule",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.usps.com/manage/forward.htm",

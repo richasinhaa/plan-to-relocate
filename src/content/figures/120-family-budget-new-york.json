@@ -53,7 +53,7 @@
     },
     {
       "label": "Fall 2027 3-K/Pre-K application window",
-      "quote": "applications for both run from January 13 to February 26, 2027",
+      "quote": "applications for both open January 13 and close February 26, 2027",
       "value": "Jan 13 – Feb 26, 2027",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/pre-k",
@@ -123,7 +123,7 @@
     },
     {
       "label": "School bus / OMNY eligibility distance",
-      "quote": "Students in kindergarten to second grade who live half a mile or more from school",
+      "quote": "students in kindergarten to second grade who live half a mile or more from school",
       "value": "half a mile",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.schools.nyc.gov/school-life/transportation/bus-eligibility",
@@ -173,7 +173,7 @@
     },
     {
       "label": "MTA fare and seven-day cap",
-      "quote": "charges $3 a ride on subways and local buses, and nobody tapping the same card or phone pays more than $35 in seven days",
+      "quote": "a subway or local bus ride is $3, and nobody tapping the same card or phone pays more than $35 in seven days",
       "value": "$3 / $35",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.mta.info/fares-tolls/subway-bus",
@@ -193,7 +193,7 @@
     },
     {
       "label": "KFF worker contribution to family coverage",
-      "quote": "covered workers paid an average of **$7,471 a year** toward family coverage",
+      "quote": "Covered workers paid an average of **$7,471 a year** toward family coverage",
       "value": "$7,471",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
@@ -223,7 +223,7 @@
     },
     {
       "label": "MIT Brooklyn internet/mobile and other necessities",
-      "quote": "it budgets $2,169 a year for internet and mobile ($180.75 a month) and $10,204 for \"other\" necessities",
+      "quote": "gets $2,169 a year for internet and mobile ($180.75 a month) and $10,204 for \"other\" necessities",
       "value": "$2,169 / $10,204",
       "asOf": "2026-12-22",
       "sourceUrl": "https://livingwage.mit.edu/counties/36047",
@@ -283,7 +283,7 @@
     },
     {
       "label": "Social Security and Medicare rates",
-      "quote": "Payroll taxes are 6.2% Social Security and 1.45% Medicare",
+      "quote": "payroll taxes: 6.2% Social Security and 1.45% Medicare",
       "value": "6.2% / 1.45%",
       "asOf": "2026-12-22",
       "sourceUrl": "https://www.irs.gov/taxtopics/tc751",

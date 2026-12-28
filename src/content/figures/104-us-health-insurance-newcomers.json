@@ -73,7 +73,7 @@
     },
     {
       "label": "KFF average single deductible",
-      "quote": "The average deductible for single coverage was $1,955",
+      "quote": "the average deductible for single coverage was $1,955",
       "value": "$1,955",
       "asOf": "2026-10-22",
       "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
@@ -83,7 +83,7 @@
     },
     {
       "label": "KFF family contribution by firm size",
-      "quote": "family contributions were much higher at smaller firms ($9,687 against $6,840)",
+      "quote": "family contributions were also much higher at smaller firms ($9,687 against $6,840)",
       "value": "$9,687 / $6,840",
       "asOf": "2026-10-22",
       "sourceUrl": "https://www.kff.org/health-costs/2026-employer-health-benefits-survey/",
@@ -133,7 +133,7 @@
     },
     {
       "label": "Job-based plan enrollment window after life event",
-      "quote": "job-based plans must give at least 30 days to enroll after a qualifying event",
+      "quote": "job-based plans have to give you at least 30 days to enroll after a qualifying event",
       "value": "30 days",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/",
@@ -173,7 +173,7 @@
     },
     {
       "label": "Medicaid/CHIP five-year wait",
-      "quote": "most \"qualified non-citizens\" must wait five years after getting that status before full Medicaid or CHIP",
+      "quote": "Most \"qualified non-citizens\" must wait five years after getting that status before full Medicaid or CHIP",
       "value": "5 years",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.healthcare.gov/immigrants/lawfully-present-immigrants/",
@@ -183,7 +183,7 @@
     },
     {
       "label": "Medicaid/CHIP limited to three statuses",
-      "quote": "HealthCare.gov now lists the same three statuses for full Medicaid and CHIP",
+      "quote": "For full Medicaid and CHIP, HealthCare.gov now lists the same three statuses",
       "value": "rule",
       "asOf": "2026-12-21",
       "sourceUrl": "https://www.healthcare.gov/immigrants/lawfully-present-immigrants/",
