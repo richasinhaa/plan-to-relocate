@@ -15,7 +15,7 @@ const remember = (id: string, body: ArrayBuffer) => {
  * The key must include everything drawn on the image, so a change makes a new image. Database errors never
  * block an image: it is then just drawn.
  */
-export async function storedImage(key: string, draw: () => Promise<ArrayBuffer>): Promise<ArrayBuffer> {
+export async function storedImage(key: string, draw: () => Promise<ArrayBuffer>, { queue = true } = {}): Promise<ArrayBuffer> {
   const id = createHash("sha256").update(key).digest("hex");
   const hit = mem.get(id);
   if (hit) return hit;
@@ -26,7 +26,8 @@ export async function storedImage(key: string, draw: () => Promise<ArrayBuffer>)
     remember(id, body);
     return body;
   }
-  const body = await inRenderQueue(async () => mem.get(id) ?? draw());
+  // Quick jobs (resizing a photo) skip the queue so they never wait behind a slow drawing.
+  const body = queue ? await inRenderQueue(async () => mem.get(id) ?? draw()) : await draw();
   remember(id, body);
   await prisma.renderedImage
     .upsert({ where: { id }, create: { id, body: new Uint8Array(body) }, update: {} })

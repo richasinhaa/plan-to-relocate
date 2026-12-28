@@ -3,6 +3,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
+  // Uploaded images are resized by src/app/media/[key]/route.ts (see src/lib/image-loader.ts).
+  images: { loader: "custom", loaderFile: "./src/lib/image-loader.ts" },
   // Image uploads go through server actions (default limit is 1 MB).
   // The middleware buffers request bodies too (default 10 MB): keep both limits in step, or larger uploads are cut off.
   experimental: { serverActions: { bodySizeLimit: "16mb" }, proxyClientMaxBodySize: "16mb" },
