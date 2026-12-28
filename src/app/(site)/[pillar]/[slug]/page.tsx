@@ -89,17 +89,13 @@ export default async function ArticlePage({ params }: Props) {
   const path = `/${pillar}/${slug}/`;
   const toc = headingsFromMarkdown(a.body);
   const words = a.body.split(/\s+/).length;
-  const places = await placeTargets();
-  const [first, second] = splitBody(linkPlaces(a.body, places));
-  const faqs = (Array.isArray(a.faqs) ? a.faqs : []) as { q: string; a: string }[];
-  const updated = a.lastSubstantiveAt ?? a.publishedAt;
-  const due = dueDate(a.reviewBy, a.figures);
-
   const linkedPartners = [...partnerSlugs(a.body), ...[...a.body.matchAll(/\]\(\/go\/([a-z0-9-]+)\/?\)/g)].map((m) => m[1])];
-  // The live journeys this guide is part of, for structured data.
-  const journeys = (await seriesPositions(`${pillar}/${slug}`)).filter((x) => x.hub);
-  const topic = await topicPosition(`${pillar}/${slug}`);
-  const [likeCount, comments, commercial, staff] = await Promise.all([
+  // Independent lookups, all at once rather than one after another.
+  const [places, positions, topic, related, likeCount, comments, commercial, staff] = await Promise.all([
+    placeTargets(),
+    seriesPositions(`${pillar}/${slug}`),
+    topicPosition(`${pillar}/${slug}`),
+    relatedArticles(a),
     prisma.articleLike.count({ where: { articleId: a.id } }),
     prisma.comment.findMany({ where: { articleId: a.id, status: "APPROVED" }, orderBy: { createdAt: "asc" }, select: { id: true, name: true, body: true, createdAt: true, reply: true } }),
     linkedPartners.length
@@ -107,6 +103,13 @@ export default async function ArticlePage({ params }: Props) {
       : 0,
     currentUser().catch(() => null),
   ]);
+  const [first, second] = splitBody(linkPlaces(a.body, places));
+  const faqs = (Array.isArray(a.faqs) ? a.faqs : []) as { q: string; a: string }[];
+  const updated = a.lastSubstantiveAt ?? a.publishedAt;
+  const due = dueDate(a.reviewBy, a.figures);
+
+  // The live journeys this guide is part of, for structured data.
+  const journeys = positions.filter((x) => x.hub);
   const url = absoluteUrl(path);
   // Pinterest: a tall 2:3 pin with the guide's photo, category and title; the pin description is the meta description.
   const pinImage = absoluteUrl(pinPath(pillar, slug));
@@ -119,7 +122,6 @@ export default async function ArticlePage({ params }: Props) {
     <InfographicFigure ig={ig} imageUrl={igImage} pinUrl={igImage ? pinterestSaveUrl(url, igImage, `${ig.title}: ${pinDescription}`) : undefined} className="my-10" />
   ) : null;
 
-  const related = await relatedArticles(a);
   const country = a.countries.length === 1 ? a.countries[0] : undefined;
   const city = a.cities.length === 1 ? a.cities[0] : undefined;
   const magnet = magnetInfoFor(`${a.title} ${a.metaDescription ?? ""}`);
