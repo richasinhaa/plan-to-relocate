@@ -15,6 +15,8 @@ import { AuthorBox, Byline, CheckedPanel, Faqs, SourcesList, StaleNotice } from 
 import { dueDate, isOverdue } from "@/lib/freshness";
 import { CommentForm, LikeButton, PinterestSave, ShareButtons } from "@/components/article/engage";
 import { pinPath, pinterestSaveUrl } from "@/lib/pin-links";
+import { infographicFor, infographicPath } from "@/lib/infographics";
+import { InfographicFigure } from "@/components/article/infographic";
 import { guideCountry } from "@/lib/guide-country";
 import { ArticleTracker } from "@/components/article/tracker";
 import { AdminArticleStats } from "@/components/article/admin-stats";
@@ -111,6 +113,11 @@ export default async function ArticlePage({ params }: Props) {
   const photoCountry = guideCountry(`${pillar}/${slug}`);
   const pinDescription = a.metaDescription ?? a.title;
   const pinSave = pinterestSaveUrl(url, pinImage, pinDescription);
+  const ig = infographicFor(a.pillar, slug);
+  const igImage = ig ? absoluteUrl(infographicPath(pillar, slug)) : undefined;
+  const infographic = ig ? (
+    <InfographicFigure ig={ig} imageUrl={igImage} pinUrl={igImage ? pinterestSaveUrl(url, igImage, `${ig.title}: ${pinDescription}`) : undefined} className="my-10" />
+  ) : null;
 
   const related = await relatedArticles(a);
   const country = a.countries.length === 1 ? a.countries[0] : undefined;
@@ -172,6 +179,8 @@ export default async function ArticlePage({ params }: Props) {
           {commercial > 0 && <CommercialDisclosure className="mt-6" />}
           <AdSlot position="article-top" path={path} disabled={a.adsDisabled} />
           <Prose markdown={first} className="mt-8" />
+          {/* The guide's infographic sits at its middle, between the two halves of the body. */}
+          {infographic}
           {second && (
             <>
               <ChecklistOffer compact magnet={magnet} to={country?.slug} city={city?.name} className="my-10"

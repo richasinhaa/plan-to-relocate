@@ -1,0 +1,31 @@
+{
+  "article": "1-salary-to-live-comfortably-london",
+  "pillar": "COST_OF_LIVING",
+  "slug": "salary-to-live-comfortably-london",
+  "type": "compare",
+  "title": "Salary to live comfortably in London",
+  "subtitle": "Gross pay needed if rent stays within a third of take-home pay (our rule).",
+  "columns": [
+    "Sharing",
+    "Couple, whole home"
+  ],
+  "rows": [
+    {
+      "label": "Average rent",
+      "a": "Half of £2,351",
+      "b": "£2,351 a month"
+    },
+    {
+      "label": "Salary needed",
+      "a": "About £54,800",
+      "b": "About £54,800 each"
+    },
+    {
+      "label": "On one salary",
+      "a": "About £54,800",
+      "b": "Well over £100,000"
+    }
+  ],
+  "source": "ONS, HMRC",
+  "asOf": "November 2026"
+}

@@ -9,16 +9,16 @@ export const PIN_W = 1000;
 export const PIN_H = 1500;
 
 let fonts: Promise<{ name: string; data: Buffer; weight: 600 | 700 | 800; style: "normal" }[]> | null = null;
-const loadFonts = () =>
+export const loadFonts = () =>
   (fonts ??= Promise.all([
     readFile(path.join(process.cwd(), "src/assets/fonts/bricolage-grotesque-latin-800-normal.woff")).then((data) => ({ name: "Bricolage", data, weight: 800 as const, style: "normal" as const })),
     readFile(path.join(process.cwd(), "src/assets/fonts/inter-latin-600-normal.woff")).then((data) => ({ name: "Inter", data, weight: 600 as const, style: "normal" as const })),
     readFile(path.join(process.cwd(), "src/assets/fonts/inter-latin-700-normal.woff")).then((data) => ({ name: "Inter", data, weight: 700 as const, style: "normal" as const })),
   ]));
 let logo: Promise<string> | null = null;
-const loadLogo = () => (logo ??= readFile(path.join(process.cwd(), "public/brand/plantorelocate-wordmark-reversed.svg")).then((b) => `data:image/svg+xml;base64,${b.toString("base64")}`));
+export const loadLogo = () => (logo ??= readFile(path.join(process.cwd(), "public/brand/plantorelocate-wordmark-reversed.svg")).then((b) => `data:image/svg+xml;base64,${b.toString("base64")}`));
 let emblem: Promise<string> | null = null;
-const loadEmblem = () => (emblem ??= readFile(path.join(process.cwd(), "public/brand/plantorelocate-emblem.svg")).then((b) => `data:image/svg+xml;base64,${b.toString("base64")}`));
+export const loadEmblem = () => (emblem ??= readFile(path.join(process.cwd(), "public/brand/plantorelocate-emblem.svg")).then((b) => `data:image/svg+xml;base64,${b.toString("base64")}`));
 
 /** The guide's image cropped to the pin shape, as a JPEG data URI (the renderer can't read WebP). */
 async function background(mediaId: string | null | undefined): Promise<string | null> {

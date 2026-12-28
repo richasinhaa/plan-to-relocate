@@ -149,3 +149,24 @@ Once a month every published article with a figure due (or overdue) is re-checke
 independent verification pass as new drafts. Changed figures are corrected in the article (via the admin for
 published articles), the register's asOf and nextCheck are moved on, and "Last updated" changes only when a
 figure or rule actually changed.
+
+## Infographic for every guide (owner rule, December 28, 2026)
+
+Every guide has one infographic, drawn at the middle of the guide and offered as a 1000×1500 image to save to
+Pinterest or download (`/infographic/<section>/<slug>.jpg`). Write it with the guide, in
+`src/content/infographics/{n}-{slug}.json` (same file name as the guide):
+
+```json
+{ "article": "{n}-{slug}", "pillar": "MONEY", "slug": "{slug}", "type": "stats",
+  "title": "Short headline (max 70)", "subtitle": "One line of context (optional, max 140)",
+  "items": [{ "value": "€50,700", "label": "2026 EU Blue Card salary floor", "note": "optional" }],
+  "source": "Short attribution (max 80), e.g. BAMF and BMF", "asOf": "December 2026" }
+```
+
+- Pick the type that fits the guide: `stats` (3–6 key numbers: value max 18, label max 60, note max 70),
+  `steps` (3–7 steps in order: title max 70, text max 120), `compare` (`"columns": [A, B]`, 3–7 `rows` of
+  `{ label, a, b }`, each max 30, label max 32) or `checklist` (4–8 items, max 90 each).
+- Only facts the guide itself states: every number must appear in the guide's text, written the same way
+  (`node scripts/check-infographics.mjs {n}` fails otherwise). No new figures, no advice the guide doesn't give.
+- Keep the guide's own caveats short ("our estimate", "2026 rates"), American English, no mention of AI.
+- When a figure in the guide changes, change it in the infographic too.

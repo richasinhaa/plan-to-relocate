@@ -1,0 +1,17 @@
+{
+  "article": "125-moving-to-germany-from-usa",
+  "pillar": "RELOCATION",
+  "slug": "moving-to-germany-from-usa",
+  "type": "steps",
+  "title": "Moving to Germany from the US: the first deadlines",
+  "subtitle": "What to do, in order, from the day you land.",
+  "items": [
+    { "title": "Enter visa-free", "text": "US citizens can apply for a residence permit inside Germany, but may work only once a permit allows it." },
+    { "title": "Register your address within 14 days", "text": "Bring the landlord's written move-in confirmation (section 19 BMG)." },
+    { "title": "Get health insurance", "text": "Statutory cover costs 14.6% plus an average 2.9% of pay in 2026, split with the employer." },
+    { "title": "Apply for your permit within 90 days", "text": "Section 41 AufenthV. A 2026 EU Blue Card needs €50,700 a year, or €45,934.20 for some groups." },
+    { "title": "Bringing a pet?", "text": "Microchip, rabies shot at least 21 days before travel and a USDA-endorsed EU certificate." }
+  ],
+  "source": "German federal law, BMG, USDA APHIS",
+  "asOf": "December 2026"
+}

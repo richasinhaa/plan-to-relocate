@@ -1,0 +1,18 @@
+{
+  "article": "70-buy-or-rent-after-moving-abroad",
+  "pillar": "HOUSING",
+  "slug": "buy-or-rent-after-moving-abroad",
+  "type": "stats",
+  "title": "What newcomers pay extra to buy a home",
+  "subtitle": "Surcharges for non-residents and foreign buyers, before any normal purchase tax.",
+  "items": [
+    { "value": "2%", "label": "England non-resident surcharge", "note": "Plus a 5% higher rate if you own a home elsewhere" },
+    { "value": "20%", "label": "B.C. extra tax in Metro Vancouver", "note": "For foreign nationals" },
+    { "value": "25%", "label": "Ontario non-resident speculation tax" },
+    { "value": "60%", "label": "Singapore ABSD", "note": "For most foreigners" },
+    { "value": "2%", "label": "Dubai seller fee", "note": "An exit cost to plan for" },
+    { "value": "15%", "label": "FIRPTA withholding", "note": "When a foreign person sells a US home" }
+  ],
+  "source": "HMRC, B.C., Ontario, IRAS, Dubai Land Department, IRS",
+  "asOf": "December 2026"
+}
