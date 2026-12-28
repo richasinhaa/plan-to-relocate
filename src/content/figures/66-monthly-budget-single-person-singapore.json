@@ -75,11 +75,11 @@
       "label": "Electricity tariff Q4 2026",
       "quote": "31.16 cents per kWh including GST for October to December 2026",
       "value": "31.16 c/kWh",
-      "asOf": "2026-10-01",
+      "asOf": "2026-12-28",
       "sourceUrl": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-02",
-      "why": "Revised every quarter"
+      "nextCheck": "2026-12-31",
+      "why": "Revised every quarter; Q1 2027 tariff not yet published on December 28, 2026 and the sentence dates out January 1, 2027 (also recompute the 150 kWh example)"
     },
     {
       "label": "Adult Monthly Travel Pass",

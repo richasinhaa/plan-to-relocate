@@ -222,14 +222,14 @@
       "why": "Set in the Internal Revenue Code; changed only by Congress"
     },
     {
-      "label": "Federal prohibition on non-Canadian purchases (start date; current status unconfirmed)",
-      "quote": "which took effect on January 1, 2023",
-      "value": "January 1, 2023",
-      "asOf": "2026-12-23",
-      "sourceUrl": "https://www.ontario.ca/document/non-resident-speculation-tax",
+      "label": "Federal prohibition on non-Canadian purchases (existing homes; extended)",
+      "quote": "extends the ban on buying existing homes to January 1, 2029",
+      "value": "Extended to January 1, 2029 (existing residential property); in force since January 1, 2023",
+      "asOf": "2026-12-16",
+      "sourceUrl": "https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html",
       "cadence": "IRREGULAR",
-      "nextCheck": "2027-01-04",
-      "why": "Reportedly extended to January 1, 2027 (not confirmed from an official page); canada.ca could not be opened on December 23, 2026 to confirm whether it lapsed or was extended"
+      "nextCheck": "2027-01-28",
+      "why": "Bill C-42 received Royal Assent December 16, 2026; Finance Canada says new residential properties will be exempted through regulations (pending); re-check monthly until the regulation is made"
     }
   ]
 }
