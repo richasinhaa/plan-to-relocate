@@ -7,6 +7,7 @@ import { prisma } from "@/lib/db";
 import { can, requireUser } from "@/lib/auth";
 import { audit, bool, json, optStr, reviewByFrom, SLUG_RE, str } from "@/lib/admin";
 import { MIN_ARTICLES_FOR_HUB, pillarInfo } from "@/lib/site";
+import { pingIndexNow } from "@/lib/indexnow";
 
 function isRedirect(e: unknown) {
   return (e as { digest?: string })?.digest?.startsWith("NEXT_REDIRECT");
@@ -35,7 +36,9 @@ export async function saveComparison(fd: FormData) {
     ...(bool(fd, "substantive") || status === "PUBLISHED" ? { lastSubstantiveAt: new Date(), reviewBy: reviewByFrom(new Date(), 6) } : {}),
   };
   try {
+    const before = id ? await prisma.comparison.findUnique({ where: { id }, select: { status: true } }) : null;
     const c = id ? await prisma.comparison.update({ where: { id }, data }) : await prisma.comparison.create({ data });
+    if (status === "PUBLISHED" && (before?.status !== "PUBLISHED" || bool(fd, "substantive"))) await pingIndexNow([`/compare/${c.slug}/`, "/compare/"]);
     const sources = json<{ title: string; publisher: string; url: string; sourceType: string; accessedOn: string }[]>(fd, "sources", []).filter((s) => s.title && s.url);
     await prisma.source.deleteMany({ where: { comparisonId: c.id } });
     if (sources.length)
@@ -198,4 +201,17 @@ export async function testEmail(fd: FormData) {
   await audit(user.id, "settings.testEmail", "SiteSettings", "singleton");
   if (problem) redirect(`/admin/settings/?error=${encodeURIComponent(`Test email not sent. ${problem}`)}#email`);
   redirect(`/admin/settings/?ok=${encodeURIComponent(`Test email accepted by Resend for ${to}. If it isn't in the inbox within a few minutes, check spam and Resend → Emails.`)}#email`);
+}
+
+/** Sends every URL in the sitemap to IndexNow at once: use after a batch of changes, such as the weekly figure refresh. */
+export async function submitSitemapToIndexNow() {
+  const user = await requireUser(can.manageSettings);
+  const { isIndexable } = await import("@/lib/site");
+  if (!isIndexable()) redirect(`/admin/settings/?error=${encodeURIComponent("This site is set to hidden from search engines (SITE_INDEXABLE), so nothing was sent.")}#search-engines`);
+  const [{ default: sitemap }, { submitIndexNow }] = await Promise.all([import("@/app/sitemap"), import("@/lib/indexnow")]);
+  const urls = (await sitemap()).map((e) => e.url);
+  const r = await submitIndexNow([...urls, "/llms.txt"]);
+  await audit(user.id, "seo.indexnow.all", "SiteSettings", "singleton");
+  if (r.error) redirect(`/admin/settings/?error=${encodeURIComponent(`IndexNow refused the list (HTTP ${r.status ?? "none"}): ${r.error}`)}#search-engines`);
+  redirect(`/admin/settings/?ok=${encodeURIComponent(`Sent ${r.sent} pages to Bing and the other IndexNow engines (HTTP ${r.status}).`)}#search-engines`);
 }

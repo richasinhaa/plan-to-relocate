@@ -7,6 +7,7 @@ import { can, requireUser } from "@/lib/auth";
 import { audit, bool, json, optStr, reviewByFrom, SLUG_RE, str } from "@/lib/admin";
 import { CITY_GUIDE_SECTIONS, type CityGuide } from "@/lib/guide";
 import { MIN_CITY_GUIDE_SECTIONS } from "@/lib/site";
+import { pingIndexNow } from "@/lib/indexnow";
 
 const back = (kind: string, id: string, q: string) => redirect(`/admin/${kind}/${id}/?${q}`);
 type KV = { key: string; value: string };
@@ -37,8 +38,11 @@ export async function saveCountry(fd: FormData) {
     ...(bool(fd, "substantive") || (status === "PUBLISHED" && !id) ? { lastSubstantiveAt: new Date(), reviewBy: reviewByFrom(new Date(), 3) } : {}),
   };
   try {
+    const before = id ? await prisma.country.findUnique({ where: { id }, select: { status: true } }) : null;
     const c = id ? await prisma.country.update({ where: { id }, data }) : await prisma.country.create({ data });
     await audit(user.id, id ? "country.update" : "country.create", "Country", c.id);
+    // Tell search engines about a newly live or substantively changed page.
+    if (status === "PUBLISHED" && (before?.status !== "PUBLISHED" || bool(fd, "substantive"))) await pingIndexNow([`/countries/${c.slug}/`, "/countries/"]);
     back("countries", c.id, "ok=Saved");
   } catch (e) {
     if ((e as { digest?: string }).digest?.startsWith("NEXT_REDIRECT")) throw e;
@@ -75,8 +79,15 @@ export async function saveCity(fd: FormData) {
     ...(bool(fd, "substantive") || (status === "PUBLISHED" && !id) ? { lastSubstantiveAt: new Date(), reviewBy: reviewByFrom(new Date(), 6) } : {}),
   };
   try {
+    const before = id ? await prisma.city.findUnique({ where: { id }, select: { status: true, dataPagePublished: true } }) : null;
     const c = id ? await prisma.city.update({ where: { id }, data }) : await prisma.city.create({ data });
     await audit(user.id, id ? "city.update" : "city.create", "City", c.id);
+    if (status === "PUBLISHED") {
+      const fresh = before?.status !== "PUBLISHED" || bool(fd, "substantive");
+      const paths = fresh ? [`/cities/${c.slug}/`, "/cities/"] : [];
+      if (data.dataPagePublished && (fresh || !before?.dataPagePublished)) paths.push(`/cities/${c.slug}/cost-of-living/`);
+      await pingIndexNow(paths);
+    }
     back("cities", c.id, "ok=Saved");
   } catch (e) {
     if ((e as { digest?: string }).digest?.startsWith("NEXT_REDIRECT")) throw e;
@@ -91,25 +102,29 @@ export async function publishAllDestinations(fd: FormData) {
   const now = new Date();
   let done = 0;
   let skipped = 0;
+  const live: string[] = [];
   if (kind === "countries") {
-    const drafts = await prisma.country.findMany({ where: { status: "DRAFT" }, select: { id: true, overview: true } });
+    const drafts = await prisma.country.findMany({ where: { status: "DRAFT" }, select: { id: true, slug: true, overview: true } });
     for (const c of drafts) {
       if (!c.overview?.trim()) { skipped++; continue; }
       await prisma.country.update({ where: { id: c.id }, data: { status: "PUBLISHED", lastSubstantiveAt: now, reviewBy: reviewByFrom(now, 3) } });
       await audit(user.id, "country.publish", "Country", c.id);
+      live.push(`/countries/${c.slug}/`);
       done++;
     }
   } else {
-    const drafts = await prisma.city.findMany({ where: { status: "DRAFT" }, select: { id: true, guide: true } });
+    const drafts = await prisma.city.findMany({ where: { status: "DRAFT" }, select: { id: true, slug: true, guide: true, dataPagePublished: true } });
     for (const c of drafts) {
       const g = (c.guide ?? {}) as CityGuide;
       const filled = CITY_GUIDE_SECTIONS.filter((s) => typeof g[s.key] === "string" && g[s.key]!.trim()).length;
       if (filled < MIN_CITY_GUIDE_SECTIONS) { skipped++; continue; }
       await prisma.city.update({ where: { id: c.id }, data: { status: "PUBLISHED", lastSubstantiveAt: now, reviewBy: reviewByFrom(now, 6) } });
       await audit(user.id, "city.publish", "City", c.id);
+      live.push(`/cities/${c.slug}/`, ...(c.dataPagePublished ? [`/cities/${c.slug}/cost-of-living/`] : []));
       done++;
     }
   }
+  if (live.length) await pingIndexNow([...live, `/${kind}/`]);
   const msg = `Published ${done}.` + (skipped ? ` ${skipped} still need their guide written first.` : "");
   redirect(`/admin/${kind}/?ok=${encodeURIComponent(msg)}`);
 }
