@@ -22,7 +22,10 @@ export function pageMetadata(opts: {
     title: withBrand.length <= 60 ? opts.title : { absolute: opts.title },
     description: opts.description ?? undefined,
     alternates: { canonical: url },
-    robots: index ? { index: true, follow: true } : { index: false, follow: !opts.noindex },
+    // max-image-preview:large lets Google show our photos big in Discover and search (otherwise only a thumbnail).
+    robots: index
+      ? { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 }
+      : { index: false, follow: !opts.noindex },
     openGraph: {
       title: opts.socialTitle || opts.title,
       description: opts.description ?? undefined,
