@@ -298,7 +298,8 @@ export default async function ArticlePage({ params }: Props) {
           "@context": "https://schema.org",
           "@type": "Article",
           headline: a.title,
-          image: a.featuredImage ? [absoluteUrl(a.featuredImage.url)] : undefined,
+          // Google asks for 16:9, 4:3 and 1:1 versions, at least 1200 px wide where the photo allows (Discover and Top stories).
+          image: a.featuredImage ? ["16x9", "4x3", "1x1"].map((r) => absoluteUrl(`${a.featuredImage!.url}?w=1200&ar=${r}`)) : undefined,
           description: a.metaDescription ?? undefined,
           keywords: a.keyword ? [a.keyword.keyword, ...a.keyword.secondary].join(", ") : undefined,
           articleSection: d.info.title,
