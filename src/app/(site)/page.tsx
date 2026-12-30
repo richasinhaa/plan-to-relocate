@@ -279,7 +279,7 @@ export default async function HomePage() {
             <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
               <h2 className="flex items-center gap-2 text-lg font-bold text-navy-950 sm:text-xl">
                 <span className="relative flex h-2.5 w-2.5"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-orange-500 opacity-60" /><span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-orange-600" /></span>
-                Latest news for movers
+                Latest relocation news
               </h2>
               <Link href="/news/" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-900 hover:text-orange-700">All news <ArrowRight className="h-4 w-4" aria-hidden /></Link>
             </div>
