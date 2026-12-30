@@ -26,7 +26,7 @@ export async function SiteFooter() {
   const journeys = await liveClusters();
   const cols: { heading: string; links: { label: string; href: string }[] }[] = [
     ...(journeys.length
-      ? [{ heading: "Journeys", links: [...journeys.filter((j) => j.kind === "destination").map((j) => ({ label: j.name, href: `/guides/${j.slug}/` })), { label: "All journeys", href: "/guides/" }] }]
+      ? [{ heading: "Journeys", links: [...journeys.filter((j) => j.kind === "destination").map((j) => ({ label: j.name, href: `/guides/${j.slug}/` })), { label: "All journeys", href: "/guides/" }, { label: "Visual stories", href: "/stories/" }] }]
       : []),
     ...(destinations.length > 0 ? [{ heading: "Destinations", links: destinations }] : []),
     { heading: "Tools", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/` })), { label: "Printable relocation planner (PDF)", href: "/relocation-planner/" }, { label: "Moving checklists", href: "/free-checklists/" }, { label: "Get help with your move", href: "/get-relocation-help/" }, { label: "Methodology", href: "/methodology/" }] },

@@ -6,6 +6,7 @@ import { STATIC_PAGES } from "@/content/pages";
 import { TOOLS } from "@/lib/tools/registry";
 import { liveServiceCountries } from "@/lib/services";
 import { liveClusters } from "@/lib/clusters";
+import { storyGuides, storyPath } from "@/lib/stories";
 
 export const dynamic = "force-dynamic";
 
@@ -22,7 +23,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     prisma.comparison.findMany({ where: { status: "PUBLISHED" }, select: { slug: true, lastSubstantiveAt: true, updatedAt: true } }),
     prisma.author.findMany({ select: { slug: true } }),
   ]);
-  const [services, clusters] = await Promise.all([liveServiceCountries(), liveClusters()]);
+  const [services, clusters, stories] = await Promise.all([liveServiceCountries(), liveClusters(), storyGuides()]);
   const u = (path: string, lastModified?: Date | null, image?: string | null) => ({
     url: absoluteUrl(path),
     ...(lastModified ? { lastModified } : {}),
@@ -40,6 +41,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...(clusters.length ? [u("/my-move-plan/")] : []),
     ...(clusters.length ? [u("/guides/"), ...clusters.map((c) => u(`/guides/${c.slug}/`))] : []),
     ...articles.map((a) => u(`/${pillarInfo(a.pillar).slug}/${a.slug}/`, articleDate(a), a.featuredImage?.url)),
+    ...(stories.length ? [u("/stories/", newest(stories.map((a) => a.lastSubstantiveAt ?? a.publishedAt)))] : []),
+    ...stories.map((a) => u(storyPath(a), a.lastSubstantiveAt ?? a.publishedAt, a.featuredImage?.url)),
     ...(countries.length ? [u("/countries/", newest(countries.map((c) => c.lastSubstantiveAt)))] : []),
     ...(cities.length ? [u("/cities/", newest(cities.map((c) => c.lastSubstantiveAt)))] : []),
     ...countries.map((c) => u(`/countries/${c.slug}/`, c.lastSubstantiveAt)),

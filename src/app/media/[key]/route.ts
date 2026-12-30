@@ -7,7 +7,8 @@ export const dynamic = "force-dynamic";
 const WIDTHS = new Set([16, 32, 48, 64, 96, 128, 256, 384, 640, 750, 828, 1080, 1200, 1920, 2048, 3840]);
 // Keys are unique per upload, so the file never changes.
 const CACHE = "public, max-age=31536000, immutable";
-const ASPECTS: Record<string, number> = { "16x9": 16 / 9, "4x3": 4 / 3, "1x1": 1 };
+// 3x4 is the portrait shape Web Stories use for their cover and pages.
+const ASPECTS: Record<string, number> = { "16x9": 16 / 9, "4x3": 4 / 3, "1x1": 1, "3x4": 3 / 4 };
 
 export async function GET(req: Request, { params }: { params: Promise<{ key: string }> }) {
   const { key } = await params;
