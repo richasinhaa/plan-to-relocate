@@ -22,6 +22,12 @@ h1{font-size:34px;line-height:1.08;font-weight:800;letter-spacing:-.02em;margin:
 .end h2{font-size:30px;line-height:1.12;font-weight:800;margin:0 0 14px}
 .end p{font-size:18px;line-height:1.45;margin:0;opacity:.92}
 .date{font-size:13px;opacity:.8;margin-top:14px}
+.top{padding:22px 16px 0;align-content:start;justify-items:start}
+.close{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:999px;background:rgba(255,255,255,.95);color:#06213D;font-size:22px;font-weight:700;line-height:1;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.btns{display:grid;gap:12px;margin-top:26px}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:17px;padding:15px 20px;border-radius:999px}
+.btn.primary{background:#EA580C;color:#fff;box-shadow:0 10px 26px rgba(234,88,12,.35)}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.55)}
 `;
 
 export async function GET(_req: Request, { params }: { params: Promise<{ pillar: string; slug: string }> }) {
@@ -53,12 +59,16 @@ export async function GET(_req: Request, { params }: { params: Promise<{ pillar:
     publisher: { "@type": "Organization", name: SITE_NAME, logo: { "@type": "ImageObject", url: absoluteUrl("/android-chrome-512x512.png") } },
   };
 
+  // A round close button in the top-left of every page: stories open full screen and have no close of their own.
+  const closeLayer = `<amp-story-grid-layer template="vertical" class="top"><a class="close" href="${esc(absoluteUrl("/"))}" aria-label="Close and go to PlanToRelocate">&#x2715;</a></amp-story-grid-layer>`;
+
   const pages = [
     `<amp-story-page id="cover">
       <amp-story-grid-layer template="fill">${photo}</amp-story-grid-layer>
       <amp-story-grid-layer template="fill" class="shade"></amp-story-grid-layer>
+      ${closeLayer}
       <amp-story-grid-layer template="vertical" class="pad" style="align-content:space-between">
-        <div><span class="tag">${esc(info.title)}</span></div>
+        <div style="padding-top:44px"><span class="tag">${esc(info.title)}</span></div>
         <div><div class="bar"></div><h1>${esc(a.title)}</h1><div class="brand">${esc(SITE_NAME)} · ${esc(when)}</div></div>
       </amp-story-grid-layer>
     </amp-story-page>`,
@@ -66,6 +76,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ pillar:
       (p, i) => `<amp-story-page id="point-${i + 1}">
       <amp-story-grid-layer template="fill">${photo}</amp-story-grid-layer>
       <amp-story-grid-layer template="fill" class="dim"></amp-story-grid-layer>
+      ${closeLayer}
       <amp-story-grid-layer template="vertical" class="pad" style="align-content:end">
         <div><p class="num">${i + 1} of ${points.length}</p><div class="bar"></div><p class="point${size(p)}" animate-in="fade-in" animate-in-duration="0.4s">${esc(p)}</p></div>
       </amp-story-grid-layer>
@@ -74,12 +85,15 @@ export async function GET(_req: Request, { params }: { params: Promise<{ pillar:
     `<amp-story-page id="read-more">
       <amp-story-grid-layer template="fill">${photo}</amp-story-grid-layer>
       <amp-story-grid-layer template="fill" class="dim"></amp-story-grid-layer>
+      ${closeLayer}
       <amp-story-grid-layer template="vertical" class="pad end" style="align-content:center">
-        <div><div class="bar"></div><h2>There's more in the full guide</h2><p>Dates, costs, sources and a step-by-step checklist, all in one place.</p><p class="date">Last updated ${esc(when)}</p></div>
+        <div><div class="bar"></div><h2>There's more in the full guide</h2><p>Dates, costs, sources and a step-by-step checklist, all in one place.</p><p class="date">Last updated ${esc(when)}</p>
+          <div class="btns">
+            <a class="btn primary" href="${esc(guide)}?utm_source=web_story&amp;utm_medium=story">Read the full guide</a>
+            <a class="btn ghost" href="${esc(absoluteUrl("/stories/"))}">More stories</a>
+          </div>
+        </div>
       </amp-story-grid-layer>
-      <amp-story-page-outlink layout="nodisplay" cta-image="${esc(absoluteUrl("/android-chrome-192x192.png"))}" theme="custom" cta-accent-color="#EA580C" cta-accent-element="background">
-        <a href="${esc(guide)}?utm_source=web_story&amp;utm_medium=story">Read the guide</a>
-      </amp-story-page-outlink>
     </amp-story-page>`,
   ];
 
