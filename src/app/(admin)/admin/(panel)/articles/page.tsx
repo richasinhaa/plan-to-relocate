@@ -23,8 +23,10 @@ const LIMIT = 2000;
 
 const STATUSES: ContentStatus[] = ["DRAFT", "IN_REVIEW", "FACT_CHECKED", "PUBLISHED", "NEEDS_REVIEW", "ARCHIVED"];
 
-export default async function ArticlesPage({ searchParams }: { searchParams: Promise<{ status?: string; pillar?: string; q?: string; sort?: string; dir?: string }> }) {
-  const { status, pillar, q, sort: sortParam, dir: dirParam } = await searchParams;
+export default async function ArticlesPage({ searchParams }: { searchParams: Promise<{ status?: string; pillar?: string; q?: string; sort?: string; dir?: string; type?: string }> }) {
+  const { status, pillar, q, sort: sortParam, dir: dirParam, type } = await searchParams;
+  // Type: news stories or evergreen guides.
+  const validType = type === "news" || type === "guides" ? type : null;
   const sort: SortKey = SORTS.some((c) => c.key === sortParam) ? (sortParam as SortKey) : "updated";
   // Text columns start A to Z; numbers and dates start with the highest or newest.
   const dir: "asc" | "desc" = dirParam === "asc" || dirParam === "desc" ? dirParam : SORTS.find((c) => c.key === sort)!.first;
@@ -35,6 +37,7 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
     ...(validStatus ? { status: validStatus } : { status: { not: "ARCHIVED" as const } }),
     ...(scheduledOnly ? { scheduledAt: { not: null }, status: { notIn: ["PUBLISHED" as const, "ARCHIVED" as const] } } : {}),
     ...(validPillar ? { pillar: validPillar } : {}),
+    ...(validType ? { isNews: validType === "news" } : {}),
     ...(q ? { title: { contains: q, mode: "insensitive" as const } } : {}),
   };
   const [matched, everything] = await Promise.all([prisma.article.count({ where }), prisma.article.count({ where: { status: { not: "ARCHIVED" } } })]);
@@ -77,6 +80,7 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
     const p = new URLSearchParams();
     if (status) p.set("status", status);
     if (pillar) p.set("pillar", pillar);
+    if (validType) p.set("type", validType);
     if (q) p.set("q", q);
     p.set("sort", key);
     p.set("dir", key === sort ? (dir === "asc" ? "desc" : "asc") : SORTS.find((c) => c.key === key)!.first);
@@ -93,6 +97,7 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
       <form className="mb-4 grid grid-cols-2 gap-2 text-sm sm:flex sm:flex-wrap">
         <input name="q" defaultValue={q} placeholder="Search titles" className="col-span-2 rounded-lg border border-slate-300 bg-white px-3 py-2.5 sm:py-2" />
         <Dropdown name="status" ariaLabel="Status" defaultValue={status ?? ""} options={[{ value: "", label: "All (excl. archived)" }, { value: "SCHEDULED", label: "scheduled" }, ...STATUSES.map((s) => ({ value: s, label: s.replace("_", " ").toLowerCase() }))]} className="rounded-lg px-3 py-2.5 sm:py-2" />
+        <Dropdown name="type" ariaLabel="Type" defaultValue={validType ?? ""} options={[{ value: "", label: "Guides and news" }, { value: "news", label: "News only" }, { value: "guides", label: "Guides only" }]} className="rounded-lg px-3 py-2.5 sm:py-2" />
         <Dropdown name="pillar" ariaLabel="Section" defaultValue={pillar ?? ""} options={[{ value: "", label: "All sections" }, ...PILLARS.map((p) => ({ value: p.pillar, label: p.title }))]} className="rounded-lg px-3 py-2.5 sm:py-2" />
         <input type="hidden" name="sort" value={sort} />
         <input type="hidden" name="dir" value={dir} />
@@ -106,6 +111,8 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
         filters={[
           validStatus && validStatus.replace("_", " ").toLowerCase().replace(/^./, (c) => c.toUpperCase()),
           scheduledOnly && "Scheduled",
+          validType === "news" && "News",
+          validType === "guides" && "Guides",
           validPillar && pillarInfo(validPillar).title,
           q && `matching “${q}”`,
         ]}
