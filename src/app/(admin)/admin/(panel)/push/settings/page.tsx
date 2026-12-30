@@ -41,9 +41,9 @@ export default async function PushSettings({ searchParams }: { searchParams: Pro
         </Panel>
         <Button>Save settings</Button>
       </form>
-      <Panel title="Test browsers" className="mt-6">
+      <Panel title="Your browsers: tests and new-subscriber alerts" className="mt-6">
         <p className="mb-3 text-sm text-slate-600">
-          {testers ? `${testers} browser${testers === 1 ? "" : "s"} set up for tests.` : "No test browser yet."} &ldquo;Send test&rdquo; on a notification goes only to these, so you can check it before it reaches subscribers.
+          {testers ? `${testers} browser${testers === 1 ? "" : "s"} set up.` : "No browser set up yet, so new-subscriber alerts have nowhere to go: click the button below."} &ldquo;Send test&rdquo; on a notification goes only to these, so you can check it before it reaches subscribers. They also get an alert when someone new subscribes to notifications.
         </p>
         <TesterButton vapidKey={cfg.vapidPublic} />
       </Panel>

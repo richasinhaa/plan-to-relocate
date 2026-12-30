@@ -69,7 +69,7 @@ export async function saveCampaign(fd: FormData) {
 
   if (intent === "test") {
     const testers = await prisma.pushSubscriber.count({ where: targetWhere(null, true) });
-    if (!testers) back(path, "error", "No test browser yet. Open Push → Settings and click “Use this browser for tests” first.");
+    if (!testers) back(path, "error", "No test browser yet. Open Push → Settings and click “Use this browser for tests and alerts” first.");
     await prisma.pushCampaign.create({ data: { ...f, target: {}, status: "SCHEDULED", scheduledAt: new Date(), source: "test", token: newToken(), createdById: user.id } });
     kick();
     back(path, "ok", `Test sent to ${testers} test browser${testers === 1 ? "" : "s"}. It arrives within a minute.`);
