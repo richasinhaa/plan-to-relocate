@@ -3,6 +3,8 @@ import { AdminPage, Flash, LinkButton, Panel, Table } from "@/components/admin/u
 import { LocalTime } from "@/components/admin/local-time";
 import { prisma } from "@/lib/db";
 import { pushConfig } from "@/lib/push";
+import { MarkSubscribersSeen } from "@/components/admin/chat-inbox";
+import { can, currentUser } from "@/lib/auth";
 import { CampaignStatus } from "@/components/admin/push-form";
 
 export const metadata = { title: "Push notifications" };
@@ -45,13 +47,14 @@ function Breakdown({ title, rows, total }: { title: string; rows: { label: strin
 
 export default async function PushPage({ searchParams }: { searchParams: Promise<{ ok?: string; error?: string; page?: string }> }) {
   const { ok, error, page } = await searchParams;
+  const user = await currentUser();
   const cfg = await pushConfig();
   const p = Math.max(1, Number(page) || 1);
   const PER = 25;
   const now = Date.now();
   const day = (n: number) => new Date(now - n * 86_400_000);
   const active = { active: true };
-  const [total, ever, gone, today, week, month, byCountry, byBrowser, byDevice, byOs, bySource, daily, campaigns, campaignCount, sums] = await Promise.all([
+  const [total, ever, gone, today, week, month, byCountry, byBrowser, byDevice, byOs, bySource, daily, campaigns, campaignCount, sums, latest] = await Promise.all([
     prisma.pushSubscriber.count({ where: active }),
     prisma.pushSubscriber.count(),
     prisma.pushSubscriber.count({ where: { active: false } }),
@@ -67,6 +70,7 @@ export default async function PushPage({ searchParams }: { searchParams: Promise
     prisma.pushCampaign.findMany({ where: { source: { not: "test" } }, orderBy: [{ createdAt: "desc" }], skip: (p - 1) * PER, take: PER }),
     prisma.pushCampaign.count({ where: { source: { not: "test" } } }),
     prisma.pushCampaign.aggregate({ where: { status: "SENT", source: { not: "test" } }, _count: true, _sum: { sent: true, delivered: true, clicked: true } }),
+    prisma.pushSubscriber.findMany({ where: { active: true, isTester: false }, orderBy: { createdAt: "desc" }, take: 10, select: { id: true, country: true, browser: true, os: true, device: true, sourcePath: true, createdAt: true } }),
   ]);
   const days = Array.from({ length: 30 }, (_, i) => {
     const d = new Date(now - (29 - i) * 86_400_000);
@@ -85,6 +89,7 @@ export default async function PushPage({ searchParams }: { searchParams: Promise
       intro={<>Browser notifications to people who said yes on the site. {cfg.dailyAuto ? <>The guide of the day goes out automatically at {dailyTime} (newest guide not pushed yet).</> : <>The automatic guide of the day is off.</>}</>}
       actions={<div className="flex gap-2"><LinkButton href="/admin/push/settings/" variant="secondary">Settings</LinkButton><LinkButton href="/admin/push/new/">New notification</LinkButton></div>}
     >
+      {user && can.seeSubscriberBell(user.role) && <MarkSubscribersSeen />}
       <Flash message={ok} />
       <Flash message={error} tone="error" />
 
@@ -124,6 +129,24 @@ export default async function PushPage({ searchParams }: { searchParams: Promise
         <Breakdown title="Browsers" total={total} rows={byBrowser.map((r) => ({ label: r.browser ?? "Unknown", n: r._count }))} />
         <Breakdown title="Devices and systems" total={total} rows={[...byDevice.map((r) => ({ label: r.device ?? "Unknown", n: r._count })), ...byOs.slice(0, 4).map((r) => ({ label: r.os ?? "Unknown", n: r._count }))]} />
         <Breakdown title="Where they subscribed" total={total} rows={bySource.map((r) => ({ label: r.sourcePath ?? "Unknown", n: r._count }))} />
+      </div>
+
+      <h2 className="mb-3 text-lg font-semibold text-navy-900">Latest subscribers</h2>
+      <div className="mb-6">
+        {latest.length === 0 ? (
+          <p className="text-sm text-slate-500">No subscribers yet.</p>
+        ) : (
+          <Table head={["Country", "Browser", "Subscribed on", "When"]}>
+            {latest.map((s) => (
+              <tr key={s.id}>
+                <td className="px-4 py-3">{countryName(s.country)}</td>
+                <td className="px-4 py-3 text-sm">{s.browser ?? "Unknown"} on {s.os ?? "Unknown"} ({s.device ?? "unknown"})</td>
+                <td className="px-4 py-3 text-sm">{s.sourcePath ?? "–"}</td>
+                <td className="px-4 py-3 text-xs text-slate-600"><LocalTime iso={s.createdAt.toISOString()} /></td>
+              </tr>
+            ))}
+          </Table>
+        )}
       </div>
 
       <h2 className="mb-3 text-lg font-semibold text-navy-900">Notifications</h2>

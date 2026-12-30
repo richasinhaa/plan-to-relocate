@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { ChevronLeft, Menu, X } from "lucide-react";
 import clsx from "clsx";
-import { Bubble, ChatInboxIcon, useUnreadChats, useUnreadMessages } from "./chat-inbox";
+import { Bubble, ChatInboxIcon, SubscriberBell, useUnreadChats, useUnreadMessages } from "./chat-inbox";
 
 export type NavItem = { href: string; label: string; badge?: "chats" | "messages" };
 
@@ -14,7 +14,7 @@ function active(pathname: string, href: string) {
 }
 
 /** Sidebar on large screens; a top bar with a full-screen menu on phones. */
-export function AdminNav({ items, footer, unreadChats, unreadMessages }: { items: NavItem[]; footer: React.ReactNode; unreadChats: number | null; unreadMessages: number | null }) {
+export function AdminNav({ items, footer, unreadChats, unreadMessages, newSubscribers }: { items: NavItem[]; footer: React.ReactNode; unreadChats: number | null; unreadMessages: number | null; newSubscribers: number | null }) {
   const pathname = usePathname();
   const chats = useUnreadChats(unreadChats ?? 0);
   const messages = useUnreadMessages(unreadMessages ?? 0);
@@ -63,6 +63,7 @@ export function AdminNav({ items, footer, unreadChats, unreadMessages }: { items
           <div className="text-base font-semibold text-navy-900">{current?.label ?? "Admin"}</div>
         )}
         <div className="flex items-center gap-2">
+        {newSubscribers !== null && <SubscriberBell initial={newSubscribers} />}
         {unreadChats !== null && <ChatInboxIcon initial={unreadChats} />}
         <button
           type="button"
