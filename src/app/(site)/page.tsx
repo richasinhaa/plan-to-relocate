@@ -612,7 +612,7 @@ export default async function HomePage() {
                 See all <ArrowRight className="h-4 w-4" aria-hidden />
               </a>
             </div>
-            <div className="-mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:mx-0 sm:px-0">
+            <div className="-mx-4 flex snap-x scroll-px-4 gap-3 overflow-x-auto px-4 pb-2 pt-1 [scrollbar-width:none] sm:mx-0 sm:px-0">
               {stories.map((a) => (
                 // A plain link: stories are standalone pages outside this app.
                 <a key={a.id} href={storyPath(a)} data-story className="group relative block aspect-[3/4] w-36 shrink-0 snap-start overflow-hidden rounded-2xl bg-navy-900 ring-2 ring-orange-500/80 ring-offset-2 sm:w-44">
