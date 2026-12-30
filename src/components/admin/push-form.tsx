@@ -237,7 +237,7 @@ export function TesterButton({ vapidKey }: { vapidKey: string }) {
   const note = {
     idle: "",
     busy: "",
-    done: "This browser now gets test notifications.",
+    done: "This browser now gets test notifications and new-subscriber alerts.",
     denied: "Notifications are blocked for this site in this browser. Allow them in the browser's site settings, then try again.",
     unsupported: "This browser can't receive web push notifications.",
     error: "Something went wrong. Reload the page and try again.",
@@ -245,7 +245,7 @@ export function TesterButton({ vapidKey }: { vapidKey: string }) {
   return (
     <div className="flex flex-wrap items-center gap-3">
       <button type="button" onClick={go} disabled={state === "busy" || state === "unsupported"} className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-navy-900 hover:bg-slate-50 disabled:opacity-50">
-        Use this browser for tests
+        Use this browser for tests and alerts
       </button>
       {note && <span className={`text-sm ${state === "done" ? "text-emerald-700" : "text-slate-600"}`}>{note}</span>}
     </div>

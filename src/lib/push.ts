@@ -35,6 +35,22 @@ export async function pushConfig(): Promise<PushConfig> {
   return (await prisma.pushConfig.findUnique({ where: { id: "singleton" } }))!;
 }
 
+/** Returns a function that sends one encrypted push to one browser. It throws (with .statusCode) if the push service refuses it. */
+export async function pushSender() {
+  const cfg = await pushConfig();
+  const webpush = await webPush();
+  // Push services require an https: (or mailto:) contact; the site's address is http only on a developer's machine.
+  const home = absoluteUrl("/");
+  const vapid = { subject: home.startsWith("https://") ? home : "https://www.plantorelocate.com/", publicKey: cfg.vapidPublic, privateKey: cfg.vapidPrivate };
+  return (s: { endpoint: string; p256dh: string; auth: string }, payload: string) =>
+    webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, payload, {
+      vapidDetails: vapid,
+      TTL: 24 * 3600,
+      urgency: "normal",
+      timeout: 15_000,
+    });
+}
+
 export const newToken = () => randomBytes(9).toString("base64url");
 
 /** Which subscribers a campaign goes to. */
@@ -86,11 +102,7 @@ let sending = false;
  * Called from the minute loop, never from a page request, so a slow send can't hold up the site.
  */
 async function runCampaign(id: string) {
-  const cfg = await pushConfig();
-  const webpush = await webPush();
-  // Push services require an https: (or mailto:) contact; the site's address is http only on a developer's machine.
-  const home = absoluteUrl("/");
-  const vapid = { subject: home.startsWith("https://") ? home : "https://www.plantorelocate.com/", publicKey: cfg.vapidPublic, privateKey: cfg.vapidPrivate };
+  const send = await pushSender();
   let c = await prisma.pushCampaign.findUnique({ where: { id } });
   if (!c) return;
   const where = targetWhere(c.target as PushTarget | null, c.source === "test");
@@ -116,12 +128,7 @@ async function runCampaign(id: string) {
       await Promise.all(
         subs.slice(i, i + PARALLEL).map(async (s) => {
           try {
-            await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, payload, {
-              vapidDetails: vapid,
-              TTL: 24 * 3600,
-              urgency: "normal",
-              timeout: 15_000,
-            });
+            await send(s, payload);
             sent++;
           } catch (err) {
             failed++;
