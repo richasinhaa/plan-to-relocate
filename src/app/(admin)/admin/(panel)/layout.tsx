@@ -5,7 +5,8 @@ import type { Metadata } from "next";
 import { can, currentUser, signOut } from "@/lib/auth";
 import { prisma } from "@/lib/db";
 import { AdminNav } from "@/components/admin/mobile-nav";
-import { ChatInboxIcon } from "@/components/admin/chat-inbox";
+import { ChatInboxIcon, SubscriberBell } from "@/components/admin/chat-inbox";
+import { newSubscriberCount } from "@/lib/push-admin";
 import { NavProgress } from "@/components/nav-progress";
 import { Suspense } from "react";
 
@@ -47,6 +48,7 @@ export default async function PanelLayout({ children }: { children: React.ReactN
   const [unreadChats, unreadMessages] = seesChats
     ? await Promise.all([prisma.chatConversation.count({ where: { read: false } }), prisma.contactMessage.count({ where: { read: false } })])
     : [0, 0];
+  const newSubscribers = can.seeSubscriberBell(user.role) ? await newSubscriberCount(user.id) : null;
   const nav = seesChats ? NAV : NAV.filter((n) => n.href !== "/admin/chats/" && n.href !== "/admin/messages/");
   const footer = (
     <>
@@ -77,10 +79,13 @@ export default async function PanelLayout({ children }: { children: React.ReactN
           </Link>
           <div className="mt-1 flex items-center justify-between">
             <Link href="/admin/" className="text-xs font-semibold uppercase tracking-wider text-slate-500">Admin</Link>
-            {seesChats && <ChatInboxIcon initial={unreadChats} />}
+            <div className="flex items-center gap-3">
+              {newSubscribers !== null && <SubscriberBell initial={newSubscribers} />}
+              {seesChats && <ChatInboxIcon initial={unreadChats} />}
+            </div>
           </div>
         </div>
-        <AdminNav items={nav} footer={footer} unreadChats={seesChats ? unreadChats : null} unreadMessages={seesChats ? unreadMessages : null} />
+        <AdminNav items={nav} footer={footer} unreadChats={seesChats ? unreadChats : null} unreadMessages={seesChats ? unreadMessages : null} newSubscribers={newSubscribers} />
       </aside>
       <main className="min-w-0 px-3 py-4 pb-28 sm:p-8">{children}</main>
     </div>

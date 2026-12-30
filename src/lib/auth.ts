@@ -43,6 +43,7 @@ export const can = {
   verifyData: (r: Role) => r === "ADMIN" || r === "EDITOR" || r === "FACT_CHECKER",
   review: (r: Role) => RANK[r] >= RANK.FACT_CHECKER,
   manageUsers: (r: Role) => r === "ADMIN",
+  seeSubscriberBell: (r: Role) => r === "ADMIN",
   manageSettings: (r: Role) => r === "ADMIN",
   editDestinations: (r: Role) => r === "ADMIN" || r === "EDITOR",
 };
