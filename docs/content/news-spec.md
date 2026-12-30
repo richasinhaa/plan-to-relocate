@@ -31,6 +31,13 @@ individual advice, never mention AI) except where this brief says otherwise.
    - a change taking effect in the next 14 days that people are searching for.
    Skip anything with no official source, rumours, proposals that aren't announced policy, politics and opinion,
    and anything already covered: check `src/content/news/` for the same change.
+4. **Nothing controversial or legally difficult (owner rule, December 30, 2026).** Choose practical, easy-to-follow
+   changes a mover can act on: visa lengths and fees, new or simpler routes, application and processing changes,
+   digital services (eVisas, ETIAS, online accounts), travel entry rules, cost-of-living and benefit rates.
+   Leave out: enforcement, penalties, fines, detention, deportation, bans, travel restrictions on nationalities,
+   court cases and lawsuits, executive orders, asylum and refugee policy, elections and political disputes, and
+   anything that needs legal or financial interpretation to explain (investor programs, complex tax rules,
+   inadmissibility). When in doubt, leave it out.
    If nothing qualifies, write nothing. A day with no news story is fine; a weak one is not.
 
 ## 2. Verify

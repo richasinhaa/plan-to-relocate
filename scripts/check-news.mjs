@@ -24,6 +24,8 @@ const BANNED = [
 const FAKE_EXPERIENCE = [/\b(when|after) (i|we) (moved|relocated|arrived|landed)\b/i, /\b(i|we) (moved|relocated|lived) (to|in|from)\b/i, /\bin my (own )?experience\b/i, /\b(a|one of our) readers? (told|wrote to|emailed) us\b/i];
 const BOSSY = [/\byou (must|should)\b/i, /\bone (must|should)\b/i, /\bensure\b/i, /\bmake sure\b/i, /\bit is (advisable|essential|recommended|necessary|imperative)\b/i, /(^|[.!?]\s+)(do not|never) /im];
 const ADVICE = [/\bwe (recommend|advise|suggest) (that )?you\b/i, /\byou (need to|have to) (apply|file|pay|submit)\b/i];
+// Owner rule (December 30, 2026): nothing controversial or legally difficult.
+const SENSITIVE = [/\bdeport/i, /\bdetention\b|\bdetained\b/i, /\bjail\b|\bimprison/i, /\bmisdemeanou?r\b/i, /\bpenalt(y|ies)\b/i, /\bfines?\b(?! print)/i, /\blawsuits?\b|\bsued\b/i, /\bcourt\b/i, /\bexecutive order\b/i, /\b(travel )?ban(s|ned)?\b/i, /\basylum\b|\brefugee/i, /\binadmissib/i, /\benforcement\b|\braids?\b/i, /\billegal\b|\bundocumented\b/i, /\belection\b/i, /\bEB-?5\b|\binvestor (visa|program|green card)/i];
 const PILLARS = Object.keys(SEC);
 const guideSlugs = new Set(readdirSync(new URL("src/content/articles/", root)).filter((f) => f.endsWith(".json")).map((f) => read(`src/content/articles/${f}`).slug));
 
@@ -75,6 +77,7 @@ for (const f of files) {
   FAKE_EXPERIENCE.forEach((re) => re.test(prose) && p.push(`claims first-hand experience: ${re}`));
   BOSSY.forEach((re) => re.test(prose) && p.push(`bossy or textbook phrasing: ${re}`));
   ADVICE.forEach((re) => re.test(prose) && p.push(`reads as individual advice: ${re}`));
+  SENSITIVE.forEach((re) => re.test(prose) && p.push(`controversial or legally difficult topic (owner rule: leave these stories out): ${re}`));
   if (/\b(ai|chatgpt|artificial intelligence|language model)\b/i.test(prose)) p.push("mentions AI");
   if (a.hasImmigrationInfo && !/not immigration advice/i.test(body)) p.push("immigration disclaimer sentence missing");
   if (!Array.isArray(a.factCheckNotes) || a.factCheckNotes.length < 1) p.push("factCheckNotes missing");

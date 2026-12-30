@@ -77,6 +77,10 @@ export async function importContent(prisma) {
       console.error(`[import] ${f} failed:`, e?.message ?? e);
     }
   }
+  // A news draft whose file was removed (dropped before publishing) is archived, as long as nobody has edited it.
+  const newsSlugs = listJson("news/").map((f) => readJson(`news/${f}`).slug);
+  const dropped = await prisma.article.findMany({ where: { isNews: true, status: "DRAFT", slug: { notIn: newsSlugs }, revisions: { none: {} } }, select: { id: true } });
+  if (dropped.length) await prisma.article.updateMany({ where: { id: { in: dropped.map((d) => d.id) } }, data: { status: "ARCHIVED" } });
   return importRest(prisma, counts);
 }
 
