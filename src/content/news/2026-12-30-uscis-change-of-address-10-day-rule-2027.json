@@ -1,0 +1,65 @@
+{
+  "newsDate": "2026-12-30",
+  "pillar": "RELOCATION",
+  "slug": "uscis-change-of-address-10-day-rule-2027",
+  "title": "USCIS change of address: updated 10-day rule guidance takes effect January 8, 2027",
+  "primaryKeyword": "uscis change of address",
+  "secondaryKeywords": [
+    "ar-11 10 days",
+    "report address change uscis",
+    "uscis address update 2027"
+  ],
+  "metaTitle": "USCIS change of address rules from January 8, 2027",
+  "metaDescription": "USCIS applies new change-of-address guidance from January 8, 2027: who reports within 10 days, why USPS forwarding doesn't count, and how to update.",
+  "summary": "- Updated USCIS guidance on the 10-day change of address rule takes effect January 8, 2027.\n- It applies whether or not you have a case pending with USCIS.\n- A US Postal Service forwarding request doesn't update your address with USCIS.\n- Visitors staying 30 days or more, including Visa Waiver travelers, need to report address changes.\n- The USCIS online account updates an address almost immediately; Form AR-11 is the paper option.",
+  "body": "From January 8, 2027, USCIS applies updated guidance on the 10-day change of address rule for noncitizens in the United States. In a [USCIS bulletin dated December 9, 2026](https://content.govdelivery.com/accounts/USDHSCIS/bulletins/435b6e7), the agency said the USCIS change of address rule applies to almost everyone who isn't a US citizen, whether or not they have an application pending. It also said a forwarding request with the US Postal Service doesn't count as telling USCIS.\n\n## The 10-day rule, explained\n\nThe requirement itself isn't new. The Immigration and Nationality Act ([8 U.S.C. 1305](https://www.govinfo.gov/content/pkg/USCODE-2023-title8/html/USCODE-2023-title8-chap12-subchapII-partVII-sec1305.htm)) asks noncitizens in the US to report each new address within ten days of moving. What changes on January 8 is how USCIS applies it, through updated guidance in Volume 1 of the USCIS Policy Manual.\n\nAccording to the bulletin:\n\n- The 10-day rule applies whether or not you have a case pending with USCIS.\n- USCIS only recognizes address changes reported directly to USCIS. A Postal Service forwarding request, or an update given to another agency, doesn't count.\n- People staying in the US for 30 days or more need to report address changes, including Visa Waiver Program visitors (ESTA travelers) who stay that long.\n- Limited exceptions cover A and G status holders (certain diplomats and international organization staff) and visitors staying less than 30 days.\n\n## Who this affects most\n\nThe update matters most for people who move often in their first months in the US:\n\n- new arrivals moving out of temporary housing;\n- students changing dorms or apartments;\n- workers relocating for a new job;\n- green card holders who move between cities.\n\nUSCIS also encourages US citizens with petitions pending, such as family sponsors, to report a new address so they don't miss notices.\n\n## What stays the same\n\nThe online account and Form AR-11 are still the two ways to report a move, and the 10-day window set by law hasn't changed. What's new is how USCIS applies the rule: to everyone it covers, with or without a pending case, and only through its own channels. USCIS says the update brings its policy in line with the law.\n\n## What happens if an address isn't updated\n\nUSCIS says failing to report a change of address when required is a misdemeanor, punishable by a fine of up to $5,000, up to 30 days in jail, or both, and can also make a person deportable. A missed letter can also mean a missed interview, biometrics appointment or request for evidence on a pending case.\n\n## How to update your address with USCIS\n\nUSCIS says the quickest way is through your USCIS online account, which updates its systems almost immediately. The paper Form AR-11 is the other option. Keeping a note of the date you moved and the date you reported it can help if questions come up later.\n\nIf you're planning a move to the US, our [moving to the USA checklist](/relocation/moving-to-usa-checklist/) covers the paperwork for your first weeks. Our guide to [renting an apartment without a US credit history](/housing/renting-apartment-us-no-credit-history/) helps with that first lease. You'll find every stage in the [moving to the USA guides](/guides/moving-to-the-usa/).\n\nRules change often. Check the official page before you apply; this is general information, not immigration advice.\n",
+  "faqs": [
+    {
+      "q": "How long do I have to tell USCIS I moved?",
+      "a": "Ten days from the date of the move. The Immigration and Nationality Act sets the 10-day window, and the USCIS guidance effective January 8, 2027 says it applies whether or not you have an application pending."
+    },
+    {
+      "q": "Does a USPS forwarding request update my address with USCIS?",
+      "a": "No. USCIS said in its December 9, 2026 bulletin that it only recognizes address information given directly to USCIS, through your online account or Form AR-11, not changes filed with the Postal Service or other agencies."
+    },
+    {
+      "q": "Do ESTA or Visa Waiver visitors need to report an address change?",
+      "a": "Visitors who stay in the US for 30 days or more, including Visa Waiver Program travelers, need to report changes of address under the updated guidance. Those staying less than 30 days fall under a limited exception."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Updated Guidance on Address Reporting Requirements",
+      "publisher": "U.S. Citizenship and Immigration Services (bulletin, December 9, 2026)",
+      "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/435b6e7",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-30"
+    },
+    {
+      "title": "8 U.S.C. 1305: Notices of change of address",
+      "publisher": "U.S. Government Publishing Office (govinfo)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title8/html/USCODE-2023-title8-chap12-subchapII-partVII-sec1305.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-30"
+    },
+    {
+      "title": "8 U.S.C. 1306: Penalties",
+      "publisher": "U.S. Government Publishing Office (govinfo)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title8/html/USCODE-2023-title8-chap12-subchapII-partVII-sec1306.htm",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-30"
+    }
+  ],
+  "hasImmigrationInfo": true,
+  "trend": {
+    "query": "uscis change of address",
+    "geo": "US",
+    "seenOn": "2026-12-30"
+  },
+  "factCheckNotes": [
+    "Effective Jan 8, 2027; bulletin sent Dec 9, 2026 (USCIS govdelivery bulletin, checked Dec 30, 2026).",
+    "Penalty up to $5,000 and/or 30 days, possibly deportable: as stated by USCIS in the bulletin (statute 8 USC 1306(b) with general misdemeanor fine limits).",
+    "uscis.gov blocks automated reading; the AR-11 and online account details come from the USCIS bulletin.",
+    "Not on Google Trends' daily list on Dec 30; announced Dec 9, chosen because it takes effect Jan 8."
+  ]
+}
