@@ -62,7 +62,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ pillar: 
   // A round close button in the top-left of every page: stories open full screen and have no close of their own.
   // Inside the site's story viewer (?player=1) the viewer has its own close button, so the story leaves its out.
   const inPlayer = new URL(req.url).searchParams.has("player");
-  const closeLayer = inPlayer ? "" : `<amp-story-grid-layer template="vertical" class="top"><a class="close" href="${esc(absoluteUrl("/"))}" target="_top" aria-label="Close the story">&#x2715;</a></amp-story-grid-layer>`;
+  const closeLayer = inPlayer ? "" : `<amp-story-grid-layer template="vertical" class="top"><a class="close" href="${esc(absoluteUrl("/"))}" aria-label="Close the story">&#x2715;</a></amp-story-grid-layer>`;
 
   const pages = [
     `<amp-story-page id="cover">
@@ -90,8 +90,8 @@ export async function GET(req: Request, { params }: { params: Promise<{ pillar: 
       <amp-story-grid-layer template="vertical" class="pad end" style="align-content:center">
         <div><div class="bar"></div><h2>There's more in the full guide</h2><p>Dates, costs, sources and a step-by-step checklist, all in one place.</p><p class="date">Last updated ${esc(when)}</p>
           <div class="btns">
-            <a class="btn primary" target="_top" href="${esc(guide)}?utm_source=web_story&amp;utm_medium=story">Read the full guide</a>
-            <a class="btn ghost" target="_top" href="${esc(absoluteUrl("/stories/"))}">More stories</a>
+            <a class="btn primary" href="${esc(guide)}?utm_source=web_story&amp;utm_medium=story">Read the full guide</a>
+            <a class="btn ghost" href="${esc(absoluteUrl("/stories/"))}">More stories</a>
           </div>
         </div>
       </amp-story-grid-layer>
