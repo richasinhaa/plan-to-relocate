@@ -1,3 +1,4 @@
+import { StoryViewer } from "@/components/story-viewer";
 import { TOOLS } from "@/lib/tools/registry";
 import Image from "next/image";
 import { guideCountry } from "@/lib/guide-country";
@@ -309,7 +310,8 @@ export default async function HomePage() {
                 </Link>
               ))}
           </div>
-          {stories.length >= 4 && (
+          {stories.length >= 4 && <StoryViewer />}
+            {stories.length >= 4 && (
             <div className="mt-8 sm:mt-10">
               <div className="mb-3 flex items-center justify-between gap-4">
                 <h3 className="text-lg font-bold text-navy-950 sm:text-xl">Quick visual stories</h3>
@@ -320,7 +322,7 @@ export default async function HomePage() {
               <div className="-mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:mx-0 sm:px-0">
                 {stories.map((a) => (
                   // A plain link: stories are standalone pages outside this app.
-                  <a key={a.id} href={storyPath(a)} className="group relative block aspect-[3/4] w-36 shrink-0 snap-start overflow-hidden rounded-2xl bg-navy-900 ring-2 ring-orange-500/80 ring-offset-2 sm:w-44">
+                  <a key={a.id} href={storyPath(a)} data-story className="group relative block aspect-[3/4] w-36 shrink-0 snap-start overflow-hidden rounded-2xl bg-navy-900 ring-2 ring-orange-500/80 ring-offset-2 sm:w-44">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={`${a.featuredImage!.url}?w=384&ar=3x4`} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" />
                     <span aria-hidden className="absolute inset-0 bg-linear-to-b from-navy-950/0 via-navy-950/60 via-45% to-navy-950/95" />
