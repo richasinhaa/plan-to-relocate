@@ -292,7 +292,7 @@ export default async function HomePage() {
                     </div>
                     <div className="min-w-0">
                       <div className="text-xs font-semibold uppercase tracking-wider text-orange-700">{freshness(n.publishedAt!)}</div>
-                      <div className="mt-1 line-clamp-3 font-bold leading-snug text-navy-950 group-hover:text-orange-700">{n.title}</div>
+                      <div className="mt-1 font-bold leading-snug text-navy-950 group-hover:text-orange-700">{n.title}</div>
                     </div>
                   </Link>
                 </li>
