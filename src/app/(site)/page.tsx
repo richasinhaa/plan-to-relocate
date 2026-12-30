@@ -293,14 +293,14 @@ export default async function HomePage() {
                     sizes={i === 0 ? "(min-width: 1024px) 760px, 100vw" : "(min-width: 1024px) 380px, 100vw"}
                     className="object-cover transition duration-500 group-hover:scale-[1.03]"
                   />
-                  <span aria-hidden className="absolute inset-0 bg-linear-to-b from-navy-950/10 via-navy-950/25 to-navy-950/90" />
+                  <span aria-hidden className="absolute inset-0 bg-linear-to-b from-navy-950/0 via-navy-950/55 via-45% to-navy-950/95" />
                   <span className="absolute left-4 top-4 flex flex-wrap gap-1.5">
                     <span className="rounded-full bg-white/95 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-navy-900">{g.pillarLabel}</span>
                     {g.country && <span className="rounded-full bg-orange-600 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-white">{g.country}</span>}
                   </span>
                   <span className="absolute inset-x-4 bottom-4 sm:inset-x-6 sm:bottom-6">
-                    <span className={`block font-bold leading-tight text-white ${i === 0 ? "text-xl sm:text-3xl" : "text-lg"}`}>{g.title}</span>
-                    {g.date && <span className="mt-2 block text-xs font-semibold text-white/80">Updated {g.date}</span>}
+                    <span className={`block font-bold leading-tight text-white [text-shadow:0_2px_12px_rgb(2_16_31/0.6)] ${i === 0 ? "text-xl sm:text-3xl" : "text-lg"}`}>{g.title}</span>
+                    {g.date && <span className="mt-2 block text-xs font-semibold text-white/90 [text-shadow:0_1px_8px_rgb(2_16_31/0.6)]">Updated {g.date}</span>}
                   </span>
                 </Link>
               ))}
