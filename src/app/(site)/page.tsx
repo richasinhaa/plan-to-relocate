@@ -1,3 +1,4 @@
+import { freshness, latestNews, newsPath } from "@/lib/news";
 import { StoryViewer } from "@/components/story-viewer";
 import { TOOLS } from "@/lib/tools/registry";
 import Image from "next/image";
@@ -88,7 +89,7 @@ export default async function HomePage() {
     liveTopics(),
   ]);
   const [guideCount, cityCount, providerCount] = counts;
-  const [figures, storyList] = await Promise.all([figuresWorthKnowing(6).catch(() => []), storyGuides().catch(() => [])]);
+  const [figures, storyList, news] = await Promise.all([figuresWorthKnowing(6).catch(() => []), storyGuides().catch(() => []), latestNews(4).catch(() => [])]);
   // Quick visual stories: the newest Web Stories, under Latest guides.
   const stories = storyList.slice(0, 12);
 
@@ -270,6 +271,36 @@ export default async function HomePage() {
           </nav>
         </Container>
       </section>
+
+      {/* LATEST NEWS: official changes for movers, newest first, with how long ago each was published. */}
+      {news.length > 0 && (
+        <Container className="pt-10 sm:pt-16">
+          <div className="rounded-3xl border border-orange-200 bg-orange-50/60 p-5 sm:p-7">
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+              <h2 className="flex items-center gap-2 text-lg font-bold text-navy-950 sm:text-xl">
+                <span className="relative flex h-2.5 w-2.5"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-orange-500 opacity-60" /><span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-orange-600" /></span>
+                Latest news for movers
+              </h2>
+              <Link href="/news/" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-900 hover:text-orange-700">All news <ArrowRight className="h-4 w-4" aria-hidden /></Link>
+            </div>
+            <ul className="grid gap-4 sm:grid-cols-2">
+              {news.map((n) => (
+                <li key={n.id}>
+                  <Link href={newsPath(n)} className="group flex gap-4">
+                    <div className="relative aspect-[4/3] w-28 shrink-0 overflow-hidden rounded-xl bg-navy-950 sm:w-32">
+                      {n.featuredImage && <Image src={n.featuredImage.url} alt={n.featuredImage.alt} fill sizes="128px" className="object-cover" />}
+                    </div>
+                    <div className="min-w-0">
+                      <div className="text-xs font-semibold uppercase tracking-wider text-orange-700">{freshness(n.publishedAt!)}</div>
+                      <div className="mt-1 line-clamp-3 font-bold leading-snug text-navy-950 group-hover:text-orange-700">{n.title}</div>
+                    </div>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Container>
+      )}
 
       {/* FRESH THIS WEEK: the newest guides as large photo cards with their dates, the card look Google Discover uses.
           A row of Web Stories follows. */}

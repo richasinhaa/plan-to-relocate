@@ -39,5 +39,5 @@ export default auth((req) => {
 
 export const config = {
   // Image routes (pins, infographics) are left out: no auth cookies on them, so Cloudflare can cache them.
-  matcher: ["/((?!_next/static|_next/image|api/|media/|infographic/|pin/|brand/|favicon|apple-touch-icon|android-chrome|maskable-icon|site.webmanifest|robots.txt|sitemap.xml|ads.txt|push-sw.js|feed.xml|share/).*)"],
+  matcher: ["/((?!_next/static|_next/image|api/|media/|infographic/|pin/|brand/|favicon|apple-touch-icon|android-chrome|maskable-icon|site.webmanifest|robots.txt|sitemap.xml|ads.txt|push-sw.js|feed.xml|news-sitemap.xml|share/).*)"],
 };

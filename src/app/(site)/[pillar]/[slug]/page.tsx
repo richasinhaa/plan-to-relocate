@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/breadcrumbs";
@@ -133,6 +134,14 @@ export default async function ArticlePage({ params }: Props) {
       <article className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_260px]">
         <div className="min-w-0">
           {staff ? <AdminArticleStats articleId={a.id} /> : <ArticleTracker articleId={a.id} />}
+          {a.isNews && a.publishedAt && (
+            <div className="mb-3 flex flex-wrap items-center gap-2 text-sm">
+              <Link href="/news/" className="rounded-full bg-orange-600 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white hover:bg-orange-700">News</Link>
+              <time dateTime={a.publishedAt.toISOString()} className="font-semibold text-slate-600">
+                {a.publishedAt.toLocaleString("en-US", { month: "long", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit", timeZone: "UTC", timeZoneName: "short" })}
+              </time>
+            </div>
+          )}
           <h1 className="text-[2.4rem] font-bold leading-[1.05] tracking-tight sm:text-[3.4rem]">{a.title}</h1>
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500">
             <Byline author={a.author} reviewer={a.reviewer} updated={updated} minutes={readingMinutes(a.body)} checkedAt={a.factCheckedAt} />
@@ -297,7 +306,8 @@ export default async function ArticlePage({ params }: Props) {
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "Article",
+          // News stories are NewsArticle, which Google uses for Top stories and Discover's news cards.
+          "@type": a.isNews ? "NewsArticle" : "Article",
           headline: a.title,
           // Google asks for 16:9, 4:3 and 1:1 versions, at least 1200 px wide where the photo allows (Discover and Top stories).
           image: a.featuredImage ? ["16x9", "4x3", "1x1"].map((r) => absoluteUrl(`${a.featuredImage!.url}?w=1200&ar=${r}`)) : undefined,

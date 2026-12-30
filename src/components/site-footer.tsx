@@ -8,11 +8,12 @@ import { TOOLS } from "@/lib/tools/registry";
 import { liveClusters } from "@/lib/clusters";
 
 export async function SiteFooter() {
-  const [nCountries, nCities, nComparisons, nAuthors] = await Promise.all([
+  const [nCountries, nCities, nComparisons, nAuthors, nNews] = await Promise.all([
     prisma.country.count({ where: { status: "PUBLISHED" } }),
     prisma.city.count({ where: { status: "PUBLISHED" } }),
     prisma.comparison.count({ where: { status: "PUBLISHED" } }),
     prisma.author.count(),
+    prisma.article.count({ where: { isNews: true, status: "PUBLISHED" } }),
   ]);
   // Only link to listings that have something in them (no empty categories).
   const destinations = [
@@ -26,7 +27,7 @@ export async function SiteFooter() {
   const journeys = await liveClusters();
   const cols: { heading: string; links: { label: string; href: string }[] }[] = [
     ...(journeys.length
-      ? [{ heading: "Journeys", links: [...journeys.filter((j) => j.kind === "destination").map((j) => ({ label: j.name, href: `/guides/${j.slug}/` })), { label: "All journeys", href: "/guides/" }, { label: "Visual stories", href: "/stories/" }] }]
+      ? [{ heading: "Journeys", links: [...journeys.filter((j) => j.kind === "destination").map((j) => ({ label: j.name, href: `/guides/${j.slug}/` })), { label: "All journeys", href: "/guides/" }, { label: "Visual stories", href: "/stories/" }, ...(nNews ? [{ label: "Latest news", href: "/news/" }] : [])] }]
       : []),
     ...(destinations.length > 0 ? [{ heading: "Destinations", links: destinations }] : []),
     { heading: "Tools", links: [...TOOLS.map((t) => ({ label: t.name, href: `/tools/${t.slug}/` })), { label: "Printable relocation planner (PDF)", href: "/relocation-planner/" }, { label: "Moving checklists", href: "/free-checklists/" }, { label: "Get help with your move", href: "/get-relocation-help/" }, { label: "Methodology", href: "/methodology/" }] },

@@ -9,7 +9,7 @@ import { currentReader } from "@/lib/reader";
 import type { NavMenu } from "./nav-types";
 
 export async function SiteHeader() {
-  const [hubs, articles, countries, cities, nComparisons, nAuthors] = await Promise.all([
+  const [hubs, articles, countries, cities, nComparisons, nAuthors, nNews] = await Promise.all([
     prisma.pillarHub.findMany({ where: { published: true } }),
     prisma.article.findMany({
       where: { status: "PUBLISHED" },
@@ -24,6 +24,7 @@ export async function SiteHeader() {
     }),
     prisma.comparison.count({ where: { status: "PUBLISHED" } }),
     prisma.author.count(),
+    prisma.article.count({ where: { isNews: true, status: "PUBLISHED" } }),
   ]);
   const clusters = await liveClusters();
   const journeyLink = (c: (typeof clusters)[number]) => ({ label: c.name, href: `/guides/${c.slug}/` });
@@ -45,6 +46,7 @@ export async function SiteHeader() {
           links: [
             { label: "My move plan", href: "/my-move-plan/", note: "Four questions, one step-by-step plan" },
             { label: "All journeys →", href: "/guides/", note: "Pick the one that matches your move" },
+            ...(nNews ? [{ label: "Latest news", href: "/news/", note: "Visa, fee and rule changes as they're announced" }] : []),
             { label: "Every guide, newest first →", href: "/all-guides/" },
             { label: "Printable relocation planner", href: "/relocation-planner/", note: "PDF workbook" },
           ],

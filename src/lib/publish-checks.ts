@@ -3,6 +3,9 @@ import { keywordProblems } from "@/lib/keyword-checks";
 import { MIN_ARTICLE_WORDS } from "@/lib/site";
 
 /** What an article still needs before it can be published. Shared by the publish action and the publish queue. */
+export const MIN_NEWS_WORDS = 450;
+export const MIN_NEWS_FAQS = 2;
+
 export function publishProblemsFor(a: {
   keyword: { keyword: string } | null;
   title: string;
@@ -12,6 +15,7 @@ export function publishProblemsFor(a: {
   sources: { sourceType: string }[];
   featuredImage: { alt: string } | null;
   body: string;
+  isNews?: boolean;
 }): string[] {
   const p: string[] = [];
   if (!a.keyword) p.push("primary keyword");
@@ -23,7 +27,9 @@ export function publishProblemsFor(a: {
   else if (!a.featuredImage.alt.trim()) p.push("alt text on the featured image");
   if (countInternalLinks(a.body) < 3) p.push("at least 3 internal links in the body");
   const words = a.body.split(/\s+/).filter(Boolean).length;
-  if (words < MIN_ARTICLE_WORDS) p.push(`a fuller body (${words} of at least ${MIN_ARTICLE_WORDS} words)`);
-  p.push(...keywordProblems({ ...a, keyword: a.keyword?.keyword ?? null }));
+  // News stories are short by design (about 500–900 words); guides need a fuller body.
+  const minWords = a.isNews ? MIN_NEWS_WORDS : MIN_ARTICLE_WORDS;
+  if (words < minWords) p.push(`a fuller body (${words} of at least ${minWords} words)`);
+  p.push(...keywordProblems({ ...a, keyword: a.keyword?.keyword ?? null }, a.isNews ? MIN_NEWS_FAQS : undefined));
   return p;
 }

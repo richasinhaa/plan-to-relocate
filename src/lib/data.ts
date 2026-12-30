@@ -57,6 +57,8 @@ export async function latestArticles(take = 6, where: { pillar?: Pillar; citySlu
   return prisma.article.findMany({
     where: {
       status: "PUBLISHED",
+      // News has its own page and homepage strip; guide listings stay evergreen.
+      isNews: false,
       ...(where.pillar ? { pillar: where.pillar } : {}),
       ...(where.citySlug ? { cities: { some: { slug: where.citySlug } } } : {}),
       ...(where.countrySlug ? { countries: { some: { slug: where.countrySlug } } } : {}),

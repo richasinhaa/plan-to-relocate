@@ -115,7 +115,10 @@ export default async function ArticlesPage({ searchParams }: { searchParams: Pro
           <tr key={a.id}>
             <td className="px-4 py-3">
               <div className="flex items-start justify-between gap-2">
-                <Link href={`/admin/articles/${a.id}/`} className="font-medium hover:underline">{a.title}</Link>
+                <Link href={`/admin/articles/${a.id}/`} className="font-medium hover:underline">
+                  {a.isNews && <span className="mr-2 rounded bg-orange-600 px-1.5 py-0.5 align-middle text-[10px] font-bold uppercase tracking-wider text-white">News</span>}
+                  {a.title}
+                </Link>
                 <CopyButton text={a.title} iconOnly />
               </div>
             </td>

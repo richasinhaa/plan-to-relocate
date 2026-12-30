@@ -59,6 +59,7 @@ export async function saveArticle(fd: FormData) {
     brief: optStr(fd, "brief"),
     faqs: faqs.length ? faqs : undefined,
     hasImmigrationInfo: bool(fd, "hasImmigrationInfo"),
+    isNews: bool(fd, "isNews"),
     noindex: bool(fd, "noindex"),
     adsDisabled: bool(fd, "adsDisabled"),
     authorId: optStr(fd, "authorId"),

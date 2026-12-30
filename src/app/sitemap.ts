@@ -14,7 +14,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   if (!isIndexable()) return [];
   const [hubs, articles, cities, countries, comparisons, authors] = await Promise.all([
     prisma.pillarHub.findMany({ where: { published: true } }),
-    prisma.article.findMany({ where: { status: "PUBLISHED", noindex: false }, select: { slug: true, pillar: true, lastSubstantiveAt: true, publishedAt: true, featuredImage: { select: { url: true } } } }),
+    prisma.article.findMany({ where: { status: "PUBLISHED", noindex: false }, select: { slug: true, pillar: true, isNews: true, lastSubstantiveAt: true, publishedAt: true, featuredImage: { select: { url: true } } } }),
     prisma.city.findMany({
       where: { status: "PUBLISHED" },
       select: { slug: true, lastSubstantiveAt: true, updatedAt: true, dataPagePublished: true, costItems: { where: { status: "VERIFIED" }, select: { retrievedOn: true, definition: { select: { category: true } } } } },
@@ -41,6 +41,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...(clusters.length ? [u("/my-move-plan/")] : []),
     ...(clusters.length ? [u("/guides/"), ...clusters.map((c) => u(`/guides/${c.slug}/`))] : []),
     ...articles.map((a) => u(`/${pillarInfo(a.pillar).slug}/${a.slug}/`, articleDate(a), a.featuredImage?.url)),
+    ...(articles.some((a) => a.isNews) ? [u("/news/", newest(articles.filter((a) => a.isNews).map((a) => a.publishedAt)))] : []),
     ...(stories.length ? [u("/stories/", newest(stories.map((a) => a.lastSubstantiveAt ?? a.publishedAt)))] : []),
     ...stories.map((a) => u(storyPath(a), a.lastSubstantiveAt ?? a.publishedAt, a.featuredImage?.url)),
     ...(countries.length ? [u("/countries/", newest(countries.map((c) => c.lastSubstantiveAt)))] : []),

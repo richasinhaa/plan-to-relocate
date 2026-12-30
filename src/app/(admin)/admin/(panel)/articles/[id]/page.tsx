@@ -289,6 +289,7 @@ export default async function EditArticle({ params, searchParams }: Props) {
           <Panel title="Options">
             <div className="space-y-3">
               <Checkbox label="Contains immigration or visa information" name="hasImmigrationInfo" defaultChecked={a?.hasImmigrationInfo} hint="Adds the official-source disclaimer and a monthly review date." />
+              <Checkbox label="News story" name="isNews" defaultChecked={a?.isNews} hint="Short, dated news (about 500–900 words). Listed under News, marked as news for Google, and goes to the top of the publish queue." />
               <Checkbox label="No ads on this page" name="adsDisabled" defaultChecked={a?.adsDisabled} />
               {a?.status === "PUBLISHED" && <Checkbox label="Substantive update" name="substantive" hint="Changes the public 'Last updated' date." />}
               <Field label="Change note (optional)" name="note" />

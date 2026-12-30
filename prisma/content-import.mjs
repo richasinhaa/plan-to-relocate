@@ -66,7 +66,9 @@ export async function importContent(prisma) {
   const counts = { articles: 0, sections: 0, countries: 0, cities: 0, failed: [] };
   const roadmap = existsSync(new URL("roadmap.json", root)) ? readJson("roadmap.json") : [];
 
-  for (const f of listJson("articles/")) {
+  // Guides (articles/) and news stories (news/): both become Article drafts; news stories are flagged isNews.
+  const files = [...listJson("articles/").map((f) => `articles/${f}`), ...listJson("news/").map((f) => `news/${f}`)];
+  for (const f of files) {
     try {
       await importArticle(prisma, f, roadmap, counts);
     } catch (e) {
@@ -80,8 +82,9 @@ export async function importContent(prisma) {
 
 async function importArticle(prisma, f, roadmap, counts) {
   {
-    const a = readJson(`articles/${f}`);
-    const item = roadmap.find((r) => r.n === a.n);
+    const a = readJson(f);
+    const isNews = f.startsWith("news/");
+    const item = isNews ? undefined : roadmap.find((r) => r.n === a.n);
     const existing = await prisma.article.findFirst({ where: { pillar: a.pillar, slug: a.slug }, include: { sources: true, keyword: true } });
     const verified = isVerified(a);
     const emptyDraft = existing && existing.status === "DRAFT" && !existing.body.trim();
@@ -91,7 +94,7 @@ async function importArticle(prisma, f, roadmap, counts) {
     if (existing && !emptyDraft && !refresh) return; // edited, in workflow or already current: leave alone
     const data = {
       title: a.title, metaTitle: a.metaTitle, metaDescription: a.metaDescription, summary: a.summary, body: a.body,
-      faqs: a.faqs, hasImmigrationInfo: Boolean(a.hasImmigrationInfo), brief: articleBrief(item, a),
+      faqs: a.faqs, hasImmigrationInfo: Boolean(a.hasImmigrationInfo), brief: articleBrief(item, a), isNews,
       ...(verified ? { factCheckedAt: new Date(a.factCheck.checkedOn), factCheckedBy: "Independent verification pass" } : {}),
     };
     const article = existing

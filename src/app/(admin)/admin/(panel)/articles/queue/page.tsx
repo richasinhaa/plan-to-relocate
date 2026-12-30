@@ -70,6 +70,8 @@ export default async function PublishQueuePage({ searchParams }: { searchParams:
       const g = gains(ref, a.pillar);
       const problems = publishProblemsFor(a);
       const onlyImage = problems.length > 0 && problems.every((p) => p.includes("featured image"));
+      // News is time-sensitive: it goes to the top of the queue so it's published while it's still news.
+      if (a.isNews) g.unshift({ text: "News: publish while it's fresh", score: 100 });
       return { a, g, problems, onlyImage, score: g.reduce((n, x) => n + x.score, 0) + (problems.length === 0 ? 15 : onlyImage ? 10 : 0) };
     })
     .sort((x, y) => y.score - x.score || x.a.title.localeCompare(y.a.title));

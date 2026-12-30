@@ -21,6 +21,6 @@ export default function robots(): MetadataRoute.Robots {
       // welcome to read and cite the guides. Listed by name so the intent is explicit.
       { userAgent: AI_AGENTS, allow: "/", disallow: PRIVATE },
     ],
-    sitemap: absoluteUrl("/sitemap.xml"),
+    sitemap: [absoluteUrl("/sitemap.xml"), absoluteUrl("/news-sitemap.xml")],
   };
 }

@@ -45,7 +45,7 @@ export function keywordHints(a: { keyword: string | null; metaDescription: strin
 }
 
 /** What a guide still needs for its keyword and for "People also ask" before publishing. */
-export function keywordProblems(a: { keyword: string | null; title: string; metaTitle: string | null; metaDescription: string | null; body: string; faqs: unknown }): string[] {
+export function keywordProblems(a: { keyword: string | null; title: string; metaTitle: string | null; metaDescription: string | null; body: string; faqs: unknown }, minFaqs = MIN_FAQS): string[] {
   const p: string[] = [];
   if (a.keyword) {
     const k = a.keyword;
@@ -54,6 +54,6 @@ export function keywordProblems(a: { keyword: string | null; title: string; meta
     if (keywordCoverage(k, openingText(a.body)) < 0.75) p.push(`the primary keyword "${k}" in the opening paragraph`);
   }
   const faqs = Array.isArray(a.faqs) ? a.faqs.length : 0;
-  if (faqs < MIN_FAQS) p.push(`at least ${MIN_FAQS} FAQs, for "People also ask" (has ${faqs})`);
+  if (faqs < minFaqs) p.push(`at least ${minFaqs} FAQs, for "People also ask" (has ${faqs})`);
   return p;
 }

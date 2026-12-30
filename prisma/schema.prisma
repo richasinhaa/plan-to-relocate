@@ -97,6 +97,8 @@ model Article {
   dailyStats         ArticleDailyStat[]
   pinterestPins      PinterestPin[]
   pillar             Pillar
+  /// A short, dated news story (official announcements, rule and fee changes) rather than an evergreen guide.
+  isNews             Boolean        @default(false)
   slug               String // unique within pillar → URL /{pillar}/{slug}/
   title              String
   metaTitle          String?
@@ -137,6 +139,7 @@ model Article {
   @@unique([pillar, slug])
   @@index([status, pillar])
   @@index([scheduledAt])
+  @@index([isNews, status, publishedAt])
 }
 
 model Tag {
