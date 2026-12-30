@@ -90,7 +90,7 @@ export default async function HomePage() {
   ]);
   const [guideCount, cityCount, providerCount] = counts;
   const [figures, storyList, news] = await Promise.all([figuresWorthKnowing(6).catch(() => []), storyGuides().catch(() => []), latestNews(4).catch(() => [])]);
-  // Quick visual stories: the newest Web Stories, under Latest guides.
+  // Quick visual stories: the newest Web Stories, at the end of the page.
   const stories = storyList.slice(0, 12);
 
   const rank = (slug: string) => (COUNTRY_PRIORITY.indexOf(slug) + 1 || 99);
@@ -341,28 +341,6 @@ export default async function HomePage() {
                 </Link>
               ))}
           </div>
-          {stories.length >= 4 && <StoryViewer />}
-            {stories.length >= 4 && (
-            <div className="mt-8 sm:mt-10">
-              <div className="mb-3 flex items-center justify-between gap-4">
-                <h3 className="text-lg font-bold text-navy-950 sm:text-xl">Quick visual stories</h3>
-                <a href="/stories/" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-700 hover:text-orange-700">
-                  See all <ArrowRight className="h-4 w-4" aria-hidden />
-                </a>
-              </div>
-              <div className="-mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:mx-0 sm:px-0">
-                {stories.map((a) => (
-                  // A plain link: stories are standalone pages outside this app.
-                  <a key={a.id} href={storyPath(a)} data-story className="group relative block aspect-[3/4] w-36 shrink-0 snap-start overflow-hidden rounded-2xl bg-navy-900 ring-2 ring-orange-500/80 ring-offset-2 sm:w-44">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={`${a.featuredImage!.url}?w=384&ar=3x4`} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-                    <span aria-hidden className="absolute inset-0 bg-linear-to-b from-navy-950/0 via-navy-950/60 via-45% to-navy-950/95" />
-                    <span className="absolute inset-x-2.5 bottom-2.5 line-clamp-4 text-[0.8rem] font-bold leading-snug text-white [text-shadow:0_1px_8px_rgb(2_16_31/0.7)]">{a.title}</span>
-                  </a>
-                ))}
-              </div>
-            </div>
-          )}
         </Container>
       )}
 
@@ -620,6 +598,32 @@ export default async function HomePage() {
           <p className="mt-6 text-center text-xs text-slate-500">
             Every figure is dated and linked to its source. <Link href="/methodology/" className="underline">How we research</Link>
           </p>
+        </Container>
+      )}
+
+      {/* QUICK VISUAL STORIES: Web Stories, last thing before the footer. */}
+      {stories.length >= 4 && (
+        <Container className="pb-12 sm:pb-16">
+          <StoryViewer />
+          <div>
+            <div className="mb-3 flex items-center justify-between gap-4">
+              <h3 className="text-lg font-bold text-navy-950 sm:text-xl">Quick visual stories</h3>
+              <a href="/stories/" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-700 hover:text-orange-700">
+                See all <ArrowRight className="h-4 w-4" aria-hidden />
+              </a>
+            </div>
+            <div className="-mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:mx-0 sm:px-0">
+              {stories.map((a) => (
+                // A plain link: stories are standalone pages outside this app.
+                <a key={a.id} href={storyPath(a)} data-story className="group relative block aspect-[3/4] w-36 shrink-0 snap-start overflow-hidden rounded-2xl bg-navy-900 ring-2 ring-orange-500/80 ring-offset-2 sm:w-44">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={`${a.featuredImage!.url}?w=384&ar=3x4`} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                  <span aria-hidden className="absolute inset-0 bg-linear-to-b from-navy-950/0 via-navy-950/60 via-45% to-navy-950/95" />
+                  <span className="absolute inset-x-2.5 bottom-2.5 line-clamp-4 text-[0.8rem] font-bold leading-snug text-white [text-shadow:0_1px_8px_rgb(2_16_31/0.7)]">{a.title}</span>
+                </a>
+              ))}
+            </div>
+          </div>
         </Container>
       )}
 
