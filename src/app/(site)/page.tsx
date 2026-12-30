@@ -323,8 +323,8 @@ export default async function HomePage() {
                   <a key={a.id} href={storyPath(a)} className="group relative block aspect-[3/4] w-36 shrink-0 snap-start overflow-hidden rounded-2xl bg-navy-900 ring-2 ring-orange-500/80 ring-offset-2 sm:w-44">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={`${a.featuredImage!.url}?w=384&ar=3x4`} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-                    <span aria-hidden className="absolute inset-0 bg-linear-to-b from-transparent via-navy-950/20 to-navy-950/90" />
-                    <span className="absolute inset-x-2.5 bottom-2.5 line-clamp-4 text-[0.8rem] font-bold leading-snug text-white">{a.title}</span>
+                    <span aria-hidden className="absolute inset-0 bg-linear-to-b from-navy-950/0 via-navy-950/60 via-45% to-navy-950/95" />
+                    <span className="absolute inset-x-2.5 bottom-2.5 line-clamp-4 text-[0.8rem] font-bold leading-snug text-white [text-shadow:0_1px_8px_rgb(2_16_31/0.7)]">{a.title}</span>
                   </a>
                 ))}
               </div>

@@ -30,9 +30,9 @@ export default async function Stories() {
             <a key={a.id} href={storyPath(a)} className="group relative block aspect-[3/4] overflow-hidden rounded-2xl bg-navy-900 shadow-[0_18px_40px_-24px_rgb(2_30_57/0.6)]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={`${a.featuredImage!.url}?w=384&ar=3x4`} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-              <span className="absolute inset-0 bg-linear-to-b from-transparent via-navy-950/20 to-navy-950/90" />
+              <span aria-hidden className="absolute inset-0 bg-linear-to-b from-navy-950/0 via-navy-950/60 via-45% to-navy-950/95" />
               <span className="absolute left-3 top-3 rounded-full bg-orange-600 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white">{pillarInfo(a.pillar).short}</span>
-              <span className="absolute inset-x-3 bottom-3 text-sm font-bold leading-snug text-white">{a.title}</span>
+              <span className="absolute inset-x-3 bottom-3 text-sm font-bold leading-snug text-white [text-shadow:0_1px_8px_rgb(2_16_31/0.7)]">{a.title}</span>
             </a>
           ))}
         </div>
