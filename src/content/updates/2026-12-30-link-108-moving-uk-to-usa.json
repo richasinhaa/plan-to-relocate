@@ -1,0 +1,12 @@
+{
+  "article": "108-moving-uk-to-usa",
+  "date": "2026-12-30",
+  "linksOnly": true,
+  "note": "Add a link to the UK and US take-home pay calculator at TakeHomeNest (link exchange).",
+  "replacements": [
+    {
+      "from": "and you can add your own numbers in the [relocation budget planner](/tools/relocation-budget-planner/).\n\n**If the dog is coming too.**",
+      "to": "and you can add your own numbers in the [relocation budget planner](/tools/relocation-budget-planner/).\n\nCurious what your UK salary turns into once US taxes and health premiums come out? This [UK and US take-home pay calculator](https://takehomenest.com/uk-to-us-salary/) lays the two side by side.\n\n**If the dog is coming too.**"
+    }
+  ]
+}
