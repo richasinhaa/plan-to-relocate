@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useSyncExternalStore } from "react";
-import { Inbox } from "lucide-react";
+import { Bell, Inbox } from "lucide-react";
 import clsx from "clsx";
 
 /*
@@ -11,13 +11,13 @@ import clsx from "clsx";
  * every 30 seconds while the tab is visible, and again whenever the tab regains focus or the admin changes page.
  */
 const POLL_MS = 30_000;
-type Counts = { chats: number; messages: number };
+type Counts = { chats: number; messages: number; subscribers: number };
 let count: Counts | null = null;
 let timer: ReturnType<typeof setInterval> | null = null;
 const listeners = new Set<() => void>();
 
 function set(n: Counts) {
-  if (count && n.chats === count.chats && n.messages === count.messages) return;
+  if (count && n.chats === count.chats && n.messages === count.messages && n.subscribers === count.subscribers) return;
   count = n;
   listeners.forEach((l) => l());
 }
@@ -27,8 +27,8 @@ export async function refreshChatInbox() {
   try {
     const res = await fetch("/api/admin/chats/unread/", { cache: "no-store" });
     if (res.ok) {
-      const j = (await res.json()) as { count: number; messages?: number };
-      set({ chats: j.count, messages: j.messages ?? 0 });
+      const j = (await res.json()) as { count: number; messages?: number; subscribers?: number };
+      set({ chats: j.count, messages: j.messages ?? 0, subscribers: j.subscribers ?? 0 });
     }
   } catch {
     // offline: keep the last count
@@ -105,6 +105,33 @@ export function ChatInboxIcon({ initial }: { initial: number }) {
       )}
     </Link>
   );
+}
+
+/** Bell icon (admins only) with a bubble showing how many people subscribed since the admin last opened Push notifications. */
+export function SubscriberBell({ initial }: { initial: number }) {
+  const n = useCounts()?.subscribers ?? initial;
+  const label = n ? `${n} new push subscriber${n === 1 ? "" : "s"}` : "No new push subscribers";
+  return (
+    <Link
+      href="/admin/push/"
+      aria-label={label}
+      title={label}
+      className="relative inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white text-navy-900 transition hover:bg-slate-100 lg:h-9 lg:w-9"
+    >
+      <Bell className="h-5 w-5" aria-hidden />
+      <Bubble n={n} className="absolute -right-2 -top-2" />
+    </Link>
+  );
+}
+
+/** On Admin → Push: marks the subscribers as seen, which clears the bell. */
+export function MarkSubscribersSeen() {
+  useEffect(() => {
+    void fetch("/api/admin/subscribers/seen/", { method: "POST" })
+      .then(refreshChatInbox)
+      .catch(() => {});
+  }, []);
+  return null;
 }
 
 /** Re-reads the unread counts when it mounts. Render with key={count} on a page whose actions change the count. */

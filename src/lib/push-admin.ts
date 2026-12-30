@@ -73,3 +73,9 @@ export function alertNewSubscriber(s: NewSubscriber) {
   waiting.push(s);
   if (!timer) flush();
 }
+
+/** Subscribers who joined since this admin last opened Admin → Push (the number on the bell icon). */
+export async function newSubscriberCount(userId: string): Promise<number> {
+  const u = await prisma.user.findUnique({ where: { id: userId }, select: { pushSeenAt: true } });
+  return u ? prisma.pushSubscriber.count({ where: { active: true, isTester: false, createdAt: { gt: u.pushSeenAt } } }) : 0;
+}
