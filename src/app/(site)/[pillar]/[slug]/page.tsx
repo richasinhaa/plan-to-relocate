@@ -142,11 +142,9 @@ export default async function ArticlePage({ params }: Props) {
             <a href="#share" className="hover:text-navy-900">Share</a>
           </div>
 
-          {isOverdue(due) && <StaleNotice checkedAt={a.factCheckedAt ?? updated} />}
-          <SeriesBadge pillar={pillar} slug={slug} />
-
+          {/* The photo comes straight after the title, so readers arriving from a Google Discover card see the picture they tapped. */}
           {a.featuredImage && (
-            <figure className="relative mt-8">
+            <figure className="relative mt-6 sm:mt-8">
               <Image
                 data-pin-media={pinImage}
                 data-pin-description={pinDescription}
@@ -170,6 +168,9 @@ export default async function ArticlePage({ params }: Props) {
               {a.featuredImage.credit && <figcaption className="mt-2 text-xs text-slate-500">Image: {a.featuredImage.credit}</figcaption>}
             </figure>
           )}
+
+          {isOverdue(due) && <StaleNotice checkedAt={a.factCheckedAt ?? updated} />}
+          <SeriesBadge pillar={pillar} slug={slug} />
 
           {a.summary && (
             <div className="mt-8 rounded-3xl border border-amber-200/70 bg-linear-to-br from-orange-50 to-white p-6 sm:p-7">

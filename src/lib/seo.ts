@@ -1,5 +1,15 @@
 import type { Metadata } from "next";
 import { SITE_NAME, absoluteUrl, isIndexable } from "@/lib/site";
+import { SHARE_H, SHARE_W, shareCardPath } from "@/lib/share-card";
+
+// The tag on the share card of a page without its own photo, by the first part of its address.
+const CARD_LABELS: Record<string, string> = {
+  guides: "Country journey",
+  cities: "City guide",
+  compare: "City vs city",
+  tools: "Relocation tool",
+  countries: "Country guide",
+};
 
 export function pageMetadata(opts: {
   title: string;
@@ -13,7 +23,11 @@ export function pageMetadata(opts: {
   modifiedTime?: Date | null;
   image?: { url: string; width: number; height: number; alt: string } | null;
 }): Metadata {
-  const images = opts.image ? [{ url: absoluteUrl(opts.image.url), width: opts.image.width, height: opts.image.height, alt: opts.image.alt }] : undefined;
+  // Pages without their own photo get a branded 1200×630 card with their title, so Google Discover and
+  // social sites still have a large image to show.
+  const card = { url: shareCardPath(opts.socialTitle || opts.title, CARD_LABELS[opts.path.split("/")[1] ?? ""] ?? "Moving abroad"), width: SHARE_W, height: SHARE_H, alt: opts.socialTitle || opts.title };
+  const img = opts.image ?? (opts.noindex ? null : card);
+  const images = img ? [{ url: absoluteUrl(img.url), width: img.width, height: img.height, alt: img.alt }] : undefined;
   const index = isIndexable() && !opts.noindex;
   const url = absoluteUrl(opts.path);
   // The layout adds " | PlanToRelocate". Drop it when the full title would be cut off in search results (over 60 characters).
