@@ -317,7 +317,7 @@ export default async function HomePage() {
               <div className="max-w-2xl">
                 <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-400">Numbers worth knowing</div>
                 <h2 className="mt-2 text-[1.75rem] font-bold leading-tight sm:text-[2.6rem]">What life actually costs abroad</h2>
-                <p className="mt-2 text-slate-300">Checked figures from official and named sources, a new set every day.</p>
+                <p className="mt-2 text-slate-300">Checked figures from official and named sources.</p>
               </div>
               <Link href="/cities/" className="inline-flex items-center gap-1 text-sm font-semibold text-orange-300 hover:text-orange-200">
                 All city costs <ArrowRight className="h-4 w-4" aria-hidden />
