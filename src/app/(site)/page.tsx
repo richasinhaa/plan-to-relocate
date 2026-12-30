@@ -41,6 +41,7 @@ import { JourneyCards, PhaseTrack, TopicTiles } from "@/components/home/explore"
 import { journeyShort } from "@/lib/journey-label";
 import { COUNTRY_PRIORITY, COUNTRY_SHORT, HOME_SERVICE_CATEGORIES, homeImages } from "@/lib/home-images";
 import { pageMetadata } from "@/lib/seo";
+import { storyGuides, storyPath } from "@/lib/stories";
 import { SERVICE_CATEGORIES } from "@/lib/services";
 import { PILLARS, SITE_DESCRIPTION, SITE_NAME, absoluteUrl, pillarInfo } from "@/lib/site";
 
@@ -86,6 +87,8 @@ export default async function HomePage() {
     prisma.pillarHub.findMany({ where: { published: true }, select: { pillar: true } }),
     liveTopics(),
   ]);
+  // Fresh this week: visual stories, newest first (each guide with a photo and key takeaways has one).
+  const stories = (await storyGuides().catch(() => [])).slice(0, 12);
   const [guideCount, cityCount, providerCount] = counts;
 
   const rank = (slug: string) => (COUNTRY_PRIORITY.indexOf(slug) + 1 || 99);
@@ -263,6 +266,72 @@ export default async function HomePage() {
         </Container>
       </section>
 
+      {/* FRESH THIS WEEK: the newest guides as large photo cards with their dates, then a row of visual stories,
+          the same card-and-story look Google Discover uses. */}
+      {guides.some((g) => g.image) && (
+        <Container className="pt-10 sm:pt-20">
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-x-6 gap-y-2 sm:mb-6">
+            <div className="max-w-2xl">
+              <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Fresh this week</div>
+              <h2 className="mt-2 text-[1.75rem] font-bold leading-tight text-navy-950 sm:text-[2.6rem]">New and updated guides</h2>
+            </div>
+            <Link href="/all-guides/" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-700 hover:text-orange-700">
+              All guides <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 gap-4 sm:gap-5 lg:grid-cols-3">
+            {guides
+              .filter((g) => g.image)
+              .slice(0, 3)
+              .map((g, i) => (
+                <Link
+                  key={g.id}
+                  href={g.href}
+                  className={`group relative block overflow-hidden rounded-3xl bg-navy-950 shadow-[0_24px_60px_-30px_rgb(2_30_57/0.55)] ${i === 0 ? "aspect-[4/3] lg:col-span-2 lg:row-span-2 lg:aspect-auto lg:min-h-[30rem]" : "aspect-[16/9]"}`}
+                >
+                  <Image
+                    src={g.image!.url}
+                    alt={g.image!.alt}
+                    fill
+                    sizes={i === 0 ? "(min-width: 1024px) 760px, 100vw" : "(min-width: 1024px) 380px, 100vw"}
+                    className="object-cover transition duration-500 group-hover:scale-[1.03]"
+                  />
+                  <span aria-hidden className="absolute inset-0 bg-linear-to-b from-navy-950/10 via-navy-950/25 to-navy-950/90" />
+                  <span className="absolute left-4 top-4 flex flex-wrap gap-1.5">
+                    <span className="rounded-full bg-white/95 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-navy-900">{g.pillarLabel}</span>
+                    {g.country && <span className="rounded-full bg-orange-600 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-white">{g.country}</span>}
+                  </span>
+                  <span className="absolute inset-x-4 bottom-4 sm:inset-x-6 sm:bottom-6">
+                    <span className={`block font-bold leading-tight text-white ${i === 0 ? "text-xl sm:text-3xl" : "text-lg"}`}>{g.title}</span>
+                    {g.date && <span className="mt-2 block text-xs font-semibold text-white/80">Updated {g.date}</span>}
+                  </span>
+                </Link>
+              ))}
+          </div>
+          {stories.length >= 4 && (
+            <div className="mt-8 sm:mt-10">
+              <div className="mb-3 flex items-center justify-between gap-4">
+                <h3 className="text-lg font-bold text-navy-950 sm:text-xl">Quick visual stories</h3>
+                <a href="/stories/" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-700 hover:text-orange-700">
+                  See all <ArrowRight className="h-4 w-4" aria-hidden />
+                </a>
+              </div>
+              <div className="-mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:mx-0 sm:px-0">
+                {stories.map((a) => (
+                  // A plain link: stories are standalone pages outside this app.
+                  <a key={a.id} href={storyPath(a)} className="group relative block aspect-[3/4] w-36 shrink-0 snap-start overflow-hidden rounded-2xl bg-navy-900 ring-2 ring-orange-500/80 ring-offset-2 sm:w-44">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={`${a.featuredImage!.url}?w=384&ar=3x4`} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                    <span aria-hidden className="absolute inset-0 bg-linear-to-b from-transparent via-navy-950/20 to-navy-950/90" />
+                    <span className="absolute inset-x-2.5 bottom-2.5 line-clamp-4 text-[0.8rem] font-bold leading-snug text-white">{a.title}</span>
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
+        </Container>
+      )}
+
       {/* COUNTRY JOURNEYS: the heart of the site. Every journey has the same four phases and seven stages. */}
       {series.length > 0 && (
         <section id="journeys" className="scroll-mt-24 pt-10 sm:pt-24">
@@ -413,8 +482,8 @@ export default async function HomePage() {
         <Container className="pt-10 sm:pt-20">
           <div className="mb-5 flex flex-wrap items-end justify-between gap-x-6 gap-y-2 sm:mb-6">
             <div className="max-w-2xl">
-              <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Individual guides</div>
-              <h2 className="mt-2 text-2xl font-bold text-navy-950 sm:text-3xl">One question, answered properly</h2>
+              <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Browse by topic</div>
+              <h2 className="mt-2 text-[1.75rem] font-bold leading-tight text-navy-950 sm:text-[2.6rem]">One question, answered properly</h2>
               <p className="mt-2 text-slate-700">Each guide stands on its own and links to the journey and series it belongs to.</p>
             </div>
             <Link href="/all-guides/" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-700 hover:text-orange-700">

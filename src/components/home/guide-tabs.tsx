@@ -18,7 +18,7 @@ export function GuideTabs({ guides, tabs, total }: { guides: GuideItem[]; tabs: 
   const [tab, setTab] = useState("ALL");
   // Guides with a photo first, so the grid never opens with empty boxes; phones show four.
   const list = tab === "ALL" ? guides : guides.filter((g) => g.pillar === tab);
-  const shown = [...list.filter((g) => g.image), ...list.filter((g) => !g.image)].slice(0, 8);
+  const shown = [...list.filter((g) => g.image), ...list.filter((g) => !g.image)].slice(0, 6);
   const btn = (key: string, label: string) => (
     <button
       key={key}
@@ -37,23 +37,23 @@ export function GuideTabs({ guides, tabs, total }: { guides: GuideItem[]; tabs: 
         {btn("ALL", "All guides")}
         {tabs.map((t) => btn(t.pillar, t.label))}
       </div>
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
         {shown.map((g, i) => (
           <Link
             key={g.id}
             href={g.href}
-            className={`${i >= 4 ? "max-sm:hidden " : ""}group flex overflow-hidden rounded-2xl border sm:flex-col border-slate-200/80 bg-white transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.3)]`}
+            className={`${i >= 4 ? "max-sm:hidden " : ""}group flex flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.3)]`}
           >
-            <div className="relative w-24 shrink-0 overflow-hidden bg-linear-to-br from-sky-100 via-white to-orange-100 max-sm:min-h-24 sm:aspect-[16/10] sm:w-auto">
+            <div className="relative aspect-[16/9] w-full shrink-0 overflow-hidden bg-linear-to-br from-sky-100 via-white to-orange-100">
               {g.image ? (
-                <Image src={g.image.url} alt={g.image.alt} fill sizes="(min-width: 1024px) 290px, (min-width: 640px) 50vw, 96px" className="object-cover transition duration-500 group-hover:scale-[1.03]" />
+                <Image src={g.image.url} alt={g.image.alt} fill sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw" className="object-cover transition duration-500 group-hover:scale-[1.03]" />
               ) : (
                 <div aria-hidden className="absolute inset-0">
                   <div className="bg-grid absolute inset-0 opacity-40" />
-                  <Image src="/brand/plantorelocate-emblem.svg" alt="" width={70} height={58} className="absolute left-1/2 top-1/2 w-10 -translate-x-1/2 sm:w-16 -translate-y-1/2 opacity-80" />
+                  <Image src="/brand/plantorelocate-emblem.svg" alt="" width={70} height={58} className="absolute left-1/2 top-1/2 w-16 -translate-x-1/2 -translate-y-1/2 opacity-80" />
                 </div>
               )}
-              <div className="absolute bottom-3 left-3 hidden gap-1.5 sm:flex">
+              <div className="absolute bottom-3 left-3 flex gap-1.5">
                 <span className="rounded-md bg-orange-600 px-2 py-0.5 text-xs font-semibold text-white">{g.pillarLabel}</span>
                 {g.country && (
                   <span className="inline-flex items-center gap-1 rounded-md bg-white/95 px-2 py-0.5 text-xs font-semibold text-navy-900">
@@ -61,13 +61,9 @@ export function GuideTabs({ guides, tabs, total }: { guides: GuideItem[]; tabs: 
                   </span>
                 )}
               </div>
-              {g.country && (
-                <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-navy-950/85 to-transparent px-1.5 pb-1 pt-4 text-center text-[0.62rem] font-bold uppercase tracking-wider text-white sm:hidden">{g.country}</div>
-              )}
             </div>
-            <div className="flex min-w-0 flex-1 flex-col p-3.5 sm:p-4">
-              <div className="mb-1 text-[0.68rem] font-semibold uppercase tracking-wider text-orange-700 sm:hidden">{g.pillarLabel}</div>
-              <div className="font-display font-semibold leading-snug text-navy-900 group-hover:text-orange-700">{g.title}</div>
+            <div className="flex min-w-0 flex-1 flex-col p-4">
+              <div className="font-display text-lg font-semibold leading-snug text-navy-900 group-hover:text-orange-700">{g.title}</div>
               {g.date && (
                 <div className="mt-auto flex items-center gap-1.5 pt-2 text-xs text-slate-500 sm:pt-3">
                   <CalendarDays className="h-3.5 w-3.5" aria-hidden /> {g.date}
