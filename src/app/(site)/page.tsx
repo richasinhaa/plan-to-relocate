@@ -33,7 +33,7 @@ import type { ServiceCategory } from "@prisma/client";
 import { Container, type CardImage } from "@/components/ui";
 import { JsonLd } from "@/components/json-ld";
 import { UpdatesForm } from "@/components/leads";
-import { GuideTabs, type GuideItem } from "@/components/home/guide-tabs";
+import type { GuideItem } from "@/components/home/guide-tabs";
 import { prisma } from "@/lib/db";
 import { latestArticles, liveSections } from "@/lib/data";
 import { CLUSTERS, STANDARD_STAGES, liveJourneys, liveTopics } from "@/lib/clusters";
@@ -41,6 +41,7 @@ import { JourneyCards, PhaseTrack, TopicTiles } from "@/components/home/explore"
 import { journeyShort } from "@/lib/journey-label";
 import { COUNTRY_PRIORITY, COUNTRY_SHORT, HOME_SERVICE_CATEGORIES, homeImages } from "@/lib/home-images";
 import { pageMetadata } from "@/lib/seo";
+import { figuresWorthKnowing, mostReadThisWeek } from "@/lib/home-content";
 import { SERVICE_CATEGORIES } from "@/lib/services";
 import { PILLARS, SITE_DESCRIPTION, SITE_NAME, absoluteUrl, pillarInfo } from "@/lib/site";
 
@@ -67,7 +68,7 @@ const CALCULATORS = TOOLS.length;
 const plural = (n: number, word: string, many = `${word}s`) => `${n.toLocaleString("en-US")} ${n === 1 ? word : many}`;
 
 export default async function HomePage() {
-  const [countriesRaw, articles, sections, images, providerGroups, counts, series, byPillar, hubs, topics] = await Promise.all([
+  const [countriesRaw, articles, sections, images, providerGroups, counts, series, topics] = await Promise.all([
     prisma.country.findMany({
       where: { status: "PUBLISHED" },
       select: { slug: true, name: true, cities: { where: { status: "PUBLISHED" }, select: { name: true }, orderBy: { name: "asc" } } },
@@ -82,11 +83,10 @@ export default async function HomePage() {
       prisma.serviceProvider.count({ where: { published: true } }),
     ]),
     liveJourneys(),
-    prisma.article.groupBy({ by: ["pillar"], where: { status: "PUBLISHED" }, _count: true }),
-    prisma.pillarHub.findMany({ where: { published: true }, select: { pillar: true } }),
     liveTopics(),
   ]);
   const [guideCount, cityCount, providerCount] = counts;
+  const [figures] = await Promise.all([figuresWorthKnowing(6).catch(() => [])]);
 
   const rank = (slug: string) => (COUNTRY_PRIORITY.indexOf(slug) + 1 || 99);
   const countries = countriesRaw.sort((a, b) => rank(a.slug) - rank(b.slug) || a.name.localeCompare(b.name));
@@ -122,12 +122,16 @@ export default async function HomePage() {
     const p = pillarInfo(a.pillar);
     return { id: a.id, href: `/${p.slug}/${a.slug}/`, title: a.title, pillar: a.pillar, pillarLabel: p.short, country: guideCountry(`${p.slug}/${a.slug}`), date: shortDate(a.lastSubstantiveAt ?? a.publishedAt), image: a.featuredImage };
   });
-  const tabs = PILLARS.filter((p) => guides.some((g) => g.pillar === p.pillar)).map((p) => ({
-    pillar: p.pillar,
-    label: p.short,
-    total: byPillar.find((b) => b.pillar === p.pillar)?._count ?? 0,
-    href: hubs.some((h) => h.pillar === p.pillar) ? `/${p.slug}/` : null, // a section page exists only when switched on
-  }));
+  // Latest guides: the newest with a photo from different countries (then different topics), so the row isn't
+  // three guides about one place when several were published together.
+  const latest: GuideItem[] = [];
+  for (const g of guides.filter((x) => x.image)) {
+    if (latest.length === 3) break;
+    if (latest.some((l) => (g.country && l.country === g.country) || (!g.country && l.pillar === g.pillar))) continue;
+    latest.push(g);
+  }
+  for (const g of guides.filter((x) => x.image)) if (latest.length < 3 && !latest.includes(g)) latest.push(g);
+  const popular = await mostReadThisWeek(5, latest.map((g) => g.id)).catch(() => []);
 
   const stats = [
     { icon: ClipboardCheck, value: guideCount, label: "Relocation guides" },
@@ -277,10 +281,7 @@ export default async function HomePage() {
             </Link>
           </div>
           <div className="grid grid-cols-1 gap-4 sm:gap-5 lg:grid-cols-3">
-            {guides
-              .filter((g) => g.image)
-              .slice(0, 3)
-              .map((g, i) => (
+            {latest.map((g, i) => (
                 <Link
                   key={g.id}
                   href={g.href}
@@ -306,6 +307,43 @@ export default async function HomePage() {
               ))}
           </div>
         </Container>
+      )}
+
+      {/* NUMBERS WORTH KNOWING: six verified figures from different cities, a new set each day, each with its source and date. */}
+      {figures.length >= 3 && (
+        <section className="mt-12 bg-navy-950 py-12 text-white sm:mt-20 sm:py-16">
+          <Container>
+            <div className="mb-7 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+              <div className="max-w-2xl">
+                <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-400">Numbers worth knowing</div>
+                <h2 className="mt-2 text-[1.75rem] font-bold leading-tight sm:text-[2.6rem]">What life actually costs abroad</h2>
+                <p className="mt-2 text-slate-300">Checked figures from official and named sources, a new set every day.</p>
+              </div>
+              <Link href="/cities/" className="inline-flex items-center gap-1 text-sm font-semibold text-orange-300 hover:text-orange-200">
+                All city costs <ArrowRight className="h-4 w-4" aria-hidden />
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
+              {figures.map((f) => (
+                <Link key={f.id} href={f.href} className="group rounded-2xl border border-white/10 bg-white/[0.04] p-5 transition hover:border-orange-400/50 hover:bg-white/[0.07] sm:p-6">
+                  <div className="flex items-center justify-between gap-3 text-sm font-semibold text-slate-300">
+                    <span>{f.label}</span>
+                    <span className="inline-flex items-center gap-1 rounded-full bg-orange-600 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-white">
+                      <MapPin className="h-3 w-3" aria-hidden /> {f.place}
+                    </span>
+                  </div>
+                  <div className="mt-3 font-display text-4xl font-bold tracking-tight text-white sm:text-[2.6rem]">
+                    {f.value}
+                    {f.unit && <span className="ml-1 text-lg font-semibold text-slate-400">{f.unit}</span>}
+                  </div>
+                  <div className="mt-3 line-clamp-2 text-xs text-slate-400">
+                    {f.period} · {f.source}
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </Container>
+        </section>
       )}
 
       {/* COUNTRY JOURNEYS: the heart of the site. Every journey has the same four phases and seven stages. */}
@@ -390,6 +428,27 @@ export default async function HomePage() {
         </Container>
       )}
 
+      {/* MOST READ THIS WEEK: from the site's own daily view counts. Shown only once there are reads to count. */}
+      {popular.length >= 3 && (
+        <Container className="pt-12 sm:pt-20">
+          <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Most read this week</div>
+          <h2 className="mt-2 text-[1.75rem] font-bold leading-tight text-navy-950 sm:text-[2.6rem]">What other movers are reading</h2>
+          <ol className="mt-6 grid grid-cols-1 gap-x-10 sm:grid-cols-2">
+            {popular.map((g, i) => (
+              <li key={g.id} className="border-b border-slate-200">
+                <Link href={g.href} className="group flex items-start gap-4 py-4">
+                  <span className="w-8 shrink-0 font-display text-4xl font-bold leading-none text-orange-500/80">{i + 1}</span>
+                  <span>
+                    <span className="block text-xs font-semibold uppercase tracking-wider text-slate-500">{g.label}</span>
+                    <span className="mt-1 block font-display text-lg font-semibold leading-snug text-navy-900 group-hover:text-orange-700">{g.title}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </Container>
+      )}
+
       {/* TOOLS */}
       <Container className="pt-10 sm:pt-20">
         <div className="grid grid-cols-1 items-center gap-8 overflow-hidden rounded-[2rem] bg-linear-to-br from-orange-50 via-amber-50/60 to-sky-50 p-5 sm:p-8 lg:grid-cols-[1fr_1.15fr] lg:p-10">
@@ -453,22 +512,6 @@ export default async function HomePage() {
         </Container>
       )}
 
-      {/* LATEST GUIDES */}
-      {guides.length > 0 && (
-        <Container className="pt-10 sm:pt-20">
-          <div className="mb-5 flex flex-wrap items-end justify-between gap-x-6 gap-y-2 sm:mb-6">
-            <div className="max-w-2xl">
-              <div className="text-xs font-bold uppercase tracking-[0.14em] text-orange-700">Browse by topic</div>
-              <h2 className="mt-2 text-[1.75rem] font-bold leading-tight text-navy-950 sm:text-[2.6rem]">One question, answered properly</h2>
-              <p className="mt-2 text-slate-700">Each guide stands on its own and links to the journey and series it belongs to.</p>
-            </div>
-            <Link href="/all-guides/" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-700 hover:text-orange-700">
-              All guides <ArrowRight className="h-4 w-4" aria-hidden />
-            </Link>
-          </div>
-          <GuideTabs guides={guides} tabs={tabs} total={guideCount} />
-        </Container>
-      )}
 
       {/* EMAIL SIGN-UP */}
       <section className="mt-12 sm:mt-20">
