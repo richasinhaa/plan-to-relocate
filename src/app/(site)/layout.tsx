@@ -12,6 +12,8 @@ import { TrackClicks } from "@/components/track-clicks";
 import { JsonLd } from "@/components/json-ld";
 import { RomiChat } from "@/components/chat/romi-chat";
 import { PushPrompt } from "@/components/push-prompt";
+import { NewsPopup } from "@/components/news-popup";
+import { freshness, latestNews, newsCountry, newsPath } from "@/lib/news";
 import { SITE_NAME, absoluteUrl } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
@@ -22,6 +24,10 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
   const currency = validCurrency((await cookies()).get(CURRENCY_COOKIE)?.value);
   // Exchange rates for the "≈ in your currency" figures; the page still renders without them.
   const rates = await latestRates().catch(() => []);
+  // The two newest news stories for the slide-up panel; the page still renders without them.
+  const popupNews = path.startsWith("/news/")
+    ? []
+    : (await latestNews(3).catch(() => [])).map((n) => ({ id: n.id, href: newsPath(n), title: n.title, country: newsCountry(n), when: freshness(n.publishedAt!), image: n.featuredImage }));
   return (
     <CurrencyProvider initial={currency} rates={rates}>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2">
@@ -43,6 +49,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <Analytics />
       <TrackClicks />
       <PushPrompt />
+      {popupNews.length > 0 && <NewsPopup items={popupNews} />}
       {/* The chat assistant appears only when an OpenAI API key is configured. */}
       {process.env.OPENAI_API_KEY && <RomiChat />}
       <JsonLd
