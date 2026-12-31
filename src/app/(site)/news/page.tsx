@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import clsx from "clsx";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Container, PageHeader } from "@/components/ui";
 import { pageMetadata } from "@/lib/seo";
@@ -9,27 +10,57 @@ import { freshness, latestNews, newsCountry, newsPath } from "@/lib/news";
 
 export const dynamic = "force-dynamic";
 
-export async function generateMetadata(): Promise<Metadata> {
+type Props = { searchParams: Promise<{ country?: string; topic?: string }> };
+
+const keyOf = (label: string) => label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+
+export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
+  const { country, topic } = await searchParams;
   const any = (await latestNews(1)).length > 0;
   return pageMetadata({
     title: "Moving abroad news: visa, fee and rule changes",
     description: "The latest official changes for people moving abroad: visa rules, fees, tax and cost-of-living updates, each checked against the government announcement.",
     path: "/news/",
-    // An empty listing has nothing for search engines yet.
-    noindex: !any,
+    // An empty listing has nothing for search engines yet; filtered views canonicalise to the full list.
+    noindex: !any || Boolean(country || topic),
   });
 }
 
-export default async function News() {
-  const items = await latestNews(40);
+export default async function News({ searchParams }: Props) {
+  const { country = "", topic = "" } = await searchParams;
+  const all = (await latestNews(100)).map((a) => ({ ...a, country: newsCountry(a), topic: pillarInfo(a.pillar) }));
+  // Filters list only what has stories, most stories first.
+  const tally = (keys: { key: string; label: string }[]) =>
+    [...keys.reduce((m, k) => m.set(k.key, { ...k, n: (m.get(k.key)?.n ?? 0) + 1 }), new Map<string, { key: string; label: string; n: number }>()).values()].sort((a, b) => b.n - a.n);
+  const countries = tally(all.flatMap((a) => (a.country ? [{ key: keyOf(a.country), label: a.country }] : [])));
+  const topics = tally(all.map((a) => ({ key: a.topic.slug, label: a.topic.short })));
+  const items = all.filter((a) => (!country || (a.country && keyOf(a.country) === country)) && (!topic || a.topic.slug === topic)).slice(0, 40);
+  const href = (c: string, t: string) => { const q = new URLSearchParams({ ...(c && { country: c }), ...(t && { topic: t }) }).toString(); return `/news/${q ? `?${q}` : ""}`; };
+  const chip = (on: boolean) => clsx("rounded-full border px-3.5 py-1.5 text-sm font-medium", on ? "border-navy-900 bg-navy-900 text-white" : "border-slate-300 bg-white text-navy-900 hover:border-slate-400");
   const now = new Date();
   const [lead, ...rest] = items;
   return (
     <Container>
       <Breadcrumbs items={[{ name: "News", path: "/news/" }]} />
       <PageHeader title="Moving abroad news" intro="Visa rules, fees, tax and cost-of-living changes as governments announce them, each checked against the official source and explained in plain words." />
+      {all.length > 1 && (
+        <div className="mb-6 space-y-2.5">
+          {countries.length > 1 && (
+            <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by country">
+              <Link href={href("", topic)} className={chip(!country)}>All countries</Link>
+              {countries.map((c) => <Link key={c.key} href={href(c.key, topic)} className={chip(country === c.key)}>{c.label}</Link>)}
+            </div>
+          )}
+          {topics.length > 1 && (
+            <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by topic">
+              <Link href={href(country, "")} className={chip(!topic)}>All topics</Link>
+              {topics.map((t) => <Link key={t.key} href={href(country, t.key)} className={chip(topic === t.key)}>{t.label}</Link>)}
+            </div>
+          )}
+        </div>
+      )}
       {!lead ? (
-        <p className="text-slate-600">The first stories are on their way.</p>
+        <p className="text-slate-600">{all.length ? <>No stories match these filters yet. <Link href="/news/" className="font-semibold text-navy-700 underline">See all news</Link></> : "The first stories are on their way."}</p>
       ) : (
         <>
           <Link href={newsPath(lead)} className="group relative block overflow-hidden rounded-3xl bg-navy-950 shadow-[0_24px_60px_-30px_rgb(2_30_57/0.6)]">
