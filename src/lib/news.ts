@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/db";
+import { guideCountry } from "@/lib/guide-country";
 import { pillarInfo } from "@/lib/site";
 
 /**
@@ -18,6 +19,9 @@ const newsSelect = {
 } as const;
 
 export const newsPath = (a: { pillar: Parameters<typeof pillarInfo>[0]; slug: string }) => `/${pillarInfo(a.pillar).slug}/${a.slug}/`;
+
+/** The one country a story is about ("Singapore"), or null when it covers several. */
+export const newsCountry = (a: { pillar: Parameters<typeof pillarInfo>[0]; slug: string }) => guideCountry(newsPath(a));
 
 export function latestNews(take = 30, skip = 0) {
   return prisma.article.findMany({

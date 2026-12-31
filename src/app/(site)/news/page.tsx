@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 import { Container, PageHeader } from "@/components/ui";
 import { pageMetadata } from "@/lib/seo";
 import { pillarInfo } from "@/lib/site";
-import { freshness, latestNews, newsPath } from "@/lib/news";
+import { freshness, latestNews, newsCountry, newsPath } from "@/lib/news";
 
 export const dynamic = "force-dynamic";
 
@@ -39,7 +39,8 @@ export default async function News() {
             </div>
             <div className="absolute inset-x-0 bottom-0 p-5 sm:p-8">
               <div className="mb-3 flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider">
-                <span className="rounded-full bg-orange-600 px-2.5 py-1 text-white">{pillarInfo(lead.pillar).short}</span>
+                <span className="rounded-full bg-white/95 px-2.5 py-1 text-navy-900">{pillarInfo(lead.pillar).short}</span>
+                {newsCountry(lead) && <span className="rounded-full bg-orange-600 px-2.5 py-1 text-white">{newsCountry(lead)}</span>}
                 <span className="text-white/85">{freshness(lead.publishedAt!, now)}</span>
               </div>
               <h2 className="max-w-3xl text-2xl font-bold leading-tight text-white [text-shadow:0_1px_10px_rgb(2_16_31/0.6)] sm:text-4xl">{lead.title}</h2>
@@ -53,7 +54,10 @@ export default async function News() {
                   <Link href={newsPath(a)} className="group block overflow-hidden rounded-2xl border border-slate-200/80 bg-white transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-18px_rgb(2_30_57/0.25)]">
                     <div className="relative aspect-[16/9] w-full bg-navy-950">
                       {a.featuredImage && <Image src={a.featuredImage.url} alt={a.featuredImage.alt} fill sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw" className="object-cover" />}
-                      <span className="absolute left-3 top-3 rounded-full bg-orange-600 px-2.5 py-1 text-[0.7rem] font-semibold uppercase tracking-wider text-white">{pillarInfo(a.pillar).short}</span>
+                      <span className="absolute left-3 top-3 flex flex-wrap gap-1.5 text-[0.7rem] font-semibold uppercase tracking-wider">
+                        <span className="rounded-full bg-white/95 px-2.5 py-1 text-navy-900">{pillarInfo(a.pillar).short}</span>
+                        {newsCountry(a) && <span className="rounded-full bg-orange-600 px-2.5 py-1 text-white">{newsCountry(a)}</span>}
+                      </span>
                     </div>
                     <div className="p-5">
                       <time dateTime={a.publishedAt!.toISOString()} className="text-xs font-semibold uppercase tracking-wider text-orange-700">{freshness(a.publishedAt!, now)}</time>
