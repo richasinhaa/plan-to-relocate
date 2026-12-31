@@ -16,7 +16,7 @@ const NAMES: Record<string, string> = {
 
 /** Words in a guide's address that point to one country (cities included). */
 const WORDS: [RegExp, string][] = [
-  [/(^|-)(usa|us|american|americans|new-york|seattle|austin|san-francisco|401k|irs|ssn|hsa|green-card|h-1b)(-|$)|state-income-tax/, "united-states"],
+  [/(^|-)(usa|us|american|americans|new-york|seattle|austin|san-francisco|401k|irs|ssn|hsa|green-card|h-1b|uscis|feie)(-|$)|state-income-tax|foreign-earned-income/, "united-states"],
   [/(^|-)(canada|canadian|toronto|vancouver|express-entry)(-|$)/, "canada"],
   [/(^|-)(uk|london|manchester|gp|statutory)(-|$)/, "united-kingdom"],
   [/(^|-)(uae|dubai|abu-dhabi|emirates|dewa)(-|$)/, "united-arab-emirates"],
