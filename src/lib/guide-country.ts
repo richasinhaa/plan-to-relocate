@@ -25,7 +25,7 @@ const WORDS: [RegExp, string][] = [
   [/(^|-)(netherlands|amsterdam|dutch)(-|$)/, "netherlands"],
   [/(^|-)(ireland|dublin|irish)(-|$)/, "ireland"],
   [/(^|-)(portugal|lisbon)(-|$)/, "portugal"],
-  [/(^|-)(germany|berlin|munich)(-|$)/, "germany"],
+  [/(^|-)(germany|german|berlin|munich|deutschlandticket)(-|$)/, "germany"],
 ];
 
 type Raw = { kind?: string; countries?: string[]; stages: { articles: string[] }[] };
