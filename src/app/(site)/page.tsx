@@ -1,4 +1,4 @@
-import { freshness, latestNews, newsPath } from "@/lib/news";
+import { freshness, latestNews, newsCountry, newsPath } from "@/lib/news";
 import { StoryViewer } from "@/components/story-viewer";
 import { TOOLS } from "@/lib/tools/registry";
 import Image from "next/image";
@@ -291,7 +291,10 @@ export default async function HomePage() {
                       {n.featuredImage && <Image src={n.featuredImage.url} alt={n.featuredImage.alt} fill sizes="128px" className="object-cover" />}
                     </div>
                     <div className="min-w-0">
-                      <div className="text-xs font-semibold uppercase tracking-wider text-orange-700">{freshness(n.publishedAt!)}</div>
+                      <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider">
+                        {newsCountry(n) && <span className="rounded-full bg-orange-600 px-2 py-0.5 text-[0.65rem] text-white">{newsCountry(n)}</span>}
+                        <span className="text-orange-700">{freshness(n.publishedAt!)}</span>
+                      </div>
                       <div className="mt-1 font-bold leading-snug text-navy-950 group-hover:text-orange-700">{n.title}</div>
                     </div>
                   </Link>
