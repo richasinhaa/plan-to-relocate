@@ -1,0 +1,79 @@
+{
+  "newsDate": "2026-12-31",
+  "pillar": "MONEY",
+  "slug": "canada-cpp-ei-rates-2027-paycheck",
+  "title": "Canada lowers the CPP rate to 5.75% for 2027: what changes on your paycheck from January 1",
+  "primaryKeyword": "cpp rate 2027",
+  "secondaryKeywords": [
+    "cpp contribution rate 2027",
+    "ei premium rate 2027",
+    "canada payroll deductions 2027"
+  ],
+  "metaTitle": "CPP rate 2027: what changes on Canadian paychecks",
+  "metaDescription": "Canada's CPP rate drops to 5.75% on January 1, 2027, while EI edges up to 1.64%. See what that means for a newcomer's paycheck, with an example.",
+  "summary": "- The Canada Pension Plan (CPP) rate for employees falls from 5.95% to 5.75% on January 1, 2027.\n- The Employment Insurance (EI) rate rises slightly, from 1.63% to 1.64%, outside Quebec.\n- On a CAD 60,000 salary, the two changes together leave about CAD 107 more a year before income tax.\n- Higher earners may pay slightly more, because the earnings ceilings also go up.\n- Quebec has its own pension plan and a lower EI rate.",
+  "body": "Canada's CPP rate drops to 5.75% in 2027, down from 5.95%, so many workers will keep a little more of each paycheck from January 1, 2027. If you're starting a job in Canada this winter, these are the deductions you'll see on your first pay stub, and what they're for.\n\nThe cut was part of a [law passed in June 2026](https://www.canada.ca/en/department-finance/news/2026/06/legislation-passes-to-implement-measures-from-the-spring-economic-update-2026.html). Employment Insurance is changing on the same day, though only slightly, and in the other direction.\n\n## The new CPP and EI numbers\n\nCPP, the Canada Pension Plan, is the public pension that workers and employers pay into together. EI, or Employment Insurance, funds benefits such as support after a job loss. Employers take both out of your pay before it reaches you.\n\n| Employee deduction | 2026 | 2027 |\n|---|---|---|\n| CPP rate | 5.95% | 5.75% |\n| Earnings CPP applies to | CAD 3,500 to CAD 74,600 | CAD 3,500 to CAD 76,700 |\n| Most you can pay in CPP | CAD 4,230.45 | CAD 4,209.00 |\n| EI rate (outside Quebec) | 1.63% | 1.64% |\n| Earnings EI applies to | Up to CAD 68,900 | Up to CAD 70,800 |\n| Most you can pay in EI | CAD 1,123.07 | CAD 1,161.12 |\n\nThese come from the Canada Revenue Agency's pages for [CPP](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html) and [EI](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html).\n\nThere's also a second, smaller CPP contribution, often shown as CPP2. It's 4% of earnings above the main ceiling, and in 2027 it [applies up to CAD 87,400](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html). The most an employee can pay is CAD 428, up from CAD 416.\n\n## What it means for a CAD 60,000 salary\n\nHere's an illustration for someone who works all year outside Quebec and earns CAD 60,000. It uses the rates above and leaves out income tax.\n\n| | 2026 | 2027 |\n|---|---|---|\n| CPP | CAD 3,361.75 | CAD 3,248.75 |\n| EI | CAD 978.00 | CAD 984.00 |\n| Total | CAD 4,339.75 | CAD 4,232.75 |\n\nThat's CAD 107 less in deductions over the year. The Department of Finance gives a similar picture for CPP alone: about CAD 133 a year for someone earning CAD 70,000.\n\nThe result changes at higher salaries. The CPP2 and EI ceilings are both rising, so a person earning CAD 87,400 or more would pay about CAD 29 more in total than in 2026, by our calculation.\n\n## If your job is in Quebec\n\nQuebec runs its own pension plan, so the CPP rate doesn't apply there. EI is also lower, because the province has a separate plan for parental benefits. The [EI rate for Quebec workers](https://www.canada.ca/en/employment-social-development/news/2026/09/canada-employment-insurance-commission-confirms-2027-employment-insurance-premium-rate.html) is 1.29% in 2027, down from 1.30%, with a yearly maximum of CAD 913.32.\n\n## Reading your first Canadian pay stub\n\nNew arrivals are often surprised by the gap between the salary in the offer letter and the amount that lands in the bank. CPP, EI and income tax explain most of it. A few things that can help:\n\n- **Have your SIN ready.** Your Social Insurance Number is how your contributions get credited to you. Our guide to [getting a SIN as a newcomer](/relocation/social-insurance-number-newcomers-canada/) covers the steps.\n- **Expect deductions to stop if you reach the yearly maximum.** At higher salaries, take-home pay can rise later in the year for this reason.\n- **Keep your pay stubs.** They're handy when you prepare your [first Canadian tax return](/money/first-canadian-tax-return-newcomer/).\n\nIf you're comparing offers, the [take-home pay calculator](/tools/take-home-pay-calculator/) can give you a monthly estimate, and our look at the [salary to live comfortably in Toronto](/cost-of-living/salary-to-live-comfortably-toronto/) sets that against local costs.\n\nThis is general information about payroll deductions. For your own situation, the Canada Revenue Agency's pages or your payroll department are the best places to check.\n",
+  "faqs": [
+    {
+      "q": "What is the CPP contribution rate for 2027?",
+      "a": "It's 5.75% for employees, matched by employers, on earnings between CAD 3,500 and CAD 76,700. In 2026 the rate was 5.95%. The most an employee can pay at this rate is CAD 4,209."
+    },
+    {
+      "q": "What is the EI premium rate for 2027?",
+      "a": "Employees outside Quebec pay 1.64% on earnings up to CAD 70,800, for a maximum of CAD 1,161.12. Workers in Quebec pay 1.29%, for a maximum of CAD 913.32."
+    },
+    {
+      "q": "Will my take-home pay go up in January 2027?",
+      "a": "For many people, slightly. The CPP cut saves more than the EI change adds at middle incomes. At higher salaries the rising ceilings can cancel that out, and income tax also affects the final amount."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CPP contribution rates, maximums and exemptions",
+      "publisher": "Canada Revenue Agency",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-31"
+    },
+    {
+      "title": "Second additional CPP (CPP2) contribution rates and maximums",
+      "publisher": "Canada Revenue Agency",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-31"
+    },
+    {
+      "title": "EI premium rates and maximums",
+      "publisher": "Canada Revenue Agency",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-31"
+    },
+    {
+      "title": "Canada Employment Insurance Commission confirms 2027 Employment Insurance premium rate",
+      "publisher": "Employment and Social Development Canada",
+      "url": "https://www.canada.ca/en/employment-social-development/news/2026/09/canada-employment-insurance-commission-confirms-2027-employment-insurance-premium-rate.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-31"
+    },
+    {
+      "title": "Legislation passes to implement measures from the Spring Economic Update 2026",
+      "publisher": "Department of Finance Canada",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/06/legislation-passes-to-implement-measures-from-the-spring-economic-update-2026.html",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2026-12-31"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "trend": {
+    "query": "cpp rate 2027",
+    "geo": "CA",
+    "seenOn": "2026-12-31"
+  },
+  "factCheckNotes": [
+    "Rates and maximums: compare with the three Canada Revenue Agency pages.",
+    "Our arithmetic at CAD 60,000: CPP (60,000 - 3,500) x 5.95% and x 5.75%; EI 60,000 x 1.63% and x 1.64%.",
+    "Our arithmetic at CAD 87,400 or more: 2026 total 4,230.45 + 416 + 1,123.07 = 5,769.52; 2027 total 4,209 + 428 + 1,161.12 = 5,798.12; difference 28.60.",
+    "Not on Google Trends' daily list on Dec 31; chosen because it takes effect within 14 days."
+  ]
+}
