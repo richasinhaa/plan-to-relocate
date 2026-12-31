@@ -17,6 +17,8 @@ const CONSENT_REGIONS = [
   "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH",
 ];
 const DENIED = "{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:" + JSON.stringify(CONSENT_REGIONS) + "}";
+/** Ahrefs Web Analytics site key (public: it appears in every page). Set AHREFS_ANALYTICS_KEY="off" to turn it off. */
+const AHREFS_KEY = process.env.AHREFS_ANALYTICS_KEY || "rksAFNeuxBvoYiaZR65YLA";
 const GRANTED = "{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}";
 export function Analytics() {
   const gtm = /^GTM-[A-Z0-9]+$/.test(GTM_ID) ? GTM_ID : null;
@@ -37,6 +39,8 @@ export function Analytics() {
       </Script>
       {gtm && <Script src={`https://www.googletagmanager.com/gtm.js?id=${gtm}`} strategy="afterInteractive" />}
       {gaId && <Script src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} strategy="afterInteractive" />}
+      {/* Ahrefs Web Analytics: cookieless, so it needs no consent. React places an async script with a src in <head>. */}
+      {/^[A-Za-z0-9]+$/.test(AHREFS_KEY) && AHREFS_KEY !== "off" && <script src="https://analytics.ahrefs.com/analytics.js" data-key={AHREFS_KEY} async />}
       {gtm && (
         <noscript>
           <iframe src={`https://www.googletagmanager.com/ns.html?id=${gtm}`} height="0" width="0" style={{ display: "none", visibility: "hidden" }} title="Google Tag Manager" />
