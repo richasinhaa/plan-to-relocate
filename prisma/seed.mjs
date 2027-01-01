@@ -176,6 +176,30 @@ async function ensureBylines() {
   console.log(`Bylines added: ${missing}`);
 }
 
+/**
+ * Richa Sinha, the founder, is the editor of every article the site writes itself (the editorial team's byline or
+ * her own), shown as "Edited by". Guest authors' articles keep the reviewer chosen for them. Her profile is created
+ * once; the owner edits the bio, photo and links in Admin → Authors.
+ */
+export const FOUNDER_EDITOR = {
+  slug: "richa-sinha",
+  name: "Richa Sinha",
+  role: "Founder and Editor",
+  bio: "Richa Sinha is the founder of PlanToRelocate and the editor of its guides and news. Every article is researched from official sources, and each figure is dated and linked to where it came from. Read our editorial and fact-checking policies for how we work.",
+  expertise: ["relocation", "cost of living", "visas and work permits"],
+};
+
+async function ensureFounderEditor() {
+  const editor = await prisma.author.upsert({ where: { slug: FOUNDER_EDITOR.slug }, update: {}, create: { ...FOUNDER_EDITOR, isTeam: false } });
+  const team = await prisma.author.findUnique({ where: { slug: "plantorelocate-editorial-team" }, select: { id: true } });
+  const ours = [{ authorId: null }, { authorId: editor.id }, ...(team ? [{ authorId: team.id }] : [])];
+  const r = await prisma.article.updateMany({
+    where: { AND: [{ OR: ours }, { OR: [{ reviewerId: null }, ...(team ? [{ reviewerId: team.id }] : [])] }] },
+    data: { reviewerId: editor.id },
+  });
+  if (r.count) console.log(`Editor set to ${FOUNDER_EDITOR.name}: ${r.count} articles`);
+}
+
 async function openSections() {
   const hubs = await prisma.pillarHub.findMany({ where: { published: false } });
   for (const h of hubs) {
@@ -233,6 +257,7 @@ async function main() {
   console.log(`Titles: ${JSON.stringify(await importTitles(prisma))}`);
   console.log(`Figure register: ${JSON.stringify(await importFigures(prisma))}`);
   await ensureBylines();
+  await ensureFounderEditor();
   await openSections();
   const spam = await prisma.comment.deleteMany({ where: { status: "SPAM", createdAt: { lt: new Date(Date.now() - 30 * 86400_000) } } });
   if (spam.count) console.log(`Deleted ${spam.count} spam comment(s) older than 30 days.`);

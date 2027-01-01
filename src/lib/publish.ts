@@ -21,6 +21,22 @@ export async function editorialTeamId() {
   return t.id;
 }
 
+/** The founder, Richa Sinha: editor of every article the site writes itself (created on deploy by prisma/seed.mjs). */
+export async function founderEditorId() {
+  const e = await prisma.author.upsert({
+    where: { slug: "richa-sinha" },
+    update: {},
+    create: {
+      slug: "richa-sinha",
+      name: "Richa Sinha",
+      role: "Founder and Editor",
+      bio: "Richa Sinha is the founder of PlanToRelocate and the editor of its guides and news. Every article is researched from official sources, and each figure is dated and linked to where it came from. Read our editorial and fact-checking policies for how we work.",
+      expertise: ["relocation", "cost of living", "visas and work permits"],
+    },
+  });
+  return e.id;
+}
+
 /** Checks a page must pass before it can be published (Phase 3 §9.2). A missing byline is not a problem: publishing fills it. */
 export async function publishProblems(articleId: string): Promise<string[]> {
   const a = await prisma.article.findUnique({ where: { id: articleId }, include: { sources: true, keyword: true, featuredImage: { select: { alt: true } } } });
@@ -39,7 +55,10 @@ export async function publishArticle(id: string, userId: string, action = "artic
   if (!a) return { ok: false, problems: ["Article not found"] };
   if (!a.authorId || !a.reviewerId) {
     const team = await editorialTeamId();
-    await prisma.article.update({ where: { id }, data: { authorId: a.authorId ?? team, reviewerId: a.reviewerId ?? a.authorId ?? team } });
+    const editor = await founderEditorId();
+    const author = a.authorId ?? team;
+    // Articles the site writes itself are edited by the founder; a guest author's article falls back to its author.
+    await prisma.article.update({ where: { id }, data: { authorId: author, reviewerId: a.reviewerId ?? (author === team || author === editor ? editor : author) } });
   }
   const problems = await publishProblems(id);
   if (problems.length) return { ok: false, problems };

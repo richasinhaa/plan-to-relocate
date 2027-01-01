@@ -324,6 +324,7 @@ export default async function ArticlePage({ params }: Props) {
           mainEntityOfPage: absoluteUrl(path),
           commentCount: comments.length,
           author: a.author ? { "@type": a.author.isTeam ? "Organization" : "Person", name: a.author.name, url: absoluteUrl(`/authors/${a.author.slug}/`) } : undefined,
+          editor: a.reviewer && !a.reviewer.isTeam && a.reviewer.slug !== a.author?.slug ? { "@type": "Person", name: a.reviewer.name, jobTitle: a.reviewer.role, url: absoluteUrl(`/authors/${a.reviewer.slug}/`) } : undefined,
           citation: a.sources.length ? a.sources.map((s) => s.url) : undefined,
           publisher: { "@type": "Organization", name: "PlanToRelocate", logo: { "@type": "ImageObject", url: absoluteUrl("/android-chrome-512x512.png") } },
           isPartOf: [
