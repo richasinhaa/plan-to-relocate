@@ -1,0 +1,98 @@
+{
+  "newsDate": "2027-01-01",
+  "pillar": "MONEY",
+  "slug": "social-security-tax-limit-2027-us-paychecks",
+  "title": "The US Social Security tax limit rises to $192,300 in 2027: what newcomers will see on a paycheck",
+  "primaryKeyword": "social security tax limit 2027",
+  "secondaryKeywords": [
+    "social security wage base 2027",
+    "FICA tax 2027",
+    "FICA for H-1B workers"
+  ],
+  "metaTitle": "Social Security tax limit 2027: $192,300",
+  "metaDescription": "The Social Security tax limit is $192,300 for 2027, up from $184,500. See what comes out of a US paycheck and which visa holders don't pay it.",
+  "summary": "- Social Security tax applies to the first $192,300 you earn in 2027, up from $184,500 in 2026.\n- The employee rate stays at 6.2%, so the most you'd pay from wages is $11,922.60 for the year.\n- Medicare tax stays at 1.45% with no upper limit.\n- Most H-1B workers pay from day one; many F-1 and J-1 students don't for their first five calendar years.\n- You earn one Social Security credit for each $1,970 of covered earnings in 2027.",
+  "body": "The Social Security tax limit is $192,300 for 2027, up from $184,500 in 2026. If you work in the United States, you pay the 6.2% tax on wages up to that amount, and nothing above it. The Social Security Administration (SSA) announced its 2027 amounts on October 14, 2026, and they apply to wages paid from January 1, 2027.\n\nIf you've just arrived, this is one of the lines on a US paycheck that surprises people, so here's how it works.\n\n## What comes out of each paycheck in 2027\n\nTwo separate taxes are taken from your pay. Together they're often shown as \"FICA\" on a pay stub. The IRS lists the [2027 rates and limit](https://www.irs.gov/taxtopics/tc751):\n\n| Tax | You pay | Your employer pays | Limit for 2027 |\n|---|---|---|---|\n| Social Security | 6.2% | 6.2% | First $192,300 of wages |\n| Medicare | 1.45% | 1.45% | No limit |\n\nEmployers also withhold an extra 0.9% Medicare tax on wages above $200,000 in a calendar year. That part isn't matched by the employer.\n\nThe rates haven't changed. Only the limit has, and it moves each year with average US wages. The SSA's [notice for 2027](https://public-inspection.federalregister.gov/2026-21796.pdf) shows the calculation.\n\n## Who will notice the difference\n\nFor most people, nothing changes. If you earn less than $184,500, every dollar was already covered by the tax, and it still is.\n\nIllustrative example: on a $100,000 salary, the year's Social Security tax is $6,200 and Medicare tax is $1,450, the same as in 2026.\n\nAbove the old limit, you'll pay a little more. Someone earning $192,300 or more pays $11,922.60 in Social Security tax over the year, compared with $11,439 in 2026. That's $483.60 extra. Once your pay for the year passes the limit, the 6.2% stops and your take-home pay goes up until December. It starts again each January.\n\n## H-1B, F-1 and J-1: who pays\n\nYour visa status matters here, and the IRS has a page for each group:\n\n- **H-1B workers** generally pay [from the first day of US employment](https://www.irs.gov/individuals/international-taxpayers/alien-liability-for-social-security-and-medicare-taxes-of-foreign-teachers-foreign-researchers-and-other-foreign-professionals), the same as US citizens.\n- **F-1, J-1 and M-1 students** who are nonresidents for tax purposes are [generally exempt](https://www.irs.gov/individuals/international-taxpayers/foreign-student-liability-for-social-security-and-medicare-taxes) if they've been in the country for less than five calendar years. That covers permitted work, including practical training.\n- **Spouses and children** in F-2, J-2 or M-2 status don't get that exemption.\n\nIf you're an exempt student and see Social Security tax on your pay stub, your payroll office is the first place to ask.\n\nSome people sent to the US by an employer abroad keep paying into their home country's system instead. That's possible where the two countries have a [totalization agreement](https://www.irs.gov/individuals/international-taxpayers/totalization-agreements), and it takes a certificate of coverage from the home country's social security agency.\n\n## Changing jobs partway through the year\n\nEach employer counts your wages from zero. So if you switch jobs in 2027 and your combined pay goes over $192,300, too much Social Security tax may be withheld. Good news: you can [claim the extra as a credit](https://www.irs.gov/taxtopics/tc608) on your federal tax return. Keeping the W-2 form from each employer makes that simple.\n\n## What you're building up\n\nThese taxes also count toward future benefits. In 2027 you earn one Social Security credit, officially a \"quarter of coverage,\" for each $1,970 of covered earnings, up from $1,890 in 2026.\n\nBefore your first payday, it helps to have your [Social Security number](/relocation/social-security-number-newcomer/) sorted, since your employer uses it to report your wages. Our [take-home pay calculator](/tools/take-home-pay-calculator/) is useful when you're comparing offers, and there's a guide to the [first US tax return after getting a green card](/money/first-year-green-card-tax-return/) when spring comes around.\n\nThis is general information, not tax advice. The IRS pages linked above have the full rules.\n",
+  "faqs": [
+    {
+      "q": "What is the Social Security tax limit for 2027?",
+      "a": "It's $192,300 of wages, up from $184,500 in 2026. Earnings above that aren't charged Social Security tax, though Medicare tax still applies."
+    },
+    {
+      "q": "What is the most Social Security tax an employee can pay in 2027?",
+      "a": "$11,922.60, which is 6.2% of $192,300. Your employer pays the same amount on top."
+    },
+    {
+      "q": "Do H-1B workers pay Social Security tax?",
+      "a": "Generally yes, from the first day of US employment, unless a totalization agreement between the US and their home country applies."
+    },
+    {
+      "q": "Do F-1 students pay Social Security tax?",
+      "a": "Nonresident F-1 students are generally exempt on permitted work while they've been in the US for less than five calendar years."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cost-of-Living Increase and Other Determinations for 2027",
+      "publisher": "Social Security Administration, Federal Register",
+      "url": "https://public-inspection.federalregister.gov/2026-21796.pdf",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    },
+    {
+      "title": "Topic no. 751, Social Security and Medicare withholding rates",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/taxtopics/tc751",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    },
+    {
+      "title": "Foreign student liability for Social Security and Medicare taxes",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-student-liability-for-social-security-and-medicare-taxes",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    },
+    {
+      "title": "Liability for Social Security and Medicare taxes of foreign teachers, researchers and other professionals",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/alien-liability-for-social-security-and-medicare-taxes-of-foreign-teachers-foreign-researchers-and-other-foreign-professionals",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    },
+    {
+      "title": "Topic no. 608, Excess Social Security and RRTA tax withheld",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/taxtopics/tc608",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    },
+    {
+      "title": "Totalization agreements",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/totalization-agreements",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    },
+    {
+      "title": "Social Security wage base and COLA announced for 2027",
+      "publisher": "The Tax Adviser",
+      "url": "https://www.thetaxadviser.com/news/2026/oct/social-security-wage-base-and-cola-announced-for-2027.html",
+      "sourceType": "THIRD_PARTY",
+      "accessedOn": "2027-01-01"
+    }
+  ],
+  "hasImmigrationInfo": false,
+  "trend": {
+    "query": "social security tax limit 2027",
+    "geo": "US",
+    "seenOn": "2027-01-01"
+  },
+  "factCheckNotes": [
+    "$192,300, $184,500, $1,970 and $1,890: SSA Federal Register notice. Rates and limit: IRS Topic 751 (reviewed December 17, 2026).",
+    "$11,922.60 and $11,439: The Tax Adviser, and 6.2% of each limit. $483.60 and the $100,000 example are our arithmetic.",
+    "The SSA website blocks automated access, so the Federal Register notice is cited instead of the SSA fact sheet.",
+    "Student and H-1B rules are summarized from the IRS pages; exceptions exist.",
+    "Not on Google Trends' daily list on January 1; chosen because it takes effect within 14 days."
+  ]
+}
