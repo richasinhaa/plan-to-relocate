@@ -13,42 +13,42 @@
     },
     {
       "label": "Highly skilled migrant income requirement, 30 and over",
-      "quote": "| Aged 30 or over | €5,942 |",
-      "value": "€5,942",
-      "asOf": "2026-01-01",
+      "quote": "| Aged 30 or over | €6,168 |",
+      "value": "€6,168",
+      "asOf": "2027-01-01",
       "sourceUrl": "https://ind.nl/en/required-amounts-income-requirements",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-05",
-      "why": "IND updates these amounts every year on 1 January; 2027 figures were not yet published when checked"
+      "nextCheck": "2027-12-01",
+      "why": "IND updates these amounts every year on 1 January"
     },
     {
       "label": "Highly skilled migrant income requirement, under 30",
-      "quote": "| Under 30 | €4,357 |",
-      "value": "€4,357",
-      "asOf": "2026-01-01",
+      "quote": "| Under 30 | €4,523 |",
+      "value": "€4,523",
+      "asOf": "2027-01-01",
       "sourceUrl": "https://ind.nl/en/required-amounts-income-requirements",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-05",
-      "why": "IND updates these amounts every year on 1 January; 2027 figures were not yet published when checked"
+      "nextCheck": "2027-12-01",
+      "why": "IND updates these amounts every year on 1 January"
     },
     {
       "label": "Highly skilled migrant reduced criterion",
-      "quote": "| Reduced criterion (recent graduates, within 3 years) | €3,122 |",
-      "value": "€3,122",
-      "asOf": "2026-01-01",
+      "quote": "| Reduced criterion (recent graduates, within 3 years) | €3,241 |",
+      "value": "€3,241",
+      "asOf": "2027-01-01",
       "sourceUrl": "https://ind.nl/en/required-amounts-income-requirements",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-05",
-      "why": "IND updates these amounts every year on 1 January; 2027 figures were not yet published when checked"
+      "nextCheck": "2027-12-01",
+      "why": "IND updates these amounts every year on 1 January"
     },
     {
       "label": "IND application fee (highly skilled migrant and DAFT)",
-      "quote": "The page lists a fee of €423",
-      "value": "€423",
-      "asOf": "2026-01-01",
-      "sourceUrl": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+      "quote": "€438 for 2027",
+      "value": "€438",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-05",
+      "nextCheck": "2027-12-01",
       "why": "IND fees are adjusted each year on 1 January"
     },
     {

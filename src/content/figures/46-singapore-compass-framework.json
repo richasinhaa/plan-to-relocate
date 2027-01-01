@@ -13,22 +13,22 @@
     },
     {
       "label": "Qualifying salary floor 2027",
-      "quote": "goes from S$5,600 (SGD) to S$6,000 in most sectors",
-      "value": "S$5,600 → S$6,000",
-      "asOf": "2026-12-23",
+      "quote": "is now S$6,000 (SGD) in most sectors, up from S$5,600",
+      "value": "S$6,000 (was S$5,600)",
+      "asOf": "2027-01-01",
       "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-23",
+      "nextCheck": "2027-06-30",
       "why": "MOM reviews the qualifying salary periodically and announces changes ahead"
     },
     {
       "label": "Financial services floor 2027",
-      "quote": "from S$6,200 to S$6,600 if you work in financial services",
-      "value": "S$6,200 → S$6,600",
-      "asOf": "2026-12-23",
+      "quote": "S$6,600 if you work in financial services, up from S$6,200",
+      "value": "S$6,600 (was S$6,200)",
+      "asOf": "2027-01-01",
       "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-23",
+      "nextCheck": "2027-06-30",
       "why": "MOM reviews the qualifying salary periodically and announces changes ahead"
     },
     {

@@ -1,0 +1,51 @@
+{
+  "article": "107-moving-us-to-netherlands",
+  "date": "2027-01-01",
+  "note": "Highly skilled migrant amounts for 2027 (€6,168 / €4,523 / €3,241) and the 2027 fee of €438, from the IND",
+  "replacements": [
+    {
+      "from": "Here are the 2026 gross monthly amounts, without holiday allowance:\n\n| Situation | Gross per month (2026) |",
+      "to": "Here are the 2027 gross monthly amounts, without holiday allowance:\n\n| Situation | Gross per month (2027) |"
+    },
+    {
+      "from": "| Aged 30 or over | €5,942 |",
+      "to": "| Aged 30 or over | €6,168 |"
+    },
+    {
+      "from": "| Under 30 | €4,357 |",
+      "to": "| Under 30 | €4,523 |"
+    },
+    {
+      "from": "| Reduced criterion (recent graduates, within 3 years) | €3,122 |",
+      "to": "| Reduced criterion (recent graduates, within 3 years) | €3,241 |"
+    },
+    {
+      "from": "So the 2026 numbers above cover applications filed through December 31, 2026. The 2027 amounts weren't on the IND page yet when we looked, so if your application goes in from January 1, 2027, check the new figures first.",
+      "to": "The amounts above apply to applications filed from January 1, 2027, as the IND page showed when we checked again that day; in 2026 they were €5,942, €4,357 and €3,122."
+    },
+    {
+      "from": "The page lists a fee of €423,",
+      "to": "The IND's fees page lists a fee of €438 for 2027 (€423 in 2026),"
+    },
+    {
+      "from": "- For 2026 the highly skilled salary floor is €5,942 a month if you're 30 or over and €4,357 if you're under 30;",
+      "to": "- For 2027 the highly skilled salary floor is €6,168 a month if you're 30 or over and €4,523 if you're under 30;"
+    }
+  ],
+  "addSources": [
+    {
+      "title": "Required amounts income requirements",
+      "publisher": "Immigration and Naturalisation Service (IND), Netherlands",
+      "url": "https://ind.nl/en/required-amounts-income-requirements",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    },
+    {
+      "title": "Fees: costs of an application",
+      "publisher": "Immigration and Naturalisation Service (IND), Netherlands",
+      "url": "https://ind.nl/en/fees-costs-of-an-application",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    }
+  ]
+}

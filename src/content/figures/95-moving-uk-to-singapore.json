@@ -2,34 +2,24 @@
   "article": "95-moving-uk-to-singapore",
   "figures": [
     {
-      "label": "EP qualifying salary now",
-      "quote": "SGD 5,600 a month (S$5,600) now",
-      "value": "S$5,600",
-      "asOf": "2026-12-23",
-      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits",
-      "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-05",
-      "why": "Replaced for new applications on January 1, 2027"
-    },
-    {
-      "label": "EP qualifying salary 2027",
-      "quote": "S$6,000 for new applications from January 1, 2027",
+      "label": "EP qualifying salary",
+      "quote": "S$6,000 a month for new applications from January 1, 2027",
       "value": "S$6,000",
-      "asOf": "2026-12-23",
+      "asOf": "2027-01-01",
       "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
       "cadence": "SCHEDULED",
       "nextCheck": "2027-06-30",
       "why": "MOM raises the EP floor periodically, usually announced at Budget"
     },
     {
-      "label": "S Pass qualifying salary now",
-      "quote": "S$3,300 now; S$3,600 for new applications from January 1, 2027 and renewals expiring from January 1, 2028",
-      "value": "S$3,300 / S$3,600",
-      "asOf": "2026-12-23",
-      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/s-pass/key-facts",
+      "label": "S Pass qualifying salary",
+      "quote": "S$3,600 a month for new applications from January 1, 2027",
+      "value": "S$3,600",
+      "asOf": "2027-01-01",
+      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-05",
-      "why": "Floor rises for new applications on January 1, 2027"
+      "nextCheck": "2027-06-30",
+      "why": "MOM raises the S Pass floor periodically; it expects around S$4,000 to S$4,500 by about 2030"
     },
     {
       "label": "EP 2027 age range",

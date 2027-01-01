@@ -113,23 +113,13 @@
     },
     {
       "label": "Singapore EP minimum salary",
-      "quote": "Employment Pass candidates need to earn at least S$5,600 a month",
-      "value": "SGD 5,600/month",
-      "asOf": "2026-12-28",
-      "sourceUrl": "https://www.mom.gov.sg/passes-and-permits",
-      "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-02",
-      "why": "Superseded for new applications from January 1, 2027 (S$6,000); rewrite the sentence then"
-    },
-    {
-      "label": "Singapore EP minimum from 2027",
-      "quote": "the minimum rises to S$6,000 a month for new applications from January 1, 2027",
+      "quote": "earn at least S$6,000 a month",
       "value": "S$6,000/month",
-      "asOf": "2026-11-03",
+      "asOf": "2027-01-01",
       "sourceUrl": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-15",
-      "why": "Takes effect January 1, 2027; confirm MOM pages updated"
+      "nextCheck": "2027-06-30",
+      "why": "MOM raises the EP floor periodically, usually announced at Budget"
     },
     {
       "label": "BC MSP wait period",

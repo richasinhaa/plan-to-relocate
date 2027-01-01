@@ -1,0 +1,32 @@
+{
+  "article": "46-singapore-compass-framework",
+  "date": "2027-01-01",
+  "note": "EP qualifying salary: S$6,000 (S$6,600 financial services) in force from January 1, 2027; rechecked on MOM's EP eligibility page",
+  "replacements": [
+    {
+      "from": "(last updated November 3, 2026), checked on December 23, 2026.",
+      "to": "checked again on January 1, 2027."
+    },
+    {
+      "from": "your salary has to clear the EP qualifying salary, and that floor goes up on January 1, 2027.",
+      "to": "your salary has to clear the EP qualifying salary, and that floor went up on January 1, 2027."
+    },
+    {
+      "from": "Your minimum fixed monthly salary goes from S$5,600 (SGD) to S$6,000 in most sectors, and from S$6,200 to S$6,600 if you work in financial services.",
+      "to": "Your minimum fixed monthly salary is now S$6,000 (SGD) in most sectors, up from S$5,600, and S$6,600 if you work in financial services, up from S$6,200."
+    },
+    {
+      "from": "| Age | Most sectors, now |",
+      "to": "| Age | Most sectors, before Jan 1, 2027 |"
+    }
+  ],
+  "addSources": [
+    {
+      "title": "Employment Pass eligibility",
+      "publisher": "Ministry of Manpower, Singapore",
+      "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    }
+  ]
+}

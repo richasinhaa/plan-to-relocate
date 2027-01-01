@@ -1,0 +1,31 @@
+{
+  "article": "95-moving-uk-to-singapore",
+  "date": "2027-01-01",
+  "note": "EP S$6,000 and S Pass S$3,600 for new applications from January 1, 2027",
+  "replacements": [
+    {
+      "from": "| SGD 5,600 a month (S$5,600) now; S$6,000 for new applications from January 1, 2027 and renewals of passes expiring from January 1, 2028 |",
+      "to": "| S$6,000 a month for new applications from January 1, 2027; S$5,600 still applies to renewals of passes expiring before January 1, 2028 |"
+    },
+    {
+      "from": "| S$3,300 now; S$3,600 for new applications from January 1, 2027 and renewals expiring from January 1, 2028 |",
+      "to": "| S$3,600 a month for new applications from January 1, 2027; S$3,300 still applies to renewals of passes expiring before January 1, 2028 |"
+    }
+  ],
+  "addSources": [
+    {
+      "title": "Employment Pass eligibility",
+      "publisher": "Ministry of Manpower, Singapore",
+      "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    },
+    {
+      "title": "S Pass eligibility",
+      "publisher": "Ministry of Manpower, Singapore",
+      "url": "https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    }
+  ]
+}

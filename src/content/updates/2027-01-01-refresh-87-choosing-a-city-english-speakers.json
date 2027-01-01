@@ -1,0 +1,20 @@
+{
+  "article": "87-choosing-a-city-english-speakers",
+  "date": "2027-01-01",
+  "note": "Singapore EP minimum: S$6,000 for new applications from January 1, 2027",
+  "replacements": [
+    {
+      "from": "Since that page's December 7, 2026 update, Employment Pass candidates need to earn at least S$5,600 a month and pass the COMPASS framework. On its [Employment Pass eligibility page](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility), MOM adds that the minimum rises to S$6,000 a month for new applications from January 1, 2027 (and for renewals of passes expiring from January 1, 2028), with higher amounts for older candidates and financial services;",
+      "to": "Employment Pass candidates need to pass the COMPASS framework and, for new applications from January 1, 2027, earn at least S$6,000 a month, according to MOM's [Employment Pass eligibility page](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility). It was S$5,600 before, and that amount still applies to renewals of passes expiring before January 1, 2028. Older candidates and financial services have higher amounts;"
+    }
+  ],
+  "addSources": [
+    {
+      "title": "Employment Pass eligibility",
+      "publisher": "Ministry of Manpower, Singapore",
+      "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    }
+  ]
+}

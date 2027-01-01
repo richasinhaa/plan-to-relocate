@@ -113,22 +113,22 @@
     },
     {
       "label": "IND permit fee",
-      "quote": "The fee is €423, the IND has 90 days to decide",
-      "value": "€423; 90 days",
-      "asOf": "2026-12-22",
+      "quote": "Employer applies | €438",
+      "value": "€438",
+      "asOf": "2027-01-01",
       "sourceUrl": "https://ind.nl/en/fees-costs-of-an-application",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-05",
+      "nextCheck": "2027-12-01",
       "why": "IND indexes income requirements and fees every 1 January"
     },
     {
       "label": "Highly skilled migrant salary thresholds",
-      "quote": "€5,942 a month (age 30+) or €4,357 (under 30), 2026",
-      "value": "€5,942 / €4,357",
-      "asOf": "2026-12-22",
+      "quote": "€6,168 a month (age 30+) or €4,523 (under 30), 2027",
+      "value": "€6,168 / €4,523",
+      "asOf": "2027-01-01",
       "sourceUrl": "https://ind.nl/en/required-amounts-income-requirements",
       "cadence": "SCHEDULED",
-      "nextCheck": "2027-01-05",
+      "nextCheck": "2027-12-01",
       "why": "IND indexes income requirements and fees every 1 January"
     },
     {

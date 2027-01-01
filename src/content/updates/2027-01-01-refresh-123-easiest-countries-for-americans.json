@@ -1,0 +1,27 @@
+{
+  "article": "123-easiest-countries-for-americans",
+  "date": "2027-01-01",
+  "note": "Netherlands highly skilled migrant amounts and fee for 2027",
+  "replacements": [
+    {
+      "from": "| €5,942 a month (age 30+) or €4,357 (under 30), 2026 | Employer applies | €423 |",
+      "to": "| €6,168 a month (age 30+) or €4,523 (under 30), 2027 | Employer applies | €438 |"
+    }
+  ],
+  "addSources": [
+    {
+      "title": "Required amounts income requirements",
+      "publisher": "Immigration and Naturalisation Service (IND), Netherlands",
+      "url": "https://ind.nl/en/required-amounts-income-requirements",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    },
+    {
+      "title": "Fees: costs of an application",
+      "publisher": "Immigration and Naturalisation Service (IND), Netherlands",
+      "url": "https://ind.nl/en/fees-costs-of-an-application",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    }
+  ]
+}

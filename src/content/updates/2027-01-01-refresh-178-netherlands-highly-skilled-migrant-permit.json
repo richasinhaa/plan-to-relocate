@@ -1,0 +1,43 @@
+{
+  "article": "178-netherlands-highly-skilled-migrant-permit",
+  "date": "2027-01-01",
+  "note": "2027 amounts now on the IND overview page; 2027 application fee €438",
+  "replacements": [
+    {
+      "from": "and the 2027 column comes from the December 16, 2026 release; from January 1, 2027, the IND says, its overview page will show the new amounts.",
+      "to": "and the 2027 column comes from the December 16, 2026 release. Since January 1, 2027, the IND's overview page shows the new amounts too (checked that day)."
+    },
+    {
+      "from": "In 2026, the highly skilled migrant application fee is €423, which your employer pays by direct debit. Fees go up by 3.6% from January 1, 2027, according to the IND's December 16 release, and the new list appears on the fees page from that date.",
+      "to": "The highly skilled migrant application fee is €438 in 2027, up 3.6% from €423 in 2026, according to the IND's fees page, and your employer pays it by direct debit."
+    },
+    {
+      "from": "What is the kennismigrant salary for 2026?",
+      "to": "What is the kennismigrant salary for 2027?"
+    },
+    {
+      "from": "For applications filed through December 31, 2026, the IND lists €5,942 gross a month if you're 30 or over, €4,357 if you're under 30 and €3,122 under the reduced criterion, all without holiday allowance. From January 1, 2027, the amounts are €6,168, €4,523 and €3,241.",
+      "to": "From January 1, 2027, the IND lists €6,168 gross a month if you're 30 or over, €4,523 if you're under 30 and €3,241 under the reduced criterion, all without holiday allowance. For applications filed through December 31, 2026, the amounts were €5,942, €4,357 and €3,122."
+    },
+    {
+      "from": "- Partners of highly skilled migrants can work freely; 2026 fees are €423 for the permit and €254 for a partner.",
+      "to": "- Partners of highly skilled migrants can work freely; the permit fee is €438 in 2027 (€423 in 2026), and a partner's was €254 in 2026."
+    }
+  ],
+  "addSources": [
+    {
+      "title": "Required amounts income requirements",
+      "publisher": "Immigration and Naturalisation Service (IND), Netherlands",
+      "url": "https://ind.nl/en/required-amounts-income-requirements",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    },
+    {
+      "title": "Fees: costs of an application",
+      "publisher": "Immigration and Naturalisation Service (IND), Netherlands",
+      "url": "https://ind.nl/en/fees-costs-of-an-application",
+      "sourceType": "OFFICIAL",
+      "accessedOn": "2027-01-01"
+    }
+  ]
+}
