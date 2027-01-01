@@ -68,15 +68,21 @@ export function Byline({ author, reviewer, updated, minutes, checkedAt }: { auth
   );
 }
 
-export function AuthorBox({ author }: { author: Author }) {
+export function AuthorBox({ author, photo, label = "About the author", className = "mt-8" }: { author: Author; photo?: { url: string; alt: string } | null; label?: string; className?: string }) {
   return (
-    <section className="mt-8 rounded-3xl border border-slate-200/80 bg-white p-5 sm:p-6">
-      <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">About the author</div>
-      <Link href={`/authors/${author.slug}/`} className="mt-1 block text-lg font-semibold text-navy-900 hover:underline">
-        {author.name}
-      </Link>
-      <div className="text-sm text-slate-600">{author.role}</div>
-      <p className="mt-2 text-sm leading-relaxed text-slate-700">{author.bio}</p>
+    <section className={`${className} flex gap-4 rounded-3xl border border-slate-200/80 bg-white p-5 sm:p-6`}>
+      {photo && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={`${photo.url}?w=160&ar=1x1`} alt={author.name} width={64} height={64} loading="lazy" className="h-16 w-16 shrink-0 rounded-full object-cover" />
+      )}
+      <div className="min-w-0">
+        <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{label}</div>
+        <Link href={`/authors/${author.slug}/`} className="mt-1 block text-lg font-semibold text-navy-900 hover:underline">
+          {author.name}
+        </Link>
+        <div className="text-sm text-slate-600">{author.role}</div>
+        <p className="mt-2 text-sm leading-relaxed text-slate-700">{author.bio}</p>
+      </div>
     </section>
   );
 }

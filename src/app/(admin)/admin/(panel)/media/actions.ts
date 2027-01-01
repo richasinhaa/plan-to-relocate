@@ -30,8 +30,10 @@ export async function uploadMedia(fd: FormData) {
   if (f.size > MAX_UPLOAD_BYTES) back("error=Image is larger than 15 MB");
   const articleId = returnTo?.startsWith("/admin/articles/") ? returnTo.split("/")[3] : undefined;
   const article = articleId ? await prisma.article.findUnique({ where: { id: articleId }, select: { title: true } }) : null;
-  // Alt text: what was typed, else the article title, else words from the file name.
-  const alt = (str(fd, "alt") || article?.title || altFromFileName(f.name) || "Photo").slice(0, 250);
+  const authorId = returnTo?.startsWith("/admin/authors/") ? returnTo.split("/")[3] : undefined;
+  const author = authorId && authorId !== "new" ? await prisma.author.findUnique({ where: { id: authorId }, select: { name: true } }) : null;
+  // Alt text: what was typed, else the article title or author's name, else words from the file name.
+  const alt = (str(fd, "alt") || article?.title || author?.name || altFromFileName(f.name) || "Photo").slice(0, 250);
   const licence = optStr(fd, "licence") ?? DEFAULT_LICENCE;
   const credit = optStr(fd, "credit") ?? (licence === DEFAULT_LICENCE ? DEFAULT_CREDIT : null);
   let processed;
@@ -53,6 +55,10 @@ export async function uploadMedia(fd: FormData) {
   if (articleId && returnTo) {
     await prisma.article.update({ where: { id: articleId }, data: { featuredImageId: m.id } });
     redirect(`${returnTo}?ok=Image uploaded and set as featured image`);
+  }
+  if (author && authorId && returnTo) {
+    await prisma.author.update({ where: { id: authorId }, data: { photoId: m.id } });
+    redirect(`${returnTo}?ok=Photo uploaded and set`);
   }
   back("ok=Image uploaded");
 }

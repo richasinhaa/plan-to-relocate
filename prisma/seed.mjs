@@ -187,10 +187,14 @@ export const FOUNDER_EDITOR = {
   role: "Founder and Editor",
   bio: "Richa Sinha is the founder of PlanToRelocate and the editor of its guides and news. Every article is researched from official sources, and each figure is dated and linked to where it came from. Read our editorial and fact-checking policies for how we work.",
   expertise: ["relocation", "cost of living", "visas and work permits"],
+  // Owner's words, January 1, 2027.
+  credentials: "Richa wears multiple hats and runs multiple businesses.",
 };
 
 async function ensureFounderEditor() {
   const editor = await prisma.author.upsert({ where: { slug: FOUNDER_EDITOR.slug }, update: {}, create: { ...FOUNDER_EDITOR, isTeam: false } });
+  // The background line is added once, only while it's empty, so edits in Admin → Authors are kept.
+  if (!editor.credentials) await prisma.author.update({ where: { id: editor.id }, data: { credentials: FOUNDER_EDITOR.credentials } });
   const team = await prisma.author.findUnique({ where: { slug: "plantorelocate-editorial-team" }, select: { id: true } });
   const ours = [{ authorId: null }, { authorId: editor.id }, ...(team ? [{ authorId: team.id }] : [])];
   const r = await prisma.article.updateMany({

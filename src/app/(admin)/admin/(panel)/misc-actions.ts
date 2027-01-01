@@ -69,6 +69,7 @@ export async function saveAuthor(fd: FormData) {
   const data = {
     slug, name: str(fd, "name"), role: str(fd, "role"), bio: str(fd, "bio"), credentials: optStr(fd, "credentials"), isTeam: bool(fd, "isTeam"),
     expertise: str(fd, "expertise").split(",").map((s) => s.trim()).filter(Boolean), links, userId: optStr(fd, "userId"),
+    ...(fd.has("photoId") ? { photoId: optStr(fd, "photoId") } : {}),
   };
   try {
     const a = id ? await prisma.author.update({ where: { id }, data }) : await prisma.author.create({ data });

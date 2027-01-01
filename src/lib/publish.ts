@@ -32,6 +32,7 @@ export async function founderEditorId() {
       role: "Founder and Editor",
       bio: "Richa Sinha is the founder of PlanToRelocate and the editor of its guides and news. Every article is researched from official sources, and each figure is dated and linked to where it came from. Read our editorial and fact-checking policies for how we work.",
       expertise: ["relocation", "cost of living", "visas and work permits"],
+      credentials: "Richa wears multiple hats and runs multiple businesses.",
     },
   });
   return e.id;

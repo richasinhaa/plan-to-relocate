@@ -12,6 +12,7 @@ import { ArticleCard, Container, Disclaimer, LinkCard } from "@/components/ui";
 import { Prose } from "@/components/prose";
 import { JsonLd } from "@/components/json-ld";
 import { AdSlot } from "@/components/ads";
+import { authorPhotos } from "@/lib/author-photo";
 import { AuthorBox, Byline, CheckedPanel, Faqs, SourcesList, StaleNotice } from "@/components/article/parts";
 import { dueDate, isOverdue } from "@/lib/freshness";
 import { CommentForm, LikeButton, PinterestSave, ShareButtons } from "@/components/article/engage";
@@ -92,7 +93,7 @@ export default async function ArticlePage({ params }: Props) {
   const words = a.body.split(/\s+/).length;
   const linkedPartners = [...partnerSlugs(a.body), ...[...a.body.matchAll(/\]\(\/go\/([a-z0-9-]+)\/?\)/g)].map((m) => m[1])];
   // Independent lookups, all at once rather than one after another.
-  const [places, positions, topic, related, likeCount, comments, commercial, staff] = await Promise.all([
+  const [places, positions, topic, related, likeCount, comments, commercial, staff, photos] = await Promise.all([
     placeTargets(),
     seriesPositions(`${pillar}/${slug}`),
     topicPosition(`${pillar}/${slug}`),
@@ -103,7 +104,10 @@ export default async function ArticlePage({ params }: Props) {
       ? prisma.serviceProvider.count({ where: { slug: { in: linkedPartners }, published: true, OR: [{ affiliateUrl: { not: null } }, { sponsored: true }] } })
       : 0,
     currentUser().catch(() => null),
+    authorPhotos([a.author, a.reviewer]).catch(() => ({}) as Record<string, { url: string; alt: string }>),
   ]);
+  // The editor gets a box of their own when it's a named person other than the author.
+  const editor = a.reviewer && !a.reviewer.isTeam && a.reviewer.slug !== a.author?.slug ? a.reviewer : null;
   const [first, second] = splitBody(linkPlaces(a.body, places));
   const faqs = (Array.isArray(a.faqs) ? a.faqs : []) as { q: string; a: string }[];
   const updated = a.lastSubstantiveAt ?? a.publishedAt;
@@ -207,7 +211,8 @@ export default async function ArticlePage({ params }: Props) {
           <Faqs faqs={faqs} />
           <CheckedPanel sources={a.sources} checkedAt={a.factCheckedAt} reviewBy={due} updated={updated} />
           <SourcesList sources={a.sources} />
-          {a.author && <AuthorBox author={a.author} />}
+          {a.author && <AuthorBox author={a.author} photo={photos[a.author.id]} />}
+          {editor && <AuthorBox author={editor} photo={photos[editor.id]} label="About the editor" className="mt-4" />}
           <Disclaimer>
             {a.hasImmigrationInfo
               ? "Immigration rules change often. This is a summary for general information: always check the official government source linked above before making plans."
@@ -324,7 +329,7 @@ export default async function ArticlePage({ params }: Props) {
           mainEntityOfPage: absoluteUrl(path),
           commentCount: comments.length,
           author: a.author ? { "@type": a.author.isTeam ? "Organization" : "Person", name: a.author.name, url: absoluteUrl(`/authors/${a.author.slug}/`) } : undefined,
-          editor: a.reviewer && !a.reviewer.isTeam && a.reviewer.slug !== a.author?.slug ? { "@type": "Person", name: a.reviewer.name, jobTitle: a.reviewer.role, url: absoluteUrl(`/authors/${a.reviewer.slug}/`) } : undefined,
+          editor: editor ? { "@type": "Person", name: editor.name, jobTitle: editor.role, url: absoluteUrl(`/authors/${editor.slug}/`), ...(photos[editor.id] ? { image: absoluteUrl(photos[editor.id].url) } : {}) } : undefined,
           citation: a.sources.length ? a.sources.map((s) => s.url) : undefined,
           publisher: { "@type": "Organization", name: "PlanToRelocate", logo: { "@type": "ImageObject", url: absoluteUrl("/android-chrome-512x512.png") } },
           isPartOf: [
