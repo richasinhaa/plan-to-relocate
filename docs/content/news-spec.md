@@ -24,7 +24,7 @@ individual advice, never mention AI) except where this brief says otherwise.
    - Singapore: mom.gov.sg/newsroom, ica.gov.sg/news-and-publications
    - Netherlands: ind.nl/en/news. Portugal: aima.gov.pt. Germany: make-it-in-germany.com/en/news, bamf.de
    - EU: home-affairs.ec.europa.eu (news), ETIAS and EES official pages
-3. Pick 5 stories a day (owner decision, December 30, 2026), in this order of priority:
+3. Pick 3 stories a day (owner decision, January 2, 2027; it was 5), in this order of priority:
    - an official change announced or taking effect in the last 72 hours that a trending search matches;
    - an official change announced in the last 72 hours in the markets above (USA first, then UK, Canada, Australia,
      Europe, the Middle East, Singapore);
@@ -38,9 +38,9 @@ individual advice, never mention AI) except where this brief says otherwise.
    court cases and lawsuits, executive orders, asylum and refugee policy, elections and political disputes, and
    anything that needs legal or financial interpretation to explain (investor programs, complex tax rules,
    inadmissibility). When in doubt, leave it out.
-   To reach 5, look across all the markets above and the full 14-day window, and cover different countries and
+   To reach 3, look across all the markets above and the full 14-day window, and cover different countries and
    topics (a visa change, a fee or salary change, a cost-of-living or tax change, a new digital service). If fewer
-   than 5 genuinely qualify, write fewer and say why: a weak or unverified story is never worth publishing.
+   than 3 genuinely qualify, write fewer and say why: a weak or unverified story is never worth publishing.
 
 ## 2. Verify
 
